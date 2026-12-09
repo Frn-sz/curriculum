@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curriculum</title>
+<meta name="description" content="Trilhas de estudo pessoais montadas a partir dos currículos de universidades: Ciência da computação, Matemática e Filosofia.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0a0a0a;
+  --surface:#141414;
+  --line:#262626;
+  --line-strong:#3a3a3a;
+  --ink:#ededed;
+  --muted:#a3a3a3;
+  --chip:#f4e7bd;
+  --chip-ink:#2a2312;
+  --chip-line:#f4e7bd;
+  --bar:#f4e7bd;
+  --focus:#f4e7bd;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
+::selection{background:var(--chip);color:var(--chip-ink)}
+html{scrollbar-color:var(--line-strong) var(--bg)}
+a{color:inherit;text-decoration-thickness:from-font;text-underline-offset:3px;text-decoration-color:var(--line-strong)}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:16px;top:-48px;padding:10px 14px;background:var(--chip);color:var(--chip-ink);border-radius:8px;z-index:2}
+.skip:focus{top:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wrap{max-width:1040px;margin-inline:auto;padding-inline:max(5vw,16px)}
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;min-height:60px;padding-block:10px}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:40px;font-weight:700;font-size:16px;letter-spacing:-.01em;text-decoration:none;margin-inline-end:auto}
+.mark{width:24px;height:24px;flex:none}
+.nav{display:flex;flex-wrap:wrap;gap:4px}
+.nav a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:8px;text-decoration:none;color:var(--muted);font-weight:500;font-size:15px}
+.nav a:hover{color:var(--ink);background:color-mix(in oklab,var(--ink) 6%,transparent)}
+.nav a[aria-current=page]{color:var(--ink);background:color-mix(in oklab,var(--ink) 9%,transparent)}
+main:focus-visible{outline:none}
+main{padding-block:clamp(28px,5vw,56px) 64px}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.025em;margin:0 0 12px;text-wrap:balance;font-weight:700}
+h2{font-size:22px;line-height:1.2;letter-spacing:-.015em;margin:0;font-weight:600;text-wrap:balance}
+.lede{color:var(--muted);max-width:62ch;margin:0;text-wrap:pretty}
+.meter{display:flex;align-items:center;gap:14px;margin-top:16px}
+.track{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.fill{height:100%;width:0;border-radius:inherit;background:var(--bar)}
+.count{font-size:14px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.rows{display:grid;gap:16px;margin-top:32px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:center;padding:24px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.row h2 a{text-decoration:none}
+.row h2 a:hover{text-decoration:underline}
+.row .lede{margin-top:6px;font-size:15px}
+.nextline{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:14px 0 0;font-size:15px}
+.chip.chip-sm{display:inline-block;padding:3px 10px;font-size:15px;text-decoration:none}
+.chip.chip-sm:hover{text-decoration:underline;text-decoration-color:rgb(42 35 18 / .5)}
+.shelf{display:flex;gap:8px;align-items:flex-end}
+.cover{position:relative;flex:none;width:56px;aspect-ratio:2/3;border-radius:3px 6px 6px 3px;overflow:hidden;background:var(--line)}
+.cover img{position:relative;display:block;width:100%;height:100%;object-fit:cover;outline:1px solid oklch(1 0 0 / .1);outline-offset:-1px}
+.gen{position:absolute;inset:0;padding:7px 6px 7px 14px;writing-mode:vertical-rl;color:#f1e6c3;font-weight:600;font-size:10px;line-height:1.2;overflow:hidden}
+.gen b{display:block;height:100%;overflow:hidden;font-weight:inherit;mask-image:linear-gradient(to bottom,#000 78%,transparent),linear-gradient(to left,#000 70%,transparent);mask-composite:intersect}
+.gen::after{content:"";position:absolute;inset-block:7px;left:8px;width:1px;background:rgb(241 230 195 / .45)}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:40px;margin-bottom:12px;color:var(--muted);text-decoration:none;font-weight:500;font-size:15px}
+.back:hover{color:var(--ink)}
+.back svg{width:16px;height:16px}
+.from{margin:12px 0 0;font-size:14px;color:var(--muted);max-width:75ch}
+.head{max-width:760px}
+.list{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:10px}
+.sub{margin:44px 0 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+.list-opt{margin-top:14px}
+.trow{display:grid;grid-template-columns:28px minmax(0,1fr) minmax(120px,200px);gap:8px 16px;align-items:start;padding:14px 18px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.trow.is-next{border-color:var(--chip-line)}
+.num{padding-top:6px;text-align:end;color:var(--muted);font-size:15px;font-variant-numeric:tabular-nums}
+.chip{display:inline-block;justify-self:start;margin:0;padding:5px 11px;border-radius:8px;background:var(--chip);color:var(--chip-ink);border:1px solid var(--chip-line);font-size:16px;line-height:1.3;font-weight:600;letter-spacing:-.01em;text-decoration:none;text-wrap:balance}
+a.chip:hover{text-decoration:underline;text-decoration-color:rgb(42 35 18 / .5)}
+.tag{display:inline-block;margin-inline-start:8px;padding:2px 8px;border-radius:99px;border:1px solid rgb(42 35 18 / .4);font-size:13px;font-weight:500;color:var(--chip-ink);vertical-align:1px;white-space:nowrap}
+.is-done .chip{background:transparent;color:var(--muted);border-color:var(--line-strong)}
+.trow .sum{margin:6px 0 0;font-size:14px;color:var(--muted);text-wrap:pretty}
+.mini{display:grid;gap:6px;justify-items:end;padding-top:9px}
+.mini .track{width:100%;height:6px}
+.mini .count{font-size:13px}
+.ctx{margin:10px 0 0;font-size:14px;color:var(--muted)}
+.sec{margin:48px 0 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+.steps{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px;counter-reset:step}
+.step{padding:14px 18px 16px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.step.is-next{border-color:var(--chip-line)}
+.sh{display:flex;align-items:flex-start;gap:12px;padding-block:9px;margin-block:-9px;cursor:pointer}
+.sh input{flex:none;width:20px;height:20px;margin:2px 0 0;accent-color:var(--bar);cursor:pointer}
+.sn{flex:none;min-width:22px;color:var(--muted);font-variant-numeric:tabular-nums;font-size:15px;line-height:1.5}
+.st{font-weight:600;line-height:1.4;text-wrap:pretty}
+.st .tag{border-color:var(--chip-line);color:var(--ink)}
+.step.is-done .st{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--line-strong)}
+.sb{padding-inline-start:66px;max-width:calc(66px + 70ch)}
+.sb p{margin:6px 0 0;color:var(--muted);text-wrap:pretty}
+.sb p:first-child{margin-top:9px}
+.sb .lbl{color:var(--ink);font-weight:500}
+.pager{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;margin-top:48px}
+.pager a{display:grid;gap:2px;padding:14px 18px;border:1px solid var(--line);border-radius:14px;text-decoration:none}
+.pager a:hover{border-color:var(--line-strong)}
+.pager .dir{font-size:13px;color:var(--muted)}
+.pager .nx{text-align:end}
+.fontes{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px 20px}
+.fonte{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:start}
+.ft{font-weight:600;line-height:1.3;text-wrap:pretty;overflow-wrap:break-word}
+.fa,.fn{margin:2px 0 0;font-size:14px;color:var(--muted);line-height:1.45;text-wrap:pretty}
+.free{display:inline-block;margin-top:6px;padding:1px 8px;border-radius:99px;background:color-mix(in oklab,var(--ink) 8%,transparent);font-size:13px;font-weight:500}
+.note{margin-top:24px;font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .wrap{padding-block:24px}
+footer p{margin:0;max-width:75ch}
+@media (prefers-reduced-motion:no-preference){.fill{transition:width .3s cubic-bezier(.2,0,0,1)}}
+@media (hover:none){.nav a:hover{background:none}}
+@media (max-width:640px){
+  .top .wrap{padding-block:8px 4px}
+  .nav{flex:1 1 100%;margin-inline:-10px}
+  .nav a{padding:0 10px}
+  .row .lede,.row .shelf{display:none}
+  main{padding-top:24px}
+  .rows{margin-top:24px}
+  .row{grid-template-columns:minmax(0,1fr);padding:20px}
+  .trow{grid-template-columns:auto minmax(0,1fr);padding:14px}
+  .trow .mini{grid-column:2;justify-items:start;padding-top:0}
+  .trow .sum{display:none}
+  .step{padding:12px 14px 14px}
+  .sb{padding-inline-start:0}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#3a3a3a" stroke-width="1.4"><rect x="2.7" y="2.7" width="7.6" height="7.6" rx="2"/><rect x="12.2" y="2.7" width="7.6" height="7.6" rx="2"/><rect x="2.7" y="12.2" width="7.6" height="7.6" rx="2"/></g><g fill="#f4e7bd"><rect x="2" y="21.5" width="9" height="9" rx="2.2"/><rect x="11.5" y="21.5" width="9" height="9" rx="2.2"/><rect x="21" y="21.5" width="9" height="9" rx="2.2"/><rect x="11.5" y="12" width="9" height="9" rx="2.2"/><rect x="21" y="12" width="9" height="9" rx="2.2"/><rect x="21" y="2" width="9" height="9" rx="2.2"/></g></svg>Curriculum</a>
+    <nav class="nav" aria-label="Trilhas" id="nav"></nav>
+  </div>
+</header>
+<main id="conteudo" tabindex="-1">
+  <div class="wrap" id="view"></div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Trilhas montadas em dezembro de 2026 comparando as grades oficiais de cada universidade. Capas da Open Library; quando não há capa, aparece uma capa com o título. O progresso de cada passo fica salvo só neste navegador.</p>
+  </div>
+</footer>
+<div class="sr" role="status" id="status"></div>
+<script src="data.js"></script>
+<script>
+{
+  const T = window.TRILHAS || [];
+  const KEY = "curriculum:v1";
+  const view = document.getElementById("view");
+  const nav = document.getElementById("nav");
+  const status = document.getElementById("status");
+  const main = document.getElementById("conteudo");
+  const CLOTH = ["#2f4a3a", "#5a2b2b", "#24354f", "#6d5320", "#4a2f4a", "#2e4a4f"];
+
+  let saved = {};
+  let canSave = true;
+  try { saved = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; }
+  catch { canSave = false; }
+  const store = () => { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch { canSave = false; } };
+
+  const steps = x => x.passos || [];
+  // Marcações antigas eram por tópico: viram todos os passos do tópico.
+  let migrated = false;
+  for (const t of T) for (const x of t.topicos) {
+    if (saved[x.id] && steps(x).length) { for (const s of steps(x)) saved[s.id] = true; delete saved[x.id]; migrated = true; }
+  }
+  if (migrated) store();
+
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  const hash = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+  const core = t => t.topicos.filter(x => !x.optativo);
+  const opt = t => t.topicos.filter(x => x.optativo);
+  const stepsDone = x => steps(x).filter(s => saved[s.id]).length;
+  const isDone = x => steps(x).length > 0 && stepsDone(x) === steps(x).length;
+  const sum = (list, f) => list.reduce((n, x) => n + f(x), 0);
+  const nextOf = t => core(t).find(x => !isDone(x)) || opt(t).find(x => !isDone(x));
+  const nextStep = x => steps(x).find(s => !saved[s.id]);
+  const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
+  const plural = (n, one, many) => n === 1 ? one : many;
+  const noSave = () => canSave ? "" : '<p class="note">Este navegador não deixa salvar o progresso. As marcações somem ao fechar a página.</p>';
+  const back = (href, label) => `<a class="back" href="${href}"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg>${esc(label)}</a>`;
+
+  const cover = f => {
+    const bg = CLOTH[hash(f.t || "") % CLOTH.length];
+    const img = f.isbn ? `<img src="https://covers.openlibrary.org/b/isbn/${esc(f.isbn)}-M.jpg?default=false" alt="" loading="lazy" decoding="async" width="56" height="84" data-cover>` : "";
+    return `<span class="cover" aria-hidden="true"><span class="gen" style="background:${bg}"><b>${esc(f.t)}</b></span>${img}</span>`;
+  };
+
+  const meter = (id, done, total, label, unit) => `
+    <div class="meter" id="${id}">
+      <div class="track" role="progressbar" aria-label="${esc(label)}" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${done}"><div class="fill" style="width:${pct(done, total)}%"></div></div>
+      <span class="count">${done} de ${total} ${unit}</span>
+    </div>`;
+
+  const setMeter = (id, done, total, unit) => {
+    const m = document.getElementById(id);
+    if (!m) return;
+    m.querySelector(".fill").style.width = pct(done, total) + "%";
+    m.querySelector(".track").setAttribute("aria-valuenow", done);
+    m.querySelector(".count").textContent = `${done} de ${total} ${unit}`;
+  };
+
+  const navHtml = cur => T.map(t => `<a href="#${t.id}"${t.id === cur ? ' aria-current="page"' : ""}>${esc(t.curto || t.nome)}</a>`).join("");
+
+  function wireCovers() {
+    view.querySelectorAll("img[data-cover]").forEach(img => {
+      const drop = () => img.remove();
+      if (img.complete && img.naturalWidth === 0) drop();
+      else img.addEventListener("error", drop, { once: true });
+    });
+  }
+
+  function home() {
+    nav.innerHTML = navHtml(null);
+    document.title = "Curriculum";
+    view.innerHTML = `
+      <h1>Trilhas de estudo</h1>
+      <p class="lede">Cada trilha segue a ordem e os livros que as grades de universidades como USP, Unicamp, MIT, Oxford e Cambridge têm em comum. Cada tópico se divide em passos; marque um passo quando terminar.</p>
+      <div class="rows">${T.map(t => {
+        const c = core(t), n = nextOf(t);
+        const total = sum(c, x => steps(x).length), done = sum(c, stepsDone);
+        const tdone = c.filter(isDone).length;
+        const next = n
+          ? `<p class="nextline">Próximo: <a class="chip chip-sm" href="#${n.id}">${esc(n.titulo)}</a></p>`
+          : `<p class="nextline">Trilha concluída.</p>`;
+        const shelf = n ? `<div class="shelf">${n.fontes.slice(0, 3).map(cover).join("")}</div>` : "";
+        return `<section class="row" aria-labelledby="h-${t.id}">
+          <div>
+            <h2 id="h-${t.id}"><a href="#${t.id}">${esc(t.nome)}</a></h2>
+            <p class="lede">${esc(t.resumo)}</p>
+            ${meter("m-" + t.id, done, total, "Progresso em " + t.nome, plural(total, "passo", "passos"))}
+            <p class="ctx">${tdone} de ${c.length} ${plural(c.length, "tópico concluído", "tópicos concluídos")}</p>
+            ${next}
+          </div>
+          ${shelf}
+        </section>`;
+      }).join("")}</div>
+      ${noSave()}`;
+    wireCovers();
+  }
+
+  function trow(x, i, nextId) {
+    const n = steps(x).length, d = stepsDone(x);
+    return `<li class="trow${isDone(x) ? " is-done" : ""}${x.id === nextId ? " is-next" : ""}">
+      <span class="num" aria-hidden="true">${i + 1}</span>
+      <div>
+        <a class="chip" href="#${x.id}">${esc(x.titulo)}${x.id === nextId ? '<span class="tag">Próximo</span>' : ""}</a>
+        <p class="sum">${esc(x.resumo)}</p>
+      </div>
+      <div class="mini">
+        <div class="track" aria-hidden="true"><div class="fill" style="width:${pct(d, n)}%"></div></div>
+        <span class="count">${isDone(x) ? "Concluído" : `${d} de ${n} ${plural(n, "passo", "passos")}`}</span>
+      </div>
+    </li>`;
+  }
+
+  function trilha(t) {
+    nav.innerHTML = navHtml(t.id);
+    document.title = t.nome + " · Curriculum";
+    const c = core(t), o = opt(t), n = nextOf(t), nid = n ? n.id : null;
+    const total = sum(c, x => steps(x).length);
+    view.innerHTML = `
+      ${back("#", "Trilhas")}
+      <div class="head">
+        <h1>${esc(t.nome)}</h1>
+        <p class="lede">${esc(t.resumo)}</p>
+        <p class="from">Montada a partir de: ${esc(t.consultados)}</p>
+        ${meter("m-" + t.id, sum(c, stepsDone), total, "Progresso em " + t.nome, plural(total, "passo", "passos"))}
+        <p class="ctx">${c.filter(isDone).length} de ${c.length} ${plural(c.length, "tópico concluído", "tópicos concluídos")}</p>
+      </div>
+      <h2 class="sr">Tópicos do núcleo</h2>
+      <ol class="list">${c.map((x, i) => trow(x, i, nid)).join("")}</ol>
+      ${o.length ? `<div class="sub"><h2>Optativos</h2><span class="count">${o.filter(isDone).length} de ${o.length} concluídos</span></div>
+      <ol class="list list-opt">${o.map((x, i) => trow(x, c.length + i, nid)).join("")}</ol>` : ""}
+      ${noSave()}`;
+  }
+
+  function stepHtml(s, i, nextId) {
+    const on = !!saved[s.id];
+    return `<li class="step${on ? " is-done" : ""}${s.id === nextId ? " is-next" : ""}" id="${s.id}">
+      <label class="sh"><input type="checkbox" data-step="${s.id}"${on ? " checked" : ""}><span class="sn" aria-hidden="true">${i + 1}</span><span class="st">${esc(s.t)}${s.id === nextId ? '<span class="tag">Próximo</span>' : ""}</span></label>
+      <div class="sb">
+        ${s.d ? `<p>${esc(s.d)}</p>` : ""}
+        ${s.onde ? `<p><span class="lbl">Onde:</span> ${esc(s.onde)}</p>` : ""}
+        ${s.fazer ? `<p><span class="lbl">Pratique:</span> ${esc(s.fazer)}</p>` : ""}
+      </div>
+    </li>`;
+  }
+
+  function fonteHtml(f) {
+    const title = f.url ? `<a href="${esc(f.url)}" rel="noopener">${esc(f.t)}</a>` : esc(f.t);
+    return `<li class="fonte">${cover(f)}<div>
+      <div class="ft">${title}</div>
+      ${f.a ? `<p class="fa">${esc(f.a)}</p>` : ""}
+      ${f.pt ? `<p class="fn">Em português: ${esc(f.pt)}</p>` : ""}
+      ${f.nota ? `<p class="fn">${esc(f.nota)}</p>` : ""}
+      ${f.livre ? `<span class="free">Gratuito</span>` : ""}
+    </div></li>`;
+  }
+
+  function topico(t, x) {
+    nav.innerHTML = navHtml(t.id);
+    document.title = x.titulo + " · Curriculum";
+    const all = [...core(t), ...opt(t)];
+    const i = all.indexOf(x), prev = all[i - 1], next = all[i + 1];
+    const n = steps(x).length, ns = nextStep(x);
+    const where = x.optativo ? `Optativo em ${t.nome}` : `Tópico ${i + 1} de ${core(t).length} em ${t.nome}`;
+    view.innerHTML = `
+      ${back("#" + t.id, t.nome)}
+      <div class="head">
+        <h1>${esc(x.titulo)}</h1>
+        <p class="lede">${esc(x.resumo)}</p>
+        <p class="ctx">${esc(where)}</p>
+        ${meter("m-" + x.id, stepsDone(x), n, "Progresso em " + x.titulo, plural(n, "passo", "passos"))}
+      </div>
+      <div class="sec"><h2>O que aprender</h2><span class="count">Marque cada passo ao terminar</span></div>
+      <ol class="steps">${steps(x).map((s, k) => stepHtml(s, k, ns && ns.id)).join("")}</ol>
+      <div class="sec"><h2>Fontes</h2></div>
+      <ul class="fontes" aria-label="Fontes de ${esc(x.titulo)}">${x.fontes.map(fonteHtml).join("")}</ul>
+      <nav class="pager" aria-label="Outros tópicos">
+        ${prev ? `<a href="#${prev.id}"><span class="dir">Tópico anterior</span>${esc(prev.titulo)}</a>` : "<span></span>"}
+        ${next ? `<a class="nx" href="#${next.id}"><span class="dir">Próximo tópico</span>${esc(next.titulo)}</a>` : ""}
+      </nav>
+      ${noSave()}`;
+    wireCovers();
+    view.querySelectorAll("input[data-step]").forEach(box => box.addEventListener("change", () => toggle(x, box)));
+  }
+
+  function toggle(x, box) {
+    const id = box.dataset.step;
+    if (box.checked) saved[id] = true; else delete saved[id];
+    store();
+    const ns = nextStep(x);
+    view.querySelectorAll(".step").forEach(li => {
+      li.classList.toggle("is-done", !!saved[li.id]);
+      const isNext = !!ns && li.id === ns.id;
+      li.classList.toggle("is-next", isNext);
+      const st = li.querySelector(".st"), tag = st.querySelector(".tag");
+      if (isNext && !tag) st.insertAdjacentHTML("beforeend", '<span class="tag">Próximo</span>');
+      if (!isNext && tag) tag.remove();
+    });
+    const n = steps(x).length, d = stepsDone(x);
+    setMeter("m-" + x.id, d, n, plural(n, "passo", "passos"));
+    const s = steps(x).find(y => y.id === id);
+    status.textContent = `${s.t} ${box.checked ? "marcado" : "desmarcado"}. ${d} de ${n} passos${d === n ? ", tópico concluído" : ""}.`;
+  }
+
+  function route() {
+    const h = decodeURIComponent(location.hash.slice(1));
+    const t = T.find(x => x.id === h);
+    if (t) trilha(t);
+    else {
+      const owner = T.find(x => x.topicos.some(y => y.id === h));
+      if (owner) topico(owner, owner.topicos.find(y => y.id === h));
+      else home();
+    }
+    window.scrollTo(0, 0);
+  }
+
+  document.querySelector(".skip").addEventListener("click", e => { e.preventDefault(); main.focus(); });
+  window.addEventListener("hashchange", () => { route(); main.focus({ preventScroll: true }); });
+  route();
+}
+</script>
+</body>
+</html>
