@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Curriculum</title>
-<meta name="description" content="Trilhas de estudo pessoais montadas a partir dos currículos de universidades: Ciência da computação, Matemática e Filosofia.">
+<meta name="description" content="Trilhas de estudo montadas a partir dos currículos de universidades: Ciência da computação, Matemática, Física e Filosofia.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -119,16 +119,20 @@ a.chip:hover{text-decoration:underline;text-decoration-color:rgb(42 35 18 / .5)}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer .wrap{padding-block:24px}
 footer p{margin:0;max-width:75ch}
+@media (min-width:960px){.rows{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr);align-items:start}.row .shelf{display:none}}
 @media (prefers-reduced-motion:no-preference){.fill{transition:width .3s cubic-bezier(.2,0,0,1)}}
 @media (hover:none){.nav a:hover{background:none}}
 @media (max-width:640px){
   .top .wrap{padding-block:8px 4px}
-  .nav{flex:1 1 100%;margin-inline:-10px}
-  .nav a{padding:0 10px}
-  .row .lede,.row .shelf{display:none}
-  main{padding-top:24px}
-  .rows{margin-top:24px}
-  .row{grid-template-columns:minmax(0,1fr);padding:20px}
+  .nav{flex:1 1 100%;margin-inline:-8px;justify-content:space-between;gap:0}
+  .nav a{padding:0 8px}
+  .row .lede,.row .shelf,.row .ctx{display:none}
+  main{padding-top:16px}
+  .rows{margin-top:16px}
+  .rows{gap:12px}
+  .row{grid-template-columns:minmax(0,1fr);padding:14px 18px}
+  .row .meter{margin-top:12px}
+  .row .nextline{margin-top:10px}
   .trow{grid-template-columns:24px minmax(0,1fr);padding:14px}
   .trow .mini{grid-column:2;justify-items:start;padding-top:0}
   .trow .sum{display:none}
@@ -228,7 +232,7 @@ footer p{margin:0;max-width:75ch}
     document.title = "Curriculum";
     view.innerHTML = `
       <h1>Trilhas de estudo</h1>
-      <p class="lede">Cada trilha segue a ordem e os livros que as grades de universidades como USP, Unicamp, MIT, Oxford e Cambridge têm em comum. Cada tópico se divide em passos; marque um passo quando terminar.</p>
+      <p class="lede">Montadas a partir das grades de universidades como USP, MIT e Cambridge. Marque cada passo ao terminar.</p>
       <div class="rows">${T.map(t => {
         const c = core(t), n = nextOf(t);
         const total = sum(c, x => steps(x).length), done = sum(c, stepsDone);

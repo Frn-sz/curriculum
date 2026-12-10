@@ -759,6 +759,679 @@ window.TRILHAS = [
         ]
       },
       {
+        "id": "cc-memoria",
+        "titulo": "Hierarquia de memória",
+        "resumo": "Como a memória funciona por baixo do programa: projeto de caches, DRAM por dentro, controlador de memória, pré-busca, TLB e NUMA, e como medir cada nível a partir do software. Segue as aulas de memória da ETH Zürich e o texto de Drepper.",
+        "fontes": [
+          {
+            "t": "What Every Programmer Should Know About Memory",
+            "a": "Ulrich Drepper",
+            "tipo": "texto",
+            "livre": true,
+            "url": "https://www.akkadia.org/drepper/cpumemory.pdf",
+            "nota": "2007. Os números são de máquinas antigas, mas os mecanismos e os experimentos continuam valendo."
+          },
+          {
+            "t": "Computer Architecture (Fall 2024)",
+            "a": "ETH Zürich (Onur Mutlu)",
+            "tipo": "aulas",
+            "url": "https://safari.ethz.ch/architecture/fall2024/",
+            "livre": true,
+            "nota": "Aulas gravadas no YouTube, slides e labs em simuladores. Boa parte do curso trata de sistemas de memória."
+          },
+          {
+            "t": "Memory Systems: Cache, DRAM, Disk",
+            "a": "Jacob, Ng e Wang",
+            "isbn": "9780123797513",
+            "tipo": "livro",
+            "nota": "Referência extensa para consulta, em especial a parte II, sobre DRAM."
+          },
+          {
+            "t": "Computer Architecture: A Quantitative Approach",
+            "a": "Hennessy e Patterson",
+            "isbn": "9780128119051",
+            "tipo": "livro",
+            "nota": "6ª ed. O cap. 2 e o apêndice B tratam da hierarquia de memória. A lista de leituras do MIT 6.5900 indica as páginas de cada tema."
+          },
+          {
+            "t": "Performance Analysis and Tuning on Modern CPUs",
+            "a": "Denis Bakhvalov",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://github.com/dendibakh/perf-book",
+            "nota": "2ª ed. Texto aberto no GitHub. Os labs do perf-ninja, do mesmo autor, servem de exercício."
+          }
+        ],
+        "passos": [
+          {
+            "id": "cc-memoria-1",
+            "t": "A distância entre processador e memória",
+            "d": "Por que a memória limita o desempenho, quais são os níveis da hierarquia e quanto cada um custa em latência e largura de banda.",
+            "onde": "ETH Computer Architecture, aula L2a (Memory Systems: Challenges and Opportunities); Drepper, seções 3.1–3.2; Hennessy e Patterson, cap. 2, p. 78–84",
+            "comp": [
+              {
+                "tipo": "post",
+                "t": "Gallery of Processor Cache Effects",
+                "a": "Igor Ostrovsky",
+                "ano": 2010,
+                "url": "https://igoro.com/archive/gallery-of-processor-cache-effects/",
+                "nota": "Sete experimentos curtos que mostram no tempo de execução o efeito de linhas de cache, tamanhos de L1 e L2, associatividade e compartilhamento falso."
+              }
+            ]
+          },
+          {
+            "id": "cc-memoria-2",
+            "t": "Organização de caches",
+            "d": "Linhas, conjuntos, associatividade e etiquetas, caches indexadas por endereço virtual ou físico, e os três tipos de falta.",
+            "onde": "Drepper, seções 3.3, 3.3.1 (Associativity) e 3.3.5; Hennessy e Patterson, apêndice B (Review of Memory Hierarchy), p. 2–40; MIT 6.5900, aulas L-02 e L-03",
+            "fazer": "Lab 1 do ETH Computer Architecture (Simulating and Exploring Cache Behavior), ou o Lab 1 do MIT 6.5900, que simula caches com Pin"
+          },
+          {
+            "id": "cc-memoria-3",
+            "t": "Escrita, substituição e caches em vários níveis",
+            "d": "Write-back e write-through, alocação na escrita, políticas de substituição, caches compartilhadas e as otimizações avançadas de cache.",
+            "onde": "Drepper, seção 3.3.3 (Write Behavior); Hennessy e Patterson, cap. 2, p. 94–118; ETH Computer Architecture, aula L33 (Cache Design and Management)",
+            "fazer": "Lab 4 do MIT 6.5900: uma hierarquia de três níveis no zsim, trocando a substituição aleatória por políticas melhores"
+          },
+          {
+            "id": "cc-memoria-4",
+            "t": "Medir a hierarquia a partir do software",
+            "d": "Microbenchmarks que revelam tamanho, latência e largura de banda de cada nível: percorrer listas com passos variados, acessos sequenciais e aleatórios, leitura e escrita.",
+            "onde": "Drepper, seções 3.3.2 (Measurements of Cache Effects) e 3.5 (Cache Miss Factors)",
+            "fazer": "Medir a latência de cada nível de cache e da DRAM com pointer chasing, variando o tamanho do conjunto de trabalho como nos gráficos da seção 3.3.2 de Drepper",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "lmbench: Portable Tools for Performance Analysis",
+                "a": "McVoy e Staelin",
+                "ano": 1996,
+                "url": "https://www.usenix.org/legacy/publications/library/proceedings/sd96/full_papers/mcvoy.pdf",
+                "nota": "Descreve microbenchmarks clássicos de latência e largura de banda de memória e discute por que a latência costuma ser mal medida."
+              }
+            ]
+          },
+          {
+            "id": "cc-memoria-5",
+            "t": "DRAM por dentro",
+            "d": "Células, bancos, linhas e colunas, o buffer de linha, os comandos de ativação, leitura e precarga, e as temporizações que definem a latência de um acesso.",
+            "onde": "Drepper, seções 2.1–2.2; Jacob, Ng e Wang, cap. 7, 8 e 11; ETH Computer Architecture, aulas L8b e L9 (Memory Latency)",
+            "fazer": "Lab 2 do ETH Computer Architecture (Memory Hierarchy): acrescentar ao simulador uma cache L2 e uma DRAM modeladas ciclo a ciclo"
+          },
+          {
+            "id": "cc-memoria-6",
+            "t": "Refresh, erros e RowHammer",
+            "d": "Por que a DRAM precisa ser recarregada e quanto isso custa, erros de memória e ECC, e como ativar uma linha repetidamente corrompe linhas vizinhas.",
+            "onde": "Drepper, seção 2.2.3 (Recharging); Jacob, Ng e Wang, cap. 30 (Memory Errors and Error Correction); ETH Computer Architecture, aulas L7b e L8a (Data Retention in Memory) e L4b, L5 e L7a (Memory Robustness, RowHammer Retrospective)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Flipping Bits in Memory Without Accessing Them: An Experimental Study of DRAM Disturbance Errors",
+                "a": "Kim, Daly, Kim, Fallin, Lee, Lee, Wilkerson, Lai e Mutlu",
+                "ano": 2014,
+                "url": "https://users.ece.cmu.edu/~yoonguk/papers/kim-isca14.pdf",
+                "nota": "O estudo que mostrou bits invertidos em módulos DRAM comerciais por ativações repetidas de uma linha vizinha."
+              }
+            ]
+          },
+          {
+            "id": "cc-memoria-7",
+            "t": "Controlador de memória e largura de banda",
+            "d": "Mapeamento de endereços em canais, bancos e linhas, políticas do buffer de linha, escalonamento de requisições e a disputa entre núcleos pela memória.",
+            "onde": "Jacob, Ng e Wang, cap. 13 (DRAM Memory Controller); ETH Computer Architecture, aulas L10, L11 e L13a (Memory Controllers); Bakhvalov, cap. 8 (Workaround Memory Bandwidth Limitations)",
+            "fazer": "Lab 5 do ETH Computer Architecture (Memory Request Scheduling): implementar os escalonadores ATLAS e BLISS no Ramulator 2"
+          },
+          {
+            "id": "cc-memoria-8",
+            "t": "Pré-busca",
+            "d": "Pré-busca em hardware por sequência e por passo, seus limites nas fronteiras de página, e pré-busca explícita em software.",
+            "onde": "Drepper, seção 6.3 (Prefetching); ETH Computer Architecture, aulas L17 e L18 (Prefetching and Prefetcher Design); Bakhvalov, cap. 8 (Explicit Memory Prefetching)",
+            "fazer": "Lab 4 do ETH Computer Architecture (Prefetcher Design and Analysis), no ChampSim, e o lab swmem_prefetch_1 do perf-ninja"
+          },
+          {
+            "id": "cc-memoria-9",
+            "t": "TLB, page walks e páginas grandes",
+            "d": "O hardware de tradução de endereços: TLBs em vários níveis, o custo de percorrer a tabela de páginas, o alcance do TLB e o ganho com páginas grandes.",
+            "onde": "Drepper, seções 4.1–4.3 e 6.2.4 (Optimizing TLB Usage); MIT 6.5900, aula L-04 (Modern Virtual Memory Systems); ETH Computer Architecture, aula L32 (Virtual Memory); Bakhvalov, cap. 8 (Reducing DTLB Misses)",
+            "fazer": "Lab huge_pages_1 do perf-ninja"
+          },
+          {
+            "id": "cc-memoria-10",
+            "t": "NUMA",
+            "d": "Memória ligada a cada soquete, o custo do acesso remoto, as políticas de alocação do SO e como posicionar threads e dados.",
+            "onde": "Drepper, cap. 5 (NUMA Support) e seção 6.5 (NUMA Programming)",
+            "fazer": "Medir com numactl a diferença entre acesso local e remoto numa máquina com dois soquetes, como na seção 5.5 (Remote Access Costs) de Drepper"
+          }
+        ],
+        "base": [
+          "https://safari.ethz.ch/architecture/fall2024/doku.php?id=schedule",
+          "https://safari.ethz.ch/architecture/fall2024/doku.php?id=labs",
+          "https://www.akkadia.org/drepper/cpumemory.pdf",
+          "https://terpconnect.umd.edu/~blj/memory/Book-FrontMatter.pdf",
+          "https://csg.csail.mit.edu/6.5900/syllabusreadings.html",
+          "https://csg.csail.mit.edu/6.5900/labs.html",
+          "https://github.com/dendibakh/perf-book/tree/main/chapters",
+          "https://github.com/dendibakh/perf-ninja/tree/main/labs"
+        ]
+      },
+      {
+        "id": "cc-microarq",
+        "titulo": "Microarquitetura de processadores",
+        "resumo": "O que acontece com as instruções dentro de um núcleo moderno: pipelines complexos, execução fora de ordem, previsão de desvios, especulação e os ataques que ela permite, multithreading, SIMD e a leitura de contadores de desempenho. Continua do passo de pipeline de Lógica digital e arquitetura.",
+        "fontes": [
+          {
+            "t": "Digital Design and Computer Architecture (Spring 2025)",
+            "a": "ETH Zürich (Onur Mutlu)",
+            "tipo": "aulas",
+            "url": "https://safari.ethz.ch/ddca/spring2025/",
+            "livre": true,
+            "nota": "Aulas gravadas no YouTube. A segunda metade cobre exceções precisas, execução fora de ordem, previsão de desvios, SIMD e GPUs."
+          },
+          {
+            "t": "6.5900 (6.823) Computer System Architecture",
+            "a": "MIT (Daniel Sanchez e Mengjia Yan)",
+            "tipo": "aulas",
+            "url": "https://csg.csail.mit.edu/6.5900/",
+            "livre": true,
+            "nota": "Slides e labs públicos, sem vídeos. Os labs usam Pin e zsim para simular caches, preditores de desvio e hierarquias de cache."
+          },
+          {
+            "t": "Computer Architecture: A Quantitative Approach",
+            "a": "Hennessy e Patterson",
+            "isbn": "9780128119051",
+            "tipo": "livro",
+            "nota": "6ª ed. O cap. 3 e o apêndice C tratam do paralelismo de instruções. A lista de leituras do MIT 6.5900 indica as páginas de cada tema."
+          },
+          {
+            "t": "Performance Analysis and Tuning on Modern CPUs",
+            "a": "Denis Bakhvalov",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://github.com/dendibakh/perf-book",
+            "nota": "2ª ed. Texto aberto no GitHub. Os labs do perf-ninja, do mesmo autor, servem de exercício."
+          },
+          {
+            "t": "Software optimization resources",
+            "a": "Agner Fog",
+            "tipo": "texto",
+            "url": "https://www.agner.org/optimize/",
+            "livre": true,
+            "nota": "Manuais revistos com frequência. O manual 3 descreve a microarquitetura de processadores Intel e AMD, e o manual 4 traz tabelas de latência e vazão de instruções."
+          }
+        ],
+        "passos": [
+          {
+            "id": "cc-microarq-1",
+            "t": "Pipelines com várias unidades e exceções precisas",
+            "d": "Unidades funcionais com latências diferentes, scoreboard, conflitos estruturais, e por que exceções precisas exigem concluir as instruções na ordem do programa.",
+            "onde": "DDCA, aula L13 (Precise Exceptions); MIT 6.5900, aulas L-05 e L-06 (Instruction Pipelining, Complex Pipelining); Hennessy e Patterson, apêndice C, p. 37–70"
+          },
+          {
+            "id": "cc-microarq-2",
+            "t": "Execução fora de ordem e renomeação de registradores",
+            "d": "O algoritmo de Tomasulo, estações de reserva, buffer de reordenação e renomeação de registradores, que deixam instruções independentes executar fora da ordem do programa.",
+            "onde": "DDCA, aulas L14 (Out-of-Order Execution) e L15a (Dataflow and Superscalar Execution); MIT 6.5900, aula L-07; Hennessy e Patterson, cap. 3, p. 191–240; Agner Fog, manual 3, cap. 2 (Out-of-order execution)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "An Efficient Algorithm for Exploiting Multiple Arithmetic Units",
+                "a": "R. M. Tomasulo",
+                "ano": 1967,
+                "url": "https://www.cs.virginia.edu/~evans/greatworks/tomasulo.pdf",
+                "nota": "O escalonamento dinâmico da unidade de ponto flutuante do IBM 360/91, base da execução fora de ordem atual."
+              }
+            ]
+          },
+          {
+            "id": "cc-microarq-3",
+            "t": "Previsão de desvios",
+            "d": "Previsão estática, contadores de dois bits, histórico global e local, preditores híbridos, BTB e pilha de endereços de retorno.",
+            "onde": "DDCA, aulas L15b e L16 (Branch Prediction, Advanced Branch Prediction); MIT 6.5900, aula L-08; Hennessy e Patterson, cap. 3, p. 182–191; Agner Fog, manual 3, cap. 3 (Branch prediction)",
+            "fazer": "Lab 2 do MIT 6.5900: projetar e implementar um preditor de desvios numa ferramenta Pin e avaliá-lo nos benchmarks do lab",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Study of Branch Prediction Strategies",
+                "a": "James E. Smith",
+                "ano": 1981,
+                "url": "https://www.ardent-tool.com/CPU/docs/AMD/anatomy/misc/articles/smith2.pdf",
+                "nota": "Compara estratégias de previsão em traços reais e propõe os contadores saturantes que os preditores ainda usam."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Going Nowhere Faster",
+                "a": "Chandler Carruth",
+                "ano": 2017,
+                "url": "https://www.youtube.com/watch?v=2EWejmkKlxs",
+                "nota": "Examina com perf e assembly como a CPU executa laços críticos e por que pequenas mudanças alteram o tempo."
+              }
+            ]
+          },
+          {
+            "id": "cc-microarq-4",
+            "t": "Emissão múltipla e especulação",
+            "d": "Processadores superescalares, busca e decodificação de várias instruções por ciclo, execução especulativa além dos desvios e recuperação quando a previsão erra.",
+            "onde": "MIT 6.5900, aula L-09 (Speculative Execution); DDCA, aula L15a; Hennessy e Patterson, cap. 3, p. 228–240; Bakhvalov, cap. 3 (Exploiting Instruction Level Parallelism e Modern CPU Design)"
+          },
+          {
+            "id": "cc-microarq-5",
+            "t": "Loads e stores fora de ordem",
+            "d": "Filas de loads e stores, store buffer, encaminhamento de store para load, desambiguação de memória e violações de ordem de memória.",
+            "onde": "DDCA, aula L15c (Load-Store Handling in Out-of-Order Execution); MIT 6.5900, aula L-10 (Advanced Memory Operations); Bakhvalov, cap. 12 (Memory Order Violations)",
+            "fazer": "Lab mem_order_violation_1 do perf-ninja"
+          },
+          {
+            "id": "cc-microarq-6",
+            "t": "Spectre, Meltdown e canais laterais",
+            "d": "Como a execução especulativa deixa rastros na cache que um atacante consegue medir, e as mitigações no hardware, no SO e no compilador.",
+            "onde": "MIT 6.5900, aula L-20 (Security); Kocher et al., Spectre Attacks, seções III a V e VII",
+            "fazer": "Compilar e rodar a prova de conceito em C do apêndice C do artigo do Spectre e observar o segredo vazar pela cache",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Spectre Attacks: Exploiting Speculative Execution",
+                "a": "Kocher, Horn, Fogh, Genkin, Gruss, Haas, Hamburg, Lipp, Mangard, Prescher, Schwarz e Yarom",
+                "ano": 2019,
+                "url": "https://spectreattack.com/spectre.pdf",
+                "nota": "Mostra como treinar o preditor de desvios para que código especulativo leia dados alheios e os vaze pela cache."
+              }
+            ]
+          },
+          {
+            "id": "cc-microarq-7",
+            "t": "Multithreading em hardware",
+            "d": "Multithreading de granularidade fina e simultâneo (SMT), o que as threads de um mesmo núcleo compartilham e quando isso ajuda ou atrapalha.",
+            "onde": "MIT 6.5900, aula L-11 (Multithreading Architectures); Hennessy e Patterson, cap. 3, p. 242–247; Bakhvalov, cap. 3 (Exploiting Thread-Level Parallelism)"
+          },
+          {
+            "id": "cc-microarq-8",
+            "t": "SIMD e processadores vetoriais",
+            "d": "Arquiteturas vetoriais, extensões SIMD como SSE, AVX e NEON, vetorização automática pelo compilador e intrínsecos.",
+            "onde": "DDCA, aula L18 (SIMD Architectures); MIT 6.5900, aula L-18 (Vector Processors); Hennessy e Patterson, cap. 4, p. 282–310; Bakhvalov, cap. 9 (Vectorization, Compiler Intrinsics)",
+            "fazer": "Labs vectorization_1 e compiler_intrinsics_1 do perf-ninja"
+          },
+          {
+            "id": "cc-microarq-9",
+            "t": "Latência, vazão e portas de execução",
+            "d": "Ler tabelas de latência e vazão por instrução, achar cadeias de dependência e estimar o limite de um laço pelas portas de execução.",
+            "onde": "Agner Fog, manual 4 (Instruction tables) e o capítulo do manual 3 sobre o processador em uso; Bakhvalov, cap. 9 (Data Dependencies); tabelas do uops.info",
+            "fazer": "Lab dep_chains_1 do perf-ninja"
+          },
+          {
+            "id": "cc-microarq-10",
+            "t": "Contadores de desempenho e análise top-down",
+            "d": "A unidade de monitoramento de desempenho, contagem e amostragem de eventos, e o método top-down, que divide os ciclos entre front-end, especulação errada, back-end e instruções retiradas.",
+            "onde": "Bakhvalov, cap. 3 (Performance Monitoring Unit) e cap. 6 (Top-down Microarchitecture Analysis, Last Branch Record, PEBS)",
+            "fazer": "Labs branches_to_cmov_1 e lookup_tables_1 do perf-ninja, confirmando com contadores o efeito de cada mudança",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Top-Down Method for Performance Analysis and Counters Architecture",
+                "a": "Ahmad Yasin",
+                "ano": 2014,
+                "url": "https://rcs.uwaterloo.ca/~ali/cs854-f23/papers/topdown.pdf",
+                "nota": "Define a hierarquia de categorias que perf, VTune e outras ferramentas usam para apontar o gargalo de um núcleo fora de ordem."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://safari.ethz.ch/ddca/spring2025/doku.php?id=schedule",
+          "https://csg.csail.mit.edu/6.5900/lecnotes.html",
+          "https://csg.csail.mit.edu/6.5900/labs.html",
+          "https://csg.csail.mit.edu/6.5900/syllabusreadings.html",
+          "https://www.agner.org/optimize/microarchitecture.pdf",
+          "https://github.com/dendibakh/perf-book/tree/main/chapters",
+          "https://github.com/dendibakh/perf-ninja/tree/main/labs"
+        ]
+      },
+      {
+        "id": "cc-concorrhw",
+        "titulo": "Concorrência no hardware",
+        "resumo": "O que o hardware garante quando vários núcleos compartilham memória: coerência de cache, modelos de consistência do x86 e do ARM, instruções atômicas e barreiras, e como as atômicas de C, C++ e Rust viram instruções. Base para código concorrente correto e rápido.",
+        "fontes": [
+          {
+            "t": "A Primer on Memory Consistency and Cache Coherence",
+            "a": "Nagarajan, Sorin, Hill e Wood",
+            "isbn": "9781681737096",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://pages.cs.wisc.edu/~markhill/papers/primer2020_2nd_edition.pdf",
+            "nota": "2ª ed., 2020. Também em acesso aberto na Springer."
+          },
+          {
+            "t": "Rust Atomics and Locks",
+            "a": "Mara Bos",
+            "isbn": "9781098119447",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://marabos.nl/atomics/",
+            "nota": "Leitura gratuita no site. O cap. 7 compara x86-64 e ARM64 instrução por instrução."
+          },
+          {
+            "t": "Is Parallel Programming Hard, And, If So, What Can You Do About It?",
+            "a": "Paul E. McKenney",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://mirrors.edge.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html",
+            "nota": "Revisto a cada poucos meses. O apêndice C (Why Memory Barriers?) explica as barreiras a partir de store buffers e filas de invalidação."
+          },
+          {
+            "t": "Computer Architecture (Fall 2024)",
+            "a": "ETH Zürich (Onur Mutlu)",
+            "tipo": "aulas",
+            "url": "https://safari.ethz.ch/architecture/fall2024/",
+            "livre": true,
+            "nota": "Aulas gravadas no YouTube. As aulas L20b, L21a e L21b tratam de multiprocessadores, ordem de memória e coerência."
+          },
+          {
+            "t": "6.5900 (6.823) Computer System Architecture",
+            "a": "MIT (Daniel Sanchez e Mengjia Yan)",
+            "tipo": "aulas",
+            "url": "https://csg.csail.mit.edu/6.5900/",
+            "livre": true,
+            "nota": "Slides e labs públicos. O Lab 3 projeta um protocolo de coerência e o verifica com o Murphi."
+          }
+        ],
+        "passos": [
+          {
+            "id": "cc-concorrhw-1",
+            "t": "Multiprocessadores e memória compartilhada",
+            "d": "Como vários núcleos compartilham a memória e a diferença entre coerência, que trata de um endereço, e consistência, que trata da ordem entre endereços.",
+            "onde": "ETH Computer Architecture, aula L20b (Multiprocessors); Nagarajan et al., cap. 1–2 e seção 3.3 (Consistency vs. Coherence); McKenney, cap. 3 (Hardware and its Habits)"
+          },
+          {
+            "id": "cc-concorrhw-2",
+            "t": "Coerência por snooping: MSI, MESI e MOESI",
+            "d": "Invalidação por barramento, os estados de uma linha, as transições causadas por cada leitura e escrita, e por que os estados E e O economizam tráfego.",
+            "onde": "Nagarajan et al., cap. 6 e seções 7.1–7.4; ETH Computer Architecture, aula L21b (Cache Coherence); MIT 6.5900, aula L-12 (Cache Coherence); Drepper, seção 3.3.4 (Multi-Processor Support)",
+            "fazer": "Lab 6 do ETH Computer Architecture (Multicore and Cache Coherence): estender o simulador para vários núcleos com caches coerentes"
+          },
+          {
+            "id": "cc-concorrhw-3",
+            "t": "Coerência por diretório",
+            "d": "Diretórios que registram quem guarda cada linha, por que escalam melhor que o snooping e quanto custa mover uma linha entre núcleos e soquetes.",
+            "onde": "Nagarajan et al., cap. 8; MIT 6.5900, aula L-13 (Directory-Based Cache Coherence); Hennessy e Patterson, cap. 5, p. 404–412",
+            "fazer": "Lab 3 do MIT 6.5900: projetar um protocolo de coerência e verificá-lo com o Murphi"
+          },
+          {
+            "id": "cc-concorrhw-4",
+            "t": "Consistência sequencial",
+            "d": "O modelo de memória mais simples, como store buffers e execução fora de ordem o violariam, e o que o hardware precisa fazer para mantê-lo.",
+            "onde": "Nagarajan et al., cap. 3; ETH Computer Architecture, aula L21a (Memory Ordering); MIT 6.5900, aula L-14 (Memory Consistency); McKenney, apêndice C (Why Memory Barriers?)"
+          },
+          {
+            "id": "cc-concorrhw-5",
+            "t": "TSO e o modelo do x86",
+            "d": "O store buffer do x86, a única reordenação que ele permite (um load passar à frente de um store anterior) e as instruções que a impedem.",
+            "onde": "Nagarajan et al., cap. 4 (Total Store Order and the x86 Memory Model); Bos, cap. 7 (x86-64: Strongly Ordered)",
+            "fazer": "Reproduzir o programa de Preshing que flagra a reordenação de store e load num x86 e eliminá-la com mfence",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "x86-TSO: A Rigorous and Usable Programmer's Model for x86 Multiprocessors",
+                "a": "Sewell, Sarkar, Owens, Zappa Nardelli e Myreen",
+                "ano": 2010,
+                "url": "https://www.cl.cam.ac.uk/~pes20/weakmemory/cacm.pdf",
+                "nota": "Um modelo do x86 com store buffers, preciso o bastante para raciocinar sobre código real e validado contra processadores."
+              },
+              {
+                "tipo": "post",
+                "t": "Memory Reordering Caught in the Act",
+                "a": "Jeff Preshing",
+                "ano": 2012,
+                "url": "https://preshing.com/20120515/memory-reordering-caught-in-the-act/",
+                "nota": "Um programa curto que mostra a reordenação de store e load acontecendo num processador x86 e como uma barreira a impede."
+              }
+            ]
+          },
+          {
+            "id": "cc-concorrhw-6",
+            "t": "Modelos relaxados: ARM, POWER e RISC-V",
+            "d": "Modelos que reordenam quase tudo, barreiras e dependências como meio de impor ordem, atomicidade de escrita e testes de litmus.",
+            "onde": "Nagarajan et al., cap. 5 (Relaxed Memory Consistency, com RISC-V e IBM Power na seção 5.6); Bos, cap. 7 (ARM64: Weakly Ordered); McKenney, seção 15.6 (Hardware Specifics)",
+            "fazer": "O experimento do cap. 7 de Bos: um contador protegido por spin lock com ordenação Relaxed, que funciona no x86-64 e perde incrementos num ARM64",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Tutorial Introduction to the ARM and POWER Relaxed Memory Models",
+                "a": "Maranget, Sarkar e Sewell",
+                "ano": 2012,
+                "url": "https://www.cl.cam.ac.uk/~pes20/ppc-supplemental/test7.pdf",
+                "nota": "Explica com testes de litmus o que ARM e POWER permitem e o que barreiras e dependências garantem."
+              }
+            ]
+          },
+          {
+            "id": "cc-concorrhw-7",
+            "t": "Instruções atômicas e barreiras",
+            "d": "O prefixo lock e o compare-and-exchange do x86, load-linked e store-conditional do ARM, as atômicas do ARMv8.1 e os tipos de barreira.",
+            "onde": "Bos, cap. 7 (Processor Instructions, Memory Ordering); Nagarajan et al., seção 3.9 (Atomic Operations with SC)",
+            "fazer": "Compilar no Compiler Explorer os exemplos do cap. 7 de Bos para x86-64 e ARM64 e comparar as instruções geradas para cada operação"
+          },
+          {
+            "id": "cc-concorrhw-8",
+            "t": "Modelos de memória das linguagens",
+            "d": "Ordenações relaxed, acquire, release e seq_cst em C11, C++11 e Rust, a relação happens-before, a garantia de consistência sequencial para programas sem condição de corrida e como cada ordenação vira instruções no x86 e no ARM.",
+            "onde": "Bos, cap. 2 (Atomics) e 3 (Memory Ordering); Nagarajan et al., seções 5.4 (Sequential Consistency for Data-Race-Free Programs) e 5.9 (High-Level Language Models); McKenney, cap. 15",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "C++ atomics, from basic to advanced. What do they really do?",
+                "a": "Fedor Pikus",
+                "ano": 2017,
+                "url": "https://www.youtube.com/watch?v=ZQFzMfHIxng",
+                "nota": "Compara o que cada ordenação de memória expressa no código com o que ela de fato faz no hardware."
+              }
+            ]
+          },
+          {
+            "id": "cc-concorrhw-9",
+            "t": "Compartilhamento falso e contenção",
+            "d": "Linhas de cache disputadas entre núcleos, compartilhamento verdadeiro e falso, e como medir e evitar a troca constante de dono de uma linha.",
+            "onde": "Bos, cap. 7 (Impact on Performance); Drepper, seção 6.4 (Multi-Thread Optimizations); Bakhvalov, cap. 13 (Cache Coherence)",
+            "fazer": "O experimento de desempenho do cap. 7 de Bos e o lab false_sharing_1 do perf-ninja"
+          },
+          {
+            "id": "cc-concorrhw-10",
+            "t": "Travas e estruturas sem travas sobre o hardware",
+            "d": "Spin locks, travas com fila, futex e as primeiras estruturas sem travas, avaliados pelo tráfego de coerência que cada um gera.",
+            "onde": "Bos, cap. 4 (Building Our Own Spin Lock), 8 (Operating System Primitives), 9 (Building Our Own Locks) e 10 (Ideas and Inspiration); McKenney, cap. 7 (Locking)",
+            "fazer": "Construir o spin lock do cap. 4 e o mutex com futex do cap. 9 de Bos e medir o mutex sob contenção, como na seção Benchmarking do cap. 9",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Algorithms for Scalable Synchronization on Shared-Memory Multiprocessors",
+                "a": "Mellor-Crummey e Scott",
+                "ano": 1991,
+                "url": "https://www.cs.rochester.edu/u/scott/papers/1991_TOCS_synch.pdf",
+                "nota": "Apresenta a trava MCS, em que cada thread espera girando na própria linha de cache em vez de disputar uma só."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://pages.cs.wisc.edu/~markhill/papers/primer2020_2nd_edition.pdf",
+          "https://marabos.nl/atomics/",
+          "https://marabos.nl/atomics/hardware.html",
+          "https://mirrors.edge.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html",
+          "https://safari.ethz.ch/architecture/fall2024/doku.php?id=schedule",
+          "https://safari.ethz.ch/architecture/fall2024/doku.php?id=labs",
+          "https://csg.csail.mit.edu/6.5900/lecnotes.html",
+          "https://csg.csail.mit.edu/6.5900/labs.html"
+        ]
+      },
+      {
+        "id": "cc-es",
+        "titulo": "Dispositivos, E/S e armazenamento",
+        "resumo": "Como a CPU conversa com dispositivos e como o SO os expõe: registradores mapeados em memória, interrupções, PCIe, DMA, placas de rede, memória flash, SSDs, NVMe e as interfaces de E/S do Linux. Aprofunda pelo lado do hardware o passo de E/S de Sistemas operacionais.",
+        "fontes": [
+          {
+            "t": "Linux Device Drivers",
+            "a": "Corbet, Rubini e Kroah-Hartman",
+            "isbn": "9780596005900",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://lwn.net/Kernel/LDD3/",
+            "nota": "3ª ed., 2005. As APIs do kernel mudaram desde então, mas os capítulos sobre portas, memória de E/S, interrupções, PCI e DMA continuam úteis."
+          },
+          {
+            "t": "Linux Kernel Teaching (SO2, Operating Systems 2)",
+            "a": "Universidade Politehnica de Bucareste",
+            "tipo": "aulas",
+            "livre": true,
+            "url": "https://linux-kernel-labs.github.io/refs/heads/master/",
+            "nota": "Aulas e labs de drivers do kernel, feitos numa máquina virtual com código inicial e exercícios."
+          },
+          {
+            "t": "The Linux Kernel documentation",
+            "a": "Comunidade do kernel Linux",
+            "tipo": "site",
+            "livre": true,
+            "url": "https://docs.kernel.org/",
+            "nota": "Os guias de PCI, DMA, NAPI, escalonamento de rede e blk-mq descrevem as interfaces atuais."
+          },
+          {
+            "t": "Computer Architecture (Fall 2024)",
+            "a": "ETH Zürich (Onur Mutlu)",
+            "tipo": "aulas",
+            "url": "https://safari.ethz.ch/architecture/fall2024/",
+            "livre": true,
+            "nota": "Aulas gravadas no YouTube. As aulas L15 e L16 tratam de memória flash e SSDs."
+          },
+          {
+            "t": "Operating Systems: Three Easy Pieces",
+            "a": "Remzi e Andrea Arpaci-Dusseau",
+            "isbn": "9781985086593",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+            "nota": "Aqui só o cap. 44 (Flash-based SSDs) e o simulador ssd.py dos exercícios."
+          }
+        ],
+        "passos": [
+          {
+            "id": "cc-es-1",
+            "t": "Registradores de dispositivo e E/S mapeada em memória",
+            "d": "Portas de E/S e memória de E/S, registradores de controle e de estado, efeitos colaterais de ler e escrever neles, e as barreiras e mapeamentos sem cache que esse acesso exige.",
+            "onde": "LDD3, cap. 9 (Communicating with Hardware); SO2, lab 4 (I/O access and Interrupts)",
+            "fazer": "Exercícios do lab 4 do SO2: um driver de teclado que reserva as portas de E/S do controlador e trata a interrupção dele"
+          },
+          {
+            "id": "cc-es-2",
+            "t": "Interrupções",
+            "d": "Controladores de interrupção e APIC, a tabela de descritores de interrupção do x86, contexto de interrupção e trabalho adiado com softirqs, tasklets e workqueues.",
+            "onde": "SO2, aula 4 (Interrupts); LDD3, cap. 10 (Interrupt Handling)",
+            "fazer": "Lab 5 do SO2 (Deferred work)"
+          },
+          {
+            "id": "cc-es-3",
+            "t": "Barramentos e PCIe",
+            "d": "Espaço de configuração, BARs, enumeração de dispositivos, interrupções por mensagem (MSI e MSI-X) e a latência e a largura de banda que o PCIe impõe a cada acesso.",
+            "onde": "LDD3, cap. 12 (PCI Drivers); documentação do kernel, How To Write Linux PCI Drivers",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Understanding PCIe performance for end host networking",
+                "a": "Neugebauer, Antichi, Zazo, Audzevich, López-Buedo e Moore",
+                "ano": 2018,
+                "url": "https://www.cl.cam.ac.uk/research/srg/netos/projects/pcie-bench/neugebauer2018understanding.pdf",
+                "nota": "Modela e mede o custo das transações PCIe e mostra quando ele limita placas de rede rápidas."
+              }
+            ]
+          },
+          {
+            "id": "cc-es-4",
+            "t": "DMA e IOMMU",
+            "d": "Como o dispositivo lê e escreve a memória sem passar pela CPU, endereços de barramento, mapeamentos coerentes e de streaming, a IOMMU e a escrita direta na cache.",
+            "onde": "LDD3, cap. 15 (Memory Mapping and DMA); documentação do kernel, Dynamic DMA mapping Guide; Drepper, seção 6.3.5 (Direct Cache Access)"
+          },
+          {
+            "id": "cc-es-5",
+            "t": "Placas de rede",
+            "d": "Anéis de descritores, recepção por interrupção e por polling (NAPI), várias filas com RSS, offloads e onde a CPU gasta tempo em cada pacote.",
+            "onde": "LDD3, cap. 17 (Network Drivers); documentação do kernel, NAPI e Scaling in the Linux Networking Stack; SO2, aula 10 (Networking)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Understanding Host Network Stack Overheads",
+                "a": "Cai, Chaudhary, Vuppalapati, Hwang e Agarwal",
+                "ano": 2021,
+                "url": "https://www.cs.cornell.edu/~ragarwal/pubs/network-stack.pdf",
+                "nota": "Mede onde vai o tempo de CPU da pilha de rede do Linux a 100 Gbps e o efeito de cada otimização."
+              }
+            ]
+          },
+          {
+            "id": "cc-es-6",
+            "t": "Memória flash",
+            "d": "Células, páginas e blocos, por que a flash não se reescreve no lugar, apagamento por bloco, desgaste e erros, e o que isso faz com a latência.",
+            "onde": "OSTEP, seções 44.1–44.4; ETH Computer Architecture, aula L15 (Flash Memory and Solid-State Drives)"
+          },
+          {
+            "id": "cc-es-7",
+            "t": "SSDs: FTL, coleta de lixo e amplificação de escrita",
+            "d": "A camada de tradução que esconde a flash, o FTL estruturado como log, coleta de lixo, nivelamento de desgaste e o paralelismo interno do SSD.",
+            "onde": "OSTEP, seções 44.5–44.10; ETH Computer Architecture, aula L16 (Flash Memory and Solid-State Drives II)",
+            "fazer": "Exercícios do simulador ssd.py do cap. 44 do OSTEP",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Unwritten Contract of Solid State Drives",
+                "a": "He, Kannan, Arpaci-Dusseau e Arpaci-Dusseau",
+                "ano": 2017,
+                "url": "https://pages.cs.wisc.edu/~jhe/eurosys17-he.pdf",
+                "nota": "Cinco regras que o software precisa seguir para um SSD render bem, e quanto aplicações e sistemas de arquivos reais as violam."
+              }
+            ]
+          },
+          {
+            "id": "cc-es-8",
+            "t": "NVMe e a camada de blocos com várias filas",
+            "d": "Filas de submissão e de conclusão por núcleo, profundidade de fila e a camada blk-mq do Linux, que leva esse paralelismo até o SO.",
+            "onde": "Documentação do kernel, Multi-Queue Block IO Queueing Mechanism (blk-mq); SO2, lab 7 (Block Device Drivers)",
+            "fazer": "Lab 7 do SO2: um disco em RAM registrado na camada de blocos com várias filas",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Linux Block IO: Introducing Multi-queue SSD Access on Multi-core Systems",
+                "a": "Bjørling, Axboe, Nellans e Bonnet",
+                "ano": 2013,
+                "url": "https://kernel.dk/blk-mq.pdf",
+                "nota": "O projeto da camada de blocos com várias filas, criada porque a fila única do Linux não acompanhava os SSDs."
+              }
+            ]
+          },
+          {
+            "id": "cc-es-9",
+            "t": "Interfaces de E/S do Linux e desvio do kernel",
+            "d": "E/S síncrona, libaio, io_uring e SPDK, quando o custo do kernel por operação passa a importar e o que é preciso para saturar SSDs modernos.",
+            "onde": "Axboe, Efficient IO with io_uring; Haas e Leis, seções 2.1–2.4",
+            "fazer": "Repetir com fio, no próprio SSD, a medição da seção 2 de Haas e Leis: vazão de leituras aleatórias de 4 KB conforme o número de E/S pendentes, comparando os motores psync, libaio e io_uring",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "What Modern NVMe Storage Can Do, And How To Exploit It: High-Performance I/O for High-Performance Storage Engines",
+                "a": "Gabriel Haas e Viktor Leis",
+                "ano": 2023,
+                "url": "https://www.vldb.org/pvldb/vol16/p2090-haas.pdf",
+                "nota": "Mede quantas operações por segundo vários SSDs NVMe entregam juntos e o que um sistema precisa para alcançá-las."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://linux-kernel-labs.github.io/refs/heads/master/",
+          "https://lwn.net/Kernel/LDD3/",
+          "https://docs.kernel.org/PCI/pci.html",
+          "https://docs.kernel.org/core-api/dma-api-howto.html",
+          "https://docs.kernel.org/networking/napi.html",
+          "https://docs.kernel.org/networking/scaling.html",
+          "https://docs.kernel.org/block/blk-mq.html",
+          "https://safari.ethz.ch/architecture/fall2024/doku.php?id=schedule",
+          "https://pages.cs.wisc.edu/~remzi/OSTEP/file-ssd.pdf"
+        ]
+      },
+      {
         "id": "cc-so",
         "titulo": "Sistemas operacionais",
         "resumo": "Processos, escalonamento, concorrência, memória virtual, sistemas de arquivos.",
@@ -5821,6 +6494,2817 @@ window.TRILHAS = [
           "https://diestel-graph-theory.com/",
           "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAC0320",
           "https://www.maths.cam.ac.uk/undergrad/course/schedules.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fis",
+    "nome": "Física",
+    "resumo": "Do primeiro curso de física da graduação ao núcleo do bacharelado: mecânica, ondas, eletromagnetismo, relatividade e quântica.",
+    "consultados": "USP (IF, Bacharelado em Física), Unicamp (IFGW, curso 4), MIT (Course 8 e OCW), Cambridge (Natural Sciences Tripos, Physics) e Berkeley.",
+    "topicos": [
+      {
+        "id": "fis-mecanica",
+        "titulo": "Mecânica newtoniana",
+        "resumo": "Cinemática, leis de Newton, energia, momento, colisões, gravitação e rotação. É o primeiro semestre de física em todos os programas consultados.",
+        "fontes": [
+          {
+            "t": "Curso de Física Básica 1: Mecânica",
+            "a": "H. Moysés Nussenzveig",
+            "isbn": "9788521202981",
+            "nota": "4ª ed. (Blucher). USP (4302111).",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 8.01SC Classical Mechanics",
+            "a": "Deepto Chakrabarty, Peter Dourmashkin e outros (MIT)",
+            "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+            "nota": "Fall 2016. Lições curtas em vídeo, problem sets com solução e um livro-texto online.",
+            "tipo": "aulas",
+            "livre": true
+          },
+          {
+            "t": "An Introduction to Mechanics",
+            "a": "Daniel Kleppner e Robert Kolenkow",
+            "isbn": "9780521198110",
+            "nota": "2ª ed. (Cambridge). Mesmo conteúdo com problemas mais exigentes.",
+            "tipo": "livro"
+          },
+          {
+            "t": "PHYS 200: Fundamentals of Physics I",
+            "a": "Ramamurti Shankar (Yale)",
+            "url": "https://oyc.yale.edu/physics/phys-200",
+            "nota": "24 aulas gravadas: mecânica, relatividade, oscilações, fluidos e termodinâmica.",
+            "tipo": "aulas",
+            "livre": true
+          },
+          {
+            "t": "The Feynman Lectures on Physics, v. I",
+            "a": "Richard Feynman, Robert Leighton e Matthew Sands",
+            "url": "https://www.feynmanlectures.caltech.edu/I_toc.html",
+            "nota": "Leitura paralela, grátis no site da Caltech.",
+            "tipo": "livro",
+            "livre": true
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-mecanica-1",
+            "t": "Movimento em uma dimensão",
+            "d": "Grandezas e unidades, vetores, posição, velocidade e aceleração como derivadas, movimento uniformemente acelerado. Usa Cálculo de uma variável.",
+            "onde": "Nussenzveig v. 1, caps. 1 e 2; MIT 8.01SC, revisão Vectors e semana 1 (Kinematics); Yale PHYS 200, aulas 1 e 2",
+            "fazer": "Problem Set 1 do MIT 8.01SC"
+          },
+          {
+            "id": "fis-mecanica-2",
+            "t": "Movimento em duas dimensões e movimento circular",
+            "d": "Lançamento de projéteis, movimento circular uniforme e não uniforme, aceleração centrípeta.",
+            "onde": "Nussenzveig v. 1, cap. 3; MIT 8.01SC, semana 3 (Circular Motion)",
+            "fazer": "Problem Set 3 do MIT 8.01SC"
+          },
+          {
+            "id": "fis-mecanica-3",
+            "t": "Leis de Newton e aplicações",
+            "d": "As três leis, diagramas de corpo livre, atrito, arrasto e vínculos.",
+            "onde": "Nussenzveig v. 1, caps. 4 e 5; MIT 8.01SC, semanas 2 e 4; Yale PHYS 200, aulas 3 e 4",
+            "fazer": "Problem Sets 2 e 4 do MIT 8.01SC",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. I, cap. 9: Newton's Laws of Dynamics",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/I_09.html",
+                "nota": "Feynman deduz as leis a partir de exemplos e integra o movimento numericamente."
+              }
+            ]
+          },
+          {
+            "id": "fis-mecanica-4",
+            "t": "Trabalho e energia",
+            "d": "Teorema trabalho-energia, forças conservativas, energia potencial e conservação da energia. Usa Cálculo de várias variáveis para integral de linha e gradiente.",
+            "onde": "Nussenzveig v. 1, caps. 6 e 7; MIT 8.01SC, semanas 7 e 8; Yale PHYS 200, aulas 5 e 6",
+            "fazer": "Problem Sets 7 e 8 do MIT 8.01SC",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. I, cap. 4: Conservation of Energy",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/I_04.html",
+                "nota": "A conservação da energia apresentada como contabilidade, antes de qualquer fórmula."
+              }
+            ]
+          },
+          {
+            "id": "fis-mecanica-5",
+            "t": "Momento linear e sistemas de partículas",
+            "d": "Impulso, centro de massa, conservação do momento e sistemas de massa variável, como foguetes.",
+            "onde": "Nussenzveig v. 1, cap. 8; MIT 8.01SC, semanas 5 e 6; Yale PHYS 200, aula 8",
+            "fazer": "Problem Sets 5 e 6 do MIT 8.01SC"
+          },
+          {
+            "id": "fis-mecanica-6",
+            "t": "Colisões",
+            "d": "Colisões elásticas e inelásticas em uma e duas dimensões, referencial do centro de massa.",
+            "onde": "Nussenzveig v. 1, cap. 9; MIT 8.01SC, semana 9 (Collision Theory)",
+            "fazer": "Problem Set 9 do MIT 8.01SC"
+          },
+          {
+            "id": "fis-mecanica-7",
+            "t": "Gravitação",
+            "d": "Lei da gravitação universal, leis de Kepler, órbitas e energia gravitacional.",
+            "onde": "Nussenzveig v. 1, cap. 10; MIT 8.01SC, livro online, cap. 25 (Celestial Mechanics); Yale PHYS 200, aula 7",
+            "fazer": "Exercícios do cap. 10 do Nussenzveig v. 1",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "The Law of Gravitation: an example of physical law",
+                "a": "Richard Feynman",
+                "ano": 1964,
+                "url": "https://www.feynmanlectures.caltech.edu/messenger.html",
+                "nota": "Primeira das Messenger Lectures de Cornell, gravada em 1964."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. I, cap. 7: The Theory of Gravitation",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/I_07.html",
+                "nota": "De Kepler a Newton e às medidas de G, em linguagem de primeiro ano."
+              }
+            ]
+          },
+          {
+            "id": "fis-mecanica-8",
+            "t": "Rotação em torno de eixo fixo",
+            "d": "Cinemática angular, momento de inércia, torque e energia de rotação.",
+            "onde": "Nussenzveig v. 1, cap. 11; MIT 8.01SC, semana 10 (Rotational Motion); Yale PHYS 200, aulas 9 e 10",
+            "fazer": "Problem Set 10 do MIT 8.01SC"
+          },
+          {
+            "id": "fis-mecanica-9",
+            "t": "Momento angular, rolamento e corpo rígido",
+            "d": "Conservação do momento angular, rolamento com e sem deslizamento, giroscópio e precessão.",
+            "onde": "Nussenzveig v. 1, caps. 11 e 12; MIT 8.01SC, semanas 11 e 12 e livro online, cap. 22; Yale PHYS 200, aula 11",
+            "fazer": "Problem Sets 11 e 12 do MIT 8.01SC"
+          },
+          {
+            "id": "fis-mecanica-10",
+            "t": "Referenciais não inerciais",
+            "d": "Forças de inércia, força centrífuga e de Coriolis, efeitos da rotação da Terra. A USP trata no início de Física II.",
+            "onde": "Nussenzveig v. 1, cap. 13; MIT 8.01SC, livro online, cap. 31",
+            "fazer": "Exercícios do cap. 13 do Nussenzveig v. 1"
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302111",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302112",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://catalog.mit.edu/degree-charts/physics-course-8/",
+          "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+          "https://oyc.yale.edu/physics/phys-200",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://physics.berkeley.edu/academics/undergraduate-degree/the-major-and-minor-program/4-year-planned-program",
+          "https://www.blucher.com.br/curso-de-fisica-basica_9788521202981",
+          "https://assets.cambridge.org/97805211/98110/frontmatter/9780521198110_frontmatter.pdf"
+        ]
+      },
+      {
+        "id": "fis-ondas",
+        "titulo": "Fluidos, oscilações e ondas",
+        "resumo": "Hidrostática e hidrodinâmica, oscilador harmônico, oscilações amortecidas, forçadas e acopladas, e ondas mecânicas. Corresponde a Física II da USP, à F 228 da Unicamp e à primeira metade do MIT 8.03.",
+        "fontes": [
+          {
+            "t": "Curso de Física Básica 2: Fluidos, Oscilações e Ondas, Calor",
+            "a": "H. Moysés Nussenzveig",
+            "isbn": "9788521202998",
+            "nota": "4ª ed. (Blucher). USP (4302112).",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 8.03SC Physics III: Vibrations and Waves",
+            "a": "Yen-Jie Lee (MIT)",
+            "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/",
+            "nota": "Fall 2016. 23 aulas em vídeo e 10 problem sets, na ordem do livro de Georgi.",
+            "tipo": "aulas",
+            "livre": true
+          },
+          {
+            "t": "The Physics of Waves",
+            "a": "Howard Georgi",
+            "isbn": "9780136656210",
+            "url": "https://sites.harvard.edu/hgeorgi/physics-of-wave-files/",
+            "nota": "O autor distribui o livro em PDF no site de Harvard.",
+            "tipo": "livro",
+            "livre": true
+          },
+          {
+            "t": "Vibrations and Waves",
+            "a": "A. P. French",
+            "isbn": "9780393099362",
+            "nota": "Coleção MIT Introductory Physics. Mais curto que o Georgi.",
+            "tipo": "livro"
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-ondas-1",
+            "t": "Estática dos fluidos",
+            "d": "Pressão, princípio de Pascal, empuxo e equilíbrio de corpos flutuantes.",
+            "onde": "Nussenzveig v. 2, cap. 1; MIT 8.01SC, livro online, cap. 27 (Static Fluids)",
+            "fazer": "Exercícios do cap. 1 do Nussenzveig v. 2"
+          },
+          {
+            "id": "fis-ondas-2",
+            "t": "Dinâmica dos fluidos",
+            "d": "Equação de continuidade, equação de Bernoulli, viscosidade e escoamento.",
+            "onde": "Nussenzveig v. 2, cap. 2; MIT 8.01SC, livro online, cap. 28; Yale PHYS 200, aula 20",
+            "fazer": "Exercícios do cap. 2 do Nussenzveig v. 2"
+          },
+          {
+            "id": "fis-ondas-3",
+            "t": "Oscilador harmônico simples",
+            "d": "Equação do oscilador, solução com exponenciais complexas, energia e pêndulo. Usa Equações diferenciais ordinárias.",
+            "onde": "Nussenzveig v. 2, cap. 3; MIT 8.03SC, aula 1; Georgi, cap. 1; Yale PHYS 200, aulas 17 e 18",
+            "fazer": "Problem Set 1 do MIT 8.03SC",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. I, cap. 21: The Harmonic Oscillator",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/I_21.html",
+                "nota": "O oscilador como modelo de quase todo sistema perto do equilíbrio."
+              }
+            ]
+          },
+          {
+            "id": "fis-ondas-4",
+            "t": "Oscilações amortecidas e forçadas",
+            "d": "Regimes de amortecimento, oscilador forçado, ressonância, fator de qualidade e transientes.",
+            "onde": "Nussenzveig v. 2, cap. 4; MIT 8.03SC, aulas 2 e 3; Georgi, cap. 2",
+            "fazer": "Problem Set 2 do MIT 8.03SC",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. I, cap. 23: Resonance",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/I_23.html",
+                "nota": "Ressonância em circuitos, átomos e partículas com o mesmo formalismo."
+              }
+            ]
+          },
+          {
+            "id": "fis-ondas-5",
+            "t": "Oscilações acopladas e modos normais",
+            "d": "Sistemas com dois ou mais graus de liberdade, modos normais, batimentos e oscilações forçadas acopladas. Usa Vetores e álgebra linear computacional (autovalores e autovetores).",
+            "onde": "MIT 8.03SC, aulas 4 a 6; Georgi, caps. 3 e 4",
+            "fazer": "Problem Set 3 do MIT 8.03SC",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Studies of Nonlinear Problems",
+                "a": "Fermi, Pasta e Ulam",
+                "ano": 1955,
+                "url": "https://www.osti.gov/biblio/4376203",
+                "nota": "Relatório de Los Alamos sobre uma cadeia de osciladores acoplados que não se termaliza, uma das primeiras simulações em computador."
+              }
+            ]
+          },
+          {
+            "id": "fis-ondas-6",
+            "t": "Simetria e cadeias de osciladores",
+            "d": "Simetria de translação, cadeias com muitos osciladores e o limite contínuo que leva à equação de onda.",
+            "onde": "MIT 8.03SC, aulas 7 e 8; Georgi, cap. 5",
+            "fazer": "Problem Set 4 do MIT 8.03SC"
+          },
+          {
+            "id": "fis-ondas-7",
+            "t": "Equação de onda, ondas estacionárias e séries de Fourier",
+            "d": "Ondas em cordas, condições de contorno, modos de vibração e decomposição em série de Fourier. A série de Fourier volta em Métodos matemáticos da física.",
+            "onde": "Nussenzveig v. 2, cap. 5; MIT 8.03SC, aula 9; Georgi, cap. 6",
+            "fazer": "Problem Set 5 e Exam 1 do MIT 8.03SC",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. I, cap. 49: Modes",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/I_49.html",
+                "nota": "Modos normais de cordas e membranas, com a ligação entre oscilações e ondas."
+              }
+            ]
+          },
+          {
+            "id": "fis-ondas-8",
+            "t": "Ondas progressivas, energia e impedância",
+            "d": "Ondas que se propagam, reflexão e transmissão em junções, impedância e transporte de energia.",
+            "onde": "MIT 8.03SC, aula 10; Georgi, caps. 7 e 8",
+            "fazer": "Exercícios do cap. 7 do Georgi"
+          },
+          {
+            "id": "fis-ondas-9",
+            "t": "Som",
+            "d": "Ondas sonoras em gases, intensidade, efeito Doppler e ondas de choque.",
+            "onde": "Nussenzveig v. 2, cap. 6; MIT 8.03SC, aula 11; Yale PHYS 200, aula 19",
+            "fazer": "Problem Set 6 do MIT 8.03SC",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. I, cap. 47: Sound. The wave equation",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/I_47.html",
+                "nota": "Dedução da equação de onda do som a partir da física do gás."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302112",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://catalog.mit.edu/degree-charts/physics-course-8/",
+          "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/",
+          "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://www.blucher.com.br/curso-de-fisica-basica_9788521202998",
+          "https://sites.harvard.edu/hgeorgi/physics-of-wave-files/"
+        ]
+      },
+      {
+        "id": "fis-termo",
+        "titulo": "Termodinâmica",
+        "resumo": "Temperatura, calor, primeira e segunda leis, entropia, máquinas térmicas, potenciais termodinâmicos e transições de fase, com a teoria cinética dos gases.",
+        "fontes": [
+          {
+            "t": "Curso de Física Básica 2: Fluidos, Oscilações e Ondas, Calor",
+            "a": "H. Moysés Nussenzveig",
+            "isbn": "9788521202998",
+            "nota": "4ª ed. (Blucher). USP (4302112).",
+            "tipo": "livro"
+          },
+          {
+            "t": "An Introduction to Thermal Physics",
+            "a": "Daniel V. Schroeder",
+            "isbn": "9780192895554",
+            "nota": "Oxford University Press. USP (4302401).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Thermodynamics and an Introduction to Thermostatistics",
+            "a": "Herbert B. Callen",
+            "isbn": "9780471862567",
+            "nota": "2ª ed. (Wiley). USP (4302308). Formulação axiomática, para quem quer a termodinâmica de Gibbs.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Termodinâmica",
+            "a": "Mário José de Oliveira",
+            "nota": "Livraria da Física. USP (4302308).",
+            "tipo": "livro"
+          },
+          {
+            "t": "PHYS 200: Fundamentals of Physics I",
+            "a": "Ramamurti Shankar (Yale)",
+            "url": "https://oyc.yale.edu/physics/phys-200",
+            "nota": "24 aulas gravadas: mecânica, relatividade, oscilações, fluidos e termodinâmica.",
+            "tipo": "aulas",
+            "livre": true
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-termo-1",
+            "t": "Temperatura e equilíbrio térmico",
+            "d": "Lei zero, escalas de temperatura, dilatação térmica e gás ideal.",
+            "onde": "Nussenzveig v. 2, cap. 7; Schroeder, seções 1.1 e 1.2; Yale PHYS 200, aula 21",
+            "fazer": "Problemas das seções 1.1 e 1.2 do Schroeder"
+          },
+          {
+            "id": "fis-termo-2",
+            "t": "Calor, trabalho e primeira lei",
+            "d": "Calor e trabalho como transferências de energia, trabalho de compressão, capacidades térmicas e calor latente. Diferenciais exatas e inexatas usam Cálculo de várias variáveis.",
+            "onde": "Nussenzveig v. 2, cap. 8; Schroeder, seções 1.4 a 1.6; MIT 8.044, aulas 5 e 6; Yale PHYS 200, aula 22",
+            "fazer": "Problem Set 3 do MIT 8.044"
+          },
+          {
+            "id": "fis-termo-3",
+            "t": "Gases ideais e teoria cinética",
+            "d": "Propriedades dos gases, interpretação microscópica da pressão e da temperatura, equipartição e livre caminho médio.",
+            "onde": "Nussenzveig v. 2, caps. 9 e 11; Schroeder, seções 1.3 e 1.7",
+            "fazer": "Exercícios do cap. 11 do Nussenzveig v. 2",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. I, cap. 39: The Kinetic Theory of Gases",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/I_39.html",
+                "nota": "Pressão e temperatura deduzidas do movimento das moléculas."
+              }
+            ]
+          },
+          {
+            "id": "fis-termo-4",
+            "t": "Microestados, multiplicidade e entropia",
+            "d": "Sistemas de dois estados, sólido de Einstein, gás ideal, multiplicidade e a entropia como logaritmo da multiplicidade. Usa Probabilidade (contagem).",
+            "onde": "Schroeder, cap. 2; Nussenzveig v. 2, cap. 12; MIT 8.044, aulas 7 e 8",
+            "fazer": "Problemas do cap. 2 do Schroeder"
+          },
+          {
+            "id": "fis-termo-5",
+            "t": "Entropia, temperatura e calor",
+            "d": "Definição estatística de temperatura, entropia e calor, e pressão e potencial químico como derivadas da entropia.",
+            "onde": "Schroeder, seções 3.1, 3.2, 3.4 e 3.5; MIT 8.044, aula 9; Yale PHYS 200, aula 24",
+            "fazer": "Problem Set 4 do MIT 8.044",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. I, cap. 46: Ratchet and pawl",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/I_46.html",
+                "nota": "Uma catraca microscópica mostra por que não há moto-perpétuo de segunda espécie."
+              }
+            ]
+          },
+          {
+            "id": "fis-termo-6",
+            "t": "Segunda lei, máquinas térmicas e refrigeradores",
+            "d": "Enunciados da segunda lei, ciclo de Carnot, eficiência, refrigeradores e ciclos reais.",
+            "onde": "Nussenzveig v. 2, cap. 10; Schroeder, cap. 4; MIT 8.044, aula 11; Yale PHYS 200, aula 23",
+            "fazer": "Problemas do cap. 4 do Schroeder",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. I, cap. 44: The Laws of Thermodynamics",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/I_44.html",
+                "nota": "Da máquina de Carnot à escala termodinâmica de temperatura."
+              }
+            ]
+          },
+          {
+            "id": "fis-termo-7",
+            "t": "Energia livre e relações de Maxwell",
+            "d": "Entalpia, energias livres de Helmholtz e Gibbs, transformada de Legendre e relações de Maxwell. Usa Cálculo de várias variáveis (derivadas parciais).",
+            "onde": "Schroeder, seções 5.1 e 5.2; MIT 8.044, aula 10",
+            "fazer": "Problem Set 5 do MIT 8.044"
+          },
+          {
+            "id": "fis-termo-8",
+            "t": "Transições de fase de substâncias puras",
+            "d": "Diagramas de fase, equação de Clausius-Clapeyron e o modelo de van der Waals.",
+            "onde": "Schroeder, seção 5.3",
+            "fazer": "Problemas da seção 5.3 do Schroeder"
+          },
+          {
+            "id": "fis-termo-9",
+            "t": "Misturas, soluções e equilíbrio químico",
+            "d": "Entropia de mistura, soluções diluídas, pressão osmótica e constante de equilíbrio.",
+            "onde": "Schroeder, seções 5.4 a 5.6",
+            "fazer": "Problemas da seção 5.6 do Schroeder"
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302112",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302308",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/",
+          "https://oyc.yale.edu/physics/phys-200",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://physics.berkeley.edu/academics/undergraduate-degree/the-major-and-minor-program/4-year-planned-program",
+          "https://physics.weber.edu/thermal/contents.html",
+          "https://www.blucher.com.br/curso-de-fisica-basica_9788521202998"
+        ]
+      },
+      {
+        "id": "fis-eletromag",
+        "titulo": "Eletricidade e magnetismo",
+        "resumo": "Eletrostática, capacitores, corrente e circuitos, magnetostática, indução e as equações de Maxwell nas formas integral e diferencial. Corresponde a Física III da USP, à F 328 da Unicamp e ao MIT 8.02.",
+        "fontes": [
+          {
+            "t": "Curso de Física Básica 3: Eletromagnetismo",
+            "a": "H. Moysés Nussenzveig",
+            "isbn": "9788521201342",
+            "nota": "1ª ed. (Blucher). USP (4302211).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Electricity and Magnetism",
+            "a": "Edward M. Purcell e David J. Morin",
+            "isbn": "9781107014022",
+            "pt": "Curso de Física de Berkeley, v. 2 (Blücher), tradução de edição anterior",
+            "nota": "3ª ed. (Cambridge). USP (4302211).",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 8.02 Physics II: Electricity and Magnetism",
+            "a": "MIT Physics Department",
+            "url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/",
+            "nota": "Spring 2007, formato TEAL. Notas de curso, sessões de resolução de problemas e exames.",
+            "tipo": "texto",
+            "livre": true
+          },
+          {
+            "t": "PHYS 201: Fundamentals of Physics II",
+            "a": "Ramamurti Shankar (Yale)",
+            "url": "https://oyc.yale.edu/physics/phys-201",
+            "nota": "24 aulas gravadas: eletromagnetismo, óptica e introdução à mecânica quântica.",
+            "tipo": "aulas",
+            "livre": true
+          },
+          {
+            "t": "The Feynman Lectures on Physics, v. II",
+            "a": "Richard Feynman, Robert Leighton e Matthew Sands",
+            "url": "https://www.feynmanlectures.caltech.edu/II_toc.html",
+            "nota": "Leitura paralela, grátis no site da Caltech.",
+            "tipo": "livro",
+            "livre": true
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-eletromag-1",
+            "t": "Carga, lei de Coulomb e campo elétrico",
+            "d": "Carga elétrica, lei de Coulomb, campo de distribuições discretas e contínuas. Usa Cálculo de várias variáveis (integrais de linha, superfície e volume).",
+            "onde": "Nussenzveig v. 3, caps. 1 a 3; Purcell, cap. 1 até a seção 1.9; MIT 8.02, sessões 1 a 3 e 6; Yale PHYS 201, aulas 1 e 2",
+            "fazer": "Problem solving das sessões 3 e 6 do MIT 8.02"
+          },
+          {
+            "id": "fis-eletromag-2",
+            "t": "Lei de Gauss",
+            "d": "Fluxo elétrico, lei de Gauss na forma integral e diferencial e o divergente.",
+            "onde": "Nussenzveig v. 3, cap. 3; Purcell, cap. 1, a partir da seção 1.10; MIT 8.02, sessões 7 e 8; Yale PHYS 201, aulas 3 e 4",
+            "fazer": "Problem solving da sessão 8 do MIT 8.02",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. II, cap. 5: Application of Gauss' Law",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/II_05.html",
+                "nota": "A lei de Gauss aplicada a casos de simetria e ao equilíbrio eletrostático."
+              }
+            ]
+          },
+          {
+            "id": "fis-eletromag-3",
+            "t": "Potencial elétrico",
+            "d": "Potencial e energia eletrostática, gradiente, equações de Poisson e Laplace.",
+            "onde": "Nussenzveig v. 3, cap. 4; Purcell, cap. 2; MIT 8.02, sessões 4 e 5; Yale PHYS 201, aula 5",
+            "fazer": "Exercícios do cap. 4 do Nussenzveig v. 3"
+          },
+          {
+            "id": "fis-eletromag-4",
+            "t": "Condutores, capacitores e dielétricos",
+            "d": "Condutores em equilíbrio, capacitância, energia armazenada e o efeito de um dielétrico.",
+            "onde": "Nussenzveig v. 3, cap. 5; Purcell, caps. 3 e 10; MIT 8.02, sessões 9 a 11; Yale PHYS 201, aula 6",
+            "fazer": "Problem solving da sessão 11 do MIT 8.02"
+          },
+          {
+            "id": "fis-eletromag-5",
+            "t": "Corrente elétrica e circuitos de corrente contínua",
+            "d": "Corrente, densidade de corrente, lei de Ohm, resistividade e leis de Kirchhoff.",
+            "onde": "Nussenzveig v. 3, cap. 6; Purcell, cap. 4; MIT 8.02, sessão 12; Yale PHYS 201, aulas 7 e 8",
+            "fazer": "Exercícios do cap. 6 do Nussenzveig v. 3"
+          },
+          {
+            "id": "fis-eletromag-6",
+            "t": "Campo magnético e força de Lorentz",
+            "d": "Força sobre cargas e correntes, dipolos magnéticos e o campo de cargas em movimento.",
+            "onde": "Nussenzveig v. 3, cap. 7; Purcell, caps. 5 e 6; MIT 8.02, sessões 17 a 19",
+            "fazer": "Problem solving da sessão 19 do MIT 8.02",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. II, cap. 13: Magnetostatics",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/II_13.html",
+                "nota": "O campo magnético e a corrente como conceitos ligados pela relatividade."
+              }
+            ]
+          },
+          {
+            "id": "fis-eletromag-7",
+            "t": "Biot-Savart e lei de Ampère",
+            "d": "Campo de correntes, lei de Ampère, rotacional e potencial vetor.",
+            "onde": "Nussenzveig v. 3, cap. 8; Purcell, cap. 6; MIT 8.02, sessões 14 a 16; Yale PHYS 201, aulas 9 e 10",
+            "fazer": "Problem solving da sessão 16 do MIT 8.02"
+          },
+          {
+            "id": "fis-eletromag-8",
+            "t": "Indução eletromagnética",
+            "d": "Lei de Faraday, lei de Lenz, indutância mútua e autoindutância, energia magnética.",
+            "onde": "Nussenzveig v. 3, cap. 9; Purcell, cap. 7; MIT 8.02, sessões 20 a 22; Yale PHYS 201, aula 11",
+            "fazer": "Problem solving da sessão 22 do MIT 8.02",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. II, cap. 17: The Laws of Induction",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/II_17.html",
+                "nota": "Os casos em que a regra do fluxo falha e o que a substitui."
+              }
+            ]
+          },
+          {
+            "id": "fis-eletromag-9",
+            "t": "Circuitos RC, RL, LC e RLC",
+            "d": "Transientes, oscilações elétricas, circuitos de corrente alternada e ressonância. Usa Equações diferenciais ordinárias.",
+            "onde": "Nussenzveig v. 3, cap. 10; Purcell, cap. 8; MIT 8.02, sessões 23 a 29; Yale PHYS 201, aulas 12 e 13",
+            "fazer": "Problem solving das sessões 26 e 29 do MIT 8.02"
+          },
+          {
+            "id": "fis-eletromag-10",
+            "t": "Materiais magnéticos e equações de Maxwell",
+            "d": "Dia, para e ferromagnetismo, corrente de deslocamento e as quatro equações de Maxwell.",
+            "onde": "Nussenzveig v. 3, caps. 11 e 12; Purcell, caps. 9 e 11; MIT 8.02, sessões 30 a 32; Yale PHYS 201, aulas 14 e 15",
+            "fazer": "Problem solving da sessão 32 do MIT 8.02",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Dynamical Theory of the Electromagnetic Field",
+                "a": "James Clerk Maxwell",
+                "ano": 1865,
+                "url": "https://en.wikisource.org/wiki/A_Dynamical_Theory_of_the_Electromagnetic_Field",
+                "nota": "O artigo em que Maxwell reúne as equações do campo e conclui que a luz é uma onda eletromagnética."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. II, cap. 18: The Maxwell Equations",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/II_18.html",
+                "nota": "As equações reunidas e a primeira dedução de ondas eletromagnéticas."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302211",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302212",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://catalog.mit.edu/degree-charts/physics-course-8/",
+          "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/",
+          "https://oyc.yale.edu/physics/phys-201",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://physics.berkeley.edu/academics/undergraduate-degree/the-major-and-minor-program/4-year-planned-program",
+          "https://www.blucher.com.br/curso-de-fisica-basica_9788521201342",
+          "https://assets.cambridge.org/97811070/14022/frontmatter/9781107014022_frontmatter.pdf"
+        ]
+      },
+      {
+        "id": "fis-optica",
+        "titulo": "Ondas eletromagnéticas e óptica",
+        "resumo": "Ondas eletromagnéticas, dispersão, transformada de Fourier, reflexão e refração, óptica geométrica, polarização, interferência e difração. Corresponde a Física IV da USP, à F 428 da Unicamp e à segunda metade do MIT 8.03.",
+        "fontes": [
+          {
+            "t": "Curso de Física Básica 4: Ótica, Relatividade, Física Quântica",
+            "a": "H. Moysés Nussenzveig",
+            "isbn": "9788521201632",
+            "nota": "1ª ed. (Blucher). USP (4302212).",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 8.03SC Physics III: Vibrations and Waves",
+            "a": "Yen-Jie Lee (MIT)",
+            "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/",
+            "nota": "Fall 2016. As aulas 12 a 22 cobrem ondas eletromagnéticas e óptica física.",
+            "tipo": "aulas",
+            "livre": true
+          },
+          {
+            "t": "The Physics of Waves",
+            "a": "Howard Georgi",
+            "isbn": "9780136656210",
+            "url": "https://sites.harvard.edu/hgeorgi/physics-of-wave-files/",
+            "nota": "Caps. 8 a 13 para esta parte.",
+            "tipo": "livro",
+            "livre": true
+          },
+          {
+            "t": "Optics",
+            "a": "Eugene Hecht",
+            "isbn": "9780133977226",
+            "nota": "5ª ed. (Pearson). Referência de óptica para consulta.",
+            "tipo": "livro"
+          },
+          {
+            "t": "PHYS 201: Fundamentals of Physics II",
+            "a": "Ramamurti Shankar (Yale)",
+            "url": "https://oyc.yale.edu/physics/phys-201",
+            "nota": "24 aulas gravadas: eletromagnetismo, óptica e introdução à mecânica quântica.",
+            "tipo": "aulas",
+            "livre": true
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-optica-1",
+            "t": "Ondas eletromagnéticas a partir de Maxwell",
+            "d": "Equação de onda para E e B, velocidade da luz, energia e momento transportados pela onda.",
+            "onde": "MIT 8.03SC, aula 12; Georgi, caps. 8 e 9; Nussenzveig v. 3, cap. 12; Yale PHYS 201, aulas 14 e 15",
+            "fazer": "Exercícios do cap. 12 do Nussenzveig v. 3"
+          },
+          {
+            "id": "fis-optica-2",
+            "t": "Meios dispersivos e velocidade de grupo",
+            "d": "Relação de dispersão, velocidade de fase e de grupo, ondas em meios dispersivos.",
+            "onde": "MIT 8.03SC, aula 13; Georgi, cap. 9",
+            "fazer": "Problem Set 7 do MIT 8.03SC"
+          },
+          {
+            "id": "fis-optica-3",
+            "t": "Transformada de Fourier, pacotes de onda e incerteza",
+            "d": "Pacotes de onda, relação entre largura no tempo e na frequência, modulação AM. A transformada de Fourier é tratada em Métodos matemáticos da física.",
+            "onde": "MIT 8.03SC, aulas 14 e 15; Georgi, cap. 10",
+            "fazer": "Problem Set 8 do MIT 8.03SC"
+          },
+          {
+            "id": "fis-optica-4",
+            "t": "Ondas em duas e três dimensões, reflexão e refração",
+            "d": "Ondas planas em 2D e 3D, lei de Snell, ondas em meios, ângulo de Brewster e reflexão total.",
+            "onde": "MIT 8.03SC, aulas 16, 18 e 19; Georgi, caps. 11 e 12",
+            "fazer": "Problem Set 9 do MIT 8.03SC"
+          },
+          {
+            "id": "fis-optica-5",
+            "t": "Óptica geométrica",
+            "d": "Princípio de Fermat, espelhos, lentes delgadas e instrumentos ópticos.",
+            "onde": "Nussenzveig v. 4, cap. 2; Yale PHYS 201, aulas 16 e 17",
+            "fazer": "Exercícios do cap. 2 do Nussenzveig v. 4",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. I, cap. 26: Optics: The Principle of Least Time",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/I_26.html",
+                "nota": "Reflexão e refração deduzidas do princípio do tempo mínimo."
+              }
+            ]
+          },
+          {
+            "id": "fis-optica-6",
+            "t": "Polarização",
+            "d": "Polarização linear, circular e elíptica, polarizadores, lâminas de onda e lei de Malus.",
+            "onde": "Nussenzveig v. 4, cap. 5; MIT 8.03SC, aulas 17 e 18",
+            "fazer": "Exercícios do cap. 5 do Nussenzveig v. 4"
+          },
+          {
+            "id": "fis-optica-7",
+            "t": "Interferência",
+            "d": "Experimento de Young, interferômetros, filmes finos, arranjos de antenas e interferência de um elétron por vez.",
+            "onde": "Nussenzveig v. 4, cap. 3; MIT 8.03SC, aulas 20 e 21; Georgi, cap. 13; Yale PHYS 201, aula 18",
+            "fazer": "Problem Set 10 do MIT 8.03SC",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Double-slit experiment with single electrons",
+                "a": "Hitachi",
+                "url": "https://www.hitachi.com/rd/research/materials/quantum/doubleslit/",
+                "nota": "Vídeo do padrão de interferência se formando elétron por elétron, do grupo de Akira Tonomura."
+              }
+            ]
+          },
+          {
+            "id": "fis-optica-8",
+            "t": "Difração e poder de resolução",
+            "d": "Difração de Fraunhofer por fenda e abertura circular, redes de difração e critério de Rayleigh.",
+            "onde": "Nussenzveig v. 4, cap. 4; MIT 8.03SC, aula 22",
+            "fazer": "Exercícios do cap. 4 do Nussenzveig v. 4",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. I, cap. 30: Diffraction",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/I_30.html",
+                "nota": "Difração tratada como soma de fasores, com redes e resolução."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302212",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://catalog.mit.edu/degree-charts/physics-course-8/",
+          "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/",
+          "https://oyc.yale.edu/physics/phys-201",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://www.blucher.com.br/curso-de-fisica-basica_9788521201632",
+          "https://sites.harvard.edu/hgeorgi/physics-of-wave-files/"
+        ]
+      },
+      {
+        "id": "fis-relatividade",
+        "titulo": "Relatividade especial",
+        "resumo": "Postulados de Einstein, transformações de Lorentz, diagramas de espaço-tempo, quadrivetores, dinâmica relativística e a ligação com o eletromagnetismo. USP e Unicamp tratam no fim de Física IV; o MIT exige a 8.033.",
+        "fontes": [
+          {
+            "t": "Special Relativity",
+            "a": "A. P. French",
+            "isbn": "9780393097931",
+            "nota": "Coleção MIT Introductory Physics. Leitura do MIT 8.20 e do 8.033.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Spacetime Physics",
+            "a": "Edwin F. Taylor e John Archibald Wheeler",
+            "isbn": "9780716723271",
+            "url": "https://www.eftaylor.com/spacetimephysics/",
+            "nota": "2ª ed. Os autores disponibilizam o livro no site.",
+            "tipo": "livro",
+            "livre": true
+          },
+          {
+            "t": "MIT 8.20 Introduction to Special Relativity",
+            "a": "Markus Klute (MIT)",
+            "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/",
+            "nota": "January IAP 2021. Aulas em vídeo de quatro semanas e problem sets 0 a 4.",
+            "tipo": "aulas",
+            "livre": true
+          },
+          {
+            "t": "The Theoretical Minimum: Special Relativity and Electrodynamics",
+            "a": "Leonard Susskind (Stanford)",
+            "url": "https://theoreticalminimum.com/courses/special-relativity-and-electrodynamics/2012/spring",
+            "nota": "Aulas gravadas para público geral com matemática, da relatividade à forma covariante de Maxwell.",
+            "tipo": "aulas",
+            "livre": true
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-relatividade-1",
+            "t": "Relatividade galileana e o problema do éter",
+            "d": "Transformações de Galileu, o eletromagnetismo como teoria não galileana e o experimento de Michelson-Morley.",
+            "onde": "French, cap. 2; Nussenzveig v. 4, cap. 6; MIT 8.20, semana 1; MIT 8.033, sessões 1 a 3",
+            "fazer": "Problem Set 1 do MIT 8.20",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "On the Relative Motion of the Earth and the Luminiferous Ether",
+                "a": "Michelson e Morley",
+                "ano": 1887,
+                "url": "https://en.wikisource.org/wiki/On_the_Relative_Motion_of_the_Earth_and_the_Luminiferous_Ether",
+                "nota": "O experimento que não encontrou o movimento da Terra em relação ao éter."
+              }
+            ]
+          },
+          {
+            "id": "fis-relatividade-2",
+            "t": "Postulados e transformações de Lorentz",
+            "d": "Os dois postulados, relatividade da simultaneidade e dedução das transformações de Lorentz.",
+            "onde": "French, cap. 3; Kleppner, cap. 12; MIT 8.20, semana 2; MIT 8.033, sessão 4",
+            "fazer": "Problem Set 1 do MIT 8.033",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "On the Electrodynamics of Moving Bodies",
+                "a": "Albert Einstein",
+                "ano": 1905,
+                "url": "https://www.fourmilab.ch/etexts/einstein/specrel/www/",
+                "nota": "O artigo de 1905, em tradução inglesa. A primeira parte é cinemática e se lê com o que foi visto até aqui."
+              }
+            ]
+          },
+          {
+            "id": "fis-relatividade-3",
+            "t": "Dilatação do tempo e contração do comprimento",
+            "d": "Relógios em movimento, múons cósmicos, contração de Lorentz e o paradoxo da vara e do celeiro.",
+            "onde": "French, cap. 4; MIT 8.033, sessão 5",
+            "fazer": "Problem Set 2 do MIT 8.033"
+          },
+          {
+            "id": "fis-relatividade-4",
+            "t": "Diagramas de espaço-tempo e intervalo invariante",
+            "d": "Diagramas de Minkowski, cones de luz, causalidade, tempo próprio e o paradoxo dos gêmeos.",
+            "onde": "Kleppner, cap. 14; MIT 8.033, sessões 3 e 7; MIT 8.20, semana 2",
+            "fazer": "Problem Set 2 do MIT 8.20"
+          },
+          {
+            "id": "fis-relatividade-5",
+            "t": "Adição de velocidades, efeito Doppler e aberração",
+            "d": "Composição relativística de velocidades, efeito Doppler longitudinal e transversal, aberração da luz.",
+            "onde": "French, cap. 5; MIT 8.033, sessões 6 e 7",
+            "fazer": "Problem Set 3 do MIT 8.033"
+          },
+          {
+            "id": "fis-relatividade-6",
+            "t": "Quadrivetores",
+            "d": "Quadrivelocidade e quadrimomento, produto escalar de Minkowski e invariantes.",
+            "onde": "French, cap. 6; MIT 8.20, semana 3; MIT 8.033, sessão 14",
+            "fazer": "Problem Set 3 do MIT 8.20"
+          },
+          {
+            "id": "fis-relatividade-7",
+            "t": "Momento e energia relativísticos",
+            "d": "Momento relativístico, energia de repouso, energia de ligação e E = mc².",
+            "onde": "French, cap. 7; Kleppner, cap. 13; MIT 8.033, sessão 9",
+            "fazer": "Problem Set 4 do MIT 8.033",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Does the Inertia of a Body Depend upon its Energy Content?",
+                "a": "Albert Einstein",
+                "ano": 1905,
+                "url": "https://www.fourmilab.ch/etexts/einstein/E_mc2/www/",
+                "nota": "As três páginas em que aparece a equivalência entre massa e energia."
+              }
+            ]
+          },
+          {
+            "id": "fis-relatividade-8",
+            "t": "Colisões, decaimentos e fótons",
+            "d": "Conservação do quadrimomento, limiar de reações, efeito Compton e o experimento de Pound e Rebka.",
+            "onde": "MIT 8.033, sessões 12 e 13",
+            "fazer": "Problem Sets 5 e 6 do MIT 8.033",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "X-rays as a branch of optics",
+                "a": "Arthur H. Compton",
+                "ano": 1927,
+                "url": "https://www.nobelprize.org/prizes/physics/1927/compton/lecture/",
+                "nota": "Palestra Nobel de Compton sobre o espalhamento de raios X por elétrons."
+              }
+            ]
+          },
+          {
+            "id": "fis-relatividade-9",
+            "t": "Relatividade e eletromagnetismo",
+            "d": "Transformação dos campos E e B, o campo de cargas em movimento e o magnetismo como efeito relativístico.",
+            "onde": "MIT 8.033, sessões 15 e 16; Purcell, cap. 5",
+            "fazer": "Problem Set 7 do MIT 8.033",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. II, cap. 26: Lorentz Transformations of the Fields",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/II_26.html",
+                "nota": "Os campos E e B como partes de um só tensor."
+              }
+            ]
+          },
+          {
+            "id": "fis-relatividade-10",
+            "t": "Princípio de equivalência",
+            "d": "Massa inercial e gravitacional, referenciais acelerados e desvio gravitacional para o vermelho, como ponte para a relatividade geral.",
+            "onde": "French, cap. 8; MIT 8.20, semana 4; MIT 8.033, sessão 17",
+            "fazer": "Problem Set 4 do MIT 8.20"
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302212",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://catalog.mit.edu/degree-charts/physics-course-8/",
+          "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/",
+          "https://ocw.mit.edu/courses/8-033-relativity-fall-2006/",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://theoreticalminimum.com/courses/special-relativity-and-electrodynamics/2012/spring",
+          "https://assets.cambridge.org/97805211/98110/frontmatter/9780521198110_frontmatter.pdf"
+        ]
+      },
+      {
+        "id": "fis-moderna",
+        "titulo": "Física moderna: as origens da quântica",
+        "resumo": "Radiação de corpo negro, fótons, ondas de matéria, modelo de Bohr, equação de Schrödinger em casos simples, átomo de hidrogênio e spin. É a ponte entre a física básica e a mecânica quântica formal.",
+        "fontes": [
+          {
+            "t": "Física Quântica: Átomos, Moléculas, Sólidos, Núcleos e Partículas",
+            "a": "Robert Eisberg e Robert Resnick",
+            "isbn": "9788570013095",
+            "nota": "Campus. Tradução de Quantum Physics of Atoms, Molecules, Solids, Nuclei, and Particles. USP (4302311).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Curso de Física Básica 4: Ótica, Relatividade, Física Quântica",
+            "a": "H. Moysés Nussenzveig",
+            "isbn": "9788521201632",
+            "nota": "1ª ed. (Blucher). USP (4302212).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Modern Physics for Scientists and Engineers",
+            "a": "Stephen Thornton e Andrew Rex",
+            "isbn": "9781133103721",
+            "nota": "4ª ed. (Cengage). USP (4302311).",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 8.04 Quantum Physics I",
+            "a": "Allan Adams, Matthew Evans e Barton Zwiebach (MIT)",
+            "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/",
+            "nota": "Spring 2013. As primeiras aulas, de Allan Adams, partem dos experimentos.",
+            "tipo": "aulas",
+            "livre": true
+          },
+          {
+            "t": "The Feynman Lectures on Physics, v. III",
+            "a": "Richard Feynman, Robert Leighton e Matthew Sands",
+            "url": "https://www.feynmanlectures.caltech.edu/III_toc.html",
+            "nota": "Quântica a partir de amplitudes, grátis no site da Caltech.",
+            "tipo": "livro",
+            "livre": true
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-moderna-1",
+            "t": "Radiação térmica e o postulado de Planck",
+            "d": "Corpo negro, lei de Stefan-Boltzmann, catástrofe do ultravioleta e quantização da energia.",
+            "onde": "Eisberg e Resnick, cap. 1; Nussenzveig v. 4, cap. 7",
+            "fazer": "Exercícios do cap. 1 do Eisberg e Resnick"
+          },
+          {
+            "id": "fis-moderna-2",
+            "t": "Fótons",
+            "d": "Efeito fotoelétrico, efeito Compton, produção de raios X e criação de pares.",
+            "onde": "Eisberg e Resnick, cap. 2; Nussenzveig v. 4, cap. 7; Yale PHYS 201, aula 19",
+            "fazer": "Exercícios do cap. 2 do Eisberg e Resnick",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "The electron and the light-quant from the experimental point of view",
+                "a": "Robert A. Millikan",
+                "ano": 1924,
+                "url": "https://www.nobelprize.org/prizes/physics/1923/millikan/lecture/",
+                "nota": "Millikan relata as medidas que confirmaram a equação do efeito fotoelétrico de Einstein."
+              }
+            ]
+          },
+          {
+            "id": "fis-moderna-3",
+            "t": "Ondas de matéria e princípio de incerteza",
+            "d": "Postulado de de Broglie, difração de elétrons, dualidade onda-partícula e incerteza.",
+            "onde": "Eisberg e Resnick, cap. 3; Nussenzveig v. 4, cap. 8; MIT 8.04, aulas 1 e 2",
+            "fazer": "Problem Set 1 do MIT 8.04",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "The discovery of electron waves",
+                "a": "Clinton J. Davisson",
+                "ano": 1937,
+                "url": "https://www.nobelprize.org/prizes/physics/1937/davisson/lecture/",
+                "nota": "O relato do experimento de difração de elétrons por um cristal de níquel."
+              }
+            ]
+          },
+          {
+            "id": "fis-moderna-4",
+            "t": "Modelo de Bohr e espectros atômicos",
+            "d": "Modelo de Rutherford, espectros de linhas, modelo de Bohr, experimento de Franck-Hertz e princípio de correspondência.",
+            "onde": "Eisberg e Resnick, cap. 4; Nussenzveig v. 4, cap. 7",
+            "fazer": "Exercícios do cap. 4 do Eisberg e Resnick",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Transformation of kinetic energy of free electrons into excitation energy of atoms by impacts",
+                "a": "James Franck",
+                "ano": 1926,
+                "url": "https://www.nobelprize.org/prizes/physics/1925/franck/lecture/",
+                "nota": "Franck descreve o experimento com Hertz que mostrou níveis discretos de energia nos átomos."
+              }
+            ]
+          },
+          {
+            "id": "fis-moderna-5",
+            "t": "Função de onda e equação de Schrödinger",
+            "d": "Equação de Schrödinger, interpretação probabilística, valores esperados e operadores. Usa Equações diferenciais ordinárias e Probabilidade.",
+            "onde": "Eisberg e Resnick, cap. 5; Nussenzveig v. 4, cap. 9; MIT 8.04, aulas 3 a 5; Yale PHYS 201, aulas 20 a 22",
+            "fazer": "Problem Set 2 do MIT 8.04",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "The fundamental idea of wave mechanics",
+                "a": "Erwin Schrödinger",
+                "ano": 1933,
+                "url": "https://www.nobelprize.org/prizes/physics/1933/schrodinger/lecture/",
+                "nota": "Schrödinger explica de onde veio a equação, pela analogia entre óptica e mecânica."
+              }
+            ]
+          },
+          {
+            "id": "fis-moderna-6",
+            "t": "Soluções da equação independente do tempo",
+            "d": "Partícula livre, degrau e barreira de potencial, tunelamento, poço quadrado e oscilador harmônico.",
+            "onde": "Eisberg e Resnick, cap. 6; Nussenzveig v. 4, cap. 10; Yale PHYS 201, aulas 23 e 24",
+            "fazer": "Exercícios do cap. 6 do Eisberg e Resnick"
+          },
+          {
+            "id": "fis-moderna-7",
+            "t": "Átomo de um elétron",
+            "d": "Separação de variáveis em coordenadas esféricas, números quânticos e densidades de probabilidade do hidrogênio.",
+            "onde": "Eisberg e Resnick, cap. 7",
+            "fazer": "Exercícios do cap. 7 do Eisberg e Resnick"
+          },
+          {
+            "id": "fis-moderna-8",
+            "t": "Momento magnético, spin e taxas de transição",
+            "d": "Momento de dipolo orbital, experimento de Stern-Gerlach, spin, interação spin-órbita e regras de seleção.",
+            "onde": "Eisberg e Resnick, cap. 8",
+            "fazer": "Exercícios do cap. 8 do Eisberg e Resnick",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Der experimentelle Nachweis der Richtungsquantelung im Magnetfeld",
+                "a": "Gerlach e Stern",
+                "ano": 1922,
+                "url": "https://link.springer.com/article/10.1007/BF01326983",
+                "nota": "O artigo do experimento de Stern-Gerlach, com a foto da placa dividida em duas manchas."
+              }
+            ]
+          },
+          {
+            "id": "fis-moderna-9",
+            "t": "Átomos multieletrônicos, estatística quântica e núcleos",
+            "d": "Princípio de exclusão, tabela periódica, estatísticas de Bose e Fermi e modelos nucleares, como panorama dos temas que voltam nas optativas.",
+            "onde": "Eisberg e Resnick, caps. 9 a 11 e 15",
+            "fazer": "Exercícios dos caps. 9 e 11 do Eisberg e Resnick"
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302311",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302212",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/",
+          "https://oyc.yale.edu/physics/phys-201",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/"
+        ]
+      },
+      {
+        "id": "fis-experimental",
+        "titulo": "Física experimental e análise de dados",
+        "resumo": "Medida, incerteza, propagação de erros, distribuições, ajuste de curvas e testes de qualidade, aplicados a experimentos clássicos da física moderna. A USP tem seis semestres de laboratório e o MIT exige o Junior Lab (8.13 e 8.14).",
+        "fontes": [
+          {
+            "t": "Fundamentos da Teoria de Erros",
+            "a": "José Henrique Vuolo",
+            "nota": "Blucher. USP (4302113).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Tratamento Estatístico de Dados em Física Experimental",
+            "a": "Otaviano Helene e Vito Vanin",
+            "nota": "Blucher. USP (4302113).",
+            "tipo": "livro"
+          },
+          {
+            "t": "An Introduction to Error Analysis",
+            "a": "John R. Taylor",
+            "isbn": "9780935702750",
+            "nota": "2ª ed. (University Science Books). MIT 8.13.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Data Reduction and Error Analysis for the Physical Sciences",
+            "a": "Philip Bevington e D. Keith Robinson",
+            "isbn": "9780072472271",
+            "nota": "3ª ed. (McGraw-Hill). Leitura obrigatória do MIT 8.13.",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 8.13-14 Experimental Physics I & II (Junior Lab)",
+            "a": "MIT Physics Department",
+            "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/",
+            "nota": "Roteiros dos experimentos de física moderna, com referências e orientações de análise.",
+            "tipo": "site",
+            "livre": true
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-experimental-1",
+            "t": "Medidas, algarismos significativos e incerteza",
+            "d": "Como estimar e escrever uma incerteza, incerteza relativa, comparação entre medida e valor esperado.",
+            "onde": "Taylor, caps. 1 e 2",
+            "fazer": "Exercícios dos caps. 1 e 2 do Taylor",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "phyphox",
+                "a": "RWTH Aachen",
+                "url": "https://phyphox.org/",
+                "nota": "Aplicativo que usa os sensores do celular como instrumentos e exporta os dados, bom para medir um pêndulo ou uma queda."
+              }
+            ]
+          },
+          {
+            "id": "fis-experimental-2",
+            "t": "Propagação de incertezas",
+            "d": "Somas, produtos, funções de uma variável e a fórmula geral de propagação. Usa Cálculo de várias variáveis (derivadas parciais).",
+            "onde": "Taylor, cap. 3",
+            "fazer": "Exercícios do cap. 3 do Taylor"
+          },
+          {
+            "id": "fis-experimental-3",
+            "t": "Análise estatística de erros aleatórios",
+            "d": "Média, desvio padrão, desvio padrão da média e erros sistemáticos. Usa Estatística.",
+            "onde": "Taylor, cap. 4",
+            "fazer": "Exercícios do cap. 4 do Taylor"
+          },
+          {
+            "id": "fis-experimental-4",
+            "t": "Distribuição normal",
+            "d": "Distribuições limite, a gaussiana, intervalos de confiança e justificativa da média e da propagação. Usa Probabilidade.",
+            "onde": "Taylor, cap. 5",
+            "fazer": "Exercícios do cap. 5 do Taylor"
+          },
+          {
+            "id": "fis-experimental-5",
+            "t": "Ajuste por mínimos quadrados",
+            "d": "Ajuste de reta, incerteza dos coeficientes, médias ponderadas e linearização. Usa Vetores e álgebra linear computacional.",
+            "onde": "Taylor, capítulo Least-Squares Fitting; Bevington e Robinson, capítulo de ajuste de reta por mínimos quadrados",
+            "fazer": "Exercícios do capítulo Least-Squares Fitting do Taylor"
+          },
+          {
+            "id": "fis-experimental-6",
+            "t": "Teste de qui-quadrado",
+            "d": "Qui-quadrado como medida de concordância entre dados e modelo, graus de liberdade e qui-quadrado reduzido.",
+            "onde": "Taylor, capítulo The Chi-Squared Test for a Distribution (cap. 12 na 3ª ed.)",
+            "fazer": "Exercícios do capítulo The Chi-Squared Test for a Distribution do Taylor"
+          },
+          {
+            "id": "fis-experimental-7",
+            "t": "Estatística de contagem",
+            "d": "Distribuições binomial e de Poisson, contagens radioativas e ruído de fundo.",
+            "onde": "Taylor, capítulo The Poisson Distribution; MIT 8.13, experimento Poisson Statistics",
+            "fazer": "Roteiro Poisson Statistics do MIT 8.13"
+          },
+          {
+            "id": "fis-experimental-8",
+            "t": "Experimentos fundadores da física moderna",
+            "d": "Efeito fotoelétrico, experimento de Franck-Hertz e espalhamento Compton, com a análise de dados dos passos anteriores.",
+            "onde": "MIT 8.13, experimentos Photoelectric Effect, The Franck-Hertz Experiment e Compton Scattering",
+            "fazer": "Roteiros Photoelectric Effect e The Franck-Hertz Experiment do MIT 8.13",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Cargo Cult Science",
+                "a": "Richard Feynman",
+                "ano": 1974,
+                "url": "https://calteches.library.caltech.edu/51/2/CargoCult.htm",
+                "nota": "Discurso de formatura de 1974 sobre honestidade experimental, com o caso da carga do elétron de Millikan."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302113",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302114",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302213",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302214",
+          "https://catalog.mit.edu/degree-charts/physics-course-8/",
+          "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://physics.berkeley.edu/academics/undergraduate-degree/the-major-and-minor-program/4-year-planned-program",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html"
+        ]
+      },
+      {
+        "id": "fis-metodos",
+        "titulo": "Métodos matemáticos da física",
+        "resumo": "Análise vetorial em coordenadas curvilíneas, Fourier, EDOs e funções de Green, cálculo variacional, tensores, funções especiais, equações diferenciais parciais e variável complexa. Corresponde a Física Matemática I e II da USP e a F 520 e F 620 da Unicamp.",
+        "fontes": [
+          {
+            "t": "Mathematical Methods in the Physical Sciences",
+            "a": "Mary L. Boas",
+            "isbn": "9780471198260",
+            "nota": "3ª ed. (Wiley).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Mathematical Methods for Physicists",
+            "a": "George Arfken, Hans Weber e Frank Harris",
+            "isbn": "9780123846549",
+            "nota": "7ª ed. (Academic Press). USP (4302204). Mais completo, bom para consulta.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Análise de Fourier e Equações Diferenciais Parciais",
+            "a": "Djairo Guedes de Figueiredo",
+            "nota": "IMPA (Projeto Euclides). USP (4302204).",
+            "tipo": "livro"
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-metodos-1",
+            "t": "Análise vetorial e coordenadas curvilíneas",
+            "d": "Gradiente, divergente, rotacional, teoremas de Gauss e Stokes e operadores em coordenadas cilíndricas e esféricas. Usa Cálculo de várias variáveis.",
+            "onde": "Boas, cap. 6 e seções 10.8 e 10.9",
+            "fazer": "Problemas do cap. 6 do Boas",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. II, cap. 2: Differential Calculus of Vector Fields",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/II_02.html",
+                "nota": "Gradiente, divergente e rotacional com significado físico para cada um."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Unreasonable Effectiveness of Mathematics in the Natural Sciences",
+                "a": "Eugene Wigner",
+                "ano": 1960,
+                "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/wigner.pdf",
+                "nota": "Ensaio sobre por que a matemática feita por razões internas descreve tão bem o mundo físico."
+              }
+            ]
+          },
+          {
+            "id": "fis-metodos-2",
+            "t": "Séries de Fourier",
+            "d": "Funções periódicas, coeficientes, convergência, teorema de Parseval. Usa Análise real.",
+            "onde": "Boas, cap. 7, seções 7.1 a 7.11; Figueiredo, capítulos sobre séries de Fourier",
+            "fazer": "Problemas do cap. 7 do Boas",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. I, cap. 50: Harmonics",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/I_50.html",
+                "nota": "Série de Fourier apresentada a partir do som de instrumentos musicais."
+              }
+            ]
+          },
+          {
+            "id": "fis-metodos-3",
+            "t": "Transformada de Fourier e delta de Dirac",
+            "d": "Transformada de Fourier, convolução e a função delta de Dirac.",
+            "onde": "Boas, seções 7.12 e 8.11",
+            "fazer": "Problemas da seção 7.12 do Boas"
+          },
+          {
+            "id": "fis-metodos-4",
+            "t": "EDOs lineares, transformada de Laplace e funções de Green",
+            "d": "EDOs de segunda ordem com coeficientes constantes, transformada de Laplace e funções de Green. Usa Equações diferenciais ordinárias.",
+            "onde": "Boas, cap. 8, com as seções 8.8 e 8.12",
+            "fazer": "Problemas da seção 8.12 do Boas"
+          },
+          {
+            "id": "fis-metodos-5",
+            "t": "Cálculo variacional",
+            "d": "Equação de Euler-Lagrange, braquistócrona, geodésicas e equações de Lagrange.",
+            "onde": "Boas, cap. 9",
+            "fazer": "Problemas do cap. 9 do Boas"
+          },
+          {
+            "id": "fis-metodos-6",
+            "t": "Tensores",
+            "d": "Tensores cartesianos, tensor de inércia, tensores em coordenadas curvilíneas. Usa Vetores e álgebra linear computacional.",
+            "onde": "Boas, cap. 10",
+            "fazer": "Problemas do cap. 10 do Boas"
+          },
+          {
+            "id": "fis-metodos-7",
+            "t": "Funções especiais",
+            "d": "Funções gama e beta, função erro, fórmula de Stirling e integrais elípticas.",
+            "onde": "Boas, cap. 11",
+            "fazer": "Problemas do cap. 11 do Boas"
+          },
+          {
+            "id": "fis-metodos-8",
+            "t": "Séries de potências e polinômios ortogonais",
+            "d": "Método de Frobenius, polinômios de Legendre, Hermite e Laguerre, funções de Bessel e conjuntos ortogonais completos.",
+            "onde": "Boas, cap. 12; Arfken, capítulos sobre Legendre e Bessel",
+            "fazer": "Problemas do cap. 12 do Boas"
+          },
+          {
+            "id": "fis-metodos-9",
+            "t": "Equações diferenciais parciais",
+            "d": "Separação de variáveis para as equações de Laplace, do calor, de onda e de Schrödinger em coordenadas cartesianas, cilíndricas e esféricas.",
+            "onde": "Boas, cap. 13; Figueiredo, capítulos sobre as equações do calor, da onda e de Laplace",
+            "fazer": "Problemas do cap. 13 do Boas"
+          },
+          {
+            "id": "fis-metodos-10",
+            "t": "Funções de variável complexa",
+            "d": "Funções analíticas, teorema dos resíduos, cálculo de integrais reais e transformações conformes. Usa Análise complexa.",
+            "onde": "Boas, cap. 14",
+            "fazer": "Problemas do cap. 14 do Boas"
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302204",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302307",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://catalog.mit.edu/degree-charts/physics-course-8/"
+        ]
+      },
+      {
+        "id": "fis-analitica",
+        "titulo": "Mecânica analítica",
+        "resumo": "Princípio de Hamilton, lagrangianas e hamiltonianas, simetrias e conservação, forças centrais, corpo rígido, pequenas oscilações, transformações canônicas e caos. Corresponde a Mecânica I e II da USP, a F 315 e F 415 da Unicamp e aos cursos 8.223 e 8.09 do MIT.",
+        "fontes": [
+          {
+            "t": "Classical Mechanics",
+            "a": "John R. Taylor",
+            "isbn": "9781891389221",
+            "nota": "University Science Books.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Mecânica Analítica",
+            "a": "Nivaldo A. Lemos",
+            "isbn": "9788588325241",
+            "nota": "Livraria da Física, 1ª ed. USP (4302305), que indica a 2ª ed.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Classical Mechanics",
+            "a": "Herbert Goldstein, Charles Poole e John Safko",
+            "isbn": "9780201657029",
+            "nota": "3ª ed. (Addison-Wesley). USP (4302305). Referência de pós-graduação.",
+            "tipo": "livro"
+          },
+          {
+            "t": "The Theoretical Minimum: Classical Mechanics",
+            "a": "Leonard Susskind (Stanford)",
+            "url": "https://theoreticalminimum.com/courses/classical-mechanics/2011/fall",
+            "nota": "Aulas gravadas que vão da mecânica newtoniana ao formalismo hamiltoniano.",
+            "tipo": "aulas",
+            "livre": true
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-analitica-1",
+            "t": "Cálculo variacional e princípio de Hamilton",
+            "d": "Ação, equação de Euler-Lagrange e o princípio da mínima ação. O cálculo variacional aparece em Métodos matemáticos da física.",
+            "onde": "Taylor, cap. 6; MIT 8.223, notas 1 e 2",
+            "fazer": "Problem Set 1 do MIT 8.223",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. II, cap. 19: The Principle of Least Action",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/II_19.html",
+                "nota": "Aula especial de Feynman sobre o princípio da mínima ação."
+              }
+            ]
+          },
+          {
+            "id": "fis-analitica-2",
+            "t": "Equações de Lagrange e vínculos",
+            "d": "Coordenadas generalizadas, vínculos holônomos, multiplicadores de Lagrange e forças de vínculo.",
+            "onde": "Taylor, cap. 7; MIT 8.223, nota 3; MIT 8.09, aulas 1 a 4",
+            "fazer": "Problem Set 2 do MIT 8.09"
+          },
+          {
+            "id": "fis-analitica-3",
+            "t": "Simetrias e leis de conservação",
+            "d": "Coordenadas cíclicas, momento generalizado, conservação da energia e do momento e o teorema de Noether.",
+            "onde": "Taylor, cap. 7; MIT 8.223, notas 4 a 6",
+            "fazer": "Problem Set 2 do MIT 8.223",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Invariant Variation Problems",
+                "a": "Emmy Noether",
+                "ano": 1918,
+                "url": "https://arxiv.org/abs/physics/0503066",
+                "nota": "Tradução inglesa do artigo de 1918 que liga cada simetria contínua a uma lei de conservação."
+              }
+            ]
+          },
+          {
+            "id": "fis-analitica-4",
+            "t": "Forças centrais e problema de dois corpos",
+            "d": "Massa reduzida, potencial efetivo, órbitas de Kepler e estabilidade de órbitas.",
+            "onde": "Taylor, cap. 8; MIT 8.223, nota 8",
+            "fazer": "Problemas do cap. 8 do Taylor"
+          },
+          {
+            "id": "fis-analitica-5",
+            "t": "Referenciais não inerciais",
+            "d": "Referenciais em rotação, forças de Coriolis e centrífuga, pêndulo de Foucault.",
+            "onde": "Taylor, cap. 9; MIT 8.09, aulas 5 a 7",
+            "fazer": "Problem Set 3 do MIT 8.09"
+          },
+          {
+            "id": "fis-analitica-6",
+            "t": "Corpo rígido",
+            "d": "Tensor de inércia, eixos principais, equações de Euler, ângulos de Euler e pião simétrico.",
+            "onde": "Taylor, cap. 10; MIT 8.09, aulas 5 a 7",
+            "fazer": "Problem Set 4 do MIT 8.09"
+          },
+          {
+            "id": "fis-analitica-7",
+            "t": "Osciladores acoplados e modos normais",
+            "d": "Pequenas oscilações em torno do equilíbrio, matrizes de massa e de rigidez e modos normais. Usa Vetores e álgebra linear computacional (autovalores).",
+            "onde": "Taylor, cap. 11; MIT 8.223, notas 10 a 13; MIT 8.09, aulas 8 e 9",
+            "fazer": "Problemas do cap. 11 do Taylor"
+          },
+          {
+            "id": "fis-analitica-8",
+            "t": "Formalismo hamiltoniano e colchetes de Poisson",
+            "d": "Equações de Hamilton, espaço de fase, teorema de Liouville e colchetes de Poisson.",
+            "onde": "Taylor, cap. 13; MIT 8.223, notas 15 e 16",
+            "fazer": "Problem Set 4 do MIT 8.223"
+          },
+          {
+            "id": "fis-analitica-9",
+            "t": "Transformações canônicas, Hamilton-Jacobi e ângulo-ação",
+            "d": "Funções geradoras, equação de Hamilton-Jacobi, variáveis de ângulo-ação e invariantes adiabáticos.",
+            "onde": "MIT 8.223, nota 17; MIT 8.09, aulas 9 a 13; Goldstein, capítulos Canonical Transformations e Hamilton-Jacobi Theory and Action-Angle Variables",
+            "fazer": "Problem Sets 5 e 6 do MIT 8.09"
+          },
+          {
+            "id": "fis-analitica-10",
+            "t": "Mecânica não linear e caos",
+            "d": "Pêndulo forçado e amortecido, bifurcações, sensibilidade às condições iniciais e expoentes de Lyapunov.",
+            "onde": "Taylor, cap. 12; MIT 8.09, aulas 21 a 26",
+            "fazer": "Problemas do cap. 12 do Taylor"
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302305",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302306",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://catalog.mit.edu/degree-charts/physics-course-8/",
+          "https://ocw.mit.edu/courses/8-223-classical-mechanics-ii-january-iap-2017/",
+          "https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://physics.berkeley.edu/academics/undergraduate-degree/the-major-and-minor-program/4-year-planned-program",
+          "https://theoreticalminimum.com/courses/classical-mechanics/2011/fall"
+        ]
+      },
+      {
+        "id": "fis-quantica1",
+        "titulo": "Mecânica quântica I",
+        "resumo": "Função de onda, equação de Schrödinger em uma e três dimensões, formalismo de operadores, momento angular, átomo de hidrogênio, spin e partículas idênticas. Corresponde a Mecânica Quântica I da USP, à F 689 da Unicamp e ao MIT 8.04.",
+        "fontes": [
+          {
+            "t": "Introduction to Quantum Mechanics",
+            "a": "David J. Griffiths e Darrell F. Schroeter",
+            "isbn": "9781107189638",
+            "nota": "3ª ed. (Cambridge). USP (4302403).",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 8.04 Quantum Physics I",
+            "a": "Allan Adams (MIT)",
+            "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/",
+            "nota": "Spring 2013. 24 aulas em vídeo e 10 problem sets.",
+            "tipo": "aulas",
+            "livre": true
+          },
+          {
+            "t": "Quantum Mechanics, v. 1",
+            "a": "Claude Cohen-Tannoudji, Bernard Diu e Franck Laloë",
+            "isbn": "9783527345533",
+            "nota": "2ª ed. (Wiley-VCH). USP (4302403). Mais longo e mais formal.",
+            "tipo": "livro"
+          },
+          {
+            "t": "The Theoretical Minimum: Quantum Mechanics",
+            "a": "Leonard Susskind (Stanford)",
+            "url": "https://theoreticalminimum.com/courses/quantum-mechanics/2012/winter",
+            "nota": "Aulas gravadas que partem do spin e de sistemas de dois estados.",
+            "tipo": "aulas",
+            "livre": true
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-quantica1-1",
+            "t": "Função de onda e interpretação estatística",
+            "d": "Equação de Schrödinger, regra de Born, normalização e conservação da probabilidade. Usa Probabilidade.",
+            "onde": "Griffiths, cap. 1; MIT 8.04, aulas 1 a 3",
+            "fazer": "Problem Set 1 do MIT 8.04"
+          },
+          {
+            "id": "fis-quantica1-2",
+            "t": "Valores esperados, operadores e incerteza",
+            "d": "Momento como operador, valores esperados e o princípio de incerteza.",
+            "onde": "Griffiths, cap. 1; MIT 8.04, aulas 4 e 5",
+            "fazer": "Problem Set 2 do MIT 8.04"
+          },
+          {
+            "id": "fis-quantica1-3",
+            "t": "Estados estacionários e poço infinito",
+            "d": "Separação de variáveis, autoestados de energia, evolução temporal e poço infinito.",
+            "onde": "Griffiths, seções 2.1 e 2.2; MIT 8.04, aulas 6 e 7",
+            "fazer": "Problem Set 3 do MIT 8.04"
+          },
+          {
+            "id": "fis-quantica1-4",
+            "t": "Oscilador harmônico e métodos de operadores",
+            "d": "Solução analítica e algébrica do oscilador com operadores de criação e destruição.",
+            "onde": "Griffiths, seção 2.3; MIT 8.04, aulas 8 e 9",
+            "fazer": "Problem Set 4 do MIT 8.04"
+          },
+          {
+            "id": "fis-quantica1-5",
+            "t": "Partícula livre, poços finitos e espalhamento em uma dimensão",
+            "d": "Pacotes de onda, potencial delta, poço finito, coeficientes de reflexão e transmissão e ressonâncias.",
+            "onde": "Griffiths, seções 2.4 a 2.6; MIT 8.04, aulas 11 a 14",
+            "fazer": "Problem Set 6 do MIT 8.04"
+          },
+          {
+            "id": "fis-quantica1-6",
+            "t": "Formalismo e notação de Dirac",
+            "d": "Espaço de Hilbert, observáveis hermitianos, espectros discreto e contínuo, incerteza generalizada e notação de Dirac. Usa Álgebra linear abstrata.",
+            "onde": "Griffiths, cap. 3; MIT 8.04, aula 10",
+            "fazer": "Problem Set 5 do MIT 8.04"
+          },
+          {
+            "id": "fis-quantica1-7",
+            "t": "Momento angular",
+            "d": "Relações de comutação, autovalores por operadores escada e harmônicos esféricos.",
+            "onde": "Griffiths, seção 4.3; MIT 8.04, aulas 15 e 16",
+            "fazer": "Problem Set 7 do MIT 8.04"
+          },
+          {
+            "id": "fis-quantica1-8",
+            "t": "Potenciais centrais e átomo de hidrogênio",
+            "d": "Equação de Schrödinger em coordenadas esféricas, equação radial e espectro do hidrogênio. Usa a separação de variáveis de Métodos matemáticos da física.",
+            "onde": "Griffiths, seções 4.1 e 4.2; MIT 8.04, aulas 17 e 18",
+            "fazer": "Problem Set 8 do MIT 8.04",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. III, cap. 19: The Hydrogen Atom and The Periodic Table",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/III_19.html",
+                "nota": "O hidrogênio resolvido e a tabela periódica explicada a partir dele."
+              }
+            ]
+          },
+          {
+            "id": "fis-quantica1-9",
+            "t": "Spin",
+            "d": "Spin 1/2, matrizes de Pauli, precessão em campo magnético e interação com campos eletromagnéticos.",
+            "onde": "Griffiths, seções 4.4 e 4.5; MIT 8.04, aula 23",
+            "fazer": "Problemas da seção 4.4 do Griffiths",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. III, cap. 6: Spin One-Half",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/III_06.html",
+                "nota": "Spin 1/2 construído a partir de aparelhos de Stern-Gerlach em sequência."
+              }
+            ]
+          },
+          {
+            "id": "fis-quantica1-10",
+            "t": "Partículas idênticas e sólidos",
+            "d": "Bósons e férmions, princípio de exclusão, átomos, potenciais periódicos, bandas de energia e metais, isolantes e semicondutores.",
+            "onde": "Griffiths, cap. 5; MIT 8.04, aulas 19 a 22",
+            "fazer": "Problem Sets 9 e 10 do MIT 8.04",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. III, cap. 4: Identical Particles",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/III_04.html",
+                "nota": "Por que bósons se agrupam e férmions se excluem, a partir de amplitudes."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302403",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://catalog.mit.edu/degree-charts/physics-course-8/",
+          "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://physics.berkeley.edu/academics/undergraduate-degree/the-major-and-minor-program/4-year-planned-program",
+          "https://assets.cambridge.org/97811071/89638/frontmatter/9781107189638_frontmatter.pdf",
+          "https://theoreticalminimum.com/courses/quantum-mechanics/2012/winter"
+        ]
+      },
+      {
+        "id": "fis-eletrodinamica",
+        "titulo": "Eletromagnetismo intermediário",
+        "resumo": "Eletrostática com condições de contorno, multipolos, campos em meios materiais, leis de conservação, ondas, potenciais, radiação e a forma relativística da eletrodinâmica. Corresponde a Eletromagnetismo I e II da USP, a F 502 e F 602 da Unicamp e ao MIT 8.07.",
+        "fontes": [
+          {
+            "t": "Introduction to Electrodynamics",
+            "a": "David J. Griffiths",
+            "isbn": "9781108420419",
+            "nota": "4ª ed. (Cambridge). USP (4302303).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Classical Electrodynamics",
+            "a": "John David Jackson",
+            "isbn": "9780471309321",
+            "nota": "3ª ed. (Wiley). USP (4302304). Referência de pós-graduação.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Fundamentos da Teoria Eletromagnética",
+            "a": "John R. Reitz, Frederick J. Milford e Robert W. Christy",
+            "nota": "Campus. USP (4302303).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Lectures on Electromagnetism",
+            "a": "David Tong (Cambridge)",
+            "url": "https://davidtong.org/teaching/electromagnetism/",
+            "nota": "Notas de aula de Cambridge com listas de problemas, partindo das equações de Maxwell.",
+            "tipo": "texto",
+            "livre": true
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-eletrodinamica-1",
+            "t": "Análise vetorial e delta de Dirac",
+            "d": "Revisão de cálculo vetorial, coordenadas curvilíneas, delta de Dirac em três dimensões e teorema de Helmholtz. Usa Cálculo de várias variáveis.",
+            "onde": "Griffiths, cap. 1, com as seções 1.4 e 1.5; MIT 8.07, aulas 1 a 3",
+            "fazer": "Problem Set 1 do MIT 8.07"
+          },
+          {
+            "id": "fis-eletrodinamica-2",
+            "t": "Eletrostática",
+            "d": "Campo, divergente e rotacional de E, potencial, energia e condutores.",
+            "onde": "Griffiths, cap. 2; MIT 8.07, aula 4; Tong, cap. 1",
+            "fazer": "Problem Set 2 do MIT 8.07"
+          },
+          {
+            "id": "fis-eletrodinamica-3",
+            "t": "Equação de Laplace, imagens e separação de variáveis",
+            "d": "Unicidade, método das imagens, separação de variáveis em coordenadas cartesianas e esféricas.",
+            "onde": "Griffiths, cap. 3; MIT 8.07, aulas 5 a 7",
+            "fazer": "Problem Set 3 do MIT 8.07",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. II, cap. 7: The Electric Field in Various Circumstances (Continued)",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/II_07.html",
+                "nota": "Método das imagens e campos perto de condutores, com exemplos resolvidos."
+              }
+            ]
+          },
+          {
+            "id": "fis-eletrodinamica-4",
+            "t": "Expansão multipolar e campos em dielétricos",
+            "d": "Multipolos, polarização, vetor D e condições de contorno em dielétricos lineares.",
+            "onde": "Griffiths, cap. 3 (multipolos) e cap. 4; MIT 8.07, aulas 8 e 9",
+            "fazer": "Problem Set 4 do MIT 8.07"
+          },
+          {
+            "id": "fis-eletrodinamica-5",
+            "t": "Magnetostática",
+            "d": "Biot-Savart, divergente e rotacional de B, potencial vetor e dipolo magnético.",
+            "onde": "Griffiths, cap. 5; MIT 8.07, aula 10; Tong, cap. 2",
+            "fazer": "Problem Set 5 do MIT 8.07"
+          },
+          {
+            "id": "fis-eletrodinamica-6",
+            "t": "Campos magnéticos na matéria",
+            "d": "Magnetização, correntes ligadas, campo H e meios lineares e não lineares.",
+            "onde": "Griffiths, cap. 6; MIT 8.07, aula 11",
+            "fazer": "Problemas do cap. 6 do Griffiths"
+          },
+          {
+            "id": "fis-eletrodinamica-7",
+            "t": "Eletrodinâmica e leis de conservação",
+            "d": "Força eletromotriz, indução, equações de Maxwell, teorema de Poynting, tensor das tensões de Maxwell e momento do campo.",
+            "onde": "Griffiths, caps. 7 e 8; MIT 8.07, aulas 12 e 13; Tong, cap. 3",
+            "fazer": "Problemas do cap. 8 do Griffiths",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. II, cap. 27: Field Energy and Field Momentum",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/II_27.html",
+                "nota": "Onde está a energia do campo e o paradoxo do momento angular de um disco carregado."
+              }
+            ]
+          },
+          {
+            "id": "fis-eletrodinamica-8",
+            "t": "Ondas eletromagnéticas",
+            "d": "Ondas no vácuo e em meios, reflexão e transmissão, absorção, dispersão e guias de onda.",
+            "onde": "Griffiths, cap. 9; MIT 8.07, aula 14",
+            "fazer": "Problemas do cap. 9 do Griffiths"
+          },
+          {
+            "id": "fis-eletrodinamica-9",
+            "t": "Potenciais, calibres e radiação",
+            "d": "Potenciais escalar e vetor, calibres, potenciais retardados, Liénard-Wiechert, radiação de dipolo e fórmula de Larmor.",
+            "onde": "Griffiths, caps. 10 e 11; MIT 8.07, aulas 15 e 16; Tong, cap. 5",
+            "fazer": "Problem Sets 9 e 10 do MIT 8.07",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. II, cap. 21: Solutions of Maxwell's Equations with Currents and Charges",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/II_21.html",
+                "nota": "Potenciais retardados e a radiação de cargas em movimento."
+              }
+            ]
+          },
+          {
+            "id": "fis-eletrodinamica-10",
+            "t": "Eletrodinâmica e relatividade",
+            "d": "Mecânica relativística em notação tensorial, tensor do campo e equações de Maxwell covariantes.",
+            "onde": "Griffiths, cap. 12; Tong, cap. 4",
+            "fazer": "Problemas do cap. 12 do Griffiths"
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302303",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302304",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://catalog.mit.edu/degree-charts/physics-course-8/",
+          "https://ocw.mit.edu/courses/8-07-electromagnetism-ii-fall-2012/",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://physics.berkeley.edu/academics/undergraduate-degree/the-major-and-minor-program/4-year-planned-program",
+          "https://assets.cambridge.org/97811084/20419/frontmatter/9781108420419_frontmatter.pdf",
+          "https://davidtong.org/teaching/electromagnetism/"
+        ]
+      },
+      {
+        "id": "fis-estatistica",
+        "titulo": "Mecânica estatística",
+        "resumo": "Ensembles microcanônico, canônico e grande canônico, gases clássicos e quânticos, radiação de corpo negro, condensação de Bose-Einstein, transições de fase e o modelo de Ising. Corresponde a Mecânica Estatística da USP, à F 604 da Unicamp e ao MIT 8.044.",
+        "fontes": [
+          {
+            "t": "Introdução à Física Estatística",
+            "a": "Sílvio R. A. Salinas",
+            "isbn": "9788531403866",
+            "nota": "2ª ed. (EDUSP). USP (4302401).",
+            "tipo": "livro"
+          },
+          {
+            "t": "An Introduction to Thermal Physics",
+            "a": "Daniel V. Schroeder",
+            "isbn": "9780192895554",
+            "nota": "Oxford University Press. USP (4302401).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Fundamentals of Statistical and Thermal Physics",
+            "a": "Frederick Reif",
+            "isbn": "9781577666127",
+            "nota": "Reedição da Waveland Press.",
+            "tipo": "livro"
+          },
+          {
+            "t": "The Theoretical Minimum: Statistical Mechanics",
+            "a": "Leonard Susskind (Stanford)",
+            "url": "https://theoreticalminimum.com/courses/statistical-mechanics/2013/spring",
+            "nota": "Aulas gravadas de entropia, ensembles e transições de fase.",
+            "tipo": "aulas",
+            "livre": true
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-estatistica-1",
+            "t": "Métodos estatísticos e passeio aleatório",
+            "d": "Distribuição binomial, passeio aleatório, limite gaussiano e médias. Usa Probabilidade.",
+            "onde": "Salinas, cap. 1; MIT 8.044, aulas 1 a 4",
+            "fazer": "Problem Sets 1 e 2 do MIT 8.044"
+          },
+          {
+            "id": "fis-estatistica-2",
+            "t": "Descrição estatística e ensemble microcanônico",
+            "d": "Espaço de fase, microestados, postulado das probabilidades iguais, entropia e conexão com a termodinâmica.",
+            "onde": "Salinas, caps. 2 a 4; MIT 8.044, aulas 7 e 8",
+            "fazer": "Exercícios do cap. 4 do Salinas"
+          },
+          {
+            "id": "fis-estatistica-3",
+            "t": "Ensemble canônico",
+            "d": "Fator de Boltzmann, função de partição, energia livre e flutuações de energia.",
+            "onde": "Salinas, cap. 5; Schroeder, seções 6.1, 6.2 e 6.5; MIT 8.044, aulas 12 e 13",
+            "fazer": "Problem Set 6 do MIT 8.044"
+          },
+          {
+            "id": "fis-estatistica-4",
+            "t": "Gás clássico e equipartição",
+            "d": "Gás ideal no ensemble canônico, teorema da equipartição, distribuição de velocidades de Maxwell e gases poliatômicos.",
+            "onde": "Salinas, cap. 6; Schroeder, seções 6.3, 6.4, 6.6 e 6.7; MIT 8.044, aula 14",
+            "fazer": "Problem Set 7 do MIT 8.044"
+          },
+          {
+            "id": "fis-estatistica-5",
+            "t": "Paramagnetismo e sistemas de dois níveis",
+            "d": "Paramagneto ideal, temperatura negativa e lei de Curie.",
+            "onde": "Schroeder, seção 3.3; MIT 8.044, aula 16",
+            "fazer": "Problem Set 8 do MIT 8.044"
+          },
+          {
+            "id": "fis-estatistica-6",
+            "t": "Ensemble grande canônico",
+            "d": "Fator de Gibbs, potencial químico, grande função de partição e ensemble das pressões.",
+            "onde": "Salinas, cap. 7; Schroeder, seção 7.1; MIT 8.044, aula 18",
+            "fazer": "Problem Set 9 do MIT 8.044"
+          },
+          {
+            "id": "fis-estatistica-7",
+            "t": "Gases ideais quânticos e gás de Fermi",
+            "d": "Estatísticas de Bose-Einstein e Fermi-Dirac, gás de Fermi degenerado, elétrons em metais e anãs brancas.",
+            "onde": "Salinas, caps. 8 e 9; Schroeder, seções 7.2 e 7.3; MIT 8.044, aulas 17, 19 e 20",
+            "fazer": "Problem Set 10 do MIT 8.044"
+          },
+          {
+            "id": "fis-estatistica-8",
+            "t": "Bósons: fótons, fônons e condensação de Bose-Einstein",
+            "d": "Radiação de corpo negro, modelo de Debye, fônons e mágnons, condensação de Bose-Einstein.",
+            "onde": "Salinas, caps. 10 e 11; Schroeder, seções 7.4 a 7.6; MIT 8.044, aulas 15 e 22",
+            "fazer": "Problem Set 11 do MIT 8.044",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "When atoms behave as waves: Bose-Einstein condensation and the atom laser",
+                "a": "Wolfgang Ketterle",
+                "ano": 2001,
+                "url": "https://www.nobelprize.org/prizes/physics/2001/ketterle/lecture/",
+                "nota": "Palestra Nobel sobre a primeira realização experimental do condensado em gases atômicos."
+              }
+            ]
+          },
+          {
+            "id": "fis-estatistica-9",
+            "t": "Transições de fase, modelo de Ising e grupo de renormalização",
+            "d": "Teorias clássicas de van der Waals e Curie-Weiss, campo médio, modelo de Ising, expoentes críticos e escala.",
+            "onde": "Salinas, caps. 12 a 14; Schroeder, seção 8.2",
+            "fazer": "Exercícios do cap. 13 do Salinas",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "The renormalization group and critical phenomena",
+                "a": "Kenneth G. Wilson",
+                "ano": 1982,
+                "url": "https://www.nobelprize.org/prizes/physics/1982/wilson/lecture/",
+                "nota": "A palestra Nobel que explica o grupo de renormalização aplicado a fenômenos críticos."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Multiple equilibria",
+                "a": "Giorgio Parisi",
+                "ano": 2021,
+                "url": "https://www.nobelprize.org/prizes/physics/2021/parisi/lecture/",
+                "nota": "Parisi apresenta sistemas desordenados e vidros de spin, em que há muitos estados de equilíbrio."
+              }
+            ]
+          },
+          {
+            "id": "fis-estatistica-10",
+            "t": "Fenômenos fora do equilíbrio",
+            "d": "Equação de Boltzmann, movimento browniano, equações de Langevin e mestra. Usa Processos estocásticos.",
+            "onde": "Salinas, caps. 15 e 16",
+            "fazer": "Exercícios do cap. 16 do Salinas",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Discontinuous structure of matter",
+                "a": "Jean Baptiste Perrin",
+                "ano": 1926,
+                "url": "https://www.nobelprize.org/prizes/physics/1926/perrin/lecture/",
+                "nota": "Perrin relata as medidas do movimento browniano que confirmaram a teoria de Einstein e a existência dos átomos."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302401",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://catalog.mit.edu/degree-charts/physics-course-8/",
+          "https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://physics.berkeley.edu/academics/undergraduate-degree/the-major-and-minor-program/4-year-planned-program",
+          "https://www.edusp.com.br/livros/introducao-a-fisica-estatistica/",
+          "https://physics.weber.edu/thermal/contents.html",
+          "https://theoreticalminimum.com/courses/statistical-mechanics/2013/spring"
+        ]
+      },
+      {
+        "id": "fis-quantica2",
+        "titulo": "Mecânica quântica II",
+        "resumo": "Espaços de Hilbert, dinâmica quântica, sistemas de dois níveis, produto tensorial e emaranhamento, adição de momento angular, teoria de perturbação, WKB, aproximação adiabática e espalhamento. Corresponde a Mecânica Quântica II da USP, à F 789 da Unicamp e aos cursos 8.05 e 8.06 do MIT.",
+        "fontes": [
+          {
+            "t": "Introduction to Quantum Mechanics",
+            "a": "David J. Griffiths e Darrell F. Schroeter",
+            "isbn": "9781107189638",
+            "nota": "3ª ed. (Cambridge). USP (4302403).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Principles of Quantum Mechanics",
+            "a": "R. Shankar",
+            "isbn": "9780306447907",
+            "nota": "2ª ed. (Springer). USP (4302404).",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 8.05 Quantum Physics II",
+            "a": "Barton Zwiebach (MIT)",
+            "url": "https://ocw.mit.edu/courses/8-05-quantum-physics-ii-fall-2013/",
+            "nota": "Fall 2013. Aulas em vídeo sobre o formalismo, com 11 listas de exercícios.",
+            "tipo": "aulas",
+            "livre": true
+          },
+          {
+            "t": "MIT 8.06 Quantum Physics III",
+            "a": "Barton Zwiebach (MIT)",
+            "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/",
+            "nota": "Spring 2018. Aulas em vídeo sobre aproximações e espalhamento, com 9 problem sets.",
+            "tipo": "aulas",
+            "livre": true
+          },
+          {
+            "t": "Mastering Quantum Mechanics",
+            "a": "Barton Zwiebach",
+            "isbn": "9780262046138",
+            "nota": "MIT Press, 2022. Livro do professor das aulas de 8.05 e 8.06.",
+            "tipo": "livro"
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-quantica2-1",
+            "t": "Revisão de mecânica ondulatória e spin 1/2",
+            "d": "Revisão da mecânica ondulatória, aparelho de Stern-Gerlach, spin 1/2 e primeiros bras e kets.",
+            "onde": "MIT 8.05, aulas 1 a 4; Griffiths, seção 4.4",
+            "fazer": "Assignments 1 e 2 do MIT 8.05"
+          },
+          {
+            "id": "fis-quantica2-2",
+            "t": "Espaços vetoriais, operadores e notação de Dirac",
+            "d": "Espaços vetoriais, operadores lineares, espectro, operadores hermitianos e unitários, notação de Dirac. Usa Álgebra linear abstrata.",
+            "onde": "MIT 8.05, aulas 5 a 9; Shankar, cap. 1; Griffiths, cap. 3",
+            "fazer": "Assignments 3 e 4 do MIT 8.05"
+          },
+          {
+            "id": "fis-quantica2-3",
+            "t": "Incerteza, observáveis compatíveis e dinâmica quântica",
+            "d": "Relação de incerteza geral, observáveis que comutam, operador de evolução, quadros de Schrödinger e Heisenberg, estados coerentes.",
+            "onde": "MIT 8.05, aulas 10 a 16",
+            "fazer": "Assignments 5 a 7 do MIT 8.05"
+          },
+          {
+            "id": "fis-quantica2-4",
+            "t": "Sistemas de dois níveis, produto tensorial e emaranhamento",
+            "d": "Sistemas de dois estados, ressonância magnética, sistemas de várias partículas, emaranhamento e desigualdade de Bell.",
+            "onde": "MIT 8.05, aulas 16 a 20; Griffiths, cap. 12; MIT 8.04, aula 24",
+            "fazer": "Assignments 8 e 9 do MIT 8.05",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Bell's Theorem",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/bell-theorem/",
+                "nota": "Verbete sobre o teorema de Bell, com o argumento de EPR e os testes experimentais."
+              },
+              {
+                "tipo": "palestra",
+                "t": "From Einstein's doubts to quantum technologies: non-locality a fruitful image",
+                "a": "Alain Aspect",
+                "ano": 2022,
+                "url": "https://www.nobelprize.org/prizes/physics/2022/aspect/lecture/",
+                "nota": "Palestra Nobel sobre os testes das desigualdades de Bell."
+              }
+            ]
+          },
+          {
+            "id": "fis-quantica2-5",
+            "t": "Momento angular e adição de momentos angulares",
+            "d": "Álgebra do momento angular, spin, adição de momentos angulares e coeficientes de Clebsch-Gordan.",
+            "onde": "MIT 8.05, aulas 20 a 26; Griffiths, seções 4.3 e 4.4",
+            "fazer": "Assignments 10 e 11 do MIT 8.05"
+          },
+          {
+            "id": "fis-quantica2-6",
+            "t": "Perturbação independente do tempo, estrutura fina e efeito Zeeman",
+            "d": "Perturbação não degenerada e degenerada, estrutura fina e hiperfina do hidrogênio e efeito Zeeman.",
+            "onde": "MIT 8.06, aulas 1 a 6; Griffiths, cap. 7",
+            "fazer": "Problem Sets 1 e 2 do MIT 8.06"
+          },
+          {
+            "id": "fis-quantica2-7",
+            "t": "Método variacional e aproximação WKB",
+            "d": "Princípio variacional, estado fundamental do hélio, aproximação WKB, fórmulas de conexão e tunelamento.",
+            "onde": "MIT 8.06, aulas 7 e 8; Griffiths, caps. 8 e 9",
+            "fazer": "Problem Set 3 do MIT 8.06"
+          },
+          {
+            "id": "fis-quantica2-8",
+            "t": "Perturbação dependente do tempo e interação com a luz",
+            "d": "Teoria de perturbação dependente do tempo, regra de ouro de Fermi, absorção, emissão estimulada e espontânea, partículas carregadas em campos eletromagnéticos.",
+            "onde": "MIT 8.06, aulas 9 a 14; Griffiths, cap. 11",
+            "fazer": "Problem Sets 4 e 5 do MIT 8.06"
+          },
+          {
+            "id": "fis-quantica2-9",
+            "t": "Aproximação adiabática e fase de Berry",
+            "d": "Teorema adiabático, fase geométrica de Berry e aproximação de Born-Oppenheimer em moléculas.",
+            "onde": "MIT 8.06, aulas 15 a 18; Griffiths, seção 11.5",
+            "fazer": "Problem Sets 6 e 7 do MIT 8.06"
+          },
+          {
+            "id": "fis-quantica2-10",
+            "t": "Espalhamento",
+            "d": "Seção de choque, ondas parciais, defasagens, aproximação de Born e partículas idênticas no espalhamento.",
+            "onde": "MIT 8.06, aulas 19 a 24; Griffiths, cap. 10",
+            "fazer": "Problem Sets 8 e 9 do MIT 8.06"
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302404",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://catalog.mit.edu/degree-charts/physics-course-8/",
+          "https://ocw.mit.edu/courses/8-05-quantum-physics-ii-fall-2013/",
+          "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://physics.berkeley.edu/academics/undergraduate-degree/the-major-and-minor-program/4-year-planned-program",
+          "https://assets.cambridge.org/97811071/89638/frontmatter/9781107189638_frontmatter.pdf"
+        ]
+      },
+      {
+        "id": "fis-computacional",
+        "titulo": "Física computacional",
+        "optativo": true,
+        "resumo": "Derivadas e integrais numéricas, sistemas lineares, autovalores, FFT, EDOs e EDPs, Monte Carlo, aplicados a problemas de física em Python. Optativa na USP, núcleo do segundo e terceiro anos em Cambridge.",
+        "fontes": [
+          {
+            "t": "Computational Physics",
+            "a": "Mark Newman",
+            "isbn": "9781480145511",
+            "url": "https://websites.umich.edu/~mejn/cp/",
+            "nota": "1ª ed. Programas, dados e enunciados dos exercícios grátis no site do autor. Há 2ª ed.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Computational Physics",
+            "a": "Nicholas J. Giordano e Hisao Nakanishi",
+            "isbn": "9780131469907",
+            "nota": "2ª ed. (Pearson). USP (4300331).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Numerical Recipes: The Art of Scientific Computing",
+            "a": "William Press e outros",
+            "isbn": "9780521880688",
+            "url": "https://numerical.recipes/",
+            "nota": "3ª ed. (Cambridge). USP (4300331). Referência de algoritmos.",
+            "tipo": "livro"
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-computacional-1",
+            "t": "Python, gráficos e precisão numérica",
+            "d": "Programação científica em Python, visualização, erros de arredondamento e custo computacional. Usa Métodos numéricos e otimização.",
+            "onde": "Newman, caps. 2 a 4",
+            "fazer": "Exercícios do cap. 4 do Newman"
+          },
+          {
+            "id": "fis-computacional-2",
+            "t": "Integrais e derivadas",
+            "d": "Regras do trapézio e de Simpson, quadratura gaussiana, estimativa de erro e derivadas numéricas.",
+            "onde": "Newman, cap. 5",
+            "fazer": "Exercícios do cap. 5 do Newman"
+          },
+          {
+            "id": "fis-computacional-3",
+            "t": "Sistemas lineares, autovalores e equações não lineares",
+            "d": "Eliminação gaussiana e LU, autovalores, método de Newton e busca de mínimos.",
+            "onde": "Newman, cap. 6",
+            "fazer": "Exercícios do cap. 6 do Newman"
+          },
+          {
+            "id": "fis-computacional-4",
+            "t": "Transformada de Fourier",
+            "d": "Transformada discreta, FFT e filtragem de sinais.",
+            "onde": "Newman, cap. 7",
+            "fazer": "Exercícios do cap. 7 do Newman",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "An Algorithm for the Machine Calculation of Complex Fourier Series",
+                "a": "Cooley e Tukey",
+                "ano": 1965,
+                "url": "https://www.ece.ucdavis.edu/~bbaas/281/papers/CooleyTukey.1965.pdf",
+                "nota": "O artigo de cinco páginas que popularizou a FFT."
+              }
+            ]
+          },
+          {
+            "id": "fis-computacional-5",
+            "t": "Equações diferenciais ordinárias",
+            "d": "Euler, Runge-Kutta, passo adaptativo, leapfrog, Verlet e Bulirsch-Stoer, com órbitas e osciladores não lineares.",
+            "onde": "Newman, cap. 8, seções 8.1 a 8.5",
+            "fazer": "Exercícios do cap. 8 do Newman",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Studies of Nonlinear Problems",
+                "a": "Fermi, Pasta e Ulam",
+                "ano": 1955,
+                "url": "https://www.osti.gov/biblio/4376203",
+                "nota": "Um dos primeiros experimentos numéricos da física, que integra uma cadeia de osciladores não lineares."
+              }
+            ]
+          },
+          {
+            "id": "fis-computacional-6",
+            "t": "Problemas de contorno e autovalores",
+            "d": "Método do tiro e problemas de autovalor, como estados ligados da equação de Schrödinger.",
+            "onde": "Newman, seção 8.6",
+            "fazer": "Exercícios da seção 8.6 do Newman"
+          },
+          {
+            "id": "fis-computacional-7",
+            "t": "Equações diferenciais parciais",
+            "d": "Relaxação, Gauss-Seidel, método FTCS, Crank-Nicolson e métodos espectrais.",
+            "onde": "Newman, cap. 9",
+            "fazer": "Exercícios do cap. 9 do Newman"
+          },
+          {
+            "id": "fis-computacional-8",
+            "t": "Processos aleatórios e Monte Carlo",
+            "d": "Números aleatórios, integração por Monte Carlo, amostragem por importância, algoritmo de Metropolis e recozimento simulado. Usa Probabilidade.",
+            "onde": "Newman, cap. 10",
+            "fazer": "Exercícios do cap. 10 do Newman"
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4300218",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4300331",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://websites.umich.edu/~mejn/cp/"
+        ]
+      },
+      {
+        "id": "fis-rg",
+        "titulo": "Relatividade geral",
+        "optativo": true,
+        "resumo": "Princípio de equivalência, espaço-tempo curvo, geodésicas, solução de Schwarzschild, buracos negros, ondas gravitacionais e a equação de Einstein. Optativa na USP e no MIT, núcleo do terceiro ano em Cambridge.",
+        "fontes": [
+          {
+            "t": "Gravity: An Introduction to Einstein's General Relativity",
+            "a": "James B. Hartle",
+            "isbn": "9781316517543",
+            "nota": "Cambridge, reedição do texto de 2003. Física primeiro, matemática depois.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Spacetime and Geometry",
+            "a": "Sean M. Carroll",
+            "isbn": "9781108488396",
+            "nota": "Cambridge. Texto do MIT 8.962.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Lecture Notes on General Relativity",
+            "a": "Sean M. Carroll",
+            "url": "https://arxiv.org/abs/gr-qc/9712019",
+            "nota": "As notas de aula que deram origem ao livro.",
+            "tipo": "texto",
+            "livre": true
+          },
+          {
+            "t": "A First Course in General Relativity",
+            "a": "Bernard Schutz",
+            "isbn": "9780521887052",
+            "nota": "2ª ed. (Cambridge). USP (4300337).",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 8.962 General Relativity",
+            "a": "Scott Hughes (MIT)",
+            "url": "https://ocw.mit.edu/courses/8-962-general-relativity-spring-2020/",
+            "nota": "Spring 2020. Aulas em vídeo de pós-graduação, com 9 problem sets.",
+            "tipo": "aulas",
+            "livre": true
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-rg-1",
+            "t": "Gravidade newtoniana e princípio de equivalência",
+            "d": "Gravitação newtoniana como campo, igualdade entre massa inercial e gravitacional e a gravidade como geometria.",
+            "onde": "Hartle, caps. 1 a 3 e 6; MIT 8.962, aulas 6 e 7",
+            "fazer": "Problemas do cap. 6 do Hartle"
+          },
+          {
+            "id": "fis-rg-2",
+            "t": "Espaço-tempo plano em linguagem geométrica",
+            "d": "Relatividade especial com vetores e tensores, quadrivetores e tensor energia-momento.",
+            "onde": "Hartle, caps. 4 e 5; MIT 8.962, aulas 1 a 5",
+            "fazer": "Problem Set 1 do MIT 8.962"
+          },
+          {
+            "id": "fis-rg-3",
+            "t": "Espaço-tempo curvo e métrica",
+            "d": "Métrica, coordenadas, vetores e referenciais locais inerciais.",
+            "onde": "Hartle, cap. 7; MIT 8.962, aulas 6 e 7",
+            "fazer": "Problem Set 2 do MIT 8.962"
+          },
+          {
+            "id": "fis-rg-4",
+            "t": "Geodésicas",
+            "d": "Equação da geodésica, quantidades conservadas e vetores de Killing.",
+            "onde": "Hartle, cap. 8; MIT 8.962, aulas 8 e 9",
+            "fazer": "Problem Set 3 do MIT 8.962"
+          },
+          {
+            "id": "fis-rg-5",
+            "t": "Solução de Schwarzschild e testes no Sistema Solar",
+            "d": "Geometria fora de uma estrela esférica, desvio para o vermelho, precessão do periélio, deflexão da luz e atraso de Shapiro.",
+            "onde": "Hartle, caps. 9 e 10",
+            "fazer": "Problemas do cap. 9 do Hartle"
+          },
+          {
+            "id": "fis-rg-6",
+            "t": "Buracos negros",
+            "d": "Colapso gravitacional, horizonte de eventos, coordenadas de Kruskal, buracos negros astrofísicos e em rotação.",
+            "onde": "Hartle, caps. 12 a 15; MIT 8.962, aulas 22 e 23",
+            "fazer": "Problem Set 9 do MIT 8.962",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole",
+                "a": "Event Horizon Telescope Collaboration",
+                "ano": 2019,
+                "url": "https://iopscience.iop.org/article/10.3847/2041-8213/ab0ec7",
+                "nota": "A primeira imagem da sombra de um buraco negro."
+              }
+            ]
+          },
+          {
+            "id": "fis-rg-7",
+            "t": "Ondas gravitacionais",
+            "d": "Gravidade linearizada, ondas gravitacionais, detecção e emissão.",
+            "onde": "Hartle, caps. 16 e 23; MIT 8.962, aulas 14 a 17",
+            "fazer": "Problem Sets 5 e 6 do MIT 8.962",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+                "a": "LIGO e Virgo",
+                "ano": 2016,
+                "url": "https://arxiv.org/abs/1602.03837",
+                "nota": "O artigo da primeira detecção direta de ondas gravitacionais."
+              },
+              {
+                "tipo": "palestra",
+                "t": "LIGO and gravitational waves III",
+                "a": "Kip S. Thorne",
+                "ano": 2017,
+                "url": "https://www.nobelprize.org/prizes/physics/2017/thorne/lecture/",
+                "nota": "Thorne conta a história e a física do LIGO."
+              }
+            ]
+          },
+          {
+            "id": "fis-rg-8",
+            "t": "Curvatura e equação de Einstein",
+            "d": "Derivada covariante, tensor de Riemann, desvio geodésico, equação de Einstein e sua fonte. Usa os tensores de Métodos matemáticos da física.",
+            "onde": "Hartle, caps. 20 a 22; MIT 8.962, aulas 10 a 13",
+            "fazer": "Problem Set 4 do MIT 8.962"
+          },
+          {
+            "id": "fis-rg-9",
+            "t": "Estrelas relativísticas e modelos cosmológicos",
+            "d": "Equilíbrio de estrelas relativísticas, métrica de Friedmann-Robertson-Walker e modelos de universo.",
+            "onde": "Hartle, caps. 18 e 24; MIT 8.962, aulas 18 a 21",
+            "fazer": "Problem Sets 7 e 8 do MIT 8.962"
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4300337",
+          "https://catalog.mit.edu/degree-charts/physics-course-8/",
+          "https://ocw.mit.edu/courses/8-962-general-relativity-spring-2020/",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://assets.cambridge.org/97813165/17543/frontmatter/9781316517543_frontmatter.pdf",
+          "https://theoreticalminimum.com/courses/general-relativity/2012/fall"
+        ]
+      },
+      {
+        "id": "fis-cosmologia",
+        "titulo": "Cosmologia",
+        "optativo": true,
+        "resumo": "Expansão do universo, equações de Friedmann, modelos cosmológicos, matéria escura, radiação cósmica de fundo, nucleossíntese, inflação e formação de estruturas. Optativa na USP e no MIT.",
+        "fontes": [
+          {
+            "t": "Introduction to Cosmology",
+            "a": "Barbara Ryden",
+            "isbn": "9781107154834",
+            "nota": "2ª ed. (Cambridge). USP (4300430) e MIT 8.286.",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 8.286 The Early Universe",
+            "a": "Alan Guth (MIT)",
+            "url": "https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/",
+            "nota": "Fall 2013. Aulas em vídeo do autor da teoria da inflação, com 10 problem sets.",
+            "tipo": "aulas",
+            "livre": true
+          },
+          {
+            "t": "The First Three Minutes",
+            "a": "Steven Weinberg",
+            "isbn": "9780465024377",
+            "nota": "Basic Books. Leitura do MIT 8.286.",
+            "tipo": "livro"
+          },
+          {
+            "t": "The Theoretical Minimum: Cosmology",
+            "a": "Leonard Susskind (Stanford)",
+            "url": "https://theoreticalminimum.com/courses/cosmology/2013/winter",
+            "nota": "Aulas gravadas de cosmologia com o mínimo de relatividade geral.",
+            "tipo": "aulas",
+            "livre": true
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-cosmologia-1",
+            "t": "Observações fundamentais",
+            "d": "Céu noturno escuro, isotropia e homogeneidade, lei de Hubble e a radiação de fundo como observação.",
+            "onde": "Ryden, caps. 1 e 2; MIT 8.286, aulas 1 a 3",
+            "fazer": "Problem Set 1 do MIT 8.286",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "My path to the accelerating universe",
+                "a": "Adam G. Riess",
+                "ano": 2011,
+                "url": "https://www.nobelprize.org/prizes/physics/2011/riess/lecture/",
+                "nota": "Riess relata como as supernovas revelaram a expansão acelerada."
+              }
+            ]
+          },
+          {
+            "id": "fis-cosmologia-2",
+            "t": "Cinemática da expansão",
+            "d": "Fator de escala, desvio para o vermelho cosmológico e horizontes.",
+            "onde": "Ryden, cap. 3; MIT 8.286, aulas 4 a 6",
+            "fazer": "Problem Set 2 do MIT 8.286"
+          },
+          {
+            "id": "fis-cosmologia-3",
+            "t": "Dinâmica: equações de Friedmann",
+            "d": "Equações de Friedmann, de fluido e de estado, a partir de Newton e de Einstein.",
+            "onde": "Ryden, cap. 4; MIT 8.286, aulas 5 a 9",
+            "fazer": "Problem Set 3 do MIT 8.286"
+          },
+          {
+            "id": "fis-cosmologia-4",
+            "t": "Geometrias não euclidianas e métrica de Robertson-Walker",
+            "d": "Espaços com curvatura, métrica de Robertson-Walker e distâncias em cosmologia.",
+            "onde": "Ryden, cap. 3; MIT 8.286, aulas 10 a 14",
+            "fazer": "Problem Sets 4 e 5 do MIT 8.286"
+          },
+          {
+            "id": "fis-cosmologia-5",
+            "t": "Modelos de universo e parâmetros cosmológicos",
+            "d": "Universos de um e vários componentes, constante cosmológica, distâncias de luminosidade e supernovas tipo Ia.",
+            "onde": "Ryden, caps. 5 e 6; MIT 8.286, aulas 19 e 20",
+            "fazer": "Problem Sets 7 e 8 do MIT 8.286",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant",
+                "a": "Riess e outros",
+                "ano": 1998,
+                "url": "https://arxiv.org/abs/astro-ph/9805201",
+                "nota": "Um dos dois artigos de 1998 que mostraram a aceleração da expansão."
+              }
+            ]
+          },
+          {
+            "id": "fis-cosmologia-6",
+            "t": "Matéria escura",
+            "d": "Evidências em galáxias e aglomerados, lentes gravitacionais e candidatos a matéria escura.",
+            "onde": "Ryden, cap. 7",
+            "fazer": "Problemas do cap. 7 do Ryden"
+          },
+          {
+            "id": "fis-cosmologia-7",
+            "t": "Radiação cósmica de fundo e nucleossíntese",
+            "d": "Universo primordial quente, recombinação, desacoplamento, anisotropias e produção de elementos leves.",
+            "onde": "Ryden, caps. 8 e 9; MIT 8.286, aulas 15 a 18",
+            "fazer": "Problem Set 6 do MIT 8.286",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "The origin of elements",
+                "a": "Arno A. Penzias",
+                "ano": 1978,
+                "url": "https://www.nobelprize.org/prizes/physics/1978/penzias/lecture/",
+                "nota": "Penzias liga a radiação de fundo, descoberta com Wilson, à origem dos elementos."
+              }
+            ]
+          },
+          {
+            "id": "fis-cosmologia-8",
+            "t": "Inflação e formação de estruturas",
+            "d": "Problemas do Big Bang quente, inflação, instabilidade gravitacional e o papel de bárions e fótons.",
+            "onde": "Ryden, caps. 10 a 12; MIT 8.286, aulas 21 a 23",
+            "fazer": "Problem Sets 9 e 10 do MIT 8.286",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "How physical cosmology grew",
+                "a": "James Peebles",
+                "ano": 2019,
+                "url": "https://www.nobelprize.org/prizes/physics/2019/peebles/lecture/",
+                "nota": "Peebles conta como a cosmologia virou uma ciência de precisão."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4300430",
+          "https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/",
+          "https://assets.cambridge.org/97811071/54834/frontmatter/9781107154834_frontmatter.pdf",
+          "https://theoreticalminimum.com/courses/cosmology/2013/winter"
+        ]
+      },
+      {
+        "id": "fis-solido",
+        "titulo": "Física do estado sólido",
+        "optativo": true,
+        "resumo": "Capacidade térmica de sólidos, modelos de elétrons livres, ligações, estrutura cristalina, difração, fônons, bandas de energia e semicondutores. Obrigatória na Unicamp (F 888), optativa na USP e no MIT.",
+        "fontes": [
+          {
+            "t": "The Oxford Solid State Basics",
+            "a": "Steven H. Simon",
+            "isbn": "9780199680771",
+            "nota": "Oxford, 2013. Curto e moderno, com aulas gravadas do autor.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Oxford Solid State Basics",
+            "a": "Steven H. Simon (Oxford)",
+            "url": "https://podcasts.ox.ac.uk/series/oxford-solid-state-basics",
+            "nota": "Aulas gravadas que seguem o livro.",
+            "tipo": "aulas",
+            "livre": true
+          },
+          {
+            "t": "Open Solid State Notes",
+            "a": "TU Delft",
+            "url": "https://solidstate.quantumtinkerer.tudelft.nl/",
+            "nota": "Notas de curso baseadas no Simon, com exercícios e soluções.",
+            "tipo": "texto",
+            "livre": true
+          },
+          {
+            "t": "Introduction to Solid State Physics",
+            "a": "Charles Kittel",
+            "isbn": "9780471415268",
+            "nota": "8ª ed. (Wiley). USP (4300402) e MIT 8.231.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Solid State Physics",
+            "a": "Neil Ashcroft e N. David Mermin",
+            "isbn": "9780030839931",
+            "nota": "USP (4300402). Referência mais avançada.",
+            "tipo": "livro"
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-solido-1",
+            "t": "Capacidade térmica: modelos de Einstein e Debye",
+            "d": "Calor específico de sólidos, quantização das vibrações e o limite de baixas temperaturas.",
+            "onde": "Notas de Delft, lições 1 e 2; Kittel, cap. 5",
+            "fazer": "Exercícios das lições 1 e 2 das notas de Delft"
+          },
+          {
+            "id": "fis-solido-2",
+            "t": "Modelos de Drude e Sommerfeld",
+            "d": "Elétrons clássicos em metais, condutividade, efeito Hall e o gás de Fermi de elétrons livres.",
+            "onde": "Notas de Delft, lições 3 e 4; Kittel, cap. 6",
+            "fazer": "Problem Set 6 do MIT 8.231"
+          },
+          {
+            "id": "fis-solido-3",
+            "t": "Átomos, ligações e orbitais moleculares",
+            "d": "Combinação linear de orbitais atômicos, tipos de ligação e espectros.",
+            "onde": "Notas de Delft, lições 5 e 6; Kittel, cap. 3",
+            "fazer": "Problem Set 3 do MIT 8.231"
+          },
+          {
+            "id": "fis-solido-4",
+            "t": "Fônons",
+            "d": "Vibrações de redes monoatômicas e diatômicas, relação de dispersão e propriedades térmicas.",
+            "onde": "Kittel, caps. 4 e 5",
+            "fazer": "Problem Sets 4 e 5 do MIT 8.231"
+          },
+          {
+            "id": "fis-solido-5",
+            "t": "Modelo de ligação forte",
+            "d": "Elétrons em cadeias de átomos, bandas a partir de orbitais localizados e massa efetiva.",
+            "onde": "Notas de Delft, lições 7 e 8",
+            "fazer": "Exercícios das lições 7 e 8 das notas de Delft"
+          },
+          {
+            "id": "fis-solido-6",
+            "t": "Estrutura cristalina e rede recíproca",
+            "d": "Redes de Bravais, célula unitária, base, índices de Miller e rede recíproca.",
+            "onde": "Notas de Delft, lição 9; Kittel, caps. 1 e 2",
+            "fazer": "Problem Sets 1 e 2 do MIT 8.231"
+          },
+          {
+            "id": "fis-solido-7",
+            "t": "Difração de raios X",
+            "d": "Condição de Laue, lei de Bragg, fator de estrutura e regras de extinção.",
+            "onde": "Notas de Delft, lição 10; Kittel, cap. 2",
+            "fazer": "Exercícios da lição 10 das notas de Delft"
+          },
+          {
+            "id": "fis-solido-8",
+            "t": "Elétrons quase livres e bandas de energia",
+            "d": "Gaps nas bordas de zona, teorema de Bloch, bandas em duas e três dimensões, metais e isolantes.",
+            "onde": "Notas de Delft, lições 11 e 12; Kittel, cap. 7",
+            "fazer": "Problem Set 7 do MIT 8.231",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Random walk to graphene",
+                "a": "Andre Geim",
+                "ano": 2010,
+                "url": "https://www.nobelprize.org/prizes/physics/2010/geim/lecture/",
+                "nota": "Geim conta como o grafeno foi isolado e por que sua estrutura de bandas é especial."
+              }
+            ]
+          },
+          {
+            "id": "fis-solido-9",
+            "t": "Semicondutores e dispositivos",
+            "d": "Elétrons e buracos, dopagem, junção p-n e transistores.",
+            "onde": "Notas de Delft, lições 13 e 14; Kittel, cap. 8",
+            "fazer": "Problem Sets 8 e 9 do MIT 8.231",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Transistor technology evokes new physics",
+                "a": "William Shockley",
+                "ano": 1956,
+                "url": "https://www.nobelprize.org/prizes/physics/1956/shockley/lecture/",
+                "nota": "A palestra Nobel sobre o transistor e a física de semicondutores que ele exigiu."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4300402",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://ocw.mit.edu/courses/8-231-physics-of-solids-i-fall-2006/",
+          "https://solidstate.quantumtinkerer.tudelft.nl/",
+          "https://podcasts.ox.ac.uk/series/oxford-solid-state-basics",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/"
+        ]
+      },
+      {
+        "id": "fis-particulas",
+        "titulo": "Física nuclear e de partículas",
+        "optativo": true,
+        "resumo": "Cinemática relativística, simetrias, diagramas de Feynman, eletrodinâmica e cromodinâmica quânticas, interação fraca, Higgs, neutrinos e física nuclear. Obrigatória na Unicamp (F 887), optativa na USP e no MIT.",
+        "fontes": [
+          {
+            "t": "Introduction to Elementary Particles",
+            "a": "David J. Griffiths",
+            "isbn": "9783527406012",
+            "nota": "2ª ed. (Wiley-VCH).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Particle Physics",
+            "a": "Brian R. Martin e Graham Shaw",
+            "isbn": "9781118912164",
+            "nota": "4ª ed. (Wiley). USP (4300422).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Introductory Nuclear Physics",
+            "a": "Kenneth S. Krane",
+            "isbn": "9780471805533",
+            "nota": "Wiley. Para aprofundar a parte nuclear.",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 8.701 Introduction to Nuclear and Particle Physics",
+            "a": "Markus Klute (MIT)",
+            "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/",
+            "nota": "Fall 2020. Aulas em vídeo organizadas em capítulos, com 6 problem sets.",
+            "tipo": "aulas",
+            "livre": true
+          },
+          {
+            "t": "Particle Data Group",
+            "a": "Lawrence Berkeley National Laboratory",
+            "url": "https://pdg.lbl.gov/",
+            "nota": "Propriedades das partículas e revisões de referência atualizadas.",
+            "tipo": "site",
+            "livre": true
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-particulas-1",
+            "t": "Panorama histórico e as partículas elementares",
+            "d": "Do elétron ao modelo padrão: léptons, quarks, bósons de calibre e o Higgs.",
+            "onde": "Griffiths, cap. 1; MIT 8.701, capítulos 0 e 1",
+            "fazer": "Problem Set 1 do MIT 8.701"
+          },
+          {
+            "id": "fis-particulas-2",
+            "t": "Dinâmica das partículas",
+            "d": "As quatro interações, vértices e diagramas de Feynman qualitativos.",
+            "onde": "Griffiths, cap. 2",
+            "fazer": "Problemas do cap. 2 do Griffiths"
+          },
+          {
+            "id": "fis-particulas-3",
+            "t": "Cinemática relativística",
+            "d": "Quadrimomento, decaimentos, colisões, energia de limiar e referencial do centro de massa. Retoma Relatividade especial.",
+            "onde": "Griffiths, cap. 3",
+            "fazer": "Problemas do cap. 3 do Griffiths"
+          },
+          {
+            "id": "fis-particulas-4",
+            "t": "Simetrias",
+            "d": "Simetrias e grupos, spin e isospin, paridade, conjugação de carga e violação de CP.",
+            "onde": "Griffiths, cap. 4; MIT 8.701, capítulo 2",
+            "fazer": "Problemas do cap. 4 do Griffiths",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Feynman Lectures on Physics, v. I, cap. 52: Symmetry in Physical Laws",
+                "a": "Richard Feynman",
+                "url": "https://www.feynmanlectures.caltech.edu/I_52.html",
+                "nota": "Simetrias de translação, rotação, reflexão e a quebra da paridade, em nível de primeiro ano."
+              }
+            ]
+          },
+          {
+            "id": "fis-particulas-5",
+            "t": "Estados ligados",
+            "d": "Hidrogênio, positrônio, quarkônio e mésons e bárions leves.",
+            "onde": "Griffiths, cap. 5",
+            "fazer": "Problemas do cap. 5 do Griffiths"
+          },
+          {
+            "id": "fis-particulas-6",
+            "t": "Cálculo de Feynman e eletrodinâmica quântica",
+            "d": "Regra de ouro para decaimentos e espalhamento, regras de Feynman, equação de Dirac e processos de QED.",
+            "onde": "Griffiths, caps. 6 e 7; MIT 8.701, capítulos 3 e 4",
+            "fazer": "Problem Set 2 do MIT 8.701"
+          },
+          {
+            "id": "fis-particulas-7",
+            "t": "Cromodinâmica quântica e interação fraca",
+            "d": "Cor, confinamento, liberdade assintótica, decaimentos fracos, bósons W e Z e mistura de quarks.",
+            "onde": "Griffiths, caps. 8 e 9; MIT 8.701, capítulos 5 e 6",
+            "fazer": "Problem Sets 3 e 4 do MIT 8.701"
+          },
+          {
+            "id": "fis-particulas-8",
+            "t": "Teorias de calibre, Higgs e neutrinos",
+            "d": "Invariância de calibre local, quebra espontânea de simetria, mecanismo de Higgs e oscilações de neutrinos.",
+            "onde": "Griffiths, caps. 10 e 11; MIT 8.701, capítulos 7 e 8",
+            "fazer": "Problem Set 5 do MIT 8.701",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC",
+                "a": "ATLAS Collaboration",
+                "ano": 2012,
+                "url": "https://arxiv.org/abs/1207.7214",
+                "nota": "Um dos dois artigos da descoberta do bóson de Higgs."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Evidence for oscillation of atmospheric neutrinos",
+                "a": "Super-Kamiokande Collaboration",
+                "ano": 1998,
+                "url": "https://arxiv.org/abs/hep-ex/9807003",
+                "nota": "A primeira evidência forte de que neutrinos têm massa."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Evading the Goldstone theorem",
+                "a": "Peter W. Higgs",
+                "ano": 2013,
+                "url": "https://www.nobelprize.org/prizes/physics/2013/higgs/lecture/",
+                "nota": "Higgs conta como chegou ao mecanismo que leva seu nome."
+              }
+            ]
+          },
+          {
+            "id": "fis-particulas-9",
+            "t": "Física nuclear",
+            "d": "Propriedades dos núcleos, modelos nucleares, decaimentos alfa, beta e gama, fissão e fusão.",
+            "onde": "MIT 8.701, capítulo 9; Eisberg e Resnick, caps. 15 e 16",
+            "fazer": "Problem Set 6 do MIT 8.701"
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4300422",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4300406",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/",
+          "https://pdg.lbl.gov/"
         ]
       }
     ]
