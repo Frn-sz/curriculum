@@ -837,8 +837,8 @@ window.TRILHAS = [
             "id": "cc-memoria-4",
             "t": "Medir a hierarquia a partir do software",
             "d": "Microbenchmarks que revelam tamanho, latência e largura de banda de cada nível: percorrer listas com passos variados, acessos sequenciais e aleatórios, leitura e escrita.",
-            "onde": "Drepper, seções 3.3.2 (Measurements of Cache Effects) e 3.5 (Cache Miss Factors)",
-            "fazer": "Medir a latência de cada nível de cache e da DRAM com pointer chasing, variando o tamanho do conjunto de trabalho como nos gráficos da seção 3.3.2 de Drepper",
+            "onde": "Drepper, seções 3.3.2 (Measurements of Cache Effects) e 3.5 (Cache Miss Factors); cap. 7 (Memory Performance Tools), seções 7.1 (Memory Operation Profiling), 7.2 (Simulating CPU Caches) e 7.3 (Measuring Memory Usage)",
+            "fazer": "Medir a latência de cada nível de cache e da DRAM com pointer chasing, variando o tamanho do conjunto de trabalho como nos gráficos da seção 3.3.2 de Drepper; depois rodar o mesmo programa no cachegrind e com os contadores de desempenho, como nas seções 7.1 e 7.2, e comparar as taxas de falta com a medição feita à mão",
             "comp": [
               {
                 "tipo": "artigo",
