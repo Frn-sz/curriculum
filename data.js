@@ -1,7 +1,7 @@
 // Trilhas do Curriculum. Levantamento de 2026-12-09; passos tirados dos programas das disciplinas e dos sumários dos livros.
 // Ids de tópico e de passo são as chaves do progresso salvo no navegador: não renomeie nem reordene ids existentes.
 // Trilha: id, nome, curto? (rótulo da navegação), resumo, consultados, topicos.
-// Tópico: id, titulo, resumo, optativo?, passos [{id, t, d, onde, fazer?}], base [programas e sumários consultados], fontes [{t, a, isbn?, pt?, url?, livre?, nota?}].
+// Tópico: id, titulo, resumo, optativo?, passos [{id, t, d, onde, fazer?, comp? [{tipo, t, a?, ano?, url, nota?}]}], base [programas e sumários consultados], fontes [{t, a, tipo, isbn?, pt?, url?, livre?, nota?}].
 window.TRILHAS = [
   {
     "id": "cc",
@@ -21,13 +21,38 @@ window.TRILHAS = [
             "isbn": "9781680921229",
             "livre": true,
             "url": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/",
-            "nota": "Com as aulas do MIT 6.1200J no OCW."
+            "nota": "Com as aulas do MIT 6.1200J no OCW.",
+            "tipo": "livro"
           },
           {
             "t": "How to Prove It",
             "a": "Daniel Velleman",
             "isbn": "9781108439534",
-            "nota": "3ª ed. A USP (MAC0105) usa a 2ª."
+            "nota": "3ª ed. A USP (MAC0105) usa a 2ª.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Concrete Mathematics: A Foundation for Computer Science",
+            "a": "Graham, Knuth e Patashnik",
+            "isbn": "9780201558029",
+            "nota": "2ª ed. Aprofunda somas, recorrências e funções geradoras do passo 4.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Analysis of Algorithms",
+            "a": "Robert Sedgewick (Princeton, Coursera)",
+            "tipo": "aulas",
+            "url": "https://www.coursera.org/learn/analysis-of-algorithms",
+            "livre": true,
+            "nota": "Mostra recorrências e funções geradoras aplicadas ao custo exato de algoritmos conhecidos."
+          },
+          {
+            "t": "6.041 Probabilistic Systems Analysis and Applied Probability",
+            "a": "John Tsitsiklis (MIT OCW)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+            "livre": true,
+            "nota": "Aulas gravadas que levam a probabilidade discreta do passo 8 bem mais longe."
           }
         ],
         "passos": [
@@ -62,7 +87,24 @@ window.TRILHAS = [
             "t": "Teoria dos números e criptografia",
             "d": "Divisibilidade, algoritmo de Euclides, aritmética modular, teorema de Euler e RSA.",
             "onde": "MIT 6.1200J, aulas 8–10 (MCS, seções 9.1–9.2, 9.5–9.9 e 9.11); Velleman, cap. 7",
-            "fazer": "Exercícios da seção 7.5 de Velleman (criptografia de chave pública)"
+            "fazer": "Exercícios da seção 7.5 de Velleman (criptografia de chave pública)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems",
+                "a": "Rivest, Shamir e Adleman",
+                "ano": 1978,
+                "url": "https://people.csail.mit.edu/rivest/Rsapaper.pdf",
+                "nota": "O artigo original do RSA usa só a aritmética modular e o teorema de Euler vistos no passo."
+              },
+              {
+                "tipo": "prática",
+                "t": "Project Euler",
+                "a": "Project Euler",
+                "url": "https://projecteuler.net/",
+                "nota": "Problemas que pedem um pouco de teoria dos números e de contagem antes do código."
+              }
+            ]
           },
           {
             "id": "cc-discreta-6",
@@ -100,14 +142,71 @@ window.TRILHAS = [
             "t": "Introduction to Algorithms",
             "a": "Cormen, Leiserson, Rivest e Stein",
             "isbn": "9780262046305",
-            "nota": "4ª ed. Bibliografia da USP (MAC0338) e da Unicamp (MC458)."
+            "nota": "4ª ed. Bibliografia da USP (MAC0338) e da Unicamp (MC458).",
+            "tipo": "livro"
           },
           {
             "t": "Algorithms",
             "a": "Jeff Erickson",
             "isbn": "9781792644832",
             "livre": true,
-            "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/"
+            "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/",
+            "tipo": "livro"
+          },
+          {
+            "t": "The Algorithm Design Manual",
+            "a": "Steven Skiena",
+            "isbn": "9783030542559",
+            "url": "https://www.algorist.com/",
+            "nota": "3ª ed. Ensina a reconhecer o problema e escolher a técnica, com um catálogo de problemas clássicos.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Algorithms",
+            "a": "Sedgewick e Wayne",
+            "isbn": "9780321573513",
+            "url": "https://algs4.cs.princeton.edu/",
+            "nota": "4ª ed. Implementações completas em Java, com o site e os cursos de Princeton.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Programming Pearls",
+            "a": "Jon Bentley",
+            "isbn": "9780201657883",
+            "nota": "2ª ed. Ensaios curtos sobre como pensar um problema antes de codificar.",
+            "tipo": "livro"
+          },
+          {
+            "t": "The Art of Computer Programming, Vol. 1",
+            "a": "Donald Knuth",
+            "isbn": "9780201896831",
+            "url": "https://www-cs-faculty.stanford.edu/~knuth/taocp.html",
+            "nota": "3ª ed. Referência de fôlego, para consulta, não para ler de capa a capa.",
+            "tipo": "livro"
+          },
+          {
+            "t": "6.006 Introduction to Algorithms",
+            "a": "MIT OCW",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+            "livre": true,
+            "nota": "Aulas gravadas que seguem de perto a ordem do CLRS."
+          },
+          {
+            "t": "Algorithms, Part I",
+            "a": "Sedgewick e Wayne (Princeton, Coursera)",
+            "tipo": "aulas",
+            "url": "https://www.coursera.org/learn/algorithms-part1",
+            "livre": true,
+            "nota": "Ordenação, filas de prioridade e tabelas de símbolos com tarefas corrigidas automaticamente."
+          },
+          {
+            "t": "Algorithms, Part II",
+            "a": "Sedgewick e Wayne (Princeton, Coursera)",
+            "tipo": "aulas",
+            "url": "https://www.coursera.org/learn/algorithms-part2",
+            "livre": true,
+            "nota": "Grafos, cadeias de caracteres e fluxo, com a mesma qualidade da primeira parte."
           }
         ],
         "passos": [
@@ -123,7 +222,17 @@ window.TRILHAS = [
             "t": "Divisão e conquista e recorrências",
             "d": "Montar e resolver recorrências pelo método da substituição, árvore de recursão e teorema mestre. Karatsuba e Strassen como estudo de caso.",
             "onde": "CLRS, cap. 4; Erickson, cap. 1 (Recursion)",
-            "fazer": "Exercícios do cap. 1 de Erickson"
+            "fazer": "Exercícios do cap. 1 de Erickson",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "An Algorithm for the Machine Calculation of Complex Fourier Series",
+                "a": "Cooley e Tukey",
+                "ano": 1965,
+                "url": "https://www.ece.ucdavis.edu/~bbaas/281/papers/CooleyTukey.1965.pdf",
+                "nota": "A FFT é o exemplo mais influente de divisão e conquista, e o artigo tem cinco páginas."
+              }
+            ]
           },
           {
             "id": "cc-algoritmos-3",
@@ -135,33 +244,81 @@ window.TRILHAS = [
             "id": "cc-algoritmos-4",
             "t": "Estruturas de dados: hashing e árvores de busca",
             "d": "Tabelas de hash, árvores binárias de busca e árvores rubro-negras, com o custo de cada operação.",
-            "onde": "CLRS, cap. 10–13"
+            "onde": "CLRS, cap. 10–13",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "VisuAlgo",
+                "a": "Steven Halim (NUS)",
+                "url": "https://visualgo.net/en",
+                "nota": "Animações das estruturas e algoritmos deste e dos próximos passos, para ver cada operação acontecer."
+              }
+            ]
           },
           {
             "id": "cc-algoritmos-5",
             "t": "Programação dinâmica",
             "d": "Reconhecer subestrutura ótima, escrever a recorrência e preencher a tabela. Mochila, corte de hastes e subsequência comum mais longa.",
             "onde": "CLRS, cap. 14; Erickson, cap. 2–3 (Backtracking, Dynamic Programming)",
-            "fazer": "Exercícios do cap. 3 de Erickson"
+            "fazer": "Exercícios do cap. 3 de Erickson",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "CSES Problem Set",
+                "a": "CSES",
+                "url": "https://cses.fi/problemset/",
+                "nota": "As seções de programação dinâmica e de grafos (passo 7) têm problemas em ordem crescente de dificuldade."
+              }
+            ]
           },
           {
             "id": "cc-algoritmos-6",
             "t": "Algoritmos gulosos e análise amortizada",
             "d": "Quando a escolha gulosa é segura e como provar isso. Análise amortizada com tabelas dinâmicas e union-find.",
-            "onde": "CLRS, cap. 15, 16 e 19; Erickson, cap. 4 (Greedy Algorithms)"
+            "onde": "CLRS, cap. 15, 16 e 19; Erickson, cap. 4 (Greedy Algorithms)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Method for the Construction of Minimum-Redundancy Codes",
+                "a": "David Huffman",
+                "ano": 1952,
+                "url": "https://www.csd.uoc.gr/~hy474/bibliography/Huffman.pdf",
+                "nota": "O código de Huffman é o caso clássico de escolha gulosa com prova de otimalidade."
+              }
+            ]
           },
           {
             "id": "cc-algoritmos-7",
             "t": "Algoritmos em grafos",
             "d": "Busca em largura e em profundidade, ordenação topológica, árvores geradoras mínimas (Prim e Kruskal) e caminhos mínimos (Dijkstra, Bellman-Ford, Floyd-Warshall).",
             "onde": "CLRS, cap. 20–23; Erickson, cap. 5–9",
-            "fazer": "Exercícios do cap. 8 de Erickson (Shortest Paths)"
+            "fazer": "Exercícios do cap. 8 de Erickson (Shortest Paths)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Note on Two Problems in Connexion with Graphs",
+                "a": "Edsger Dijkstra",
+                "ano": 1959,
+                "url": "https://ir.cwi.nl/pub/9256/9256D.pdf",
+                "nota": "Em três páginas, o caminho mínimo de Dijkstra e uma árvore geradora mínima."
+              }
+            ]
           },
           {
             "id": "cc-algoritmos-8",
             "t": "Fluxo em redes e NP-completude",
             "d": "Ford-Fulkerson e o teorema do fluxo máximo e corte mínimo. Depois, as classes P e NP e como provar NP-completude por redução.",
-            "onde": "CLRS, cap. 24 e 34; Erickson, cap. 10 e 12"
+            "onde": "CLRS, cap. 24 e 34; Erickson, cap. 10 e 12",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Reducibility Among Combinatorial Problems",
+                "a": "Richard Karp",
+                "ano": 1972,
+                "url": "https://cgi.di.uoa.gr/~sgk/teaching/grad/handouts/karp.pdf",
+                "nota": "As 21 reduções que mostraram que NP-completude aparece em toda parte."
+              }
+            ]
           }
         ],
         "base": [
@@ -182,13 +339,15 @@ window.TRILHAS = [
             "a": "Abelson e Sussman",
             "isbn": "9780262510875",
             "livre": true,
-            "nota": "2ª ed. Texto gratuito online. A USP (MAC0316) usa."
+            "nota": "2ª ed. Texto gratuito online. A USP (MAC0316) usa.",
+            "tipo": "livro"
           },
           {
             "t": "CS61A",
             "a": "Berkeley",
             "livre": true,
-            "url": "https://cs61a.org"
+            "url": "https://cs61a.org",
+            "tipo": "aulas"
           }
         ],
         "passos": [
@@ -197,7 +356,24 @@ window.TRILHAS = [
             "t": "Expressões, funções e ambientes",
             "d": "Como uma expressão é avaliada, como nomes são ligados a valores e como definir funções próprias.",
             "onde": "SICP, 1.1; CS61A, aulas 2–3 e 5",
-            "fazer": "HW1 (Functions) e Lab 1 do CS61A"
+            "fazer": "HW1 (Functions) e Lab 1 do CS61A",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Lecture 1A: Overview and Introduction to Lisp",
+                "a": "Hal Abelson (MIT 6.001)",
+                "ano": 1986,
+                "url": "https://www.youtube.com/watch?v=2Op3QLzMgSY",
+                "nota": "A primeira aula de SICP dada pelos próprios autores, ainda atual."
+              },
+              {
+                "tipo": "prática",
+                "t": "Python Tutor",
+                "a": "Philip Guo",
+                "url": "https://pythontutor.com/",
+                "nota": "Desenha os quadros e ambientes da execução, o mesmo modelo dos diagramas do CS61A."
+              }
+            ]
           },
           {
             "id": "cc-paradigmas-2",
@@ -218,28 +394,91 @@ window.TRILHAS = [
             "t": "Abstração de dados e estruturas hierárquicas",
             "d": "Separar uso e representação com construtores e seletores. Listas, listas ligadas e árvores.",
             "onde": "SICP, 2.1–2.3; CS61A, aulas 11–15",
-            "fazer": "Projeto 2 do CS61A (Computer Aided Typing Software) e HW4 (Recursive Data)"
+            "fazer": "Projeto 2 do CS61A (Computer Aided Typing Software) e HW4 (Recursive Data)",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "The Power of Abstraction",
+                "a": "Barbara Liskov",
+                "ano": 2009,
+                "url": "https://www.infoq.com/presentations/liskov-power-of-abstraction/",
+                "nota": "A história da abstração de dados contada por quem ajudou a criá-la."
+              }
+            ]
           },
           {
             "id": "cc-paradigmas-5",
             "t": "Estado, mutação e objetos",
             "d": "Atribuição e estado local, o modelo de ambientes, classes, herança e operações genéricas.",
             "onde": "SICP, 2.4–2.5 e 3.1–3.3; CS61A, aulas 18–21",
-            "fazer": "Projeto 3 do CS61A (Ants Vs. SomeBees)"
+            "fazer": "Projeto 3 do CS61A (Ants Vs. SomeBees)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Data Abstraction and Hierarchy",
+                "a": "Barbara Liskov",
+                "ano": 1987,
+                "url": "https://www.cs.tufts.edu/~nr/cs257/archive/barbara-liskov/data-abstraction-and-hierarchy.pdf",
+                "nota": "Discute quando herança ajuda e quando atrapalha, origem do princípio de substituição."
+              },
+              {
+                "tipo": "palestra",
+                "t": "The Value of Values",
+                "a": "Rich Hickey",
+                "ano": 2012,
+                "url": "https://www.youtube.com/watch?v=-6BsiVyC1kM",
+                "nota": "Um argumento a favor de valores imutáveis em vez de lugares mutáveis."
+              }
+            ]
           },
           {
             "id": "cc-paradigmas-6",
             "t": "Avaliação adiada e programação funcional",
             "d": "Iteradores, geradores e streams. Depois, programação funcional pura com dados imutáveis e tipos algébricos.",
             "onde": "SICP, 3.5; CS61A, aulas 22–23 e 27–29",
-            "fazer": "Lab 7 (Iterators and Generators) e HW7 (Gleam) do CS61A"
+            "fazer": "Lab 7 (Iterators and Generators) e HW7 (Gleam) do CS61A",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Can Programming Be Liberated from the von Neumann Style? A Functional Style and Its Algebra of Programs",
+                "a": "John Backus",
+                "ano": 1978,
+                "url": "https://www.cs.cmu.edu/~crary/819-f09/Backus78.pdf",
+                "nota": "A palestra do prêmio Turing que defendeu a programação funcional como alternativa."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Why Functional Programming Matters",
+                "a": "John Hughes",
+                "ano": 1990,
+                "url": "https://www.cs.kent.ac.uk/people/staff/dat/miranda/whyfp90.pdf",
+                "nota": "Mostra que funções de ordem superior e avaliação preguiçosa são ferramentas de modularidade."
+              }
+            ]
           },
           {
             "id": "cc-paradigmas-7",
             "t": "Interpretadores",
             "d": "Ler e avaliar um programa: análise sintática, eval e apply, e o avaliador metacircular.",
             "onde": "SICP, 4.1; CS61A, aula 30",
-            "fazer": "HW8 (Interpreters) do CS61A"
+            "fazer": "HW8 (Interpreters) do CS61A",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I",
+                "a": "John McCarthy",
+                "ano": 1960,
+                "url": "https://www-formal.stanford.edu/jmc/recursive.pdf",
+                "nota": "O artigo que criou o Lisp e definiu eval em termos da própria linguagem."
+              },
+              {
+                "tipo": "prática",
+                "t": "Build Your Own Lisp",
+                "a": "Daniel Holden",
+                "url": "https://buildyourownlisp.com/",
+                "nota": "Constrói um interpretador de Lisp em C, do parser à avaliação."
+              }
+            ]
           },
           {
             "id": "cc-paradigmas-8",
@@ -264,13 +503,23 @@ window.TRILHAS = [
             "a": "Nisan e Schocken",
             "isbn": "9780262539807",
             "url": "https://www.nand2tetris.org",
-            "nota": "2ª ed. Os projetos do nand2tetris são gratuitos."
+            "nota": "2ª ed. Os projetos do nand2tetris são gratuitos.",
+            "tipo": "livro"
           },
           {
             "t": "Computer Organization and Design RISC-V Edition",
             "a": "Patterson e Hennessy",
             "isbn": "9780128203316",
-            "nota": "2ª ed. A Unicamp (MC404) cita a edição MIPS."
+            "nota": "2ª ed. A Unicamp (MC404) cita a edição MIPS.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Code: The Hidden Language of Computer Hardware and Software",
+            "a": "Charles Petzold",
+            "isbn": "9780137909100",
+            "url": "https://www.codehiddenlanguage.com/",
+            "nota": "2ª ed. Leitura leve que vai de relés a um processador inteiro, boa companhia para os passos 1 a 5.",
+            "tipo": "livro"
           }
         ],
         "passos": [
@@ -279,7 +528,16 @@ window.TRILHAS = [
             "t": "Lógica booleana e portas",
             "d": "Funções booleanas, tabelas-verdade e como construir todas as portas a partir de Nand.",
             "onde": "Nisan e Schocken, cap. 1; Patterson e Hennessy, apêndice A (The Basics of Logic Design)",
-            "fazer": "Projeto 1 do nand2tetris (Boolean Logic)"
+            "fazer": "Projeto 1 do nand2tetris (Boolean Logic)",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "NandGame",
+                "a": "NandGame",
+                "url": "https://nandgame.com/",
+                "nota": "Monta no navegador as portas, a ULA e a memória a partir de Nand, como no nand2tetris."
+              }
+            ]
           },
           {
             "id": "cc-arquitetura-2",
@@ -307,7 +565,24 @@ window.TRILHAS = [
             "t": "A CPU e o computador",
             "d": "Montar o caminho de dados e o controle de um processador de ciclo único e ligá-lo à memória.",
             "onde": "Nisan e Schocken, cap. 5; Patterson e Hennessy, 4.1–4.4",
-            "fazer": "Projeto 5 do nand2tetris (Computer Architecture)"
+            "fazer": "Projeto 5 do nand2tetris (Computer Architecture)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "First Draft of a Report on the EDVAC",
+                "a": "John von Neumann",
+                "ano": 1945,
+                "url": "https://web.mit.edu/sts.035/www/PDFs/edvac.pdf",
+                "nota": "O relatório que descreve o computador de programa armazenado que ainda usamos."
+              },
+              {
+                "tipo": "prática",
+                "t": "Turing Complete",
+                "a": "Turing Complete",
+                "url": "https://turingcomplete.game/",
+                "nota": "Jogo em que se projeta um processador completo, das portas ao assembly próprio."
+              }
+            ]
           },
           {
             "id": "cc-arquitetura-6",
@@ -321,7 +596,17 @@ window.TRILHAS = [
             "t": "Pipeline e hazards",
             "d": "Como o pipeline aumenta a vazão, e como hazards de dados e de controle são tratados com forwarding, stalls e predição.",
             "onde": "Patterson e Hennessy, 4.6–4.9",
-            "fazer": "Exercícios do fim do cap. 4 de Patterson e Hennessy"
+            "fazer": "Exercícios do fim do cap. 4 de Patterson e Hennessy",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities",
+                "a": "Gene Amdahl",
+                "ano": 1967,
+                "url": "https://jeewhanchoi.github.io/uocis531f23/Amdahl.pdf",
+                "nota": "Origem da lei de Amdahl, que limita o ganho de qualquer melhoria parcial de desempenho."
+              }
+            ]
           },
           {
             "id": "cc-arquitetura-8",
@@ -348,7 +633,23 @@ window.TRILHAS = [
             "a": "Bryant e O'Hallaron",
             "isbn": "9780134092669",
             "url": "https://www.cs.cmu.edu/~213/",
-            "nota": "3ª ed. Livro da CMU 15-213 e da Unicamp (MC404)."
+            "nota": "3ª ed. Livro da CMU 15-213 e da Unicamp (MC404).",
+            "tipo": "livro"
+          },
+          {
+            "t": "The C Programming Language",
+            "a": "Kernighan e Ritchie",
+            "isbn": "9780131103627",
+            "nota": "2ª ed. O C usado nos labs do 15-213, explicado pelos autores da linguagem.",
+            "tipo": "livro"
+          },
+          {
+            "t": "The Missing Semester of Your CS Education",
+            "a": "MIT",
+            "tipo": "aulas",
+            "url": "https://missing.csail.mit.edu/",
+            "livre": true,
+            "nota": "Shell, depurador, profiler e outras ferramentas que os labs do 15-213 pressupõem."
           }
         ],
         "passos": [
@@ -357,7 +658,17 @@ window.TRILHAS = [
             "t": "Bits, bytes e inteiros",
             "d": "Representação de inteiros com e sem sinal, operações bit a bit, overflow e conversões.",
             "onde": "CS:APP, 2.1–2.3; CMU 15-213, aula 2",
-            "fazer": "datalab do 15-213"
+            "fazer": "datalab do 15-213",
+            "comp": [
+              {
+                "tipo": "post",
+                "t": "The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets (No Excuses!)",
+                "a": "Joel Spolsky",
+                "ano": 2003,
+                "url": "https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/",
+                "nota": "Completa a representação de dados com texto: o que são code points e como UTF-8 os codifica."
+              }
+            ]
           },
           {
             "id": "cc-sistemas-2",
@@ -384,7 +695,33 @@ window.TRILHAS = [
             "t": "Hierarquia de memória, caches e otimização",
             "d": "Localidade, organização de caches e como escrever código que aproveita a cache e o processador.",
             "onde": "CS:APP, cap. 5 e 6.1–6.7; CMU 15-213, aulas 9–10 e 15",
-            "fazer": "cachelab do 15-213"
+            "fazer": "cachelab do 15-213",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "CPU Caches and Why You Care",
+                "a": "Scott Meyers",
+                "ano": 2014,
+                "url": "https://www.youtube.com/watch?v=WDIkqP4JbkE",
+                "nota": "Exemplos concretos de como o acesso à cache muda o tempo de programas comuns."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Data-Oriented Design and C++",
+                "a": "Mike Acton",
+                "ano": 2014,
+                "url": "https://www.youtube.com/watch?v=rX0ItVEVjHc",
+                "nota": "Defende organizar os dados pelo jeito que o hardware os lê, não pelo modelo de objetos."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Designs, Lessons and Advice from Building Large Distributed Systems",
+                "a": "Jeff Dean",
+                "ano": 2009,
+                "url": "https://www.cs.cornell.edu/projects/ladis2009/talks/dean-keynote-ladis2009.pdf",
+                "nota": "Traz a tabela de latências de cache, memória, disco e rede que vale saber de cor."
+              }
+            ]
           },
           {
             "id": "cc-sistemas-6",
@@ -405,7 +742,16 @@ window.TRILHAS = [
             "t": "E/S, programação de rede e concorrência",
             "d": "E/S do Unix, sockets e um servidor web simples, threads, sincronização e paralelismo.",
             "onde": "CS:APP, cap. 10–12; CMU 15-213, aulas 18–24",
-            "fazer": "proxylab do 15-213"
+            "fazer": "proxylab do 15-213",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Build Your Own Text Editor",
+                "a": "snaptoken, a partir do kilo de antirez",
+                "url": "https://viewsourcecode.org/snaptoken/kilo/",
+                "nota": "Um editor em C de cerca de mil linhas, construído passo a passo sobre E/S do Unix e o terminal."
+              }
+            ]
           }
         ],
         "base": [
@@ -422,13 +768,30 @@ window.TRILHAS = [
             "a": "Remzi e Andrea Arpaci-Dusseau",
             "isbn": "9781985086593",
             "livre": true,
-            "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+            "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+            "tipo": "livro"
           },
           {
             "t": "MIT 6.1810 e o livro do xv6",
             "a": "MIT",
             "livre": true,
-            "url": "https://pdos.csail.mit.edu/6.1810/"
+            "url": "https://pdos.csail.mit.edu/6.1810/",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Modern Operating Systems",
+            "a": "Tanenbaum e Bos",
+            "isbn": "9780133591620",
+            "nota": "4ª ed. Visão mais ampla e descritiva que o OSTEP, com estudos de caso de Linux e Windows.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Writing an OS in Rust",
+            "a": "Philipp Oppermann",
+            "tipo": "aulas",
+            "url": "https://os.phil-opp.com/",
+            "livre": true,
+            "nota": "Um kernel pequeno para x86-64 escrito do zero, com cada etapa explicada."
           }
         ],
         "passos": [
@@ -437,7 +800,25 @@ window.TRILHAS = [
             "t": "Processos e chamadas de sistema",
             "d": "O que é um processo, fork, exec e wait, e como o kernel retoma o controle com execução direta limitada.",
             "onde": "OSTEP, cap. 4–6; livro do xv6, cap. Operating system interfaces e Operating system organization; MIT 6.1810, aulas 1–4",
-            "fazer": "Labs util e syscall do 6.1810"
+            "fazer": "Labs util e syscall do 6.1810",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The UNIX Time-Sharing System",
+                "a": "Ritchie e Thompson",
+                "ano": 1974,
+                "url": "https://people.eecs.berkeley.edu/~brewer/cs262/unix.pdf",
+                "nota": "Apresenta processos, fork, exec e o sistema de arquivos com a simplicidade que o xv6 copia."
+              },
+              {
+                "tipo": "palestra",
+                "t": "The UNIX System: Making Computers More Productive",
+                "a": "Bell Labs",
+                "ano": 1982,
+                "url": "https://www.youtube.com/watch?v=tc4ROCJYbm0",
+                "nota": "Filme dos Bell Labs em que Ritchie, Thompson e Kernighan mostram o Unix e os pipes."
+              }
+            ]
           },
           {
             "id": "cc-so-2",
@@ -457,14 +838,42 @@ window.TRILHAS = [
             "t": "Traps, faltas de página e swapping",
             "d": "Entrada e saída do kernel, tratamento de faltas de página, copy-on-write e políticas de substituição de páginas.",
             "onde": "OSTEP, cap. 21–23; livro do xv6, cap. Traps and system calls; MIT 6.1810, aulas 6–8",
-            "fazer": "Labs traps e cow do 6.1810"
+            "fazer": "Labs traps e cow do 6.1810",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Working Set Model for Program Behavior",
+                "a": "Peter Denning",
+                "ano": 1968,
+                "url": "https://denninginstitute.com/pjd/PUBS/WSModel_1968.pdf",
+                "nota": "A ideia de conjunto de trabalho explica quando a paginação vira thrashing."
+              }
+            ]
           },
           {
             "id": "cc-so-5",
             "t": "Threads e travas",
             "d": "Threads, condições de corrida, implementação de travas com suporte do hardware e estruturas de dados com travas.",
             "onde": "OSTEP, cap. 26–29; livro do xv6, cap. Locking; MIT 6.1810, aula 12",
-            "fazer": "Lab lock do 6.1810"
+            "fazer": "Lab lock do 6.1810",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Solution of a Problem in Concurrent Programming Control",
+                "a": "Edsger Dijkstra",
+                "ano": 1965,
+                "url": "https://web.cs.wpi.edu/~cs502/cisco11/Papers/Dijkstra_ConcurrentProgrammingControl.pdf",
+                "nota": "Primeira solução publicada para exclusão mútua, em uma página."
+              },
+              {
+                "tipo": "artigo",
+                "t": "How to Make a Multiprocessor Computer That Correctly Executes Multiprocess Programs",
+                "a": "Leslie Lamport",
+                "ano": 1979,
+                "url": "https://lamport.azurewebsites.net/pubs/multi.pdf",
+                "nota": "Define consistência sequencial, o modelo de memória que as travas pressupõem."
+              }
+            ]
           },
           {
             "id": "cc-so-6",
@@ -477,14 +886,42 @@ window.TRILHAS = [
             "t": "Dispositivos de E/S e discos",
             "d": "Interrupções, drivers, DMA, discos rígidos e RAID.",
             "onde": "OSTEP, cap. 36–38; livro do xv6, cap. Interrupts and device drivers; MIT 6.1810, aula 11",
-            "fazer": "Lab net do 6.1810 (driver de rede)"
+            "fazer": "Lab net do 6.1810 (driver de rede)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Case for Redundant Arrays of Inexpensive Disks (RAID)",
+                "a": "Patterson, Gibson e Katz",
+                "ano": 1988,
+                "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/CSD-87-391.pdf",
+                "nota": "O artigo que definiu os níveis de RAID estudados no passo."
+              }
+            ]
           },
           {
             "id": "cc-so-8",
             "t": "Sistemas de arquivos e recuperação de falhas",
             "d": "Arquivos e diretórios, implementação de um sistema de arquivos, FFS, fsck e journaling, e LFS.",
             "onde": "OSTEP, cap. 39–43; livro do xv6, cap. File system; MIT 6.1810, aulas 17–18",
-            "fazer": "Labs fs e mmap do 6.1810"
+            "fazer": "Labs fs e mmap do 6.1810",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Fast File System for UNIX",
+                "a": "McKusick, Joy, Leffler e Fabry",
+                "ano": 1984,
+                "url": "https://people.eecs.berkeley.edu/~brewer/cs262/FFS.pdf",
+                "nota": "Mostra como posicionar dados no disco mudou o desempenho do sistema de arquivos do Unix."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Design and Implementation of a Log-Structured File System",
+                "a": "Rosenblum e Ousterhout",
+                "ano": 1992,
+                "url": "https://people.eecs.berkeley.edu/~brewer/cs262/LFS.pdf",
+                "nota": "Escrever tudo como um log: a alternativa ao FFS que inspirou sistemas de arquivos para SSD."
+              }
+            ]
           }
         ],
         "base": [
@@ -502,27 +939,31 @@ window.TRILHAS = [
             "t": "Computer Networking: A Top-Down Approach",
             "a": "Kurose e Ross",
             "isbn": "9780136680284",
-            "nota": "8ª ed. Livro-texto da Unicamp (MC832). A USP (MAC0352) lista a 6ª ed."
+            "nota": "8ª ed. Livro-texto da Unicamp (MC832). A USP (MAC0352) lista a 6ª ed.",
+            "tipo": "livro"
           },
           {
             "t": "CS144 Introduction to Computer Networking",
             "a": "Stanford",
             "livre": true,
             "url": "https://cs144.github.io/",
-            "nota": "Checkpoints em C++ em que se constrói um TCP e um roteador IP."
+            "nota": "Checkpoints em C++ em que se constrói um TCP e um roteador IP.",
+            "tipo": "aulas"
           },
           {
             "t": "Wireshark Labs e programming assignments",
             "a": "Kurose e Ross",
             "livre": true,
             "url": "https://gaia.cs.umass.edu/kurose_ross/wireshark.php",
-            "nota": "Laboratórios dos autores do livro, um por camada."
+            "nota": "Laboratórios dos autores do livro, um por camada.",
+            "tipo": "site"
           },
           {
             "t": "Unix Network Programming, Vol. 1",
             "a": "Stevens, Fenner e Rudoff",
             "isbn": "9780131411555",
-            "nota": "3ª ed. Bibliografia básica da USP (MAC0352) para sockets."
+            "nota": "3ª ed. Bibliografia básica da USP (MAC0352) para sockets.",
+            "tipo": "livro"
           }
         ],
         "passos": [
@@ -531,14 +972,50 @@ window.TRILHAS = [
             "t": "Visão geral da Internet",
             "d": "Borda e núcleo da rede, comutação de pacotes, atraso, perda e vazão, e o modelo em camadas com encapsulamento.",
             "onde": "Kurose e Ross, 1.1–1.5; Stanford CS144, aulas de introdução e de datagramas e encapsulamento",
-            "fazer": "Wireshark Lab Getting Started do Kurose e Ross"
+            "fazer": "Wireshark Lab Getting Started do Kurose e Ross",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "On Distributed Communications: I. Introduction to Distributed Communications Networks",
+                "a": "Paul Baran (RAND)",
+                "ano": 1964,
+                "url": "https://www.rand.org/pubs/research_memoranda/RM3420.html",
+                "nota": "A proposta de redes distribuídas com comutação de pacotes que antecede a ARPANET."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A Protocol for Packet Network Intercommunication",
+                "a": "Cerf e Kahn",
+                "ano": 1974,
+                "url": "https://www.cs.princeton.edu/courses/archive/fall06/cos561/papers/cerf74.pdf",
+                "nota": "O desenho original do TCP para interligar redes diferentes."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Design Philosophy of the DARPA Internet Protocols",
+                "a": "David Clark",
+                "ano": 1988,
+                "url": "http://ccr.sigcomm.org/archive/1995/jan95/ccr-9501-clark.pdf",
+                "nota": "Explica as prioridades por trás da arquitetura da Internet e o que ficou de fora."
+              }
+            ]
           },
           {
             "id": "cc-redes-2",
             "t": "Camada de aplicação",
             "d": "Arquitetura cliente-servidor e P2P, HTTP, e-mail, DNS e redes de distribuição de conteúdo.",
             "onde": "Kurose e Ross, 2.1–2.6",
-            "fazer": "Wireshark Labs HTTP e DNS do Kurose e Ross"
+            "fazer": "Wireshark Labs HTTP e DNS do Kurose e Ross",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Development of the Domain Name System",
+                "a": "Mockapetris e Dunlap",
+                "ano": 1988,
+                "url": "https://www.cs.cornell.edu/people/egs/615/mockapetris.pdf",
+                "nota": "Os autores do DNS contam as decisões de projeto e o que aprenderam ao implantá-lo."
+              }
+            ]
           },
           {
             "id": "cc-redes-3",
@@ -552,14 +1029,34 @@ window.TRILHAS = [
             "t": "Transporte sem conexão e transferência confiável",
             "d": "Multiplexação, UDP e os princípios de entrega confiável: números de sequência, confirmações, temporizadores e janelas.",
             "onde": "Kurose e Ross, 3.1–3.4; Stanford CS144, aula Reliability from unreliability",
-            "fazer": "Checkpoint 1 do CS144 (montar o fluxo de bytes a partir de pedaços)"
+            "fazer": "Checkpoint 1 do CS144 (montar o fluxo de bytes a partir de pedaços)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "End-to-End Arguments in System Design",
+                "a": "Saltzer, Reed e Clark",
+                "ano": 1984,
+                "url": "https://web.mit.edu/Saltzer/www/publications/endtoend/endtoend.pdf",
+                "nota": "Por que a confiabilidade fica nas pontas e não no núcleo da rede."
+              }
+            ]
           },
           {
             "id": "cc-redes-5",
             "t": "TCP e controle de congestionamento",
             "d": "Conexão TCP, controle de fluxo, estimativa de RTT, princípios de controle de congestionamento e os algoritmos do TCP.",
             "onde": "Kurose e Ross, 3.5–3.7; Stanford CS144, aulas TCP I, TCP Particulars e as três de congestion control",
-            "fazer": "Checkpoints 2 e 3 do CS144 (receptor e emissor TCP) e Wireshark Lab TCP"
+            "fazer": "Checkpoints 2 e 3 do CS144 (receptor e emissor TCP) e Wireshark Lab TCP",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Congestion Avoidance and Control",
+                "a": "Van Jacobson",
+                "ano": 1988,
+                "url": "https://ee.lbl.gov/papers/congavoid.pdf",
+                "nota": "O artigo que salvou a Internet do colapso por congestionamento e deu origem ao controle do TCP."
+              }
+            ]
           },
           {
             "id": "cc-redes-6",
@@ -573,14 +1070,42 @@ window.TRILHAS = [
             "t": "Camada de rede: plano de controle",
             "d": "Algoritmos de roteamento por estado de enlace e vetor de distâncias, OSPF, BGP e ICMP.",
             "onde": "Kurose e Ross, 5.1–5.4 e 5.6; Stanford CS144, aula Routing",
-            "fazer": "Distance Vector Algorithm e Traceroute Lab dos programming assignments do Kurose e Ross"
+            "fazer": "Distance Vector Algorithm e Traceroute Lab dos programming assignments do Kurose e Ross",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "OpenFlow: Enabling Innovation in Campus Networks",
+                "a": "McKeown e outros",
+                "ano": 2008,
+                "url": "http://ccr.sigcomm.org/online/files/p69-v38n2n-mckeown.pdf",
+                "nota": "Separa o plano de controle do plano de dados, a base das redes definidas por software."
+              },
+              {
+                "tipo": "post",
+                "t": "More details about the October 4 outage",
+                "a": "Engineering at Meta",
+                "ano": 2021,
+                "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+                "nota": "Um erro de configuração no backbone retirou as rotas BGP e derrubou o Facebook inteiro."
+              }
+            ]
           },
           {
             "id": "cc-redes-8",
             "t": "Camada de enlace e redes sem fio",
             "d": "Detecção de erros, acesso múltiplo, Ethernet, ARP, switches e VLANs, e o funcionamento das redes Wi-Fi e celulares.",
             "onde": "Kurose e Ross, 6.1–6.4, 6.7 e 7.1–7.4",
-            "fazer": "Checkpoint 5 do CS144 (interface de rede com ARP) e Wireshark Labs Ethernet and ARP e 802.11 WiFi"
+            "fazer": "Checkpoint 5 do CS144 (interface de rede com ARP) e Wireshark Labs Ethernet and ARP e 802.11 WiFi",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Ethernet: Distributed Packet Switching for Local Computer Networks",
+                "a": "Metcalfe e Boggs",
+                "ano": 1976,
+                "url": "https://www.cl.cam.ac.uk/teaching/0708/DigiCommI/metcalfe1976ethernet.pdf",
+                "nota": "O artigo original da Ethernet, com a detecção de colisão e o acesso múltiplo vistos no passo."
+              }
+            ]
           },
           {
             "id": "cc-redes-9",
@@ -613,13 +1138,30 @@ window.TRILHAS = [
             "a": "Michael Sipser",
             "isbn": "9781133187790",
             "url": "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/",
-            "nota": "3ª ed. A USP (MAC0414) usa. Aulas do próprio Sipser grátis no MIT 18.404J."
+            "nota": "3ª ed. A USP (MAC0414) usa. Aulas do próprio Sipser grátis no MIT 18.404J.",
+            "tipo": "livro"
           },
           {
             "t": "Theory of Computation",
             "a": "Jim Hefferon",
             "livre": true,
-            "url": "https://hefferon.net/computation/"
+            "url": "https://hefferon.net/computation/",
+            "tipo": "livro"
+          },
+          {
+            "t": "Gödel, Escher, Bach: An Eternal Golden Braid",
+            "a": "Douglas Hofstadter",
+            "isbn": "9780465026562",
+            "nota": "Leitura paralela, não técnica, sobre autorreferência, sistemas formais e computabilidade.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Computer Science: Algorithms, Theory, and Machines",
+            "a": "Sedgewick e Wayne (Princeton, Coursera)",
+            "tipo": "aulas",
+            "url": "https://www.coursera.org/learn/cs-algorithms-theory-machines",
+            "livre": true,
+            "nota": "Uma visão mais aplicada de máquinas de Turing, universalidade e intratabilidade."
           }
         ],
         "passos": [
@@ -628,7 +1170,16 @@ window.TRILHAS = [
             "t": "Linguagens regulares",
             "d": "Autômatos finitos determinísticos e não determinísticos, expressões regulares, a equivalência entre eles e o lema do bombeamento.",
             "onde": "Sipser, 1.1–1.4; MIT 18.404J, aulas 1–3; Hefferon, parte Automata",
-            "fazer": "Exercícios e problemas do cap. 1 de Sipser"
+            "fazer": "Exercícios e problemas do cap. 1 de Sipser",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Regex Crossword",
+                "a": "Regex Crossword",
+                "url": "https://regexcrossword.com/",
+                "nota": "Quebra-cabeças que treinam ler expressões regulares como descrições de linguagens."
+              }
+            ]
           },
           {
             "id": "cc-teoria-2",
@@ -641,7 +1192,17 @@ window.TRILHAS = [
             "id": "cc-teoria-3",
             "t": "Máquinas de Turing e a tese de Church-Turing",
             "d": "Definição formal da máquina de Turing, variantes equivalentes e o que conta como algoritmo.",
-            "onde": "Sipser, 3.1–3.3; MIT 18.404J, aulas 5–6; Hefferon, parte Mechanical Computation"
+            "onde": "Sipser, 3.1–3.3; MIT 18.404J, aulas 5–6; Hefferon, parte Mechanical Computation",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "On Computable Numbers, with an Application to the Entscheidungsproblem",
+                "a": "Alan Turing",
+                "ano": 1936,
+                "url": "https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf",
+                "nota": "Onde a máquina de Turing e a máquina universal são definidas."
+              }
+            ]
           },
           {
             "id": "cc-teoria-4",
@@ -667,7 +1228,17 @@ window.TRILHAS = [
             "t": "NP-completude",
             "d": "O teorema de Cook-Levin e provas de NP-completude por redução a partir de SAT.",
             "onde": "Sipser, 7.4–7.5; MIT 18.404J, aulas 15–16; Hefferon, parte Computational Complexity",
-            "fazer": "Exercícios e problemas do cap. 7 de Sipser"
+            "fazer": "Exercícios e problemas do cap. 7 de Sipser",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Complexity of Theorem-Proving Procedures",
+                "a": "Stephen Cook",
+                "ano": 1971,
+                "url": "https://www.cs.toronto.edu/~sacook/homepage/1971.pdf",
+                "nota": "O artigo que provou que SAT é NP-completo, base do teorema de Cook-Levin."
+              }
+            ]
           },
           {
             "id": "cc-teoria-8",
@@ -694,13 +1265,22 @@ window.TRILHAS = [
             "a": "Robert Nystrom",
             "isbn": "9780990582939",
             "livre": true,
-            "url": "https://craftinginterpreters.com"
+            "url": "https://craftinginterpreters.com",
+            "tipo": "livro"
           },
           {
             "t": "Engineering a Compiler",
             "a": "Cooper e Torczon",
             "isbn": "9780128154120",
-            "nota": "3ª ed. A Unicamp (MC921) cita a 2ª."
+            "nota": "3ª ed. A Unicamp (MC921) cita a 2ª.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Compilers: Principles, Techniques, and Tools",
+            "a": "Aho, Lam, Sethi e Ullman",
+            "isbn": "9780321486813",
+            "nota": "2ª ed. O livro do dragão, referência clássica para análise léxica, sintática e otimização.",
+            "tipo": "livro"
           }
         ],
         "passos": [
@@ -708,7 +1288,17 @@ window.TRILHAS = [
             "id": "cc-compiladores-1",
             "t": "Estrutura de um compilador",
             "d": "As fases de um compilador e de um interpretador, e a linguagem Lox usada no resto do percurso.",
-            "onde": "Cooper e Torczon, cap. 1; Nystrom, cap. 1–3"
+            "onde": "Cooper e Torczon, cap. 1; Nystrom, cap. 1–3",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Growing a Language",
+                "a": "Guy Steele",
+                "ano": 1998,
+                "url": "https://www.youtube.com/watch?v=_ahvzDzKdB0",
+                "nota": "Uma palestra sobre projeto de linguagens que demonstra a própria tese na forma."
+              }
+            ]
           },
           {
             "id": "cc-compiladores-2",
@@ -735,7 +1325,25 @@ window.TRILHAS = [
             "id": "cc-compiladores-5",
             "t": "Análise semântica e escopo",
             "d": "Tabelas de símbolos, resolução de nomes e tradução dirigida pela sintaxe.",
-            "onde": "Cooper e Torczon, cap. 5; Nystrom, cap. 11"
+            "onde": "Cooper e Torczon, cap. 5; Nystrom, cap. 11",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Fundamental Concepts in Programming Languages",
+                "a": "Christopher Strachey",
+                "ano": 1967,
+                "url": "https://www.cs.cmu.edu/~crary/819-f09/Strachey67.pdf",
+                "nota": "Introduz l-values, r-values e os tipos de polimorfismo usados até hoje."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A Theory of Type Polymorphism in Programming",
+                "a": "Robin Milner",
+                "ano": 1978,
+                "url": "https://homepages.inf.ed.ac.uk/wadler/papers/papers-we-love/milner-type-polymorphism.pdf",
+                "nota": "A inferência de tipos de Hindley-Milner, um passo além da análise semântica do Lox."
+              }
+            ]
           },
           {
             "id": "cc-compiladores-6",
@@ -773,14 +1381,23 @@ window.TRILHAS = [
             "t": "Database System Concepts",
             "a": "Silberschatz, Korth e Sudarshan",
             "isbn": "9780078022159",
-            "nota": "7ª ed."
+            "nota": "7ª ed.",
+            "tipo": "livro"
           },
           {
             "t": "CMU 15-445",
             "a": "Carnegie Mellon",
             "livre": true,
             "url": "https://15445.courses.cs.cmu.edu/",
-            "nota": "Aulas gravadas."
+            "nota": "Aulas gravadas.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Designing Data-Intensive Applications",
+            "a": "Kleppmann e Riccomini",
+            "url": "https://dataintensive.net/",
+            "nota": "2ª ed. Os capítulos de armazenamento e de transações complementam os passos 4 a 8.",
+            "tipo": "site"
           }
         ],
         "passos": [
@@ -788,14 +1405,33 @@ window.TRILHAS = [
             "id": "cc-bd-1",
             "t": "Modelo relacional e álgebra relacional",
             "d": "Relações, esquemas, chaves e os operadores da álgebra relacional.",
-            "onde": "Silberschatz, cap. 1–2; CMU 15-445, aula 1"
+            "onde": "Silberschatz, cap. 1–2; CMU 15-445, aula 1",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Relational Model of Data for Large Shared Data Banks",
+                "a": "Edgar Codd",
+                "ano": 1970,
+                "url": "https://www.seas.upenn.edu/~zives/03f/cis550/codd.pdf",
+                "nota": "O artigo que criou o modelo relacional, com a motivação da independência de dados."
+              }
+            ]
           },
           {
             "id": "cc-bd-2",
             "t": "SQL",
             "d": "Consultas, junções, agregação, subconsultas, visões, restrições de integridade, funções, gatilhos e consultas recursivas.",
             "onde": "Silberschatz, cap. 3–5; CMU 15-445, aula 2",
-            "fazer": "Homework 1 (SQL) do 15-445"
+            "fazer": "Homework 1 (SQL) do 15-445",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "PostgreSQL Exercises",
+                "a": "Alisdair Owens",
+                "url": "https://pgexercises.com/",
+                "nota": "Exercícios de SQL sobre um único esquema, das consultas simples às recursivas."
+              }
+            ]
           },
           {
             "id": "cc-bd-3",
@@ -815,28 +1451,91 @@ window.TRILHAS = [
             "t": "Índices",
             "d": "Tabelas de hash, árvores B+ e controle de concorrência em índices.",
             "onde": "Silberschatz, 14.1–14.5; CMU 15-445, aulas 7–10",
-            "fazer": "Project 2 (Database Index) e Homework 3 do 15-445"
+            "fazer": "Project 2 (Database Index) e Homework 3 do 15-445",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Organization and Maintenance of Large Ordered Indices",
+                "a": "Bayer e McCreight",
+                "ano": 1972,
+                "url": "https://infolab.usc.edu/csci585/Spring2010/den_ar/indexing.pdf",
+                "nota": "Onde a árvore B foi apresentada."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Log-Structured Merge-Tree (LSM-Tree)",
+                "a": "O'Neil, Cheng, Gawlick e O'Neil",
+                "ano": 1996,
+                "url": "https://www.cs.umb.edu/~poneil/lsmtree.pdf",
+                "nota": "A alternativa à árvore B para cargas com muita escrita, usada em RocksDB e Cassandra."
+              },
+              {
+                "tipo": "prática",
+                "t": "Use The Index, Luke!",
+                "a": "Markus Winand",
+                "url": "https://use-the-index-luke.com/",
+                "nota": "Guia prático de como índices B-tree afetam cada consulta SQL."
+              }
+            ]
           },
           {
             "id": "cc-bd-6",
             "t": "Processamento e otimização de consultas",
             "d": "Ordenação, algoritmos de junção, modelos de execução e escolha de planos por custo.",
             "onde": "Silberschatz, cap. 15–16; CMU 15-445, aulas 11–17",
-            "fazer": "Project 3 (Query Execution) e Homework 4 do 15-445"
+            "fazer": "Project 3 (Query Execution) e Homework 4 do 15-445",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Access Path Selection in a Relational Database Management System",
+                "a": "Selinger e outros",
+                "ano": 1979,
+                "url": "https://courses.cs.duke.edu/compsci516/cps216/spring03/papers/selinger-etal-1979.pdf",
+                "nota": "O otimizador do System R, que definiu a escolha de planos por custo."
+              }
+            ]
           },
           {
             "id": "cc-bd-7",
             "t": "Transações e controle de concorrência",
             "d": "Propriedades ACID, serializabilidade, travamento em duas fases, ordenação por timestamp e MVCC.",
             "onde": "Silberschatz, cap. 17–18; CMU 15-445, aulas 18–21",
-            "fazer": "Project 4 (Concurrency Control) e Homework 5 do 15-445"
+            "fazer": "Project 4 (Concurrency Control) e Homework 5 do 15-445",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Critique of ANSI SQL Isolation Levels",
+                "a": "Berenson e outros",
+                "ano": 1995,
+                "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tr-95-51.pdf",
+                "nota": "Mostra que os níveis de isolamento do padrão SQL são ambíguos e define o snapshot isolation."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Transactions: Myths, Surprises and Opportunities",
+                "a": "Martin Kleppmann",
+                "ano": 2015,
+                "url": "https://www.youtube.com/watch?v=5ZjhNTM8XU8",
+                "nota": "O que ACID e os níveis de isolamento garantem de fato nos bancos que usamos."
+              }
+            ]
           },
           {
             "id": "cc-bd-8",
             "t": "Recuperação",
             "d": "Logging, checkpoints e o algoritmo ARIES.",
             "onde": "Silberschatz, 19.1–19.9; CMU 15-445, aulas 22–23",
-            "fazer": "Homework 6 (Recovery) do 15-445"
+            "fazer": "Homework 6 (Recovery) do 15-445",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "ARIES: A Transaction Recovery Method Supporting Fine-Granularity Locking and Partial Rollbacks Using Write-Ahead Logging",
+                "a": "Mohan e outros",
+                "ano": 1992,
+                "url": "https://cs.stanford.edu/people/chrismre/cs345/rl/aries.pdf",
+                "nota": "O texto original do algoritmo de recuperação estudado no passo, com todos os detalhes."
+              }
+            ]
           }
         ],
         "base": [
@@ -856,20 +1555,23 @@ window.TRILHAS = [
             "isbn": "9789081540636",
             "livre": true,
             "url": "https://www.distributed-systems.net/index.php/books/ds4/",
-            "nota": "4ª ed. Cópia digital gratuita."
+            "nota": "4ª ed. Cópia digital gratuita.",
+            "tipo": "livro"
           },
           {
             "t": "Designing Data-Intensive Applications",
             "a": "Kleppmann e Riccomini",
             "isbn": "9781098119065",
-            "nota": "2ª ed."
+            "nota": "2ª ed.",
+            "tipo": "livro"
           },
           {
             "t": "MIT 6.5840",
             "a": "MIT",
             "livre": true,
             "url": "https://pdos.csail.mit.edu/6.824/",
-            "nota": "Laboratórios públicos."
+            "nota": "Laboratórios públicos.",
+            "tipo": "aulas"
           }
         ],
         "passos": [
@@ -878,41 +1580,124 @@ window.TRILHAS = [
             "t": "Modelo de sistema, RPC e threads",
             "d": "O que torna um sistema distribuído difícil, comunicação por RPC e o uso de threads para lidar com concorrência e espera.",
             "onde": "MIT 6.5840, aulas 1–2; van Steen e Tanenbaum, cap. 1 (Introduction) e capítulo Communication",
-            "fazer": "Lab 1 (MapReduce) do 6.5840"
+            "fazer": "Lab 1 (MapReduce) do 6.5840",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Implementing Remote Procedure Calls",
+                "a": "Birrell e Nelson",
+                "ano": 1984,
+                "url": "https://www.cs.princeton.edu/courses/archive/fall03/cs518/papers/rpc.pdf",
+                "nota": "O desenho de RPC que serviu de modelo para quase todos os sistemas posteriores."
+              }
+            ]
           },
           {
             "id": "cc-distribuidos-2",
             "t": "Tempo e coordenação",
             "d": "Sincronização de relógios, relógios lógicos e vetoriais, exclusão mútua distribuída e eleição de líder.",
-            "onde": "van Steen e Tanenbaum, capítulo Coordination"
+            "onde": "van Steen e Tanenbaum, capítulo Coordination",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Time, Clocks, and the Ordering of Events in a Distributed System",
+                "a": "Leslie Lamport",
+                "ano": 1978,
+                "url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf",
+                "nota": "Define a relação aconteceu-antes e os relógios lógicos do passo."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Distributed Snapshots: Determining Global States of Distributed Systems",
+                "a": "Chandy e Lamport",
+                "ano": 1985,
+                "url": "https://lamport.azurewebsites.net/pubs/chandy.pdf",
+                "nota": "Como capturar um estado global consistente sem parar o sistema."
+              }
+            ]
           },
           {
             "id": "cc-distribuidos-3",
             "t": "Replicação e tolerância a falhas",
             "d": "Modelos de falha, replicação primário-backup e um sistema de arquivos distribuído real.",
             "onde": "MIT 6.5840, aula 3 (GFS); van Steen e Tanenbaum, capítulo sobre tolerância a falhas",
-            "fazer": "Lab 2 (Key/Value server) do 6.5840"
+            "fazer": "Lab 2 (Key/Value server) do 6.5840",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Implementing Fault-Tolerant Services Using the State Machine Approach: A Tutorial",
+                "a": "Fred Schneider",
+                "ano": 1990,
+                "url": "https://www.cs.cornell.edu/fbs/publications/SMSurvey.pdf",
+                "nota": "Explica a replicação de máquinas de estado, a ideia por trás de Raft e Paxos."
+              },
+              {
+                "tipo": "prática",
+                "t": "Gossip Glomers",
+                "a": "Fly.io e Kyle Kingsbury",
+                "url": "https://fly.io/dist-sys/",
+                "nota": "Desafios de broadcast, contadores e logs replicados testados com o Maelstrom, que injeta partições e falhas."
+              }
+            ]
           },
           {
             "id": "cc-distribuidos-4",
             "t": "Consenso",
             "d": "Paxos e Raft: eleição, replicação do log, persistência e snapshots.",
             "onde": "MIT 6.5840, aulas 4, 6 e 7",
-            "fazer": "Lab 3 (Raft) do 6.5840"
+            "fazer": "Lab 3 (Raft) do 6.5840",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Impossibility of Distributed Consensus with One Faulty Process",
+                "a": "Fischer, Lynch e Paterson",
+                "ano": 1985,
+                "url": "https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf",
+                "nota": "O resultado FLP: sem hipóteses de tempo, consenso não é garantido com uma única falha."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Paxos Made Simple",
+                "a": "Leslie Lamport",
+                "ano": 2001,
+                "url": "https://lamport.azurewebsites.net/pubs/paxos-simple.pdf",
+                "nota": "O Paxos explicado em linguagem direta pelo próprio autor, bom para comparar com o Raft."
+              }
+            ]
           },
           {
             "id": "cc-distribuidos-5",
             "t": "Consistência",
             "d": "Linearizabilidade e modelos mais fracos, e como o ZooKeeper e a replicação em cadeia os oferecem.",
             "onde": "MIT 6.5840, aulas 8–9 e 13; van Steen e Tanenbaum, capítulo sobre consistência e replicação; Kleppmann e Riccomini, capítulo sobre consistência e consenso",
-            "fazer": "Lab 4 (KV Raft) do 6.5840"
+            "fazer": "Lab 4 (KV Raft) do 6.5840",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Linearizability: A Correctness Condition for Concurrent Objects",
+                "a": "Herlihy e Wing",
+                "ano": 1990,
+                "url": "https://cs.brown.edu/~mph/HerlihyW90/p463-herlihy.pdf",
+                "nota": "A definição formal do modelo de consistência mais forte visto no passo."
+              }
+            ]
           },
           {
             "id": "cc-distribuidos-6",
             "t": "Particionamento",
             "d": "Dividir dados entre grupos de réplicas e mover partições sem perder consistência.",
             "onde": "Kleppmann e Riccomini, capítulo sobre particionamento (sharding)",
-            "fazer": "Lab 5 (Sharded KV) do 6.5840"
+            "fazer": "Lab 5 (Sharded KV) do 6.5840",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Consistent Hashing and Random Trees: Distributed Caching Protocols for Relieving Hot Spots on the World Wide Web",
+                "a": "Karger e outros",
+                "ano": 1997,
+                "url": "https://people.csail.mit.edu/karger/Papers/web.pdf",
+                "nota": "Origem do hashing consistente, usado para particionar dados com pouca movimentação."
+              }
+            ]
           },
           {
             "id": "cc-distribuidos-7",
@@ -924,7 +1709,17 @@ window.TRILHAS = [
             "id": "cc-distribuidos-8",
             "t": "Falhas bizantinas e sistemas sem confiança",
             "d": "Consistência fork, blockchains e tolerância a falhas bizantinas.",
-            "onde": "MIT 6.5840, aulas 19–21"
+            "onde": "MIT 6.5840, aulas 19–21",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Byzantine Generals Problem",
+                "a": "Lamport, Shostak e Pease",
+                "ano": 1982,
+                "url": "https://lamport.azurewebsites.net/pubs/byz.pdf",
+                "nota": "Define o problema bizantino e mostra por que são precisos 3f+1 nós."
+              }
+            ]
           }
         ],
         "base": [
@@ -942,14 +1737,16 @@ window.TRILHAS = [
             "t": "MIT 6.858 Computer Systems Security",
             "a": "Nickolai Zeldovich",
             "livre": true,
-            "url": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/"
+            "url": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/",
+            "tipo": "aulas"
           },
           {
             "t": "Security Engineering",
             "a": "Ross Anderson",
             "isbn": "9781119642787",
             "url": "https://www.cl.cam.ac.uk/archive/rja14/book.html",
-            "nota": "3ª ed. Capítulos no site do autor."
+            "nota": "3ª ed. Capítulos no site do autor.",
+            "tipo": "livro"
           }
         ],
         "passos": [
@@ -957,41 +1754,138 @@ window.TRILHAS = [
             "id": "cc-seguranca-1",
             "t": "Modelos de ameaça",
             "d": "Política, modelo de ameaça e mecanismo, e quem são os adversários reais.",
-            "onde": "MIT 6.858, aula 1; Anderson, cap. 1–2"
+            "onde": "MIT 6.858, aula 1; Anderson, cap. 1–2",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Why Do Keynote Speakers Keep Suggesting That Improving Security Is Possible?",
+                "a": "James Mickens",
+                "ano": 2018,
+                "url": "https://www.youtube.com/watch?v=ajGX7odA87k",
+                "nota": "Uma palestra bem-humorada sobre modelos de ameaça mal pensados em sistemas reais."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Reflections on Trusting Trust",
+                "a": "Ken Thompson",
+                "ano": 1984,
+                "url": "https://www.cs.cmu.edu/~rdriley/487/papers/Thompson_1984_ReflectionsonTrustingTrust.pdf",
+                "nota": "Um compilador que se reproduz com uma porta dos fundos mostra até onde vai a base de confiança de um sistema."
+              }
+            ]
           },
           {
             "id": "cc-seguranca-2",
             "t": "Ataques à memória",
             "d": "Sequestro do controle de fluxo por estouro de buffer e as defesas: canários, ASLR e páginas não executáveis.",
             "onde": "MIT 6.858, aulas 2–3",
-            "fazer": "Lab 1 (Buffer Overflows) do 6.858"
+            "fazer": "Lab 1 (Buffer Overflows) do 6.858",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Smashing the Stack for Fun and Profit",
+                "a": "Aleph One",
+                "ano": 1996,
+                "url": "https://phrack.org/issues/49/smashing-the-stack-for-fun-and-profit.html",
+                "nota": "O tutorial clássico de estouro de pilha, útil antes do Lab 1 do 6.858."
+              },
+              {
+                "tipo": "post",
+                "t": "Incident report on memory leak caused by Cloudflare parser bug",
+                "a": "Cloudflare",
+                "ano": 2017,
+                "url": "https://blog.cloudflare.com/incident-report-on-memory-leak-caused-by-cloudflare-parser-bug/",
+                "nota": "Um erro de limite em um parser vazou memória de clientes por meses, o Cloudbleed."
+              },
+              {
+                "tipo": "prática",
+                "t": "pwn.college",
+                "a": "Arizona State University",
+                "url": "https://pwn.college/",
+                "nota": "Desafios guiados de exploração de binários, do shellcode ao kernel."
+              }
+            ]
           },
           {
             "id": "cc-seguranca-3",
             "t": "Isolamento e controle de acesso",
             "d": "Separação de privilégios, capacidades e sandbox de código nativo.",
             "onde": "MIT 6.858, aulas 4, 6 e 7; Anderson, cap. 6 (Access Control)",
-            "fazer": "Lab 2 (Privilege Separation) do 6.858"
+            "fazer": "Lab 2 (Privilege Separation) do 6.858",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Protection of Information in Computer Systems",
+                "a": "Saltzer e Schroeder",
+                "ano": 1975,
+                "url": "https://www.cs.virginia.edu/~evans/cs551/saltzer/",
+                "nota": "Os princípios de projeto seguro, como menor privilégio, que o passo aplica."
+              }
+            ]
           },
           {
             "id": "cc-seguranca-4",
             "t": "Segurança na web",
             "d": "O modelo de segurança do navegador, mesma origem, XSS, CSRF e injeção.",
             "onde": "MIT 6.858, aulas 8, 9 e 11",
-            "fazer": "Labs 5 (Browser Security) e 6 (JavaScript Sandboxing) do 6.858"
+            "fazer": "Labs 5 (Browser Security) e 6 (JavaScript Sandboxing) do 6.858",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Web Security Academy",
+                "a": "PortSwigger",
+                "url": "https://portswigger.net/web-security",
+                "nota": "Laboratórios gratuitos de XSS, CSRF e injeção com explicações de cada ataque."
+              }
+            ]
           },
           {
             "id": "cc-seguranca-5",
             "t": "Análise de programas para achar falhas",
             "d": "Execução simbólica para encontrar entradas que violam propriedades de segurança.",
             "onde": "MIT 6.858, aula 10",
-            "fazer": "Lab 3 (Symbolic Execution) do 6.858"
+            "fazer": "Lab 3 (Symbolic Execution) do 6.858",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "The Science of Insecurity",
+                "a": "Meredith Patterson e Sergey Bratus",
+                "ano": 2011,
+                "url": "https://media.ccc.de/v/28c3-4763-en-the_science_of_insecurity",
+                "nota": "Liga falhas de segurança a parsers de entrada mal especificados, a ideia do LangSec."
+              }
+            ]
           },
           {
             "id": "cc-seguranca-6",
             "t": "Criptografia e protocolos",
             "d": "Primitivas criptográficas e como montar protocolos com elas, até SSL e HTTPS.",
-            "onde": "MIT 6.858, aulas 13–14; Anderson, cap. 4–5"
+            "onde": "MIT 6.858, aulas 13–14; Anderson, cap. 4–5",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Communication Theory of Secrecy Systems",
+                "a": "Claude Shannon",
+                "ano": 1949,
+                "url": "https://pages.cs.wisc.edu/~rist/642-spring-2014/shannon-secrecy.pdf",
+                "nota": "A base teórica da criptografia moderna, com a prova de sigilo perfeito do one-time pad."
+              },
+              {
+                "tipo": "artigo",
+                "t": "New Directions in Cryptography",
+                "a": "Diffie e Hellman",
+                "ano": 1976,
+                "url": "https://ee.stanford.edu/~hellman/publications/24.pdf",
+                "nota": "Introduz a criptografia de chave pública e a troca de chaves que leva seus nomes."
+              },
+              {
+                "tipo": "prática",
+                "t": "Cryptopals",
+                "a": "Cryptopals",
+                "url": "https://cryptopals.com/",
+                "nota": "Desafios em que você quebra criptografia mal usada, o melhor jeito de aprender a usá-la bem."
+              }
+            ]
           },
           {
             "id": "cc-seguranca-7",
@@ -1021,14 +1915,32 @@ window.TRILHAS = [
             "t": "Artificial Intelligence: A Modern Approach",
             "a": "Russell e Norvig",
             "isbn": "9780134610993",
-            "nota": "4ª ed. Aulas do MIT 6.034 grátis no OCW."
+            "nota": "4ª ed. Aulas do MIT 6.034 grátis no OCW.",
+            "tipo": "livro"
           },
           {
             "t": "An Introduction to Statistical Learning with Python",
             "a": "James, Witten, Hastie, Tibshirani e Taylor",
             "isbn": "9783031387463",
             "livre": true,
-            "url": "https://www.statlearning.com"
+            "url": "https://www.statlearning.com",
+            "tipo": "livro"
+          },
+          {
+            "t": "Reinforcement Learning (UCL)",
+            "a": "David Silver",
+            "tipo": "aulas",
+            "url": "https://www.davidsilver.uk/teaching/",
+            "livre": true,
+            "nota": "Aulas gravadas que aprofundam MDPs e Q-learning além do CS188."
+          },
+          {
+            "t": "Neural Networks",
+            "a": "3Blue1Brown",
+            "tipo": "aulas",
+            "url": "https://www.3blue1brown.com/topics/neural-networks",
+            "livre": true,
+            "nota": "Vídeos com animações que explicam redes neurais e o gradiente sem pular a matemática."
           }
         ],
         "passos": [
@@ -1037,21 +1949,51 @@ window.TRILHAS = [
             "t": "Agentes e busca",
             "d": "Agentes racionais, busca sem informação e busca A* com heurísticas.",
             "onde": "Russell e Norvig, cap. 2–3; Berkeley CS188, aulas 1–3",
-            "fazer": "Project 1 (Search) do CS188"
+            "fazer": "Project 1 (Search) do CS188",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Computing Machinery and Intelligence",
+                "a": "Alan Turing",
+                "ano": 1950,
+                "url": "https://courses.cs.umbc.edu/471/papers/turing.pdf",
+                "nota": "Propõe o jogo da imitação e responde objeções que ainda aparecem hoje."
+              }
+            ]
           },
           {
             "id": "cc-ia-2",
             "t": "Restrições e jogos",
             "d": "Problemas de satisfação de restrições, minimax, poda alfa-beta e expectimax.",
             "onde": "Russell e Norvig, cap. 5–6; Berkeley CS188, aulas 4–7",
-            "fazer": "Project 2 (Multiagent Search) do CS188"
+            "fazer": "Project 2 (Multiagent Search) do CS188",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Mastering the Game of Go with Deep Neural Networks and Tree Search",
+                "a": "Silver e outros (DeepMind)",
+                "ano": 2016,
+                "url": "https://storage.googleapis.com/deepmind-media/alphago/AlphaGoNaturePaper.pdf",
+                "nota": "Busca em árvore de jogos combinada com redes neurais, o AlphaGo."
+              }
+            ]
           },
           {
             "id": "cc-ia-3",
             "t": "Decisões sequenciais e aprendizado por reforço",
             "d": "Processos de decisão de Markov, iteração de valor e de política, e Q-learning.",
             "onde": "Russell e Norvig, cap. 17 e 22; Berkeley CS188, aulas 8–11",
-            "fazer": "Project 3 (Reinforcement Learning) do CS188"
+            "fazer": "Project 3 (Reinforcement Learning) do CS188",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Playing Atari with Deep Reinforcement Learning",
+                "a": "Mnih e outros (DeepMind)",
+                "ano": 2013,
+                "url": "https://arxiv.org/abs/1312.5602",
+                "nota": "Q-learning com uma rede neural no lugar da tabela, aprendendo jogos a partir dos pixels."
+              }
+            ]
           },
           {
             "id": "cc-ia-4",
@@ -1078,14 +2020,57 @@ window.TRILHAS = [
             "t": "Avaliação e seleção de modelos",
             "d": "Validação cruzada, bootstrap, seleção de variáveis e regularização.",
             "onde": "James et al., cap. 5–6",
-            "fazer": "Labs dos cap. 5 e 6 de James et al."
+            "fazer": "Labs dos cap. 5 e 6 de James et al.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Theory of the Learnable",
+                "a": "Leslie Valiant",
+                "ano": 1984,
+                "url": "https://web.mit.edu/6.435/www/Valiant84.pdf",
+                "nota": "Define o aprendizado PAC, a pergunta formal de quando generalizar é possível."
+              }
+            ]
           },
           {
             "id": "cc-ia-8",
             "t": "Árvores, SVM e redes neurais",
             "d": "Árvores de decisão e ensembles, máquinas de vetores de suporte, perceptron e redes neurais.",
             "onde": "James et al., cap. 8–10; Russell e Norvig, cap. 21; Berkeley CS188, aulas 21–23",
-            "fazer": "Project 5 (Machine Learning) do CS188"
+            "fazer": "Project 5 (Machine Learning) do CS188",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain",
+                "a": "Frank Rosenblatt",
+                "ano": 1958,
+                "url": "https://homepages.math.uic.edu/~lreyzin/papers/rosenblatt58.pdf",
+                "nota": "O artigo original do perceptron visto no passo."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Learning Representations by Back-propagating Errors",
+                "a": "Rumelhart, Hinton e Williams",
+                "ano": 1986,
+                "url": "https://www.cs.utoronto.ca/~hinton/absps/naturebp.pdf",
+                "nota": "A carta de quatro páginas que popularizou a retropropagação."
+              },
+              {
+                "tipo": "prática",
+                "t": "TensorFlow Playground",
+                "a": "Google",
+                "url": "https://playground.tensorflow.org/",
+                "nota": "Treina uma rede pequena no navegador e mostra o efeito de cada camada e hiperparâmetro."
+              },
+              {
+                "tipo": "post",
+                "t": "The Bitter Lesson",
+                "a": "Rich Sutton",
+                "ano": 2019,
+                "url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html",
+                "nota": "Texto curto sobre por que métodos gerais que escalam com computação venceram o conhecimento codificado à mão."
+              }
+            ]
           }
         ],
         "base": [
@@ -1106,13 +2091,15 @@ window.TRILHAS = [
             "t": "Logic and Mechanized Reasoning",
             "a": "Avigad, Heule e Nawrocki",
             "livre": true,
-            "url": "https://avigad.github.io/lamr/"
+            "url": "https://avigad.github.io/lamr/",
+            "tipo": "texto"
           },
           {
             "t": "Theorem Proving in Lean 4",
             "a": "Avigad e outros",
             "livre": true,
-            "url": "https://lean-lang.org/theorem_proving_in_lean4/"
+            "url": "https://lean-lang.org/theorem_proving_in_lean4/",
+            "tipo": "texto"
           }
         ],
         "passos": [
@@ -1132,14 +2119,40 @@ window.TRILHAS = [
             "id": "cc-logica-3",
             "t": "Resolvedores SAT e sistemas de prova",
             "d": "DPLL, aprendizado de cláusulas por conflito, como codificar problemas em SAT e sistemas de prova para lógica proposicional.",
-            "onde": "Avigad, Heule e Nawrocki, cap. 6–8; CMU 15-311, aulas de Basic SAT Techniques até Proof Systems for Propositional Logic"
+            "onde": "Avigad, Heule e Nawrocki, cap. 6–8; CMU 15-311, aulas de Basic SAT Techniques até Proof Systems for Propositional Logic",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "The Incredible Proof Machine",
+                "a": "Joachim Breitner",
+                "url": "https://incredible.pm/",
+                "nota": "Monta provas de dedução natural ligando blocos, o que torna as regras visíveis."
+              }
+            ]
           },
           {
             "id": "cc-logica-4",
             "t": "Lean como assistente de provas",
             "d": "Proposições como tipos, quantificadores, igualdade e o modo de táticas.",
             "onde": "Avigad, Heule e Nawrocki, cap. 9; Theorem Proving in Lean 4, cap. 3–5; CMU 15-311, aulas Lean as a Proof Assistant I e II",
-            "fazer": "Exercícios dos cap. 3 e 4 de Theorem Proving in Lean 4"
+            "fazer": "Exercícios dos cap. 3 e 4 de Theorem Proving in Lean 4",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Natural Number Game",
+                "a": "Kevin Buzzard e Mohammad Pedramfar",
+                "url": "https://adam.math.hhu.de/#/g/leanprover-community/nng4",
+                "nota": "Prova as propriedades da adição e da multiplicação em Lean 4, um tático por vez."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Propositions as Types",
+                "a": "Philip Wadler",
+                "ano": 2015,
+                "url": "https://www.youtube.com/watch?v=IOiZatlZtGU",
+                "nota": "A correspondência entre provas e programas que faz o Lean funcionar."
+              }
+            ]
           },
           {
             "id": "cc-logica-5",
@@ -1164,7 +2177,25 @@ window.TRILHAS = [
             "id": "cc-logica-8",
             "t": "Verificação de programas",
             "d": "Lógica de Hoare: pré e pós-condições, regras para atribuição, seleção e iteração, invariantes de laço e terminação.",
-            "onde": "Huth e Ryan, Logic in Computer Science, cap. 4 (Program verification); programa de MAC0239 (USP)"
+            "onde": "Huth e Ryan, Logic in Computer Science, cap. 4 (Program verification); programa de MAC0239 (USP)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Assigning Meanings to Programs",
+                "a": "Robert Floyd",
+                "ano": 1967,
+                "url": "https://people.eecs.berkeley.edu/~necula/Papers/FloydMeaning.pdf",
+                "nota": "Introduz as asserções em fluxogramas que deram origem à verificação de programas."
+              },
+              {
+                "tipo": "artigo",
+                "t": "An Axiomatic Basis for Computer Programming",
+                "a": "Tony Hoare",
+                "ano": 1969,
+                "url": "https://www.cs.cmu.edu/~crary/819-f09/Hoare69.pdf",
+                "nota": "O artigo que criou a lógica de Hoare estudada no passo."
+              }
+            ]
           }
         ],
         "base": [
@@ -1185,11 +2216,37 @@ window.TRILHAS = [
             "t": "CS184 Computer Graphics",
             "a": "Berkeley",
             "livre": true,
-            "url": "https://cs184.eecs.berkeley.edu"
+            "url": "https://cs184.eecs.berkeley.edu",
+            "tipo": "aulas"
           },
           {
             "t": "15-362 Computer Graphics",
-            "a": "Carnegie Mellon"
+            "a": "Carnegie Mellon",
+            "tipo": "livro"
+          },
+          {
+            "t": "6.837 Computer Graphics",
+            "a": "MIT OCW",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/",
+            "livre": true,
+            "nota": "Outro curso completo de computação gráfica, útil para rever um tema com outra abordagem."
+          },
+          {
+            "t": "Essence of Linear Algebra",
+            "a": "3Blue1Brown",
+            "tipo": "aulas",
+            "url": "https://www.3blue1brown.com/topics/linear-algebra",
+            "livre": true,
+            "nota": "Mostra matrizes como transformações do espaço, a intuição que o passo exige."
+          },
+          {
+            "t": "The Nature of Code",
+            "a": "Daniel Shiffman",
+            "tipo": "aulas",
+            "url": "https://natureofcode.com/",
+            "livre": true,
+            "nota": "Simulação de forças, partículas e molas com código simples."
           }
         ],
         "passos": [
@@ -1198,7 +2255,16 @@ window.TRILHAS = [
             "t": "Rasterização e amostragem",
             "d": "Desenhar triângulos em pixels, aliasing e antialiasing por supersampling.",
             "onde": "Berkeley CS184, aulas 2–3",
-            "fazer": "Homework 1 do CS184 (rasterizador), partes de triângulos e supersampling"
+            "fazer": "Homework 1 do CS184 (rasterizador), partes de triângulos e supersampling",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Tiny Renderer",
+                "a": "Dmitry Sokolov",
+                "url": "https://github.com/ssloy/tinyrenderer/wiki",
+                "nota": "Escreve um rasterizador simples sem bibliotecas, do desenho de linhas ao z-buffer."
+              }
+            ]
           },
           {
             "id": "cc-grafica-2",
@@ -1212,7 +2278,16 @@ window.TRILHAS = [
             "t": "Texturas, visibilidade e shading",
             "d": "Coordenadas baricêntricas, mapeamento de textura com mipmaps, z-buffer e modelos de iluminação locais.",
             "onde": "Berkeley CS184, aulas 7–9",
-            "fazer": "Homework 1 do CS184, partes de textura"
+            "fazer": "Homework 1 do CS184, partes de textura",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Learn OpenGL",
+                "a": "Joey de Vries",
+                "url": "https://learnopengl.com/",
+                "nota": "Leva texturas, z-buffer e iluminação para uma API de GPU real."
+              }
+            ]
           },
           {
             "id": "cc-grafica-4",
@@ -1226,7 +2301,16 @@ window.TRILHAS = [
             "t": "Ray tracing e estruturas de aceleração",
             "d": "Gerar raios, calcular interseções e acelerar com hierarquias de volumes envolventes.",
             "onde": "Berkeley CS184, aula 13",
-            "fazer": "Homework 3 do CS184, partes de geração de raios e BVH"
+            "fazer": "Homework 3 do CS184, partes de geração de raios e BVH",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Ray Tracing in One Weekend",
+                "a": "Peter Shirley, Trevor David Black e Steve Hollasch",
+                "url": "https://raytracing.github.io/",
+                "nota": "Série curta que constrói um ray tracer completo, até iluminação global."
+              }
+            ]
           },
           {
             "id": "cc-grafica-6",
@@ -1264,7 +2348,24 @@ window.TRILHAS = [
             "t": "Fundamentals of Digital Logic with Verilog Design",
             "a": "Brown e Vranesic",
             "isbn": "9780073380544",
-            "nota": "3ª ed. Bibliografia da Unicamp (MC602 e MC613). Há uma versão do livro em VHDL."
+            "nota": "3ª ed. Bibliografia da Unicamp (MC602 e MC613). Há uma versão do livro em VHDL.",
+            "tipo": "livro"
+          },
+          {
+            "t": "6.004 Computation Structures",
+            "a": "MIT OCW",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/",
+            "livre": true,
+            "nota": "Vai de transistores e máquinas de estados até um processador com pipeline."
+          },
+          {
+            "t": "Build an 8-bit computer",
+            "a": "Ben Eater",
+            "tipo": "aulas",
+            "url": "https://eater.net/8bit",
+            "livre": true,
+            "nota": "Vídeos que montam em protoboard um computador com via de dados e controle separados."
           }
         ],
         "passos": [
@@ -1291,7 +2392,16 @@ window.TRILHAS = [
             "id": "cc-fpga-4",
             "t": "Blocos combinacionais",
             "d": "Multiplexadores, decodificadores, codificadores e comparadores descritos em Verilog.",
-            "onde": "Brown e Vranesic, cap. 4"
+            "onde": "Brown e Vranesic, cap. 4",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "HDLBits",
+                "a": "01xz.net",
+                "url": "https://hdlbits.01xz.net/wiki/Main_Page",
+                "nota": "Exercícios curtos de Verilog corrigidos por simulação, de portas a máquinas de estados."
+              }
+            ]
           },
           {
             "id": "cc-fpga-5",
@@ -1317,7 +2427,17 @@ window.TRILHAS = [
             "id": "cc-fpga-8",
             "t": "Implementação, ferramentas e teste",
             "d": "Como a síntese mapeia o projeto na FPGA, otimização lógica, ferramentas de CAD e teste de circuitos.",
-            "onde": "Brown e Vranesic, cap. 8, 10 e 11 e apêndice B (Implementation Technology)"
+            "onde": "Brown e Vranesic, cap. 8, 10 e 11 e apêndice B (Implementation Technology)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Cramming More Components onto Integrated Circuits",
+                "a": "Gordon Moore",
+                "ano": 1965,
+                "url": "https://hasler.ece.gatech.edu/Published_papers/Technology_overview/gordon_moore_1965_article.pdf",
+                "nota": "A previsão de que a densidade dos circuitos integrados cresceria de forma exponencial, o que tornou as FPGAs viáveis."
+              }
+            ]
           }
         ],
         "base": [
@@ -1326,6 +2446,723 @@ window.TRILHAS = [
           "https://ic.unicamp.br/historico-ic/graduacao/plano-desenvolvimento-disciplinas/1s2024/MC613A.pdf",
           "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2024/disciplinas/mc.html",
           "https://openlibrary.org/isbn/9780073380544"
+        ]
+      },
+      {
+        "id": "cc-desempenho",
+        "titulo": "Engenharia de desempenho",
+        "resumo": "Como tornar programas rápidos de forma sistemática: medir, ler o que o compilador gera, vetorizar, paralelizar com fork-join e usar bem caches e alocadores de memória. Segue o MIT 6.172, com seus homeworks e projetos em C.",
+        "optativo": true,
+        "passos": [
+          {
+            "id": "cc-desempenho-1",
+            "t": "Por que desempenho importa: multiplicação de matrizes",
+            "d": "O mesmo cálculo de multiplicação de matrizes reescrito de Python para C, com ordem de laços, flags do compilador, paralelismo, blocagem e vetorização, ganhando várias ordens de grandeza.",
+            "onde": "MIT 6.172, aula 1 (Introduction & Matrix Multiplication); Algorithmica, Matrix Multiplication (em Algorithms Case Studies)",
+            "fazer": "HW1: Basic Tools, C Primer do 6.172",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Designs, Lessons and Advice from Building Large Distributed Systems",
+                "a": "Jeff Dean",
+                "ano": 2009,
+                "url": "https://www.cs.cornell.edu/projects/ladis2009/talks/dean-keynote-ladis2009.pdf",
+                "nota": "Traz a tabela de latências de cache, memória, disco e rede, útil para estimar custos antes de medir."
+              }
+            ]
+          },
+          {
+            "id": "cc-desempenho-2",
+            "t": "Regras de Bentley e bit hacks",
+            "d": "Regras para reduzir o trabalho de um programa (estruturas de dados, laços, lógica e funções) e truques com operações bit a bit, sempre guiados por profiling.",
+            "onde": "MIT 6.172, aulas 2–3 (Bentley Rules for Optimizing Work, Bit Hacks)",
+            "fazer": "HW2: Profiling e Project 1: Bit Hacks do 6.172"
+          },
+          {
+            "id": "cc-desempenho-3",
+            "t": "Assembly, arquitetura e vetorização",
+            "d": "Ler o assembly x86-64 que o compilador gera e entender pipeline, previsão de desvios e instruções vetoriais.",
+            "onde": "MIT 6.172, aulas 4–5 (Assembly Language and Computer Architecture, C to Assembly); Algorithmica, seções Computer Architecture, Instruction-Level Parallelism e SIMD Parallelism",
+            "fazer": "HW3: Vectorization do 6.172",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Data-Oriented Design and C++",
+                "a": "Mike Acton",
+                "ano": 2014,
+                "url": "https://www.youtube.com/watch?v=rX0ItVEVjHc",
+                "nota": "Defende organizar o código a partir do formato dos dados e do custo real de cada acesso à memória."
+              }
+            ]
+          },
+          {
+            "id": "cc-desempenho-4",
+            "t": "Programação multicore, trabalho e span",
+            "d": "Plataformas de concorrência, paralelismo fork-join com Cilk, condições de corrida e a análise de algoritmos paralelos por trabalho e span.",
+            "onde": "MIT 6.172, aulas 6–8 (Multicore Programming, Races and Parallelism, Analysis of Multithreaded Algorithms); leitura suplementar The Implementation of the Cilk-5 Multithreaded Language",
+            "fazer": "HW4: Cilk, Reducer Hyperobjects, HW5: Theory of Performance Engineering e Project 2: Collision Detection do 6.172",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities",
+                "a": "Gene Amdahl",
+                "ano": 1967,
+                "url": "https://jeewhanchoi.github.io/uocis531f23/Amdahl.pdf",
+                "nota": "O texto curto de onde vem a lei de Amdahl sobre o limite do ganho com paralelismo."
+              }
+            ]
+          },
+          {
+            "id": "cc-desempenho-5",
+            "t": "Compiladores, medição e instrumentação",
+            "d": "O que o otimizador consegue e não consegue fazer, como medir tempo de forma confiável e como ruído e viés de medição distorcem conclusões.",
+            "onde": "MIT 6.172, aulas 9–10 (What Compilers Can and Cannot Do, Measurement and Timing); leitura suplementar Producing Wrong Data Without Doing Anything Obviously Wrong; Gregg, cap. 2 (Methodology), 12 (Benchmarking) e 13 (perf)",
+            "fazer": "HW7: Dynamic Analysis Tools do 6.172",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Performance Matters",
+                "a": "Emery Berger",
+                "url": "https://www.youtube.com/watch?v=r-TLSBdHe1A",
+                "nota": "Mostra como o layout de memória engana medições e apresenta o profiling causal."
+              },
+              {
+                "tipo": "palestra",
+                "t": "How NOT to Measure Latency",
+                "a": "Gil Tene",
+                "url": "https://www.youtube.com/watch?v=lJ8ydIuPFeU",
+                "nota": "Explica por que médias e percentis mal coletados escondem a latência que os usuários sentem."
+              },
+              {
+                "tipo": "palestra",
+                "t": "How NOT to Measure Latency",
+                "a": "Gil Tene",
+                "ano": 2015,
+                "url": "https://www.youtube.com/watch?v=lJ8ydIuPFeU",
+                "nota": "Por que médias e percentis mal coletados escondem a latência real, e o que medir no lugar."
+              }
+            ]
+          },
+          {
+            "id": "cc-desempenho-6",
+            "t": "Alocação de memória",
+            "d": "Pilha e heap, alocadores de blocos fixos e variáveis, fragmentação e os problemas de escala dos alocadores paralelos.",
+            "onde": "MIT 6.172, aulas 11–13 (Storage Allocation, Parallel Storage Allocation, The Cilk Runtime System); leituras suplementares sobre os alocadores Hoard e SuperMalloc",
+            "fazer": "HW6: Simple Storage Allocation e Project 3: Serial Dynamic Memory Allocation do 6.172"
+          },
+          {
+            "id": "cc-desempenho-7",
+            "t": "Caches e algoritmos cache-oblivious",
+            "d": "Hierarquia de memória, o modelo de cache ideal, blocagem e algoritmos que usam bem a cache sem conhecer o tamanho dela.",
+            "onde": "MIT 6.172, aulas 14–15 (Caching and Cache-Efficient Algorithms, Cache-Oblivious Algorithms); Algorithmica, seções External Memory e RAM & CPU Caches",
+            "fazer": "HW8: Caching and Cachegrind do 6.172",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "CPU Caches and Why You Care",
+                "a": "Scott Meyers",
+                "ano": 2014,
+                "url": "https://www.youtube.com/watch?v=WDIkqP4JbkE",
+                "nota": "Exemplos concretos de como linhas de cache e compartilhamento falso mudam o tempo de execução."
+              }
+            ]
+          },
+          {
+            "id": "cc-desempenho-8",
+            "t": "Não determinismo e sincronização sem travas",
+            "d": "Programas paralelos não determinísticos, exclusão mútua e deadlock, e sincronização com operações atômicas no lugar de travas.",
+            "onde": "MIT 6.172, aulas 16–17 (Nondeterministic Parallel Programming, Synchronization Without Locks)",
+            "fazer": "HW9: Deterministic Execution e HW10: Data Synchronization do 6.172"
+          },
+          {
+            "id": "cc-desempenho-9",
+            "t": "Linguagens de domínio, autotuning e grafos",
+            "d": "Ganhar desempenho com linguagens de domínio específico e busca automática de parâmetros, otimizar algoritmos em grafos e lidar com linguagens dinâmicas.",
+            "onde": "MIT 6.172, aulas 18, 22 e 23 (Domain Specific Languages and Autotuning, Graph Optimization, High Performance in Dynamic Languages); leituras suplementares GraphIt e OpenTuner"
+          },
+          {
+            "id": "cc-desempenho-10",
+            "t": "Projeto final: busca paralela num jogo",
+            "d": "Aplicar tudo num programa grande: perfilar um motor de jogo, paralelizar a busca com paralelismo especulativo e ajustar o código, mais um estudo de caso com o caixeiro-viajante.",
+            "onde": "MIT 6.172, aulas 19–21 (Leiserchess Codewalk, Speculative Parallelism & Leiserchess, Tuning a TSP Algorithm)",
+            "fazer": "Project 4: Leiserchess do 6.172"
+          }
+        ],
+        "fontes": [
+          {
+            "t": "6.172 Performance Engineering of Software Systems",
+            "a": "MIT OpenCourseWare (Leiserson e Shun)",
+            "livre": true,
+            "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/",
+            "nota": "Outono de 2018. Slides, vídeos, homeworks e quatro projetos. O curso não tem livro-texto, só leituras suplementares.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Algorithms for Modern Hardware",
+            "a": "Sergey Slotin",
+            "livre": true,
+            "url": "https://en.algorithmica.org/hpc/",
+            "tipo": "site"
+          },
+          {
+            "t": "Systems Performance",
+            "a": "Brendan Gregg",
+            "isbn": "9780136820154",
+            "nota": "2ª ed. Metodologia de análise, ferramentas de observação e perf no Linux.",
+            "tipo": "livro"
+          },
+          {
+            "t": "15-418/618 Parallel Computer Architecture and Programming",
+            "a": "CMU",
+            "tipo": "aulas",
+            "url": "https://www.cs.cmu.edu/~418/",
+            "livre": true,
+            "nota": "Aprofunda o lado do hardware paralelo, com GPUs, coerência de cache e modelos de memória."
+          }
+        ],
+        "base": [
+          "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/calendar/",
+          "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/lecture-slides/",
+          "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/assignments/",
+          "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/projects/",
+          "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/readings/",
+          "https://en.algorithmica.org/hpc/",
+          "https://www.brendangregg.com/systems-performance-2nd-edition-book.html"
+        ]
+      },
+      {
+        "id": "cc-engsistemas",
+        "titulo": "Engenharia de sistemas computacionais",
+        "resumo": "Princípios de projeto de sistemas computacionais: modularidade e nomes, sistemas operacionais, redes, confiabilidade, transações, sistemas distribuídos e segurança. Segue o MIT 6.1800 (antigo 6.033), com um artigo clássico por semana e o livro de Saltzer e Kaashoek.",
+        "optativo": true,
+        "passos": [
+          {
+            "id": "cc-engsistemas-1",
+            "t": "Modularidade, abstração e nomes",
+            "d": "Por que sistemas falham, como a complexidade cresce e como módulos, abstrações e esquemas de nomes, como o DNS, a controlam.",
+            "onde": "MIT 6.1800, aulas 1–2 (Modularity, Abstraction, and the Impact of Systems; Naming); Saltzer e Kaashoek, §1.1–1.5, §2.2, §3.1 e §4.1–4.3; artigo We Did Nothing Wrong: Why Software Quality Matters (Gage e McCormick)",
+            "fazer": "Recitação 1 do 6.1800 (preparação do lab e DNS)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Hints for Computer System Design",
+                "a": "Butler Lampson",
+                "ano": 1983,
+                "url": "https://bwlampson.site/33-Hints/Acrobat.pdf",
+                "nota": "Conselhos práticos de projeto tirados de sistemas reais, agrupados por funcionalidade, velocidade e tolerância a falhas."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsistemas-2",
+            "t": "Memória virtual, buffers limitados e travas",
+            "d": "Como o sistema operacional isola programas com memória virtual e como buffers limitados e travas coordenam quem compartilha dados.",
+            "onde": "MIT 6.1800, aulas 3–4 (Virtual Memory; Bounded Buffers and Locks); Saltzer e Kaashoek, §5.1–5.4; artigo The UNIX Time-Sharing System (Ritchie e Thompson)",
+            "fazer": "Lab 1: Operating Systems do 6.1800"
+          },
+          {
+            "id": "cc-engsistemas-3",
+            "t": "Threads, estrutura do SO e máquinas virtuais",
+            "d": "Threads e escalonamento, estruturas de kernel, máquinas virtuais e a latência de cauda em sistemas com muitas máquinas.",
+            "onde": "MIT 6.1800, aulas 5–6 (Threads; OS Structure, Virtual Machines); Saltzer e Kaashoek, §5.5, §5.6 e §5.8; artigo The Tail at Scale (Dean e Barroso)"
+          },
+          {
+            "id": "cc-engsistemas-4",
+            "t": "Camadas de rede e roteamento",
+            "d": "O modelo em camadas, enlace, roteamento dentro de uma rede e entre redes com BGP, e redes sobrepostas.",
+            "onde": "MIT 6.1800, aulas 8–10 (Intro to Networking and Layering; Network Layer: Routing; BGP); Saltzer e Kaashoek, §7.2; notas do MIT 6.02, cap. 17–18; artigos Ethernet: Distributed Packet Switching for Local Computer Networks e Resilient Overlay Networks (RON)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Design Philosophy of the DARPA Internet Protocols",
+                "a": "David Clark",
+                "ano": 1988,
+                "url": "http://ccr.sigcomm.org/archive/1995/jan95/ccr-9501-clark.pdf",
+                "nota": "Explica a ordem de prioridades que moldou a arquitetura da Internet."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsistemas-5",
+            "t": "Transporte e gestão de recursos na rede",
+            "d": "Entrega confiável e controle de congestionamento no TCP, filas nos roteadores e a variante do TCP para datacenters.",
+            "onde": "MIT 6.1800, aulas 11–12 (Transport Layer: TCP; In-network Resource Management); notas do MIT 6.02, cap. 19; artigo Data Center TCP (DCTCP)",
+            "fazer": "Lab 2: Networking do 6.1800",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Congestion Avoidance and Control",
+                "a": "Van Jacobson",
+                "ano": 1988,
+                "url": "https://ee.lbl.gov/papers/congavoid.pdf",
+                "nota": "O artigo que introduziu os algoritmos de controle de congestionamento do TCP após os colapsos dos anos 1980."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsistemas-6",
+            "t": "Aplicações, CDNs e datacenters",
+            "d": "Onde colocar cada função num sistema, distribuição de conteúdo e a organização de datacenters e nuvens.",
+            "onde": "MIT 6.1800, aulas 13–14 (Application Layer; Datacenters and Clouds); artigo End-to-End Arguments in System Design (Saltzer, Reed e Clark)",
+            "fazer": "Trabalho System Critique do 6.1800"
+          },
+          {
+            "id": "cc-engsistemas-7",
+            "t": "Confiabilidade e transações",
+            "d": "Falhas, redundância e tolerância a falhas, e a abstração de transação com atomicidade.",
+            "onde": "MIT 6.1800, aulas 15–16 (Reliability; Transactions); Saltzer e Kaashoek, §8.1–8.3, §9.1, §9.2.1 e §9.2.2; artigo The Google File System",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Transaction Concept: Virtues and Limitations",
+                "a": "Jim Gray",
+                "ano": 1981,
+                "url": "https://jimgray.azurewebsites.net/papers/thetransactionconcept.pdf",
+                "nota": "Apresenta a transação como unidade de consistência e discute seus limites."
+              },
+              {
+                "tipo": "post",
+                "t": "How Complex Systems Fail",
+                "a": "Richard Cook",
+                "url": "https://how.complexsystems.fail/",
+                "nota": "Lista curta de observações sobre por que falhas em sistemas complexos raramente têm uma causa única."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsistemas-8",
+            "t": "Logs, isolamento e transações distribuídas",
+            "d": "Recuperação com logs, isolamento entre transações concorrentes e commit em duas fases entre várias máquinas.",
+            "onde": "MIT 6.1800, aulas 17–19 (Logging; Isolation; Distributed Transactions); Saltzer e Kaashoek, §9.3, §9.4 (antes de §9.4.1), §9.5 e §9.6; artigo MapReduce: Simplified Data Processing on Large Clusters",
+            "fazer": "Lab 3: Databases do 6.1800"
+          },
+          {
+            "id": "cc-engsistemas-9",
+            "t": "Replicação e consenso",
+            "d": "Replicar estado para sobreviver a falhas e chegar a acordo entre réplicas com Paxos.",
+            "onde": "MIT 6.1800, aula 20 (Replication); artigo Paxos Made Simple (Lamport)",
+            "fazer": "Projeto do 6.1800 (Part 1: System Enhancement e Part 2: Presentation)"
+          },
+          {
+            "id": "cc-engsistemas-10",
+            "t": "Segurança",
+            "d": "Modelos de ameaça, autenticação, ataques de baixo nível, canais seguros, Tor e Bitcoin, e o debate sobre acesso governamental a dados cifrados.",
+            "onde": "MIT 6.1800, aulas 21–26 (Intro to Security + Authentication; Low-level Attacks; Secure Channels; ToR + Bitcoin; Network Attacks); Saltzer e Kaashoek, §11.2–11.5; artigos Keys Under Doormats (Abelson et al.), Meltdown e Bitcoin: A Peer-to-Peer Electronic Cash System; opcionais Smashing the Stack for Fun and Profit e Reflections on Trusting Trust",
+            "fazer": "Lab 4: Security do 6.1800",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Protection of Information in Computer Systems",
+                "a": "Jerome Saltzer e Michael Schroeder",
+                "ano": 1975,
+                "url": "https://www.cs.virginia.edu/~evans/cs551/saltzer/",
+                "nota": "Origem dos princípios de projeto seguro, como menor privilégio e padrões seguros."
+              }
+            ]
+          }
+        ],
+        "fontes": [
+          {
+            "t": "Principles of Computer System Design: An Introduction",
+            "a": "Jerome Saltzer e M. Frans Kaashoek",
+            "isbn": "9780123749574",
+            "nota": "A parte I (cap. 1–6) é impressa. A parte II (cap. 7–11) está livre no MIT OpenCourseWare.",
+            "url": "https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/",
+            "tipo": "livro"
+          },
+          {
+            "t": "6.1800, site da disciplina",
+            "a": "MIT",
+            "livre": true,
+            "url": "https://web.mit.edu/6.1800/www/",
+            "nota": "Primavera de 2026. Calendário com aulas, artigos da semana, labs e trabalhos de comunicação.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "6.033 Computer System Engineering",
+            "a": "MIT OpenCourseWare",
+            "livre": true,
+            "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/",
+            "nota": "Edição de 2018, com vídeos das aulas.",
+            "tipo": "aulas"
+          }
+        ],
+        "base": [
+          "https://web.mit.edu/6.1800/www/",
+          "https://web.mit.edu/6.1800/www/lectures.shtml",
+          "https://web.mit.edu/6.1800/www/labs.shtml",
+          "https://web.mit.edu/6.1800/www/readings/01-wrong.shtml",
+          "https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/"
+        ]
+      },
+      {
+        "id": "cc-algavancados",
+        "titulo": "Algoritmos avançados",
+        "resumo": "Técnicas de projeto e análise além do primeiro curso: divisão e conquista avançada, análise amortizada, aleatorização, programação dinâmica, fluxo em redes, programação linear, NP-completude, aproximação, algoritmos distribuídos e criptografia. Segue o MIT 6.046J, com o CLRS.",
+        "optativo": true,
+        "passos": [
+          {
+            "id": "cc-algavancados-1",
+            "t": "Divisão e conquista",
+            "d": "Escalonamento de intervalos como abertura, depois envoltória convexa, mediana em tempo linear, teorema mestre e Strassen.",
+            "onde": "MIT 6.046J, aulas 1–2 (Overview, Interval Scheduling; Divide & Conquer: Convex Hull, Median Finding) e recitação 1",
+            "fazer": "Problem Set 1 do 6.046J"
+          },
+          {
+            "id": "cc-algavancados-2",
+            "t": "FFT, B-trees e van Emde Boas",
+            "d": "Multiplicação de polinômios com a transformada rápida de Fourier, B-trees e a árvore de van Emde Boas para buscas em tempo O(log log u).",
+            "onde": "MIT 6.046J, aulas 3–4 (Divide & Conquer: FFT; Van Emde Boas Trees) e recitação 2; CLRS, cap. 30, 18 e 20",
+            "fazer": "Problem Sets 2 e 3 do 6.046J",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "An Algorithm for the Machine Calculation of Complex Fourier Series",
+                "a": "James Cooley e John Tukey",
+                "ano": 1965,
+                "url": "https://www.ece.ucdavis.edu/~bbaas/281/papers/CooleyTukey.1965.pdf",
+                "nota": "As cinco páginas que popularizaram a FFT."
+              }
+            ]
+          },
+          {
+            "id": "cc-algavancados-3",
+            "t": "Análise amortizada e aleatorização",
+            "d": "Métodos agregado, contábil e potencial; union-find; verificação de produto de matrizes, quicksort aleatorizado, skip lists e hashing universal e perfeito.",
+            "onde": "MIT 6.046J, aulas 5–8 (Amortized Analysis; Matrix Multiply, Quicksort; Skip Lists; Universal & Perfect Hashing) e recitações 3–4; CLRS, cap. 17, 7 e 11",
+            "fazer": "Problem Set 4 do 6.046J",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Consistent Hashing and Random Trees",
+                "a": "David Karger et al.",
+                "ano": 1997,
+                "url": "https://people.csail.mit.edu/karger/Papers/web.pdf",
+                "nota": "Hashing aleatorizado aplicado a caches distribuídos, ideia que depois se espalhou por bancos de dados e CDNs."
+              }
+            ]
+          },
+          {
+            "id": "cc-algavancados-4",
+            "t": "Estruturas aumentadas e programação dinâmica avançada",
+            "d": "Aumentar árvores de busca para responder consultas por intervalo e resolver problemas mais difíceis com programação dinâmica.",
+            "onde": "MIT 6.046J, aulas 9–10 (Augmentation: Range Trees; Dynamic Programming: Advanced DP) e recitação 5; CLRS, cap. 14 e 15",
+            "fazer": "Problem Set 5 do 6.046J"
+          },
+          {
+            "id": "cc-algavancados-5",
+            "t": "Caminhos mínimos entre todos os pares e árvores geradoras mínimas",
+            "d": "Floyd-Warshall e Johnson como programação dinâmica, e a prova de corretude dos algoritmos gulosos de Prim e Kruskal.",
+            "onde": "MIT 6.046J, aulas 11–12 (All-pairs Shortest Paths; Greedy Algorithms: Minimum Spanning Tree) e recitação 6; CLRS, cap. 25 e 23",
+            "fazer": "Problem Set 6 do 6.046J",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Note on Two Problems in Connexion with Graphs",
+                "a": "Edsger Dijkstra",
+                "ano": 1959,
+                "url": "https://ir.cwi.nl/pub/9256/9256D.pdf",
+                "nota": "O artigo original com o algoritmo de caminhos mínimos e uma solução para a árvore geradora mínima."
+              }
+            ]
+          },
+          {
+            "id": "cc-algavancados-6",
+            "t": "Fluxo máximo, corte mínimo e emparelhamento",
+            "d": "Ford-Fulkerson, o teorema do fluxo máximo e corte mínimo, emparelhamento bipartido e aplicações como eliminação no beisebol.",
+            "onde": "MIT 6.046J, aulas 13–14 (Incremental Improvement: Max Flow, Min Cut; Matching) e recitação 7; CLRS, cap. 26",
+            "fazer": "Problem Set 7 do 6.046J"
+          },
+          {
+            "id": "cc-algavancados-7",
+            "t": "Programação linear e NP-completude",
+            "d": "Formular problemas como programas lineares, o método simplex, reduções entre problemas, e provar NP-completude por redução.",
+            "onde": "MIT 6.046J, aulas 15–16 (Linear Programming: LP, Reductions, Simplex; Complexity: P, NP, NP-completeness, Reductions) e recitação 8; CLRS, cap. 29 e 34",
+            "fazer": "Problem Set 8 do 6.046J",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Reducibility Among Combinatorial Problems",
+                "a": "Richard Karp",
+                "ano": 1972,
+                "url": "https://cgi.di.uoa.gr/~sgk/teaching/grad/handouts/karp.pdf",
+                "nota": "Mostrou que 21 problemas clássicos são NP-completos usando reduções."
+              }
+            ]
+          },
+          {
+            "id": "cc-algavancados-8",
+            "t": "Aproximação e algoritmos de parâmetro fixo",
+            "d": "O que fazer diante de um problema NP-difícil: algoritmos com garantia de aproximação e algoritmos eficientes quando um parâmetro é pequeno.",
+            "onde": "MIT 6.046J, aulas 17–18 (Complexity: Approximation Algorithms; Fixed-parameter Algorithms) e recitação 9; CLRS, cap. 35",
+            "fazer": "Problem Set 9 do 6.046J"
+          },
+          {
+            "id": "cc-algavancados-9",
+            "t": "Algoritmos distribuídos",
+            "d": "Quebra de simetria e eleição de líder, e construção de árvores de caminhos mínimos em redes síncronas e assíncronas.",
+            "onde": "MIT 6.046J, aulas 19–20 (Synchronous Distributed Algorithms; Asynchronous Distributed Algorithms) e recitação 10",
+            "fazer": "Problem Set 10 do 6.046J",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Impossibility of Distributed Consensus with One Faulty Process",
+                "a": "Michael Fischer, Nancy Lynch e Michael Paterson",
+                "ano": 1985,
+                "url": "https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf",
+                "nota": "O resultado FLP: sem sincronia, nenhum algoritmo determinístico garante consenso com uma única falha."
+              }
+            ]
+          },
+          {
+            "id": "cc-algavancados-10",
+            "t": "Criptografia e algoritmos cache-oblivious",
+            "d": "Funções de hash criptográficas e cifragem, e algoritmos de mediana, matrizes, busca e ordenação que usam bem a hierarquia de memória.",
+            "onde": "MIT 6.046J, aulas 21–24 (Cryptography: Hash Functions; Encryption; Cache-oblivious Algorithms: Medians & Matrices; Searching & Sorting) e recitação 11",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems",
+                "a": "Ronald Rivest, Adi Shamir e Leonard Adleman",
+                "ano": 1978,
+                "url": "https://people.csail.mit.edu/rivest/Rsapaper.pdf",
+                "nota": "O artigo do RSA, com cifragem e assinatura baseadas na dificuldade de fatorar."
+              }
+            ]
+          }
+        ],
+        "fontes": [
+          {
+            "t": "6.046J Design and Analysis of Algorithms",
+            "a": "MIT OpenCourseWare (Demaine, Devadas e Lynch)",
+            "livre": true,
+            "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/",
+            "nota": "Primavera de 2015. Notas e vídeos das aulas e dez listas de exercícios com soluções.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Introduction to Algorithms",
+            "a": "Cormen, Leiserson, Rivest e Stein",
+            "isbn": "9780262033848",
+            "nota": "3ª ed., a usada no 6.046J. Os capítulos citados nos passos seguem essa edição.",
+            "tipo": "livro"
+          },
+          {
+            "t": "15-451/651 Design and Analysis of Algorithms",
+            "a": "CMU",
+            "tipo": "aulas",
+            "url": "https://www.cs.cmu.edu/~15451/",
+            "livre": true,
+            "nota": "Curso equivalente de Carnegie Mellon, com notas e listas de várias edições."
+          }
+        ],
+        "base": [
+          "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/calendar/",
+          "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
+          "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/assignments/"
+        ]
+      },
+      {
+        "id": "cc-engsoftware",
+        "titulo": "Engenharia e arquitetura de software",
+        "resumo": "Como escrever software seguro contra bugs, fácil de entender e pronto para mudar: testes, especificações, tipos abstratos de dados, concorrência, refatoração, padrões de projeto, arquitetura e gestão de projetos. Combina as leituras do MIT 6.1020 com livros clássicos da área.",
+        "optativo": true,
+        "passos": [
+          {
+            "id": "cc-engsoftware-1",
+            "t": "Verificação estática e testes",
+            "d": "Tipos estáticos como primeira barreira contra bugs, partição do espaço de entrada, testes de caixa-preta e de caixa-branca e cobertura.",
+            "onde": "MIT 6.1020, leituras 01–02 (Static Checking, Testing); McConnell, Code Complete, 2ª ed., cap. 22 (Developer Testing)",
+            "fazer": "Problem Set 0: Turtle Graphics do 6.1020",
+            "comp": [
+              {
+                "tipo": "post",
+                "t": "Just Say No to More End-to-End Tests",
+                "a": "Mike Wacker",
+                "ano": 2015,
+                "url": "https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html",
+                "nota": "Argumenta a favor de muitos testes de unidade e poucos testes de ponta a ponta."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsoftware-2",
+            "t": "Revisão de código e código legível",
+            "d": "O que procurar numa revisão: duplicação, nomes, comentários, números mágicos e falhar cedo. Princípios como DRY e ortogonalidade.",
+            "onde": "MIT 6.1020, leitura 03 (Code Review); The Pragmatic Programmer, cap. A Pragmatic Approach; Code Complete, cap. 21 (Collaborative Construction), 31 (Layout and Style) e 32 (Self-Documenting Code)",
+            "fazer": "Etapa de code review dos problem sets do 6.1020",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "A Philosophy of Software Design",
+                "a": "John Ousterhout",
+                "url": "https://www.youtube.com/watch?v=bmSAYlu0NcY",
+                "nota": "Resume a ideia de módulos profundos e de reduzir a complexidade que cada interface expõe."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsoftware-3",
+            "t": "Especificações",
+            "d": "Pré e pós-condições, especificações determinísticas ou não, fortes ou fracas, e como escolher uma boa especificação. Projeto por contrato e programação defensiva.",
+            "onde": "MIT 6.1020, leituras 04–05 (Specifications, Designing Specifications); The Pragmatic Programmer, cap. Pragmatic Paranoia; Code Complete, cap. 8 (Defensive Programming)",
+            "fazer": "Problem Set 1: Specific Graphics do 6.1020"
+          },
+          {
+            "id": "cc-engsoftware-4",
+            "t": "Tipos abstratos de dados",
+            "d": "Separar operações de representação, a função de abstração, o invariante de representação e como evitar exposição da representação.",
+            "onde": "MIT 6.1020, leituras 06–07 (Abstract Data Types, Abstraction Functions & Rep Invariants); Code Complete, cap. 6 (Working Classes)",
+            "fazer": "Problem Set 2: Multi-Startup Set do 6.1020",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "On the Criteria To Be Used in Decomposing Systems into Modules",
+                "a": "David Parnas",
+                "ano": 1972,
+                "url": "https://wstomv.win.tue.nl/edu/2ip30/references/criteria_for_modularization.pdf",
+                "nota": "Compara duas decomposições do mesmo programa e defende esconder decisões de projeto atrás de módulos."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsoftware-5",
+            "t": "Interfaces, subtipos, igualdade e padrões de projeto",
+            "d": "Interfaces e o princípio de substituição, igualdade de referência e de valor, e o catálogo clássico de padrões de criação, estrutura e comportamento.",
+            "onde": "MIT 6.1020, leituras 08–09 (Interfaces & Subtyping, Equality); Gamma et al., Design Patterns, cap. 1–2 e o catálogo dos cap. 3–5",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Data Abstraction and Hierarchy",
+                "a": "Barbara Liskov",
+                "ano": 1987,
+                "url": "https://www.cs.tufts.edu/~nr/cs257/archive/barbara-liskov/data-abstraction-and-hierarchy.pdf",
+                "nota": "O texto em que aparece a ideia hoje chamada de princípio de substituição de Liskov."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsoftware-6",
+            "t": "Programação funcional, tipos recursivos e pequenas linguagens",
+            "d": "Funções de ordem superior, tipos de dados recursivos imutáveis, gramáticas e parsers, e a construção de linguagens pequenas dentro de um programa.",
+            "onde": "MIT 6.1020, leituras 10–12 e 19 (Functional Programming, Recursive Data Types, Grammars & Parsing, Little Languages)",
+            "fazer": "Problem Set 3: Memely do 6.1020",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Simple Made Easy",
+                "a": "Rich Hickey",
+                "ano": 2011,
+                "url": "https://www.youtube.com/watch?v=SxdOUGdseq4",
+                "nota": "Distingue simples de fácil e mostra como estado e entrelaçamento geram complexidade."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsoftware-7",
+            "t": "Depuração e concorrência",
+            "d": "Reproduzir, localizar e corrigir bugs de forma sistemática. Depois, concorrência com promises, exclusão mútua, callbacks, interfaces gráficas e troca de mensagens em rede.",
+            "onde": "MIT 6.1020, leituras 13–18 (Debugging, Concurrency, Promises, Mutual Exclusion, Callbacks & Graphical User Interfaces, Message-Passing & Networking); Code Complete, cap. 23 (Debugging); The Pragmatic Programmer, cap. Concurrency",
+            "fazer": "Problem Set 4: Memory Scramble do 6.1020"
+          },
+          {
+            "id": "cc-engsoftware-8",
+            "t": "Refatoração",
+            "d": "Mudar a estrutura sem mudar o comportamento, em passos pequenos e protegidos por testes. Reconhecer cheiros de código e aplicar o catálogo de refatorações.",
+            "onde": "Fowler, Refactoring, cap. 1–4 e o catálogo de refatorações; Code Complete, cap. 24 (Refactoring); The Pragmatic Programmer, cap. Bend, or Break",
+            "fazer": "Refazer o exemplo do cap. 1 de Fowler a partir do código inicial e conferir cada passo com os testes",
+            "comp": [
+              {
+                "tipo": "post",
+                "t": "Things You Should Never Do, Part I",
+                "a": "Joel Spolsky",
+                "ano": 2000,
+                "url": "https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/",
+                "nota": "Caso contra reescrever do zero um sistema que funciona, em vez de melhorá-lo aos poucos."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsoftware-9",
+            "t": "Arquitetura e projeto orientado ao domínio",
+            "d": "Características arquiteturais, componentes e estilos de arquitetura com seus trade-offs. Linguagem ubíqua, entidades, objetos de valor, agregados e contextos delimitados.",
+            "onde": "Richards e Ford, Fundamentals of Software Architecture (características arquiteturais, componentes e o catálogo de estilos); Evans, Domain-Driven Design, partes I, II e IV (cap. 1–7 e 14–16)",
+            "fazer": "Architecture Katas de Richards e Ford, em grupo",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Tackling Complexity in the Heart of Software",
+                "a": "Eric Evans",
+                "url": "https://www.youtube.com/watch?v=dnUFEg68ESM",
+                "nota": "O autor de Domain-Driven Design revisita as ideias centrais do livro."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsoftware-10",
+            "t": "Projetos e equipes",
+            "d": "Por que adicionar pessoas a um projeto atrasado o atrasa mais, integridade conceitual, estimativas e a diferença entre complexidade essencial e acidental.",
+            "onde": "Brooks, The Mythical Man-Month, ed. de aniversário, cap. 1–5 e 16 (No Silver Bullet); The Pragmatic Programmer, cap. Before the Project e Pragmatic Projects",
+            "fazer": "Projeto Star Battle do 6.1020, com contrato de equipe e iterações",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "No Silver Bullet: Essence and Accidents of Software Engineering",
+                "a": "Frederick Brooks",
+                "ano": 1986,
+                "url": "https://www.cs.unc.edu/techreports/86-020.pdf",
+                "nota": "Separa a dificuldade essencial do software da acidental e duvida de ganhos de produtividade de uma ordem de grandeza."
+              }
+            ]
+          }
+        ],
+        "fontes": [
+          {
+            "t": "6.1020 Software Construction",
+            "a": "MIT",
+            "livre": true,
+            "url": "https://web.mit.edu/6.102/www/sp26/",
+            "nota": "Primavera de 2026, em TypeScript. 19 leituras com exercícios, cinco problem sets e um projeto em equipe.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "The Pragmatic Programmer",
+            "a": "David Thomas e Andrew Hunt",
+            "url": "https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/",
+            "nota": "2ª ed. (20 anos). Organizado em tópicos curtos com exercícios.",
+            "tipo": "site"
+          },
+          {
+            "t": "Refactoring: Improving the Design of Existing Code",
+            "a": "Martin Fowler",
+            "isbn": "9780134757599",
+            "nota": "2ª ed., com exemplos em JavaScript.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Design Patterns: Elements of Reusable Object-Oriented Software",
+            "a": "Gamma, Helm, Johnson e Vlissides",
+            "isbn": "9780201633610",
+            "tipo": "livro"
+          },
+          {
+            "t": "Fundamentals of Software Architecture",
+            "a": "Mark Richards e Neal Ford",
+            "isbn": "9781492043454",
+            "tipo": "livro"
+          }
+        ],
+        "base": [
+          "https://web.mit.edu/6.102/www/sp26/",
+          "https://web.mit.edu/6.102/www/sp26/psets/ps0/",
+          "https://web.mit.edu/6.102/www/sp26/psets/ps4/",
+          "https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/",
+          "https://martinfowler.com/books/refactoring.html",
+          "https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610",
+          "https://www.informit.com/store/domain-driven-design-tackling-complexity-in-the-heart-9780321125217",
+          "https://www.informit.com/store/mythical-man-month-essays-on-software-engineering-anniversary-9780201835953",
+          "https://openlibrary.org/isbn/9780735619678.json",
+          "https://fundamentalsofsoftwarearchitecture.com/"
         ]
       }
     ]
@@ -1344,14 +3181,38 @@ window.TRILHAS = [
           {
             "t": "Fundamentos de Matemática Elementar",
             "a": "Gelson Iezzi e outros",
-            "nota": "Volumes 1, 2, 3, 6 e 7. Bibliografia da USP (MAT0101)."
+            "nota": "Volumes 1, 2, 3, 6 e 7. Bibliografia da USP (MAT0101).",
+            "tipo": "livro"
           },
           {
             "t": "Precalculus 2e",
             "a": "Jay Abramson (OpenStax)",
             "isbn": "9781951693978",
             "livre": true,
-            "url": "https://openstax.org/details/books/precalculus-2e"
+            "url": "https://openstax.org/details/books/precalculus-2e",
+            "tipo": "livro"
+          },
+          {
+            "t": "Portal da Matemática, Ensino Médio",
+            "a": "OBMEP e IMPA",
+            "tipo": "aulas",
+            "url": "https://portaldaobmep.impa.br/index.php/site/index?a=3",
+            "livre": true,
+            "nota": "Videoaulas em português por ano do ensino médio, com exercícios resolvidos em vídeo e cadernos de exercícios."
+          },
+          {
+            "t": "Functions and Graphs",
+            "a": "I. M. Gelfand, E. G. Glagoleva e E. E. Shnol",
+            "tipo": "livro",
+            "isbn": "9780486425641",
+            "nota": "Curto e cheio de problemas sobre como ler e transformar gráficos."
+          },
+          {
+            "t": "Trigonometry",
+            "a": "I. M. Gelfand e Mark Saul",
+            "tipo": "livro",
+            "isbn": "9780817639143",
+            "nota": "Trigonometria construída a partir da geometria, com exercícios que pedem argumento."
           }
         ],
         "passos": [
@@ -1365,7 +3226,8 @@ window.TRILHAS = [
             "id": "mat-elementar-2",
             "t": "Funções",
             "d": "Domínio, contradomínio e imagem, funções injetoras, sobrejetoras e bijetoras, composta, inversa e imagem inversa de um conjunto.",
-            "onde": "Iezzi, vol. 1, parte de funções; Precalculus 2e, seções 1.1, 1.2, 1.4 e 1.7; MAT0101, item 6"
+            "onde": "Iezzi, vol. 1, parte de funções; Precalculus 2e, seções 1.1, 1.2, 1.4 e 1.7; MAT0101, item 6",
+            "fazer": "Exercícios das seções 1.1, 1.2, 1.4 e 1.7 do Precalculus 2e"
           },
           {
             "id": "mat-elementar-3",
@@ -1377,19 +3239,30 @@ window.TRILHAS = [
             "id": "mat-elementar-4",
             "t": "Funções afins, quadráticas e polinomiais",
             "d": "Retas, parábolas e polinômios de grau maior: gráficos, divisão de polinômios, raízes, fatoração e inequações.",
-            "onde": "Precalculus 2e, cap. 2 e seções 3.2 a 3.6; MAT0101, item 1"
+            "onde": "Precalculus 2e, cap. 2 e seções 3.2 a 3.6; MAT0101, item 1",
+            "fazer": "Exercícios das seções 3.2 a 3.6 do Precalculus 2e"
           },
           {
             "id": "mat-elementar-5",
             "t": "Exponencial e logaritmo",
             "d": "Propriedades das potências e dos logaritmos, gráficos, e equações e inequações exponenciais e logarítmicas.",
-            "onde": "Iezzi, vol. 2 (Logaritmos); Precalculus 2e, seções 4.1 a 4.7; MAT0101, item 4"
+            "onde": "Iezzi, vol. 2 (Logaritmos); Precalculus 2e, seções 4.1 a 4.7; MAT0101, item 4",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Triangle of Power",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=sULa9Lc4pck",
+                "nota": "Mostra potência, raiz e logaritmo como três leituras da mesma relação."
+              }
+            ]
           },
           {
             "id": "mat-elementar-6",
             "t": "Trigonometria no triângulo e no ciclo",
             "d": "Razões no triângulo retângulo, radianos, ciclo trigonométrico, gráficos de seno e cosseno e funções trigonométricas inversas.",
-            "onde": "Iezzi, vol. 3 (Trigonometria); Precalculus 2e, seções 5.1 a 5.4 e 6.1 a 6.3; MAT0101, item 3"
+            "onde": "Iezzi, vol. 3 (Trigonometria); Precalculus 2e, seções 5.1 a 5.4 e 6.1 a 6.3; MAT0101, item 3",
+            "fazer": "Exercícios das seções 5.1 a 5.4 do Precalculus 2e"
           },
           {
             "id": "mat-elementar-7",
@@ -1401,13 +3274,32 @@ window.TRILHAS = [
             "id": "mat-elementar-8",
             "t": "Números complexos e polinômios",
             "d": "Operações com complexos, forma polar, e a relação entre raízes e coeficientes de um polinômio.",
-            "onde": "Iezzi, vol. 6 (Complexos, Polinômios, Equações); Precalculus 2e, seções 3.1, 3.5, 3.6 e 8.5"
+            "onde": "Iezzi, vol. 6 (Complexos, Polinômios, Equações); Precalculus 2e, seções 3.1, 3.5, 3.6 e 8.5",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "e^(iπ) in 3.14 minutes, using dynamics",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=v0YEaeIClKY",
+                "nota": "Explica a forma polar e a fórmula de Euler pelo movimento no círculo."
+              }
+            ]
           },
           {
             "id": "mat-elementar-9",
             "t": "Geometria analítica",
             "d": "Equação da reta, paralelismo e perpendicularidade, distâncias, circunferência e tangência, e as cônicas.",
-            "onde": "Iezzi, vol. 7 (Geometria Analítica); Precalculus 2e, cap. 10; MAT0101, item 2"
+            "onde": "Iezzi, vol. 7 (Geometria Analítica); Precalculus 2e, cap. 10; MAT0101, item 2",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Feynman's Lost Lecture (ft. 3Blue1Brown)",
+                "a": "minutephysics e 3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=xdIjYBtnvZU",
+                "nota": "Usa propriedades geométricas da elipse para mostrar por que as órbitas são elípticas."
+              }
+            ],
+            "fazer": "Exercícios do cap. 10 do Precalculus 2e"
           }
         ],
         "base": [
@@ -1424,13 +3316,37 @@ window.TRILHAS = [
             "t": "Book of Proof",
             "a": "Richard Hammack",
             "livre": true,
-            "url": "https://richardhammack.github.io/BookOfProof/"
+            "url": "https://richardhammack.github.io/BookOfProof/",
+            "tipo": "livro"
           },
           {
             "t": "Proofs and Fundamentals",
             "a": "Ethan Bloch",
             "isbn": "9781441971265",
-            "nota": "2ª ed. Bibliografia da USP (MAT0101)."
+            "nota": "2ª ed. Bibliografia da USP (MAT0101).",
+            "tipo": "livro"
+          },
+          {
+            "t": "How to Solve It",
+            "a": "George Pólya",
+            "tipo": "livro",
+            "isbn": "9780691164076",
+            "nota": "O roteiro clássico para atacar um problema: entender, planejar, executar e revisar."
+          },
+          {
+            "t": "How to Prove It",
+            "a": "Daniel J. Velleman",
+            "tipo": "livro",
+            "isbn": "9781108439534",
+            "nota": "3ª ed. Ensina a montar provas a partir da forma lógica do enunciado."
+          },
+          {
+            "t": "MIT 6.042J Mathematics for Computer Science",
+            "a": "Tom Leighton e Marten van Dijk (MIT)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
+            "livre": true,
+            "nota": "Aulas gravadas sobre provas, indução, relações, cardinalidade e contagem."
           }
         ],
         "passos": [
@@ -1444,7 +3360,18 @@ window.TRILHAS = [
             "id": "mat-provas-2",
             "t": "Lógica",
             "d": "Conectivos, condicional e bicondicional, tabelas-verdade, equivalência lógica, quantificadores e como negar uma afirmação.",
-            "onde": "Book of Proof, cap. 2; Cambridge Numbers and Sets, parte Introduction to number systems and logic"
+            "onde": "Book of Proof, cap. 2; Cambridge Numbers and Sets, parte Introduction to number systems and logic",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "What the Tortoise Said to Achilles",
+                "a": "Lewis Carroll",
+                "ano": 1895,
+                "url": "https://www.ditext.com/carroll/tortoise.html",
+                "nota": "Diálogo curto sobre por que regras de inferência não podem ser só mais uma premissa."
+              }
+            ],
+            "fazer": "Exercícios do cap. 2 de Book of Proof"
           },
           {
             "id": "mat-provas-3",
@@ -1456,13 +3383,32 @@ window.TRILHAS = [
             "id": "mat-provas-4",
             "t": "Prova direta e por casos",
             "d": "Partir de definições precisas e encadear implicações até a conclusão, separando em casos quando preciso.",
-            "onde": "Book of Proof, cap. 4"
+            "onde": "Book of Proof, cap. 4",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "On Proof and Progress in Mathematics",
+                "a": "William P. Thurston",
+                "ano": 1994,
+                "url": "https://arxiv.org/abs/math/9404236",
+                "nota": "Discute o que uma prova comunica além de estabelecer que algo é verdadeiro."
+              },
+              {
+                "tipo": "texto",
+                "t": "There's more to mathematics than rigour and proofs",
+                "a": "Terence Tao",
+                "url": "https://terrytao.wordpress.com/career-advice/theres-more-to-mathematics-than-rigour-and-proofs/",
+                "nota": "Descreve as fases pré-rigorosa, rigorosa e pós-rigorosa de quem aprende a provar."
+              }
+            ],
+            "fazer": "Exercícios do cap. 4 de Book of Proof"
           },
           {
             "id": "mat-provas-5",
             "t": "Contrapositiva e absurdo",
             "d": "Provar a contrapositiva, usar congruência de inteiros e argumentar por contradição.",
-            "onde": "Book of Proof, caps. 5 e 6; Cambridge Numbers and Sets, prova por contradição"
+            "onde": "Book of Proof, caps. 5 e 6; Cambridge Numbers and Sets, prova por contradição",
+            "fazer": "Exercícios dos caps. 5 e 6 de Book of Proof"
           },
           {
             "id": "mat-provas-6",
@@ -1474,20 +3420,31 @@ window.TRILHAS = [
             "id": "mat-provas-7",
             "t": "Indução",
             "d": "Indução simples e forte, boa ordenação e menor contraexemplo, com o teorema fundamental da aritmética como exemplo.",
-            "onde": "Book of Proof, cap. 10; MIT 18.100A, aula 1; Cambridge Numbers and Sets, parte The integers"
+            "onde": "Book of Proof, cap. 10; MIT 18.100A, aula 1; Cambridge Numbers and Sets, parte The integers",
+            "fazer": "Exercícios do cap. 10 de Book of Proof"
           },
           {
             "id": "mat-provas-8",
             "t": "Relações e funções",
             "d": "Relações de equivalência e partições, inteiros módulo n, funções injetoras e sobrejetoras, composição, inversa, imagem e pré-imagem.",
-            "onde": "Book of Proof, caps. 11 e 12"
+            "onde": "Book of Proof, caps. 11 e 12",
+            "fazer": "Exercícios dos caps. 11 e 12 de Book of Proof"
           },
           {
             "id": "mat-provas-9",
             "t": "Cardinalidade",
             "d": "Conjuntos enumeráveis e não enumeráveis, a não enumerabilidade de R e o teorema de Cantor sobre o conjunto das partes.",
             "onde": "Book of Proof, cap. 14; MIT 18.100A, aulas 2 e 3; Cambridge Numbers and Sets, parte Countability and uncountability",
-            "fazer": "Assignment 1 do MIT 18.100A"
+            "fazer": "Assignment 1 do MIT 18.100A",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "How To Count Past Infinity",
+                "a": "Vsauce",
+                "url": "https://www.youtube.com/watch?v=SrU9YDoXE88",
+                "nota": "Apresenta cardinais e ordinais de forma visual antes da prova formal."
+              }
+            ]
           }
         ],
         "base": [
@@ -1506,20 +3463,47 @@ window.TRILHAS = [
             "t": "Um Curso de Cálculo, vol. 1",
             "a": "Hamilton Guidorizzi",
             "isbn": "9788521612599",
-            "nota": "5ª ed. USP (MAT2453)."
+            "nota": "5ª ed. USP (MAT2453).",
+            "tipo": "livro"
           },
           {
             "t": "Calculus",
             "a": "Gilbert Strang",
             "livre": true,
-            "url": "https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/"
+            "url": "https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/",
+            "tipo": "aulas"
           },
           {
             "t": "MIT 18.01SC",
             "a": "MIT",
             "livre": true,
             "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
-            "nota": "Curso em vídeo."
+            "nota": "Curso em vídeo.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Essence of calculus",
+            "a": "3Blue1Brown",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr",
+            "livre": true,
+            "nota": "Série curta em vídeo que dá a intuição geométrica de derivada, integral e série de Taylor."
+          },
+          {
+            "t": "Calculus Volume 1",
+            "a": "Gilbert Strang e Edwin Herman (OpenStax)",
+            "tipo": "livro",
+            "isbn": "9781938168024",
+            "url": "https://openstax.org/details/books/calculus-volume-1",
+            "livre": true,
+            "nota": "Muitos exercícios resolvidos e propostos para cada seção."
+          },
+          {
+            "t": "Calculus, vol. 1",
+            "a": "Tom M. Apostol",
+            "tipo": "livro",
+            "isbn": "9780471000051",
+            "nota": "2ª ed. Cálculo com demonstrações, começando pela integral."
           }
         ],
         "passos": [
@@ -1527,13 +3511,15 @@ window.TRILHAS = [
             "id": "mat-calc1-1",
             "t": "Limites e continuidade",
             "d": "A ideia de limite, propriedades algébricas, teorema do confronto e funções contínuas.",
-            "onde": "Strang, Calculus, seções 2.6 e 2.7; MAT2453, limites e continuidade"
+            "onde": "Strang, Calculus, seções 2.6 e 2.7; MAT2453, limites e continuidade",
+            "fazer": "Exercícios das seções 2.6 e 2.7 de Strang, Calculus"
           },
           {
             "id": "mat-calc1-2",
             "t": "Derivada e regras de derivação",
             "d": "Derivada como taxa de variação e inclinação da tangente, e as regras de soma, produto, quociente e potência.",
-            "onde": "MIT 18.01SC, unidade 1, parte A; Strang, Calculus, seções 2.1 a 2.5"
+            "onde": "MIT 18.01SC, unidade 1, parte A; Strang, Calculus, seções 2.1 a 2.5",
+            "fazer": "Problem Set 1 do MIT 18.01SC"
           },
           {
             "id": "mat-calc1-3",
@@ -1546,7 +3532,17 @@ window.TRILHAS = [
             "id": "mat-calc1-4",
             "t": "Aplicações da derivada",
             "d": "Aproximação linear, esboço de gráficos, máximos e mínimos, taxas relacionadas e método de Newton.",
-            "onde": "MIT 18.01SC, unidade 2, partes A e B; Strang, Calculus, seções 3.1 a 3.4 e 3.7"
+            "onde": "MIT 18.01SC, unidade 2, partes A e B; Strang, Calculus, seções 3.1 a 3.4 e 3.7",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Newton's fractal (which Newton knew nothing about)",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=-RdOwhmqP5s",
+                "nota": "Mostra o método de Newton em ação e o que acontece quando o chute inicial muda."
+              }
+            ],
+            "fazer": "Problem Sets 3 e 4 do MIT 18.01SC"
           },
           {
             "id": "mat-calc1-5",
@@ -1559,7 +3555,8 @@ window.TRILHAS = [
             "id": "mat-calc1-6",
             "t": "Integral definida e teorema fundamental",
             "d": "Somas de Riemann, a integral definida e os dois teoremas fundamentais do cálculo.",
-            "onde": "MIT 18.01SC, unidade 3, partes A e B; Strang, Calculus, seções 5.1 a 5.7; MAT2453"
+            "onde": "MIT 18.01SC, unidade 3, partes A e B; Strang, Calculus, seções 5.1 a 5.7; MAT2453",
+            "fazer": "Problem Set 6 do MIT 18.01SC"
           },
           {
             "id": "mat-calc1-7",
@@ -1573,7 +3570,16 @@ window.TRILHAS = [
             "t": "Técnicas de integração",
             "d": "Substituição trigonométrica, frações parciais, integração por partes, e coordenadas paramétricas e polares.",
             "onde": "MIT 18.01SC, unidade 4; Strang, Calculus, seções 7.1 a 7.4 e cap. 9",
-            "fazer": "Exam 4 do MIT 18.01SC"
+            "fazer": "Exam 4 do MIT 18.01SC",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Differentiating under the integral sign",
+                "a": "Keith Conrad",
+                "url": "https://kconrad.math.uconn.edu/blurbs/analysis/diffunderint.pdf",
+                "nota": "Uma técnica a mais para calcular integrais que resistem às regras usuais."
+              }
+            ]
           },
           {
             "id": "mat-calc1-9",
@@ -1599,13 +3605,40 @@ window.TRILHAS = [
             "a": "Gilbert Strang",
             "isbn": "9781733146678",
             "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
-            "nota": "6ª ed. Com o MIT 18.06SC grátis."
+            "nota": "6ª ed. Com o MIT 18.06SC grátis.",
+            "tipo": "livro"
           },
           {
             "t": "Álgebra Linear",
             "a": "Boldrini e outros",
             "isbn": "9788529402024",
-            "nota": "3ª ed. USP (MAT3211)."
+            "nota": "3ª ed. USP (MAT3211).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Essence of linear algebra",
+            "a": "3Blue1Brown",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+            "livre": true,
+            "nota": "Série em vídeo que mostra matrizes como transformações do plano e do espaço."
+          },
+          {
+            "t": "MIT 18.065 Matrix Methods in Data Analysis, Signal Processing, and Machine Learning",
+            "a": "Gilbert Strang (MIT)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/",
+            "livre": true,
+            "nota": "Continuação gravada do 18.06, centrada em SVD, mínimos quadrados e aplicações a dados."
+          },
+          {
+            "t": "Introduction to Applied Linear Algebra",
+            "a": "Stephen Boyd e Lieven Vandenberghe",
+            "tipo": "livro",
+            "isbn": "9781316518960",
+            "url": "https://web.stanford.edu/~boyd/vmls/",
+            "livre": true,
+            "nota": "Vetores, matrizes e mínimos quadrados com aplicações e exercícios computacionais."
           }
         ],
         "passos": [
@@ -1619,13 +3652,15 @@ window.TRILHAS = [
             "id": "mat-alglin1-2",
             "t": "Eliminação, inversas e A = LU",
             "d": "Resolver sistemas por eliminação, escrever cada passo como matriz, inverter matrizes e fatorar A = LU com permutações.",
-            "onde": "Strang, cap. 2.1 a 2.4 e MIT 18.06SC, aulas 2 a 5"
+            "onde": "Strang, cap. 2.1 a 2.4 e MIT 18.06SC, aulas 2 a 5",
+            "fazer": "Problems das sessões Elimination with Matrices, Multiplication and Inverse Matrices e Factorization into A = LU do MIT 18.06SC"
           },
           {
             "id": "mat-alglin1-3",
             "t": "Espaços vetoriais, núcleo e solução completa de Ax = b",
             "d": "Subespaços, espaço coluna e núcleo, variáveis livres e a forma escalonada reduzida.",
-            "onde": "Strang, cap. 3.1 a 3.3 e MIT 18.06SC, aulas 6 a 8"
+            "onde": "Strang, cap. 3.1 a 3.3 e MIT 18.06SC, aulas 6 a 8",
+            "fazer": "Problems das sessões Column Space and Nullspace, Solving Ax = 0 e Solving Ax = b do MIT 18.06SC"
           },
           {
             "id": "mat-alglin1-4",
@@ -1638,26 +3673,49 @@ window.TRILHAS = [
             "id": "mat-alglin1-5",
             "t": "Ortogonalidade, projeções e mínimos quadrados",
             "d": "Subespaços ortogonais, projeção sobre retas e subespaços, ajuste por mínimos quadrados e Gram-Schmidt.",
-            "onde": "Strang, cap. 4.1 a 4.4 e MIT 18.06SC, aulas 14 a 17"
+            "onde": "Strang, cap. 4.1 a 4.4 e MIT 18.06SC, aulas 14 a 17",
+            "fazer": "Problems das sessões Orthogonal Vectors and Subspaces a Orthogonal Matrices and Gram-Schmidt do MIT 18.06SC"
           },
           {
             "id": "mat-alglin1-6",
             "t": "Determinantes",
             "d": "Propriedades, cofatores, regra de Cramer e o determinante como volume.",
-            "onde": "Strang, cap. 5.1 a 5.3 e MIT 18.06SC, aulas 18 a 20"
+            "onde": "Strang, cap. 5.1 a 5.3 e MIT 18.06SC, aulas 18 a 20",
+            "fazer": "Problems das sessões Properties of Determinants a Cramer's Rule, Inverse Matrix and Volume do MIT 18.06SC"
           },
           {
             "id": "mat-alglin1-7",
             "t": "Autovalores e diagonalização",
             "d": "Autovalores e autovetores, diagonalização, potências de matrizes, matrizes de Markov e sistemas du/dt = Au.",
             "onde": "Strang, cap. 6.1, 6.2 e 6.5 e MIT 18.06SC, aulas 21 a 24",
-            "fazer": "Exam 2 do MIT 18.06SC"
+            "fazer": "Exam 2 do MIT 18.06SC",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The $25,000,000,000 Eigenvector: The Linear Algebra Behind Google",
+                "a": "Kurt Bryan e Tanya Leise",
+                "ano": 2006,
+                "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+                "nota": "O PageRank como autovetor de uma matriz de Markov, com exercícios."
+              }
+            ]
           },
           {
             "id": "mat-alglin1-8",
             "t": "Matrizes simétricas, positivas definidas e SVD",
             "d": "Teorema espectral para simétricas, testes de positividade, mínimos de funções e a decomposição em valores singulares.",
-            "onde": "Strang, cap. 6.3 e 7.1 e MIT 18.06SC, aulas 25, 27 e 29"
+            "onde": "Strang, cap. 6.3 e 7.1 e MIT 18.06SC, aulas 25, 27 e 29",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Singular Value Decomposition Part 1: Perspectives on Linear Algebra",
+                "a": "Jeremy Kun",
+                "ano": 2016,
+                "url": "https://www.jeremykun.com/2016/04/18/singular-value-decomposition-part-1-perspectives-on-linear-algebra/",
+                "nota": "Motiva a SVD como a melhor aproximação de dados por subespaços de baixa dimensão."
+              }
+            ],
+            "fazer": "Problems das sessões Symmetric Matrices and Positive Definiteness a Singular Value Decomposition do MIT 18.06SC"
           },
           {
             "id": "mat-alglin1-9",
@@ -1683,13 +3741,40 @@ window.TRILHAS = [
           {
             "t": "Um Curso de Cálculo, vols. 2 e 3",
             "a": "Hamilton Guidorizzi",
-            "nota": "USP (MAT2454 e MAT0205)."
+            "nota": "USP (MAT2454 e MAT0205).",
+            "tipo": "livro"
           },
           {
             "t": "MIT 18.02SC",
             "a": "MIT",
             "livre": true,
-            "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/"
+            "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Multivariable calculus",
+            "a": "Grant Sanderson (Khan Academy)",
+            "tipo": "aulas",
+            "url": "https://www.khanacademy.org/math/multivariable-calculus",
+            "livre": true,
+            "nota": "Vídeos curtos de derivadas parciais, gradiente, integrais múltiplas e teoremas de Green, Stokes e Gauss."
+          },
+          {
+            "t": "Calculus Volume 3",
+            "a": "Gilbert Strang e Edwin Herman (OpenStax)",
+            "tipo": "livro",
+            "isbn": "9781938168079",
+            "url": "https://openstax.org/details/books/calculus-volume-3",
+            "livre": true,
+            "nota": "Cálculo vetorial e de várias variáveis com muitos exercícios."
+          },
+          {
+            "t": "Vector Calculus",
+            "a": "David Tong (Cambridge)",
+            "tipo": "texto",
+            "url": "https://davidtong.org/teaching/vector-calculus/",
+            "livre": true,
+            "nota": "Notas do curso de Vector Calculus de Cambridge, com listas de exercícios."
           }
         ],
         "passos": [
@@ -1697,7 +3782,8 @@ window.TRILHAS = [
             "id": "mat-calc2-1",
             "t": "Vetores, produto vetorial e planos",
             "d": "Produto escalar e vetorial, determinantes como área e volume, e equações de planos no espaço.",
-            "onde": "MIT 18.02SC, unidade 1, parte A; Strang, Calculus, seções 11.1 a 11.3"
+            "onde": "MIT 18.02SC, unidade 1, parte A; Strang, Calculus, seções 11.1 a 11.3",
+            "fazer": "Problem Set 1 do MIT 18.02SC"
           },
           {
             "id": "mat-calc2-2",
@@ -1710,26 +3796,47 @@ window.TRILHAS = [
             "id": "mat-calc2-3",
             "t": "Funções de várias variáveis e derivadas parciais",
             "d": "Curvas de nível, limites e continuidade, derivadas parciais, plano tangente e aproximação linear.",
-            "onde": "MIT 18.02SC, unidade 2, parte A; Strang, Calculus, seções 13.1 a 13.3; MAT2454"
+            "onde": "MIT 18.02SC, unidade 2, parte A; Strang, Calculus, seções 13.1 a 13.3; MAT2454",
+            "fazer": "Problem Set 4 do MIT 18.02SC"
           },
           {
             "id": "mat-calc2-4",
             "t": "Regra da cadeia, gradiente e derivada direcional",
             "d": "Regra da cadeia em várias variáveis, gradiente como normal às curvas de nível e derivadas direcionais.",
-            "onde": "MIT 18.02SC, unidade 2, parte B; Strang, Calculus, seções 13.4 e 13.5; MAT2454"
+            "onde": "MIT 18.02SC, unidade 2, parte B; Strang, Calculus, seções 13.4 e 13.5; MAT2454",
+            "fazer": "Problem Set 5 do MIT 18.02SC"
           },
           {
             "id": "mat-calc2-5",
             "t": "Máximos, mínimos e multiplicadores de Lagrange",
             "d": "Pontos críticos, teste da segunda derivada e otimização com restrições.",
             "onde": "MIT 18.02SC, unidade 2, partes A e C; Strang, Calculus, seções 13.6 e 13.7; MAT2454",
-            "fazer": "Exam 2 do MIT 18.02SC"
+            "fazer": "Exam 2 do MIT 18.02SC",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Lagrange Multipliers without Permanent Scarring",
+                "a": "Dan Klein",
+                "url": "https://people.eecs.berkeley.edu/~klein/papers/lagrange-multipliers.pdf",
+                "nota": "Explica multiplicadores de Lagrange pela geometria do gradiente, com exemplos."
+              }
+            ]
           },
           {
             "id": "mat-calc2-6",
             "t": "Integrais duplas e mudança de variáveis",
             "d": "Integrais iteradas, coordenadas polares e o jacobiano em mudanças de variáveis.",
-            "onde": "MIT 18.02SC, unidade 3, parte A; Strang, Calculus, seções 14.1 e 14.2; MAT2455, itens 1 a 3"
+            "onde": "MIT 18.02SC, unidade 3, parte A; Strang, Calculus, seções 14.1 e 14.2; MAT2455, itens 1 a 3",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Why π is in the normal distribution (beyond integral tricks)",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=cy8r7WSuT1I",
+                "nota": "A integral gaussiana resolvida com coordenadas polares e simetria."
+              }
+            ],
+            "fazer": "Problem Set 7 do MIT 18.02SC"
           },
           {
             "id": "mat-calc2-7",
@@ -1742,14 +3849,24 @@ window.TRILHAS = [
             "id": "mat-calc2-8",
             "t": "Integrais triplas",
             "d": "Integrais em regiões do espaço com coordenadas cartesianas, cilíndricas e esféricas.",
-            "onde": "MIT 18.02SC, unidade 4, parte A; Strang, Calculus, seções 14.3 e 14.4"
+            "onde": "MIT 18.02SC, unidade 4, parte A; Strang, Calculus, seções 14.3 e 14.4",
+            "fazer": "Problem Set 10 do MIT 18.02SC"
           },
           {
             "id": "mat-calc2-9",
             "t": "Fluxo, divergência e teorema de Stokes",
             "d": "Integrais de superfície, divergente e o teorema de Gauss, rotacional e o teorema de Stokes.",
             "onde": "MIT 18.02SC, unidade 4, partes B e C; Strang, Calculus, seções 15.4 a 15.6; MAT2455, itens 4 a 7",
-            "fazer": "Exam 4 e Final Exam do MIT 18.02SC"
+            "fazer": "Exam 4 e Final Exam do MIT 18.02SC",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Divergence and curl: The language of Maxwell's equations, fluid flow, and more",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=rB83DpBJQsE",
+                "nota": "Intuição visual de divergente e rotacional antes dos teoremas de Gauss e Stokes."
+              }
+            ]
           }
         ],
         "base": [
@@ -1770,7 +3887,30 @@ window.TRILHAS = [
             "t": "MIT 18.03SC",
             "a": "MIT",
             "livre": true,
-            "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/"
+            "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Learn Differential Equations: Up Close with Gilbert Strang and Cleve Moler",
+            "a": "Gilbert Strang e Cleve Moler (MIT)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/",
+            "livre": true,
+            "nota": "Vídeos curtos de EDOs lineares, Laplace, sistemas e métodos numéricos em MATLAB."
+          },
+          {
+            "t": "Elementary Differential Equations and Boundary Value Problems",
+            "a": "William Boyce e Richard DiPrima",
+            "tipo": "livro",
+            "isbn": "9781119382874",
+            "nota": "11ª ed. Texto de referência em cursos de EDO, com tradução brasileira."
+          },
+          {
+            "t": "Nonlinear Dynamics and Chaos",
+            "a": "Steven Strogatz",
+            "tipo": "livro",
+            "isbn": "9780813349107",
+            "nota": "2ª ed. Retratos de fase, bifurcações e caos com muitos exemplos aplicados."
           }
         ],
         "passos": [
@@ -1778,19 +3918,31 @@ window.TRILHAS = [
             "id": "mat-edo-1",
             "t": "Equações separáveis e métodos geométricos",
             "d": "O que é uma EDO, equações separáveis, campos de direções e o método de Euler.",
-            "onde": "MIT 18.03SC, unidade I, sessões Basic DE and separable equations, Geometric methods e Numerical methods"
+            "onde": "MIT 18.03SC, unidade I, sessões Basic DE and separable equations, Geometric methods e Numerical methods",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Differential equations, a tourist's guide",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=p_di4Zn4wz4",
+                "nota": "Visão geral do que é uma EDO, com campos de direções e espaço de fase."
+              }
+            ],
+            "fazer": "Problem Set Part I e II da sessão Basic DE's and Separable Equations do MIT 18.03SC"
           },
           {
             "id": "mat-edo-2",
             "t": "Equações lineares de primeira ordem",
             "d": "Linear contra não linear e solução por fator integrante.",
-            "onde": "MIT 18.03SC, unidade I, sessões Linear vs. nonlinear, First order linear ODEs e Solution by integrating factors; Cambridge Differential Equations, primeira ordem"
+            "onde": "MIT 18.03SC, unidade I, sessões Linear vs. nonlinear, First order linear ODEs e Solution by integrating factors; Cambridge Differential Equations, primeira ordem",
+            "fazer": "Problem sets da sessão First Order Linear ODE's do MIT 18.03SC"
           },
           {
             "id": "mat-edo-3",
             "t": "Exponenciais complexas e entradas senoidais",
             "d": "Aritmética complexa, funções senoidais e a resposta de uma equação de primeira ordem a uma entrada exponencial: ganho e defasagem.",
-            "onde": "MIT 18.03SC, unidade I, sessões Complex arithmetic and exponentials, Sinusoidal functions e Exponential input; gain and phase lag"
+            "onde": "MIT 18.03SC, unidade I, sessões Complex arithmetic and exponentials, Sinusoidal functions e Exponential input; gain and phase lag",
+            "fazer": "Problem Set Part I e II da sessão Complex Arithmetic and Exponentials do MIT 18.03SC"
           },
           {
             "id": "mat-edo-4",
@@ -1810,7 +3962,17 @@ window.TRILHAS = [
             "id": "mat-edo-6",
             "t": "Séries de Fourier e entradas periódicas",
             "d": "Séries de Fourier, operações com elas e a resposta de uma EDO a uma entrada periódica.",
-            "onde": "MIT 18.03SC, unidade III, sessões Fourier series basics, Operations on Fourier series e ODEs with periodic input; resonance"
+            "onde": "MIT 18.03SC, unidade III, sessões Fourier series basics, Operations on Fourier series e ODEs with periodic input; resonance",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "But what is a Fourier series? From heat flow to drawing with circles",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=r6sGWTCMz2k",
+                "nota": "Séries de Fourier a partir da equação do calor."
+              }
+            ],
+            "fazer": "Problem Set Part I e II da sessão Fourier Series Basics do MIT 18.03SC"
           },
           {
             "id": "mat-edo-7",
@@ -1823,7 +3985,17 @@ window.TRILHAS = [
             "id": "mat-edo-8",
             "t": "Sistemas lineares de primeira ordem",
             "d": "Sistemas x' = Ax, autovalores e modos normais, e a exponencial de matriz.",
-            "onde": "MIT 18.03SC, unidade IV, sessões Linear systems: introduction, Matrix methods: eigenvalues and normal modes e Matrix exponentials"
+            "onde": "MIT 18.03SC, unidade IV, sessões Linear systems: introduction, Matrix methods: eigenvalues and normal modes e Matrix exponentials",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "How (and why) to raise e to the power of a matrix",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=O85OWBJ2ayo",
+                "nota": "A exponencial de matriz como solução de x' = Ax."
+              }
+            ],
+            "fazer": "Problem Set Part I e II da sessão Matrix Methods: Eigenvalues and Normal Modes do MIT 18.03SC"
           },
           {
             "id": "mat-edo-9",
@@ -1849,13 +4021,45 @@ window.TRILHAS = [
             "isbn": "9781138369917",
             "livre": true,
             "url": "https://www.probabilitybook.net/",
-            "nota": "2ª ed. PDF gratuito."
+            "nota": "2ª ed. PDF gratuito.",
+            "tipo": "livro"
           },
           {
             "t": "A First Course in Probability",
             "a": "Sheldon Ross",
             "isbn": "9780134753119",
-            "nota": "10ª ed. Usado no MIT 18.600, em Cambridge e na USP."
+            "nota": "10ª ed. Usado no MIT 18.600, em Cambridge e na USP.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Statistics 110: Probability",
+            "a": "Joe Blitzstein (Harvard)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo",
+            "livre": true,
+            "nota": "As aulas gravadas que acompanham o livro de Blitzstein e Hwang."
+          },
+          {
+            "t": "MIT 6.041 Probabilistic Systems Analysis and Applied Probability",
+            "a": "John Tsitsiklis (MIT)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+            "livre": true,
+            "nota": "Aulas gravadas com problemas resolvidos em vídeo, até processos de Poisson e cadeias de Markov."
+          },
+          {
+            "t": "Introduction to Probability",
+            "a": "Dimitri Bertsekas e John Tsitsiklis",
+            "tipo": "livro",
+            "isbn": "9781886529236",
+            "nota": "2ª ed. O livro do MIT 6.041."
+          },
+          {
+            "t": "An Introduction to Probability Theory and Its Applications, vol. 1",
+            "a": "William Feller",
+            "tipo": "livro",
+            "isbn": "9780471257080",
+            "nota": "3ª ed. Clássico de probabilidade discreta, rico em problemas."
           }
         ],
         "passos": [
@@ -1876,7 +4080,17 @@ window.TRILHAS = [
             "id": "mat-prob-3",
             "t": "Probabilidade condicional, Bayes e independência",
             "d": "Condicionar, a lei da probabilidade total, a fórmula de Bayes e eventos independentes.",
-            "onde": "Ross, seções 3.1 a 3.5; Blitzstein e Hwang, cap. 2; MIT 18.600, aulas 6 e 7"
+            "onde": "Ross, seções 3.1 a 3.5; Blitzstein e Hwang, cap. 2; MIT 18.600, aulas 6 e 7",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Bayes theorem, the geometry of changing beliefs",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=HZGCoVF3YvM",
+                "nota": "A fórmula de Bayes vista como recorte de áreas."
+              }
+            ],
+            "fazer": "Problem Set 2 do MIT 18.600"
           },
           {
             "id": "mat-prob-4",
@@ -1889,7 +4103,8 @@ window.TRILHAS = [
             "id": "mat-prob-5",
             "t": "Binomial, Poisson e outras discretas",
             "d": "Bernoulli, binomial, Poisson, geométrica, binomial negativa e hipergeométrica, e a aproximação de Poisson para a binomial.",
-            "onde": "Ross, seções 4.6 a 4.8; Blitzstein e Hwang, caps. 3 e 4; MIT 18.600, aulas 11, 12 e 14"
+            "onde": "Ross, seções 4.6 a 4.8; Blitzstein e Hwang, caps. 3 e 4; MIT 18.600, aulas 11, 12 e 14",
+            "fazer": "Problem Set 4 do MIT 18.600"
           },
           {
             "id": "mat-prob-6",
@@ -1902,20 +4117,40 @@ window.TRILHAS = [
             "id": "mat-prob-7",
             "t": "Distribuições conjuntas, somas e covariância",
             "d": "Distribuição conjunta, independência, somas de variáveis independentes, covariância, correlação e transformações.",
-            "onde": "Ross, cap. 6 e seções 7.1 a 7.4; Blitzstein e Hwang, caps. 7 e 8; MIT 18.600, aulas 21 a 24"
+            "onde": "Ross, cap. 6 e seções 7.1 a 7.4; Blitzstein e Hwang, caps. 7 e 8; MIT 18.600, aulas 21 a 24",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Convolutions | Why X+Y in probability is a beautiful mess",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=IaSGqQa5O-M",
+                "nota": "Como se calcula a distribuição de uma soma de variáveis independentes."
+              }
+            ],
+            "fazer": "Problem Sets 6 e 7 do MIT 18.600"
           },
           {
             "id": "mat-prob-8",
             "t": "Esperança condicional e função geradora de momentos",
             "d": "Esperança e variância condicionais, previsão e funções geradoras de momentos.",
-            "onde": "Ross, seções 7.5 a 7.8; Blitzstein e Hwang, caps. 6 e 9; MIT 18.600, aulas 25 e 26"
+            "onde": "Ross, seções 7.5 a 7.8; Blitzstein e Hwang, caps. 6 e 9; MIT 18.600, aulas 25 e 26",
+            "fazer": "Problem Set 8 do MIT 18.600"
           },
           {
             "id": "mat-prob-9",
             "t": "Lei dos grandes números e teorema central do limite",
             "d": "Desigualdades de Markov e Chebyshev, lei fraca e forte dos grandes números e o teorema central do limite.",
             "onde": "Ross, seções 8.2 a 8.4; Blitzstein e Hwang, cap. 10; MIT 18.600, aulas 27, 30 e 31",
-            "fazer": "Problem Set 9 do MIT 18.600"
+            "fazer": "Problem Set 9 do MIT 18.600",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "But what is the Central Limit Theorem?",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=zeJD6dqJ5lo",
+                "nota": "Mostra a soma de dados convergindo para a normal."
+              }
+            ]
           }
         ],
         "base": [
@@ -1936,19 +4171,46 @@ window.TRILHAS = [
           {
             "t": "All of Statistics",
             "a": "Larry Wasserman",
-            "isbn": "9780387402727"
+            "isbn": "9780387402727",
+            "tipo": "livro"
           },
           {
             "t": "Estatística Básica",
             "a": "Bussab e Morettin",
             "isbn": "9788547220228",
-            "nota": "USP (MAE0121)."
+            "nota": "USP (MAE0121).",
+            "tipo": "livro"
           },
           {
             "t": "MIT 18.650",
             "a": "MIT",
             "livre": true,
-            "url": "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/"
+            "url": "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/",
+            "tipo": "aulas"
+          },
+          {
+            "t": "MIT 18.05 Introduction to Probability and Statistics",
+            "a": "Jeremy Orloff e Jennifer French Kamrin (MIT)",
+            "tipo": "texto",
+            "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+            "livre": true,
+            "nota": "Leituras, slides, studios em R e problem sets com solução. Sem vídeos."
+          },
+          {
+            "t": "Statistical Inference",
+            "a": "George Casella e Roger Berger",
+            "tipo": "livro",
+            "isbn": "9780534243128",
+            "nota": "2ª ed. Referência de inferência estatística em pós-graduações."
+          },
+          {
+            "t": "An Introduction to Statistical Learning",
+            "a": "James, Witten, Hastie e Tibshirani",
+            "tipo": "livro",
+            "isbn": "9781071614174",
+            "url": "https://www.statlearning.com/",
+            "livre": true,
+            "nota": "2ª ed. Regressão e métodos de aprendizado, com laboratórios em R."
           }
         ],
         "passos": [
@@ -1962,7 +4224,8 @@ window.TRILHAS = [
             "id": "mat-estat-2",
             "t": "Estimação pontual",
             "d": "Método dos momentos e máxima verossimilhança, viés, consistência e erro padrão.",
-            "onde": "Wasserman, cap. 9; MIT 18.650, sessões 3 a 6; MIT 18.05, classe 10; MAE0212, item 2"
+            "onde": "Wasserman, cap. 9; MIT 18.650, sessões 3 a 6; MIT 18.05, classe 10; MAE0212, item 2",
+            "fazer": "Problemas 1 e 3 do Problem set 6 do MIT 18.05"
           },
           {
             "id": "mat-estat-3",
@@ -1976,13 +4239,24 @@ window.TRILHAS = [
             "t": "Testes de hipóteses e p-valores",
             "d": "Hipóteses nula e alternativa, erros tipo I e II, poder, testes z e t, comparação de médias e teste para variância.",
             "onde": "Wasserman, cap. 10; MIT 18.650, sessões 7 a 10; MIT 18.05, classes 17 a 19; MAE0212, itens 3, 5 e 6",
-            "fazer": "Studio 7 do MIT 18.05 (testes de significância)"
+            "fazer": "Studio 7 do MIT 18.05 (testes de significância)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Why Most Published Research Findings Are False",
+                "a": "John P. A. Ioannidis",
+                "ano": 2005,
+                "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124",
+                "nota": "Mostra como poder baixo e muitos testes inflam os falsos positivos."
+              }
+            ]
           },
           {
             "id": "mat-estat-5",
             "t": "Testes de aderência e tabelas de contingência",
             "d": "Testes qui-quadrado de aderência, homogeneidade e independência.",
-            "onde": "MIT 18.650, sessões 11 e 12; MIT 18.05, classe 19; MAE0212, item 4"
+            "onde": "MIT 18.650, sessões 11 e 12; MIT 18.05, classe 19; MAE0212, item 4",
+            "fazer": "Problemas 3 e 4 do Problem set 9 do MIT 18.05"
           },
           {
             "id": "mat-estat-6",
@@ -2002,7 +4276,18 @@ window.TRILHAS = [
             "id": "mat-estat-8",
             "t": "Regressão linear",
             "d": "Mínimos quadrados, inferência sobre os coeficientes, correlação e regressão múltipla.",
-            "onde": "Wasserman, cap. 13; MIT 18.650, sessões 13 a 16; MIT 18.05, classe 26; MAE0212, item 7"
+            "onde": "Wasserman, cap. 13; MIT 18.650, sessões 13 a 16; MIT 18.05, classe 26; MAE0212, item 7",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Regression Towards Mediocrity in Hereditary Stature",
+                "a": "Francis Galton",
+                "ano": 1886,
+                "url": "https://pdf.galton.org/essays/1880-1889/galton-1886-jaigi-regression-stature.pdf",
+                "nota": "A origem do termo regressão, com os dados de altura de pais e filhos."
+              }
+            ],
+            "fazer": "Problema 2 do Problem set 6 do MIT 18.05"
           }
         ],
         "base": [
@@ -2023,7 +4308,8 @@ window.TRILHAS = [
             "t": "Análise Real, vol. 1",
             "a": "Elon Lages Lima",
             "isbn": "9788524400483",
-            "nota": "USP (MAT0206) e IMPA."
+            "nota": "USP (MAT0206) e IMPA.",
+            "tipo": "livro"
           },
           {
             "t": "Basic Analysis I",
@@ -2031,13 +4317,45 @@ window.TRILHAS = [
             "isbn": "9781718862401",
             "livre": true,
             "url": "https://www.jirka.org/ra/",
-            "nota": "MIT 18.100A."
+            "nota": "MIT 18.100A.",
+            "tipo": "livro"
           },
           {
             "t": "Calculus",
             "a": "Michael Spivak",
             "isbn": "9780914098911",
-            "nota": "4ª ed. USP e Cambridge."
+            "nota": "4ª ed. USP e Cambridge.",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 18.100A Real Analysis",
+            "a": "Casey Rodriguez (MIT)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/",
+            "livre": true,
+            "nota": "As aulas gravadas que a trilha segue, com notas e assignments."
+          },
+          {
+            "t": "Real Analysis",
+            "a": "Francis Su (Harvey Mudd College)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PL0E754696F72137EC",
+            "livre": true,
+            "nota": "26 aulas gravadas que seguem o Rudin, incluindo espaços métricos."
+          },
+          {
+            "t": "Understanding Analysis",
+            "a": "Stephen Abbott",
+            "tipo": "livro",
+            "isbn": "9781493927111",
+            "nota": "2ª ed. Introdução motivada, boa para ler junto com o Lima."
+          },
+          {
+            "t": "Principles of Mathematical Analysis",
+            "a": "Walter Rudin",
+            "tipo": "livro",
+            "isbn": "9780070542358",
+            "nota": "3ª ed. Texto denso e clássico, base das aulas de Francis Su."
           }
         ],
         "passos": [
@@ -2053,26 +4371,47 @@ window.TRILHAS = [
             "t": "Números reais",
             "d": "Supremo e ínfimo, o axioma de completude, propriedade arquimediana, densidade dos racionais e valor absoluto.",
             "onde": "MIT 18.100A, aulas 3 a 6; Lebl, cap. 1; Lima, cap. 2; MAT0206, item 1",
-            "fazer": "Assignment 3 do MIT 18.100A"
+            "fazer": "Assignment 3 do MIT 18.100A",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Continuity and Irrational Numbers",
+                "a": "Richard Dedekind",
+                "ano": 1872,
+                "url": "https://www.gutenberg.org/ebooks/21016",
+                "nota": "Os cortes de Dedekind, a primeira construção rigorosa dos reais."
+              }
+            ]
           },
           {
             "id": "mat-analise-3",
             "t": "Sequências",
             "d": "Convergência, sequências monótonas, subsequências, limite superior e inferior, Bolzano-Weierstrass e sequências de Cauchy.",
-            "onde": "MIT 18.100A, aulas 7 a 10; Lebl, cap. 2; Lima, cap. 3; MAT0206, item 1"
+            "onde": "MIT 18.100A, aulas 7 a 10; Lebl, cap. 2; Lima, cap. 3; MAT0206, item 1",
+            "fazer": "Assignments 4 e 5 do MIT 18.100A"
           },
           {
             "id": "mat-analise-4",
             "t": "Séries numéricas",
             "d": "Convergência absoluta, testes da comparação, da razão, da raiz e de séries alternadas.",
             "onde": "MIT 18.100A, aulas 10 a 12; Lebl, cap. 2; Lima, cap. 4; MAT0206, item 5",
-            "fazer": "Midterm Exam do MIT 18.100A"
+            "fazer": "Midterm Exam do MIT 18.100A",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Why is pi here? And why is it squared? A geometric answer to the Basel problem",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=d-o3eB9sfls",
+                "nota": "Uma prova geométrica de que a soma dos inversos dos quadrados é π²/6."
+              }
+            ]
           },
           {
             "id": "mat-analise-5",
             "t": "Limites de funções e continuidade",
             "d": "Limite de funções por épsilon e delta e por sequências, noções topológicas na reta e funções contínuas.",
-            "onde": "MIT 18.100A, aulas 13 a 15; Lebl, cap. 3; Lima, caps. 5, 6 e 7"
+            "onde": "MIT 18.100A, aulas 13 a 15; Lebl, cap. 3; Lima, caps. 5, 6 e 7",
+            "fazer": "Assignment 7 do MIT 18.100A"
           },
           {
             "id": "mat-analise-6",
@@ -2085,13 +4424,15 @@ window.TRILHAS = [
             "id": "mat-analise-7",
             "t": "Derivada",
             "d": "Definição, regras, teorema de Rolle, teorema do valor médio e fórmula de Taylor com resto.",
-            "onde": "MIT 18.100A, aulas 17 a 20; Lebl, cap. 4; Lima, caps. 8 e 9; MAT0206, item 3"
+            "onde": "MIT 18.100A, aulas 17 a 20; Lebl, cap. 4; Lima, caps. 8 e 9; MAT0206, item 3",
+            "fazer": "Assignments 9 e 10 do MIT 18.100A"
           },
           {
             "id": "mat-analise-8",
             "t": "Integral de Riemann",
             "d": "Somas de Riemann, integrabilidade de funções contínuas e o teorema fundamental do cálculo.",
-            "onde": "MIT 18.100A, aulas 20 a 22; Lebl, cap. 5; Lima, caps. 10 e 11; MAT0206, item 4"
+            "onde": "MIT 18.100A, aulas 20 a 22; Lebl, cap. 5; Lima, caps. 10 e 11; MAT0206, item 4",
+            "fazer": "Assignment 11 do MIT 18.100A"
           },
           {
             "id": "mat-analise-9",
@@ -2121,13 +4462,37 @@ window.TRILHAS = [
             "isbn": "9783031410253",
             "livre": true,
             "url": "https://linear.axler.net/",
-            "nota": "4ª ed. Gratuito, também em português."
+            "nota": "4ª ed. Gratuito, também em português.",
+            "tipo": "livro"
           },
           {
             "t": "Álgebra Linear",
             "a": "Elon Lages Lima",
             "isbn": "9788524400896",
-            "nota": "IMPA."
+            "nota": "IMPA.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Linear Algebra Done Right videos",
+            "a": "Sheldon Axler",
+            "tipo": "aulas",
+            "url": "https://linear.axler.net/LADRvideos.html",
+            "livre": true,
+            "nota": "Vídeos curtos do próprio autor para cada seção do livro."
+          },
+          {
+            "t": "Linear Algebra",
+            "a": "Kenneth Hoffman e Ray Kunze",
+            "tipo": "livro",
+            "isbn": "9780135367971",
+            "nota": "2ª ed. Clássico mais algébrico, forte em formas canônicas."
+          },
+          {
+            "t": "Finite-Dimensional Vector Spaces",
+            "a": "Paul Halmos",
+            "tipo": "livro",
+            "isbn": "9780387900933",
+            "nota": "Tratamento sem coordenadas, próximo do de Axler, com dualidade e quocientes."
           }
         ],
         "passos": [
@@ -2136,7 +4501,16 @@ window.TRILHAS = [
             "t": "Espaços vetoriais e subespaços",
             "d": "A definição axiomática de espaço vetorial sobre R ou C, subespaços, somas e somas diretas.",
             "onde": "Axler, cap. 1 (1A a 1C); Cambridge Linear Algebra, primeiro bloco",
-            "fazer": "Exercícios 1C de Axler"
+            "fazer": "Exercícios 1C de Axler",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Abstract vector spaces",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=TgKwz5Ikpc8",
+                "nota": "Mostra funções como vetores e por que os axiomas são o que importa."
+              }
+            ]
           },
           {
             "id": "mat-alglin2-2",
@@ -2148,7 +4522,8 @@ window.TRILHAS = [
             "id": "mat-alglin2-3",
             "t": "Transformações lineares e matrizes",
             "d": "Núcleo e imagem, teorema do núcleo e da imagem, matriz de uma transformação, invertibilidade e isomorfismos.",
-            "onde": "Axler, seções 3A a 3D; Cambridge Linear Algebra, segundo bloco"
+            "onde": "Axler, seções 3A a 3D; Cambridge Linear Algebra, segundo bloco",
+            "fazer": "Exercícios 3A a 3D de Axler"
           },
           {
             "id": "mat-alglin2-4",
@@ -2160,7 +4535,18 @@ window.TRILHAS = [
             "id": "mat-alglin2-5",
             "t": "Autovalores e polinômio mínimo",
             "d": "Subespaços invariantes, autovalores, polinômios aplicados a operadores e o polinômio mínimo.",
-            "onde": "Axler, cap. 4 e seções 5A e 5B; MAT0222, polinômios característico e minimal"
+            "onde": "Axler, cap. 4 e seções 5A e 5B; MAT0222, polinômios característico e minimal",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Down with Determinants!",
+                "a": "Sheldon Axler",
+                "ano": 1995,
+                "url": "https://www.axler.net/DwD.pdf",
+                "nota": "Prova a existência de autovalores sem determinantes, como no livro."
+              }
+            ],
+            "fazer": "Exercícios 5A e 5B de Axler"
           },
           {
             "id": "mat-alglin2-6",
@@ -2173,13 +4559,15 @@ window.TRILHAS = [
             "id": "mat-alglin2-7",
             "t": "Espaços com produto interno",
             "d": "Normas, bases ortonormais, Gram-Schmidt, complemento ortogonal e problemas de minimização.",
-            "onde": "Axler, cap. 6 (6A a 6C); Cambridge Linear Algebra, espaços com produto interno"
+            "onde": "Axler, cap. 6 (6A a 6C); Cambridge Linear Algebra, espaços com produto interno",
+            "fazer": "Exercícios 6A a 6C de Axler"
           },
           {
             "id": "mat-alglin2-8",
             "t": "Teorema espectral e decomposição em valores singulares",
             "d": "Operadores autoadjuntos e normais, teorema espectral, operadores positivos, isometrias e SVD.",
-            "onde": "Axler, seções 7A a 7E; MAT0222, adjunto, operadores normais e unitários"
+            "onde": "Axler, seções 7A a 7E; MAT0222, adjunto, operadores normais e unitários",
+            "fazer": "Exercícios 7A a 7E de Axler"
           },
           {
             "id": "mat-alglin2-9",
@@ -2203,20 +4591,38 @@ window.TRILHAS = [
           {
             "t": "Análise Numérica",
             "a": "Burden, Faires e Burden",
-            "nota": "USP (MAP2220)."
+            "nota": "USP (MAP2220).",
+            "tipo": "livro"
           },
           {
             "t": "Convex Optimization",
             "a": "Boyd e Vandenberghe",
             "isbn": "9780521833783",
             "livre": true,
-            "url": "https://web.stanford.edu/~boyd/cvxbook/"
+            "url": "https://web.stanford.edu/~boyd/cvxbook/",
+            "tipo": "livro"
           },
           {
             "t": "A Linear Algebra Primer for Financial Engineering",
             "a": "Dan Stefanica",
             "isbn": "9780979757655",
-            "nota": "Baruch."
+            "nota": "Baruch.",
+            "tipo": "livro"
+          },
+          {
+            "t": "EE364A Convex Optimization I",
+            "a": "Stephen Boyd (Stanford)",
+            "tipo": "aulas",
+            "url": "https://see.stanford.edu/Course/EE364A",
+            "livre": true,
+            "nota": "Aulas gravadas que acompanham o livro de Boyd e Vandenberghe."
+          },
+          {
+            "t": "Numerical Linear Algebra",
+            "a": "Lloyd N. Trefethen e David Bau III",
+            "tipo": "livro",
+            "isbn": "9780898713619",
+            "nota": "Condicionamento, estabilidade e métodos iterativos em aulas curtas."
           }
         ],
         "passos": [
@@ -2224,56 +4630,102 @@ window.TRILHAS = [
             "id": "mat-numericos-1",
             "t": "Erro de arredondamento e convergência",
             "d": "Aritmética de ponto flutuante, erros de arredondamento e taxas de convergência de algoritmos.",
-            "onde": "Burden, cap. 1, seções 1.2 e 1.3"
+            "onde": "Burden, cap. 1, seções 1.2 e 1.3",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "What Every Computer Scientist Should Know About Floating-Point Arithmetic",
+                "a": "David Goldberg",
+                "ano": 1991,
+                "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html",
+                "nota": "Referência sobre como o ponto flutuante arredonda e onde o erro aparece."
+              }
+            ],
+            "fazer": "Exercícios das seções 1.2 e 1.3 de Burden"
           },
           {
             "id": "mat-numericos-2",
             "t": "Zeros de funções",
             "d": "Bisseção, ponto fixo, método de Newton e suas variantes, e sistemas não lineares.",
-            "onde": "Burden, caps. 2 e 10; MAP2220, item 1"
+            "onde": "Burden, caps. 2 e 10; MAP2220, item 1",
+            "fazer": "Exercícios das seções 2.3 e 2.4 de Burden"
           },
           {
             "id": "mat-numericos-3",
             "t": "Sistemas lineares por métodos diretos",
             "d": "Eliminação gaussiana com pivotamento, fatoração LU e fatoração de Cholesky para matrizes simétricas positivas definidas.",
-            "onde": "Burden, cap. 6; Stefanica (álgebra linear), caps. 2 e 6; MAP2210, item 1; Cambridge Numerical Analysis"
+            "onde": "Burden, cap. 6; Stefanica (álgebra linear), caps. 2 e 6; MAP2210, item 1; Cambridge Numerical Analysis",
+            "fazer": "Exercícios das seções 6.5 e 6.6 de Burden"
           },
           {
             "id": "mat-numericos-4",
             "t": "Métodos iterativos e condicionamento",
             "d": "Jacobi, Gauss-Seidel, gradientes conjugados, normas de matrizes e número de condição.",
-            "onde": "Burden, cap. 7; MAP3121, sistemas lineares"
+            "onde": "Burden, cap. 7; MAP3121, sistemas lineares",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "An Introduction to the Conjugate Gradient Method Without the Agonizing Pain",
+                "a": "Jonathan Shewchuk",
+                "ano": 1994,
+                "url": "https://www.cs.cmu.edu/~quake-papers/painless-conjugate-gradient.pdf",
+                "nota": "Constrói o gradiente conjugado com figuras, a partir da descida mais íngreme."
+              }
+            ]
           },
           {
             "id": "mat-numericos-5",
             "t": "Interpolação e mínimos quadrados",
             "d": "Interpolação de Lagrange e Hermite, splines cúbicos e aproximação por mínimos quadrados.",
-            "onde": "Burden, caps. 3 e 8; Stefanica (álgebra linear), seção 2.8; MAP2220, item 2; MAP2210, itens 2 e 3"
+            "onde": "Burden, caps. 3 e 8; Stefanica (álgebra linear), seção 2.8; MAP2220, item 2; MAP2210, itens 2 e 3",
+            "fazer": "Exercícios das seções 3.1 e 3.5 de Burden"
           },
           {
             "id": "mat-numericos-6",
             "t": "Integração numérica e EDOs",
             "d": "Regras do trapézio e de Simpson, Romberg, quadratura gaussiana, e métodos de Euler, Runge-Kutta e passo múltiplo.",
-            "onde": "Burden, caps. 4 e 5; MAP2220, itens 3 e 4"
+            "onde": "Burden, caps. 4 e 5; MAP2220, itens 3 e 4",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Is Gauss Quadrature Better than Clenshaw-Curtis?",
+                "a": "Lloyd N. Trefethen",
+                "ano": 2008,
+                "url": "https://people.maths.ox.ac.uk/trefethen/publication/PDF/2008_127.pdf",
+                "nota": "Compara duas regras de quadratura e mostra que a resposta não é a esperada."
+              }
+            ]
           },
           {
             "id": "mat-numericos-7",
             "t": "Conjuntos, funções e problemas convexos",
             "d": "Conjuntos e funções convexas, a forma padrão de um problema convexo, programação linear e quadrática.",
-            "onde": "Boyd e Vandenberghe, caps. 2, 3 e 4; Cambridge Optimisation"
+            "onde": "Boyd e Vandenberghe, caps. 2, 3 e 4; Cambridge Optimisation",
+            "fazer": "Exercícios dos caps. 2 e 4 de Boyd e Vandenberghe"
           },
           {
             "id": "mat-numericos-8",
             "t": "Dualidade",
             "d": "Função dual de Lagrange, problema dual, condições KKT e interpretação dos multiplicadores como preços.",
-            "onde": "Boyd e Vandenberghe, cap. 5; Cambridge Optimisation, métodos de Lagrange e dualidade"
+            "onde": "Boyd e Vandenberghe, cap. 5; Cambridge Optimisation, métodos de Lagrange e dualidade",
+            "fazer": "Exercícios do cap. 5 de Boyd e Vandenberghe"
           },
           {
             "id": "mat-numericos-9",
             "t": "Algoritmos de otimização",
             "d": "Descida do gradiente, método de Newton, restrições de igualdade e métodos de barreira.",
             "onde": "Boyd e Vandenberghe, caps. 9, 10 e 11",
-            "fazer": "Additional exercises de Boyd e Vandenberghe"
+            "fazer": "Additional exercises de Boyd e Vandenberghe",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "An overview of gradient descent optimization algorithms",
+                "a": "Sebastian Ruder",
+                "ano": 2016,
+                "url": "https://arxiv.org/abs/1609.04747",
+                "nota": "Resume as variantes de descida do gradiente usadas em aprendizado de máquina."
+              }
+            ]
           }
         ],
         "base": [
@@ -2295,12 +4747,38 @@ window.TRILHAS = [
             "t": "Essentials of Stochastic Processes",
             "a": "Rick Durrett",
             "isbn": "9783319456133",
-            "nota": "3ª ed. USP (MAE0312)."
+            "nota": "3ª ed. USP (MAE0312).",
+            "tipo": "livro"
           },
           {
             "t": "Markov Chains",
             "a": "J. R. Norris",
-            "nota": "Cambridge (Part IB)."
+            "nota": "Cambridge (Part IB).",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 6.262 Discrete Stochastic Processes",
+            "a": "Robert Gallager (MIT)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/6-262-discrete-stochastic-processes-spring-2011/",
+            "livre": true,
+            "nota": "Aulas gravadas sobre Poisson, renovação, cadeias de Markov e martingais."
+          },
+          {
+            "t": "Markov Chains and Mixing Times",
+            "a": "David Levin e Yuval Peres",
+            "tipo": "livro",
+            "isbn": "9781470429621",
+            "url": "https://pages.uoregon.edu/dlevin/MARKOV/",
+            "livre": true,
+            "nota": "2ª ed. Quanto tempo uma cadeia leva para se aproximar do equilíbrio."
+          },
+          {
+            "t": "Probability with Martingales",
+            "a": "David Williams",
+            "tipo": "livro",
+            "isbn": "9780521406055",
+            "nota": "Martingais com base em teoria da medida, usado em Cambridge."
           }
         ],
         "passos": [
@@ -2308,7 +4786,17 @@ window.TRILHAS = [
             "id": "mat-estocasticos-1",
             "t": "Cadeias de Markov e matriz de transição",
             "d": "Definição, exemplos e probabilidades de transição em n passos pela equação de Chapman-Kolmogorov.",
-            "onde": "Durrett, cap. 1; Norris, cap. 1; MAE0312, item 1; Cambridge Markov Chains"
+            "onde": "Durrett, cap. 1; Norris, cap. 1; MAE0312, item 1; Cambridge Markov Chains",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "First Links in the Markov Chain",
+                "a": "Brian Hayes (American Scientist)",
+                "ano": 2013,
+                "url": "https://www.americanscientist.org/article/first-links-in-the-markov-chain",
+                "nota": "A história de como Markov criou as cadeias contando vogais em Pushkin."
+              }
+            ]
           },
           {
             "id": "mat-estocasticos-2",
@@ -2320,32 +4808,46 @@ window.TRILHAS = [
             "id": "mat-estocasticos-3",
             "t": "Probabilidades e tempos de absorção",
             "d": "Calcular a probabilidade de atingir um conjunto de estados e o tempo médio até lá.",
-            "onde": "Durrett, cap. 1; Norris, cap. 1 (seção 1.3); Cambridge Markov Chains"
+            "onde": "Durrett, cap. 1; Norris, cap. 1 (seção 1.3); Cambridge Markov Chains",
+            "fazer": "Exercícios da seção 1.3 de Norris"
           },
           {
             "id": "mat-estocasticos-4",
             "t": "Distribuição estacionária e convergência",
             "d": "Distribuições invariantes, tempo médio de retorno, convergência ao equilíbrio e reversibilidade.",
             "onde": "Durrett, cap. 1; Norris, cap. 1 (seção 1.7); MAE0312, item 2",
-            "fazer": "Exercícios do fim do cap. 1 de Durrett"
+            "fazer": "Exercícios do fim do cap. 1 de Durrett",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Markov Chain Monte Carlo Revolution",
+                "a": "Persi Diaconis",
+                "ano": 2009,
+                "url": "https://math.uchicago.edu/~shmuel/Network-course-readings/MCMCRev.pdf",
+                "nota": "Usa a distribuição estacionária para amostrar, com o exemplo de decifrar um código."
+              }
+            ]
           },
           {
             "id": "mat-estocasticos-5",
             "t": "Processo de Poisson",
             "d": "Distribuição exponencial, construção do processo, Poisson composto, superposição e desbaste.",
-            "onde": "Durrett, cap. 2; MAE0312, item 3"
+            "onde": "Durrett, cap. 2; MAE0312, item 3",
+            "fazer": "Exercícios do fim do cap. 2 de Durrett"
           },
           {
             "id": "mat-estocasticos-6",
             "t": "Processos de renovação",
             "d": "Lei dos grandes números para renovações, aplicações a filas, idade e vida residual.",
-            "onde": "Durrett, cap. 3; MAE0312, item 5"
+            "onde": "Durrett, cap. 3; MAE0312, item 5",
+            "fazer": "Exercícios do fim do cap. 3 de Durrett"
           },
           {
             "id": "mat-estocasticos-7",
             "t": "Cadeias de Markov em tempo contínuo",
             "d": "Taxas de transição, equações de Kolmogorov, comportamento limite, nascimento e morte, e filas markovianas.",
-            "onde": "Durrett, cap. 4; Norris, caps. 2 e 3; MAE0312, item 4"
+            "onde": "Durrett, cap. 4; Norris, caps. 2 e 3; MAE0312, item 4",
+            "fazer": "Exercícios do fim do cap. 4 de Durrett"
           },
           {
             "id": "mat-estocasticos-8",
@@ -2374,19 +4876,52 @@ window.TRILHAS = [
             "isbn": "9780987507136",
             "livre": true,
             "url": "https://otexts.com/fpp3/",
-            "nota": "3ª ed."
+            "nota": "3ª ed.",
+            "tipo": "livro"
           },
           {
             "t": "Análise de Séries Temporais, vol. 1",
             "a": "Morettin e Toloi",
             "isbn": "9788521213512",
-            "nota": "USP (MAE0325)."
+            "nota": "USP (MAE0325).",
+            "tipo": "livro"
           },
           {
             "t": "Analysis of Financial Time Series",
             "a": "Ruey Tsay",
             "isbn": "9780470414354",
-            "nota": "3ª ed."
+            "nota": "3ª ed.",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 18.S096 Topics in Mathematics with Applications in Finance",
+            "a": "Peter Kempthorne e outros (MIT)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/",
+            "livre": true,
+            "nota": "Aulas 8, 9, 11 e 12 tratam de séries temporais e volatilidade."
+          },
+          {
+            "t": "STAT 510 Applied Time Series Analysis",
+            "a": "Penn State",
+            "tipo": "texto",
+            "url": "https://online.stat.psu.edu/stat510/",
+            "livre": true,
+            "nota": "Notas de curso sobre ARIMA, sazonalidade e diagnóstico, com exemplos em R."
+          },
+          {
+            "t": "Time Series Analysis: Forecasting and Control",
+            "a": "Box, Jenkins, Reinsel e Ljung",
+            "tipo": "livro",
+            "isbn": "9781118675021",
+            "nota": "5ª ed. O livro que criou a metodologia de identificação de modelos ARIMA."
+          },
+          {
+            "t": "Time Series Analysis",
+            "a": "James D. Hamilton",
+            "tipo": "livro",
+            "isbn": "9780691042893",
+            "nota": "Referência de pós-graduação em séries temporais para economia e finanças."
           }
         ],
         "passos": [
@@ -2394,7 +4929,8 @@ window.TRILHAS = [
             "id": "mat-series-1",
             "t": "Séries temporais e seus gráficos",
             "d": "Objetivos da análise, gráficos de tempo e sazonais, transformações e características de séries financeiras.",
-            "onde": "Hyndman e Athanasopoulos, caps. 1 e 2; Tsay, cap. 1; MAE0325, item 1"
+            "onde": "Hyndman e Athanasopoulos, caps. 1 e 2; Tsay, cap. 1; MAE0325, item 1",
+            "fazer": "Exercícios da seção 2.10 de Hyndman e Athanasopoulos"
           },
           {
             "id": "mat-series-2",
@@ -2406,19 +4942,32 @@ window.TRILHAS = [
             "id": "mat-series-3",
             "t": "Tendência, sazonalidade e decomposição",
             "d": "Médias móveis, decomposição clássica e testes para tendência e sazonalidade.",
-            "onde": "Hyndman e Athanasopoulos, cap. 3; Morettin e Toloi, capítulo de tendência e sazonalidade; MAE0325, item 3"
+            "onde": "Hyndman e Athanasopoulos, cap. 3; Morettin e Toloi, capítulo de tendência e sazonalidade; MAE0325, item 3",
+            "fazer": "Exercícios da seção 3.7 de Hyndman e Athanasopoulos"
           },
           {
             "id": "mat-series-4",
             "t": "Avaliação de previsões",
             "d": "Métodos simples de referência, resíduos, intervalos de previsão e medidas de acurácia.",
-            "onde": "Hyndman e Athanasopoulos, cap. 5; MAE0325, item 1"
+            "onde": "Hyndman e Athanasopoulos, cap. 5; MAE0325, item 1",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Another look at measures of forecast accuracy",
+                "a": "Rob Hyndman e Anne Koehler",
+                "ano": 2006,
+                "url": "https://robjhyndman.com/papers/mase.pdf",
+                "nota": "Compara medidas de erro e propõe o MASE."
+              }
+            ],
+            "fazer": "Exercícios da seção 5.11 de Hyndman e Athanasopoulos"
           },
           {
             "id": "mat-series-5",
             "t": "Suavização exponencial",
             "d": "Suavização simples, com tendência e sazonal, e os modelos de espaço de estados associados.",
-            "onde": "Hyndman e Athanasopoulos, cap. 8; Morettin e Toloi, capítulo de suavização exponencial; MAE0325, item 4"
+            "onde": "Hyndman e Athanasopoulos, cap. 8; Morettin e Toloi, capítulo de suavização exponencial; MAE0325, item 4",
+            "fazer": "Exercícios da seção 8.8 de Hyndman e Athanasopoulos"
           },
           {
             "id": "mat-series-6",
@@ -2438,7 +4987,17 @@ window.TRILHAS = [
             "t": "Volatilidade",
             "d": "Heteroscedasticidade condicional e os modelos ARCH e GARCH para retornos financeiros.",
             "onde": "Tsay, cap. 3; MIT 18.S096, aula 9",
-            "fazer": "Problem Set 5 do MIT 18.S096"
+            "fazer": "Problem Set 5 do MIT 18.S096",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Risk and Volatility: Econometric Models and Financial Practice",
+                "a": "Robert F. Engle",
+                "ano": 2003,
+                "url": "https://www.nobelprize.org/uploads/2018/06/engle-lecture.pdf",
+                "nota": "Palestra do Nobel em que o criador do ARCH explica o modelo e seu uso."
+              }
+            ]
           }
         ],
         "base": [
@@ -2459,13 +5018,37 @@ window.TRILHAS = [
             "t": "A Primer for the Mathematics of Financial Engineering",
             "a": "Dan Stefanica",
             "isbn": "9780979757624",
-            "nota": "2ª ed. Baruch."
+            "nota": "2ª ed. Baruch.",
+            "tipo": "livro"
           },
           {
             "t": "MIT 18.S096",
             "a": "MIT",
             "livre": true,
-            "url": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/"
+            "url": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/",
+            "tipo": "aulas"
+          },
+          {
+            "t": "MIT 15.401 Finance Theory I",
+            "a": "Andrew Lo (MIT)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/",
+            "livre": true,
+            "nota": "Aulas gravadas sobre valor presente, renda fixa, opções, carteiras e CAPM."
+          },
+          {
+            "t": "Options, Futures, and Other Derivatives",
+            "a": "John C. Hull",
+            "tipo": "livro",
+            "isbn": "9780134472089",
+            "nota": "10ª ed. Referência de mercado para derivativos."
+          },
+          {
+            "t": "Investment Science",
+            "a": "David Luenberger",
+            "tipo": "livro",
+            "isbn": "9780199740086",
+            "nota": "2ª ed. Juros, duração, imunização e teoria de carteiras com rigor matemático."
           }
         ],
         "passos": [
@@ -2480,7 +5063,8 @@ window.TRILHAS = [
             "id": "mat-financas-2",
             "t": "Juros e títulos",
             "d": "Curvas de juros, títulos e seu rendimento, juros compostos discretos e contínuos, e títulos de cupom zero.",
-            "onde": "Stefanica, seções 2.5 a 2.10"
+            "onde": "Stefanica, seções 2.5 a 2.10",
+            "fazer": "Exercícios do cap. 2 de Stefanica"
           },
           {
             "id": "mat-financas-3",
@@ -2493,32 +5077,56 @@ window.TRILHAS = [
             "id": "mat-financas-4",
             "t": "Modelos de um período e modelo binomial",
             "d": "Mercados sem arbitragem e completos, apreçamento neutro ao risco num período e o modelo binomial em vários períodos.",
-            "onde": "Stefanica (álgebra linear), cap. 3; Cambridge Stochastic Financial Models, parte Pricing contingent claims"
+            "onde": "Stefanica (álgebra linear), cap. 3; Cambridge Stochastic Financial Models, parte Pricing contingent claims",
+            "fazer": "Exercícios do cap. 3 de Stefanica (álgebra linear)"
           },
           {
             "id": "mat-financas-5",
             "t": "Fórmula de Black-Scholes e gregas",
             "d": "Variáveis lognormais, a fórmula de Black-Scholes, derivação neutra ao risco, gregas e hedge delta e gama.",
-            "onde": "Stefanica, caps. 3 e 4; MIT 18.S096, aula 19"
+            "onde": "Stefanica, caps. 3 e 4; MIT 18.S096, aula 19",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Applications of Option-Pricing Theory: Twenty-Five Years Later",
+                "a": "Robert C. Merton",
+                "ano": 1997,
+                "url": "https://www.nobelprize.org/uploads/2018/06/merton-lecture.pdf",
+                "nota": "Palestra do Nobel sobre a fórmula de apreçamento de opções e seus usos."
+              }
+            ],
+            "fazer": "Exercícios dos caps. 3 e 4 de Stefanica"
           },
           {
             "id": "mat-financas-6",
             "t": "Volatilidade implícita e bootstrapping",
             "d": "Método de Newton para calcular rendimento de títulos e volatilidade implícita, e bootstrapping da curva de juros zero.",
-            "onde": "Stefanica, cap. 5"
+            "onde": "Stefanica, cap. 5",
+            "fazer": "Exercícios do cap. 5 de Stefanica"
           },
           {
             "id": "mat-financas-7",
             "t": "Diferenças finitas e a EDP de Black-Scholes",
             "d": "Aproximar derivadas por diferenças finitas, calcular gregas numericamente e chegar à EDP de Black-Scholes e à equação do calor.",
-            "onde": "Stefanica, cap. 7 e seção 8.8"
+            "onde": "Stefanica, cap. 7 e seção 8.8",
+            "fazer": "Exercícios do cap. 7 de Stefanica"
           },
           {
             "id": "mat-financas-8",
             "t": "Carteiras ótimas e valor em risco",
             "d": "Multiplicadores de Lagrange, carteiras de variância mínima, teoria de Markowitz, modelos de fatores e VaR.",
             "onde": "Stefanica, cap. 9; Stefanica (álgebra linear), cap. 9; MIT 18.S096, aulas 7, 14 e 15",
-            "fazer": "Problem Sets 6 e 7 do MIT 18.S096"
+            "fazer": "Problem Sets 6 e 7 do MIT 18.S096",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Foundations of Portfolio Theory",
+                "a": "Harry M. Markowitz",
+                "ano": 1990,
+                "url": "https://www.nobelprize.org/uploads/2018/06/markowitz-lecture.pdf",
+                "nota": "Palestra do Nobel em que Markowitz explica a teoria da carteira."
+              }
+            ]
           }
         ],
         "base": [
@@ -2537,12 +5145,36 @@ window.TRILHAS = [
           {
             "t": "Stochastic Calculus for Finance I",
             "a": "Steven Shreve",
-            "isbn": "9780387249681"
+            "isbn": "9780387249681",
+            "tipo": "livro"
           },
           {
             "t": "Stochastic Calculus for Finance II",
             "a": "Steven Shreve",
-            "isbn": "9780387401010"
+            "isbn": "9780387401010",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 18.S096 Topics in Mathematics with Applications in Finance",
+            "a": "Peter Kempthorne e outros (MIT)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/",
+            "livre": true,
+            "nota": "Aulas 17 a 21 cobrem processos estocásticos, Itô, Black-Scholes e EDEs."
+          },
+          {
+            "t": "Stochastic Differential Equations",
+            "a": "Bernt Øksendal",
+            "tipo": "livro",
+            "isbn": "9783540047582",
+            "nota": "6ª ed. Integral de Itô e EDEs sem depender de finanças."
+          },
+          {
+            "t": "Financial Calculus",
+            "a": "Martin Baxter e Andrew Rennie",
+            "tipo": "livro",
+            "isbn": "9780521552899",
+            "nota": "Introdução curta ao apreçamento por martingais e mudança de medida."
           }
         ],
         "passos": [
@@ -2550,19 +5182,22 @@ window.TRILHAS = [
             "id": "mat-calcest-1",
             "t": "Modelo binomial sem arbitragem",
             "d": "Apreçamento por replicação em um e vários períodos e a medida neutra ao risco no modelo binomial.",
-            "onde": "Shreve I, cap. 1 (The Binomial No-Arbitrage Pricing Model); Cambridge Stochastic Financial Models"
+            "onde": "Shreve I, cap. 1 (The Binomial No-Arbitrage Pricing Model); Cambridge Stochastic Financial Models",
+            "fazer": "Exercícios do cap. 1 de Shreve I"
           },
           {
             "id": "mat-calcest-2",
             "t": "Probabilidade no espaço de lançamentos de moeda",
             "d": "Espaços finitos, esperança condicional, martingais e processos de Markov no modelo binomial.",
-            "onde": "Shreve I, cap. 2 (Probability Theory on Coin Toss Space); Cambridge Stochastic Financial Models, parte Martingales"
+            "onde": "Shreve I, cap. 2 (Probability Theory on Coin Toss Space); Cambridge Stochastic Financial Models, parte Martingales",
+            "fazer": "Exercícios do cap. 2 de Shreve I"
           },
           {
             "id": "mat-calcest-3",
             "t": "Preços de estado e mudança de medida",
             "d": "Derivada de Radon-Nikodym e preços de estado no modelo binomial.",
-            "onde": "Shreve I, cap. 3 (State Prices)"
+            "onde": "Shreve I, cap. 3 (State Prices)",
+            "fazer": "Exercícios do cap. 3 de Shreve I"
           },
           {
             "id": "mat-calcest-4",
@@ -2574,20 +5209,42 @@ window.TRILHAS = [
             "id": "mat-calcest-5",
             "t": "Movimento browniano",
             "d": "Passeio aleatório escalado, definição do movimento browniano, variação quadrática, propriedade de Markov e princípio da reflexão.",
-            "onde": "Shreve II, cap. 3; MIT 18.S096, aula 17; Cambridge Stochastic Financial Models, parte Brownian motion"
+            "onde": "Shreve II, cap. 3; MIT 18.S096, aula 17; Cambridge Stochastic Financial Models, parte Brownian motion",
+            "fazer": "Exercícios do cap. 3 de Shreve II"
           },
           {
             "id": "mat-calcest-6",
             "t": "Integral de Itô e fórmula de Itô-Doeblin",
             "d": "Integral de Itô para integrandos simples e gerais, a fórmula de Itô-Doeblin e o cálculo em várias dimensões.",
             "onde": "Shreve II, seções 4.2 a 4.4 e 4.6; MIT 18.S096, aula 18",
-            "fazer": "Problem Set 8 do MIT 18.S096"
+            "fazer": "Problem Set 8 do MIT 18.S096",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Stochastic Integral",
+                "a": "Kiyosi Itô",
+                "ano": 1944,
+                "url": "https://www.jstage.jst.go.jp/article/pjab1912/20/8/20_8_519/_article",
+                "nota": "O artigo em que Itô definiu a integral estocástica."
+              }
+            ]
           },
           {
             "id": "mat-calcest-7",
             "t": "Black-Scholes-Merton e apreçamento neutro ao risco",
             "d": "A equação de Black-Scholes-Merton, o teorema de Girsanov, a medida neutra ao risco e os teoremas fundamentais do apreçamento.",
-            "onde": "Shreve II, seção 4.5 e cap. 5; MIT 18.S096, aula 19"
+            "onde": "Shreve II, seção 4.5 e cap. 5; MIT 18.S096, aula 19",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Derivatives in a Dynamic Environment",
+                "a": "Myron S. Scholes",
+                "ano": 1997,
+                "url": "https://www.nobelprize.org/uploads/2018/06/scholes-lecture.pdf",
+                "nota": "Palestra do Nobel sobre a origem do modelo de Black-Scholes e seus limites."
+              }
+            ],
+            "fazer": "Exercícios do cap. 5 de Shreve II"
           },
           {
             "id": "mat-calcest-8",
@@ -2601,6 +5258,568 @@ window.TRILHAS = [
           "https://sisis.rz.htw-berlin.de/inh2011/12395903.pdf",
           "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/pages/calendar/",
           "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/pages/assignments/",
+          "https://www.maths.cam.ac.uk/undergrad/course/schedules.pdf"
+        ]
+      },
+      {
+        "id": "mat-algebra",
+        "titulo": "Álgebra: grupos, anéis e corpos",
+        "resumo": "Grupos, quocientes, ações e teoremas de Sylow; anéis, ideais e fatoração; extensões de corpos, construções com régua e compasso e teoria de Galois.",
+        "optativo": true,
+        "passos": [
+          {
+            "id": "mat-algebra-1",
+            "t": "Grupos, subgrupos e grupos cíclicos",
+            "d": "Leis de composição, o grupo linear e o grupo simétrico, subgrupos de Z e grupos cíclicos.",
+            "onde": "Artin, seções 2.1 a 2.4; MIT 18.701, sessões 1 a 3; Harvard E-222, aulas 1 e 2"
+          },
+          {
+            "id": "mat-algebra-2",
+            "t": "Homomorfismos, classes laterais e teorema de Lagrange",
+            "d": "Homomorfismos e isomorfismos, núcleo e subgrupos normais, relações de equivalência, classes laterais e aritmética modular.",
+            "onde": "Artin, seções 2.5 a 2.9; MIT 18.701, sessões 4 e 5; Harvard E-222, aulas 3 a 6",
+            "fazer": "Problem Set 1 do MIT 18.701"
+          },
+          {
+            "id": "mat-algebra-3",
+            "t": "Correspondência, produtos e quocientes",
+            "d": "O teorema da correspondência, grupos produto e grupos quociente.",
+            "onde": "Artin, seções 2.10 a 2.12; MIT 18.701, sessões 6 e 7; Harvard E-222, aulas 7 e 8",
+            "fazer": "Problem Set 2 do MIT 18.701"
+          },
+          {
+            "id": "mat-algebra-4",
+            "t": "Simetria e ações de grupos",
+            "d": "Isometrias do plano, grupos finitos e discretos de simetria, ações de grupo, órbitas, estabilizadores e a fórmula de contagem.",
+            "onde": "Artin, seções 6.1 a 6.9; MIT 18.701, sessões 16 a 21; Harvard E-222, aulas 14 a 20",
+            "fazer": "Problem Set 6 do MIT 18.701"
+          },
+          {
+            "id": "mat-algebra-5",
+            "t": "Equação de classes, grupo simétrico e teoremas de Sylow",
+            "d": "Teorema de Cayley, equação de classes, p-grupos, o grupo icosaédrico, conjugação no grupo simétrico e os teoremas de Sylow.",
+            "onde": "Artin, seções 7.1 a 7.8; MIT 18.701, sessões 22 a 26; Harvard E-222, aulas 21 a 23; Cambridge, Groups, Rings and Modules, parte Groups",
+            "fazer": "Problem Set 8 do MIT 18.701",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Consequences of the Sylow theorems",
+                "a": "Keith Conrad",
+                "url": "https://kconrad.math.uconn.edu/blurbs/grouptheory/sylowapp.pdf",
+                "nota": "Usa os teoremas de Sylow para descrever grupos de ordens pequenas, com muitos exemplos resolvidos."
+              }
+            ]
+          },
+          {
+            "id": "mat-algebra-6",
+            "t": "Anéis, ideais e anéis quociente",
+            "d": "Anéis comutativos e de polinômios, homomorfismos e ideais, anéis quociente, adjunção de elementos, corpo de frações e ideais maximais.",
+            "onde": "Artin, seções 11.1 a 11.8; MIT 18.702, sessões 7 a 9; Harvard E-222, aulas 24 a 32; USP MAT0264, item 1",
+            "fazer": "Problem Set 3 do MIT 18.702"
+          },
+          {
+            "id": "mat-algebra-7",
+            "t": "Fatoração em domínios",
+            "d": "Domínios euclidianos, de ideais principais e de fatoração única, lema de Gauss, fatoração de polinômios inteiros e primos de Gauss.",
+            "onde": "Artin, seções 12.1 a 12.5; MIT 18.702, sessões 10 a 14; Harvard E-222, aulas 33 e 34; USP MAT0264, itens 2 e 3",
+            "fazer": "Problem Set 4 do MIT 18.702",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Why isn't the fundamental theorem of arithmetic obvious?",
+                "a": "Timothy Gowers",
+                "ano": 2011,
+                "url": "https://gowers.wordpress.com/2011/11/13/why-isnt-the-fundamental-theorem-of-arithmetic-obvious/",
+                "nota": "Explica por que a fatoração única exige prova, com anéis parecidos com Z onde ela falha."
+              }
+            ]
+          },
+          {
+            "id": "mat-algebra-8",
+            "t": "Inteiros quadráticos e fatoração de ideais",
+            "d": "Inteiros algébricos em corpos quadráticos, a falha da fatoração única em Z[√-5], multiplicação e fatoração de ideais e o grupo de classes.",
+            "onde": "Artin, seções 13.1 a 13.8; MIT 18.702, sessões 15 a 18; Harvard E-222, aulas 35 e 36",
+            "fazer": "Exercícios da seção 13.11 do Artin"
+          },
+          {
+            "id": "mat-algebra-9",
+            "t": "Extensões de corpos, régua e compasso e corpos finitos",
+            "d": "Elementos algébricos e transcendentes, grau de uma extensão, construções com régua e compasso, adjunção de raízes e corpos finitos.",
+            "onde": "Artin, seções 15.1 a 15.8; MIT 18.702, sessões 26 a 30; USP MAT0264, itens 4 e 5",
+            "fazer": "Problem Set 6 do MIT 18.702"
+          },
+          {
+            "id": "mat-algebra-10",
+            "t": "Teoria de Galois",
+            "d": "Funções simétricas e discriminante, corpos de decomposição, extensões galoisianas, o teorema principal, equações cúbicas e quárticas, raízes da unidade e a quíntica.",
+            "onde": "Artin, cap. 16; MIT 18.702, sessões 31 a 39",
+            "fazer": "Problem Sets 8 e 9 do MIT 18.702",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Galois groups of cubics and quartics (not in characteristic 2)",
+                "a": "Keith Conrad",
+                "url": "https://kconrad.math.uconn.edu/blurbs/galoistheory/cubicquartic.pdf",
+                "nota": "Calcula grupos de Galois de cúbicas e quárticas, o exemplo concreto do teorema principal."
+              }
+            ]
+          }
+        ],
+        "fontes": [
+          {
+            "tipo": "livro",
+            "t": "Algebra",
+            "a": "Michael Artin",
+            "isbn": "9780132413770",
+            "nota": "2ª ed. Livro do MIT 18.701 e 18.702, e está na bibliografia de MAT0264 (USP) e de Groups, Rings and Modules (Cambridge)."
+          },
+          {
+            "tipo": "aulas",
+            "t": "Abstract Algebra (Math E-222)",
+            "a": "Benedict Gross (Harvard)",
+            "livre": true,
+            "url": "https://cosmolearning.org/courses/abstract-algebra/",
+            "nota": "Gravação do curso Math 122 de Harvard. 38 aulas que seguem o Artin, de grupos e ações até anéis, fatoração e inteiros algébricos."
+          },
+          {
+            "tipo": "site",
+            "t": "18.701 Algebra I",
+            "a": "MIT OpenCourseWare",
+            "livre": true,
+            "url": "https://ocw.mit.edu/courses/18-701-algebra-i-fall-2010/",
+            "nota": "Calendário com leituras do Artin e listas de exercícios. A continuação, 18.702, cobre anéis, corpos e Galois."
+          },
+          {
+            "tipo": "livro",
+            "t": "Elementos de Álgebra",
+            "a": "Arnaldo Garcia e Yves Lequain",
+            "nota": "IMPA, Projeto Euclides. Texto em português na bibliografia de MAT0264 (USP)."
+          }
+        ],
+        "base": [
+          "https://ocw.mit.edu/courses/18-701-algebra-i-fall-2010/pages/calendar/",
+          "https://ocw.mit.edu/courses/18-701-algebra-i-fall-2010/pages/readings/",
+          "https://ocw.mit.edu/courses/18-701-algebra-i-fall-2010/pages/assignments/",
+          "https://ocw.mit.edu/courses/18-702-algebra-ii-spring-2011/pages/calendar/",
+          "https://ocw.mit.edu/courses/18-702-algebra-ii-spring-2011/pages/assignments/",
+          "https://www.pearson.com/en-us/subject-catalog/p/algebra-classic-version/P200000006078/9780134689609",
+          "https://cosmolearning.org/courses/abstract-algebra/",
+          "https://legacy-www.math.harvard.edu/archive/122_fall_03/index.html",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAT0264",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAT0213",
+          "https://www.maths.cam.ac.uk/undergrad/course/schedules.pdf"
+        ]
+      },
+      {
+        "id": "mat-numeros",
+        "titulo": "Teoria dos números",
+        "resumo": "Divisibilidade, congruências, raízes primitivas, reciprocidade quadrática, funções aritméticas, distribuição dos primos, frações contínuas e equações diofantinas.",
+        "optativo": true,
+        "passos": [
+          {
+            "id": "mat-numeros-1",
+            "t": "Divisibilidade, mdc e fatoração única",
+            "d": "Divisão euclidiana, mdc e algoritmo de Euclides, equações ax + by = c, primos e o teorema fundamental da aritmética.",
+            "onde": "Niven, Zuckerman e Montgomery, cap. 1 (Divisibility); MIT 18.781, aulas 1 e 2; Borcherds, aulas 3 a 5",
+            "fazer": "Problem Set 1 do MIT 18.781"
+          },
+          {
+            "id": "mat-numeros-2",
+            "t": "Congruências e os teoremas de Fermat, Euler e Wilson",
+            "d": "Aritmética modular, a função phi de Euler e os teoremas de Fermat, Euler e Wilson.",
+            "onde": "Niven, Zuckerman e Montgomery, cap. 2 (Congruences); MIT 18.781, aulas 3 e 4; Borcherds, aulas 9 a 12 e 14",
+            "fazer": "Problem Set 2 do MIT 18.781"
+          },
+          {
+            "id": "mat-numeros-3",
+            "t": "Congruências lineares, teorema chinês do resto e lema de Hensel",
+            "d": "Congruências lineares e sistemas, o teorema chinês do resto e o levantamento de soluções módulo p para potências de p.",
+            "onde": "Niven, Zuckerman e Montgomery, cap. 2; MIT 18.781, aulas 5 e 6; Borcherds, aulas 13 e 19"
+          },
+          {
+            "id": "mat-numeros-4",
+            "t": "Primalidade, fatoração e RSA",
+            "d": "Exponenciação modular rápida, pseudoprimos e testes de primalidade, métodos de fatoração e o criptossistema RSA.",
+            "onde": "Niven, Zuckerman e Montgomery, cap. 2; MIT 18.781, aula 6; Borcherds, aulas 15 a 18; Cambridge Number Theory, partes Primality testing e Factorization",
+            "fazer": "Problem Set 3 do MIT 18.781",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "PRIMES is in P",
+                "a": "Agrawal, Kayal e Saxena",
+                "ano": 2004,
+                "url": "https://annals.math.princeton.edu/2004/160-2/p12",
+                "nota": "Mostra que testar primalidade cabe em tempo polinomial usando só congruências entre polinômios."
+              }
+            ]
+          },
+          {
+            "id": "mat-numeros-5",
+            "t": "Ordem e raízes primitivas",
+            "d": "Ordem de um elemento, congruências módulo primo, raízes primitivas para primos e potências de primos e índices.",
+            "onde": "Niven, Zuckerman e Montgomery, cap. 2; MIT 18.781, aulas 7 e 8; Borcherds, aulas 21, 23 e 24",
+            "fazer": "Problem Set 4 do MIT 18.781"
+          },
+          {
+            "id": "mat-numeros-6",
+            "t": "Resíduos quadráticos e reciprocidade quadrática",
+            "d": "Símbolo de Legendre, critério de Euler, lema de Gauss, a lei de reciprocidade quadrática e o símbolo de Jacobi.",
+            "onde": "Niven, Zuckerman e Montgomery, cap. 3 (Quadratic Reciprocity and Quadratic Forms); MIT 18.781, aulas 10 a 12; Borcherds, aulas 31 a 35",
+            "fazer": "Problem Set 5 do MIT 18.781"
+          },
+          {
+            "id": "mat-numeros-7",
+            "t": "Funções aritméticas e inversão de Möbius",
+            "d": "Funções multiplicativas, número e soma de divisores, a função de Möbius e a fórmula de inversão.",
+            "onde": "Niven, Zuckerman e Montgomery, cap. 4 (Some Functions of Number Theory); MIT 18.781, aulas 14 e 15; Borcherds, aula 6; USP MAT0164, item 5",
+            "fazer": "Problem Set 6 do MIT 18.781"
+          },
+          {
+            "id": "mat-numeros-8",
+            "t": "Distribuição dos primos",
+            "d": "Infinitude dos primos, divergência da soma dos inversos dos primos, teorema de Chebyshev, função zeta e os enunciados do teorema dos números primos e do teorema de Dirichlet.",
+            "onde": "Niven, Zuckerman e Montgomery, cap. 8 (Primes and Multiplicative Number Theory); MIT 18.781, aula 13; Cambridge Number Theory, parte Distribution of the primes; Borcherds, aulas 45 a 49",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "On the Number of Prime Numbers less than a Given Quantity",
+                "a": "Bernhard Riemann",
+                "ano": 1859,
+                "url": "https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf",
+                "nota": "O artigo curto que liga a contagem dos primos aos zeros da função zeta, na tradução de David Wilkins."
+              }
+            ]
+          },
+          {
+            "id": "mat-numeros-9",
+            "t": "Frações contínuas e equação de Pell",
+            "d": "Frações contínuas finitas e infinitas, aproximação de irracionais, frações periódicas, irracionais quadráticos e a equação x² - dy² = 1.",
+            "onde": "Niven, Zuckerman e Montgomery, seções 7.1 a 7.8; MIT 18.781, aulas 20 a 23; Borcherds, aula 37",
+            "fazer": "Problem Sets 8 e 9 do MIT 18.781"
+          },
+          {
+            "id": "mat-numeros-10",
+            "t": "Equações diofantinas e somas de quadrados",
+            "d": "Ternos pitagóricos, descida de Fermat, somas de dois e de quatro quadrados e pontos racionais em cônicas.",
+            "onde": "Niven, Zuckerman e Montgomery, cap. 5 (Some Diophantine Equations); MIT 18.781, aulas 19 e 24 a 26; Borcherds, aulas 43 e 44"
+          }
+        ],
+        "fontes": [
+          {
+            "tipo": "livro",
+            "t": "An Introduction to the Theory of Numbers",
+            "a": "Niven, Zuckerman e Montgomery",
+            "isbn": "9780471625469",
+            "nota": "5ª ed. Leitura recomendada do MIT 18.781 e na bibliografia de MAT0164 (USP)."
+          },
+          {
+            "tipo": "livro",
+            "t": "Introdução à Teoria dos Números",
+            "a": "José Plínio de Oliveira Santos",
+            "nota": "IMPA. Texto em português na bibliografia de MAT0164 (USP)."
+          },
+          {
+            "tipo": "texto",
+            "t": "18.781 Theory of Numbers, notas de aula",
+            "a": "MIT OpenCourseWare",
+            "livre": true,
+            "url": "https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/pages/lecture-notes/",
+            "nota": "Notas de cada aula. As nove listas, com soluções, ficam na página Assignments do curso."
+          },
+          {
+            "tipo": "aulas",
+            "t": "Introduction to number theory (Berkeley Math 115)",
+            "a": "Richard Borcherds",
+            "livre": true,
+            "url": "https://www.youtube.com/playlist?list=PL8yHsr3EFj53L8sMbzIhhXSAOpuZ1Fov8",
+            "nota": "53 aulas gravadas, do algoritmo de Euclides ao teorema dos números primos e ao teorema de Dirichlet."
+          }
+        ],
+        "base": [
+          "https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/pages/calendar/",
+          "https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/pages/syllabus/",
+          "https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/pages/assignments/",
+          "https://www.wiley-vch.de/de/fachgebiete/mathematik-und-statistik/an-introduction-to-the-theory-of-numbers-978-0-471-62546-9",
+          "https://www.youtube.com/playlist?list=PL8yHsr3EFj53L8sMbzIhhXSAOpuZ1Fov8",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAT0164",
+          "https://www.maths.cam.ac.uk/undergrad/course/schedules.pdf"
+        ]
+      },
+      {
+        "id": "mat-complexa",
+        "titulo": "Análise complexa",
+        "resumo": "Derivada complexa e equações de Cauchy-Riemann, integração de contorno, fórmula de Cauchy, séries de Laurent, resíduos, transformações conformes e princípio do argumento.",
+        "optativo": true,
+        "passos": [
+          {
+            "id": "mat-complexa-1",
+            "t": "Números complexos e o plano",
+            "d": "Álgebra e geometria dos complexos, forma polar, raízes da unidade e noções de topologia do plano.",
+            "onde": "Beck e outros, cap. 1; MIT 18.04, tópico 1, sessões 1 e 2; Bonfert-Taylor, semana 1",
+            "fazer": "Problem Set 1 do MIT 18.04"
+          },
+          {
+            "id": "mat-complexa-2",
+            "t": "Derivada complexa e equações de Cauchy-Riemann",
+            "d": "Limites e continuidade, derivada complexa, funções holomorfas e as equações de Cauchy-Riemann.",
+            "onde": "Beck e outros, cap. 2; MIT 18.04, tópico 2, sessões 3 a 6; Bonfert-Taylor, semana 3, aulas 1 e 2",
+            "fazer": "Problem Set 2 do MIT 18.04"
+          },
+          {
+            "id": "mat-complexa-3",
+            "t": "Funções elementares e transformações de Möbius",
+            "d": "Exponencial e funções trigonométricas, ramos do logaritmo e potências complexas, transformações de Möbius e projeção estereográfica.",
+            "onde": "Beck e outros, cap. 3; Bonfert-Taylor, semana 3, aulas 3 e 4, e semana 4, aulas 3 e 4",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Phase Plots of Complex Functions: a Journey in Illustration",
+                "a": "Elias Wegert",
+                "ano": 2010,
+                "url": "https://arxiv.org/abs/1007.2295",
+                "nota": "Ensina a ler funções complexas por gráficos de fase, onde zeros, polos e ramos viram padrões de cor."
+              }
+            ]
+          },
+          {
+            "id": "mat-complexa-4",
+            "t": "Integração de contorno e teorema de Cauchy",
+            "d": "Integrais sobre caminhos, primitivas, independência do caminho e o teorema de Cauchy.",
+            "onde": "Beck e outros, seções 4.1 a 4.3; MIT 18.04, tópico 3, sessões 8 e 9; Bonfert-Taylor, semana 5, aulas 1 a 4",
+            "fazer": "Problem Set 3 do MIT 18.04"
+          },
+          {
+            "id": "mat-complexa-5",
+            "t": "Fórmula integral de Cauchy e consequências",
+            "d": "Fórmula de Cauchy para a função e suas derivadas, teorema de Liouville, teorema fundamental da álgebra, teorema de Morera e princípio do módulo máximo.",
+            "onde": "Beck e outros, seção 4.4 e cap. 5; MIT 18.04, tópico 4, sessões 10 a 12; Bonfert-Taylor, semana 5, aula 5; USP MAT0225, item 3",
+            "fazer": "Problem Set 4 do MIT 18.04"
+          },
+          {
+            "id": "mat-complexa-6",
+            "t": "Funções harmônicas",
+            "d": "Partes real e imaginária de funções analíticas, conjugadas harmônicas, propriedade do valor médio e princípio do máximo.",
+            "onde": "Beck e outros, cap. 6; MIT 18.04, tópico 5, sessões 13 e 16",
+            "fazer": "Exam 1 do MIT 18.04"
+          },
+          {
+            "id": "mat-complexa-7",
+            "t": "Séries de potências, Taylor e Laurent",
+            "d": "Convergência uniforme, raio de convergência, séries de Taylor, zeros isolados e princípio da identidade, séries de Laurent.",
+            "onde": "Beck e outros, caps. 7 e 8; MIT 18.04, tópico 7, sessões 18 a 20; Bonfert-Taylor, semana 6, aulas 1 a 3, e semana 7, aula 1; USP MAT0225, item 4",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "But what is the Riemann hypothesis? Visualizing the zeta function",
+                "a": "Grant Sanderson (3Blue1Brown)",
+                "url": "https://www.youtube.com/watch?v=sD0NjbwqlYw",
+                "nota": "Mostra como a função zeta se estende para além da região onde a série converge."
+              }
+            ]
+          },
+          {
+            "id": "mat-complexa-8",
+            "t": "Singularidades e teorema dos resíduos",
+            "d": "Classificação de singularidades isoladas, cálculo de resíduos e o teorema dos resíduos.",
+            "onde": "Beck e outros, seções 9.1 e 9.2; MIT 18.04, tópico 8, sessões 21 a 23; Bonfert-Taylor, semana 7, aulas 2 a 4; USP MAT0225, item 5",
+            "fazer": "Problem Set 6 do MIT 18.04"
+          },
+          {
+            "id": "mat-complexa-9",
+            "t": "Integrais reais por resíduos",
+            "d": "Integrais trigonométricas e impróprias, lema de Jordan e integrais com cortes de ramo.",
+            "onde": "MIT 18.04, tópico 9, sessões 24 a 26; Bonfert-Taylor, semana 7, aulas 5 e 6; Cambridge Complex Analysis, parte The residue theorem",
+            "fazer": "Problem Set 7 do MIT 18.04"
+          },
+          {
+            "id": "mat-complexa-10",
+            "t": "Transformações conformes e princípio do argumento",
+            "d": "Mapas conformes e suas aplicações, princípio do argumento, teorema de Rouché e teorema da aplicação aberta.",
+            "onde": "MIT 18.04, tópicos 10 e 11, sessões 27 a 35; Beck e outros, seção 9.3; Bonfert-Taylor, semana 4, aulas 2 e 5",
+            "fazer": "Problem Sets 8 e 9 do MIT 18.04"
+          }
+        ],
+        "fontes": [
+          {
+            "tipo": "livro",
+            "t": "A First Course in Complex Analysis",
+            "a": "Beck, Marchesi, Pixton e Sabalka",
+            "livre": true,
+            "url": "https://matthbeck.github.io/complex.html",
+            "nota": "Versão 1.6, licença CC BY. Escrito para um semestre de graduação e indicado como leitura no MIT 18.04."
+          },
+          {
+            "tipo": "aulas",
+            "t": "Introduction to Complex Analysis",
+            "a": "Petra Bonfert-Taylor (Wesleyan)",
+            "livre": true,
+            "url": "https://www.youtube.com/playlist?list=PLi7yHjesblV0sSfZzWdSUXGO683n_nJdQ",
+            "nota": "36 aulas em sete semanas, as mesmas do curso dela no Coursera."
+          },
+          {
+            "tipo": "texto",
+            "t": "18.04 Complex Variables with Applications, notas de aula",
+            "a": "Jeremy Orloff (MIT OpenCourseWare)",
+            "livre": true,
+            "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/lecture-notes/",
+            "nota": "Notas por tópico, com nove listas e as provas resolvidas."
+          },
+          {
+            "tipo": "livro",
+            "t": "Complex Analysis",
+            "a": "Elias Stein e Rami Shakarchi",
+            "isbn": "9780691113852",
+            "nota": "Princeton Lectures in Analysis II. Mais rigoroso, para ir além do curso."
+          }
+        ],
+        "base": [
+          "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/calendar/",
+          "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/lecture-notes/",
+          "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/syllabus/",
+          "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/problem-sets-and-solutions/",
+          "https://matthbeck.github.io/papers/complex.pdf",
+          "https://www.youtube.com/playlist?list=PLi7yHjesblV0sSfZzWdSUXGO683n_nJdQ",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAT0225",
+          "https://www.maths.cam.ac.uk/undergrad/course/schedules.pdf"
+        ]
+      },
+      {
+        "id": "mat-combinatoria",
+        "titulo": "Combinatória e teoria dos grafos",
+        "resumo": "Contagem, partições, permutações, inclusão e exclusão e funções geradoras; grafos, árvores, emparelhamentos, conectividade, coloração, planaridade e teoria de Ramsey.",
+        "optativo": true,
+        "passos": [
+          {
+            "id": "mat-combinatoria-1",
+            "t": "Casa dos pombos, indução e contagem elementar",
+            "d": "Princípio da casa dos pombos, indução, regras da soma e do produto, permutações e subconjuntos.",
+            "onde": "Bóna, caps. 1 a 3; MIT 18.314, sessões 1 a 3",
+            "fazer": "Problem Set 1 do MIT 18.314"
+          },
+          {
+            "id": "mat-combinatoria-2",
+            "t": "Teorema binomial, composições e partições",
+            "d": "Coeficientes binomiais e multinomiais, composições, partições de inteiros e de conjuntos.",
+            "onde": "Bóna, caps. 4 e 5; MIT 18.314, sessões 4 a 7",
+            "fazer": "Problem Set 2 do MIT 18.314"
+          },
+          {
+            "id": "mat-combinatoria-3",
+            "t": "Permutações e ciclos",
+            "d": "Decomposição em ciclos, tipo de ciclo e números de Stirling de primeira espécie.",
+            "onde": "Bóna, cap. 6; MIT 18.314, sessões 8 a 10",
+            "fazer": "Problem Set 3 do MIT 18.314"
+          },
+          {
+            "id": "mat-combinatoria-4",
+            "t": "Inclusão e exclusão",
+            "d": "O princípio de inclusão e exclusão e aplicações como permutações sem ponto fixo e funções sobrejetoras.",
+            "onde": "Bóna, cap. 7; MIT 18.314, sessões 11 e 12",
+            "fazer": "Problem Set 4 do MIT 18.314"
+          },
+          {
+            "id": "mat-combinatoria-5",
+            "t": "Funções geradoras",
+            "d": "Funções geradoras ordinárias e exponenciais, recorrências, números de Catalan e partições.",
+            "onde": "Bóna, cap. 8; MIT 18.314, sessões 12 a 19",
+            "fazer": "Problem Sets 5 a 7 do MIT 18.314",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "generatingfunctionology",
+                "a": "Herbert Wilf",
+                "url": "https://www2.math.upenn.edu/~wilf/DownldGF.html",
+                "nota": "Livro curto e gratuito que trata funções geradoras como ferramenta para contar e resolver recorrências."
+              }
+            ]
+          },
+          {
+            "id": "mat-combinatoria-6",
+            "t": "Grafos, graus e passeios eulerianos",
+            "d": "Definições, graus, isomorfismo, passeios eulerianos e ciclos hamiltonianos.",
+            "onde": "Bóna, cap. 9; MIT 18.314, sessões 20 e 21; Feofiloff, Kohayakawa e Wakabayashi, cap. 1; Diestel, aulas 1 a 3",
+            "fazer": "Problem Set 8 do MIT 18.314",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Solutio problematis ad geometriam situs pertinentis",
+                "a": "Leonhard Euler",
+                "ano": 1741,
+                "url": "https://scholarlycommons.pacific.edu/euler-works/53/",
+                "nota": "O problema das pontes de Königsberg, com tradução para o inglês no Euler Archive."
+              }
+            ]
+          },
+          {
+            "id": "mat-combinatoria-7",
+            "t": "Árvores e árvores geradoras",
+            "d": "Caracterizações de árvores, contagem de árvores rotuladas, árvore geradora de peso mínimo e o teorema matriz-árvore.",
+            "onde": "Bóna, cap. 10; MIT 18.314, sessões 22 a 26; Diestel, aulas 4 e 5",
+            "fazer": "Problem Set 9 do MIT 18.314"
+          },
+          {
+            "id": "mat-combinatoria-8",
+            "t": "Emparelhamentos e conectividade",
+            "d": "Grafos bipartidos, teoremas de Hall e de König, quadrados latinos e o teorema de Menger.",
+            "onde": "Bóna, cap. 11; MIT 18.314, sessões 26 a 31; Feofiloff, Kohayakawa e Wakabayashi, cap. 4; Diestel, aulas 6, 8 e 9; Cambridge Graph Theory, parte Connectivity and matchings",
+            "fazer": "Problem Set 10 do MIT 18.314"
+          },
+          {
+            "id": "mat-combinatoria-9",
+            "t": "Coloração e grafos planares",
+            "d": "Número cromático e polinômio cromático, fórmula de Euler, poliedros, teorema de Kuratowski e coloração de mapas.",
+            "onde": "Bóna, cap. 12; MIT 18.314, sessões 32 a 36; Feofiloff, Kohayakawa e Wakabayashi, caps. 3 e 5; Diestel, aulas 10 a 14",
+            "fazer": "Problem Set 11 do MIT 18.314"
+          },
+          {
+            "id": "mat-combinatoria-10",
+            "t": "Teoria de Ramsey",
+            "d": "O teorema de Ramsey, números de Ramsey e uma prova probabilística de cota inferior.",
+            "onde": "Bóna, cap. 13; MIT 18.314, sessões 37 e 38; Diestel, aulas 21 e 22",
+            "fazer": "Problem Set 12 do MIT 18.314"
+          }
+        ],
+        "fontes": [
+          {
+            "tipo": "livro",
+            "t": "A Walk Through Combinatorics",
+            "a": "Miklós Bóna",
+            "isbn": "9789813148840",
+            "nota": "4ª ed. Livro do MIT 18.211 e 18.314, cobre a parte de contagem e a de grafos."
+          },
+          {
+            "tipo": "livro",
+            "t": "Uma Introdução Sucinta à Teoria dos Grafos",
+            "a": "Feofiloff, Kohayakawa e Wakabayashi",
+            "livre": true,
+            "url": "https://www.ime.usp.br/~pf/teoriadosgrafos/",
+            "nota": "Escrito por professores do IME-USP e na bibliografia de MAC0320. PDF gratuito."
+          },
+          {
+            "tipo": "aulas",
+            "t": "Basic graph theory lectures",
+            "a": "Reinhard Diestel (Universidade de Hamburgo)",
+            "livre": true,
+            "url": "https://www.youtube.com/playlist?list=PL_qO0UBYKVJ1myNZdh3j27fniqRtHYifm",
+            "nota": "28 aulas gravadas em 2023/24, baseadas no livro Graph Theory do próprio Diestel."
+          },
+          {
+            "tipo": "aulas",
+            "t": "Introduction to Combinatorics",
+            "a": "N. Narayanan (IIT Madras, NPTEL)",
+            "livre": true,
+            "url": "https://www.youtube.com/playlist?list=PLEAYkSg4uSQ0ZqCkdrqWP-gy8J7f7E6HD",
+            "nota": "Curso gravado que começa pela casa dos pombos e pela contagem básica."
+          }
+        ],
+        "base": [
+          "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/readings/",
+          "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/",
+          "https://yufeizhao.com/211/",
+          "https://math.mit.edu/~apost/courses/18.211_2019",
+          "https://www.ime.usp.br/~pf/teoriadosgrafos/",
+          "https://diestel-graph-theory.com/",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAC0320",
           "https://www.maths.cam.ac.uk/undergrad/course/schedules.pdf"
         ]
       }
@@ -2621,13 +5840,37 @@ window.TRILHAS = [
             "t": "What Does It All Mean?",
             "a": "Thomas Nagel",
             "isbn": "9780195174373",
-            "pt": "Uma breve introdução à filosofia (WMF Martins Fontes)"
+            "pt": "Uma breve introdução à filosofia (WMF Martins Fontes)",
+            "tipo": "livro"
           },
           {
             "t": "Yale Open Courses: PHIL 176 e PHIL 181",
             "a": "Shelly Kagan e Tamar Gendler",
             "livre": true,
-            "url": "https://oyc.yale.edu/philosophy"
+            "url": "https://oyc.yale.edu/philosophy",
+            "tipo": "aulas"
+          },
+          {
+            "t": "General Philosophy",
+            "a": "Peter Millican (Oxford)",
+            "tipo": "aulas",
+            "url": "https://podcasts.ox.ac.uk/series/general-philosophy",
+            "livre": true,
+            "nota": "O curso introdutório do primeiro ano de Oxford, gravado em trechos curtos por tema: ceticismo, conhecimento, mente, identidade pessoal e livre-arbítrio."
+          },
+          {
+            "t": "Think: A Compelling Introduction to Philosophy",
+            "a": "Simon Blackburn",
+            "tipo": "livro",
+            "isbn": "9780192854254",
+            "nota": "Introdução que trata dos mesmos problemas de Nagel com mais argumentos e exemplos."
+          },
+          {
+            "t": "Death",
+            "a": "Shelly Kagan",
+            "tipo": "livro",
+            "isbn": "9780300180848",
+            "nota": "Versão em livro do curso PHIL 176. O cap. 10 está na lista de Practical Ethics de Oxford, no tema da morte."
           }
         ],
         "passos": [
@@ -2642,7 +5885,16 @@ window.TRILHAS = [
             "id": "fil-intro-2",
             "t": "Outras mentes",
             "d": "Como saber que outras pessoas têm experiências, se só temos acesso ao comportamento delas. Nagel examina o argumento por analogia e seus limites.",
-            "onde": "Nagel, Uma breve introdução à filosofia, cap. 3"
+            "onde": "Nagel, Uma breve introdução à filosofia, cap. 3",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Other Minds",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/other-minds/",
+                "nota": "Mostra o argumento por analogia e as alternativas a ele, como a inferência para a melhor explicação."
+              }
+            ]
           },
           {
             "id": "fil-intro-3",
@@ -2655,7 +5907,17 @@ window.TRILHAS = [
             "id": "fil-intro-4",
             "t": "O significado das palavras",
             "d": "O que faz um som ou uma marca significar algo, e como uma palavra geral se aplica a infinitos casos.",
-            "onde": "Nagel, cap. 5"
+            "onde": "Nagel, cap. 5",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Philosophy of language and mind",
+                "a": "Marianne Talbot (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/philosophy-language-and-mind",
+                "nota": "Aula introdutória sobre como as palavras se ligam ao mundo, boa ponte para o cap. 5 de Nagel."
+              }
+            ],
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 3 (2021), questão 2: o significado é uma questão de convenção?"
           },
           {
             "id": "fil-intro-5",
@@ -2668,32 +5930,73 @@ window.TRILHAS = [
             "id": "fil-intro-6",
             "t": "Certo e errado",
             "d": "Por que agir moralmente se ninguém está vendo, e as duas grandes respostas modernas: consequências e deveres.",
-            "onde": "Nagel, cap. 7; Yale PHIL 181 (Gendler), aulas 2 (O anel de Giges), 12 (utilitarismo), 13 (deontologia) e 14 (o problema do bonde)"
+            "onde": "Nagel, cap. 7; Yale PHIL 181 (Gendler), aulas 2 (O anel de Giges), 12 (utilitarismo), 13 (deontologia) e 14 (o problema do bonde)",
+            "fazer": "Lista de Ethics (Oxford, paper 103), tema 'Why should I be moral?': por que eu deveria ser moral?"
           },
           {
             "id": "fil-intro-7",
             "t": "Justiça",
             "d": "Se é injusto que algumas pessoas nasçam com mais vantagens que outras, e o que o Estado deve fazer a respeito.",
-            "onde": "Nagel, cap. 8; Yale PHIL 181, aulas 19 (Hobbes), 21 e 22 (igualdade)"
+            "onde": "Nagel, cap. 8; Yale PHIL 181, aulas 19 (Hobbes), 21 e 22 (igualdade)",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 15: What's a Fair Start?",
+                "a": "Michael Sandel (Harvard)",
+                "url": "https://justiceharvard.org/lecture-15-whats-a-fair-start/",
+                "nota": "Sandel apresenta o argumento de Rawls contra a loteria natural, o mesmo problema do cap. 8."
+              }
+            ],
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 2 (2021), questão 9: \"Igualar resultados nega a importância da responsabilidade individual e da livre escolha. A justiça só exige igualdade de oportunidades.\" Discuta."
           },
           {
             "id": "fil-intro-8",
             "t": "Identidade pessoal",
             "d": "O que faz de você hoje a mesma pessoa que existirá amanhã: alma, corpo ou personalidade, e se é isso que importa.",
             "onde": "Yale PHIL 176, aulas 10 a 13",
-            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2021), questão 7(a): nos próximos dez anos todas as células do seu corpo serão substituídas. Você sobrevive a essa mudança?"
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2021), questão 7(a): nos próximos dez anos todas as células do seu corpo serão substituídas. Você sobrevive a essa mudança?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "8.2 John Locke on Personal Identity",
+                "a": "Peter Millican (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/82-john-locke-personal-identity",
+                "nota": "Explica o critério da memória de Locke, ponto de partida das teorias discutidas por Kagan."
+              }
+            ]
           },
           {
             "id": "fil-intro-9",
             "t": "A morte",
             "d": "Se a morte é o fim, por que seria ruim para quem morre. Kagan desenvolve a resposta pela privação dos bens da vida.",
-            "onde": "Nagel, cap. 9; Yale PHIL 176, aulas 16 a 18 e 22"
+            "onde": "Nagel, cap. 9; Yale PHIL 176, aulas 16 a 18 e 22",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Death",
+                "a": "Thomas Nagel",
+                "ano": 1970,
+                "url": "https://www.jstor.org/stable/2214297",
+                "nota": "O artigo clássico que defende que a morte é um mal por privar a pessoa do que ela teria vivido."
+              }
+            ],
+            "fazer": "Lista de Practical Ethics (Oxford, paper 128), tema da morte: a morte é ruim? Por quê?"
           },
           {
             "id": "fil-intro-10",
             "t": "O sentido da vida",
             "d": "Se nada do que fazemos importa de um ponto de vista amplo o bastante, se isso tira o sentido da vida ou não.",
-            "onde": "Nagel, cap. 10; Yale PHIL 176, aula 23"
+            "onde": "Nagel, cap. 10; Yale PHIL 176, aula 23",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Absurd",
+                "a": "Thomas Nagel",
+                "ano": 1971,
+                "url": "https://www.jstor.org/stable/2024942",
+                "nota": "Desenvolve a ideia do cap. 10: o absurdo nasce de podermos ver a própria vida de fora."
+              }
+            ]
           }
         ],
         "base": [
@@ -2713,19 +6016,47 @@ window.TRILHAS = [
             "t": "Introdução à Lógica",
             "a": "Cezar Mortari",
             "isbn": "9788539306305",
-            "nota": "2ª ed. Adotado por USP e Unicamp."
+            "nota": "2ª ed. Adotado por USP e Unicamp.",
+            "tipo": "livro"
           },
           {
             "t": "The Logic Manual",
             "a": "Volker Halbach",
             "isbn": "9780199587841",
-            "nota": "Oxford."
+            "nota": "Oxford.",
+            "tipo": "livro"
           },
           {
             "t": "forall x: Calgary",
             "a": "Magnus e Button",
             "livre": true,
-            "url": "https://forallx.openlogicproject.org/"
+            "url": "https://forallx.openlogicproject.org/",
+            "tipo": "livro"
+          },
+          {
+            "t": "24.241 Logic I",
+            "a": "Ephraim Glick (MIT OpenCourseWare)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/",
+            "livre": true,
+            "nota": "Notas de aula, listas de exercícios e provas de um curso de lógica proposicional e de primeira ordem."
+          },
+          {
+            "t": "Critical Reasoning: A Romp Through the Foothills of Logic",
+            "a": "Marianne Talbot (Oxford)",
+            "tipo": "aulas",
+            "url": "https://podcasts.ox.ac.uk/series/critical-reasoning-romp-through-foothills-logic",
+            "livre": true,
+            "nota": "Aulas curtas sobre reconhecer, montar e avaliar argumentos, úteis antes da simbolização."
+          },
+          {
+            "t": "An Introduction to Formal Logic",
+            "a": "Peter Smith",
+            "tipo": "livro",
+            "isbn": "9781916906327",
+            "url": "https://logicmatters.net/ifl/",
+            "livre": true,
+            "nota": "2ª ed. O autor distribui o PDF de graça no próprio site. Cobre dedução natural no estilo de Fitch, como o forall x."
           }
         ],
         "passos": [
@@ -2734,13 +6065,38 @@ window.TRILHAS = [
             "t": "Argumentos e validade",
             "d": "Distinguir verdade de validade: um argumento é válido quando é impossível as premissas serem verdadeiras e a conclusão falsa.",
             "onde": "forall x: Calgary, parte I (caps. 1 a 3)",
-            "fazer": "Os exercícios práticos (Practice exercises) ao fim dos capítulos desta parte."
+            "fazer": "Os exercícios práticos (Practice exercises) ao fim dos capítulos desta parte.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Deductive Validity: Evaluating Deductive Arguments",
+                "a": "Marianne Talbot (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/deductive-validity-evaluating-deductive-arguments",
+                "nota": "Treina o teste de validade com contraexemplos, antes de qualquer símbolo."
+              }
+            ]
           },
           {
             "id": "fil-logica-2",
             "t": "A silogística de Aristóteles",
             "d": "A primeira lógica formal: enunciados com todo, algum e nenhum, as figuras do silogismo e por que ela não dá conta da quantificação múltipla.",
-            "onde": "SEP, 'Aristotle's Logic', seções 3 a 5"
+            "onde": "SEP, 'Aristotle's Logic', seções 3 a 5",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "35. The Philosopher's Toolkit: Aristotle's Logical Works",
+                "a": "Peter Adamson (History of Philosophy without any gaps)",
+                "url": "https://historyofphilosophy.net/podcast/classical-greek/aristotle/aristotle-logic",
+                "nota": "Situa os Analíticos no conjunto do Órganon e explica para que serve o silogismo."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Traditional Square of Opposition",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/square/",
+                "nota": "Detalha as relações entre as quatro formas categóricas e o problema da importação existencial."
+              }
+            ]
           },
           {
             "id": "fil-logica-3",
@@ -2801,7 +6157,8 @@ window.TRILHAS = [
             "t": "Five Dialogues",
             "a": "Platão",
             "isbn": "9780872206335",
-            "nota": "Hackett. Inclui o Mênon, texto obrigatório em Cambridge."
+            "nota": "Hackett. Inclui o Mênon, texto obrigatório em Cambridge.",
+            "tipo": "livro"
           },
           {
             "t": "República",
@@ -2809,12 +6166,44 @@ window.TRILHAS = [
             "isbn": "9780872201361",
             "pt": "Tradução de Carlos Alberto Nunes (EDUFPA)",
             "url": "https://www.gutenberg.org/ebooks/1497",
-            "nota": "Tradução Grube e Reeve, prescrita em Oxford."
+            "nota": "Tradução Grube e Reeve, prescrita em Oxford.",
+            "tipo": "livro"
           },
           {
             "t": "An Introduction to Plato's Republic",
             "a": "Julia Annas",
-            "isbn": "9780198274292"
+            "isbn": "9780198274292",
+            "tipo": "livro"
+          },
+          {
+            "t": "PLSC 114: Introduction to Political Philosophy",
+            "a": "Steven B. Smith (Yale Open Courses)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/political-science/plsc-114",
+            "livre": true,
+            "nota": "As aulas 2 a 6 leem a Apologia, o Críton e a República como textos de filosofia política."
+          },
+          {
+            "t": "24.200 Ancient Philosophy",
+            "a": "Sally Haslanger (MIT OpenCourseWare)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/24-200-ancient-philosophy-fall-2004/",
+            "livre": true,
+            "nota": "Notas de aula sobre o élenkhos no Eutífron, o Mênon, o Fédon e os livros I a IV da República."
+          },
+          {
+            "t": "Plato's Meno",
+            "a": "Dominic Scott",
+            "tipo": "livro",
+            "isbn": "9780521104685",
+            "nota": "Cambridge University Press. Comentário que acompanha o diálogo seção por seção."
+          },
+          {
+            "t": "Socrates: Ironist and Moral Philosopher",
+            "a": "Gregory Vlastos",
+            "tipo": "livro",
+            "isbn": "9780801497872",
+            "nota": "Estudo de referência sobre o Sócrates dos primeiros diálogos e o método de refutação."
           }
         ],
         "passos": [
@@ -2822,7 +6211,16 @@ window.TRILHAS = [
             "id": "fil-platao-1",
             "t": "Sócrates e a consciência da ignorância",
             "d": "A defesa de Sócrates no tribunal: o oráculo, a sabedoria de saber que não sabe e a filosofia como missão. No Críton, por que não fugir da prisão.",
-            "onde": "Apologia (inteira); Críton, 50a-54d (o discurso das Leis)"
+            "onde": "Apologia (inteira); Críton, 50a-54d (o discurso das Leis)",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 2: Socratic Citizenship: Plato, Apology",
+                "a": "Steven B. Smith (Yale)",
+                "url": "https://oyc.yale.edu/political-science/plsc-114/lecture-2",
+                "nota": "Lê a Apologia como o julgamento da filosofia pela cidade."
+              }
+            ]
           },
           {
             "id": "fil-platao-2",
@@ -2863,25 +6261,61 @@ window.TRILHAS = [
             "t": "O desafio de Trasímaco e Glauco",
             "d": "A justiça é a vantagem do mais forte, ou só um acordo entre fracos. Glauco e o anel de Giges pedem que Sócrates mostre que a justiça vale por si.",
             "onde": "República, livro I e livro II, 357a-362d",
-            "fazer": "Questão de leitura: resuma em três teses o desafio de Glauco e diga o que Sócrates precisa provar para respondê-lo."
+            "fazer": "Questão de leitura: resuma em três teses o desafio de Glauco e diga o que Sócrates precisa provar para respondê-lo.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 4: Philosophers and Kings: Plato, Republic, I-II",
+                "a": "Steven B. Smith (Yale)",
+                "url": "https://oyc.yale.edu/political-science/plsc-114/lecture-4",
+                "nota": "Percorre Trasímaco e o anel de Giges, o desafio que o resto da República tenta responder."
+              }
+            ]
           },
           {
             "id": "fil-platao-8",
             "t": "A cidade e a alma",
             "d": "A cidade ideal com três classes serve de modelo para as três partes da alma. Justiça é cada parte fazer o que lhe cabe.",
-            "onde": "República, livros II (a partir de 368c) a IV; Yale PHIL 181 (Gendler), aulas 3 a 5"
+            "onde": "República, livros II (a partir de 368c) a IV; Yale PHIL 181 (Gendler), aulas 3 a 5",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Plato's Ethics and Politics in The Republic",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/plato-ethics-politics/",
+                "nota": "Explica a analogia entre cidade e alma e a definição de justiça do livro IV."
+              }
+            ]
           },
           {
             "id": "fil-platao-9",
             "t": "Filósofos-governantes, o sol, a linha e a caverna",
             "d": "Mulheres guardiãs, o rei-filósofo e as três imagens que explicam a Forma do Bem e a educação do filósofo.",
-            "onde": "República, livro V (mulheres em 451c-457c) a livro VII (caverna em 514a-517b)"
+            "onde": "República, livro V (mulheres em 451c-457c) a livro VII (caverna em 514a-517b)",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 6: Philosophers and Kings: Plato, Republic, V",
+                "a": "Steven B. Smith (Yale)",
+                "url": "https://oyc.yale.edu/political-science/plsc-114/lecture-6",
+                "nota": "Trata das três ondas do livro V, entre elas a igualdade das mulheres e os filósofos-governantes."
+              }
+            ]
           },
           {
             "id": "fil-platao-10",
             "t": "Regimes injustos e a crítica da poesia",
             "d": "A decadência da cidade até a democracia e a tirania, a comparação das vidas justa e injusta e a expulsão dos poetas.",
-            "onde": "República, livros VIII a X; Annas, An Introduction to Plato's Republic, cap. 1"
+            "onde": "República, livros VIII a X; Annas, An Introduction to Plato's Republic, cap. 1",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 24: Censorship",
+                "a": "Tamar Gendler (Yale)",
+                "url": "https://oyc.yale.edu/philosophy/phil-181/lecture-24",
+                "nota": "Reconstrói o argumento do livro X de que a poesia imitativa deve ser censurada e o testa em exemplos atuais."
+              }
+            ]
           }
         ],
         "base": [
@@ -2906,13 +6340,37 @@ window.TRILHAS = [
             "isbn": "9780872204645",
             "pt": "Tradução de Edson Bini (Edipro)",
             "url": "https://www.gutenberg.org/ebooks/8438",
-            "nota": "Tradução Irwin, prescrita em Oxford."
+            "nota": "Tradução Irwin, prescrita em Oxford.",
+            "tipo": "livro"
           },
           {
             "t": "Aristotle's Ethics",
             "a": "Stanford Encyclopedia of Philosophy",
             "livre": true,
-            "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+            "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+            "tipo": "texto"
+          },
+          {
+            "t": "PHIL 181: Philosophy and the Science of Human Nature",
+            "a": "Tamar Gendler (Yale Open Courses)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/philosophy/phil-181",
+            "livre": true,
+            "nota": "As aulas 7 a 11 tratam de florescimento, virtude, hábito e fraqueza da vontade a partir de Aristóteles."
+          },
+          {
+            "t": "Aristotle's Nicomachean Ethics: An Introduction",
+            "a": "Michael Pakaluk",
+            "tipo": "livro",
+            "isbn": "9780521520683",
+            "nota": "Cambridge University Press. Segue a Ética livro a livro."
+          },
+          {
+            "t": "Aristotle's Ethics",
+            "a": "J. O. Urmson",
+            "tipo": "livro",
+            "isbn": "9780631156734",
+            "nota": "Blackwell. Introdução curta e clara aos conceitos centrais."
           }
         ],
         "passos": [
@@ -2927,7 +6385,17 @@ window.TRILHAS = [
             "id": "fil-aristoteles-2",
             "t": "Virtude de caráter e meio-termo",
             "d": "A virtude se adquire pelo hábito e é uma disposição de escolher o meio-termo relativo a nós, fixado pela razão do prudente.",
-            "onde": "Ética a Nicômaco, livro II; SEP, 'Aristotle's Ethics', seção 5; Yale PHIL 181, aulas 9 e 10"
+            "onde": "Ética a Nicômaco, livro II; SEP, 'Aristotle's Ethics', seção 5; Yale PHIL 181, aulas 9 e 10",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "44. The Goldilocks Theory: Aristotle's Ethics",
+                "a": "Peter Adamson (History of Philosophy without any gaps)",
+                "url": "https://historyofphilosophy.net/podcast/classical-greek/aristotle/aristotle-ethics",
+                "nota": "Explica a doutrina do meio-termo e por que ela não é uma regra de moderação."
+              }
+            ],
+            "fazer": "Lista de Ethics (Oxford, paper 103), tema da ética das virtudes: os defensores da ética das virtudes têm razão ao tornar a virtude fundamental na teoria ética?"
           },
           {
             "id": "fil-aristoteles-3",
@@ -2939,7 +6407,16 @@ window.TRILHAS = [
             "id": "fil-aristoteles-4",
             "t": "Justiça",
             "d": "Justiça geral e particular, distributiva e corretiva, e a equidade que corrige a lei.",
-            "onde": "Ética a Nicômaco, livro V"
+            "onde": "Ética a Nicômaco, livro V",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 18: What's the Purpose?",
+                "a": "Michael Sandel (Harvard)",
+                "url": "https://justiceharvard.org/lecture-18-whats-the-purpose/",
+                "nota": "Mostra a justiça aristotélica como distribuição segundo o fim da coisa distribuída."
+              }
+            ]
           },
           {
             "id": "fil-aristoteles-5",
@@ -2952,7 +6429,16 @@ window.TRILHAS = [
             "id": "fil-aristoteles-6",
             "t": "Acrasia",
             "d": "Como alguém pode saber o que é melhor e agir contra isso, e a resposta de Aristóteles a Sócrates.",
-            "onde": "Ética a Nicômaco, livro VII, caps. 1 a 10; SEP, 'Aristotle's Ethics', seção 7; Yale PHIL 181, aula 11"
+            "onde": "Ética a Nicômaco, livro VII, caps. 1 a 10; SEP, 'Aristotle's Ethics', seção 7; Yale PHIL 181, aula 11",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Weakness of Will",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/weakness-will/",
+                "nota": "Coloca a análise do livro VII ao lado das versões modernas do problema da acrasia."
+              }
+            ]
           },
           {
             "id": "fil-aristoteles-7",
@@ -2964,13 +6450,31 @@ window.TRILHAS = [
             "id": "fil-aristoteles-8",
             "t": "Amizade",
             "d": "Os três tipos de amizade, por utilidade, por prazer e por virtude, e por que o homem feliz precisa de amigos.",
-            "onde": "Ética a Nicômaco, livros VIII e IX; SEP, 'Aristotle's Ethics', seção 9"
+            "onde": "Ética a Nicômaco, livros VIII e IX; SEP, 'Aristotle's Ethics', seção 9",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "45. The Second Self: Aristotle on Pleasure and Friendship",
+                "a": "Peter Adamson (History of Philosophy without any gaps)",
+                "url": "https://historyofphilosophy.net/podcast/classical-greek/aristotle/aristotle-friendship",
+                "nota": "Liga os livros sobre prazer e amizade e explica a ideia do amigo como outro eu."
+              }
+            ]
           },
           {
             "id": "fil-aristoteles-9",
             "t": "A vida contemplativa",
             "d": "A felicidade perfeita está na contemplação, e a vida política fica em segundo lugar. Como isso se concilia com o resto da obra.",
-            "onde": "Ética a Nicômaco, livro X, caps. 6 a 9; SEP, 'Aristotle's Ethics', seção 10"
+            "onde": "Ética a Nicômaco, livro X, caps. 6 a 9; SEP, 'Aristotle's Ethics', seção 10",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "47. God Only Knows: Aristotle on Mind and God",
+                "a": "Peter Adamson (History of Philosophy without any gaps)",
+                "url": "https://historyofphilosophy.net/podcast/classical-greek/aristotle/aristotle-mind-god",
+                "nota": "Trata do intelecto e do deus de Aristóteles, pano de fundo da vida contemplativa do livro X."
+              }
+            ]
           }
         ],
         "base": [
@@ -2992,18 +6496,50 @@ window.TRILHAS = [
             "a": "Agostinho",
             "isbn": "9788582850473",
             "pt": "Tradução de Lorenzo Mammì (Penguin-Companhia)",
-            "url": "https://www.gutenberg.org/ebooks/3296"
+            "url": "https://www.gutenberg.org/ebooks/3296",
+            "tipo": "livro"
           },
           {
             "t": "A Consolação da Filosofia",
             "a": "Boécio",
             "livre": true,
-            "url": "https://www.gutenberg.org/ebooks/14328"
+            "url": "https://www.gutenberg.org/ebooks/14328",
+            "tipo": "livro"
           },
           {
             "t": "A Filosofia Medieval",
             "a": "Alain de Libera",
-            "nota": "Loyola. Bibliografia básica da USP."
+            "nota": "Loyola. Bibliografia básica da USP.",
+            "tipo": "livro"
+          },
+          {
+            "t": "History of Philosophy without any gaps: Medieval",
+            "a": "Peter Adamson (LMU Munique e King's College London)",
+            "tipo": "aulas",
+            "url": "https://historyofphilosophy.net/podcast/medieval",
+            "livre": true,
+            "nota": "Podcast em episódios curtos que cobre a filosofia medieval sem pular autores, com entrevistas com especialistas."
+          },
+          {
+            "t": "Philosophy of Religion",
+            "a": "T. J. Mawson (Oxford)",
+            "tipo": "aulas",
+            "url": "https://podcasts.ox.ac.uk/series/philosophy-religion",
+            "livre": true,
+            "nota": "Oito aulas sobre os atributos de Deus e os argumentos a favor e contra sua existência."
+          },
+          {
+            "t": "Medieval Philosophy",
+            "a": "Anthony Kenny",
+            "tipo": "livro",
+            "isbn": "9780198752752",
+            "nota": "Volume 2 da A New History of Western Philosophy (Oxford), organizado por tema e por autor."
+          },
+          {
+            "t": "A filosofia na Idade Média",
+            "a": "Étienne Gilson",
+            "tipo": "livro",
+            "nota": "Martins Fontes. Panorama clássico dos Padres da Igreja ao século XIV."
           }
         ],
         "passos": [
@@ -3017,14 +6553,32 @@ window.TRILHAS = [
             "id": "fil-medieval-2",
             "t": "Agostinho, a memória",
             "d": "A memória guarda imagens, noções e até o esquecimento. Agostinho a investiga para perguntar onde encontra Deus dentro de si.",
-            "onde": "Confissões, livro X"
+            "onde": "Confissões, livro X",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "115. Me, Myself and I: Augustine on Mind and Memory",
+                "a": "Peter Adamson (History of Philosophy without any gaps)",
+                "url": "https://historyofphilosophy.net/podcast/later-antiquity/ancient-christianity/augustine-mind",
+                "nota": "Situa o livro X das Confissões na teoria agostiniana da mente."
+              }
+            ]
           },
           {
             "id": "fil-medieval-3",
             "t": "Agostinho, o tempo",
             "d": "O que é o tempo se o passado já não é e o futuro ainda não é. A resposta: o tempo é uma distensão da alma.",
             "onde": "Confissões, livro XI; SEP, 'Augustine of Hippo', seção 10",
-            "fazer": "Questão de leitura: explique como Agostinho mede um tempo que não existe mais e por que isso o leva à alma."
+            "fazer": "Questão de leitura: explique como Agostinho mede um tempo que não existe mais e por que isso o leva à alma.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "110. Life and Time: Augustine's Confessions",
+                "a": "Peter Adamson (History of Philosophy without any gaps)",
+                "url": "https://historyofphilosophy.net/podcast/later-antiquity/ancient-christianity/augustine-confessions",
+                "nota": "Resume a análise do tempo do livro XI e o recurso à distensão da alma."
+              }
+            ]
           },
           {
             "id": "fil-medieval-4",
@@ -3036,19 +6590,46 @@ window.TRILHAS = [
             "id": "fil-medieval-5",
             "t": "Boécio, presciência e livre-arbítrio",
             "d": "Se Deus sabe de antemão o que farei, como posso agir livremente. A solução pela eternidade divina como presente total.",
-            "onde": "Consolação da Filosofia, livro V; SEP, 'Boethius', seção 6"
+            "onde": "Consolação da Filosofia, livro V; SEP, 'Boethius', seção 6",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Foreknowledge and Free Will",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/free-will-foreknowledge/",
+                "nota": "Apresenta o dilema da presciência e a solução de Boécio pela eternidade de Deus."
+              }
+            ]
           },
           {
             "id": "fil-medieval-6",
             "t": "O problema dos universais",
             "d": "Gêneros e espécies existem nas coisas, só no intelecto, ou separados. As respostas de Boécio e de Abelardo.",
-            "onde": "SEP, 'The Medieval Problem of Universals', seções 2 a 6"
+            "onde": "SEP, 'The Medieval Problem of Universals', seções 2 a 6",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "207. All or Nothing: The Problem of Universals",
+                "a": "Peter Adamson (History of Philosophy without any gaps)",
+                "url": "https://historyofphilosophy.net/podcast/medieval/early-medieval/problem-universals",
+                "nota": "Parte da questão de Porfírio e mostra as respostas de Boécio e Abelardo."
+              }
+            ]
           },
           {
             "id": "fil-medieval-7",
             "t": "Tomás de Aquino, Deus",
             "d": "As cinco vias para provar a existência de Deus e a identidade de ser e essência em Deus.",
-            "onde": "Suma Teológica, Ia, q. 2 (as cinco vias no art. 3) a q. 11; SEP, 'Thomas Aquinas', seção 2"
+            "onde": "Suma Teológica, Ia, q. 2 (as cinco vias no art. 3) a q. 11; SEP, 'Thomas Aquinas', seção 2",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "4. Arguments for the Existence of God: The Ontological and Cosmological Arguments",
+                "a": "T. J. Mawson (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/4-arguments-existence-god-ontological-and-cosmological-arguments",
+                "nota": "Compara o argumento ontológico com o cosmológico, que está por trás das cinco vias."
+              }
+            ]
           },
           {
             "id": "fil-medieval-8",
@@ -3060,7 +6641,16 @@ window.TRILHAS = [
             "id": "fil-medieval-9",
             "t": "Ockham, conhecimento intuitivo e nominalismo",
             "d": "Conhecimento intuitivo e abstrativo, e a recusa de qualquer universal fora da mente.",
-            "onde": "Ockham, Philosophical Writings (Boehner e Brown, Hackett), cap. II, §§ 1 e 2; SEP, 'The Medieval Problem of Universals', seção 9"
+            "onde": "Ockham, Philosophical Writings (Boehner e Brown, Hackett), cap. II, §§ 1 e 2; SEP, 'The Medieval Problem of Universals', seção 9",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "274. Susan Brower-Toland on Ockham's Philosophy of Mind",
+                "a": "Peter Adamson (History of Philosophy without any gaps)",
+                "url": "https://historyofphilosophy.net/podcast/medieval/fourteenth-century/ockham-brower-toland",
+                "nota": "Entrevista sobre a teoria da cognição de Ockham, incluindo a cognição intuitiva."
+              }
+            ]
           }
         ],
         "base": [
@@ -3083,13 +6673,37 @@ window.TRILHAS = [
             "a": "René Descartes",
             "isbn": "9781107665736",
             "pt": "WMF Martins Fontes, 2016",
-            "nota": "Tradução Cottingham. Texto obrigatório em Cambridge."
+            "nota": "Tradução Cottingham. Texto obrigatório em Cambridge.",
+            "tipo": "livro"
           },
           {
             "t": "Early Modern Texts: Descartes",
             "a": "Jonathan Bennett",
             "livre": true,
-            "url": "https://www.earlymoderntexts.com/authors/descartes"
+            "url": "https://www.earlymoderntexts.com/authors/descartes",
+            "tipo": "livro"
+          },
+          {
+            "t": "24.01 Classics of Western Philosophy",
+            "a": "Sally Haslanger (MIT OpenCourseWare)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/24-01-classics-of-western-philosophy-spring-2016/",
+            "livre": true,
+            "nota": "As sessões 10 a 13 trazem notas sobre a dúvida, o cogito, Deus e a distinção real entre mente e corpo."
+          },
+          {
+            "t": "Routledge Philosophy Guidebook to Descartes and the Meditations",
+            "a": "Gary Hatfield",
+            "tipo": "livro",
+            "isbn": "9780415111935",
+            "nota": "Comentário que segue as seis meditações em ordem."
+          },
+          {
+            "t": "Descartes: The Project of Pure Enquiry",
+            "a": "Bernard Williams",
+            "tipo": "livro",
+            "isbn": "9780415356275",
+            "nota": "Leitura filosófica exigente do projeto cartesiano de fundar o conhecimento."
           }
         ],
         "passos": [
@@ -3104,7 +6718,16 @@ window.TRILHAS = [
             "t": "A dúvida",
             "d": "Por que duvidar de tudo uma vez na vida: o erro dos sentidos, o sonho e o gênio maligno.",
             "onde": "Meditações, I; SEP, 'Descartes' Epistemology', seções 2 e 3",
-            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 4 (2021), questão 5: como Descartes tenta distinguir vigília de sono? Consegue?"
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 4 (2021), questão 5: como Descartes tenta distinguir vigília de sono? Consegue?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "4.1 Scepticism about the External World",
+                "a": "Peter Millican (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/41-scepticism-about-external-world",
+                "nota": "Reconstrói os argumentos do sonho e do gênio maligno e o que eles exigem."
+              }
+            ]
           },
           {
             "id": "fil-descartes-3",
@@ -3132,26 +6755,69 @@ window.TRILHAS = [
             "t": "A essência das coisas materiais e o argumento ontológico",
             "d": "A matéria é extensão, objeto da geometria, e a existência pertence à essência de Deus como os ângulos à do triângulo.",
             "onde": "Meditações, V",
-            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 4 (2021), questão 7: por que Descartes compara a essência do triângulo com a de Deus? O argumento prova a existência de Deus?"
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 4 (2021), questão 7: por que Descartes compara a essência do triângulo com a de Deus? O argumento prova a existência de Deus?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Ontological Arguments",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/ontological-arguments/",
+                "nota": "Compara a versão de Descartes com a de Anselmo e apresenta as objeções clássicas."
+              }
+            ]
           },
           {
             "id": "fil-descartes-7",
             "t": "Mente, corpo e mundo",
             "d": "A distinção real entre mente e corpo, a prova da existência dos corpos e a união da alma com o corpo.",
             "onde": "Meditações, VI; correspondência com Elisabeth da Boêmia (1643)",
-            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 4 (2021), questão 8: qual a objeção mais forte ao argumento de Descartes de que é realmente distinto do corpo? Ele tem boa resposta?"
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 4 (2021), questão 8: qual a objeção mais forte ao argumento de Descartes de que é realmente distinto do corpo? Ele tem boa resposta?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "4.3 Cartesian Dualism",
+                "a": "Peter Millican (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/43-cartesian-dualism",
+                "nota": "Expõe o argumento da distinção real e o problema da interação."
+              },
+              {
+                "tipo": "texto",
+                "t": "Correspondência entre Descartes e Elisabeth da Boêmia",
+                "a": "Jonathan Bennett (Early Modern Texts)",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1643_1.pdf",
+                "nota": "Versão inglesa anotada das cartas em que Elisabeth pergunta como a alma move o corpo."
+              }
+            ]
           },
           {
             "id": "fil-descartes-8",
             "t": "Espinosa: Deus ou natureza",
             "d": "Uma só substância, Deus ou a natureza, de que mente e corpo são atributos. O que isso faz com o dualismo cartesiano.",
-            "onde": "SEP, 'Baruch Spinoza', seções 2.1 a 2.3"
+            "onde": "SEP, 'Baruch Spinoza', seções 2.1 a 2.3",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Ética, parte I",
+                "a": "Espinosa (Early Modern Texts, ed. Jonathan Bennett)",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1665part1.pdf",
+                "nota": "O texto da parte I, de onde vem a tese de Deus ou natureza."
+              }
+            ]
           },
           {
             "id": "fil-descartes-9",
             "t": "Leibniz: substância e harmonia",
             "d": "Os princípios de razão suficiente e de identidade dos indiscerníveis, as mônadas e a harmonia preestabelecida.",
-            "onde": "SEP, 'Gottfried Wilhelm Leibniz', seções 3 a 5"
+            "onde": "SEP, 'Gottfried Wilhelm Leibniz', seções 3 a 5",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Monadologia",
+                "a": "Leibniz (Early Modern Texts, ed. Jonathan Bennett)",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
+                "nota": "Texto curto que resume a teoria das mônadas e da harmonia preestabelecida."
+              }
+            ]
           }
         ],
         "base": [
@@ -3176,13 +6842,37 @@ window.TRILHAS = [
             "t": "Investigações sobre o entendimento humano",
             "a": "David Hume",
             "pt": "Tradução de José Oscar de Almeida Marques (Unesp)",
-            "url": "https://www.gutenberg.org/ebooks/9662"
+            "url": "https://www.gutenberg.org/ebooks/9662",
+            "tipo": "livro"
           },
           {
             "t": "David Hume",
             "a": "Stanford Encyclopedia of Philosophy",
             "livre": true,
-            "url": "https://plato.stanford.edu/entries/hume/"
+            "url": "https://plato.stanford.edu/entries/hume/",
+            "tipo": "texto"
+          },
+          {
+            "t": "David Hume (2018)",
+            "a": "Peter Millican (Oxford)",
+            "tipo": "aulas",
+            "url": "https://podcasts.ox.ac.uk/series/david-hume-2018",
+            "livre": true,
+            "nota": "Oito aulas de graduação em Oxford, com slides e apostilas, centradas no livro I do Tratado e na Investigação."
+          },
+          {
+            "t": "Reading Hume on Human Understanding",
+            "a": "Peter Millican (org.)",
+            "tipo": "livro",
+            "isbn": "9780198752103",
+            "nota": "Oxford. Ensaios de vários autores sobre cada seção da Investigação."
+          },
+          {
+            "t": "Hume",
+            "a": "Barry Stroud",
+            "tipo": "livro",
+            "isbn": "9780415036870",
+            "nota": "Routledge. Leitura clássica do naturalismo de Hume."
           }
         ],
         "passos": [
@@ -3190,7 +6880,17 @@ window.TRILHAS = [
             "id": "fil-hume-1",
             "t": "Locke e a origem das ideias",
             "d": "Contra as ideias inatas: todo o material do pensamento vem da sensação e da reflexão. É o ponto de partida do empirismo.",
-            "onde": "SEP, 'John Locke', seções 2.1 e 2.2 (livros I e II do Ensaio)"
+            "onde": "SEP, 'John Locke', seções 2.1 e 2.2 (livros I e II do Ensaio)",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "2.4 John Locke",
+                "a": "Peter Millican (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/24-john-locke",
+                "nota": "Apresenta o empirismo de Locke e a distinção entre qualidades primárias e secundárias."
+              }
+            ],
+            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 1 (2021), questão 5(A): \"As qualidades primárias se parecem com as ideias que produzem em nós, as secundárias não.\" É um bom modo de traçar a distinção?"
           },
           {
             "id": "fil-hume-2",
@@ -3203,7 +6903,16 @@ window.TRILHAS = [
             "t": "O problema da indução",
             "d": "Relações de ideias e questões de fato, e por que nenhuma razão justifica supor que o futuro será como o passado.",
             "onde": "Investigação, seção IV, partes I e II; SEP, 'The Problem of Induction', seção 1",
-            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2021), questão 1: todas as provas passadas foram corrigidas. Isso é boa razão para crer que a sua será?"
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2021), questão 1: todas as provas passadas foram corrigidas. Isso é boa razão para crer que a sua será?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "4: Hume on Induction",
+                "a": "Peter Millican (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/4-hume-induction",
+                "nota": "Reconstrói o argumento da seção IV passo a passo, com as leituras rivais."
+              }
+            ]
           },
           {
             "id": "fil-hume-4",
@@ -3216,26 +6925,62 @@ window.TRILHAS = [
             "t": "Conexão necessária",
             "d": "Não percebemos força nem poder nos objetos. A ideia de conexão necessária vem de uma impressão interna, e daí as duas definições de causa.",
             "onde": "Investigação, seções VI e VII",
-            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2021), questão 3: há uma conexão necessária entre causa e efeito?"
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2021), questão 3: há uma conexão necessária entre causa e efeito?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "5: Hume on Causal Necessity",
+                "a": "Peter Millican (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/5-hume-causal-necessity",
+                "nota": "Mostra de onde vem a ideia de conexão necessária e as duas definições de causa."
+              }
+            ]
           },
           {
             "id": "fil-hume-6",
             "t": "Liberdade e necessidade",
             "d": "A disputa sobre o livre-arbítrio é verbal: as ações humanas são tão regulares quanto a natureza, e liberdade é agir conforme a vontade.",
-            "onde": "Investigação, seção VIII"
+            "onde": "Investigação, seção VIII",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "7.3 Hume on Liberty and Necessity",
+                "a": "Peter Millican (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/73-hume-liberty-and-necessity",
+                "nota": "Explica o compatibilismo da seção VIII."
+              }
+            ]
           },
           {
             "id": "fil-hume-7",
             "t": "Milagres",
             "d": "Nenhum testemunho basta para estabelecer um milagre, a menos que sua falsidade fosse ainda mais milagrosa.",
             "onde": "Investigação, seção X, partes I e II; SEP, 'David Hume', seção 5.1",
-            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2021), questão 8: um milagre precisa violar as leis da natureza?"
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2021), questão 8: um milagre precisa violar as leis da natureza?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Miracles",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/miracles/",
+                "nota": "Analisa o argumento da seção X e as respostas probabilísticas a ele."
+              }
+            ]
           },
           {
             "id": "fil-hume-8",
             "t": "Ceticismo mitigado",
             "d": "Contra o ceticismo excessivo, um ceticismo moderado, e no fim o critério para queimar livros sem raciocínio abstrato nem experimental.",
-            "onde": "Investigação, seções XI e XII"
+            "onde": "Investigação, seções XI e XII",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "8. Conclusion; Scepticism in the Treatise and the Enquiry",
+                "a": "Peter Millican (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/8-conclusion-scepticism-treatise-and-enquiry",
+                "nota": "Compara o ceticismo do Tratado com o ceticismo mitigado da seção XII."
+              }
+            ]
           }
         ],
         "base": [
@@ -3260,13 +7005,43 @@ window.TRILHAS = [
             "isbn": "9780521828246",
             "pt": "Edições 70, indicada pela USP",
             "url": "https://www.gutenberg.org/ebooks/52821",
-            "nota": "Edição inglesa da Cambridge."
+            "nota": "Edição inglesa da Cambridge.",
+            "tipo": "livro"
           },
           {
             "t": "Immanuel Kant",
             "a": "Stanford Encyclopedia of Philosophy",
             "livre": true,
-            "url": "https://plato.stanford.edu/entries/kant/"
+            "url": "https://plato.stanford.edu/entries/kant/",
+            "tipo": "texto"
+          },
+          {
+            "t": "Kant's Critique of Pure Reason",
+            "a": "Dan Robinson (Oxford)",
+            "tipo": "aulas",
+            "url": "https://podcasts.ox.ac.uk/series/kants-critique-pure-reason",
+            "livre": true,
+            "nota": "Oito aulas sobre o projeto da Crítica, que é o mesmo dos Prolegômenos em forma longa."
+          },
+          {
+            "t": "Routledge Philosophy Guidebook to Kant and the Critique of Pure Reason",
+            "a": "Sebastian Gardner",
+            "tipo": "livro",
+            "isbn": "9780415119092",
+            "nota": "Comentário da Crítica que ajuda a ler as passagens curtas dos Prolegômenos."
+          },
+          {
+            "t": "Kant: A Very Short Introduction",
+            "a": "Roger Scruton",
+            "tipo": "livro",
+            "isbn": "9780192801999",
+            "nota": "Visão geral curta das três Críticas."
+          },
+          {
+            "t": "Kant e o fim da metafísica",
+            "a": "Gérard Lebrun",
+            "tipo": "livro",
+            "nota": "Martins Fontes, trad. Carlos Alberto Ribeiro de Moura. Lebrun lecionou na USP e o livro é leitura de referência no Brasil."
           }
         ],
         "passos": [
@@ -3274,26 +7049,70 @@ window.TRILHAS = [
             "id": "fil-kant-1",
             "t": "Hume e o sono dogmático",
             "d": "Por que Kant escreve os Prolegômenos: a crítica de Hume à causalidade põe em dúvida toda metafísica.",
-            "onde": "Prolegômenos, prefácio (Introduction na tradução inglesa do Gutenberg)"
+            "onde": "Prolegômenos, prefácio (Introduction na tradução inglesa do Gutenberg)",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Just what is Kant's \"project\"?",
+                "a": "Dan Robinson (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/just-what-kants-project",
+                "nota": "Mostra o problema que Kant herda de Hume e o que ele chama de revolução copernicana."
+              }
+            ]
           },
           {
             "id": "fil-kant-2",
             "t": "Juízos analíticos e sintéticos",
             "d": "A distinção entre juízos analíticos e sintéticos, a priori e a posteriori, e a pergunta geral: como é possível a metafísica.",
             "onde": "Prolegômenos, preâmbulo, §§ 1 a 5; SEP, 'Kant's Theory of Judgment', seção 2",
-            "fazer": "Questão de leitura: dê um exemplo de juízo de cada tipo e diga por que, para Kant, 7 + 5 = 12 é sintético."
+            "fazer": "Questão de leitura: dê um exemplo de juízo de cada tipo e diga por que, para Kant, 7 + 5 = 12 é sintético.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "How are a priori synthetic judgements possible?",
+                "a": "Dan Robinson (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/how-are-priori-synthetic-judgements-possible",
+                "nota": "Explica a pergunta central dos Prolegômenos e os exemplos da matemática."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Two Dogmas of Empiricism",
+                "a": "W. V. Quine",
+                "ano": 1951,
+                "url": "https://www.jstor.org/stable/2181906",
+                "nota": "A crítica mais famosa à distinção entre analítico e sintético, útil para testar a tese de Kant."
+              }
+            ]
           },
           {
             "id": "fil-kant-3",
             "t": "Espaço e tempo",
             "d": "A matemática pura é possível porque espaço e tempo são formas da nossa intuição sensível, não propriedades das coisas em si.",
-            "onde": "Prolegômenos, primeira parte, §§ 6 a 13 e observações I a III"
+            "onde": "Prolegômenos, primeira parte, §§ 6 a 13 e observações I a III",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Space, time and the \"Analogies of Experiences\"",
+                "a": "Dan Robinson (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/space-time-and-analogies-experiences",
+                "nota": "Trata do espaço e do tempo como formas da intuição."
+              }
+            ]
           },
           {
             "id": "fil-kant-4",
             "t": "Juízos de experiência e categorias",
             "d": "A ciência pura da natureza é possível porque os conceitos puros do entendimento tornam a experiência objetiva.",
-            "onde": "Prolegômenos, segunda parte, §§ 14 a 26; SEP, 'Immanuel Kant', seção 4"
+            "onde": "Prolegômenos, segunda parte, §§ 14 a 26; SEP, 'Immanuel Kant', seção 4",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Concepts, judgement and the Transcendental Deduction of the Categories",
+                "a": "Dan Robinson (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/concepts-judgement-and-transcendental-deduction-categories",
+                "nota": "Apresenta a dedução das categorias, que os §§ 14 a 26 resumem."
+              }
+            ]
           },
           {
             "id": "fil-kant-5",
@@ -3312,7 +7131,16 @@ window.TRILHAS = [
             "t": "Paralogismos, antinomias e ideal",
             "d": "A ilusão da razão: a alma como substância, as contradições sobre o mundo e a ideia teológica.",
             "onde": "Prolegômenos, terceira parte, §§ 46 a 56",
-            "fazer": "Questão de leitura: explique por que, nos §§ 52b e 52c, as duas teses de uma antinomia podem ser ambas falsas ou ambas verdadeiras."
+            "fazer": "Questão de leitura: explique por que, nos §§ 52b e 52c, as duas teses de uma antinomia podem ser ambas falsas ou ambas verdadeiras.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "The discipline of reason: The paralogisms and Antinomies of Pure Reason",
+                "a": "Dan Robinson (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/discipline-reason-paralogisms-and-antinomies-pure-reason",
+                "nota": "Mostra como a razão cai em ilusões quando vai além da experiência."
+              }
+            ]
           },
           {
             "id": "fil-kant-8",
@@ -3340,18 +7168,51 @@ window.TRILHAS = [
             "a": "John Stuart Mill",
             "isbn": "9780872206052",
             "url": "https://www.gutenberg.org/ebooks/11224",
-            "nota": "Hackett. Obrigatório em Oxford."
+            "nota": "Hackett. Obrigatório em Oxford.",
+            "tipo": "livro"
           },
           {
             "t": "Fundamentação da metafísica dos costumes",
             "a": "Immanuel Kant",
             "isbn": "9789724414393",
-            "nota": "Edições 70."
+            "nota": "Edições 70.",
+            "tipo": "livro"
           },
           {
             "t": "Ethics: A Very Short Introduction",
             "a": "Simon Blackburn",
-            "isbn": "9780192804426"
+            "isbn": "9780192804426",
+            "tipo": "livro"
+          },
+          {
+            "t": "Justice",
+            "a": "Michael Sandel (Harvard)",
+            "tipo": "aulas",
+            "url": "https://justiceharvard.org/justicecourse/",
+            "livre": true,
+            "nota": "O curso de graduação de Harvard gravado em 24 aulas, com Bentham, Mill, Kant, Rawls e Aristóteles."
+          },
+          {
+            "t": "24.231 Ethics",
+            "a": "Julia Markovits (MIT OpenCourseWare)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/24-231-ethics-fall-2009/",
+            "livre": true,
+            "nota": "Apostilas de aula sobre metaética e ética normativa, com sessões sobre Mill e sobre a crítica de Williams."
+          },
+          {
+            "t": "Utilitarianism: For and Against",
+            "a": "J. J. C. Smart e Bernard Williams",
+            "tipo": "livro",
+            "isbn": "9780521098229",
+            "nota": "Contém o ensaio de Williams do passo 3. Está na lista de Moral Philosophy de Oxford."
+          },
+          {
+            "t": "Routledge Philosophy Guidebook to Mill on Utilitarianism",
+            "a": "Roger Crisp",
+            "tipo": "livro",
+            "isbn": "9780415109789",
+            "nota": "Comentário de Utilitarismo capítulo a capítulo. Indicado na lista de Moral Philosophy de Oxford."
           }
         ],
         "passos": [
@@ -3360,7 +7221,16 @@ window.TRILHAS = [
             "t": "O princípio de utilidade",
             "d": "Ações são certas na medida em que promovem a felicidade, entendida como prazer e ausência de dor. A distinção de Mill entre prazeres superiores e inferiores.",
             "onde": "Mill, Utilitarismo, caps. I e II; SEP, 'Mill's Moral and Political Philosophy', seção 2.2",
-            "fazer": "Lista de Moral Philosophy (Prelims, Oxford), semanas 1 e 2: Mill teria feito melhor definindo utilidade pela satisfação de desejos ou por uma lista de bens objetivos?"
+            "fazer": "Lista de Moral Philosophy (Prelims, Oxford), semanas 1 e 2: Mill teria feito melhor definindo utilidade pela satisfação de desejos ou por uma lista de bens objetivos?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 4: How to Measure Pleasure",
+                "a": "Michael Sandel (Harvard)",
+                "url": "https://justiceharvard.org/lecture-4-how-to-measure-pleasure/",
+                "nota": "Discute os prazeres superiores de Mill a partir de exemplos em sala."
+              }
+            ]
           },
           {
             "id": "fil-etica-2",
@@ -3374,14 +7244,34 @@ window.TRILHAS = [
             "t": "Exigência e integridade",
             "d": "Se só importa o melhor resultado, a moral parece exigir tudo e apagar os projetos pessoais. A crítica de Bernard Williams.",
             "onde": "Mill, Utilitarismo, cap. II; Williams, 'A critique of utilitarianism' (em Utilitarianism: For and Against), seções 3 a 5; SEP, 'Consequentialism', seção 6",
-            "fazer": "Lista de Moral Philosophy (Oxford), semana 4: o utilitarismo é exigente demais?"
+            "fazer": "Lista de Moral Philosophy (Oxford), semana 4: o utilitarismo é exigente demais?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Famine, Affluence, and Morality",
+                "a": "Peter Singer",
+                "ano": 1972,
+                "url": "https://www.jstor.org/stable/2265052",
+                "nota": "Argumento curto de que devemos dar até perto do sacrifício, base das discussões sobre exigência."
+              }
+            ]
           },
           {
             "id": "fil-etica-4",
             "t": "Justiça e direitos",
             "d": "O utilitarismo parece autorizar punir um inocente se isso der mais bem-estar. A resposta de Mill no último capítulo.",
             "onde": "Mill, Utilitarismo, cap. V; Yale PHIL 181, aula 14 (o problema do bonde)",
-            "fazer": "Lista de Moral Philosophy (Oxford), semana 5: que problemas a justiça cria para o utilitarismo? O utilitarista consegue resolvê-los?"
+            "fazer": "Lista de Moral Philosophy (Oxford), semana 5: que problemas a justiça cria para o utilitarismo? O utilitarista consegue resolvê-los?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Defense of Abortion",
+                "a": "Judith Jarvis Thomson",
+                "ano": 1971,
+                "url": "https://www.jstor.org/stable/2265091",
+                "nota": "Usa o caso do violinista para mostrar como direitos limitam o que se pode exigir de alguém."
+              }
+            ]
           },
           {
             "id": "fil-etica-5",
@@ -3395,13 +7285,32 @@ window.TRILHAS = [
             "t": "Kant: a boa vontade e o dever",
             "d": "Nada é bom sem restrição exceto a boa vontade, e só a ação por dever tem valor moral.",
             "onde": "Kant, Fundamentação da metafísica dos costumes, prefácio e seção I; SEP, 'Kant's Moral Philosophy', seções 2 e 3",
-            "fazer": "Lista de Ethics (Oxford, paper 103), semana 1: Kant está certo ao concluir que só a ação por dever tem valor moral?"
+            "fazer": "Lista de Ethics (Oxford, paper 103), semana 1: Kant está certo ao concluir que só a ação por dever tem valor moral?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 11: Mind Your Motive",
+                "a": "Michael Sandel (Harvard)",
+                "url": "https://justiceharvard.org/lecture-11-mind-your-motive/",
+                "nota": "Apresenta a boa vontade e a diferença entre agir por dever e conforme o dever."
+              }
+            ]
           },
           {
             "id": "fil-etica-7",
             "t": "Kant: o imperativo categórico",
             "d": "Imperativos hipotéticos e categórico, e as fórmulas da lei universal, da humanidade, da autonomia e do reino dos fins.",
-            "onde": "Fundamentação, seção II; SEP, 'Kant's Moral Philosophy', seções 4 a 9; Yale PHIL 181, aula 13"
+            "onde": "Fundamentação, seção II; SEP, 'Kant's Moral Philosophy', seções 4 a 9; Yale PHIL 181, aula 13",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 12: The Supreme Principle of Morality",
+                "a": "Michael Sandel (Harvard)",
+                "url": "https://justiceharvard.org/lecture-12-the-supreme-principle-of-morality/",
+                "nota": "Explica as fórmulas da lei universal e da humanidade."
+              }
+            ],
+            "fazer": "Lista de Ethics (Oxford, paper 103), tema da universalização: a universalização pode servir de base a uma explicação plausível do conteúdo da moral?"
           },
           {
             "id": "fil-etica-8",
@@ -3414,7 +7323,17 @@ window.TRILHAS = [
             "t": "Ética das virtudes e metaética",
             "d": "A alternativa que parte do caráter, e a pergunta de fundo: existem fatos morais ou só reações nossas.",
             "onde": "Blackburn, Ethics: A Very Short Introduction, caps. 1 e 3; SEP, 'Virtue Ethics', seções 1 a 3",
-            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 2 (2021), questão 1: se houvesse fatos morais, seriam entidades muito estranhas. O defensor dos fatos morais tem boa resposta?"
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 2 (2021), questão 1: se houvesse fatos morais, seriam entidades muito estranhas. O defensor dos fatos morais tem boa resposta?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Modern Moral Philosophy",
+                "a": "G. E. M. Anscombe",
+                "ano": 1958,
+                "url": "https://www.jstor.org/stable/3749051",
+                "nota": "O artigo que reabriu o caminho para a ética das virtudes ao criticar o conceito moderno de dever."
+              }
+            ]
           }
         ],
         "base": [
@@ -3440,19 +7359,54 @@ window.TRILHAS = [
             "a": "Thomas Hobbes",
             "isbn": "9788533624085",
             "nota": "Martins Fontes, 2008.",
-            "url": "https://www.gutenberg.org/ebooks/3207"
+            "url": "https://www.gutenberg.org/ebooks/3207",
+            "tipo": "livro"
           },
           {
             "t": "Sobre a liberdade / A sujeição das mulheres",
             "a": "John Stuart Mill",
             "isbn": "9788582850466",
-            "nota": "Penguin-Companhia. Textos obrigatórios em Cambridge."
+            "nota": "Penguin-Companhia. Textos obrigatórios em Cambridge.",
+            "tipo": "livro"
           },
           {
             "t": "An Introduction to Political Philosophy",
             "a": "Jonathan Wolff",
             "isbn": "9780199658015",
-            "nota": "3ª ed."
+            "nota": "3ª ed.",
+            "tipo": "livro"
+          },
+          {
+            "t": "PLSC 114: Introduction to Political Philosophy",
+            "a": "Steven B. Smith (Yale Open Courses)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/political-science/plsc-114",
+            "livre": true,
+            "nota": "As aulas 12 a 20 cobrem Hobbes, Locke e Rousseau."
+          },
+          {
+            "t": "Justice",
+            "a": "Michael Sandel (Harvard)",
+            "tipo": "aulas",
+            "url": "https://justiceharvard.org/justicecourse/",
+            "livre": true,
+            "nota": "Aulas sobre Locke, libertarismo e Rawls, com debate entre os alunos."
+          },
+          {
+            "t": "Contemporary Political Philosophy: An Introduction",
+            "a": "Will Kymlicka",
+            "tipo": "livro",
+            "isbn": "9780198782742",
+            "pt": "Filosofia política contemporânea (Martins Fontes)",
+            "nota": "2ª ed. Panorama de utilitarismo, Rawls, libertarismo, comunitarismo e feminismo."
+          },
+          {
+            "t": "Justice: What's the Right Thing to Do?",
+            "a": "Michael Sandel",
+            "tipo": "livro",
+            "isbn": "9780374532505",
+            "pt": "Justiça: o que é fazer a coisa certa (Civilização Brasileira)",
+            "nota": "Versão em livro do curso de Harvard."
           }
         ],
         "passos": [
@@ -3460,7 +7414,17 @@ window.TRILHAS = [
             "id": "fil-politica-1",
             "t": "O estado de natureza",
             "d": "Sem um poder comum, a vida é guerra de todos contra todos. As leis de natureza mostram à razão o caminho da paz.",
-            "onde": "Hobbes, Leviatã, caps. XIII a XV; SEP, 'Hobbes's Moral and Political Philosophy', seções 3 a 6; Yale PHIL 181, aulas 19 e 20"
+            "onde": "Hobbes, Leviatã, caps. XIII a XV; SEP, 'Hobbes's Moral and Political Philosophy', seções 3 a 6; Yale PHIL 181, aulas 19 e 20",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 12: The Sovereign State: Hobbes, Leviathan",
+                "a": "Steven B. Smith (Yale)",
+                "url": "https://oyc.yale.edu/political-science/plsc-114/lecture-12",
+                "nota": "Apresenta o estado de natureza e o medo da morte violenta como fundamento do Estado."
+              }
+            ],
+            "fazer": "Lista de Theory of Politics (Oxford, paper 114), primeiro tema: como o poder político pode ser legítimo?"
           },
           {
             "id": "fil-politica-2",
@@ -3474,13 +7438,32 @@ window.TRILHAS = [
             "t": "Locke: consentimento e propriedade",
             "d": "Um estado de natureza já regido pela lei natural, a propriedade pelo trabalho e o governo limitado pelo consentimento.",
             "onde": "SEP, 'John Locke', seções 4.1 a 4.7 (Segundo tratado)",
-            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 2 (2021), questão 7: se você se beneficia do Estado, segue-se que deve obedecer às leis?"
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 2 (2021), questão 7: se você se beneficia do Estado, segue-se que deve obedecer às leis?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 7: This Land Is Your Land",
+                "a": "Michael Sandel (Harvard)",
+                "url": "https://justiceharvard.org/lecture-7-this-land-is-your-land/",
+                "nota": "Discute a teoria da propriedade de Locke e seus limites."
+              }
+            ]
           },
           {
             "id": "fil-politica-4",
             "t": "Rousseau: vontade geral",
             "d": "O pacto em que cada um se dá a todos, a soberania inalienável e por que a vontade geral não pode ser representada.",
-            "onde": "Rousseau, Do contrato social, livro I, caps. VI a VIII; livro II, caps. I a III; livro III, cap. XV"
+            "onde": "Rousseau, Do contrato social, livro I, caps. VI a VIII; livro II, caps. I a III; livro III, cap. XV",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 20: Democracy and Participation: Rousseau, Social Contract, I-II",
+                "a": "Steven B. Smith (Yale)",
+                "url": "https://oyc.yale.edu/political-science/plsc-114/lecture-20",
+                "nota": "Explica a vontade geral e o paradoxo de ser forçado a ser livre."
+              }
+            ],
+            "fazer": "Lista de Theory of Politics (Oxford, paper 114), tema da democracia: a democracia é a única forma legítima de governo? Por quê?"
           },
           {
             "id": "fil-politica-5",
@@ -3500,7 +7483,8 @@ window.TRILHAS = [
             "id": "fil-politica-7",
             "t": "Limites da autoridade da sociedade",
             "d": "A fronteira entre a conduta que só diz respeito a si e a que afeta outros, e os casos difíceis de aplicação.",
-            "onde": "Sobre a liberdade, caps. IV e V"
+            "onde": "Sobre a liberdade, caps. IV e V",
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 4 (2019), questão 9: \"Se Mill tivesse dito exatamente como entender 'dano', o sentido do princípio do dano estaria perfeitamente claro.\" Estaria?"
           },
           {
             "id": "fil-politica-8",
@@ -3514,7 +7498,23 @@ window.TRILHAS = [
             "t": "Rawls e a justiça como equidade",
             "d": "A posição original, o véu de ignorância e os dois princípios de justiça, com a crítica libertária de Nozick.",
             "onde": "SEP, 'John Rawls', seções 4.1 a 4.7; Rawls, Uma teoria da justiça, §§ 11 a 17; Nozick, Anarquia, Estado e utopia, cap. 7",
-            "fazer": "Lista de Theory of Politics (Oxford, paper 114), semana II: como entender melhor o valor da igualdade que sustenta o igualitarismo?"
+            "fazer": "Lista de Theory of Politics (Oxford, paper 114), semana II: como entender melhor o valor da igualdade que sustenta o igualitarismo?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 15: What's a Fair Start?",
+                "a": "Michael Sandel (Harvard)",
+                "url": "https://justiceharvard.org/lecture-15-whats-a-fair-start/",
+                "nota": "Apresenta a posição original e o princípio da diferença."
+              },
+              {
+                "tipo": "aula",
+                "t": "Lecture 5: Free to Choose",
+                "a": "Michael Sandel (Harvard)",
+                "url": "https://justiceharvard.org/lecture-5-free-to-choose/",
+                "nota": "Expõe o libertarismo de Nozick, a alternativa a Rawls do mesmo passo."
+              }
+            ]
           }
         ],
         "base": [
@@ -3540,19 +7540,37 @@ window.TRILHAS = [
             "t": "Knowledge: A Very Short Introduction",
             "a": "Jennifer Nagel",
             "isbn": "9780199661268",
-            "nota": "Indicado por Oxford."
+            "nota": "Indicado por Oxford.",
+            "tipo": "livro"
           },
           {
             "t": "Riddles of Existence",
             "a": "Conee e Sider",
             "isbn": "9780198724049",
-            "nota": "Indicado por Oxford."
+            "nota": "Indicado por Oxford.",
+            "tipo": "livro"
           },
           {
             "t": "The Analysis of Knowledge",
             "a": "Stanford Encyclopedia of Philosophy",
             "livre": true,
-            "url": "https://plato.stanford.edu/entries/knowledge-analysis/"
+            "url": "https://plato.stanford.edu/entries/knowledge-analysis/",
+            "tipo": "texto"
+          },
+          {
+            "t": "General Philosophy (2018)",
+            "a": "Peter Millican (Oxford)",
+            "tipo": "aulas",
+            "url": "https://podcasts.ox.ac.uk/series/general-philosophy-2018",
+            "livre": true,
+            "nota": "Oito aulas sobre conhecimento e ceticismo, indução, mente, identidade pessoal e livre-arbítrio, com slides e apostilas."
+          },
+          {
+            "t": "What Is This Thing Called Knowledge?",
+            "a": "Duncan Pritchard",
+            "tipo": "livro",
+            "isbn": "9781138225794",
+            "nota": "4ª ed., Routledge. Introdução à epistemologia em capítulos curtos, com Gettier, externalismo, testemunho e ceticismo."
           }
         ],
         "passos": [
@@ -3561,27 +7579,63 @@ window.TRILHAS = [
             "t": "Ceticismo",
             "d": "Os argumentos céticos clássicos e o cartesiano, e se dá para responder ao cético sem petição de princípio.",
             "onde": "J. Nagel, Knowledge: A Very Short Introduction, caps. 1 e 2; SEP, 'Skepticism', seções 1 a 4",
-            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 1 (2021), questão 3: a resposta de Moore ao ceticismo funciona?"
+            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 1 (2021), questão 3: a resposta de Moore ao ceticismo funciona?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "4.2 Possible Answers to External World Scepticism",
+                "a": "Peter Millican (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/42-possible-answers-external-world-scepticism",
+                "nota": "Compara as respostas ao cético, entre elas a de Moore."
+              }
+            ]
           },
           {
             "id": "fil-epistemologia-2",
             "t": "Racionalismo e empirismo",
             "d": "Se algum conhecimento vem da razão sem experiência, e o que isso significa hoje.",
-            "onde": "J. Nagel, cap. 3"
+            "onde": "J. Nagel, cap. 3",
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 3 (2021), questão 3(b): \"Só as verdades analíticas são cognoscíveis a priori.\" Discuta."
           },
           {
             "id": "fil-epistemologia-3",
             "t": "A análise do conhecimento e Gettier",
             "d": "Conhecimento como crença verdadeira justificada, os contraexemplos de Gettier e as tentativas de reparo.",
             "onde": "J. Nagel, cap. 4; Gettier, 'Is Justified True Belief Knowledge?' (1963); SEP, 'The Analysis of Knowledge', seções 1, 3 a 5",
-            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 1 (2021), questão 1: o que os casos de Gettier ensinam, se algo, sobre a natureza do conhecimento?"
+            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 1 (2021), questão 1: o que os casos de Gettier ensinam, se algo, sobre a natureza do conhecimento?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Is Justified True Belief Knowledge?",
+                "a": "Edmund Gettier",
+                "ano": 1963,
+                "url": "https://www.jstor.org/stable/3326922",
+                "nota": "Três páginas com os dois contraexemplos que derrubaram a análise tradicional."
+              },
+              {
+                "tipo": "aula",
+                "t": "5.3 Gettier and Other Complications",
+                "a": "Peter Millican (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/53-gettier-and-other-complications",
+                "nota": "Mostra os casos de Gettier e as primeiras tentativas de consertar a análise."
+              }
+            ]
           },
           {
             "id": "fil-epistemologia-4",
             "t": "Internalismo e externalismo",
             "d": "A justificação depende do que o sujeito pode acessar ou da confiabilidade do processo que formou a crença.",
             "onde": "J. Nagel, cap. 5; SEP, 'The Analysis of Knowledge', seção 6",
-            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 1 (2021), questão 2: um clarividente perfeitamente confiável pode saber o que intui?"
+            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 1 (2021), questão 2: um clarividente perfeitamente confiável pode saber o que intui?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Internalist vs. Externalist Conceptions of Epistemic Justification",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/justep-intext/",
+                "nota": "Define as duas posições e os casos que pesam contra cada uma."
+              }
+            ]
           },
           {
             "id": "fil-epistemologia-5",
@@ -3601,20 +7655,41 @@ window.TRILHAS = [
             "t": "Identidade pessoal",
             "d": "O que faz alguém persistir no tempo: continuidade psicológica, o corpo, ou o animal que somos.",
             "onde": "Conee e Sider, Riddles of Existence, cap. 1; SEP, 'Personal Identity', seções 4 a 7",
-            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2021), questão 4: eu sou idêntico a um animal?"
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2021), questão 4: eu sou idêntico a um animal?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Personal Identity",
+                "a": "Derek Parfit",
+                "ano": 1971,
+                "url": "https://www.jstor.org/stable/2184309",
+                "nota": "Defende que o que importa na sobrevivência não é a identidade."
+              }
+            ]
           },
           {
             "id": "fil-epistemologia-8",
             "t": "Fatalismo e tempo",
             "d": "Se o futuro já é verdadeiro hoje, nada está em aberto. E se o tempo passa ou se passado, presente e futuro são igualmente reais.",
-            "onde": "Conee e Sider, caps. 2 e 3; SEP, 'Time', seções 1, 5 e 6"
+            "onde": "Conee e Sider, caps. 2 e 3; SEP, 'Time', seções 1, 5 e 6",
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2021), questão 5: uma teoria adequada da causação deveria tornar impossível a causação para trás?"
           },
           {
             "id": "fil-epistemologia-9",
             "t": "Livre-arbítrio e determinismo",
             "d": "Compatibilismo e incompatibilismo, e se o acaso ajudaria a liberdade.",
             "onde": "Conee e Sider, cap. 6; SEP, 'Free Will', seções 2 e 3",
-            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2021), questão 2: você poderia ser livre mesmo que os seus neurônios não sejam?"
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2021), questão 2: você poderia ser livre mesmo que os seus neurônios não sejam?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Alternate Possibilities and Moral Responsibility",
+                "a": "Harry Frankfurt",
+                "ano": 1969,
+                "url": "https://www.jstor.org/stable/2023833",
+                "nota": "Os casos de Frankfurt atacam a ideia de que responsabilidade exige poder agir de outro modo."
+              }
+            ]
           },
           {
             "id": "fil-epistemologia-10",
@@ -3645,14 +7720,37 @@ window.TRILHAS = [
             "a": "Ludwig Wittgenstein",
             "isbn": "9788531400933",
             "pt": "Tradução de Luiz Henrique Lopes dos Santos (Edusp)",
-            "url": "https://www.gutenberg.org/ebooks/5740"
+            "url": "https://www.gutenberg.org/ebooks/5740",
+            "tipo": "livro"
           },
           {
             "t": "Gottlob Frege",
             "a": "Stanford Encyclopedia of Philosophy",
             "livre": true,
             "url": "https://plato.stanford.edu/entries/frege/",
-            "nota": "Leia junto Sobre o sentido e a referência, de Frege, e On Denoting, de Russell."
+            "nota": "Leia junto Sobre o sentido e a referência, de Frege, e On Denoting, de Russell.",
+            "tipo": "texto"
+          },
+          {
+            "t": "24.251 Introduction to Philosophy of Language",
+            "a": "Stephen Yablo (MIT OpenCourseWare)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/24-251-introduction-to-philosophy-of-language-fall-2011/",
+            "livre": true,
+            "nota": "Notas de aula que começam por sentido e referência, descrições e nomes."
+          },
+          {
+            "t": "An Introduction to the Philosophy of Language",
+            "a": "Michael Morris",
+            "tipo": "livro",
+            "isbn": "9780521603119",
+            "nota": "Cambridge. Capítulos sobre Frege, Russell e o Tractatus."
+          },
+          {
+            "t": "Lógica e filosofia da linguagem",
+            "a": "Gottlob Frege",
+            "tipo": "livro",
+            "nota": "Edusp, trad. Paulo Alcoforado. Reúne artigos de Frege sobre lógica e linguagem, entre eles Sobre o sentido e a referência."
           }
         ],
         "passos": [
@@ -3668,28 +7766,76 @@ window.TRILHAS = [
             "t": "Frege: sentido e referência",
             "d": "Por que 'a estrela da manhã é a estrela da tarde' é informativa se os dois nomes têm a mesma referência. O sentido como modo de apresentação.",
             "onde": "Frege, 'Sobre o sentido e a referência' (1892); SEP, 'Gottlob Frege', seções 3.1 e 3.2",
-            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 3 (2021), questão 5: Sally crê que Mark Twain é um grande escritor mas não que Samuel Clemens o seja. A noção de sentido de Frege explica isso?"
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 3 (2021), questão 5: Sally crê que Mark Twain é um grande escritor mas não que Samuel Clemens o seja. A noção de sentido de Frege explica isso?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Sense and Reference",
+                "a": "Gottlob Frege (trad. Max Black)",
+                "ano": 1948,
+                "url": "https://www.jstor.org/stable/2181485",
+                "nota": "Tradução inglesa de Über Sinn und Bedeutung publicada na Philosophical Review."
+              }
+            ]
           },
           {
             "id": "fil-analitica-3",
             "t": "Russell: Sobre a denotação",
             "d": "Descrições definidas não são nomes: 'o atual rei da França é calvo' é uma afirmação de existência e unicidade, e é falsa.",
             "onde": "Russell, 'Sobre a denotação' (1905); SEP, 'Descriptions', seções 2 e 3",
-            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 3 (2021), questão 4: 'O atual rei da França é calvo' é falsa ou nem verdadeira nem falsa? Por quê?"
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 3 (2021), questão 4: 'O atual rei da França é calvo' é falsa ou nem verdadeira nem falsa? Por quê?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "On Denoting",
+                "a": "Bertrand Russell",
+                "ano": 1905,
+                "url": "https://www.jstor.org/stable/2248381",
+                "nota": "O texto original da teoria das descrições, publicado na Mind."
+              }
+            ]
           },
           {
             "id": "fil-analitica-4",
             "t": "Russell: familiaridade e descrição",
             "d": "Só conhecemos diretamente dados dos sentidos e universais. O resto conhecemos por descrição, e isso muda o que um nome comum significa.",
             "onde": "Russell, 'Conhecimento por familiaridade e conhecimento por descrição' (1911); SEP, 'Bertrand Russell', seção 4",
-            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 2 (2023), questão 3(a), sobre a tese de Russell de que o próprio Mont Blanc é parte do que se afirma em 'o Mont Blanc tem mais de 4.000 metros'."
+            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 2 (2023), questão 3(a), sobre a tese de Russell de que o próprio Mont Blanc é parte do que se afirma em 'o Mont Blanc tem mais de 4.000 metros'.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Knowledge by Acquaintance and Knowledge by Description",
+                "a": "Bertrand Russell",
+                "ano": 1911,
+                "url": "https://www.jstor.org/stable/4543805",
+                "nota": "O artigo indicado no passo, publicado nos Proceedings of the Aristotelian Society."
+              }
+            ]
           },
           {
             "id": "fil-analitica-5",
             "t": "Objeções à teoria das descrições",
             "d": "Usos referenciais e atributivos, descrições incompletas e as teorias descritivas dos nomes próprios.",
             "onde": "SEP, 'Descriptions', seções 4.1 e 5",
-            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 2 (2023), questão 10: compare Frege e Russell sobre termos singulares vazios como 'Sherlock Holmes'."
+            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 2 (2023), questão 10: compare Frege e Russell sobre termos singulares vazios como 'Sherlock Holmes'.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "On Referring",
+                "a": "P. F. Strawson",
+                "ano": 1950,
+                "url": "https://www.jstor.org/stable/2251176",
+                "nota": "A objeção de que usar uma descrição pressupõe, e não afirma, que o objeto existe."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Reference and Definite Descriptions",
+                "a": "Keith Donnellan",
+                "ano": 1966,
+                "url": "https://www.jstor.org/stable/2183143",
+                "nota": "Distingue o uso atributivo do uso referencial das descrições."
+              }
+            ]
           },
           {
             "id": "fil-analitica-6",
@@ -3708,14 +7854,25 @@ window.TRILHAS = [
             "id": "fil-analitica-8",
             "t": "Tractatus: funções de verdade e lógica",
             "d": "Toda proposição é função de verdade das elementares, as tautologias não dizem nada, e há uma forma geral da proposição.",
-            "onde": "Tractatus, proposições 4.2 a 6.13"
+            "onde": "Tractatus, proposições 4.2 a 6.13",
+            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 2 (2023), questão 9, sobre TLP 5.5422: a forma de 'A julga que p' deve mostrar que é impossível julgar um contrassenso, e a teoria de Russell não satisfaz isso. Discuta."
           },
           {
             "id": "fil-analitica-9",
             "t": "Tractatus: o que não se pode dizer",
             "d": "Ética, o sujeito, o místico e a escada que se joga fora depois de subir.",
             "onde": "Tractatus, proposições 6.4 a 7; SEP, 'Ludwig Wittgenstein', seções 2.2 e 2.3",
-            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 2 (2023), questão 6(a): o que resta quando a escada é jogada fora?"
+            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 2 (2023), questão 6(a): o que resta quando a escada é jogada fora?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "A Lecture on Ethics",
+                "a": "Ludwig Wittgenstein",
+                "ano": 1965,
+                "url": "https://www.jstor.org/stable/2183526",
+                "nota": "Conferência de 1929 que explica, em linguagem simples, por que a ética fica do lado do que não se pode dizer."
+              }
+            ]
           }
         ],
         "base": [
@@ -3739,18 +7896,43 @@ window.TRILHAS = [
             "a": "Friedrich Nietzsche",
             "isbn": "9788535914566",
             "nota": "Tradução de Paulo César de Souza (Companhia de Bolso).",
-            "url": "https://www.gutenberg.org/ebooks/52319"
+            "url": "https://www.gutenberg.org/ebooks/52319",
+            "tipo": "livro"
           },
           {
             "t": "Continental Philosophy since 1750",
             "a": "Robert Solomon",
-            "nota": "Oxford University Press. Indicado por Oxford."
+            "nota": "Oxford University Press. Indicado por Oxford.",
+            "tipo": "livro"
           },
           {
             "t": "Phenomenology",
             "a": "Stanford Encyclopedia of Philosophy",
             "livre": true,
-            "url": "https://plato.stanford.edu/entries/phenomenology/"
+            "url": "https://plato.stanford.edu/entries/phenomenology/",
+            "tipo": "texto"
+          },
+          {
+            "t": "Fenomenologia e ontologia no pensamento de Sartre",
+            "a": "Franklin Leopoldo e Silva (USP, Centro MariAntonia)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLUQsH1L7-gAA",
+            "livre": true,
+            "nota": "Curso de quatro aulas de 2013, dado por professor da USP, sobre O ser e o nada."
+          },
+          {
+            "t": "Being-in-the-World",
+            "a": "Hubert Dreyfus",
+            "tipo": "livro",
+            "isbn": "9780262540568",
+            "nota": "MIT Press. Comentário da primeira seção de Ser e tempo."
+          },
+          {
+            "t": "Nietzsche on Morality",
+            "a": "Brian Leiter",
+            "tipo": "livro",
+            "isbn": "9780415856805",
+            "nota": "2ª ed., Routledge. Lê a Genealogia como crítica naturalista da moral."
           }
         ],
         "passos": [
@@ -3771,13 +7953,38 @@ window.TRILHAS = [
             "id": "fil-continental-3",
             "t": "Nietzsche: culpa e má consciência",
             "d": "A memória criada pela dor, a dívida como origem da culpa e a interiorização dos instintos.",
-            "onde": "Genealogia da moral, segunda dissertação"
+            "onde": "Genealogia da moral, segunda dissertação",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Who is the 'Sovereign Individual?' Nietzsche on Freedom",
+                "a": "Brian Leiter (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/who-sovereign-individual-nietzsche-freedom",
+                "nota": "Discute a figura que abre a segunda dissertação e o que Nietzsche entende por liberdade."
+              },
+              {
+                "tipo": "palestra",
+                "t": "The Genealogy of Guilt",
+                "a": "Bernard Reginster (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/genealogy-guilt",
+                "nota": "Reconstrói a origem da culpa a partir da relação entre credor e devedor."
+              }
+            ]
           },
           {
             "id": "fil-continental-4",
             "t": "Nietzsche: ideais ascéticos e vontade de potência",
             "d": "O que significam os ideais ascéticos, e as doutrinas da vontade de potência, do perspectivismo e do eterno retorno.",
-            "onde": "Genealogia da moral, terceira dissertação; SEP, 'Friedrich Nietzsche', seções 2, 3 e 6"
+            "onde": "Genealogia da moral, terceira dissertação; SEP, 'Friedrich Nietzsche', seções 2, 3 e 6",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Nietzsche's Moral and Political Philosophy",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/",
+                "nota": "Explica a crítica dos ideais ascéticos e a questão do valor dos valores."
+              }
+            ]
           },
           {
             "id": "fil-continental-5",
@@ -3837,18 +8044,36 @@ window.TRILHAS = [
             "t": "Dialética do Esclarecimento",
             "a": "Adorno e Horkheimer",
             "isbn": "9788571104143",
-            "nota": "Zahar. Indicado por USP e Unicamp."
+            "nota": "Zahar. Indicado por USP e Unicamp.",
+            "tipo": "livro"
           },
           {
             "t": "A obra de arte na época de sua reprodutibilidade técnica",
             "a": "Walter Benjamin",
-            "nota": "Indicado pela Unicamp."
+            "nota": "Indicado pela Unicamp.",
+            "tipo": "livro"
           },
           {
             "t": "Critical Theory",
             "a": "Stanford Encyclopedia of Philosophy",
             "livre": true,
-            "url": "https://plato.stanford.edu/entries/critical-theory/"
+            "url": "https://plato.stanford.edu/entries/critical-theory/",
+            "tipo": "texto"
+          },
+          {
+            "t": "Aesthetics and Philosophy of Art lectures",
+            "a": "James Grant (Oxford)",
+            "tipo": "aulas",
+            "url": "https://podcasts.ox.ac.uk/series/aesthetics-and-philosophy-art-lectures",
+            "livre": true,
+            "nota": "Oito aulas: Platão, Aristóteles, Hume e Kant, depois interpretação, expressão musical e definição de arte."
+          },
+          {
+            "t": "Aesthetics: A Very Short Introduction",
+            "a": "Bence Nanay",
+            "tipo": "livro",
+            "isbn": "9780198826613",
+            "nota": "Oxford. Introdução curta centrada na experiência estética."
           }
         ],
         "passos": [
@@ -3856,32 +8081,85 @@ window.TRILHAS = [
             "id": "fil-estetica-1",
             "t": "Platão e a imitação",
             "d": "Por que a poesia imitativa é afastada da cidade justa: ela copia aparências e alimenta a parte irracional da alma.",
-            "onde": "República, livros II (a partir de 376e) e III, e livro X (595a-608b)"
+            "onde": "República, livros II (a partir de 376e) e III, e livro X (595a-608b)",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "1. Plato's Philosophy of Art",
+                "a": "James Grant (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/1-platos-philosophy-art",
+                "nota": "Explica a mímesis e as razões de Platão para desconfiar da poesia."
+              }
+            ]
           },
           {
             "id": "fil-estetica-2",
             "t": "Aristóteles e a tragédia",
             "d": "A imitação como natural ao ser humano, a definição de tragédia e a catarse pela piedade e pelo medo.",
-            "onde": "Aristóteles, Poética, caps. 1 a 6, 9, 13 e 14"
+            "onde": "Aristóteles, Poética, caps. 1 a 6, 9, 13 e 14",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "2. Aristotle's Poetics",
+                "a": "James Grant (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/2-aristotles-poetics",
+                "nota": "Trata da definição de tragédia e do debate sobre a catarse."
+              }
+            ]
           },
           {
             "id": "fil-estetica-3",
             "t": "Hume: o padrão do gosto",
             "d": "Se a beleza está em quem vê, como alguns juízos de gosto podem ser melhores que outros. A figura do verdadeiro juiz.",
-            "onde": "Hume, 'Do padrão do gosto' (1757); SEP, 'Hume's Aesthetics', seção 4"
+            "onde": "Hume, 'Do padrão do gosto' (1757); SEP, 'Hume's Aesthetics', seção 4",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Of the Standard of Taste",
+                "a": "David Hume (Hume Texts Online)",
+                "ano": 1757,
+                "url": "https://davidhume.org/texts/empl1/st",
+                "nota": "O ensaio completo na edição on-line Hume Texts Online."
+              },
+              {
+                "tipo": "aula",
+                "t": "3. Hume and the Standard of Taste",
+                "a": "James Grant (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/3-hume-and-standard-taste",
+                "nota": "Reconstrói o argumento dos verdadeiros juízes."
+              }
+            ]
           },
           {
             "id": "fil-estetica-4",
             "t": "Kant: o juízo sobre o belo",
             "d": "O belo agrada sem interesse e sem conceito, e ainda assim reivindica o acordo de todos. Os quatro momentos.",
             "onde": "Kant, Crítica da faculdade do juízo, §§ 1 a 22; SEP, 'Kant's Aesthetics and Teleology', seção 2.1",
-            "fazer": "Questão de leitura: explique por que, no segundo momento (§§ 6 a 9), o juízo de gosto é universal sem se apoiar num conceito."
+            "fazer": "Questão de leitura: explique por que, no segundo momento (§§ 6 a 9), o juízo de gosto é universal sem se apoiar num conceito.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "4. Kant's Critique of Judgement: Lecture 1",
+                "a": "James Grant (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/4-kants-critique-judgement-lecture-1",
+                "nota": "Percorre os quatro momentos do juízo de gosto."
+              }
+            ]
           },
           {
             "id": "fil-estetica-5",
             "t": "Kant: o sublime, a arte e o gênio",
             "d": "O sublime diante do que é grande ou poderoso demais, e a bela arte como arte do gênio, que dá a regra.",
-            "onde": "Crítica da faculdade do juízo, §§ 23 a 29 e 43 a 50; SEP, 'Kant's Aesthetics and Teleology', seções 2.6 e 2.7"
+            "onde": "Crítica da faculdade do juízo, §§ 23 a 29 e 43 a 50; SEP, 'Kant's Aesthetics and Teleology', seções 2.6 e 2.7",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "5. Kant's Critique of Judgement: Lecture 2",
+                "a": "James Grant (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/5-kants-critique-judgement-lecture-2",
+                "nota": "Trata do sublime, da arte bela e do gênio."
+              }
+            ]
           },
           {
             "id": "fil-estetica-6",
@@ -3930,13 +8208,37 @@ window.TRILHAS = [
             "t": "O que é ciência, afinal?",
             "a": "Alan Chalmers",
             "isbn": "9788511120615",
-            "nota": "Brasiliense."
+            "nota": "Brasiliense.",
+            "tipo": "livro"
           },
           {
             "t": "A Estrutura das Revoluções Científicas",
             "a": "Thomas Kuhn",
             "isbn": "9788527301114",
-            "nota": "Perspectiva."
+            "nota": "Perspectiva.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Empirismo e pragmatismo contemporâneos",
+            "a": "Caetano Ernesto Plastino (USP)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLAudUnJeNg4sv1hHlP6h7hk6ufhcSvXkg",
+            "livre": true,
+            "nota": "Doze aulas de 2012 no Canal USP sobre Carnap, Quine, Putnam e Rorty."
+          },
+          {
+            "t": "Philosophy of Science: A Very Short Introduction",
+            "a": "Samir Okasha",
+            "tipo": "livro",
+            "isbn": "9780198745587",
+            "nota": "2ª ed., Oxford. Indução, explicação, realismo e Kuhn em linguagem simples."
+          },
+          {
+            "t": "Theory and Reality",
+            "a": "Peter Godfrey-Smith",
+            "tipo": "livro",
+            "isbn": "9780226300634",
+            "nota": "Chicago. Introdução que vai do empirismo lógico a Kuhn, Lakatos e Feyerabend."
           }
         ],
         "passos": [
@@ -3950,7 +8252,16 @@ window.TRILHAS = [
             "id": "fil-ciencia-2",
             "t": "Indução e carga teórica da observação",
             "d": "Nenhum número de casos prova uma lei, e a própria observação já depende de teorias.",
-            "onde": "Chalmers, caps. II e III; SEP, 'The Problem of Induction', seções 1 e 2"
+            "onde": "Chalmers, caps. II e III; SEP, 'The Problem of Induction', seções 1 e 2",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "3.1 Hume's Argument Concerning Induction",
+                "a": "Peter Millican (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/31-humes-argument-concerning-induction",
+                "nota": "O argumento de Hume que está na origem do problema discutido por Chalmers."
+              }
+            ]
           },
           {
             "id": "fil-ciencia-3",
@@ -3963,7 +8274,24 @@ window.TRILHAS = [
             "t": "Limites do falsificacionismo",
             "d": "Toda refutação depende de hipóteses auxiliares, e a história mostra teorias que sobreviveram a refutações.",
             "onde": "Chalmers, cap. VI",
-            "fazer": "Questão de leitura: use o exemplo copernicano de Chalmers para mostrar por que o falsificacionismo ingênuo condenaria boa ciência."
+            "fazer": "Questão de leitura: use o exemplo copernicano de Chalmers para mostrar por que o falsificacionismo ingênuo condenaria boa ciência.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Two Dogmas of Empiricism",
+                "a": "W. V. Quine",
+                "ano": 1951,
+                "url": "https://www.jstor.org/stable/2181906",
+                "nota": "A tese holista de que hipóteses enfrentam a experiência em conjunto, raiz do problema de Duhem e Quine."
+              },
+              {
+                "tipo": "aula",
+                "t": "O empirismo sem dogmas de Quine, parte 1",
+                "a": "Caetano Ernesto Plastino (USP)",
+                "url": "https://www.youtube.com/watch?v=AA1XgbSrQ-E",
+                "nota": "Aula em português sobre o holismo de Quine e suas consequências para a refutação."
+              }
+            ]
           },
           {
             "id": "fil-ciencia-5",
@@ -3999,7 +8327,23 @@ window.TRILHAS = [
             "id": "fil-ciencia-10",
             "t": "Realismo e instrumentalismo",
             "d": "As teorias descrevem o mundo como ele é ou são só instrumentos para prever.",
-            "onde": "Chalmers, cap. XIII"
+            "onde": "Chalmers, cap. XIII",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Scientific Realism",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/scientific-realism/",
+                "nota": "Apresenta o argumento do milagre e a indução pessimista."
+              },
+              {
+                "tipo": "aula",
+                "t": "Putnam e a objetividade do conhecimento, parte 1",
+                "a": "Caetano Ernesto Plastino (USP)",
+                "url": "https://www.youtube.com/watch?v=oAatnrRQaR4",
+                "nota": "Aula em português sobre Putnam e a questão da objetividade, ligada ao debate entre realismo e instrumentalismo."
+              }
+            ]
           }
         ],
         "base": [
@@ -4022,13 +8366,45 @@ window.TRILHAS = [
             "t": "Matter and Consciousness",
             "a": "Paul Churchland",
             "isbn": "9780262519588",
-            "nota": "MIT Press, 2013. Indicado por Oxford."
+            "nota": "MIT Press, 2013. Indicado por Oxford.",
+            "tipo": "livro"
           },
           {
             "t": "Consciousness",
             "a": "Stanford Encyclopedia of Philosophy",
             "livre": true,
-            "url": "https://plato.stanford.edu/entries/consciousness/"
+            "url": "https://plato.stanford.edu/entries/consciousness/",
+            "tipo": "texto"
+          },
+          {
+            "t": "24.09 Minds and Machines",
+            "a": "Alex Byrne (MIT OpenCourseWare)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/",
+            "livre": true,
+            "nota": "Notas de aula sobre o quarto chinês, dualismo, behaviorismo, teoria da identidade e funcionalismo, com provas."
+          },
+          {
+            "t": "A Romp Through the Philosophy of Mind",
+            "a": "Marianne Talbot (Oxford)",
+            "tipo": "aulas",
+            "url": "https://podcasts.ox.ac.uk/series/romp-through-philosophy-mind",
+            "livre": true,
+            "nota": "Quatro aulas e uma sessão de perguntas sobre teoria da identidade, fisicalismo não redutivo e suas alternativas."
+          },
+          {
+            "t": "Philosophy of Mind",
+            "a": "Jaegwon Kim",
+            "tipo": "livro",
+            "isbn": "9780813344584",
+            "nota": "3ª ed., Westview. Introdução sistemática, posição por posição."
+          },
+          {
+            "t": "The Mechanical Mind",
+            "a": "Tim Crane",
+            "tipo": "livro",
+            "isbn": "9781138858329",
+            "nota": "3ª ed., Routledge. Sobre representação mental, computação e o quarto chinês."
           }
         ],
         "passos": [
@@ -4049,20 +8425,50 @@ window.TRILHAS = [
             "id": "fil-mente-3",
             "t": "Teoria da identidade",
             "d": "Estados mentais são estados do cérebro, como o relâmpago é descarga elétrica.",
-            "onde": "Churchland, cap. 2 (seção sobre materialismo redutivo); SEP, 'The Mind/Brain Identity Theory', seções 2 e 6"
+            "onde": "Churchland, cap. 2 (seção sobre materialismo redutivo); SEP, 'The Mind/Brain Identity Theory', seções 2 e 6",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Sensations and Brain Processes",
+                "a": "J. J. C. Smart",
+                "ano": 1959,
+                "url": "https://www.jstor.org/stable/2182164",
+                "nota": "Formulação clássica da teoria da identidade e resposta às objeções."
+              }
+            ]
           },
           {
             "id": "fil-mente-4",
             "t": "Funcionalismo",
             "d": "O mental se define pelo papel causal, e por isso pode ser realizado em materiais diferentes.",
             "onde": "Churchland, cap. 2 (seção sobre funcionalismo); SEP, 'Functionalism', seções 1 e 3",
-            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2021), questão 6: uma teoria da mente crível precisa dar lugar à dor do louco e à dor do marciano. Você concorda?"
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2021), questão 6: uma teoria da mente crível precisa dar lugar à dor do louco e à dor do marciano. Você concorda?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Nature of Mental States",
+                "a": "Hilary Putnam",
+                "ano": 1967,
+                "url": "https://openlearninglibrary.mit.edu/assets/courseware/v1/d56c37d16d48a9842b52a79e5e4431c7/asset-v1:MITx+24.09x+3T2019+type@asset+block/13_putnam_the_nature_of_mental_states.pdf",
+                "nota": "O argumento da realização múltipla contra a teoria da identidade, na cópia do curso 24.09x do MIT."
+              }
+            ]
           },
           {
             "id": "fil-mente-5",
             "t": "Materialismo eliminativo",
             "d": "A psicologia popular de crenças e desejos seria uma teoria falsa, a ser substituída pela neurociência.",
-            "onde": "Churchland, cap. 2 (seção sobre materialismo eliminativo) e cap. 3"
+            "onde": "Churchland, cap. 2 (seção sobre materialismo eliminativo) e cap. 3",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Eliminative Materialism and the Propositional Attitudes",
+                "a": "Paul Churchland",
+                "ano": 1981,
+                "url": "https://www.jstor.org/stable/2025900",
+                "nota": "Defende que a psicologia popular é uma teoria falsa que será substituída."
+              }
+            ]
           },
           {
             "id": "fil-mente-6",
@@ -4074,13 +8480,40 @@ window.TRILHAS = [
             "id": "fil-mente-7",
             "t": "Consciência e qualia",
             "d": "O argumento do conhecimento de Jackson e a lacuna explicativa entre o físico e o fenomenal.",
-            "onde": "SEP, 'Qualia: The Knowledge Argument', seções 2 e 4; SEP, 'Consciousness', seções 2 e 5.2"
+            "onde": "SEP, 'Qualia: The Knowledge Argument', seções 2 e 4; SEP, 'Consciousness', seções 2 e 5.2",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "What Is It Like to Be a Bat?",
+                "a": "Thomas Nagel",
+                "ano": 1974,
+                "url": "https://www.jstor.org/stable/2183914",
+                "nota": "Argumenta que o caráter subjetivo da experiência escapa às descrições físicas."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Epiphenomenal Qualia",
+                "a": "Frank Jackson",
+                "ano": 1982,
+                "url": "https://www.jstor.org/stable/2960077",
+                "nota": "Contém o argumento do conhecimento, o caso de Mary."
+              }
+            ]
           },
           {
             "id": "fil-mente-8",
             "t": "Inteligência artificial e o quarto chinês",
             "d": "Se rodar o programa certo basta para entender, e as respostas a Searle.",
-            "onde": "Churchland, cap. 6; SEP, 'The Chinese Room Argument', seções 3 e 4"
+            "onde": "Churchland, cap. 6; SEP, 'The Chinese Room Argument', seções 3 e 4",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Turing 2018/7: Blockhead, the Chinese Room, and ELIZA",
+                "a": "Peter Millican (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/turing-20187-blockhead-chinese-room-and-eliza",
+                "nota": "Examina o quarto chinês ao lado de outros desafios ao teste de Turing."
+              }
+            ]
           },
           {
             "id": "fil-mente-9",
@@ -4097,6 +8530,491 @@ window.TRILHAS = [
           "https://plato.stanford.edu/entries/functionalism/",
           "https://plato.stanford.edu/entries/consciousness/",
           "https://muse.jhu.edu/book/26353"
+        ]
+      },
+      {
+        "id": "fil-religiao",
+        "titulo": "Filosofia da religião",
+        "resumo": "Os atributos de Deus, os argumentos a favor e contra a sua existência, o problema do mal e a relação entre fé, razão e ciência.",
+        "optativo": true,
+        "passos": [
+          {
+            "id": "fil-religiao-1",
+            "t": "Os atributos de Deus",
+            "d": "O Deus do teísmo clássico é pessoal, onipotente, onisciente, eterno e perfeitamente bom. Antes de perguntar se ele existe, é preciso ver se essas propriedades são coerentes entre si.",
+            "onde": "Mawson, Belief in God, caps. 1 e 2; Oxford, aulas de Mawson 1 e 2; SEP, 'Omnipotence', seções 1 e 2",
+            "fazer": "Pergunta de leitura (da descrição do paper 107 de Oxford): Deus poderia mudar o passado ou escolher fazer o mal? Faz sentido dizer que Deus está fora do tempo?"
+          },
+          {
+            "id": "fil-religiao-2",
+            "t": "Bondade, liberdade e Deus como criador",
+            "d": "Um ser perfeitamente bom ainda é livre? O bem depende da vontade de Deus, ou Deus o quer porque é bom? E o que significa dizer que Deus criou o mundo e é fonte do valor.",
+            "onde": "Mawson, caps. 3 a 5; Oxford, aulas de Mawson 2 e 3; SEP, 'Omnipotence', seção 5",
+            "fazer": "Pergunta de leitura: um ser que não pode fazer o mal é por isso menos poderoso do que um que pode?"
+          },
+          {
+            "id": "fil-religiao-3",
+            "t": "O argumento ontológico",
+            "d": "Anselmo tenta provar que Deus existe só a partir do conceito de um ser do qual nada maior pode ser pensado. Gaunilo responde com a ilha perfeita, e Kant nega que a existência seja um predicado.",
+            "onde": "Anselmo, Proslógio, caps. 2 a 4; Kant, Crítica da razão pura, A592/B620 a A602/B630; Mawson, cap. 7; Oxford, aula de Mawson 4; SEP, 'Ontological Arguments', seções 6 e 12",
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2018), questão 6: todas as versões do argumento ontológico exigem que 'existe' seja um predicado genuíno?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "In Behalf of the Fool, com a resposta de Anselmo",
+                "a": "Gaunilo e Anselmo",
+                "url": "https://sourcebooks.fordham.edu/basis/anselm-gaunilo.asp",
+                "nota": "A objeção da ilha perfeita, escrita por um monge da época, seguida da réplica do próprio Anselmo."
+              }
+            ]
+          },
+          {
+            "id": "fil-religiao-4",
+            "t": "O argumento cosmológico",
+            "d": "Por que existe algo e não nada? As vias de Tomás de Aquino, o argumento da contingência, o argumento kalam e a objeção de Hume de que o todo pode não precisar de causa.",
+            "onde": "Tomás de Aquino, Suma teológica, I, q. 2, a. 3; Hume, Diálogos, parte IX; Mawson, cap. 9; Oxford, aula de Mawson 4; SEP, 'Cosmological Argument', seções 5 e 8",
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2010), questão 1(b): faça a melhor defesa possível de que ao menos um dos dois, o argumento cosmológico ou o do desígnio, é válido e tem premissas verdadeiras."
+          },
+          {
+            "id": "fil-religiao-5",
+            "t": "O argumento do desígnio",
+            "d": "A ordem da natureza como sinal de um projetista: o relógio de Paley, as objeções de Filo nos Diálogos de Hume, a resposta darwinista e a versão atual do ajuste fino das constantes físicas.",
+            "onde": "Paley, Teologia natural, caps. 1 e 2; Hume, Diálogos, partes II a VIII; Mawson, cap. 8; Oxford, aula de Mawson 5; SEP, 'Teleological Arguments for God's Existence', seções 2, 3 e 4.1",
+            "fazer": "Pergunta de leitura: as objeções de Filo, publicadas em 1779, atingem o argumento de Paley, de 1802? E o argumento do ajuste fino escapa delas?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Natural Theology",
+                "a": "William Paley",
+                "ano": 1802,
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/paley1802.pdf",
+                "nota": "Versão condensada por Jonathan Bennett; o relógio encontrado no chão de uma charneca abre o cap. 1."
+              }
+            ]
+          },
+          {
+            "id": "fil-religiao-6",
+            "t": "Experiência religiosa e milagres",
+            "d": "Se alguém parece perceber Deus, isso conta como evidência? E o argumento de Hume de que nenhum testemunho basta para estabelecer um milagre.",
+            "onde": "Hume, Investigação sobre o entendimento humano, seção X; Mawson, caps. 10 e 11; Oxford, aula de Mawson 6; SEP, 'Religious Experience', seção 3; SEP, 'Miracles', seções 1.2 e 3.3",
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2015), questão 3(a): que evidência deveria convencer você de que um milagre ocorreu?"
+          },
+          {
+            "id": "fil-religiao-7",
+            "t": "O problema do mal",
+            "d": "A versão lógica diz que o mal e um Deus onipotente e perfeitamente bom são incompatíveis. A versão evidencial diz só que o mal, na quantidade e no tipo que vemos, torna Deus improvável.",
+            "onde": "Hume, Diálogos, partes X e XI; Mawson, cap. 12; Oxford, aula de Mawson 7; SEP, 'The Problem of Evil', seções 1 a 3",
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2012), questão 9: a existência do mal implica que não existe um ser onisciente, onibenevolente e onipotente? Se não, qual é o problema do mal?"
+          },
+          {
+            "id": "fil-religiao-8",
+            "t": "Defesas e teodiceias",
+            "d": "A defesa do livre-arbítrio de Plantinga contra a versão lógica, a teodiceia da formação da alma de Hick e o argumento de que um mundo com leis naturais estáveis traz consigo o mal natural.",
+            "onde": "SEP, 'The Problem of Evil', seções 4, 6 e 7; Mawson, cap. 12",
+            "fazer": "Cambridge, Philosophy Tripos Part IA, Paper 1 (2015), questão 4: é possível conciliar a existência de Deus com o terremoto de Lisboa?"
+          },
+          {
+            "id": "fil-religiao-9",
+            "t": "Fé e razão",
+            "d": "A aposta de Pascal, a regra de Clifford de que é sempre errado crer sem evidência suficiente e a resposta de William James, para quem certas escolhas reais podem ser decididas pela vontade.",
+            "onde": "Pascal, Pensamentos, fragmento 233 (numeração de Brunschvicg; 418 na de Lafuma); Clifford, 'The Ethics of Belief', seção I; James, 'The Will to Believe', seções I a X; Oxford, aula de Mawson 8; SEP, 'Pascal's Wager', seções 4 e 5; SEP, 'The Ethics of Belief', seções 4 e 6",
+            "fazer": "Pergunta de leitura: se a aposta de Pascal funcionar, ela justifica crer em Deus ou só agir como quem crê? James tem uma resposta melhor para essa diferença?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Ethics of Belief",
+                "a": "W. K. Clifford",
+                "ano": 1877,
+                "url": "https://en.wikisource.org/wiki/The_Ethics_of_Belief",
+                "nota": "O caso do armador que manda ao mar um navio sem verificar se ele aguenta a viagem."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Will to Believe",
+                "a": "William James",
+                "ano": 1896,
+                "url": "https://www.gutenberg.org/ebooks/26659",
+                "nota": "A resposta direta a Clifford, primeiro ensaio do livro de mesmo nome."
+              }
+            ]
+          },
+          {
+            "id": "fil-religiao-10",
+            "t": "Religião e ciência",
+            "d": "Conflito, independência, diálogo ou integração: os modelos da relação entre as duas, a ação divina num mundo regido por leis e o caso da evolução humana.",
+            "onde": "SEP, 'Religion and Science', seções 1.3, 3.1 e 3.2",
+            "fazer": "Pergunta de leitura: se toda explicação científica recorre a leis e causas naturais, resta lugar para Deus agir no mundo sem violar essas leis?"
+          }
+        ],
+        "fontes": [
+          {
+            "t": "Belief in God: An Introduction to the Philosophy of Religion",
+            "a": "T. J. Mawson",
+            "tipo": "livro",
+            "isbn": "9780199284955",
+            "nota": "Oxford University Press, 2005. Do mesmo professor das aulas abaixo, que cobrem os mesmos temas."
+          },
+          {
+            "t": "Philosophy of Religion",
+            "a": "T. J. Mawson (Universidade de Oxford)",
+            "tipo": "aulas",
+            "livre": true,
+            "url": "https://podcasts.ox.ac.uk/series/philosophy-religion",
+            "nota": "Oito aulas em áudio de 2012, dadas para o paper 107 de Oxford."
+          },
+          {
+            "t": "Diálogos sobre a religião natural",
+            "a": "David Hume",
+            "tipo": "texto",
+            "livre": true,
+            "url": "https://www.gutenberg.org/ebooks/4583",
+            "pt": "Tradução de José Oscar de Almeida Marques (Martins Fontes)"
+          },
+          {
+            "t": "The Miracle of Theism",
+            "a": "J. L. Mackie",
+            "tipo": "livro",
+            "isbn": "9780198246824",
+            "nota": "Clarendon Press, 1982. Leitura introdutória do paper 107 de Oxford, escrita do lado ateu."
+          }
+        ],
+        "base": [
+          "https://philosophy.site.ox.ac.uk/course-descriptions-finals",
+          "https://podcasts.ox.ac.uk/series/philosophy-religion",
+          "https://media.podcasts.ox.ac.uk/philfac/philosophy-religion/2012-mt-philfac-mawson-0.pdf",
+          "https://www.divinity.cam.ac.uk/sites/default/files/PART%20I%20Paper%20Descriptions%202026-27.pdf",
+          "https://www.divinity.cam.ac.uk/sites/default/files/PART%20IIA%20Paper%20Descriptions%202026-27.pdf",
+          "https://www.phil.cam.ac.uk/sites/default/files/1a-paper01-2010.pdf",
+          "https://www.phil.cam.ac.uk/system/files/documents/1a-paper-01-2012.pdf",
+          "https://www.phil.cam.ac.uk/sites/default/files/IAMetaphysics.pdf",
+          "https://www.phil.cam.ac.uk/sites/default/files/part-ia-paper-1-final-2018.pdf",
+          "https://openlibrary.org/isbn/9780199284955.json",
+          "https://plato.stanford.edu/entries/ontological-arguments/",
+          "https://plato.stanford.edu/entries/evil/",
+          "https://plato.stanford.edu/entries/religion-science/"
+        ]
+      },
+      {
+        "id": "fil-matematica",
+        "titulo": "Filosofia da matemática e da lógica",
+        "resumo": "O que são os números e como os conhecemos: logicismo, formalismo e intuicionismo, os teoremas de Gödel, platonismo e estruturalismo.",
+        "optativo": true,
+        "passos": [
+          {
+            "id": "fil-matematica-1",
+            "t": "Kant e Mill: de onde vem a certeza matemática",
+            "d": "A matemática parece necessária e conhecida a priori, e mesmo assim se aplica ao mundo. Kant responde com os juízos sintéticos a priori, Mill com generalizações empíricas muito amplas.",
+            "onde": "Shapiro, Thinking about Mathematics, cap. 4",
+            "fazer": "Cambridge, Philosophy Tripos Part II, Paper 8 (2013), questão 4: em que sentido, se algum, a matemática é analítica?"
+          },
+          {
+            "id": "fil-matematica-2",
+            "t": "Frege: números como objetos lógicos",
+            "d": "Contra Kant e Mill, a aritmética seria lógica mais definições. O princípio de Hume, o problema de Júlio César e a definição dos números por extensões de conceitos.",
+            "onde": "Frege, Os fundamentos da aritmética, §§ 55 a 69; Shapiro, cap. 5 (seção sobre Frege); SEP, 'Logicism and Neologicism', seções 1.2.1 e 1.2.2",
+            "fazer": "Cambridge, Philosophy Tripos Part II, Paper 8 (2015), questão 6: o problema de Júlio César é uma boa razão para rejeitar a fundamentação da aritmética no princípio de Hume?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Die Grundlagen der Arithmetik",
+                "a": "Gottlob Frege",
+                "ano": 1884,
+                "url": "https://www.gutenberg.org/ebooks/48312",
+                "nota": "O original alemão; o princípio de Hume está no § 63, e o problema de Júlio César, nos §§ 56 e 66."
+              }
+            ]
+          },
+          {
+            "id": "fil-matematica-3",
+            "t": "O paradoxo de Russell e a teoria dos tipos",
+            "d": "A Lei Básica V de Frege leva a uma contradição. Russell tenta salvar o logicismo com a teoria dos tipos, ao preço de axiomas, como o do infinito e o da redutibilidade, difíceis de chamar de lógicos.",
+            "onde": "Russell, Introdução à filosofia matemática, caps. 2, 13, 17 e 18; Shapiro, cap. 5 (seção sobre Russell); SEP, 'Logicism and Neologicism', seções 1.2.5 e 1.3.1; Hamkins, cap. 8 e aula 8",
+            "fazer": "Cambridge, Philosophy Tripos Part II, Paper 8 (2015), questão 7: 'para derivar a aritmética da lógica, Russell precisou do axioma da redutibilidade, que não é uma lei lógica; logo, o projeto logicista fracassou'. Discuta."
+          },
+          {
+            "id": "fil-matematica-4",
+            "t": "Formalismo e o programa de Hilbert",
+            "d": "A matemática como jogo de símbolos, ou como teoria ideal cuja consistência se prova por métodos finitários. A crítica de Frege ao formalismo de jogo e o ponto de vista finitário de Hilbert.",
+            "onde": "Shapiro, cap. 6; SEP, 'Formalism in the Philosophy of Mathematics', seções 1 e 2; SEP, 'Hilbert's Program', seções 1 a 3",
+            "fazer": "Pergunta de leitura: se os enunciados da matemática ideal não significam nada, por que os resultados derivados deles servem à física?",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Mathematical Problems",
+                "a": "David Hilbert",
+                "ano": 1900,
+                "url": "https://www.gutenberg.org/ebooks/71655",
+                "nota": "A lista de 23 problemas lida em Paris; o segundo pede uma prova de que os axiomas da aritmética são consistentes."
+              }
+            ]
+          },
+          {
+            "id": "fil-matematica-5",
+            "t": "Intuicionismo",
+            "d": "Para Brouwer, a matemática é construção mental, e um enunciado só é verdadeiro se houver prova dele. Daí a recusa do terceiro excluído e a defesa do intuicionismo por Dummett a partir da teoria do significado.",
+            "onde": "Shapiro, cap. 7; SEP, 'Intuitionism in the Philosophy of Mathematics', seções 1, 2, 3.1, 3.2 e 6.3; Hamkins, cap. 5 e aula 5",
+            "fazer": "Cambridge, Philosophy Tripos Part II, Paper 8 (2023), questão 8: existe algum argumento persuasivo a favor do intuicionismo na matemática?"
+          },
+          {
+            "id": "fil-matematica-6",
+            "t": "Os teoremas de incompletude de Gödel",
+            "d": "Nenhum sistema formal consistente que contenha a aritmética prova todas as verdades dela, nem a própria consistência. O que isso faz com o programa de Hilbert e com a tese de que a mente é uma máquina.",
+            "onde": "Hamkins, cap. 7 e aula 7; SEP, 'Gödel's Incompleteness Theorems', seções 1, 2.4, 3 e 6; SEP, 'Hilbert's Program', seção 4",
+            "fazer": "Cambridge, Philosophy Tripos Part II, Paper 7 (2013), questão 9: o que era o programa de Hilbert? Ele foi refutado pelo segundo teorema de incompletude de Gödel?"
+          },
+          {
+            "id": "fil-matematica-7",
+            "t": "Platonismo e o problema do acesso",
+            "d": "Objetos matemáticos existiriam fora do espaço e do tempo, como Gödel defendia. O dilema de Benacerraf: como conheceríamos objetos com os quais não temos nenhum contato causal?",
+            "onde": "Shapiro, cap. 8; SEP, 'Philosophy of Mathematics', seções 3.1 e 3.4; SEP, 'Platonism in the Philosophy of Mathematics', seções 1 e 3.1",
+            "fazer": "Cambridge, Philosophy Tripos Part II, Paper 8 (2012), questão 10: 'só o conhecimento de fatos contingentes exige contato causal; logo, não há problema de acesso para o platonismo matemático'. Discuta."
+          },
+          {
+            "id": "fil-matematica-8",
+            "t": "Indispensabilidade e nominalismo",
+            "d": "Quine e Putnam: se a melhor ciência quantifica sobre números, devemos crer neles. Field tenta reescrever a física sem números, e o ficcionalismo trata a matemática como uma ficção útil.",
+            "onde": "Shapiro, caps. 8 e 9; SEP, 'Indispensability Arguments in the Philosophy of Mathematics', seções 1 e 4; SEP, 'Philosophy of Mathematics', seções 3.2, 4.3 e 4.5; Hamkins, cap. 2 e aula 2",
+            "fazer": "Cambridge, Philosophy Tripos Part II, Paper 8 (2011), questão 8: Field conseguiu explicar o papel da matemática sem recorrer a objetos abstratos?"
+          },
+          {
+            "id": "fil-matematica-9",
+            "t": "Estruturalismo",
+            "d": "Benacerraf mostra que os números não podem ser conjuntos determinados, já que reduções diferentes servem igualmente bem. A resposta estruturalista: a matemática estuda estruturas, e um número é só uma posição numa delas.",
+            "onde": "Shapiro, cap. 10; SEP, 'Philosophy of Mathematics', seções 4.1 e 4.2; SEP, 'Structuralism in the Philosophy of Mathematics', seção 1; Hamkins, cap. 1 e aula 1",
+            "fazer": "Cambridge, Philosophy Tripos Part II, Paper 8 (2018), questão 2: 'a matemática é o estudo de estruturas'. O que, se algo, isso explica?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Nature and Meaning of Numbers (em Essays on the Theory of Numbers)",
+                "a": "Richard Dedekind",
+                "ano": 1888,
+                "url": "https://www.gutenberg.org/ebooks/21016",
+                "nota": "Nas seções VI e X, Dedekind define os naturais por um sistema simplesmente infinito e mostra que todos eles são isomorfos, ideia que o estruturalismo retoma."
+              }
+            ]
+          },
+          {
+            "id": "fil-matematica-10",
+            "t": "Neologicismo",
+            "d": "Wright e Hale retomam Frege sem a Lei Básica V: o princípio de Hume e a lógica de segunda ordem bastam para derivar a aritmética, o chamado teorema de Frege. Resta saber se o princípio pode ser conhecido a priori.",
+            "onde": "Shapiro, cap. 5 (seção sobre as posições contemporâneas); SEP, 'Logicism and Neologicism', seções 2 e 3; SEP, 'Frege's Theorem and Foundations for Arithmetic', seções 3 a 5",
+            "fazer": "Cambridge, Philosophy Tripos Part II, Paper 8 (2017), questão 8: o princípio de Hume é uma via para o conhecimento a priori das verdades aritméticas?"
+          }
+        ],
+        "fontes": [
+          {
+            "t": "Thinking about Mathematics: The Philosophy of Mathematics",
+            "a": "Stewart Shapiro",
+            "tipo": "livro",
+            "isbn": "9780192893062",
+            "nota": "Oxford University Press, 2000. Apresenta as escolas na ordem deste tópico."
+          },
+          {
+            "t": "Lectures on the Philosophy of Mathematics",
+            "a": "Joel David Hamkins",
+            "tipo": "livro",
+            "isbn": "9780262542234",
+            "nota": "MIT Press, 2021. Leitura introdutória do paper 122 de Oxford."
+          },
+          {
+            "t": "Lectures on the Philosophy of Mathematics (Oxford, 2020)",
+            "a": "Joel David Hamkins",
+            "tipo": "aulas",
+            "livre": true,
+            "url": "https://jdh.hamkins.org/lectures-on-the-philosophy-of-mathematics-oxford-mt20/",
+            "nota": "Oito aulas gravadas para o paper 122, uma por capítulo do livro."
+          },
+          {
+            "t": "Introdução à filosofia matemática",
+            "a": "Bertrand Russell",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://www.gutenberg.org/ebooks/41654",
+            "pt": "Zahar"
+          }
+        ],
+        "base": [
+          "https://philosophy.site.ox.ac.uk/course-descriptions-finals",
+          "https://philosophy.site.ox.ac.uk/course-descriptions-first-public-examination-fpe",
+          "https://jdh.hamkins.org/lectures-on-the-philosophy-of-mathematics-oxford-mt20/",
+          "https://www.phil.cam.ac.uk/files/gtc_2025-26_-_final_2025_07.pdf",
+          "https://www.phil.cam.ac.uk/sites/default/files/ii-paper-08-2011.pdf",
+          "https://www.phil.cam.ac.uk/sites/default/files/ii-paper-08-2012.pdf",
+          "https://www.phil.cam.ac.uk/sites/default/files/ii-paper-08-2013.pdf",
+          "https://www.phil.cam.ac.uk/sites/default/files/PartIIPaper8PhilLogicaftersetting.pdf",
+          "https://www.phil.cam.ac.uk/sites/default/files/part-ii-paper-8-phil-logic-final-2017.pdf",
+          "https://www.phil.cam.ac.uk/sites/default/files/part-ii-paper-8-final-2018.pdf",
+          "https://www.phil.cam.ac.uk/sites/default/files/copy_of_pht2_paper_8_philosophical_logic_final_1.pdf",
+          "https://www.phil.cam.ac.uk/sites/default/files/ii-paper-07-2013.pdf",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLF0358",
+          "https://plato.stanford.edu/entries/philosophy-mathematics/",
+          "https://plato.stanford.edu/entries/logicism/"
+        ]
+      },
+      {
+        "id": "fil-politicacont",
+        "titulo": "Filosofia política contemporânea",
+        "resumo": "O debate depois de Rawls: libertarismo, igualitarismo, liberalismo político, comunitarismo, republicanismo, Habermas, democracia deliberativa e reconhecimento.",
+        "optativo": true,
+        "passos": [
+          {
+            "id": "fil-politicacont-1",
+            "t": "Rawls contra o utilitarismo",
+            "d": "A justiça é a primeira virtude das instituições, e o utilitarismo falha por não levar a sério a distinção entre as pessoas. Por que, na posição original, as partes rejeitariam a utilidade média e escolheriam os dois princípios.",
+            "onde": "Rawls, Uma teoria da justiça, §§ 1, 5, 6 e 26 a 29; SEP, 'Original Position', seção 6; Kymlicka, Filosofia política contemporânea, capítulos sobre utilitarismo e igualdade liberal; Harvard Justice, aulas 14 a 16",
+            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 7 (2009), questão 5(a): quais são os dois princípios de justiça de Rawls? Os argumentos dele a favor deles convencem?"
+          },
+          {
+            "id": "fil-politicacont-2",
+            "t": "Nozick: direitos e titularidade",
+            "d": "Direitos funcionam como restrições laterais: ninguém pode ser usado como meio para o bem dos outros. Uma distribuição é justa se nasceu de aquisições e transferências justas, e tributar a renda do trabalho seria como impor trabalho forçado.",
+            "onde": "Nozick, Anarquia, Estado e utopia, cap. 3 e cap. 7, seção I; SEP, 'Robert Nozick's Political Philosophy', seções 2.3 e 4; Kymlicka, capítulo sobre libertarismo; Harvard Justice, aulas 5 e 6",
+            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 7 (2009), questão 6: avalie criticamente a tese de Nozick de que a tributação está no mesmo plano que o trabalho forçado."
+          },
+          {
+            "id": "fil-politicacont-3",
+            "t": "Igualdade de quê?",
+            "d": "Bem-estar, recursos ou capacidades: o que o igualitário quer igualar. O igualitarismo da sorte separa escolhas de circunstâncias, e a crítica relacional responde que a igualdade é um modo de as pessoas se relacionarem, não um padrão de distribuição.",
+            "onde": "SEP, 'Equality', seções 3.4 a 3.8 e 4; SEP, 'Egalitarianism', seções 3 e 4; lista de Theory of Politics (Oxford, paper 114), semana II",
+            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 7 (2017), questão 4: a igualdade é algo mais do que a distribuição de recursos?",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Equality of What?",
+                "a": "Amartya Sen",
+                "ano": 1979,
+                "url": "https://tannerlectures.org/lectures/equality-of-what/",
+                "nota": "Tanner Lecture em Stanford que critica o utilitarismo e os bens primários de Rawls e propõe igualar capacidades."
+              }
+            ]
+          },
+          {
+            "id": "fil-politicacont-4",
+            "t": "Liberalismo político",
+            "d": "Numa sociedade com doutrinas religiosas e morais incompatíveis, a justiça precisa ser política e não metafísica: um consenso sobreposto, e o dever de justificar o poder coercitivo com razões públicas.",
+            "onde": "Rawls, Justice as Fairness: A Restatement, partes I e V; SEP, 'John Rawls', seções 3.1 a 3.6; SEP, 'Liberalism', seção 3.1",
+            "fazer": "Lista de Theory of Politics (Oxford, paper 114), semana V: a filosofia política liberal consegue levar em conta que pessoas diferentes têm visões diferentes e incompatíveis sobre o bem e o justo?"
+          },
+          {
+            "id": "fil-politicacont-5",
+            "t": "Comunitarismo",
+            "d": "Sandel, MacIntyre, Taylor e Walzer criticam o eu desimpedido do liberalismo: as pessoas se constituem em comunidades, e o justo não se separa de uma concepção do bem.",
+            "onde": "Kymlicka, capítulo sobre comunitarismo; SEP, 'Communitarianism', seções 1 a 3; Harvard Justice, aulas 21 a 24",
+            "fazer": "Pergunta de leitura: a neutralidade do liberalismo político diante das concepções de bem responde à crítica de Sandel ou a confirma?"
+          },
+          {
+            "id": "fil-politicacont-6",
+            "t": "Republicanismo",
+            "d": "Liberdade como não dominação: o escravo de um senhor benevolente não sofre interferência e mesmo assim não é livre. Pettit e a democracia contestatória.",
+            "onde": "Pettit, Republicanism, cap. 2; SEP, 'Republicanism', seções 1 e 4; USP, FLF0518 (Ética e Filosofia Política VI), parte 2",
+            "fazer": "Lista de Theory of Politics (Oxford, paper 114), semana VII: em que republicanismo e liberalismo diferem? O primeiro resolve os problemas do segundo?"
+          },
+          {
+            "id": "fil-politicacont-7",
+            "t": "Habermas: discurso, direito e democracia",
+            "d": "Uma norma é válida se todos os afetados puderem concordar com ela num discurso racional. No direito, autonomia privada e autonomia pública nascem juntas, e a legitimidade vem de procedimentos que institucionalizam a deliberação.",
+            "onde": "SEP, 'Jürgen Habermas', seções 3.1 a 3.3 e 4.1 a 4.4; Habermas, Facticidade e validade, capítulos sobre o sistema dos direitos e sobre a política deliberativa; Habermas, 'Três modelos normativos de democracia'",
+            "fazer": "Pergunta de leitura: em 'Três modelos normativos de democracia', o que a política deliberativa toma do modelo liberal e o que toma do republicano?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Três modelos normativos de democracia",
+                "a": "Jürgen Habermas",
+                "ano": 1995,
+                "url": "https://www.scielo.br/j/ln/a/tcSTz3QGHghmfzbvL6m6wcK/?lang=pt",
+                "nota": "Em português na revista Lua Nova; compara o modelo liberal, o republicano e o deliberativo em poucas páginas."
+              }
+            ]
+          },
+          {
+            "id": "fil-politicacont-8",
+            "t": "Democracia deliberativa",
+            "d": "A democracia não se reduz a somar preferências: decisões legítimas são as que resultariam de uma troca pública de razões entre iguais. As objeções de que o ideal é utópico ou deixa de fora quem não fala a língua da argumentação.",
+            "onde": "Joshua Cohen, 'Deliberation and Democratic Legitimacy' (1989); Iris Marion Young, Inclusion and Democracy, cap. 1; SEP, 'Democracy', seções 2.1.1.2 e 2.2.2; lista de Theory of Politics (Oxford, paper 114), semana III",
+            "fazer": "Cambridge, Philosophy Tripos Part IB, Paper 7 (2017), questão 2: as concepções deliberativas de democracia são utópicas a ponto de merecerem objeção?"
+          },
+          {
+            "id": "fil-politicacont-9",
+            "t": "Reconhecimento: Taylor e Honneth",
+            "d": "Taylor: a identidade se forma no diálogo, e o reconhecimento negado ou distorcido pode ser uma forma de opressão. Honneth retoma Hegel e distingue três esferas de reconhecimento, amor, direito e solidariedade, cuja violação move os conflitos sociais.",
+            "onde": "Taylor, 'A política do reconhecimento' (em Argumentos filosóficos); Honneth, Luta por reconhecimento, parte II ('Atualização sistemática: a estrutura das relações sociais de reconhecimento'); SEP, 'Recognition', seções 1 e 2",
+            "fazer": "Pergunta de leitura: por que, para Honneth, é a experiência de desrespeito, e não o interesse, que move os conflitos sociais?",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Reification: A Recognition-Theoretical View",
+                "a": "Axel Honneth",
+                "ano": 2005,
+                "url": "https://tannerlectures.org/lectures/reification-a-recognition-theoretical-view/",
+                "nota": "Tanner Lectures em Berkeley em que Honneth relê a reificação como esquecimento do reconhecimento."
+              }
+            ]
+          },
+          {
+            "id": "fil-politicacont-10",
+            "t": "Redistribuição ou reconhecimento",
+            "d": "Fraser separa injustiças econômicas de injustiças de status e propõe a paridade de participação como critério comum. Honneth responde que a própria distribuição depende de padrões de reconhecimento. E a pergunta de se o liberalismo dá conta da opressão.",
+            "onde": "Fraser e Honneth, Redistribution or Recognition? A Political-Philosophical Exchange (2003); SEP, 'Recognition', seção 3; lista de Theory of Politics (Oxford, paper 114), semana VI",
+            "fazer": "Lista de Theory of Politics (Oxford, paper 114), semana VI: o que é opressão? Uma teoria liberal da justiça social consegue tratá-la adequadamente?",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Social Justice in the Age of Identity Politics: Redistribution, Recognition, and Participation",
+                "a": "Nancy Fraser",
+                "ano": 1996,
+                "url": "https://tannerlectures.org/lectures/social-justice-in-the-age-of-identity-politics-redistribution-recognition-and-participation/",
+                "nota": "Tanner Lectures em Stanford com a primeira versão do modelo de paridade de participação."
+              }
+            ]
+          }
+        ],
+        "fontes": [
+          {
+            "t": "Contemporary Political Philosophy: An Introduction",
+            "a": "Will Kymlicka",
+            "tipo": "livro",
+            "isbn": "9780198782742",
+            "pt": "Filosofia política contemporânea (Martins Fontes, 2006)",
+            "nota": "2ª ed. Um capítulo por corrente: utilitarismo, igualdade liberal, libertarismo, comunitarismo e outras."
+          },
+          {
+            "t": "Justice",
+            "a": "Michael Sandel (Harvard)",
+            "tipo": "aulas",
+            "livre": true,
+            "url": "https://justiceharvard.org/justicecourse/",
+            "nota": "24 aulas gravadas. Libertarismo nas aulas 5 e 6, Rawls de 14 a 16, comunidade e neutralidade de 21 a 24."
+          },
+          {
+            "t": "Justice as Fairness: A Restatement",
+            "a": "John Rawls",
+            "tipo": "livro",
+            "isbn": "9780674005112",
+            "nota": "Harvard, 2001. A lista de Oxford indica as partes I e V."
+          },
+          {
+            "t": "Luta por reconhecimento",
+            "a": "Axel Honneth",
+            "tipo": "livro",
+            "pt": "Tradução de Luiz Repa (Editora 34, 2003)",
+            "nota": "Na bibliografia da Unicamp (HF700)."
+          }
+        ],
+        "base": [
+          "http://users.ox.ac.uk/~lady2916/readinglists/theoryofpolitics.html",
+          "https://philosophy.site.ox.ac.uk/course-descriptions-finals",
+          "https://justiceharvard.org/justicecourse/",
+          "https://www.phil.cam.ac.uk/system/files/documents/1b-paper-07-2009.pdf",
+          "https://www.phil.cam.ac.uk/sites/default/files/part-ib-paper-7-political-philosophy-final-2017.pdf",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLF0518",
+          "https://filosofia.fflch.usp.br/sites/filosofia.fflch.usp.br/files/posgraduacao/ementas/2023-2/2023_2_FLF5316.pdf",
+          "https://filosofia.fflch.usp.br/sites/filosofia.fflch.usp.br/files/posgraduacao/ementas/2023-1/2023_1_FLF5304.pdf",
+          "https://www.ifch.unicamp.br/pf-ifch/ementa/2025-02/hf700j.pdf",
+          "https://plato.stanford.edu/entries/rawls/",
+          "https://plato.stanford.edu/entries/nozick-political/",
+          "https://plato.stanford.edu/entries/communitarianism/",
+          "https://plato.stanford.edu/entries/habermas/",
+          "https://plato.stanford.edu/entries/recognition/"
         ]
       }
     ]
