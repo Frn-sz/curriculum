@@ -153,14 +153,14 @@ a.chip:hover{text-decoration:underline;text-decoration-color:rgb(42 35 18 / .5)}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer .wrap{padding-block:24px}
 footer p{margin:0;max-width:75ch}
-@media (min-width:960px){.rows{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr);align-items:start}.row .shelf{display:none}.plan{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}}
+@media (min-width:960px){.rows{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr);align-items:start}.row .shelf{display:none}.row:last-child:nth-child(odd){grid-column:1/-1}.plan{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}}
 @media (prefers-reduced-motion:no-preference){.fill{transition:width .3s cubic-bezier(.2,0,0,1)}.btn{transition:scale .15s cubic-bezier(.2,0,0,1)}.btn:active{scale:.96}}
 @media (hover:none){.nav a:hover,.plink:hover{background:none}}
 @media (forced-colors:active){.day:has(:checked){forced-color-adjust:none;background:Highlight;border-color:Highlight;color:HighlightText;outline-color:CanvasText}}
 @media (max-width:640px){
   .top .wrap{padding-block:8px 4px}
-  .nav{flex:1 1 100%;margin-inline:-8px;justify-content:space-between;gap:0}
-  .nav a{padding:0 8px}
+  .nav{flex:1 1 100%;margin-inline:-4px;justify-content:space-between;gap:0}
+  .nav a{padding:0 4px;font-size:clamp(13px,3.7vw,14px)}
   .row .lede,.row .shelf,.row .ctx{display:none}
   main{padding-top:16px}
   .rows{margin-top:16px}

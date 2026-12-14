@@ -12551,5 +12551,5132 @@ window.TRILHAS = [
         ]
       }
     ]
+  },
+  {
+    "id": "hist",
+    "nome": "História",
+    "resumo": "Do método e da crítica de fontes ao Brasil de hoje, com África, América e história indígena no núcleo.",
+    "consultados": "USP (FFLCH), Unicamp (IFCH), Oxford, Cambridge, Harvard, Yale e Berkeley. MIT OpenCourseWare para os programas aula a aula.",
+    "topicos": [
+      {
+        "id": "hist-intro",
+        "titulo": "Introdução ao estudo da história",
+        "resumo": "O que o historiador faz, como se critica uma fonte e como se monta uma pesquisa pequena.",
+        "fontes": [
+          {
+            "t": "Apologia da história, ou O ofício de historiador",
+            "a": "Marc Bloch",
+            "tipo": "livro",
+            "isbn": "9788571106093",
+            "nota": "Zahar, trad. André Telles. Leitura obrigatória da primeira aula na USP."
+          },
+          {
+            "t": "Doze lições sobre a história",
+            "a": "Antoine Prost",
+            "tipo": "livro",
+            "isbn": "9788575263488",
+            "nota": "Autêntica. Curso da Sorbonne sobre fatos, perguntas, tempo, conceitos e causas."
+          },
+          {
+            "t": "História e memória",
+            "a": "Jacques Le Goff",
+            "tipo": "livro",
+            "isbn": "9788526810082",
+            "nota": "Editora da Unicamp. Usado aqui o capítulo 'Documento/monumento'."
+          },
+          {
+            "t": "Mitos, emblemas, sinais",
+            "a": "Carlo Ginzburg",
+            "tipo": "livro",
+            "isbn": "9788571640382",
+            "nota": "Companhia das Letras, trad. Federico Carotti. Contém o ensaio 'Sinais: raízes de um paradigma indiciário'."
+          },
+          {
+            "t": "Silenciando o passado",
+            "a": "Michel-Rolph Trouillot",
+            "tipo": "livro",
+            "isbn": "9786556911472",
+            "nota": "Cobogó, trad. Sebastião Nascimento. O caso central é a Revolução Haitiana."
+          },
+          {
+            "t": "Fontes históricas",
+            "a": "Carla Bassanezi Pinsky (org.)",
+            "tipo": "livro",
+            "isbn": "9788572442978",
+            "nota": "Contexto. Cada capítulo trata de um tipo de fonte: arquivos, imprensa, relatos orais, audiovisual."
+          },
+          {
+            "t": "Programming Historian em português",
+            "a": "Vários autores",
+            "tipo": "texto",
+            "url": "https://programminghistorian.org/pt/",
+            "livre": true,
+            "nota": "Lições revisadas por pares sobre ferramentas digitais para pesquisa histórica."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-intro-1",
+            "t": "O que é a história",
+            "d": "A palavra designa o passado, o conhecimento sobre ele e a disciplina que o estuda. Bloch a define como a ciência dos homens no tempo e parte daí para discutir para que ela serve.",
+            "onde": "Bloch, Introdução e cap. 1, 'A história, os homens e o tempo'",
+            "fazer": "Escolha um acontecimento da sua cidade e escreva uma página separando o que aconteceu, o que se sabe e como se sabe.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A identidade do historiador",
+                "a": "Francisco Falcon",
+                "ano": 1996,
+                "url": "https://periodicos.fgv.br/reh/article/view/2014",
+                "nota": "Discute o que distingue o historiador de outros que falam do passado."
+              }
+            ]
+          },
+          {
+            "id": "hist-intro-2",
+            "t": "O ofício e a profissão",
+            "d": "A história virou disciplina universitária no século XIX, com seminário, arquivo e revista. O lugar de onde se escreve condiciona as perguntas que se fazem.",
+            "onde": "Prost, caps. 1 e 2 (a história na sociedade francesa; 'A profissão de historiador')",
+            "fazer": "Pegue um artigo da Revista de História da USP e identifique o problema, as fontes, o debate com outros autores e as notas de rodapé que sustentam a tese.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Task of the Historian",
+                "a": "Gabrielle Spiegel",
+                "ano": 2009,
+                "url": "https://doi.org/10.1086/ahr.114.1.1",
+                "nota": "Discurso presidencial na American Historical Association sobre o que mudou no ofício depois da virada linguística."
+              }
+            ]
+          },
+          {
+            "id": "hist-intro-3",
+            "t": "O que é uma fonte",
+            "d": "Qualquer vestígio pode virar fonte quando alguém lhe faz uma pergunta. Le Goff acrescenta que todo documento é também monumento: foi produzido e conservado por quem tinha poder para isso.",
+            "onde": "Le Goff, 'Documento/monumento'; Prost, cap. 4, sobre as questões do historiador",
+            "fazer": "Liste dez vestígios que você deixou na última semana e diga o que um historiador do futuro poderia e não poderia concluir de cada um.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Fontes históricas: uma introdução à sua definição, à sua função no trabalho do historiador, e à sua variedade de tipos",
+                "a": "José D’Assunção Barros",
+                "ano": 2020,
+                "url": "https://periodicos.ufs.br/tempo/article/view/15006",
+                "nota": "Classifica os tipos de fonte e o que cada um permite perguntar."
+              }
+            ]
+          },
+          {
+            "id": "hist-intro-4",
+            "t": "Crítica das fontes",
+            "d": "Quem escreveu, quando, para quem e com que interesse. A crítica externa testa a autenticidade, a interna testa o que o documento pode de fato provar.",
+            "onde": "Bloch, cap. 3, 'A crítica'; Prost, cap. 3, 'Os fatos e a crítica histórica'",
+            "fazer": "Leia a Doação de Constantino no Medieval Sourcebook e anote o que parece fora de lugar para um texto do século IV. Depois compare com os argumentos de Lorenzo Valla.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Donation of Constantine",
+                "a": "Internet Medieval Sourcebook (Fordham)",
+                "url": "https://sourcebooks.fordham.edu/source/donatconst.asp",
+                "nota": "O documento falso, em tradução inglesa."
+              },
+              {
+                "tipo": "texto",
+                "t": "Discourse on the Forgery of the Alleged Donation of Constantine",
+                "a": "Lorenzo Valla, ed. Christopher Coleman (Hanover)",
+                "ano": 1440,
+                "url": "https://history.hanover.edu/texts/vallaintro.html",
+                "nota": "Introdução da edição de 1922 ao tratado que demonstrou a fraude por critérios de língua e de contexto."
+              }
+            ]
+          },
+          {
+            "id": "hist-intro-5",
+            "t": "Indícios e casos pequenos",
+            "d": "Detalhes marginais podem revelar o que o documento não quis dizer. Ginzburg compara o historiador ao médico e ao detetive e defende um conhecimento por sinais.",
+            "onde": "Ginzburg, 'Sinais: raízes de um paradigma indiciário'",
+            "fazer": "Pegue uma fotografia antiga de família ou de um acervo público e descreva só detalhes secundários: roupa, objetos, postura, fundo. Formule três hipóteses e diga que outra fonte testaria cada uma."
+          },
+          {
+            "id": "hist-intro-6",
+            "t": "Arquivos e silêncios",
+            "d": "O arquivo guarda o que instituições decidiram guardar. Trouillot mostra quatro momentos em que o silêncio entra na história: na criação da fonte, na montagem do arquivo, na narrativa e no significado dado depois.",
+            "onde": "Trouillot, cap. 1, 'O poder na estória'; Pinsky, capítulo de Carlos Bacellar sobre arquivos",
+            "fazer": "Procure no site de um arquivo público o fundo de uma instituição que você conhece. Anote quem produziu os documentos e que pessoas só aparecem neles descritas por outros.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Vênus em dois atos",
+                "a": "Saidiya Hartman, trad. Fernanda Silva e Sousa e Marcelo R. S. Ribeiro",
+                "ano": 2020,
+                "url": "https://doi.org/10.29146/eco-pos.v23i3.27640",
+                "nota": "O que fazer quando o arquivo da escravidão registra uma pessoa apenas no momento da violência."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Os arquivos e a pesquisa histórica",
+                "a": "Ana Maria de Almeida Camargo",
+                "ano": 2023,
+                "url": "https://revista.uemg.br/historiaspublicas/article/view/8291",
+                "nota": "Uma arquivista explica por que o contexto de produção importa tanto quanto o conteúdo."
+              }
+            ]
+          },
+          {
+            "id": "hist-intro-7",
+            "t": "Tempo e periodização",
+            "d": "Cortar o tempo em períodos é uma escolha com consequências. Braudel distingue o acontecimento, a conjuntura e a longa duração. Le Goff pergunta se a divisão entre Idade Média e Renascimento se sustenta.",
+            "onde": "Braudel, 'História e ciências sociais: a longa duração'; Prost, cap. 5, sobre o tempo da história",
+            "fazer": "Faça três cronologias do Brasil no século XX: uma política, uma demográfica e uma das tecnologias domésticas. Compare onde caem os cortes de cada uma.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "História e ciências sociais: a longa duração",
+                "a": "Fernand Braudel",
+                "ano": 1965,
+                "url": "https://doi.org/10.11606/issn.2316-9141.rh.1965.123422",
+                "nota": "A tradução publicada na Revista de História da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-intro-8",
+            "t": "Explicar e atribuir causas",
+            "d": "O historiador explica comparando o que houve com o que poderia ter havido. Nem toda condição é causa, e as causas têm pesos e durações diferentes.",
+            "onde": "Prost, caps. 7 e 8 (a história como compreensão; imaginação e imputação causal)",
+            "fazer": "Liste dez causas da independência do Brasil, separe condições, causas próximas e acidentes, e diga qual delas você retiraria para testar se o resultado mudaria."
+          },
+          {
+            "id": "hist-intro-9",
+            "t": "Memória e história oral",
+            "d": "O relato oral informa sobre o que aconteceu e também sobre o que o narrador fez do acontecido. Esquecimentos e erros são dados a analisar.",
+            "onde": "Portelli, 'O que faz a história oral diferente'; Pinsky, capítulo de Verena Alberti",
+            "fazer": "Entreviste uma pessoa com mais de sessenta anos por quarenta minutos sobre um acontecimento público que ela viveu. Transcreva um trecho e compare com um jornal da época.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "O que faz a história oral diferente",
+                "a": "Alessandro Portelli",
+                "ano": 1997,
+                "url": "https://revistas.pucsp.br/index.php/revph/article/view/11233",
+                "nota": "Por que a subjetividade do narrador é parte da fonte."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Memória, esquecimento, silêncio",
+                "a": "Michael Pollak",
+                "ano": 1989,
+                "url": "https://periodicos.fgv.br/reh/article/view/2278",
+                "nota": "Memórias que ficaram fora da versão oficial e as condições em que voltam."
+              }
+            ]
+          },
+          {
+            "id": "hist-intro-10",
+            "t": "Uma pesquisa pequena, do começo ao fim",
+            "d": "Busca por palavra em jornais digitalizados acha muito e esconde muito. Uma boa pesquisa declara onde procurou, o que o reconhecimento de texto perde e o que ficou de fora.",
+            "onde": "Rosenzweig, 'Scarcity or Abundance?'; Programming Historian, lições em português",
+            "fazer": "Escolha um acontecimento, procure-o em dois jornais da Hemeroteca Digital Brasileira e escreva quatro páginas com pergunta, fontes, crítica das fontes e conclusão.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Hemeroteca Digital Brasileira",
+                "a": "Biblioteca Nacional",
+                "url": "https://memoria.bn.gov.br/hdb/",
+                "nota": "Jornais e revistas brasileiros digitalizados, com busca por texto."
+              },
+              {
+                "tipo": "artigo",
+                "t": "História digital: reflexões a partir da Hemeroteca Digital Brasileira e do uso de CAQDAS na reelaboração da pesquisa histórica",
+                "a": "Eric Brasil e Leonardo Nascimento",
+                "ano": 2020,
+                "url": "https://doi.org/10.1590/S2178-14942020000100011",
+                "nota": "Os limites da busca por palavra-chave na Hemeroteca."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Scarcity or Abundance? Preserving the Past in a Digital Era",
+                "a": "Roy Rosenzweig",
+                "ano": 2003,
+                "url": "https://rrchnm.org/essays/scarcity-or-abundance-preserving-the-past-in-a-digital-era/",
+                "nota": "O que muda quando o problema do historiador passa a ser o excesso de fontes."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0111",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Programa%20de%20Metodologia.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Programa%20FLH0111%202026.1_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/FLH0545%20Arquivo%20e%20Memo%CC%81ria.pdf",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hh.html",
+          "https://www.history.ox.ac.uk/historical-methods",
+          "https://ocw.mit.edu/courses/21h-390-theories-and-methods-in-the-study-of-history-fall-2022/",
+          "https://www.comares.com/media/comares/files/toc-74803.pdf"
+        ]
+      },
+      {
+        "id": "hist-antiga",
+        "titulo": "História antiga",
+        "resumo": "Das primeiras cidades da Mesopotâmia ao Império Romano, com Egito, fenícios e gregos no mesmo mapa.",
+        "fontes": [
+          {
+            "t": "História antiga",
+            "a": "Norberto Luiz Guarinello",
+            "tipo": "livro",
+            "isbn": "9788572447942",
+            "nota": "Contexto. O autor ensinou na USP e organiza a Antiguidade pelos processos de integração do Mediterrâneo."
+          },
+          {
+            "t": "Antigo Oriente: história, sociedade e economia",
+            "a": "Mario Liverani",
+            "tipo": "livro",
+            "isbn": "9788531415685",
+            "nota": "Edusp, trad. Ivan Esperança Rocha. Manual de referência para Mesopotâmia, Síria, Anatólia e Levante."
+          },
+          {
+            "t": "SPQR: uma história da Roma antiga",
+            "a": "Mary Beard",
+            "tipo": "livro",
+            "isbn": "9786555352160",
+            "nota": "Crítica, 2ª edição. Doze capítulos, de Rômulo a Caracala."
+          },
+          {
+            "t": "World History, Volume 1: to 1500",
+            "a": "OpenStax",
+            "tipo": "livro",
+            "isbn": "9781711471419",
+            "url": "https://openstax.org/details/books/world-history-volume-1",
+            "livre": true,
+            "nota": "Manual aberto da Rice University, com mapas e fontes comentadas."
+          },
+          {
+            "t": "CLCV 205: Introduction to Ancient Greek History",
+            "a": "Donald Kagan (Yale)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/classics/clcv-205",
+            "livre": true,
+            "nota": "24 aulas, da Idade do Bronze a Filipe II."
+          },
+          {
+            "t": "História da Guerra do Peloponeso",
+            "a": "Tucídides",
+            "tipo": "livro",
+            "pt": "Madamu, ISBN 9786586224252",
+            "url": "https://classics.mit.edu/Thucydides/pelopwar.html",
+            "livre": true,
+            "nota": "O link leva à tradução inglesa de Richard Crawley."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-antiga-1",
+            "t": "Por que existe uma \"História Antiga\"",
+            "d": "O período foi montado na Europa moderna, que escolheu Grécia e Roma como antepassados. Guarinello propõe outra unidade: os processos que foram ligando as sociedades do Mediterrâneo.",
+            "onde": "Guarinello, 'História Antiga e memória social', 'A história da História Antiga' e 'O Mediterrâneo e os processos de integração'",
+            "fazer": "Abra dois livros didáticos, ou dois sites escolares, e anote quantas páginas cada um dá a Egito, Mesopotâmia, Grécia e Roma. Escreva um parágrafo sobre o que essa divisão supõe."
+          },
+          {
+            "id": "hist-antiga-2",
+            "t": "Cidades, escrita e Estado na Mesopotâmia",
+            "d": "No fim do IV milênio a.C., em Uruk, aparecem juntos cidade, templo, especialização do trabalho e escrita. Os primeiros textos são registros de entrada e saída de bens.",
+            "onde": "Liverani, cap. IV, 'A Revolução Urbana', e cap. V, 'Difusão e crises da primeira urbanização'; OpenStax, seção 3.2",
+            "fazer": "Desenhe um mapa com Uruk, o Tigre, o Eufrates e os lugares de onde vinham madeira, cobre e pedra. Explique por que uma planície sem esses recursos precisou de administração."
+          },
+          {
+            "id": "hist-antiga-3",
+            "t": "Rei, justiça e sociedade na Babilônia",
+            "d": "As leis de Hamurábi distinguem homem livre, dependente e escravo até no valor de um olho. Discute-se se eram aplicadas como código ou se celebravam o rei como juiz justo.",
+            "onde": "Liverani, cap. XIV, 'Hamurábi da Babilônia'; OpenStax, seção 4.1",
+            "fazer": "Leia as leis 195 a 214 e monte uma tabela com a ofensa, a condição da vítima e a pena. O que a tabela informa sobre hierarquia social?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Code of Hammurabi",
+                "a": "Avalon Project (Yale), trad. L. W. King",
+                "url": "https://avalon.law.yale.edu/ancient/hamcode.asp",
+                "nota": "Texto completo, com prólogo e epílogo."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Decreto do rei: por uma nova interpretação da ingerência do palácio na economia babilônica antiga",
+                "a": "Marcelo Rede",
+                "ano": 2006,
+                "url": "https://doi.org/10.11606/issn.2316-9141.v0i155p283-326",
+                "nota": "O que os decretos de perdão de dívidas revelam sobre o poder do palácio."
+              }
+            ]
+          },
+          {
+            "id": "hist-antiga-4",
+            "t": "Egito e o sistema do Bronze Tardio",
+            "d": "Entre 1500 e 1200 a.C., Egito, hititas, Babilônia e Mitani trocaram cartas, presentes e noivas. Por volta de 1200 a.C. esse sistema ruiu, e as causas continuam em debate.",
+            "onde": "OpenStax, seções 3.3 e 4.2; Liverani, cap. XVI, 'Tecnologia e ideologia do Bronze Tardio', e cap. XXII, 'Crise e reestruturação'",
+            "fazer": "Liverani separa fatores internos da crise e migrações de povos. Faça um quadro com as duas explicações, a evidência de cada uma e o que cada uma deixa sem resposta."
+          },
+          {
+            "id": "hist-antiga-5",
+            "t": "Fenícios e navegações",
+            "d": "A partir do Levante, cidades fenícias fundaram portos até a Península Ibérica. Cartago nasceu dessa rede e virou potência própria.",
+            "onde": "Liverani, cap. XXIV, 'Os fenícios'; Guarinello, 'Navegações'; OpenStax, seção 6.1",
+            "fazer": "Ponha num mapa Tiro, Cartago, Gadir, Mozia e as principais fundações gregas do Ocidente. Onde as duas redes se encostam?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Introdução à História da Grécia Antiga",
+                "a": "Donald Kagan (Yale), legendas da Univesp",
+                "url": "https://www.youtube.com/playlist?list=PL43A07E8A4D9A36E7",
+                "nota": "O curso de Yale legendado em português; as aulas 6 e 7 tratam da colonização grega."
+              }
+            ]
+          },
+          {
+            "id": "hist-antiga-6",
+            "t": "A formação da pólis",
+            "d": "Entre os séculos VIII e VI a.C. surgem comunidades de cidadãos com território, culto e assembleia. Hoplitas, tiranos e legisladores disputam quem conta como cidadão.",
+            "onde": "CLCV 205, aulas 4 a 9; Guarinello, 'Cidades-Estados'",
+            "fazer": "Compare Esparta e Atenas no século VI a.C. em quatro pontos: quem é cidadão, quem trabalha a terra, quem decide a guerra e como se educa um jovem.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 4: The Rise of the Polis",
+                "a": "Donald Kagan (Yale)",
+                "url": "https://oyc.yale.edu/classics/clcv-205/lecture-4",
+                "nota": "Primeira das duas aulas sobre a origem da cidade grega e o papel do agricultor-soldado."
+              }
+            ]
+          },
+          {
+            "id": "hist-antiga-7",
+            "t": "Atenas: democracia e império",
+            "d": "A mesma cidade que pagava cidadãos pobres para participar cobrava tributo dos aliados e excluía mulheres, metecos e escravos. Finley e outros discutem quanto uma coisa dependia da outra.",
+            "onde": "CLCV 205, aulas 13 a 16; Tucídides, livro II (oração fúnebre) e livro V (conferência de Melos)",
+            "fazer": "Leia a oração fúnebre de Péricles e o diálogo de Melos. Em uma página, responda: os dois textos descrevem a mesma cidade?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Melian Conference",
+                "a": "Tucídides, livro V, trad. Richard Crawley",
+                "url": "https://classics.mit.edu/Thucydides/pelopwar.5.fifth.html",
+                "nota": "Está no capítulo XVII da divisão de Crawley, no fim da página."
+              }
+            ]
+          },
+          {
+            "id": "hist-antiga-8",
+            "t": "Alexandre e o mundo helenístico",
+            "d": "As conquistas macedônias juntaram cortes gregas, templos babilônicos e administração egípcia. A ideia de uma helenização de mão única foi revista.",
+            "onde": "Guarinello, 'Hegemonias'; OpenStax, seções 4.3 e 6.3; CLCV 205, aulas 23 e 24",
+            "fazer": "Escolha Alexandria ou Selêucia e liste o que na cidade era grego, o que era local e o que era novo. Use pelo menos uma moeda, inscrição ou edifício como evidência."
+          },
+          {
+            "id": "hist-antiga-9",
+            "t": "Roma: expansão e crise da República",
+            "d": "A conquista da Itália e do Mediterrâneo trouxe riqueza, escravos e exércitos leais a generais. De Tibério Graco a César, a política passou a se resolver pela violência.",
+            "onde": "Beard, cap. 5, 'A Wider World', e cap. 6, 'New Politics'; OpenStax, seção 6.4",
+            "fazer": "Leia a Vida de Tibério Graco, de Plutarco. Separe o que ele narra, o que julga e de quem diz ter tirado a informação.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Tiberius Gracchus",
+                "a": "Plutarco, trad. John Dryden",
+                "url": "https://classics.mit.edu/Plutarch/tiberius.html",
+                "nota": "Escrito mais de dois séculos depois dos fatos."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Os Pláucios, a emancipação da plebe e a expansão romana",
+                "a": "José Ernesto Knust",
+                "ano": 2019,
+                "url": "https://doi.org/10.5007/2175-7976.2019v26n42p234",
+                "nota": "Liga as lutas internas da República à conquista da Itália."
+              }
+            ]
+          },
+          {
+            "id": "hist-antiga-10",
+            "t": "O Império visto de dentro e de fora",
+            "d": "Augusto concentrou poderes e disse ter restaurado a República. O Império durou por acordos com elites locais, e a palavra romanização esconde trocas desiguais e resistências.",
+            "onde": "Beard, cap. 9, 'The Transformations of Augustus', e cap. 12, 'Rome Outside Rome'; OpenStax, seções 6.5, 7.3 e 7.5",
+            "fazer": "Leia os Feitos do Divino Augusto e marque toda frase em que ele diz ter recusado um poder. Compare com o que Beard conta no capítulo 9.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Deeds of the Divine Augustus",
+                "a": "Augusto, trad. Thomas Bushnell",
+                "ano": 14,
+                "url": "https://classics.mit.edu/Augustus/deeds.html",
+                "nota": "O relato que Augusto mandou gravar em bronze."
+              },
+              {
+                "tipo": "artigo",
+                "t": "“A economia antiga é um campo de batalha”: história social de uma controvérsia erudita",
+                "a": "Miguel Palmeira",
+                "ano": 2018,
+                "url": "https://doi.org/10.5007/2175-7984.2018v17n38p340",
+                "nota": "Primitivistas contra modernistas: havia ou não uma economia de mercado na Antiguidade?"
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0105",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/ProgramaFLH0105Hist.AntigaNovoCurric20252JulioOliveira_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/FLH0105-20252HA-NOVOCURRICULO-PROGRAMA-REDE_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Histo%CC%81ria%20Antiga_2025.2_Rafael%20Scopacasa_0.pdf",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hh.html",
+          "https://oyc.yale.edu/classics/clcv-205",
+          "https://ocw.mit.edu/courses/21h-132-the-ancient-world-rome-spring-2017/",
+          "https://www.edusp.com.br/wp-content/uploads/2018/02/sumario_antigo-oriente.pdf",
+          "https://cdn.waterstones.com/special/pdf/9781846683800.pdf"
+        ]
+      },
+      {
+        "id": "hist-medieval",
+        "titulo": "História medieval",
+        "resumo": "Do fim do Império Romano à Peste Negra: reinos, Bizâncio, Islã, senhores, Igreja, cidades e crise.",
+        "fontes": [
+          {
+            "t": "História medieval",
+            "a": "Marcelo Cândido da Silva",
+            "tipo": "livro",
+            "isbn": "9788552001386",
+            "nota": "Contexto. Síntese curta do professor da USP, com o debate historiográfico em cada capítulo."
+          },
+          {
+            "t": "Medieval Europe",
+            "a": "Chris Wickham",
+            "tipo": "livro",
+            "isbn": "9780300208344",
+            "pt": "Europa medieval (Edições 70, 2019, ISBN 9789724421650)",
+            "nota": "Yale, 2016. Inclui Bizâncio, a Escandinávia e o leste da Europa na mesma narrativa."
+          },
+          {
+            "t": "A civilização feudal: do ano mil à colonização da América",
+            "a": "Jérôme Baschet",
+            "tipo": "livro",
+            "isbn": "9788532665607",
+            "nota": "Vozes. Escrito no México, liga a sociedade medieval à conquista da América."
+          },
+          {
+            "t": "A sociedade feudal",
+            "a": "Marc Bloch",
+            "tipo": "livro",
+            "isbn": "9788572839570",
+            "nota": "Edipro. O clássico de 1939 e 1940, ponto de partida do debate sobre feudalismo."
+          },
+          {
+            "t": "HIST 210: The Early Middle Ages, 284–1000",
+            "a": "Paul Freedman (Yale)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/history/hist-210",
+            "livre": true,
+            "nota": "22 aulas, de Diocleciano aos vikings."
+          },
+          {
+            "t": "World History, Volume 1: to 1500",
+            "a": "OpenStax",
+            "tipo": "livro",
+            "isbn": "9781711471419",
+            "url": "https://openstax.org/details/books/world-history-volume-1",
+            "livre": true,
+            "nota": "Os capítulos 10, 11, 13 e 16 cobrem Bizâncio, Islã, cruzadas e peste."
+          },
+          {
+            "t": "Internet Medieval Sourcebook",
+            "a": "Paul Halsall (org.), Fordham University",
+            "tipo": "texto",
+            "url": "https://sourcebooks.fordham.edu/sbook.asp",
+            "livre": true,
+            "nota": "Documentos medievais traduzidos para o inglês."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-medieval-1",
+            "t": "A invenção da Idade Média",
+            "d": "Humanistas criaram o período para separar a si mesmos dos antigos. A imagem de trevas e a imagem romântica de cavaleiros vieram depois, e as duas ainda atrapalham.",
+            "onde": "Wickham, cap. 1, 'A New Look at the Middle Ages'; Le Goff, 'A história deve ser dividida em pedaços?', 'Antigas periodizações'",
+            "fazer": "Escolha um filme ou jogo ambientado na Idade Média e liste cinco elementos. Para cada um, descubra se é medieval, moderno ou inventado no século XIX."
+          },
+          {
+            "id": "hist-medieval-2",
+            "t": "O fim de Roma no Ocidente",
+            "d": "Queda violenta ou transformação lenta? A arqueologia mostra perda de conforto material, enquanto os textos mostram reinos que continuaram usando leis e cargos romanos.",
+            "onde": "Cândido da Silva, cap. 1, 'O mundo romano e os reinos bárbaros'; Wickham, cap. 2",
+            "fazer": "Com base no artigo de Carlos Machado, escreva uma página defendendo a tese da ruptura e outra defendendo a da continuidade. Que tipo de evidência cada lado prefere?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Antiguidade Tardia, a queda do Império Romano e o debate sobre o “fim do mundo antigo”",
+                "a": "Carlos Augusto Ribeiro Machado",
+                "ano": 2015,
+                "url": "https://doi.org/10.11606/issn.2316-9141.rh.2015.105844",
+                "nota": "Balanço do debate entre Peter Brown, Ward-Perkins e outros."
+              },
+              {
+                "tipo": "aula",
+                "t": "Lecture 6: Transformation of the Roman Empire",
+                "a": "Paul Freedman (Yale)",
+                "url": "https://oyc.yale.edu/history/hist-210/lecture-6",
+                "nota": "Compara as posições catastrofista e moderada."
+              }
+            ]
+          },
+          {
+            "id": "hist-medieval-3",
+            "t": "Bizâncio",
+            "d": "No Oriente o Império Romano continuou por quase mil anos. Justiniano codificou o direito e tentou reconquistar o Ocidente; a praga e a guerra com a Pérsia cobraram o preço.",
+            "onde": "HIST 210, aulas 8, 9 e 18; OpenStax, seção 10.2; Wickham, cap. 3",
+            "fazer": "Faça uma cronologia de 527 a 717 com guerras, epidemias, reformas e perdas territoriais. Marque o ponto em que você diria que o Império mudou de natureza e justifique."
+          },
+          {
+            "id": "hist-medieval-4",
+            "t": "O Islã e os califados",
+            "d": "Em um século, comunidades saídas da Arábia governavam do Indo à Península Ibérica. A conversão foi lenta, e cristãos e judeus viveram sob um estatuto próprio.",
+            "onde": "OpenStax, seções 11.1 a 11.3; HIST 210, aulas 14 a 16",
+            "fazer": "Leia o Pacto de Omar e liste obrigações e garantias. Depois procure por que historiadores duvidam da data e da autoria atribuídas ao texto.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Pact of Umar",
+                "a": "Internet Medieval Sourcebook (Fordham)",
+                "url": "https://sourcebooks.fordham.edu/source/pact-umar.asp",
+                "nota": "As condições impostas a cristãos sob governo muçulmano, na versão que circulou séculos depois."
+              }
+            ]
+          },
+          {
+            "id": "hist-medieval-5",
+            "t": "O mundo carolíngio",
+            "d": "Carlos Magno reuniu boa parte do Ocidente com guerra anual, alianças e uma Igreja reformada. Os capitulários mostram um rei que se dizia responsável por preços e pobres.",
+            "onde": "Wickham, cap. 4, 'The Carolingian Experiment'; HIST 210, aulas 19 a 21",
+            "fazer": "Leia o Capitulário De Villis e desenhe o organograma de um domínio real: quem manda, quem trabalha, o que se produz e para onde vai.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Capitulary De Villis",
+                "a": "Internet Medieval Sourcebook (Fordham)",
+                "url": "https://sourcebooks.fordham.edu/source/carol-devillis.asp",
+                "nota": "Instruções para os administradores das terras do rei."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Crise e fome na Alta Idade Média: o exemplo dos capitulários carolíngios",
+                "a": "Marcelo Cândido da Silva",
+                "ano": 2017,
+                "url": "https://doi.org/10.22456/1983-201X.64442",
+                "nota": "Como os carolíngios reagiam à fome e o que isso diz sobre autoridade pública."
+              }
+            ]
+          },
+          {
+            "id": "hist-medieval-6",
+            "t": "Senhores, camponeses e o problema do feudalismo",
+            "d": "Entre os séculos X e XII a dominação passou a se organizar em torno da terra e do castelo. Parte dos medievalistas abandonou a palavra feudalismo; outra parte a mantém como conceito.",
+            "onde": "Cândido da Silva, cap. 2, 'A dominação senhorial'; Bloch, 'A sociedade feudal'; Wickham, cap. 6",
+            "fazer": "Defina feudalismo em três linhas segundo Bloch e em três segundo Cândido da Silva. O que some de uma definição para a outra?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A “economia moral” e o combate à fome na Alta Idade Média",
+                "a": "Marcelo Cândido da Silva",
+                "ano": 2013,
+                "url": "https://doi.org/10.22456/1983-201X.40767",
+                "nota": "Discute se a economia medieval tinha regras próprias de preço justo."
+              }
+            ]
+          },
+          {
+            "id": "hist-medieval-7",
+            "t": "Igreja, reforma e heresia",
+            "d": "Nos séculos XI e XII o papado passou a reivindicar autoridade sobre bispos e reis. A perseguição aos hereges cresceu junto, e discute-se quanto da heresia foi construído pelos acusadores.",
+            "onde": "Cândido da Silva, cap. 3, 'Igreja e sociedade'; OpenStax, seção 13.3",
+            "fazer": "Leia o Dictatus Papae e classifique as 27 proposições: sobre a Igreja, sobre os reis, sobre o próprio papa. Qual delas um rei consideraria mais perigosa?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Dictatus Papae",
+                "a": "Gregório VII, Internet Medieval Sourcebook (Fordham)",
+                "url": "https://sourcebooks.fordham.edu/source/g7-dictpap.asp",
+                "nota": "Vinte e sete frases curtas sobre o poder do papa."
+              }
+            ]
+          },
+          {
+            "id": "hist-medieval-8",
+            "t": "Cruzadas e fronteiras",
+            "d": "A expedição de 1095 nasceu do pedido bizantino, da reforma papal e da cultura dos cavaleiros. No Mediterrâneo, guerra, comércio e tradução conviveram por séculos.",
+            "onde": "OpenStax, seções 13.2 a 13.4; Wickham, cap. 5",
+            "fazer": "Compare as versões do discurso de Urbano II em Clermont. O que aparece em todas, o que só aparece em uma e quem escreveu depois da tomada de Jerusalém?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Urban II: Speech at Council of Clermont, 1095",
+                "a": "Internet Medieval Sourcebook (Fordham)",
+                "url": "https://sourcebooks.fordham.edu/source/urban2-5vers.asp",
+                "nota": "Cinco versões de cronistas e uma carta do próprio papa."
+              }
+            ]
+          },
+          {
+            "id": "hist-medieval-9",
+            "t": "Crescimento, cidades e reinos",
+            "d": "Entre 950 e 1300 a população cresceu, os campos avançaram sobre as florestas e as cidades ganharam governos próprios. Reis e parlamentos negociaram impostos e limites.",
+            "onde": "Wickham, cap. 7, 'The Long Economic Boom, 950–1300', e cap. 8, 'The Ambiguities of Political Reconstruction, 1150–1300'",
+            "fazer": "Leia a Magna Carta e escolha cinco cláusulas. Diga a que grupo cada uma beneficia e se algum camponês ganharia algo com ela.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Magna Carta",
+                "a": "Avalon Project (Yale)",
+                "ano": 1215,
+                "url": "https://avalon.law.yale.edu/medieval/magframe.asp",
+                "nota": "Texto integral em inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-medieval-10",
+            "t": "Fome, peste e revolta",
+            "d": "A fome de 1315 e a peste de 1348 atingiram uma sociedade já apertada. Com menos gente, o trabalho ficou mais caro, e senhores e reis tentaram congelar salários.",
+            "onde": "Cândido da Silva, cap. 4, 'Crises e renovações'; OpenStax, seções 16.1 a 16.4; HIST 234, aulas 3 a 5",
+            "fazer": "Leia o Estatuto dos Trabalhadores de 1351. Que comportamento a lei proíbe e o que isso prova que estava acontecendo?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Statute of Laborers",
+                "a": "Avalon Project (Yale)",
+                "ano": 1351,
+                "url": "https://avalon.law.yale.edu/medieval/statlab.asp",
+                "nota": "A tentativa inglesa de segurar salários depois da peste."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Decameron: Introduction",
+                "a": "Boccaccio, Internet Medieval Sourcebook (Fordham)",
+                "url": "https://sourcebooks.fordham.edu/source/boccacio2.asp",
+                "nota": "Descrição da peste em Florença por quem viveu na cidade."
+              },
+              {
+                "tipo": "aula",
+                "t": "Lecture 3: Plague (I): Pestilence as Disease",
+                "a": "Frank Snowden (Yale)",
+                "url": "https://oyc.yale.edu/history/hist-234/lecture-3",
+                "nota": "Abre três aulas sobre a doença, as reações e o declínio da peste."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0121",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/ProgramaFLH0121Medieval-MarceloCandido20252_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Hist%C3%B3ria%20Medieval_2024_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/PogramaFLH0121HistMedieval20252Flavio_0.pdf",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hh.html",
+          "https://oyc.yale.edu/history/hist-210",
+          "https://ocw.mit.edu/courses/21h-306-the-emergence-of-europe-500-1300-fall-2003/",
+          "https://periodicos.ufpb.br/index.php/srh/article/view/48248",
+          "https://books.google.com/books?vid=ISBN9780300208344"
+        ]
+      },
+      {
+        "id": "hist-africa",
+        "titulo": "História da África",
+        "resumo": "O continente por dentro: Estados, rotas, escravidão, colonização e independências, com autores africanos no centro.",
+        "fontes": [
+          {
+            "t": "História geral da África, vols. I a VIII",
+            "a": "UNESCO, vários organizadores",
+            "tipo": "livro",
+            "isbn": "9788576521235",
+            "url": "https://unesdoc.unesco.org/ark:/48223/pf0000190249",
+            "livre": true,
+            "nota": "Edição brasileira de 2010, com licença aberta. O link abre o volume I; os outros têm os números seguintes no mesmo repositório."
+          },
+          {
+            "t": "História da África",
+            "a": "José Rivair Macedo",
+            "tipo": "livro",
+            "isbn": "9788572447997",
+            "nota": "Contexto. Manual curto de um professor da UFRGS."
+          },
+          {
+            "t": "A escravidão na África: uma história de suas transformações",
+            "a": "Paul Lovejoy",
+            "tipo": "livro",
+            "isbn": "9788520005897",
+            "nota": "Civilização Brasileira, 2002. Leitura da USP e peça central do debate sobre o tráfico."
+          },
+          {
+            "t": "Africa and Africans in the Making of the Atlantic World, 1400–1800",
+            "a": "John Thornton",
+            "tipo": "livro",
+            "isbn": "9780521627245",
+            "nota": "Cambridge, 2ª edição. Insiste na iniciativa africana e discorda de Lovejoy sobre os efeitos do tráfico."
+          },
+          {
+            "t": "World History, Volume 1: to 1500",
+            "a": "OpenStax",
+            "tipo": "livro",
+            "isbn": "9781711471419",
+            "url": "https://openstax.org/details/books/world-history-volume-1",
+            "livre": true,
+            "nota": "Caps. 9, 10 e 15. O volume 2, também aberto, trata da costa suaíli no cap. 3."
+          },
+          {
+            "t": "A invenção da África: gnose, filosofia e a ordem do conhecimento",
+            "a": "V. Y. Mudimbe",
+            "tipo": "livro",
+            "isbn": "9788532661760",
+            "nota": "Vozes. Como europeus e africanos construíram a ideia de África."
+          },
+          {
+            "t": "21H.165 Modern African History",
+            "a": "Kenda Mutongi (MIT OpenCourseWare)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/21h-165-modern-african-history-spring-2019/",
+            "livre": true,
+            "nota": "Programa, leituras e trabalhos de um curso do século XIX ao presente."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-africa-1",
+            "t": "Como se escreve a história da África",
+            "d": "A ideia de um continente sem história foi argumento colonial. A resposta foi combinar arqueologia, linguística, textos árabes e tradição oral, cada uma com sua crítica.",
+            "onde": "História geral da África, vol. I, cap. 1 (historiografia), cap. 7, 'A tradição oral e sua metodologia', e cap. 8, 'A tradição viva'; Mudimbe, cap. 1",
+            "fazer": "Pegue cinco notícias recentes sobre países africanos e marque quantas dizem África em vez do nome do país. Escreva que informação se perdeu em cada caso."
+          },
+          {
+            "id": "hist-africa-2",
+            "t": "Egito, Kush e Axum",
+            "d": "O vale do Nilo e o mar Vermelho ligavam o interior africano ao Mediterrâneo e à Índia. O povoamento do Egito antigo foi tema de um colóquio da UNESCO em 1974, e os participantes não chegaram a consenso.",
+            "onde": "Vol. II, cap. 3 (sociedade egípcia), cap. 10, 'O Império de Kush: Napata e Méroe', e cap. 14 (Axum); OpenStax World History, vol. 1, seções 9.3 e 10.3",
+            "fazer": "Leia o anexo do vol. II, 'Síntese do colóquio', e resuma a posição de Cheikh Anta Diop e as objeções. Que evidências cada lado aceitava?"
+          },
+          {
+            "id": "hist-africa-3",
+            "t": "A expansão banto",
+            "d": "Em alguns milênios, falantes de línguas bantas ocuparam boa parte da África central, oriental e austral. O quadro vem da linguística histórica e da arqueologia, e os ritmos e rotas seguem em discussão.",
+            "onde": "Vol. III, cap. 6, 'Os povos falantes de banto e a sua expansão'; OpenStax World History, vol. 1, seção 9.2",
+            "fazer": "Desenhe um mapa com a origem provável, as rotas propostas e as datas. Indique com cores o que se apoia em línguas e o que se apoia em escavações."
+          },
+          {
+            "id": "hist-africa-4",
+            "t": "Os Estados do Sahel",
+            "d": "Gana, Mali e Songhai viveram do controle das rotas de ouro e sal e do diálogo com o Islã. Tombuctu foi centro de ensino e de cópia de manuscritos.",
+            "onde": "Vol. IV, cap. 6, 'O Mali e a segunda expansão manden', e cap. 8 (Songhai); OpenStax World History, vol. 1, seção 15.3",
+            "fazer": "Leia o relato de Ibn Battuta sobre o Mali. Faça duas listas: o que ele elogia e o que condena. O que as listas dizem sobre ele mesmo?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Ibn Battuta: Travels in Asia and Africa 1325–1354",
+                "a": "Internet Medieval Sourcebook (Fordham)",
+                "ano": 1354,
+                "url": "https://sourcebooks.fordham.edu/source/1354-ibnbattuta.asp",
+                "nota": "Trechos em inglês; a viagem ao Mali está no final."
+              },
+              {
+                "tipo": "aula",
+                "t": "W2 S2 Origins of African States",
+                "a": "Wheeler Institute",
+                "url": "https://www.youtube.com/watch?v=bu18EsYICxk",
+                "nota": "Compara explicações para a formação de Estados na África."
+              }
+            ]
+          },
+          {
+            "id": "hist-africa-5",
+            "t": "A costa suaíli e o planalto do Zimbábue",
+            "d": "Cidades de língua suaíli ligavam o ouro do interior ao comércio do Índico. Kilwa e o Grande Zimbábue só se entendem juntas.",
+            "onde": "Vol. IV, cap. 18, 'O desenvolvimento da civilização swahili', e cap. 21 (Zambeze e Limpopo); OpenStax World History, vol. 2, seção 3.3",
+            "fazer": "Trace num mapa o caminho de um objeto chinês encontrado em Kilwa. Anote quem provavelmente o transportou em cada trecho e que mercadoria fez o caminho de volta."
+          },
+          {
+            "id": "hist-africa-6",
+            "t": "Congo, Angola e a costa da Guiné",
+            "d": "O reino do Congo converteu a corte ao cristianismo e trocou embaixadas com Portugal, enquanto o tráfico corroía sua autoridade. Njinga, em Ndongo e Matamba, usou guerra e diplomacia por décadas.",
+            "onde": "Vol. V, cap. 19, 'O Reino do Congo e seus vizinhos', e cap. 14 (costa da Guiné Inferior); Thornton, cap. 9 (religiões africanas e cristianismo)",
+            "fazer": "Monte uma cronologia da vida de Njinga, de 1622 a 1663, e marque cada mudança de aliança. Que interesse explica cada uma?"
+          },
+          {
+            "id": "hist-africa-7",
+            "t": "O tráfico atlântico visto da África",
+            "d": "Cerca de 12,5 milhões de pessoas foram embarcadas para as Américas. Lovejoy sustenta que o tráfico transformou as sociedades africanas; Thornton vê elites que negociavam com instituições que já existiam.",
+            "onde": "Lovejoy, cap. 3 e cap. 4, 'A escravização dos africanos, 1600-1800'; Thornton, caps. 3 e 4; História geral da África, vol. V, cap. 4",
+            "fazer": "No SlaveVoyages, filtre as viagens que desembarcaram no Brasil entre 1801 e 1850 e monte um gráfico por região de embarque. Explique a mudança depois de 1831.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "SlaveVoyages",
+                "a": "Rice University e parceiros",
+                "url": "https://www.slavevoyages.org/",
+                "nota": "Base com mais de 36 mil viagens negreiras e estimativas totais."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Interesting Narrative of the Life of Olaudah Equiano",
+                "a": "Olaudah Equiano",
+                "ano": 1789,
+                "url": "https://www.gutenberg.org/ebooks/15399",
+                "nota": "Autobiografia de um ex-escravizado; o lugar de nascimento do autor é discutido."
+              },
+              {
+                "tipo": "aula",
+                "t": "W4 S1 The Slave Trades",
+                "a": "Wheeler Institute",
+                "url": "https://www.youtube.com/watch?v=V2S7fo2uOAY",
+                "nota": "Volume, fases e regiões dos quatro tráficos de escravos a partir da África."
+              }
+            ]
+          },
+          {
+            "id": "hist-africa-8",
+            "t": "O século XIX antes da conquista",
+            "d": "Jihads criaram novos Estados no Sahel, o Mfecane redesenhou o sul, e o fim do tráfico atlântico coincidiu com mais escravidão dentro do continente, ligada à exportação de óleo de palma, cravo e amendoim.",
+            "onde": "Vol. VI, cap. 4, 'A abolição do tráfico de escravos', cap. 5 (Mfecane) e cap. 22, 'O califado de Sokoto e o Borno'; Lovejoy, caps. 7 a 9",
+            "fazer": "Escreva duas páginas respondendo: por que a abolição do tráfico no Atlântico aumentou o uso de escravos na África Ocidental?"
+          },
+          {
+            "id": "hist-africa-9",
+            "t": "Partilha, resistência e economia colonial",
+            "d": "Entre 1880 e 1914 quase todo o continente foi ocupado. Houve guerra, negociação e colaboração, e o peso econômico e político do colonialismo é avaliado de formas opostas.",
+            "onde": "Vol. VII, cap. 2 (partilha), cap. 3 (iniciativas e resistência) e cap. 30, 'O colonialismo na África: impacto e significação'",
+            "fazer": "Leia os artigos 34 e 35 da Ata de Berlim. O que precisava ser feito para reivindicar um território e quem não foi consultado?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "General Act of the Berlin Conference on West Africa",
+                "a": "Arquivo de documentos de Brian Loveman (San Diego State University)",
+                "ano": 1885,
+                "url": "https://loveman.sdsu.edu/docs/1885GeneralActBerlinConference.pdf",
+                "nota": "Texto da ata em inglês."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Conflito e conexão: repensando a história colonial da África",
+                "a": "Frederick Cooper",
+                "ano": 2008,
+                "url": "https://doi.org/10.22456/1983-201X.6739",
+                "nota": "Crítica à oposição simples entre dominação e resistência. Leitura da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-africa-10",
+            "t": "Independências e o que veio depois",
+            "d": "Entre 1951 e 1990 quase todas as colônias viraram países, com negociação em alguns casos e guerra longa em outros. Os novos governos herdaram fronteiras, dívidas e economias voltadas para fora.",
+            "onde": "Vol. VIII, cap. 5, 'Procurai primeiramente o reino político', cap. 15 (construção da nação) e cap. 25, 'Pan-africanismo e libertação'",
+            "fazer": "Compare Gana e Angola em quatro pontos: data, forma da independência, potência colonial e primeiros dez anos de governo.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Freedom Charter",
+                "a": "South African History Online",
+                "ano": 1955,
+                "url": "https://www.sahistory.org.za/article/freedom-charter",
+                "nota": "O programa adotado em Kliptown contra o apartheid."
+              },
+              {
+                "tipo": "aula",
+                "t": "W8 S1 Decolonisation and independence",
+                "a": "Wheeler Institute",
+                "url": "https://www.youtube.com/watch?v=CKDHU9oNTI0",
+                "nota": "As explicações para o ritmo e a forma das independências."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0649",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/ProgramaFLH0649-HistdaAfrica20252_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/ProgramaFLH0649MarcosAlmeida_Ementa_20252_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Disciplina%20FLH0649%20%5BZacarias%20Chambe%5D.pdf",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hh.html",
+          "https://ocw.mit.edu/courses/21h-165-modern-african-history-spring-2019/",
+          "https://commons.wikimedia.org/wiki/File:Hist%C3%B3ria_geral_da_%C3%81frica,_VII-_%C3%81frica_sob_domina%C3%A7%C3%A3o_colonial,_1880-1935.pdf",
+          "https://doi.org/10.1017/cbo9781139014946",
+          "https://doi.org/10.1017/cbo9780511800276"
+        ]
+      },
+      {
+        "id": "hist-indigena",
+        "titulo": "História indígena e América antiga",
+        "resumo": "Milhares de anos de história do continente e cinco séculos de conquista, resistência e política indígena, com o Brasil no centro.",
+        "fontes": [
+          {
+            "t": "Os índios na história do Brasil",
+            "a": "Maria Regina Celestino de Almeida",
+            "tipo": "livro",
+            "isbn": "9788522508945",
+            "nota": "FGV de Bolso, 2010. Síntese curta da historiografia que trata os indígenas como agentes."
+          },
+          {
+            "t": "Sob os tempos do equinócio: oito mil anos de história na Amazônia central",
+            "a": "Eduardo Góes Neves",
+            "tipo": "livro",
+            "isbn": "9788571260702",
+            "nota": "Ubu e Edusp, 2022. Arqueologia da Amazônia escrita para leitores de fora da área."
+          },
+          {
+            "t": "Negros da terra: índios e bandeirantes nas origens de São Paulo",
+            "a": "John Manuel Monteiro",
+            "tipo": "livro",
+            "isbn": "9788535933000",
+            "nota": "Companhia das Letras, nova edição. Mudou a leitura das bandeiras ao colocar o trabalho indígena no centro."
+          },
+          {
+            "t": "Sete mitos da conquista espanhola",
+            "a": "Matthew Restall",
+            "tipo": "livro",
+            "isbn": "9788520006887",
+            "nota": "Civilização Brasileira, 2006."
+          },
+          {
+            "t": "História da América Latina, vol. 1: América Latina colonial",
+            "a": "Leslie Bethell (org.)",
+            "tipo": "livro",
+            "isbn": "9788531404122",
+            "nota": "Edusp. Os capítulos 1 a 5 tratam da América antes e durante a conquista."
+          },
+          {
+            "t": "História dos índios no Brasil",
+            "a": "Manuela Carneiro da Cunha (org.)",
+            "tipo": "livro",
+            "isbn": "9788571642607",
+            "nota": "Companhia das Letras e Fapesp, 1992. Procure em biblioteca universitária. Indicado pela USP."
+          },
+          {
+            "t": "A queda do céu: palavras de um xamã yanomami",
+            "a": "Davi Kopenawa e Bruce Albert",
+            "tipo": "livro",
+            "isbn": "9788535926200",
+            "nota": "Companhia das Letras, 2015. Testemunho, cosmologia e crítica do mundo dos brancos."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-indigena-1",
+            "t": "Quem conta a história indígena",
+            "d": "Por muito tempo os indígenas apareceram como gente do passado que sumiria aos poucos. Desde os anos 1990 a pesquisa trata de suas escolhas políticas, e autores indígenas entraram na conversa.",
+            "onde": "Almeida, cap. 1; História dos índios no Brasil, 'Introdução a uma história indígena' (p. 9-24); A queda do céu, 'Palavras dadas'",
+            "fazer": "Pegue um livro didático que você usou, ou um disponível no PNLD, e liste em que capítulos os indígenas aparecem e de que século em diante somem. Escreva meia página sobre o efeito disso.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Armas e armadilhas: história e resistência dos índios",
+                "a": "John Manuel Monteiro",
+                "ano": 1999,
+                "url": "https://artepensamento.ims.com.br/item/armas-e-armadilhas",
+                "nota": "Ensaio sobre como a historiografia apagou os indígenas. Leitura da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-indigena-2",
+            "t": "O povoamento da América",
+            "d": "As datas recuam à medida que aparecem novos sítios, e a discussão envolve genética, geologia e o que conta como ferramenta. Há também o problema político de falar em pré-história.",
+            "onde": "Neves, cap. 2, 'O começo: as primeiras evidências da presença indígena'; OpenStax World History, vol. 1, seção 8.1",
+            "fazer": "Monte uma tabela com quatro sítios antigos das Américas: local, data proposta, tipo de evidência e principal objeção.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Arqueologia do povoamento inicial da América ou História Antiga da América: quão antigo pode ser um Novo Mundo?",
+                "a": "Lucas Bueno",
+                "ano": 2019,
+                "url": "https://doi.org/10.1590/1981.81222019000200011",
+                "nota": "Revisão das evidências e crítica do termo pré-história. Leitura da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-indigena-3",
+            "t": "Amazônia: floresta habitada e transformada",
+            "d": "Terras pretas, montículos e grandes aldeias mostram populações densas que manejaram a floresta. O tamanho dessas populações e o alcance do manejo continuam em debate.",
+            "onde": "Neves, cap. 3, 'Paisagens em construção', cap. 4, 'Montículos, terras pretas e cemitérios', e cap. 5, 'Guerra e paz na virada do milênio'",
+            "fazer": "Escreva duas páginas sobre a questão: que evidências separam uma floresta manejada de uma floresta intocada? Use pelo menos três exemplos de Neves."
+          },
+          {
+            "id": "hist-indigena-4",
+            "t": "Mesoamérica",
+            "d": "Olmecas, maias, Teotihuacan e mexicas criaram cidades, calendários e escrita ao longo de três mil anos. O chamado império asteca era uma aliança de três cidades que cobrava tributos de muitas outras.",
+            "onde": "Bethell, vol. 1, cap. 1, 'A Mesoamérica antes de 1519', de Miguel León-Portilla; OpenStax World History, vol. 1, seções 8.2 e 8.3",
+            "fazer": "Faça uma linha do tempo de Teotihuacan, das cidades maias e de Tenochtitlan. Marque ao lado o que acontecia no Mediterrâneo em cada data."
+          },
+          {
+            "id": "hist-indigena-5",
+            "t": "Andes",
+            "d": "O Estado inca integrou ecologias muito diferentes com estradas, depósitos e trabalho por turnos, e registrou contas em cordões com nós, os quipos.",
+            "onde": "Bethell, vol. 1, cap. 2, 'As sociedades andinas anteriores a 1532', de John Murra",
+            "fazer": "Escolha cinco desenhos da crônica de Guaman Poma sobre o governo inca e descreva o que cada um informa. Depois diga a quem o autor escrevia e o que queria obter.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "El primer nueva corónica y buen gobierno",
+                "a": "Felipe Guaman Poma de Ayala (Biblioteca Real da Dinamarca)",
+                "ano": 1615,
+                "url": "https://poma.kb.dk/permalink/2006/poma/info/en/frontpage.htm",
+                "nota": "O manuscrito completo, com os desenhos, transcrição e notas."
+              }
+            ]
+          },
+          {
+            "id": "hist-indigena-6",
+            "t": "A conquista espanhola e seus aliados",
+            "d": "A versão de poucos espanhóis que derrubaram impérios vem dos próprios conquistadores. Restall põe em primeiro plano os aliados indígenas, os africanos e as epidemias.",
+            "onde": "Restall, caps. 1, 3 e 5 (homens excepcionais, guerreiros invisíveis, Malinche); Bethell, vol. 1, cap. 5, 'Os índios e a conquista espanhola', de Nathan Wachtel",
+            "fazer": "Compare a chegada de Cortés a Tenochtitlan no livro 12 do Códice Florentino com a segunda carta de Cortés. Em que fatos as duas versões concordam?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Digital Florentine Codex, livro 12",
+                "a": "Bernardino de Sahagún e autores nahuas (Getty)",
+                "ano": 1577,
+                "url": "https://florentinecodex.getty.edu/book/12",
+                "nota": "A conquista do México em náuatle e espanhol, com traduções para o inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-indigena-7",
+            "t": "Tupis, franceses e portugueses na costa",
+            "d": "Na costa do Brasil a colonização dependeu de alianças com grupos tupis que tinham suas próprias guerras. A guerra e as epidemias mudaram quem era aliado e quem era inimigo.",
+            "onde": "Bethell, vol. 1, cap. 3, 'Os índios do Brasil em 1500', de John Hemming; Monteiro, cap. 1, 'A transformação de São Paulo indígena'; Almeida, caps. 2 e 3",
+            "fazer": "Desenhe um mapa da costa por volta de 1560 com os principais grupos indígenas e suas alianças com portugueses e franceses. Use setas para as guerras.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "História do Brasil Colonial I, programas 1 a 3: América indígena",
+                "a": "USP e Univesp TV",
+                "url": "https://www.youtube.com/watch?v=l4683aqImi0",
+                "nota": "Aulas gravadas do curso da USP; os três programas são sequenciais."
+              }
+            ]
+          },
+          {
+            "id": "hist-indigena-8",
+            "t": "Trabalho, aldeias e legislação colonial",
+            "d": "A Coroa distinguia índios livres aldeados de índios que podiam ser escravizados em guerra justa. Nas aldeias, muitos usaram a lei para defender terras e postos.",
+            "onde": "História dos índios no Brasil, 'Índios livres e índios escravos', de Beatriz Perrone-Moisés (p. 115-132); Monteiro, 'Senhores e índios' (p. 154-187 da edição de 1994); Almeida, cap. 4",
+            "fazer": "Escreva um parágrafo para cada pergunta: o que era guerra justa, o que era resgate, e como um aldeado podia recorrer à Justiça? Cite uma lei em cada resposta.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Poder colonial e etnicidade no Chile: territorialização e reestruturação entre os Mapuche da época colonial",
+                "a": "Guillaume Boccara",
+                "ano": 2007,
+                "url": "https://doi.org/10.1590/S1413-77042007000200005",
+                "nota": "Um povo que manteve a autonomia frente à Espanha. Leitura da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-indigena-9",
+            "t": "Do Diretório ao Império",
+            "d": "O Diretório pombalino quis transformar aldeados em súditos comuns. No século XIX a disputa passou do trabalho para a terra, enquanto a literatura fazia do índio um símbolo nacional.",
+            "onde": "Almeida, caps. 5 e 6",
+            "fazer": "Leia a seção do artigo sobre a invisibilidade dos índios e responda em uma página: quem ganhava com a declaração de que uma aldeia já não tinha índios?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Os índios na história do Brasil no século XIX: da invisibilidade ao protagonismo",
+                "a": "Maria Regina Celestino de Almeida",
+                "ano": 2013,
+                "url": "https://doi.org/10.20949/rhhj.v1i2.39",
+                "nota": "Como a historiografia recente leu petições e processos de terra."
+              }
+            ]
+          },
+          {
+            "id": "hist-indigena-10",
+            "t": "Século XX e Constituição de 1988",
+            "d": "Da tutela do SPI e da Funai ao reconhecimento dos direitos originários sobre as terras, a mudança passou pela organização indígena na Constituinte.",
+            "onde": "A queda do céu, cap. 13, 'O tempo da estrada', cap. 15, 'Comedores de terra', e cap. 16, 'O ouro canibal'; Constituição de 1988, artigos 231 e 232",
+            "fazer": "Leia os artigos 231 e 232 e assista ao discurso de Ailton Krenak na Constituinte. Que argumento do discurso aparece no texto da lei?",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Índio cidadão? Grito 3: Ailton Krenak",
+                "a": "Ailton Krenak",
+                "ano": 1987,
+                "url": "https://www.youtube.com/watch?v=kWMHiwdbM_Q",
+                "nota": "O discurso na Assembleia Nacional Constituinte."
+              },
+              {
+                "tipo": "artigo",
+                "t": "As raízes de uma planta que hoje é o Brasil: os índios e o Estado-Nação na era Vargas",
+                "a": "Seth Garfield",
+                "ano": 2000,
+                "url": "https://doi.org/10.1590/S0102-01882000000100002",
+                "nota": "Leitura da USP sobre o indigenismo do Estado Novo."
+              },
+              {
+                "tipo": "texto",
+                "t": "Constituição da República Federativa do Brasil",
+                "a": "Planalto",
+                "ano": 1988,
+                "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+                "nota": "Texto atualizado; o capítulo dos índios está no título VIII."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0800",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/00%20-%20Hist%C3%B3ria%20ind%C3%ADgena%20-%20programa%202026%20-%20sem%20datas.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/programa%201%20semestre%202025-sem%20datas%20%281%29_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Hist%C3%B3ria%20Ind%C3%ADgena%20-%20Prof.%20Gustavo%20Velloso%20%282026.2%29.pdf",
+          "https://www.edusp.com.br/wp-content/uploads/2022/07/sum%C3%A1rio_sob_os_tempos_equinocio_1.pdf",
+          "https://www.edusp.com.br/wp-content/uploads/2018/02/9788531404122.pdf"
+        ]
+      },
+      {
+        "id": "hist-moderna",
+        "titulo": "História moderna",
+        "resumo": "De 1450 a 1789: humanismo, reformas, caça às bruxas, crise do século XVII, revoluções inglesas e Luzes, com a Europa ligada ao resto do mundo.",
+        "fontes": [
+          {
+            "t": "Early Modern Europe, 1450–1789",
+            "a": "Merry Wiesner-Hanks",
+            "tipo": "livro",
+            "isbn": "9781009184649",
+            "nota": "Cambridge, 3ª edição (2022). Cobre vida cotidiana, política, religião e economia, com um capítulo sobre a Europa no mundo em cada metade do período."
+          },
+          {
+            "t": "A época moderna",
+            "a": "André de Melo Araújo e outros (orgs.)",
+            "tipo": "livro",
+            "isbn": "9788532669940",
+            "nota": "Vozes, 2024. Manual de professores brasileiros, usado na USP."
+          },
+          {
+            "t": "O queijo e os vermes",
+            "a": "Carlo Ginzburg",
+            "tipo": "livro",
+            "isbn": "9788535908107",
+            "nota": "Companhia de Bolso. O processo de um moleiro friulano na Inquisição, modelo da micro-história."
+          },
+          {
+            "t": "Linhagens do Estado absolutista",
+            "a": "Perry Anderson",
+            "tipo": "livro",
+            "isbn": "9788539306558",
+            "nota": "Unesp. Interpretação marxista clássica do absolutismo."
+          },
+          {
+            "t": "World History, Volume 2: from 1400",
+            "a": "OpenStax",
+            "tipo": "livro",
+            "isbn": "9781711471433",
+            "url": "https://openstax.org/details/books/world-history-volume-2",
+            "livre": true,
+            "nota": "Caps. 2, 5 e 7. Manual aberto, em inglês."
+          },
+          {
+            "t": "HIST 202: European Civilization, 1648–1945",
+            "a": "John Merriman (Open Yale Courses)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/history/hist-202",
+            "livre": true,
+            "nota": "As aulas 1 a 5 cobrem o fim do período moderno."
+          },
+          {
+            "t": "HIST 251: Early Modern England",
+            "a": "Keith Wrightson (Open Yale Courses)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/history/hist-251",
+            "livre": true,
+            "nota": "Sociedade, religião e política na Inglaterra dos Tudor e Stuart."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-moderna-1",
+            "t": "O que foi a época moderna",
+            "d": "Moderno é um rótulo que os próprios humanistas ajudaram a criar ao inventar uma Idade Média. Onde começa e termina o período depende do que se escolhe medir.",
+            "onde": "Wiesner-Hanks, introdução e cap. 1, 'Europe in the world of 1450'",
+            "fazer": "Monte três cronologias curtas do período: uma política, uma econômica e uma feita a partir do Império Otomano ou da China. Compare as datas de início.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "O que foi a Época Moderna?",
+                "a": "Luís Filipe Silvério Lima (Canal História USP)",
+                "url": "https://www.youtube.com/watch?v=LCLaCSXZYQc",
+                "nota": "Entrevista indicada no programa da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-moderna-2",
+            "t": "Renascimento e humanismo",
+            "d": "Burckhardt viu na Itália o nascimento do indivíduo moderno. A historiografia posterior mostrou continuidades com a Idade Média e perguntou quem ficou de fora, a começar pelas mulheres.",
+            "onde": "Wiesner-Hanks, cap. 4 (vida cultural e intelectual, 1450-1600); Burckhardt, partes 1 e 2; A época moderna, p. 345-375 (Renascimento e humanismo)",
+            "fazer": "Leia os capítulos XV a XVIII e XXV de O príncipe. Que conselhos contrariam os espelhos de príncipes medievais? Cite três passagens.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Civilisation of the Renaissance in Italy",
+                "a": "Jacob Burckhardt",
+                "ano": 1860,
+                "url": "https://www.gutenberg.org/ebooks/2074",
+                "nota": "Tradução inglesa em domínio público. Há edição brasileira da Companhia de Bolso."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Prince",
+                "a": "Nicolau Maquiavel",
+                "ano": 1532,
+                "url": "https://www.gutenberg.org/ebooks/1232",
+                "nota": "Tradução inglesa em domínio público."
+              }
+            ]
+          },
+          {
+            "id": "hist-moderna-3",
+            "t": "As reformas religiosas",
+            "d": "Lutero partiu de uma disputa acadêmica sobre indulgências. Príncipes, cidades e camponeses deram usos diferentes à mensagem, e Roma respondeu com reforma e disciplina próprias.",
+            "onde": "Wiesner-Hanks, cap. 5 (reforma e consolidação religiosa, 1450-1600); HIST 251, aula 8, 'Reformation and Division'",
+            "fazer": "Leia as 95 teses e agrupe-as por assunto. Quantas atacam as indulgências, quantas o papa, e quantas o papa diretamente?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Disputation on the Power and Efficacy of Indulgences",
+                "a": "Martinho Lutero",
+                "ano": 1517,
+                "url": "https://www.gutenberg.org/ebooks/274",
+                "nota": "As 95 teses em inglês."
+              },
+              {
+                "tipo": "texto",
+                "t": "Concerning Christian Liberty",
+                "a": "Martinho Lutero",
+                "ano": 1520,
+                "url": "https://www.gutenberg.org/ebooks/1911",
+                "nota": "O tratado sobre a liberdade do cristão, leitura da USP. Há edição brasileira da Unesp."
+              }
+            ]
+          },
+          {
+            "id": "hist-moderna-4",
+            "t": "Impérios ibéricos e conexões globais",
+            "d": "Portugueses entraram num Índico já cheio de mercadores, e a prata americana acabou em boa parte na China. A Europa de 1500 era uma região entre outras.",
+            "onde": "Wiesner-Hanks, cap. 7, 'Europe in the world, 1450–1600'; OpenStax World History, vol. 2, seções 2.2 (Malaca), 5.2 (travessia do Atlântico) e 5.3 (economia mercantilista)",
+            "fazer": "Leia o relato da chegada de Vasco da Gama a Calicute. O que os portugueses tinham a oferecer e por que causou riso? Reescreva a cena do ponto de vista de um mercador local.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Vasco da Gama: Round Africa to India, 1497–1498",
+                "a": "Modern History Sourcebook (Fordham)",
+                "ano": 1498,
+                "url": "https://sourcebooks.fordham.edu/mod/1497degama.asp",
+                "nota": "Trechos do diário de bordo em inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-moderna-5",
+            "t": "Cultura popular e Inquisição",
+            "d": "Menocchio, moleiro que leu uma dúzia de livros e imaginou o mundo surgindo como um queijo, só é conhecido porque foi julgado. A fonte é o registro de quem o perseguiu.",
+            "onde": "Ginzburg, prefácio e caps. 1 (Menocchio), 24 (cultura escrita e cultura oral), 25 (O caos), 46 (Primeira sentença) e 51 (Segundo processo)",
+            "fazer": "Liste o que Ginzburg prova com documentos, o que deduz e o que supõe. Escreva um parágrafo sobre o salto mais arriscado do livro."
+          },
+          {
+            "id": "hist-moderna-6",
+            "t": "A caça às bruxas",
+            "d": "Dezenas de milhares de pessoas foram executadas, a maioria mulheres. Federici liga a perseguição à formação do capitalismo; Levack e outros historiadores dão mais peso ao direito, à religião e às crises locais.",
+            "onde": "HIST 251, aula 14, 'Witchcraft and Magic'; Levack, The Witch-Hunt in Early Modern Europe, caps. 3 (fundamentos jurídicos) e 5 (contexto social); Wiesner-Hanks, cap. 11",
+            "fazer": "Escreva duas páginas: por que a perseguição foi intensa em algumas regiões e quase ausente em outras? Teste a resposta com a Inglaterra e um território alemão.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Witch-Hunt in Early Modern Europe",
+                "a": "Brian Levack",
+                "ano": 2015,
+                "url": "https://doi.org/10.4324/9781315685526",
+                "nota": "Síntese mais usada sobre o assunto, 4ª edição; página da editora, com sumário."
+              }
+            ]
+          },
+          {
+            "id": "hist-moderna-7",
+            "t": "O Estado absolutista em debate",
+            "d": "Anderson descreve o absolutismo como reorganização do poder da nobreza. Pesquisas mais recentes mostram reis que governavam negociando, e discutem se o conceito ainda serve.",
+            "onde": "Anderson, parte I, cap. 1, 'O Estado absolutista no Ocidente'; HIST 202, aula 2, 'Absolutism and the State'; Wiesner-Hanks, cap. 9",
+            "fazer": "Resuma em uma página a tese de Anderson e em outra a posição de Cosandey. Que evidência faria você mudar de lado?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Absolutismo: um conceito não substituído",
+                "a": "Fanny Cosandey",
+                "ano": 2023,
+                "url": "https://doi.org/10.1590/2237-101x02405417",
+                "nota": "Balanço do debate em português. Leitura da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-moderna-8",
+            "t": "A crise do século XVII",
+            "d": "Guerra, fome, revolta e queda de população atingiram lugares distantes ao mesmo tempo. Hobsbawm e Trevor-Roper explicaram a crise por caminhos diferentes, e há quem duvide de que tenha sido uma só.",
+            "onde": "Wiesner-Hanks, caps. 9 e 12; HIST 202, aula 3, 'Dutch and British Exceptionalism'",
+            "fazer": "Leia os artigos iniciais da Paz de Vestfália e anote o que dizem sobre religião e sobre os direitos dos príncipes. A ideia de que ali nasceu o Estado soberano está no texto?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Treaty of Westphalia",
+                "a": "Avalon Project (Yale)",
+                "ano": 1648,
+                "url": "https://avalon.law.yale.edu/17th_century/westphal.asp",
+                "nota": "Tradução inglesa do tratado de Münster."
+              },
+              {
+                "tipo": "palestra",
+                "t": "In Our Time: The Thirty Years War",
+                "a": "BBC Radio 4",
+                "ano": 2018,
+                "url": "https://www.bbc.com/audio/play/m0001fv2",
+                "nota": "Três especialistas discutem causas e efeitos. Indicado pela USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-moderna-9",
+            "t": "As revoluções inglesas",
+            "d": "Entre 1640 e 1689 a Inglaterra executou um rei, foi república e terminou com uma monarquia limitada pelo Parlamento. A disputa é se foi revolução social, guerra de religião ou crise de três reinos.",
+            "onde": "HIST 251, aulas 20, 'Constitutional Revolution and Civil War', e 21, 'Regicide and Republic'; A época moderna, p. 587-612 (as Ilhas Britânicas)",
+            "fazer": "Leia o Bill of Rights de 1689 e separe as cláusulas que limitam o rei das que tratam da sucessão. O que o texto diz sobre os súditos católicos?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "English Bill of Rights",
+                "a": "Avalon Project (Yale)",
+                "ano": 1689,
+                "url": "https://avalon.law.yale.edu/17th_century/england.asp",
+                "nota": "Texto integral."
+              }
+            ]
+          },
+          {
+            "id": "hist-moderna-10",
+            "t": "Luzes e esfera pública",
+            "d": "Jornais, cafés, academias e livros proibidos criaram um público que julgava o governo. A questão em aberto é o que essa leitura teve a ver com 1789.",
+            "onde": "HIST 202, aula 5, 'The Enlightenment and the Public Sphere'; Wiesner-Hanks, cap. 10; OpenStax World History, vol. 2, seções 7.1 e 7.2",
+            "fazer": "Escolha o capítulo 7 do livro IV de A riqueza das nações e responda em duas páginas: Smith critica as colônias por razões morais, econômicas ou ambas?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+                "a": "Adam Smith",
+                "ano": 1776,
+                "url": "https://www.gutenberg.org/ebooks/3300",
+                "nota": "Livro IV, capítulo 7, 'Of Colonies'."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0231",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Programa%20-%20Hist%C3%B3ria%20Moderna%202027.1.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/ProgramaFLH0231HistModerna-Prof-Henrique_0%202026_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/FLH232%20Moderna%20II%202024%20%281%29.pdf",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hh.html",
+          "https://doi.org/10.1017/9781009160797",
+          "https://ocw.mit.edu/courses/21h-141-renaissance-to-revolution-europe-1300-1800-spring-2015/"
+        ]
+      },
+      {
+        "id": "hist-americacol",
+        "titulo": "América colonial",
+        "resumo": "Espanhóis, ingleses, franceses e holandeses nas Américas: conquista, prata, plantations, escravidão e as crises do século XVIII.",
+        "fontes": [
+          {
+            "t": "História da América Latina, vol. 1: América Latina colonial",
+            "a": "Leslie Bethell (org.)",
+            "tipo": "livro",
+            "isbn": "9788531404122",
+            "nota": "Edusp. Conquista, governo e Igreja."
+          },
+          {
+            "t": "História da América Latina, vol. 2: América Latina colonial",
+            "a": "Leslie Bethell (org.)",
+            "tipo": "livro",
+            "isbn": "9788531404979",
+            "nota": "Edusp. População, minas, fazendas, cidades e vida intelectual."
+          },
+          {
+            "t": "Empires of the Atlantic World: Britain and Spain in America, 1492–1830",
+            "a": "J. H. Elliott",
+            "tipo": "livro",
+            "isbn": "9780300123999",
+            "nota": "Yale. Comparação sistemática entre os dois impérios."
+          },
+          {
+            "t": "Capitalismo e escravidão",
+            "a": "Eric Williams",
+            "tipo": "livro",
+            "isbn": "9788535920505",
+            "nota": "Companhia das Letras, 2012. Tese de 1944 que ainda organiza o debate sobre escravidão e indústria."
+          },
+          {
+            "t": "Brevíssima relação da destruição das Índias",
+            "a": "Bartolomé de Las Casas",
+            "tipo": "livro",
+            "isbn": "9788532675675",
+            "nota": "Vozes. Denúncia escrita para convencer o rei; leia como prova e como propaganda."
+          },
+          {
+            "t": "HIST 116: The American Revolution",
+            "a": "Joanne Freeman (Open Yale Courses)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/history/hist-116",
+            "livre": true,
+            "nota": "As primeiras aulas tratam da vida nas colônias inglesas."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-americacol-1",
+            "t": "Descoberta, invenção ou conquista",
+            "d": "Colombo morreu convencido de ter chegado à Ásia. A ideia de um continente novo foi construída depois, e cada palavra usada para 1492 carrega uma interpretação.",
+            "onde": "Bethell, vol. 1, cap. 4, 'A conquista espanhola e a colonização da América', de J. H. Elliott; Elliott, cap. 1, 'Intrusion and Empire'",
+            "fazer": "Leia os trechos do diário de Colombo sobre 11 e 12 de outubro de 1492. Marque o que ele viu, o que esperava ver e o que já planejava fazer.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Christopher Columbus: Extracts from Journal",
+                "a": "Medieval Sourcebook (Fordham)",
+                "ano": 1492,
+                "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+                "nota": "Em inglês. O original se perdeu; o texto vem do resumo de Las Casas."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacol-2",
+            "t": "A conquista era legítima?",
+            "d": "O Requerimento era lido em espanhol a quem não entendia espanhol. Dentro da própria Espanha, Las Casas, Vitoria e Sepúlveda discordaram sobre guerra, conversão e direito.",
+            "onde": "Las Casas, Brevíssima relação, prólogo e capítulos sobre a Hispaniola e a Nova Espanha; Elliott, cap. 3, \"Confronting American Peoples\"",
+            "fazer": "Reconstrua o argumento do Requerimento em cinco premissas. Depois escreva a resposta de um cacique que tivesse um bom tradutor.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Requerimiento",
+                "a": "National Humanities Center",
+                "ano": 1510,
+                "url": "https://nationalhumanitiescenter.org/pds/amerbegin/contact/text7/requirement.pdf",
+                "nota": "Tradução inglesa com introdução."
+              },
+              {
+                "tipo": "texto",
+                "t": "A Brief Account of the Destruction of the Indies",
+                "a": "Bartolomé de Las Casas",
+                "ano": 1552,
+                "url": "https://www.gutenberg.org/ebooks/20321",
+                "nota": "Tradução inglesa antiga, em domínio público."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacol-3",
+            "t": "A catástrofe demográfica",
+            "d": "A população indígena caiu de forma brutal no século XVI. Os números anteriores a 1492 são estimativas muito distantes entre si, e as causas somam doença, guerra, trabalho forçado e fome.",
+            "onde": "Bethell, vol. 1, 'Nota sobre as populações americanas às vésperas das invasões europeias' (p. 129), e vol. 2, cap. 1, de Nicolás Sánchez-Albornoz",
+            "fazer": "Faça uma tabela com as estimativas para o México central citadas por dois autores. Explique por que diferem tanto e o que nenhuma delas põe em dúvida.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Megadrought and Megadeath in 16th Century Mexico",
+                "a": "Rodolfo Acuna-Soto e outros",
+                "ano": 2002,
+                "url": "https://wwwnc.cdc.gov/eid/article/8/4/01-0175_article",
+                "nota": "Relaciona as epidemias de 1545 e 1576 no México à seca e discute se a doença era europeia. Em inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacol-4",
+            "t": "Governar à distância",
+            "d": "Vice-reis, audiências e cabildos dividiam poder e se vigiavam. Ordens demoravam meses e muitas eram acatadas sem ser cumpridas.",
+            "onde": "Bethell, vol. 1, cap. 7, 'A Espanha e a América nos séculos XVI e XVII'; Elliott, cap. 5, 'Crown and Colonists'",
+            "fazer": "Desenhe o organograma do governo da Nova Espanha, do rei ao povoado indígena. Compare com o de Massachusetts em meia página."
+          },
+          {
+            "id": "hist-americacol-5",
+            "t": "Potosí: prata e trabalho",
+            "d": "A montanha de prata dos Andes ligou o trabalho por turnos dos indígenas ao comércio de Sevilha e Manila. A mita convivia com trabalhadores que vendiam minério por conta própria.",
+            "onde": "Bethell, vol. 2, cap. 3, 'A mineração na América espanhola colonial', de Peter Bakewell, e cap. 6, de Murdo MacLeod; vol. 1, cap. 8 (comércio atlântico)",
+            "fazer": "Trace o percurso de uma barra de prata de Potosí até a Ásia. Em cada parada, anote quem ficava com uma parte do valor.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Trabajadores indígenas mineros en el Cerro Rico de Potosí",
+                "a": "Paula Zagalsky",
+                "ano": 2014,
+                "url": "https://doi.org/10.5007/1984-9222.2014v6n12p55",
+                "nota": "As práticas dos trabalhadores nas minas. Leitura da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacol-6",
+            "t": "Fazendas, cidades e castas",
+            "d": "A hacienda cresceu onde havia mercado para abastecer. Nas cidades, a hierarquia de cor existia na lei e nas pinturas, e era contornada no dia a dia.",
+            "onde": "Bethell, vol. 2, cap. 2 (cidades), cap. 4 (hacienda na Nova Espanha) e cap. 5 (América do Sul rural); Elliott, cap. 6, 'The Ordering of Society'",
+            "fazer": "Assista ao vídeo sobre a série de Clapera e descreva duas cenas. Que regra social cada quadro tenta fixar e para quem foi pintado?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Orgulho e ansiedade na Nova Espanha: pinturas de casta de Francisco Clapera",
+                "a": "Smarthistory",
+                "url": "https://www.youtube.com/watch?v=Opdr_qnGPcw",
+                "nota": "Análise curta de um conjunto completo de dezesseis pinturas."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacol-7",
+            "t": "Povos indígenas sob domínio espanhol e a Igreja",
+            "d": "As comunidades reorganizaram terras, governo e santos para sobreviver dentro do império. A Igreja controlava registro, escola e boa parte do crédito.",
+            "onde": "Bethell, vol. 2, cap. 7, 'As sociedades indígenas sob o domínio espanhol', de Charles Gibson; vol. 1, cap. 12 (a Igreja); Elliott, cap. 7, 'America as Sacred Space'",
+            "fazer": "Escreva duas páginas: o que mudou e o que continuou na vida de um povoado do México central entre 1519 e 1650? Organize por terra, governo e religião."
+          },
+          {
+            "id": "hist-americacol-8",
+            "t": "Açúcar e escravidão no Caribe",
+            "d": "Barbados, Jamaica e São Domingos viraram fábricas de açúcar movidas por africanos escravizados. Williams ligou esses lucros à indústria inglesa, e a medida desse vínculo é debatida até hoje.",
+            "onde": "Williams, cap. 1, 'A origem da escravidão negra', e cap. 5, 'A indústria britânica e o comércio triangular'",
+            "fazer": "Leia o Código Negro e separe os artigos que protegem o escravizado dos que o punem. Que situações reais os artigos de punição revelam?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Code Noir",
+                "a": "Center for History and New Media (George Mason University)",
+                "ano": 1685,
+                "url": "https://revolution.chnm.org/d/335",
+                "nota": "Edito de Luís XIV sobre a escravidão nas colônias francesas."
+              },
+              {
+                "tipo": "artigo",
+                "t": "O Atlântico escravista: açúcar, escravos e engenhos",
+                "a": "Joseph C. Miller",
+                "ano": 1997,
+                "url": "https://periodicos.ufba.br/index.php/afroasia/article/view/20946",
+                "nota": "Leitura da USP, em português."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacol-9",
+            "t": "As colônias inglesas da América do Norte",
+            "d": "A Virgínia começou com servos contratados e passou à escravidão hereditária e racial. Morgan pergunta como homens que viviam desse sistema formularam uma teoria da liberdade.",
+            "onde": "HIST 116, aula 2, 'Being a British Colonist'; Elliott, cap. 4 e cap. 9, 'Societies on the Move'",
+            "fazer": "Leia a lei de 1662 sobre os filhos de mulheres negras. O que ela muda em relação à regra inglesa e quem ganha com a mudança?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Negro womens children to serve according to the condition of the mother",
+                "a": "Encyclopedia Virginia",
+                "ano": 1662,
+                "url": "https://encyclopediavirginia.org/primary-documents/negro-womens-children-to-serve-according-to-the-condition-of-the-mother-1662/",
+                "nota": "Texto da lei com contexto."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Escravidão e liberdade: o paradoxo americano",
+                "a": "Edmund Morgan",
+                "ano": 2000,
+                "url": "https://doi.org/10.1590/S0103-40142000000100007",
+                "nota": "Tradução do ensaio clássico. Leitura da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacol-10",
+            "t": "Reformas bourbônicas e rebeliões",
+            "d": "A Coroa espanhola quis cobrar mais e controlar melhor. Nos Andes, a rebelião de Túpac Amaru começou em 1780 e deixou dezenas de milhares de mortos.",
+            "onde": "Bethell, vol. 1, cap. 9, 'A Espanha dos Bourbons e seu império americano', de D. A. Brading; Elliott, cap. 10, 'War and Reform', e cap. 11, 'Empires in Crisis'",
+            "fazer": "Compare as reformas espanholas e os impostos britânicos depois de 1763 em três pontos: motivo, quem foi atingido e reação. Por que só uma das crises levou logo à independência?",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "La rebelión de Túpac Amaru: entrevista",
+                "a": "Charles Walker e Manuel Burga (Lugar de la Memoria, Lima)",
+                "url": "https://www.youtube.com/watch?v=oQKFCu4ZT_I",
+                "nota": "Uma hora com o autor de um dos principais livros recentes sobre a rebelião. Em espanhol."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0643",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Programa%20Am%C3%A9rica%20Colonial%20-%20Marquese.docx%202026_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Gustavo%20Velloso%20-%20Hist%C3%B3ria%20da%20Am%C3%A9rica%20Colonial%20%282026.1%29%20%282%29.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/zeron%2026_0.pdf",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hh.html",
+          "https://www.edusp.com.br/wp-content/uploads/2018/02/9788531404122.pdf",
+          "https://www.edusp.com.br/wp-content/uploads/2018/02/9788531404979.pdf",
+          "https://doi.org/10.12987/9780300133554"
+        ]
+      },
+      {
+        "id": "hist-brasilcol",
+        "titulo": "Brasil colonial",
+        "resumo": "De 1500 à crise do sistema colonial: engenho, tráfico, sertão, ouro e as interpretações que disputam o sentido da colonização.",
+        "fontes": [
+          {
+            "t": "História do Brasil",
+            "a": "Boris Fausto",
+            "tipo": "livro",
+            "isbn": "9788531413520",
+            "nota": "Edusp. Manual de referência; serve também para Império e República."
+          },
+          {
+            "t": "Brasil: uma biografia",
+            "a": "Lilia Moritz Schwarcz e Heloisa Starling",
+            "tipo": "livro",
+            "isbn": "9788535925661",
+            "nota": "Companhia das Letras. Os capítulos 1 a 7 vão até a chegada da corte."
+          },
+          {
+            "t": "Segredos internos: engenhos e escravos na sociedade colonial",
+            "a": "Stuart Schwartz",
+            "tipo": "livro",
+            "isbn": "9788535941616",
+            "nota": "Companhia das Letras, nova edição. O estudo mais completo do engenho baiano."
+          },
+          {
+            "t": "O trato dos viventes: formação do Brasil no Atlântico Sul",
+            "a": "Luiz Felipe de Alencastro",
+            "tipo": "livro",
+            "isbn": "9788535900088",
+            "nota": "Companhia das Letras. Defende que o Brasil se formou fora do Brasil, junto com Angola."
+          },
+          {
+            "t": "O Antigo Regime nos trópicos: a dinâmica imperial portuguesa, séculos XVI a XVIII",
+            "a": "João Fragoso, Maria Fernanda Bicalho e Maria de Fátima Gouvêa (orgs.)",
+            "tipo": "livro",
+            "isbn": "9788520005644",
+            "nota": "Civilização Brasileira, 2001. Marco da leitura que critica a ideia de antigo sistema colonial."
+          },
+          {
+            "t": "Cultura e opulência do Brasil por suas drogas e minas",
+            "a": "André João Antonil",
+            "tipo": "texto",
+            "url": "https://digital.bbm.usp.br/handle/bbm/7461",
+            "livre": true,
+            "nota": "Publicado em 1711. Edição de 1837 digitalizada pela Biblioteca Brasiliana da USP."
+          },
+          {
+            "t": "História do Brasil Colonial I e II",
+            "a": "USP e Univesp TV",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHcBEu81oZa84rTzUW-IqId4",
+            "livre": true,
+            "nota": "Curso da graduação da USP gravado em aula. O link abre a primeira parte."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-brasilcol-1",
+            "t": "A expansão portuguesa e 1500",
+            "d": "Portugal chegou ao Brasil a caminho da Índia e levou três décadas para decidir ocupá-lo. A carta de Caminha só foi publicada no século XIX, quando o país procurava uma certidão de nascimento.",
+            "onde": "Fausto, cap. 1, 'As causas da expansão marítima e a chegada dos portugueses ao Brasil'; Schwarcz e Starling, cap. 1, 'Primeiro veio o nome'",
+            "fazer": "Leia a carta de Caminha e marque em três cores o que ele observou, o que interpretou por gestos e o que recomendou ao rei.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Carta a el-rei D. Manuel",
+                "a": "Pero Vaz de Caminha (Wikisource)",
+                "ano": 1500,
+                "url": "https://pt.wikisource.org/wiki/Carta_a_El_Rei_D._Manuel",
+                "nota": "Texto integral em português atualizado."
+              },
+              {
+                "tipo": "aula",
+                "t": "Os portugueses na América: feitorias e capitanias hereditárias, programas 7 a 9",
+                "a": "USP e Univesp TV",
+                "url": "https://www.youtube.com/watch?v=vFLpcAan9vc",
+                "nota": "A ocupação da costa antes do governo-geral."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilcol-2",
+            "t": "Capitanias, governo-geral e a passagem ao trabalho africano",
+            "d": "A Coroa delegou a ocupação, depois centralizou parte dela em Salvador. Nos engenhos o trabalho indígena escravizado veio antes do africano, e a troca durou décadas.",
+            "onde": "Fausto, seções 2.4 a 2.8; Schwartz, cap. 2 (agricultura comercial e trabalho indígena) e cap. 3 (da escravidão indígena à africana)",
+            "fazer": "Liste as explicações para a passagem do trabalho indígena ao africano (demografia, lei, Igreja, tráfico, técnica). Ordene por peso e justifique em uma página.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Trabalho indígena e trabalho africano, programas 19 a 21",
+                "a": "USP e Univesp TV",
+                "url": "https://www.youtube.com/watch?v=IvLMHuBiUi0",
+                "nota": "A formação do trabalho escravo, aula em três partes."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilcol-3",
+            "t": "O engenho",
+            "d": "O engenho era lavoura e fábrica ao mesmo tempo, com ritmo de safra que varava a noite. Em volta dele viviam senhores, lavradores de cana, artesãos livres e a maioria escravizada.",
+            "onde": "Schwartz, cap. 5 (a safra), cap. 6 (trabalhadores na cana e no engenho), cap. 9 (uma sociedade escravista colonial) e cap. 14 (família escrava)",
+            "fazer": "Leia os capítulos de Antonil sobre o senhor de engenho e sobre os escravos. Ele descreve, aconselha ou critica? Cite uma frase para cada caso."
+          },
+          {
+            "id": "hist-brasilcol-4",
+            "t": "O Atlântico Sul e o tráfico",
+            "d": "Navios saíam do Rio e de Salvador direto para a África, sem passar por Lisboa. Alencastro vê as duas margens como um só espaço, com a produção no Brasil e a reprodução da mão de obra em Angola.",
+            "onde": "Alencastro, caps. 2, 'Africanos, os escravos de Guiné' (p. 44-76), e 3, 'Lisboa, capital negreira do Ocidente' (p. 77-116)",
+            "fazer": "No SlaveVoyages, compare as regiões de embarque de quem desembarcou na Bahia e no Rio no século XVIII. O que os mapas dizem sobre rotas e produtos de troca?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A dinâmica da escravidão no Brasil: resistência, tráfico negreiro e alforrias, séculos XVII a XIX",
+                "a": "Rafael Marquese",
+                "ano": 2006,
+                "url": "https://doi.org/10.1590/S0101-33002006000100007",
+                "nota": "Relaciona o volume do tráfico à frequência das alforrias."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilcol-5",
+            "t": "O Brasil holandês",
+            "d": "A Companhia das Índias Ocidentais tomou Olinda em 1630 e ficou até 1654. A disputa envolvia açúcar, a guerra de Portugal e Espanha e os portos negreiros da África.",
+            "onde": "Fausto, seção 2.18 (as invasões holandesas); Bethell, História da América Latina, vol. 1, cap. 10, 'Portugal e o Brasil: a estrutura política e econômica do Império, 1580-1750'",
+            "fazer": "Monte uma cronologia de 1621 a 1661 com três colunas: Pernambuco, Angola e Europa. Marque os acontecimentos de uma coluna que explicam os de outra.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Os holandeses na América, programas 25 a 27",
+                "a": "USP e Univesp TV",
+                "url": "https://www.youtube.com/watch?v=dv3QVKe4bmo",
+                "nota": "A competição pelo açúcar e a ocupação do Nordeste."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilcol-6",
+            "t": "Religião, Inquisição e escravidão",
+            "d": "Missionários, irmandades e visitações do Santo Ofício organizavam a vida e vigiavam as crenças. Vieira pregou a escravizados comparando o engenho ao calvário, e o sentido político do sermão é discutido.",
+            "onde": "História do Brasil Colonial I, programas 22 a 24 (Religião e colonização); Bethell, História da América Latina, vol. 1, cap. 13 (a Igreja no Brasil colonial)",
+            "fazer": "Leia o artigo de Pécora e responda: o sermão conforta, justifica ou denuncia a escravidão? Defenda uma resposta com duas passagens do sermão.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A escravidão nos sermões do Padre Antonio Vieira",
+                "a": "Alcir Pécora",
+                "ano": 2019,
+                "url": "https://doi.org/10.1590/s0103-4014.2019.3397.009",
+                "nota": "Leitura dos sermões no contexto teológico e político."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilcol-7",
+            "t": "Sertão, bandeiras e Palmares",
+            "d": "As bandeiras buscavam cativos indígenas antes de buscar metais. Palmares resistiu por quase um século, e quase tudo o que se sabe veio de quem o combateu.",
+            "onde": "Monteiro, Negros da terra, cap. 2, 'O sertanismo e a criação de uma força de trabalho'; Schwarcz e Starling, cap. 3, 'Toma lá dá cá'",
+            "fazer": "Procure no artigo de Lara o que ela diz sobre o acordo de paz de 1678. Escreva dois parágrafos sobre como ele muda a imagem de Palmares como fuga e guerra permanentes.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Palmares & Cucaú: um livro e suas histórias",
+                "a": "Silvia Hunold Lara",
+                "ano": 2024,
+                "url": "https://doi.org/10.5007/1984-9222.2024.e103909",
+                "nota": "A autora conta a pesquisa sobre as negociações entre Palmares e a Coroa."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilcol-8",
+            "t": "Ouro e sociedade nas Minas",
+            "d": "O ouro deslocou gente, gado e impostos para o interior e criou uma rede de vilas. Houve mais mobilidade do que no engenho e muita pobreza.",
+            "onde": "Fausto, seção 2.21 (ouro e diamantes); Bethell, História da América Latina, vol. 2, cap. 11, \"O Brasil colonial: o ciclo do ouro, c. 1690-1750\"; Schwarcz e Starling, cap. 4",
+            "fazer": "Desenhe os caminhos que ligavam as Minas a São Paulo, ao Rio e à Bahia e anote o que entrava e o que saía por cada um. Onde a Coroa punha registros e por quê?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "A sociedade das Minas Gerais",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=FvIJx95pBf8",
+                "nota": "Segunda aula de História do Brasil Colonial II."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Novas tendências da historiografia sobre Minas Gerais no período colonial",
+                "a": "Júnia Furtado",
+                "ano": 2009,
+                "url": "https://doi.org/10.15848/hh.v0i2.11",
+                "nota": "Balanço da pesquisa recente."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilcol-9",
+            "t": "Reformas pombalinas e fronteiras",
+            "d": "Companhias de comércio, expulsão dos jesuítas e tratados de limites fazem parte do mesmo esforço de tirar mais da colônia e defendê-la.",
+            "onde": "Bethell, História da América Latina, vol. 1, cap. 11 (a reorganização do Império, 1750-1808), e vol. 2, cap. 12 (o período final do Brasil colônia)",
+            "fazer": "Leia o alvará de 1785 sobre as manufaturas. Que motivos ele declara e que motivo cala? Compare com a abertura dos portos em 1808.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Alvará de D. Maria I sobre a indústria no Brasil",
+                "a": "Wikisource",
+                "ano": 1785,
+                "url": "https://pt.wikisource.org/wiki/Alvar%C3%A1_de_D._Maria_I_sobre_a_ind%C3%BAstria_no_Brasil",
+                "nota": "Proíbe fábricas de tecidos na colônia, com exceção do pano grosso de algodão."
+              },
+              {
+                "tipo": "aula",
+                "t": "O Reformismo Ilustrado e a América Portuguesa",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=_WBjMvJ4CQY",
+                "nota": "Terceira aula de História do Brasil Colonial II."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilcol-10",
+            "t": "Sedições e o sentido da colonização",
+            "d": "Minas em 1789 e a Bahia em 1798 tiveram projetos e participantes diferentes. Por trás da leitura dessas crises está a disputa entre a tese do antigo sistema colonial, de Fernando Novais, e a da monarquia negociada.",
+            "onde": "O Antigo Regime nos trópicos, introdução; Fausto, seções 2.22 a 2.24; aula 8, Motins e sedições, e aula 9, A crise do Antigo Sistema Colonial, de História do Brasil Colonial II",
+            "fazer": "Escreva três páginas comparando Novais e os autores de O Antigo Regime nos trópicos: o que cada lado toma como centro da explicação e que tipo de documento usa.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A quebra do paradigma Sentido da Colonização",
+                "a": "Ricardo Salles",
+                "ano": 2017,
+                "url": "https://doi.org/10.1590/2236-463320171507",
+                "nota": "Notas sobre o debate entre as duas correntes."
+              },
+              {
+                "tipo": "aula",
+                "t": "A crise do Antigo Sistema Colonial: debate historiográfico",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=zSIryzTIeEI",
+                "nota": "Nona aula de História do Brasil Colonial II."
+              },
+              {
+                "tipo": "aula",
+                "t": "Motins e sedições: os padrões de contestação política",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=70R3TemfR_E",
+                "nota": "Oitava aula do mesmo curso."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0241",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Programa%20do%20Curso%20-%20STRUM%20-%20%20Sem%20datas.docx%202026_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Programa%20Brasil%20Colonial%20-%20JP%20Pimenta%202026_0.pdf",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hh.html",
+          "https://www.edusp.com.br/wp-content/uploads/2018/01/9788531413520.pdf",
+          "https://doi.org/10.1017/CBO9780511665271"
+        ]
+      },
+      {
+        "id": "hist-seculo19",
+        "titulo": "Revoluções e século XIX",
+        "resumo": "Da dupla revolução de 1789 ao caminho para 1914: indústria, Haiti, nacionalismo, trabalho e impérios.",
+        "fontes": [
+          {
+            "t": "A era das revoluções: 1789-1848",
+            "a": "Eric Hobsbawm",
+            "tipo": "livro",
+            "isbn": "9788577530991",
+            "nota": "Paz e Terra. Primeiro volume da trilogia sobre o longo século XIX."
+          },
+          {
+            "t": "A era do capital: 1848-1875",
+            "a": "Eric Hobsbawm",
+            "tipo": "livro",
+            "isbn": "9788577531004",
+            "nota": "Paz e Terra."
+          },
+          {
+            "t": "A era dos impérios: 1875-1914",
+            "a": "Eric Hobsbawm",
+            "tipo": "livro",
+            "isbn": "9788577531011",
+            "nota": "Paz e Terra."
+          },
+          {
+            "t": "Os jacobinos negros: Toussaint L’Ouverture e a Revolução de São Domingos",
+            "a": "C. L. R. James",
+            "tipo": "livro",
+            "isbn": "9788585934484",
+            "nota": "Boitempo. Escrito em 1938 por um historiador de Trinidad."
+          },
+          {
+            "t": "The Transformation of the World: A Global History of the Nineteenth Century",
+            "a": "Jürgen Osterhammel",
+            "tipo": "livro",
+            "isbn": "9780691169804",
+            "nota": "Princeton. Organizado por temas e sem a Europa como medida. Use para corrigir o foco de Hobsbawm."
+          },
+          {
+            "t": "Revolução Francesa",
+            "a": "Daniel Gomes de Carvalho",
+            "tipo": "livro",
+            "isbn": "9786555411645",
+            "nota": "Contexto. Síntese recente de um professor da USP, com a historiografia."
+          },
+          {
+            "t": "HIST 202: European Civilization, 1648–1945",
+            "a": "John Merriman (Open Yale Courses)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/history/hist-202",
+            "livre": true,
+            "nota": "As aulas 6 a 16 cobrem o período."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-seculo19-1",
+            "t": "A Revolução Industrial",
+            "d": "Algodão, carvão e fábrica mudaram a Inglaterra em poucas gerações. Por que ali e naquele momento é uma das perguntas mais discutidas da área, com respostas que vão de instituições a colônias e preço do carvão.",
+            "onde": "A era das revoluções, caps. 1, 'O mundo na década de 1780', e 2, 'A Revolução Industrial'; HIST 202, aula 8, 'Industrial Revolutions'",
+            "fazer": "Liste cinco explicações para a primazia inglesa e indique, para cada uma, um país onde a mesma condição existia sem indústria. Qual sobrevive ao teste?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "1750-1914: A Revolução Industrial; a hegemonia britânica e o colonialismo",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=-Ak6pc_UyV0",
+                "nota": "Aula em português, em partes."
+              }
+            ]
+          },
+          {
+            "id": "hist-seculo19-2",
+            "t": "Trabalho, disciplina e classe",
+            "d": "Os contemporâneos já discutiam se a indústria melhorava ou piorava a vida dos trabalhadores. Thompson mudou a pergunta ao estudar como eles mesmos se entenderam como classe.",
+            "onde": "Thompson, A formação da classe operária inglesa, vol. 2, 'A maldição de Adão', cap. 6 (exploração); A era das revoluções, cap. 11 (o trabalhador pobre); Osterhammel, cap. XIII, 'Labor'",
+            "fazer": "Leia três depoimentos ao Comitê Sadler. Registre idade, jornada e castigos, e anote quem fazia as perguntas e o que queria provar.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Life of the Industrial Worker in Nineteenth-Century England",
+                "a": "The Victorian Web",
+                "ano": 1832,
+                "url": "https://victorianweb.org/history/workers1.html",
+                "nota": "Trechos dos depoimentos ao Comitê Sadler."
+              }
+            ]
+          },
+          {
+            "id": "hist-seculo19-3",
+            "t": "1789 e a Revolução Francesa",
+            "d": "Crise fiscal, fome e disputa de representação derrubaram o Antigo Regime em semanas. A declaração de direitos foi logo cobrada por quem ficou fora dela: mulheres, negros livres, escravizados.",
+            "onde": "A era das revoluções, cap. 3, 'A Revolução Francesa'; HIST 202, aula 6, 'Robespierre and the French Revolution'; OpenStax World History, vol. 2, seção 7.3",
+            "fazer": "Ponha lado a lado a declaração de 1789 e a de Olympe de Gouges. Escolha quatro artigos e explique o que cada troca de palavras revela.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Declaration of the Rights of Man and Citizen",
+                "a": "Center for History and New Media (George Mason University)",
+                "ano": 1789,
+                "url": "https://revolution.chnm.org/d/295",
+                "nota": "Tradução inglesa, em coleção de documentos da Revolução."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Declaration of the Rights of Woman",
+                "a": "Olympe de Gouges",
+                "ano": 1791,
+                "url": "https://revolution.chnm.org/d/293",
+                "nota": "Na mesma coleção."
+              }
+            ]
+          },
+          {
+            "id": "hist-seculo19-4",
+            "t": "Terror, Napoleão e o debate sobre a Revolução",
+            "d": "Para a tradição de Lefebvre e Soboul, a Revolução foi obra de classes sociais. Furet a leu como fenômeno político, com o Terror contido na própria linguagem de 1789. Vovelle respondeu aos dois lados.",
+            "onde": "HIST 202, aula 7, 'Napoleon'; A era das revoluções, caps. 4 (A guerra) e 5 (A paz)",
+            "fazer": "Escreva duas páginas: o Terror foi resposta à guerra ou consequência das ideias de 1789? Use um argumento de Vovelle e um de Furet.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Revolução Francesa e seu eco",
+                "a": "Michel Vovelle",
+                "ano": 1989,
+                "url": "https://doi.org/10.1590/S0103-40141989000200003",
+                "nota": "Balanço do bicentenário por um defensor da interpretação social."
+              },
+              {
+                "tipo": "artigo",
+                "t": "François Furet historiador da Revolução Francesa",
+                "a": "Modesto Florenzano",
+                "ano": 1995,
+                "url": "https://doi.org/10.11606/issn.2316-9141.v0i132p95-109",
+                "nota": "Apresenta a tese revisionista e sua recepção."
+              }
+            ]
+          },
+          {
+            "id": "hist-seculo19-5",
+            "t": "A Revolução Haitiana",
+            "d": "Escravizados de São Domingos derrotaram franceses, espanhóis e ingleses e fundaram um Estado em 1804. O fato teve pouco espaço nos livros de história europeus por mais de um século.",
+            "onde": "James, caps. 1 a 3 ('A propriedade', 'Os proprietários', 'Parlamento e propriedade') e os capítulos finais sobre a independência; OpenStax World History, vol. 2, seção 7.3",
+            "fazer": "Leia a Declaração de Independência do Haiti e compare-a com a dos Estados Unidos em três pontos: a quem fala, o que diz do passado e o que promete.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Haiti’s Declaration of Independence",
+                "a": "Duke University",
+                "ano": 1804,
+                "url": "https://today.duke.edu/showcase/haitideclaration/declarationstext.html",
+                "nota": "Tradução inglesa do texto impresso encontrado em 2010."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Diálogos 14: Revolução Haitiana, a revolução de escravizados que abalou o mundo",
+                "a": "Canal História USP",
+                "url": "https://www.youtube.com/watch?v=33yCXROKREg",
+                "nota": "Debate de duas horas com especialistas."
+              }
+            ]
+          },
+          {
+            "id": "hist-seculo19-6",
+            "t": "1848",
+            "d": "Em poucas semanas houve barricadas de Paris a Budapeste, e em um ano e meio quase todos os governos antigos estavam de volta. Marx escreveu no calor da hora para explicar a derrota.",
+            "onde": "A era do capital, cap. 1, 'A primavera dos povos'; HIST 202, aula 11, 'Why No Revolution in 1848 in Britain'; Osterhammel, cap. X, 'Revolutions'",
+            "fazer": "Leia o capítulo I de O 18 Brumário. Que explicação Marx dá para a repetição de formas do passado? Aponte um trecho de análise e um de polêmica.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "O 18 Brumário de Louis Bonaparte",
+                "a": "Karl Marx",
+                "ano": 1852,
+                "url": "https://www.marxists.org/portugues/marx/1852/brumario/index.htm",
+                "nota": "Texto integral em português."
+              }
+            ]
+          },
+          {
+            "id": "hist-seculo19-7",
+            "t": "Nações e nacionalismo",
+            "d": "A Alemanha e a Itália foram feitas por guerra, diplomacia e administração. Anderson chama a nação de comunidade imaginada e procura suas condições na imprensa e no Estado colonial.",
+            "onde": "A era do capital, cap. 5 (a construção das nações); Anderson, Comunidades imaginadas, capítulos sobre as raízes culturais e as origens da consciência nacional; HIST 202, aula 13, 'Nationalism'",
+            "fazer": "Escolha um hino, uma bandeira ou um feriado criado no século XIX e descubra quem o propôs, quando e contra quem. Escreva uma página."
+          },
+          {
+            "id": "hist-seculo19-8",
+            "t": "Capital, cidades e migrações",
+            "d": "Ferrovias, vapores e telégrafos ligaram mercados, e dezenas de milhões de pessoas mudaram de continente. Cidades cresceram mais rápido do que seus esgotos.",
+            "onde": "A era do capital, caps. 2 (a grande expansão) e 3 (o mundo unificado); Osterhammel, caps. IV, 'Mobilities', e VI, 'Cities'; HIST 202, aula 12, 'Nineteenth-Century Cities'",
+            "fazer": "Monte um mapa com cinco fluxos migratórios entre 1850 e 1914, dois deles fora do Atlântico. Anote volume aproximado, motivo e condição legal dos migrantes."
+          },
+          {
+            "id": "hist-seculo19-9",
+            "t": "Imperialismo",
+            "d": "Entre 1876 e 1915 cerca de um quarto das terras do planeta foi tomado ou redistribuído por meia dúzia de Estados. As causas propostas incluem investimento, rivalidade política e crises nas próprias periferias.",
+            "onde": "A era dos impérios, cap. 3, 'A era dos impérios'; HIST 202, aula 15, 'Imperialists and Boy Scouts'; OpenStax World History, vol. 2, seções 9.2 a 9.4; Davis, Holocaustos coloniais, parte I (a grande seca de 1876-1878)",
+            "fazer": "Leia o poema de Kipling de 1899 e encontre uma resposta publicada na época por um crítico do império. Compare o que cada texto supõe sobre os colonizados.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The White Man’s Burden",
+                "a": "Rudyard Kipling (Modern History Sourcebook, Fordham)",
+                "ano": 1899,
+                "url": "https://sourcebooks.fordham.edu/mod/kipling.asp",
+                "nota": "O poema foi escrito a propósito da guerra dos Estados Unidos nas Filipinas."
+              }
+            ]
+          },
+          {
+            "id": "hist-seculo19-10",
+            "t": "Política de massas e o caminho para 1914",
+            "d": "O voto se ampliou para os homens, sindicatos e partidos socialistas cresceram e as mulheres organizaram campanhas pelo sufrágio. Ao mesmo tempo, as alianças militares ficaram mais rígidas.",
+            "onde": "A era dos impérios, caps. 4 (política da democracia), 5 (trabalhadores do mundo), 8 (a nova mulher) e 13 (da paz à guerra); HIST 202, aula 14, 'Radicals'",
+            "fazer": "Faça uma tabela com o ano do sufrágio masculino amplo e do feminino em seis países, dois deles latino-americanos. O que a distância entre as datas sugere?"
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0331",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/usphistoriacontemporaneaunificadade2026programa.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Hist%C3%B3ria%20Moderna%202%202026%20-%20Daniel%20Gomes%20de%20Carvalho%20FFLCH%20USP%20-%20Iluminismo%20e%20a%20Era%20das%20Revolu%C3%A7%C3%B5es%20em%20Perspectiva%20Atl%C3%A2ntica_0.pdf",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hh.html",
+          "https://openlibrary.org/books/OL47751256M",
+          "https://openlibrary.org/books/OL32007462M",
+          "https://en.wikipedia.org/wiki/The_Age_of_Empire:_1875%E2%80%931914",
+          "https://doi.org/10.1515/9781400849949"
+        ]
+      },
+      {
+        "id": "hist-brasilimp",
+        "titulo": "Brasil Império",
+        "resumo": "Independência, construção do Estado, escravidão e abolição entre 1808 e 1889, com leis, relatos e o debate entre historiadores.",
+        "fontes": [
+          {
+            "t": "História do Brasil",
+            "a": "Boris Fausto",
+            "tipo": "livro",
+            "isbn": "9788531413520",
+            "nota": "Edusp. Manual de referência; as seções 2.25 a 5.9 cobrem o Império."
+          },
+          {
+            "t": "A construção da ordem e Teatro de sombras",
+            "a": "José Murilo de Carvalho",
+            "tipo": "livro",
+            "isbn": "9788520006184",
+            "nota": "Civilização Brasileira. Quem era a elite imperial e como governava."
+          },
+          {
+            "t": "O pacto imperial: origens do federalismo no Brasil",
+            "a": "Miriam Dolhnikoff",
+            "tipo": "livro",
+            "isbn": "9788525040398",
+            "nota": "Globo, 2005. Contesta a imagem de um Império centralizado."
+          },
+          {
+            "t": "Rebelião escrava no Brasil: a história do levante dos malês em 1835",
+            "a": "João José Reis",
+            "tipo": "livro",
+            "isbn": "9788535903942",
+            "nota": "Companhia das Letras, edição revista. Feito com os autos do processo."
+          },
+          {
+            "t": "A força da escravidão: ilegalidade e costume no Brasil oitocentista",
+            "a": "Sidney Chalhoub",
+            "tipo": "livro",
+            "isbn": "9788535921410",
+            "nota": "Companhia das Letras, 2012."
+          },
+          {
+            "t": "Flores, votos e balas: o movimento abolicionista brasileiro",
+            "a": "Angela Alonso",
+            "tipo": "livro",
+            "isbn": "9788535926613",
+            "nota": "Companhia das Letras, 2015."
+          },
+          {
+            "t": "Curso Livre Univesp TV: História do Brasil, Independência",
+            "a": "João Paulo Pimenta",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=5pUDP2KUYCY",
+            "livre": true,
+            "nota": "Aula em blocos de um professor da USP; o link abre o primeiro."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-brasilimp-1",
+            "t": "A corte no Rio e a Independência",
+            "d": "A transferência da corte em 1808 inverteu a relação entre colônia e metrópole. A separação foi construída entre 1820 e 1823, com guerra na Bahia, no Piauí, no Maranhão e no Pará.",
+            "onde": "Fausto, seções 2.25 e 2.26; Schwarcz e Starling, Brasil: uma biografia, caps. 7 a 9",
+            "fazer": "Monte uma cronologia de 1808 a 1825 com uma linha para o Rio, uma para a Bahia e outra para o Pará. Em que ano cada lugar ficou independente de fato?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "A Independência e a formação do Estado e da Nação",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=97E7i4BM85s",
+                "nota": "Aula 11 de História do Brasil Colonial II."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Cidadania e participação política na época da Independência do Brasil",
+                "a": "Lúcia Maria Bastos P. Neves",
+                "ano": 2002,
+                "url": "https://doi.org/10.1590/S0101-32622002000300004",
+                "nota": "O vocabulário político do período. Leitura da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilimp-2",
+            "t": "A Constituição de 1824 e o Primeiro Reinado",
+            "d": "Dom Pedro fechou a Constituinte e outorgou um texto que reunia liberdades modernas e um quarto poder nas mãos dele. O Nordeste respondeu com a Confederação do Equador.",
+            "onde": "Fausto, cap. 3 inteiro (seções 3.1 a 3.6); Dolhnikoff, O pacto imperial, cap. 1, \"Projetos liberais\"",
+            "fazer": "Leia os artigos 98 a 101 e 90 a 97 da Constituição. Descreva o Poder Moderador e desenhe quem podia votar e ser votado. Onde aparece a palavra escravo?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Constituição Política do Império do Brazil",
+                "a": "Planalto",
+                "ano": 1824,
+                "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao24.htm",
+                "nota": "Texto integral."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilimp-3",
+            "t": "A Regência e as revoltas provinciais",
+            "d": "Nos anos 1830 e 1840 houve guerra do Pará ao Rio Grande do Sul. Os rebeldes iam de fazendeiros a indígenas e escravizados, e o rótulo de revolta regional esconde projetos muito diferentes.",
+            "onde": "Fausto, cap. 4 (seções 4.1 a 4.3); Dolhnikoff, O pacto imperial, cap. 2, \"O arranjo institucional\"",
+            "fazer": "Compare Cabanagem, Farroupilha, Sabinada e Balaiada em quatro colunas: quem liderou, quem lutou, o que pediam e como terminou.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Cabanagem, cidadania e identidade revolucionária",
+                "a": "Magda Ricci",
+                "ano": 2007,
+                "url": "https://doi.org/10.1590/S1413-77042007000100002",
+                "nota": "O patriotismo na Amazônia entre 1835 e 1840. Leitura da USP."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Os nomes da revolução: lideranças populares na Insurreição Praieira",
+                "a": "Marcus Carvalho",
+                "ano": 2003,
+                "url": "https://doi.org/10.1590/S0102-01882003000100009",
+                "nota": "Quem eram os populares de 1848 no Recife. Leitura da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilimp-4",
+            "t": "Centralização ou pacto?",
+            "d": "Carvalho explica a unidade do país por uma elite treinada em Coimbra e no serviço público. Dolhnikoff vê autonomia das províncias e negociação. O que está em jogo é a origem do Estado brasileiro.",
+            "onde": "Carvalho, A construção da ordem, cap. 3, 'Unificação da elite: uma ilha de letrados', e cap. 4, sobre os magistrados; Dolhnikoff, O pacto imperial, caps. 3, 'Os governos provinciais', e 4, 'Conflito e negociação'",
+            "fazer": "Escreva duas páginas sobre a pergunta: por que a América portuguesa não se dividiu? Dê o melhor argumento de cada autora e autor antes do seu.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A dinâmica política do Império: instabilidade, gabinetes e Câmara dos Deputados",
+                "a": "Sérgio Ferraz",
+                "ano": 2017,
+                "url": "https://doi.org/10.1590/1678-987317256203",
+                "nota": "Testa com dados a ideia de que o imperador fazia e desfazia governos."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilimp-5",
+            "t": "O tráfico ilegal e a força da escravidão",
+            "d": "A lei de 1831 declarou livres os africanos desembarcados dali em diante. Centenas de milhares entraram depois disso e foram escravizados com a tolerância do Estado.",
+            "onde": "Chalhoub, cap. 2, 'Escravismo', cap. 3, 'Sob o domínio da ilegalidade', cap. 4, 'Modos de silenciar e de não ver', e cap. 5, sobre 1850",
+            "fazer": "Leia as leis de 1831 e 1850 lado a lado. O que a segunda deixou de dizer sobre quem já estava aqui? Escreva uma página sobre as consequências.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Lei de 7 de novembro de 1831",
+                "a": "Câmara dos Deputados",
+                "ano": 1831,
+                "url": "https://www2.camara.leg.br/legin/fed/lei_sn/1824-1899/lei-37659-7-novembro-1831-564776-publicacaooriginal-88704-pl.html",
+                "nota": "A lei que declarou livres os africanos importados."
+              },
+              {
+                "tipo": "texto",
+                "t": "Lei nº 581, de 4 de setembro de 1850",
+                "a": "Planalto",
+                "ano": 1850,
+                "url": "https://www.planalto.gov.br/ccivil_03/leis/lim/lim581.htm",
+                "nota": "A Lei Eusébio de Queirós."
+              },
+              {
+                "tipo": "texto",
+                "t": "Representação de José Bonifácio sobre a escravatura",
+                "a": "José Bonifácio (Wikisource)",
+                "ano": 1825,
+                "url": "https://pt.wikisource.org/wiki/Representa%C3%A7%C3%A3o_de_Jos%C3%A9_Bonif%C3%A1cio_sobre_a_escravatura",
+                "nota": "Escrita para a Constituinte de 1823. Leitura da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilimp-6",
+            "t": "Malês e ganhadores: escravidão e revolta nas cidades",
+            "d": "Em janeiro de 1835 africanos muçulmanos tomaram as ruas de Salvador por algumas horas. Em 1857 carregadores negros pararam a cidade contra um imposto. Os processos mostram redes de trabalho, língua e fé.",
+            "onde": "Reis, Rebelião escrava no Brasil, primeira parte (revoltas livres e escravas antes de 1835) e cap. 8 (p. 246-282)",
+            "fazer": "Reconstrua a noite do levante num mapa de Salvador usando o relato de Reis. Para cada informação, anote se a fonte é um réu, uma testemunha ou a polícia.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A greve negra de 1857 na Bahia",
+                "a": "João José Reis",
+                "ano": 1993,
+                "url": "https://doi.org/10.11606/issn.2316-9036.v0i18p6-29",
+                "nota": "Leitura da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilimp-7",
+            "t": "Café, terra e imigração",
+            "d": "O café do Vale do Paraíba e do oeste paulista sustentou o Império. Duas semanas depois da lei que acabou com o tráfico, a Lei de Terras de 1850 fixou a compra como forma de acesso à terra pública.",
+            "onde": "Fausto, seção 5.6 (estrutura socioeconômica e escravidão); Schwarcz e Starling, Brasil: uma biografia, cap. 11",
+            "fazer": "Leia os artigos 1 a 8 da Lei de Terras. Quem podia regularizar posse e quem ficava de fora na prática? Dê três exemplos concretos.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Lei nº 601, de 18 de setembro de 1850",
+                "a": "Planalto",
+                "ano": 1850,
+                "url": "https://www.planalto.gov.br/ccivil_03/leis/l0601-1850.htm",
+                "nota": "A Lei de Terras."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilimp-8",
+            "t": "A Guerra do Paraguai",
+            "d": "Foi o maior conflito da América do Sul. A versão que culpava o imperialismo inglês perdeu força diante de pesquisas sobre as disputas no Prata, e o número de mortos paraguaios segue discutido.",
+            "onde": "Fausto, seção 5.7; Doratioto, Maldita guerra (leia a introdução e o capítulo sobre as origens)",
+            "fazer": "Resuma em um parágrafo cada explicação para a guerra: a imperialista, a das rivalidades regionais e a do governo de Solano López. Que documento decidiria entre elas?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "As causas da Guerra do Paraguai",
+                "a": "Univesp TV",
+                "url": "https://www.youtube.com/watch?v=Q5Yxrh9MX8Q",
+                "nota": "Programa de 48 minutos."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Maldita guerra: nova história da Guerra do Paraguai",
+                "a": "Carlos Eduardo Vidigal",
+                "ano": 2002,
+                "url": "https://doi.org/10.1590/S0034-73292002000100016",
+                "nota": "Resenha do livro de Doratioto."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilimp-9",
+            "t": "Abolição",
+            "d": "A abolição teve associações, jornais, teatro, fugas em massa e votação no Parlamento. Os historiadores discutem quanto pesou cada arena e quanto pesaram os próprios escravizados.",
+            "onde": "Alonso, cap. 4, 'A teatralização da política', cap. 7, 'Votos', e cap. 8, 'Balas'; Chalhoub, cap. 9, 'Liberdade precária'",
+            "fazer": "Leia a Lei Áurea, que tem dois artigos, e escreva a lista do que ela não diz. Depois procure um projeto da época que dizia.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Lei nº 3.353, de 13 de maio de 1888",
+                "a": "Planalto",
+                "ano": 1888,
+                "url": "https://www.planalto.gov.br/ccivil_03/leis/lim/lim3353.htm",
+                "nota": "Texto integral."
+              },
+              {
+                "tipo": "artigo",
+                "t": "O abolicionismo como movimento social",
+                "a": "Angela Alonso",
+                "ano": 2014,
+                "url": "https://doi.org/10.1590/S0101-33002014000300007",
+                "nota": "A tese do livro em forma de artigo."
+              },
+              {
+                "tipo": "aula",
+                "t": "Curso Livre Univesp TV: Abolição",
+                "a": "Univesp TV",
+                "url": "https://www.youtube.com/watch?v=s5JouX1pQME",
+                "nota": "Aula curta gravada em estúdio."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilimp-10",
+            "t": "O fim da monarquia",
+            "d": "Em 1889 um golpe militar derrubou um imperador que ainda tinha prestígio popular. Pesaram a questão militar, a insatisfação dos fazendeiros e a propaganda republicana, e a ordem desses fatores varia com o autor.",
+            "onde": "Fausto, seções 5.8 e 5.9; Schwarcz e Starling, Brasil: uma biografia, cap. 12, 'Ela vai cair'",
+            "fazer": "Procure na Hemeroteca Digital três jornais de 16 de novembro de 1889, de cidades diferentes. Compare manchetes, palavras usadas e o que cada um diz do povo."
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0341",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/FLH0341-%20Hist.%20Brasil%20Imp%C3%A9rio%20-%20Miriam%20Dolhnikoff%202026_2_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/FLH0341%20-%20Hist.%20Brasil%20Imp%C3%A9rio%20-%20P.%20T.%20Machado%202026_0_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/ProgramaFLH0341BRImperioProfaMariaAriza2026_0_0.pdf",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hh.html",
+          "https://www.edusp.com.br/wp-content/uploads/2018/01/9788531413520.pdf"
+        ]
+      },
+      {
+        "id": "hist-americacont",
+        "titulo": "América Latina independente",
+        "resumo": "Das guerras de independência às transições democráticas: Estados, terra, povos indígenas, revoluções, política de massas e ditaduras.",
+        "fontes": [
+          {
+            "t": "História da América Latina",
+            "a": "Maria Ligia Prado e Gabriela Pellegrino",
+            "tipo": "livro",
+            "isbn": "9788572448321",
+            "nota": "Contexto, 2014. Síntese das professoras da área na USP; boa primeira leitura."
+          },
+          {
+            "t": "História da América Latina, vol. 3: da Independência a 1870",
+            "a": "Leslie Bethell (org.)",
+            "tipo": "livro",
+            "isbn": "9788531405877",
+            "nota": "Edusp."
+          },
+          {
+            "t": "História da América Latina, vol. 5: de 1870 a 1930",
+            "a": "Leslie Bethell (org.)",
+            "tipo": "livro",
+            "isbn": "9788531406515",
+            "nota": "Edusp. México, América Central, Andes e Prata, país por país."
+          },
+          {
+            "t": "História da América Latina, vol. 7: a América Latina após 1930, Estado e política",
+            "a": "Leslie Bethell (org.)",
+            "tipo": "livro",
+            "isbn": "9788531411427",
+            "nota": "Edusp."
+          },
+          {
+            "t": "História da América Latina, vol. 9",
+            "a": "Leslie Bethell (org.)",
+            "tipo": "livro",
+            "isbn": "9788531415012",
+            "nota": "Edusp. México, América Central, Cuba e países andinos depois de 1930."
+          },
+          {
+            "t": "A Revolução Mexicana",
+            "a": "Carlos Alberto Sampaio Barbosa",
+            "tipo": "livro",
+            "isbn": "9788539300426",
+            "nota": "Unesp. Livro curto, indicado pela USP."
+          },
+          {
+            "t": "História da América Independente I e II",
+            "a": "USP (Canal USP)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLAudUnJeNg4sHFCZigrLB4DSqcgAIEMT2",
+            "livre": true,
+            "nota": "Dois cursos da graduação gravados em aula. O link abre o primeiro."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-americacont-1",
+            "t": "As independências hispano-americanas",
+            "d": "A prisão do rei da Espanha por Napoleão em 1808 abriu uma crise de soberania que virou guerra civil. As leituras nacionalistas falam de nações à espera de libertação; a pesquisa recente vê nações criadas no processo.",
+            "onde": "Bethell, vol. 3, cap. 1, 'As origens da independência da América espanhola', cap. 2 (México) e cap. 3 (América do Sul); América Independente I, aulas 2 e 3",
+            "fazer": "Na Carta da Jamaica, encontre o diagnóstico de Bolívar sobre o passado colonial e suas previsões para cada região. Quais se cumpriram até 1830?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Revoluções de independência na América Hispânica: uma reflexão historiográfica",
+                "a": "Maria Elisa Noronha de Sá Mäder",
+                "ano": 2008,
+                "url": "https://doi.org/10.11606/issn.2316-9141.v0i159p225-241",
+                "nota": "Leitura da USP."
+              },
+              {
+                "tipo": "texto",
+                "t": "Carta de Jamaica",
+                "a": "Simón Bolívar (Wikisource)",
+                "ano": 1815,
+                "url": "https://es.wikisource.org/wiki/Carta_de_Jamaica",
+                "nota": "Em espanhol."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacont-2",
+            "t": "Estados e caudilhos",
+            "d": "Depois da independência, unitários e federalistas brigaram por décadas no Prata, e o México perdeu metade do território. Sarmiento explicou Rosas pela natureza do pampa, e o retrato virou arma política.",
+            "onde": "Bethell, vol. 3, cap. 7, 'Política, ideologia e sociedade na América espanhola do pós-Independência', e cap. 13 (as repúblicas do Prata); América Independente I, aula 4",
+            "fazer": "Leia a introdução de Facundo e liste os pares de oposição usados por Sarmiento. Qual deles esconde um interesse de partido?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Facundo",
+                "a": "Domingo Faustino Sarmiento",
+                "ano": 1845,
+                "url": "https://www.gutenberg.org/ebooks/33267",
+                "nota": "Texto integral em espanhol."
+              },
+              {
+                "tipo": "aula",
+                "t": "Federalistas e unitários na formação das Províncias Unidas",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=monK7cWdpiQ",
+                "nota": "Aula 4 de América Independente I."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacont-3",
+            "t": "Povos indígenas e reformas liberais",
+            "d": "As leis liberais extinguiram terras comunais em nome da igualdade, e os exércitos avançaram sobre a Patagônia e o norte do México. As comunidades responderam com processos, alianças e levantes.",
+            "onde": "América Independente I, aulas 5 (México), 6 (Peru) e 7 (Argentina); Bethell, vol. 3, cap. 8, \"O México da Independência a 1867\"",
+            "fazer": "Escreva uma página comparando o destino das terras comunais no México e no Peru do século XIX. Que papel teve a lei e que papel teve a força?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Pueblos indígenas e a Reforma Liberal no México",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=j3KS3nFe-2Q",
+                "nota": "Aula 5 de América Independente I."
+              },
+              {
+                "tipo": "aula",
+                "t": "Indígenas da Argentina no século XIX",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=itgAH8mLWMA",
+                "nota": "Aula 7 do mesmo curso."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacont-4",
+            "t": "Exportação, imigração e cidades",
+            "d": "Entre 1870 e 1930 trigo, cobre, café e petróleo ligaram a região ao mercado mundial. A Argentina recebeu milhões de imigrantes, e Buenos Aires virou uma metrópole com greves gerais.",
+            "onde": "Bethell, vol. 5, cap. 1 (o México de Porfírio Díaz), cap. 9, \"O crescimento da economia argentina, c. 1870-1914\", e cap. 10 (sociedade e política na Argentina)",
+            "fazer": "Monte uma tabela com o principal produto de exportação, o comprador e a empresa de transporte de cinco países por volta de 1910. Que dependências aparecem?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Os Científicos e a modernização do México no fim do século XIX",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=yciQJByUqyQ",
+                "nota": "Aula 10 de América Independente I."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacont-5",
+            "t": "1898, os Estados Unidos e a ideia de América Latina",
+            "d": "Com a guerra em Cuba, os Estados Unidos tomaram o lugar da Espanha no Caribe. Intelectuais responderam com a ideia de uma América comum, que por muito tempo não incluiu o Brasil.",
+            "onde": "América Independente I, aula 11 (identidades latino-americanas); América Independente II, aula 1, \"A invenção da ideia de América Latina\"",
+            "fazer": "Leia Nuestra América e o Corolário Roosevelt. Escreva a resposta que Martí teria dado ao presidente, usando só argumentos do ensaio.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Nuestra América",
+                "a": "José Martí (Wikisource)",
+                "ano": 1891,
+                "url": "https://es.wikisource.org/wiki/Nuestra_Am%C3%A9rica",
+                "nota": "Em espanhol."
+              },
+              {
+                "tipo": "texto",
+                "t": "Theodore Roosevelt’s Corollary to the Monroe Doctrine",
+                "a": "National Archives (Estados Unidos)",
+                "ano": 1904,
+                "url": "https://www.archives.gov/milestone-documents/roosevelt-corollary",
+                "nota": "Texto com contexto e transcrição."
+              },
+              {
+                "tipo": "artigo",
+                "t": "O Brasil e a ideia de América Latina em perspectiva histórica",
+                "a": "Leslie Bethell",
+                "ano": 2009,
+                "url": "https://doi.org/10.1590/S0103-21862009000200001",
+                "nota": "Leitura da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacont-6",
+            "t": "A Revolução Mexicana",
+            "d": "Dez anos de guerra juntaram liberais que queriam eleições e camponeses que queriam terra. Discute-se se foi revolução popular, vitória de uma nova elite ou as duas coisas em momentos diferentes.",
+            "onde": "Barbosa, p. 59-128; Bethell, vol. 5, cap. 2, \"A Revolução Mexicana, 1910-1920\"; América Independente II, aula 2, \"A Revolução Mexicana: narrativas e debates\"",
+            "fazer": "Trace num mapa as áreas controladas por Zapata, Villa, Carranza e Obregón em 1914 e em 1917. Explique em uma página o que decidiu a guerra.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Plan de Ayala",
+                "a": "Emiliano Zapata e outros (Orden Jurídico Nacional, México)",
+                "ano": 1911,
+                "url": "https://www.ordenjuridico.gob.mx/Constitucion/CH8.pdf",
+                "nota": "O programa agrário zapatista. Leitura da USP."
+              },
+              {
+                "tipo": "aula",
+                "t": "A Revolução Mexicana: narrativas e debates",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=CQBHummV4Kg",
+                "nota": "Aula 2 de América Independente II."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacont-7",
+            "t": "Política de massas e populismo",
+            "d": "Perón, Cárdenas e Vargas incorporaram trabalhadores urbanos com direitos e tutela. Populismo é um termo disputado: conceito para uns, acusação para outros.",
+            "onde": "Bethell, vol. 7, cap. 2 (democracia) e cap. 4 (a classe trabalhadora urbana); vol. 9, cap. 1 (México, c. 1930-1946); América Independente II, aula 6, \"Peronismo e política de massas\"",
+            "fazer": "Escolha três definições de populismo e aplique cada uma a Perón e a Cárdenas. Alguma serve aos dois sem ajuste?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Peronismo e política de massas",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=KjjG454JuBQ",
+                "nota": "Aula 6 de América Independente II."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacont-8",
+            "t": "A Revolução Cubana e as guerrilhas",
+            "d": "Cuba passou em três anos da queda de um ditador ao alinhamento com a União Soviética. O exemplo inspirou guerrilhas e serviu de justificativa para golpes em toda a região.",
+            "onde": "Bethell, vol. 9, cap. 4 (Cuba, c. 1930-1959) e cap. 5 (Cuba, 1959-c. 1990); vol. 7, cap. 6 (a esquerda)",
+            "fazer": "Faça uma cronologia de 1959 a 1962 com decisões de Havana, Washington e Moscou. Discuta se o alinhamento com a União Soviética era previsível em 1959.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "History Will Absolve Me",
+                "a": "Fidel Castro (Marxists Internet Archive)",
+                "ano": 1953,
+                "url": "https://www.marxists.org/history/cuba/archive/castro/1953/10/16.htm",
+                "nota": "O discurso de defesa, anterior à revolução. Leitura da USP."
+              },
+              {
+                "tipo": "aula",
+                "t": "Experiências revolucionárias: Cuba e Nicarágua",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=aOH0pgmRg6I",
+                "nota": "Aula 8 de América Independente II."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A recepção da Revolução Cubana no Brasil: a historiografia brasileira",
+                "a": "Claudia Wasserman",
+                "ano": 2007,
+                "url": "https://doi.org/10.61490/eial.v18i2.574",
+                "nota": "Como historiadores brasileiros escreveram sobre Cuba."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacont-9",
+            "t": "Golpes e terrorismo de Estado",
+            "d": "No Chile e na Argentina os militares prometeram ordem e mataram ou fizeram desaparecer milhares de pessoas. Documentos liberados nos Estados Unidos mostram o que Washington sabia e apoiou.",
+            "onde": "Bethell, vol. 7, cap. 3 (os militares na política); vol. 9, cap. 14 (Chile, 1958-c. 1990); América Independente II, aulas 10 (Chile) e 11, \"Ditaduras militares: história e memória\"",
+            "fazer": "Escolha um documento do arquivo sobre o Chile e descreva autor, destinatário, data e trechos censurados. O que ele prova e o que só sugere?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Chile and the United States: Declassified Documents Relating to the Military Coup",
+                "a": "National Security Archive",
+                "ano": 1998,
+                "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB8/nsaebb8i.htm",
+                "nota": "Seleção de documentos digitalizados."
+              },
+              {
+                "tipo": "texto",
+                "t": "Últimas palavras à nação",
+                "a": "Salvador Allende",
+                "ano": 1973,
+                "url": "https://www.marxists.org/portugues/allende/1973/09/11.htm",
+                "nota": "O discurso de 11 de setembro, em português."
+              }
+            ]
+          },
+          {
+            "id": "hist-americacont-10",
+            "t": "Transições, memória e justiça",
+            "d": "As saídas das ditaduras combinaram derrota, pacto e pressão nas ruas. A Argentina julgou as juntas em 1985; o Chile conviveu com Pinochet senador; cada caminho moldou a memória.",
+            "onde": "Bethell, vol. 7, cap. 2, \"A democracia na América Latina após 1930\", parte final; Prado e Pellegrino, capítulos finais",
+            "fazer": "Leia um capítulo do relatório Nunca más e descreva como os testemunhos são apresentados e verificados. Compare com o método da Comissão da Verdade brasileira em meia página.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Nunca más",
+                "a": "Conadep",
+                "ano": 1984,
+                "url": "http://www.desaparecidos.org/arg/conadep/nuncamas/",
+                "nota": "Relatório da comissão argentina sobre desaparecidos, em espanhol."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Política e tempo presente na historiografia das ditaduras do Cone Sul da América Latina",
+                "a": "Hernán Ramírez",
+                "ano": 2012,
+                "url": "https://doi.org/10.5965/2175180304012012071",
+                "nota": "Balanço dos estudos e de suas disputas."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0351",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/ProgramaFLH0351HistAmContempI%20Profa%20Stella%202026_0_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/2027-Ame%CC%81rica%20Contempora%CC%82nea%20-%20Ju%CC%81lio.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Purdy_Amer_Ind_II_2026.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Programa%20Am%C3%A9rica%20Independente%20II%20-%202o%20sem%202026%20-%20Stella%20Maris%20S%20Franco.pdf",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hh.html",
+          "https://www.edusp.com.br/wp-content/uploads/2018/02/9788531405877.pdf",
+          "https://www.edusp.com.br/wp-content/uploads/2018/02/9788531406515.pdf",
+          "https://www.edusp.com.br/wp-content/uploads/2018/02/9788531411427.pdf",
+          "https://www.edusp.com.br/wp-content/uploads/2018/02/9788531415012.pdf"
+        ]
+      },
+      {
+        "id": "hist-seculo20",
+        "titulo": "O século XX",
+        "resumo": "Guerras mundiais, revoluções, fascismo, genocídios, Guerra Fria e descolonização, de 1914 ao fim da União Soviética.",
+        "fontes": [
+          {
+            "t": "Era dos extremos: o breve século XX, 1914-1991",
+            "a": "Eric Hobsbawm",
+            "tipo": "livro",
+            "isbn": "9788571644687",
+            "nota": "Companhia das Letras. Fio do tópico. O autor era comunista e diz isso; leia com Snyder ao lado."
+          },
+          {
+            "t": "World History, Volume 2: from 1400",
+            "a": "OpenStax",
+            "tipo": "livro",
+            "isbn": "9781711471433",
+            "url": "https://openstax.org/details/books/world-history-volume-2",
+            "livre": true,
+            "nota": "Caps. 11 a 15. Equilibra o peso da Europa nos outros livros. Em inglês."
+          },
+          {
+            "t": "A Revolução Russa",
+            "a": "Sheila Fitzpatrick",
+            "tipo": "livro",
+            "isbn": "9788593828140",
+            "nota": "Todavia, 2017. Síntese social e política, de fevereiro de 1917 aos expurgos."
+          },
+          {
+            "t": "Anatomia do fascismo",
+            "a": "Robert O. Paxton",
+            "tipo": "livro",
+            "isbn": "9786555480849",
+            "nota": "Paz e Terra, 2ª ed., 2023."
+          },
+          {
+            "t": "Terras de sangue: a Europa entre Hitler e Stalin",
+            "a": "Timothy Snyder",
+            "tipo": "livro",
+            "isbn": "9788501083890",
+            "nota": "Record, 2012. Mortes em massa na Polônia, na Ucrânia, na Bielorrússia e nos países bálticos."
+          },
+          {
+            "t": "Homens comuns: o Batalhão de Polícia da Reserva 101 e a Solução Final na Polônia",
+            "a": "Christopher R. Browning",
+            "tipo": "livro",
+            "isbn": "9788595071995",
+            "nota": "Estudo de caso sobre como policiais de meia-idade passaram a matar."
+          },
+          {
+            "t": "HIST 202: European Civilization, 1648-1945",
+            "a": "John Merriman (Yale)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/history/hist-202",
+            "livre": true,
+            "nota": "Aulas 16 a 24. Em inglês, com transcrição."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-seculo20-1",
+            "t": "As origens da Primeira Guerra",
+            "d": "Fritz Fischer atribuiu a guerra aos planos de Berlim. Christopher Clark distribui a responsabilidade entre as capitais, e a discussão continua aberta.",
+            "onde": "OpenStax World History, vol. 2, seções 11.1 e 11.2; HIST 202, aula 16, \"The Coming of the Great War\"",
+            "fazer": "Faça a cronologia de 28 de junho a 4 de agosto de 1914, com a decisão de cada governo. Marque o último ponto em que a guerra geral ainda era evitável e defenda a escolha.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Cem anos de historiografia da Primeira Guerra Mundial: entre história transnacional e política nacional",
+                "a": "Sílvia Correia",
+                "ano": 2014,
+                "url": "https://doi.org/10.1590/2237-101x015029011",
+                "nota": "Mostra como a explicação mudou a cada geração."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Sleepwalkers: How Europe Went to War in 1914",
+                "a": "Christopher Clark (Gresham College)",
+                "url": "https://www.youtube.com/watch?v=6snYQFcyiyg",
+                "nota": "A tese dele em uma hora."
+              }
+            ]
+          },
+          {
+            "id": "hist-seculo20-2",
+            "t": "Guerra total e genocídio dos armênios",
+            "d": "Trincheiras, economia de guerra e colônias mobilizadas. No Império Otomano, o governo deportou e massacrou os armênios, caso reconhecido como genocídio pelos especialistas e negado até hoje pela Turquia.",
+            "onde": "Hobsbawm, cap. 1, 'A era da guerra total'; HIST 202, aula 17, 'War in the Trenches'; OpenStax World History, vol. 2, seções 11.3 e 11.4",
+            "fazer": "Escreva uma página sobre como se prova intenção num genocídio, usando o caso armênio. Que tipos de fonte sustentam a conclusão?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Armenian Genocide (1915-16): Overview",
+                "a": "United States Holocaust Memorial Museum",
+                "url": "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview",
+                "nota": "Verbete curto, em inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-seculo20-3",
+            "t": "As revoluções russas de 1917",
+            "d": "O czarismo caiu em fevereiro, e os bolcheviques tomaram o poder em outubro. Debate-se quanto houve de golpe de partido e quanto de revolução operária, camponesa e de soldados.",
+            "onde": "Fitzpatrick, cap. 2 (as revoluções de fevereiro e outubro) e cap. 3 (a guerra civil); HIST 202, aula 19, \"The Romanovs and the Russian Revolution\"",
+            "fazer": "Leia as Teses de Abril e liste o que Lenin rejeita da política do próprio partido. Depois explique por que a posição ganhou apoio entre abril e outubro.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Teses de Abril",
+                "a": "Lenin (Marxists Internet Archive)",
+                "ano": 1917,
+                "url": "https://www.marxists.org/portugues/lenin/1917/04/04_teses.htm",
+                "nota": "Título completo: Sobre as tarefas do proletariado na presente revolução."
+              }
+            ]
+          },
+          {
+            "id": "hist-seculo20-4",
+            "t": "Stalinismo, coletivização e fome",
+            "d": "A coletivização forçada provocou fome em massa, com milhões de mortos na Ucrânia e no Cazaquistão. Historiadores concordam sobre a responsabilidade do regime e divergem sobre chamá-la de genocídio.",
+            "onde": "Fitzpatrick, cap. 5 (a revolução de Stalin); Snyder, cap. 1 (as fomes soviéticas); HIST 202, aula 21, 'Stalinism'",
+            "fazer": "Monte dois parágrafos: o argumento de quem usa o termo genocídio para a fome ucraniana e o de quem prefere outro. Diga que documento decidiria a questão.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "The Making of Modern Ukraine, class 15: Ukrainization, Famine, Terror",
+                "a": "Timothy Snyder (Yale)",
+                "ano": 2022,
+                "url": "https://www.youtube.com/watch?v=1dy7Mrqy1AY",
+                "nota": "Os anos 1920 e 1930 na Ucrânia."
+              },
+              {
+                "tipo": "texto",
+                "t": "Speech to the 20th Congress of the C.P.S.U.",
+                "a": "Nikita Khrushchev",
+                "ano": 1956,
+                "url": "https://www.marxists.org/archive/khrushchev/1956/02/24.htm",
+                "nota": "O relatório secreto. Observe o que ele denuncia e o que omite."
+              }
+            ]
+          },
+          {
+            "id": "hist-seculo20-5",
+            "t": "Crise liberal e fascismo",
+            "d": "A depressão de 1929 acelerou a queda de democracias já fracas. Paxton propõe definir o fascismo pelo que os movimentos fizeram em cada etapa, das ruas ao governo.",
+            "onde": "Hobsbawm, cap. 3, 'Rumo ao abismo econômico', e cap. 4, 'A queda do liberalismo'; Paxton, caps. 2 a 5 e cap. 8 ('O que é fascismo?'); HIST 202, aula 22, 'Fascists'",
+            "fazer": "Aplique a definição de Paxton à Itália de 1922 e à Alemanha de 1933. Que papel tiveram os conservadores na chegada ao poder em cada caso?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "A emergência do fascismo na Europa",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=xZegADR9nx4",
+                "nota": "Aula 6 do curso de história das relações internacionais."
+              },
+              {
+                "tipo": "texto",
+                "t": "What is Fascism",
+                "a": "Benito Mussolini (Fordham)",
+                "ano": 1932,
+                "url": "https://sourcebooks.fordham.edu/mod/mussolini-fascism.asp",
+                "nota": "O regime explicando a si mesmo. Trecho em inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-seculo20-6",
+            "t": "Segunda Guerra e Holocausto",
+            "d": "O extermínio de seis milhões de judeus começou com fuzilamentos no leste e seguiu nas câmaras de gás. Browning explica os executores pela pressão do grupo e pela obediência; Daniel Goldhagen respondeu com o antissemitismo alemão.",
+            "onde": "Snyder, caps. 6 a 8; Browning, caps. 7 e 8 (o massacre de Józefów) e cap. 18 (\"Homens comuns\"); OpenStax World History, vol. 2, seção 13.2",
+            "fazer": "Leia o protocolo de Wannsee e sublinhe os eufemismos. Escreva uma página sobre o que a linguagem burocrática revela da divisão de tarefas.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Protocolo da Conferência de Wannsee",
+                "a": "Avalon Project (Yale)",
+                "ano": 1942,
+                "url": "https://avalon.law.yale.edu/imt/wannsee.asp",
+                "nota": "Tradução inglesa usada em Nuremberg."
+              },
+              {
+                "tipo": "texto",
+                "t": "Introdução ao Holocausto",
+                "a": "United States Holocaust Memorial Museum",
+                "url": "https://encyclopedia.ushmm.org/content/pt-br/article/introduction-to-the-holocaust",
+                "nota": "Em português."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Historiografia e negação do Holocausto: o caso Lipstadt vs. Irving",
+                "a": "Wallace Guilherme Soares de Brito",
+                "ano": 2020,
+                "url": "https://doi.org/10.14393/reprim-v5n10a2020-58373",
+                "nota": "Como um tribunal examinou o método de um negacionista."
+              }
+            ]
+          },
+          {
+            "id": "hist-seculo20-7",
+            "t": "A Guerra Fria",
+            "d": "Dois blocos armados evitaram o confronto direto e levaram a guerra para a Coreia, o Vietnã e Angola. O telegrama de George Kennan, de 1946, fundamentou a política americana de contenção.",
+            "onde": "Hobsbawm, cap. 8, 'Guerra Fria'; OpenStax World History, vol. 2, seções 14.1 e 14.2",
+            "fazer": "No telegrama de Kennan, separe o que é observação do que é inferência sobre as intenções soviéticas. Que fontes soviéticas você pediria para testá-lo?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Long Telegram",
+                "a": "George Kennan (National Security Archive)",
+                "ano": 1946,
+                "url": "https://nsarchive2.gwu.edu/coldwar/documents/episode-1/kennan.htm",
+                "nota": "Texto integral, de fevereiro de 1946."
+              },
+              {
+                "tipo": "aula",
+                "t": "As origens da Guerra Fria",
+                "a": "Felipe Pereira Loureiro (Canal USP)",
+                "url": "https://www.youtube.com/watch?v=HsAf_ObU9aM",
+                "nota": "Aula 10 do curso de história das relações internacionais. Cinco partes."
+              }
+            ]
+          },
+          {
+            "id": "hist-seculo20-8",
+            "t": "Descolonização",
+            "d": "Entre 1945 e 1975 dezenas de países ficaram independentes, uns por negociação, outros depois de guerras como as da Argélia e de Angola. Bandung tentou abrir um caminho fora dos dois blocos.",
+            "onde": "Hobsbawm, cap. 7, 'O fim dos impérios'; OpenStax World History, vol. 2, seções 14.3, 'The Non-Aligned Movement', e 14.4, 'Global Tensions and Decolonization'",
+            "fazer": "Faça um mapa com a data de independência dos países africanos e asiáticos e distinga guerra e negociação. Que fatores separam os dois grupos?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Declaration on the Granting of Independence to Colonial Countries and Peoples",
+                "a": "Nações Unidas",
+                "ano": 1960,
+                "url": "https://legal.un.org/avl/ha/dicc/dicc.html",
+                "nota": "Resolução 1514 da Assembleia Geral, com histórico em inglês."
+              },
+              {
+                "tipo": "aula",
+                "t": "A emergência do Terceiro Mundo e as relações internacionais",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=YBV2liTyLVA",
+                "nota": "Aula 12 do curso de história das relações internacionais."
+              },
+              {
+                "tipo": "texto",
+                "t": "Discurso de abertura da Conferência de Bandung",
+                "a": "Sukarno (Fordham)",
+                "ano": 1955,
+                "url": "https://sourcebooks.fordham.edu/mod/1955sukarno-bandong.asp",
+                "nota": "Em inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-seculo20-9",
+            "t": "Anos dourados e revolução social",
+            "d": "O crescimento do pós-guerra esvaziou o campo em boa parte do mundo, levou mulheres ao trabalho assalariado e multiplicou os estudantes. Foi também a época das revoltas de 1968.",
+            "onde": "Hobsbawm, cap. 9, 'Os anos dourados', cap. 10 (a revolução social) e cap. 11 (a revolução cultural)",
+            "fazer": "Reúna para o Brasil, entre 1950 e 1980, a população urbana, as matrículas no ensino superior e a participação feminina no trabalho. Compare o ritmo com o que Hobsbawm descreve."
+          },
+          {
+            "id": "hist-seculo20-10",
+            "t": "Fim do bloco soviético e novas violências",
+            "d": "Em 1989 regimes do leste europeu caíram em poucos meses, e a União Soviética se desfez em 1991. Três anos depois, um genocídio em Ruanda matou centenas de milhares de tutsis diante da inação internacional.",
+            "onde": "Hobsbawm, cap. 14 (as décadas de crise) e cap. 16 (o fim do socialismo); HIST 202, aula 24, 'The Collapse of Communism and Global Challenges'; OpenStax World History, vol. 2, seção 14.5",
+            "fazer": "Hobsbawm encerra o século em 1991. Escreva um ensaio de duas páginas propondo outro recorte e justificando com três acontecimentos fora da Europa.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Historical background: the genocide in Rwanda",
+                "a": "Nações Unidas",
+                "url": "https://www.un.org/en/preventgenocide/rwanda/historical-background.shtml",
+                "nota": "Inclui o papel da própria ONU."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0331",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/artcurso34.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Datas%20e%20as%20aulas%20previstas%20Histo%CC%81ria%20contempora%CC%82nea%20II%20semestre%202026.pdf",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hh.html",
+          "https://oyc.yale.edu/history/hist-202",
+          "https://openstax.org/details/books/world-history-volume-2",
+          "https://en.wikipedia.org/wiki/The_Age_of_Extremes"
+        ]
+      },
+      {
+        "id": "hist-brasilrep1",
+        "titulo": "Brasil República I: 1889 a 1945",
+        "resumo": "Da proclamação ao fim do Estado Novo: cidadania negada, oligarquias, pós-abolição, revoltas, Revolução de 1930 e Era Vargas.",
+        "fontes": [
+          {
+            "t": "História do Brasil",
+            "a": "Boris Fausto",
+            "tipo": "livro",
+            "isbn": "9788531413520",
+            "nota": "Edusp, 14ª ed. Caps. 6 e 7."
+          },
+          {
+            "t": "Brasil: uma biografia",
+            "a": "Lilia Moritz Schwarcz e Heloisa Starling",
+            "tipo": "livro",
+            "isbn": "9788535925661",
+            "nota": "Companhia das Letras. Caps. 13 e 14."
+          },
+          {
+            "t": "Os bestializados: o Rio de Janeiro e a República que não foi",
+            "a": "José Murilo de Carvalho",
+            "tipo": "livro",
+            "isbn": "9788535930870",
+            "nota": "Companhia das Letras. Participação política na capital nos primeiros anos do regime."
+          },
+          {
+            "t": "Coronelismo, enxada e voto",
+            "a": "Victor Nunes Leal",
+            "tipo": "livro",
+            "isbn": "9788535921304",
+            "nota": "Companhia das Letras, 7ª ed. Clássico de 1949."
+          },
+          {
+            "t": "A Revolta da Vacina: mentes insanas em corpos rebeldes",
+            "a": "Nicolau Sevcenko",
+            "tipo": "livro",
+            "isbn": "9788539307203",
+            "nota": "Unesp, 2018. Curto; a USP pede a leitura integral."
+          },
+          {
+            "t": "A invenção do trabalhismo",
+            "a": "Angela de Castro Gomes",
+            "tipo": "livro",
+            "isbn": "9788522509065",
+            "nota": "Editora FGV. O ISBN é do e-book; as páginas citadas são da 3ª ed. impressa, de 2005."
+          },
+          {
+            "t": "História do Brasil Independente II",
+            "a": "Marcos Napolitano (Canal USP)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=F82MJ4nXiic&list=PLAudUnJeNg4s-4VovmXIdTvgsFberfNEq",
+            "livre": true,
+            "nota": "Curso da graduação, gravado em aula. Aulas 1 a 5 neste tópico."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-brasilrep1-1",
+            "t": "A proclamação e a República sem povo",
+            "d": "Militares, fazendeiros e republicanos de várias correntes derrubaram a monarquia com pouca participação popular. Carvalho mostra o povo do Rio longe das urnas e ativo em outros espaços; pesquisas recentes investigam o medo que libertos tinham do novo regime.",
+            "onde": "Fausto, cap. 6, 'A Primeira República', seções 6.1 a 6.5; Carvalho, 'República e cidadanias' e 'Cidadãos inativos: a abstenção eleitoral'; Canal USP, aula 1",
+            "fazer": "Na Constituição de 1891, encontre quem fica fora do eleitorado. Compare com a regra do Império depois de 1881 e diga o que mudou de fato.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Constituição de 1891",
+                "a": "Presidência da República",
+                "ano": 1891,
+                "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao91.htm",
+                "nota": "Veja o artigo 70."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Teodoro Sampaio e Rui Barbosa no tabuleiro da política",
+                "a": "Wlamyra Albuquerque",
+                "ano": 2015,
+                "url": "https://doi.org/10.1590/1806-93472015v35n69005",
+                "nota": "Homens de cor e alianças na transição. Leitura da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep1-2",
+            "t": "Pós-abolição",
+            "d": "Libertos e descendentes disputaram terra, trabalho, escola e respeito num país que preferiu subsidiar imigrantes europeus. Festas, jornais e clubes negros fizeram política fora dos partidos.",
+            "onde": "Canal USP, aula 5, 'Variáveis da dupla exclusão: mulheres e negros'; Schwarcz e Starling, cap. 13, 'A Primeira República e o povo nas ruas'",
+            "fazer": "Procure notícias do 13 de Maio em jornais de 1890, 1900 e 1910 na Hemeroteca Digital. Quem organiza a festa e que Abolição é celebrada?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "É chegada \"a ocasião da negrada bumbar\": comemorações da abolição, música e política na Primeira República",
+                "a": "Martha Abreu e Carolina Vianna Dantas",
+                "ano": 2011,
+                "url": "https://doi.org/10.1590/S0104-87752011000100005",
+                "nota": "Leitura da USP."
+              },
+              {
+                "tipo": "aula",
+                "t": "Variáveis da dupla exclusão: mulheres e negros",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=onPCcUA0bsQ",
+                "nota": "Aula 5 de História do Brasil Independente II."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep1-3",
+            "t": "Coronelismo e federalismo oligárquico",
+            "d": "Leal explica o coronel como sinal de fraqueza: ele troca votos por verbas e cargos do governo estadual. A imagem de um revezamento estável entre São Paulo e Minas também foi revista.",
+            "onde": "Leal, cap. 1, 'Indicações sobre a estrutura e o processo do coronelismo'; Fausto, seções 6.7 a 6.9; Canal USP, aula 2",
+            "fazer": "Desenhe o circuito de trocas descrito por Leal entre eleitor, coronel, governador e presidente. Em que ponto uma derrota eleitoral quebraria o circuito?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Estado e oligarquias na Primeira República: um balanço das principais tendências historiográficas",
+                "a": "Marieta de Moraes Ferreira e Surama Conde Sá Pinto",
+                "ano": 2017,
+                "url": "https://doi.org/10.1590/TEM-1980-542X2017v230301",
+                "nota": "Resume o debate sobre a política do café com leite."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep1-4",
+            "t": "Canudos, Vacina, Chibata",
+            "d": "O Exército destruiu Canudos em 1897; a capital se levantou contra a vacinação obrigatória em 1904; marinheiros negros tomaram navios contra o açoite em 1910. Cada caso foi descrito na época como atraso ou loucura.",
+            "onde": "Sevcenko, livro inteiro; Fausto, seção 6.11, sobre os movimentos sociais",
+            "fazer": "Escolha um trecho de 'A luta', em Os sertões, e mostre onde Euclides da Cunha repete as teorias raciais da época e onde o que ele viu as contraria.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Os sertões",
+                "a": "Euclides da Cunha (Wikisource)",
+                "ano": 1902,
+                "url": "https://pt.wikisource.org/wiki/Os_Sert%C3%B5es",
+                "nota": "Três partes: 'A terra', 'O homem' e 'A luta'."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A imprensa e o contexto da Revolta da Chibata: história e historiografia",
+                "a": "Tania Maria Bessone",
+                "ano": 2010,
+                "url": "https://doi.org/10.5433/1984-3356.2010v3n0p11",
+                "nota": "Compara o que os jornais disseram e o que os historiadores acharam."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep1-5",
+            "t": "Café, imigrantes e operários",
+            "d": "O café financiou ferrovias, cidades e fábricas. Trabalhadores nacionais e imigrantes fizeram sindicatos, imprensa própria e a greve geral de 1917 em São Paulo.",
+            "onde": "Fausto, seção 6.10, sobre as mudanças socioeconômicas, e 6.11; Gomes, capítulos iniciais, sobre a formação da identidade operária",
+            "fazer": "Monte um dossiê da greve de 1917 com um jornal operário e um jornal comercial. Compare número de grevistas, causas e quem é culpado pela violência.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Greve geral de 1917",
+                "a": "Matheus Barrientos Ferreira",
+                "ano": 2025,
+                "url": "https://doi.org/10.53000/hs.v19i27/28.5283",
+                "nota": "A greve vista pelo jornal anarquista A Plebe."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep1-6",
+            "t": "Modernismo e identidade nacional",
+            "d": "Entre 1922 e os anos 1940, artistas e intelectuais procuraram o que seria brasileiro e foram buscar a resposta no samba, no barroco e na mestiçagem. O Estado adotou parte desse repertório.",
+            "onde": "Canal USP, aula 4, 'Intelectuais e brasilidade moderna: do modernismo ao Estado Novo'; Schwarcz e Starling, cap. 14, 'Samba, malandragem e muito autoritarismo na gênese do Brasil moderno'",
+            "fazer": "Compare dois sambas gravados entre 1935 e 1942, um sobre malandragem e outro sobre trabalho. Descubra o que a censura exigia e relacione com as letras.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Intelectuais e \"brasilidade moderna\": do modernismo ao Estado Novo",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=MEPaS8-dyvs",
+                "nota": "Aula 4 de História do Brasil Independente II."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep1-7",
+            "t": "A crise dos anos 1920 e a Revolução de 1930",
+            "d": "Tenentes, oligarquias dissidentes e a quebra do café se juntaram contra São Paulo. A tese de uma revolução da burguesia industrial perdeu força diante de explicações centradas na divisão das elites regionais.",
+            "onde": "Fausto, seções 6.12, sobre o processo político dos anos 1920, e 6.13, sobre a Revolução de 1930; Canal USP, aula 3, parte 1",
+            "fazer": "Escreva uma página respondendo se 1930 foi uma revolução. Defina o termo na primeira frase e sustente a resposta com dois fatos de antes e dois de depois de outubro.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "A Era Vargas 1930-1945",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=UQOdfG8rjXg",
+                "nota": "Aula 3 de História do Brasil Independente II."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep1-8",
+            "t": "Voto feminino, Constituinte e radicalização",
+            "d": "O Código Eleitoral de 1932 deu o voto às mulheres e criou a Justiça Eleitoral. Entre 1932 e 1937 o país teve guerra civil em São Paulo, uma Constituição, a Ação Integralista e a Aliança Nacional Libertadora.",
+            "onde": "Fausto, seções 7.2, sobre a centralização, 7.6, sobre o processo político de 1930 a 1934, e 7.7, sobre a gestação do Estado Novo",
+            "fazer": "Faça uma linha do tempo de 1932 a 1937 com avanços e recuos da participação política. Marque o momento em que o fechamento ficou provável e justifique.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Breves considerações sobre a conquista do voto feminino no Brasil",
+                "a": "Mônica Karawejczyk",
+                "ano": 2010,
+                "url": "https://doi.org/10.9771/rvh.v3i1.48903",
+                "nota": "Da campanha das sufragistas ao Código Eleitoral de 1932."
+              },
+              {
+                "tipo": "artigo",
+                "t": "O pensamento corporativo em Miguel Reale: leituras do fascismo italiano no integralismo brasileiro",
+                "a": "João Fábio Bertonha",
+                "ano": 2013,
+                "url": "https://doi.org/10.1590/S0102-01882013000200013",
+                "nota": "Quanto o integralismo deve ao fascismo."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep1-9",
+            "t": "O Estado Novo",
+            "d": "Em 1937 Vargas fechou o Congresso com uma Constituição outorgada e um plano comunista forjado como pretexto. Censura, polícia política e propaganda conviveram com siderurgia e legislação social.",
+            "onde": "Fausto, seção 7.8, sobre o Estado Novo; Schwarcz e Starling, cap. 14",
+            "fazer": "Leia o preâmbulo e os artigos 73 e 186 da Constituição de 1937. Que poderes ela concentra no presidente e como justifica a emergência?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Constituição de 1937",
+                "a": "Presidência da República",
+                "ano": 1937,
+                "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao37.htm",
+                "nota": "Texto integral da Carta outorgada."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep1-10",
+            "t": "Trabalhismo",
+            "d": "A CLT, de 1943, reuniu leis obtidas em décadas de luta e as apresentou como doação do presidente. Gomes propõe um pacto: os trabalhadores aderiram porque havia ganhos e também porque o discurso retomava valores deles.",
+            "onde": "Gomes, 'A lógica do quem tem ofício, tem benefício' (p. 175-188) e 'A invenção do trabalhismo' (p. 211-236); Fausto, seção 7.4, sobre a política trabalhista",
+            "fazer": "Escolha um direito da CLT e rastreie leis e greves anteriores que já o pediam. Discuta em uma página quem pode reivindicar a autoria.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Consolidação das Leis do Trabalho",
+                "a": "Presidência da República",
+                "ano": 1943,
+                "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
+                "nota": "O texto compilado traz as mudanças posteriores."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0342",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/ProgramaFLH0342-2025_2_ProgramaBrasilRepublica_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Hist%C3%B3ria%20do%20Brasil%20Rep%C3%BAblica.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/ProgramaFLH0342GeralBrasilRep-Napolitano.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Programa%20Optativa%20Douglas.pdf",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hh.html",
+          "https://www.edusp.com.br/wp-content/uploads/2018/01/9788531413520.pdf"
+        ]
+      },
+      {
+        "id": "hist-brasilrep2",
+        "titulo": "Brasil República II: de 1945 ao presente",
+        "resumo": "A democracia de 1946, o golpe de 1964, a ditadura, a Constituição de 1988 e a Nova República, com os debates que seguem abertos.",
+        "fontes": [
+          {
+            "t": "História do Brasil",
+            "a": "Boris Fausto",
+            "tipo": "livro",
+            "isbn": "9788531413520",
+            "nota": "Edusp, 14ª ed. Caps. 8 a 12; o 12 é de Sérgio Fausto."
+          },
+          {
+            "t": "Brasil: uma biografia",
+            "a": "Lilia Moritz Schwarcz e Heloisa Starling",
+            "tipo": "livro",
+            "isbn": "9788535925661",
+            "nota": "Companhia das Letras. Caps. 15 a 18."
+          },
+          {
+            "t": "1964: história do regime militar brasileiro",
+            "a": "Marcos Napolitano",
+            "tipo": "livro",
+            "isbn": "9788572448260",
+            "nota": "Contexto, 2014. Doze capítulos, em ordem quase cronológica."
+          },
+          {
+            "t": "Passados presentes: o golpe de 1964 e a ditadura militar",
+            "a": "Rodrigo Patto Sá Motta",
+            "tipo": "livro",
+            "isbn": "9786559790326",
+            "nota": "Zahar, 2021. Cada capítulo responde a uma polêmica pública com pesquisa."
+          },
+          {
+            "t": "História do Brasil contemporâneo: da morte de Vargas aos dias atuais",
+            "a": "Carlos Fico",
+            "tipo": "livro",
+            "isbn": "9788572449359",
+            "nota": "Contexto, 2015. Síntese curta."
+          },
+          {
+            "t": "Relatório da Comissão Nacional da Verdade",
+            "a": "Comissão Nacional da Verdade",
+            "tipo": "texto",
+            "url": "https://www.gov.br/memoriasreveladas/pt-br/assuntos/comissoes-da-verdade/cnv",
+            "livre": true,
+            "nota": "Três volumes, de 2014. O volume 3 traz a ficha de cada morto ou desaparecido reconhecido."
+          },
+          {
+            "t": "História do Brasil Independente II",
+            "a": "Marcos Napolitano (Canal USP)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=qJnCQXEZyz8&list=PLAudUnJeNg4s-4VovmXIdTvgsFberfNEq",
+            "livre": true,
+            "nota": "Aulas 6 a 11 neste tópico."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-brasilrep2-1",
+            "t": "A democracia de 1946",
+            "d": "Voto em expansão, partidos nacionais e sindicatos fortes, com analfabetos sem voto e o Partido Comunista cassado em 1947. Uma linha de interpretação viu ali manipulação populista; outra vê uma democracia que se consolidava.",
+            "onde": "Fausto, seções 8.1 a 8.3; Schwarcz e Starling, cap. 15, 'Yes, nós temos democracia'; Canal USP, aula 6",
+            "fazer": "Resuma em um parágrafo a tese de Gomes e Ferreira sobre o período. Depois escreva a melhor objeção usando a exclusão dos analfabetos.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Brasil, 1945-1964: uma democracia representativa em consolidação",
+                "a": "Angela de Castro Gomes e Jorge Ferreira",
+                "ano": 2018,
+                "url": "https://doi.org/10.34019/2594-8296.2018.v24.20880",
+                "nota": "Leitura da USP."
+              },
+              {
+                "tipo": "texto",
+                "t": "Constituição de 1946",
+                "a": "Presidência da República",
+                "ano": 1946,
+                "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao46.htm",
+                "nota": "Texto integral."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep2-2",
+            "t": "De Vargas a Juscelino",
+            "d": "O segundo governo Vargas criou a Petrobras e terminou em suicídio. Juscelino governou entre tentativas de golpe, indústria automobilística, Brasília e inflação.",
+            "onde": "Fausto, seções 8.4 a 8.6; Fico, trecho sobre o governo Juscelino; Schwarcz e Starling, cap. 16, 'Os anos 1950-1960: a bossa, a democracia e o país subdesenvolvido'",
+            "fazer": "Leia a carta-testamento e separe as acusações, os feitos reivindicados e o apelo final. Que grupos políticos ela tenta unir?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Carta-testamento",
+                "a": "Getúlio Vargas (Câmara dos Deputados)",
+                "ano": 1954,
+                "url": "https://www2.camara.leg.br/atividade-legislativa/plenario/discursos/escrevendohistoria/getulio-vargas/carta-testamento-de-getulio-vargas",
+                "nota": "Historiadores discutem a participação de José Soares Maciel Filho na redação."
+              },
+              {
+                "tipo": "aula",
+                "t": "Cultura e engajamento nos anos 1950 e 1960",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=SFGohmKEccA",
+                "nota": "Aula 7 de História do Brasil Independente II."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep2-3",
+            "t": "Jânio, Jango e as reformas de base",
+            "d": "A renúncia de Jânio Quadros abriu a crise da posse de Goulart. Reforma agrária, voto do analfabeto e mobilização de sargentos dividiram o país em plena Guerra Fria.",
+            "onde": "Fausto, seções 8.8 a 8.10; Napolitano, cap. 1, 'Utopia e agonia do governo Jango'",
+            "fazer": "Liste as reformas de base e, para cada uma, quem ganhava e quem perdia. Avalie se havia maioria no Congresso para alguma delas.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A questão agrária, o governo Goulart e o golpe de 1964 meio século depois",
+                "a": "Marcus Dezemone",
+                "ano": 2016,
+                "url": "https://doi.org/10.1590/1806-93472016v36n71_006",
+                "nota": "Leitura da USP."
+              },
+              {
+                "tipo": "artigo",
+                "t": "O governo João Goulart: novos rumos da produção historiográfica",
+                "a": "Marcelo Badaró Mattos",
+                "ano": 2008,
+                "url": "https://doi.org/10.1590/S0102-01882008000100012",
+                "nota": "Critica parte dos balanços recentes."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep2-4",
+            "t": "O golpe de 1964",
+            "d": "Tropas depuseram o presidente com apoio de governadores, empresários, imprensa, parte da Igreja e dos Estados Unidos. Os historiadores discutem o peso de cada grupo e se cabe chamar o golpe de civil-militar.",
+            "onde": "Motta, cap. 1, 'O golpe de 1964 e o perigo vermelho', cap. 2, sobre as motivações dos golpistas, e cap. 3, sobre os Estados Unidos; Napolitano, cap. 2, 'O carnaval das direitas'; Canal USP, aula 8",
+            "fazer": "Leia dois documentos da Operação Brother Sam no arquivo. Escreva o que eles provam sobre o apoio americano e o que deixam em aberto sobre a decisão dos militares brasileiros.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Versões e controvérsias sobre 1964 e a ditadura militar",
+                "a": "Carlos Fico",
+                "ano": 2004,
+                "url": "https://doi.org/10.1590/S0102-01882004000100003",
+                "nota": "Mapa do debate até 2004."
+              },
+              {
+                "tipo": "texto",
+                "t": "Brazil Marks 40th Anniversary of Military Coup",
+                "a": "National Security Archive",
+                "ano": 2004,
+                "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB118/index.htm",
+                "nota": "Telegramas e gravação de Lyndon Johnson."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep2-5",
+            "t": "A construção da ditadura, 1964 a 1968",
+            "d": "Atos institucionais, cassações, eleições indiretas e bipartidarismo vieram antes do AI-5. Napolitano usa isso para contestar a ideia de que os primeiros anos foram brandos.",
+            "onde": "Napolitano, cap. 3, 'O mito da ditabranda' (p. 69-98); Fausto, seções 9.1 a 9.3; Motta, cap. 4, 'A máquina política da ditadura'; Canal USP, aula 9",
+            "fazer": "Compare o AI-1 e o AI-5 artigo por artigo: prazo, poderes do presidente e controle judicial. O que muda de natureza e o que só muda de grau?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Ato Institucional n. 1",
+                "a": "Presidência da República",
+                "ano": 1964,
+                "url": "https://www.planalto.gov.br/ccivil_03/ait/ait-01-64.htm",
+                "nota": "Comece pelo preâmbulo."
+              },
+              {
+                "tipo": "texto",
+                "t": "Ato Institucional n. 5",
+                "a": "Presidência da República",
+                "ano": 1968,
+                "url": "https://www.planalto.gov.br/ccivil_03/ait/ait-05-68.htm",
+                "nota": "Suspende o habeas corpus para crimes políticos."
+              },
+              {
+                "tipo": "artigo",
+                "t": "O golpe de 1964 e o regime de 1968: aspectos conjunturais e variáveis históricas",
+                "a": "Adriano Codato",
+                "ano": 2004,
+                "url": "https://doi.org/10.5380/his.v40i0.2735",
+                "nota": "Leitura da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep2-6",
+            "t": "Repressão, tortura e desaparecimento",
+            "d": "A Comissão da Verdade confirmou 434 mortos e desaparecidos e concluiu que as violações foram política de Estado. Estimou ainda pelo menos 8.350 indígenas mortos, fora dessa lista.",
+            "onde": "Relatório da CNV, vol. 1, cap. 18, 'Conclusões e recomendações', e vol. 2, textos 3 (camponeses), 5 (povos indígenas) e 7 (homossexualidades); Motta, cap. 7, sobre a violência repressiva",
+            "fazer": "Escolha uma pessoa no volume 3 e compare a versão oficial da época com a conclusão da comissão. Que documentos fizeram a diferença?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Brasil: Nunca Mais Digit@l",
+                "a": "Ministério Público Federal",
+                "url": "https://bnmdigital.mpf.mp.br/",
+                "nota": "Processos da Justiça Militar copiados em segredo durante a ditadura."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Lampião da Esquina na mira da ditadura hetero-militar de 1964",
+                "a": "Renan Quinalha",
+                "ano": 2021,
+                "url": "https://doi.org/10.1590/18094449202100610004",
+                "nota": "Censura e moral sexual."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep2-7",
+            "t": "Milagre, apoio e acomodação",
+            "d": "A economia cresceu em média mais de 10% ao ano entre 1968 e 1973, com arrocho salarial e concentração de renda. Motta mostra que houve resistência e adesão, e que muita gente só se ajustou.",
+            "onde": "Motta, cap. 5, 'Uma análise do apoio social à ditadura', cap. 6, 'Aderir, resistir ou acomodar-se?', e cap. 9, sobre o milagre econômico; Fausto, seção 9.5; Canal USP, aula 10",
+            "fazer": "Entreviste alguém que viveu os anos 1970, com roteiro e consentimento. Classifique o relato nas categorias de Motta e anote o que não cabe nelas.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "A resistência ao regime militar",
+                "a": "Canal USP",
+                "url": "https://www.youtube.com/watch?v=ia6JpTG-BKU",
+                "nota": "Aula 10 de História do Brasil Independente II."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep2-8",
+            "t": "Abertura, anistia e Constituinte",
+            "d": "Greves do ABC, movimentos negro e de mulheres e a campanha das Diretas pressionaram uma abertura que os militares queriam lenta. A Lei da Anistia também protegeu torturadores, e a discussão jurídica continua.",
+            "onde": "Motta, caps. 10 e 11; Fausto, seções 9.6, 9.7 e 10.4; Schwarcz e Starling, cap. 18, 'No caminho da democracia'",
+            "fazer": "Leia o artigo 1º da Lei da Anistia e explique como a expressão crimes conexos foi interpretada. Compare com o julgamento das juntas argentinas.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Lei da Anistia (Lei 6.683)",
+                "a": "Presidência da República",
+                "ano": 1979,
+                "url": "https://www.planalto.gov.br/ccivil_03/leis/l6683.htm",
+                "nota": "Curta; leia inteira."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Movimento negro brasileiro: alguns apontamentos históricos",
+                "a": "Petrônio Domingues",
+                "ano": 2007,
+                "url": "https://doi.org/10.1590/S1413-77042007000200007",
+                "nota": "Da Primeira República aos anos 1980."
+              },
+              {
+                "tipo": "texto",
+                "t": "Discurso de promulgação da Constituição",
+                "a": "Ulysses Guimarães (Câmara dos Deputados)",
+                "ano": 1988,
+                "url": "https://www2.camara.leg.br/atividade-legislativa/plenario/discursos/escrevendohistoria/25-anos-da-constituicao-de-1988/constituinte-1987-1988/pdf/Ulysses%20Guimaraes%20-%20DISCURSO%20%20REVISADO.pdf",
+                "nota": "Sessão de 5 de outubro de 1988."
+              }
+            ]
+          },
+          {
+            "id": "hist-brasilrep2-9",
+            "t": "Nova República",
+            "d": "Impeachment de Collor, Plano Real, ampliação do gasto social e alternância no governo. A saída de Dilma Rousseff em 2016 divide os analistas entre impeachment regular e golpe parlamentar.",
+            "onde": "Fausto, cap. 12, 'Modernização pela via democrática', de Sérgio Fausto; Canal USP, aula 11, 'A democracia brasileira pós-1988: contradições e crise política'",
+            "fazer": "Escreva dois parágrafos sobre 2016, um com o melhor argumento de cada lado. Em seguida, liste que arquivos, quando abertos, ajudariam a decidir.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Raízes sociais e ideológicas do lulismo",
+                "a": "André Singer",
+                "ano": 2009,
+                "url": "https://doi.org/10.1590/S0101-33002009000300004",
+                "nota": "Interpretação de um participante do governo Lula."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Bolsonaro presidente: conservadorismo, evangelismo e a crise brasileira",
+                "a": "Ronaldo de Almeida",
+                "ano": 2019,
+                "url": "https://doi.org/10.25091/S01013300201900010010",
+                "nota": "Leitura da USP."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0342",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/ProgramaFLH0342-2025_2_ProgramaBrasilRepublica_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Hist%C3%B3ria%20do%20Brasil%20Rep%C3%BAblica.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/ProgramaFLH0342GeralBrasilRep-Napolitano.pdf",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hh.html",
+          "https://www.edusp.com.br/wp-content/uploads/2018/01/9788531413520.pdf"
+        ]
+      },
+      {
+        "id": "hist-teoria",
+        "titulo": "Teoria e historiografia",
+        "resumo": "Como os historiadores pensaram o próprio trabalho, de Ranke à história global: modelos de explicação, narrativa, gênero, crítica pós-colonial e tempo.",
+        "fontes": [
+          {
+            "t": "A Escola dos Annales (1929-1989): a revolução francesa da historiografia",
+            "a": "Peter Burke",
+            "tipo": "livro",
+            "isbn": "9788539300761",
+            "nota": "Unesp, 2ª ed., 2010."
+          },
+          {
+            "t": "A escrita da história: novas perspectivas",
+            "a": "Peter Burke (org.)",
+            "tipo": "livro",
+            "isbn": "9788571390270",
+            "nota": "Unesp, 1992. Um capítulo por abordagem, escrito por quem a praticava."
+          },
+          {
+            "t": "Costumes em comum: estudos sobre a cultura popular tradicional",
+            "a": "E. P. Thompson",
+            "tipo": "livro",
+            "isbn": "9788571648203",
+            "nota": "Companhia das Letras."
+          },
+          {
+            "t": "Futuro passado: contribuição à semântica dos tempos históricos",
+            "a": "Reinhart Koselleck",
+            "tipo": "livro",
+            "isbn": "9788585910839",
+            "nota": "Contraponto/PUC-Rio. Denso; leia só os capítulos indicados."
+          },
+          {
+            "t": "Regimes de historicidade: presentismo e experiências do tempo",
+            "a": "François Hartog",
+            "tipo": "livro",
+            "isbn": "9788565381468",
+            "nota": "Autêntica, 2013."
+          },
+          {
+            "t": "O que é a história global?",
+            "a": "Sebastian Conrad",
+            "tipo": "livro",
+            "isbn": "9789724423050",
+            "nota": "Edições 70, 2020. Edição portuguesa; traz defesas e limites do campo."
+          },
+          {
+            "t": "21H.390: Theories and Methods in the Study of History",
+            "a": "Kenda Mutongi (MIT OpenCourseWare)",
+            "tipo": "texto",
+            "url": "https://ocw.mit.edu/courses/21h-390-theories-and-methods-in-the-study-of-history-fall-2022/",
+            "livre": true,
+            "nota": "Programa, leituras por semana e trabalhos. Sem vídeo."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-teoria-1",
+            "t": "A disciplina no século XIX",
+            "d": "Ranke virou símbolo de uma história neutra e sem teoria, retrato que os especialistas contestam. Ele unia crítica de arquivos, convicção religiosa e defesa dos grandes Estados.",
+            "onde": "Burke, A Escola dos Annales, cap. 1, sobre o antigo regime na historiografia; Mata, \"Ranke reloaded\", artigo inteiro",
+            "fazer": "A frase de Ranke sobre mostrar o que aconteceu é citada em todo manual. Use o artigo de Sérgio da Mata para escrever o que ela queria dizer no contexto e contra quem se dirigia.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Ranke reloaded: entre história da historiografia e história multiversal",
+                "a": "Sérgio da Mata",
+                "ano": 2011,
+                "url": "https://doi.org/10.15848/hh.v0i6.244",
+                "nota": "Revista História da Historiografia."
+              }
+            ]
+          },
+          {
+            "id": "hist-teoria-2",
+            "t": "Marx e o materialismo histórico",
+            "d": "No 18 Brumário, a luta de classes explica um golpe sem apagar acaso, medo e encenação. A frase sobre os homens que fazem a história em condições que não escolheram orienta o debate sobre estrutura e ação.",
+            "onde": "Marx, O 18 Brumário de Luís Bonaparte, cap. I, abertura, e cap. VII, sobre Estado e camponeses",
+            "fazer": "Extraia do capítulo VII a explicação para o apoio camponês a Luís Bonaparte. Teste: que fontes confirmariam ou derrubariam essa explicação?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "O 18 Brumário de Louis Bonaparte",
+                "a": "Karl Marx (Marxists Internet Archive)",
+                "ano": 1852,
+                "url": "https://www.marxists.org/portugues/marx/1852/brumario/index.htm",
+                "nota": "Tradução em português, sete capítulos."
+              }
+            ]
+          },
+          {
+            "id": "hist-teoria-3",
+            "t": "Annales e longa duração",
+            "d": "Bloch e Febvre trocaram a narrativa de governos por problemas, com apoio da geografia e da sociologia. Braudel deu o primeiro plano às estruturas lentas, e os críticos perguntaram onde ficavam as pessoas.",
+            "onde": "Burke, A Escola dos Annales, cap. 2, sobre os fundadores, cap. 3, sobre a era de Braudel, e cap. 4, sobre a terceira geração",
+            "fazer": "Aplique os três tempos de Braudel a um tema brasileiro, como a seca no sertão. O que cada escala mostra e o que esconde?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "História e ciências sociais: a longa duração",
+                "a": "Fernand Braudel",
+                "ano": 1965,
+                "url": "https://doi.org/10.11606/issn.2316-9141.rh.1965.123422",
+                "nota": "Tradução publicada pela Revista de História da USP."
+              }
+            ]
+          },
+          {
+            "id": "hist-teoria-4",
+            "t": "História vista de baixo",
+            "d": "Historiadores marxistas britânicos foram atrás de tecelões, ladrões de lenha e amotinados. Thompson mostra o relógio e a disciplina do trabalho como resultado de conflito.",
+            "onde": "Thompson, \"Tempo, disciplina de trabalho e capitalismo industrial\", em Costumes em comum, p. 267-304; Burke (org.), cap. 2, de Jim Sharpe",
+            "fazer": "Encontre três tipos de fonte usados por Thompson no ensaio. Para cada um, diga quem o produziu e como ele contorna o ponto de vista do patrão."
+          },
+          {
+            "id": "hist-teoria-5",
+            "t": "Micro-história",
+            "d": "Reduzir a escala a uma aldeia ou a um processo permite ver escolhas que a média estatística apaga. Os críticos perguntam o que autoriza a passagem do caso ao geral.",
+            "onde": "Burke (org.), cap. 5, de Giovanni Levi, sobre a micro-história",
+            "fazer": "Escolha um processo, inventário ou notícia de crime e formule uma pergunta geral que ele ajude a responder. Escreva o argumento que justifica o salto de escala.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Microhistory",
+                "a": "Carlo Ginzburg (Serious Science)",
+                "url": "https://www.youtube.com/watch?v=VFh1DdXToyE",
+                "nota": "Quinze minutos, em inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-teoria-6",
+            "t": "Narrativa e verdade",
+            "d": "Hayden White sustentou que o historiador dá forma literária ao passado quando escolhe um tipo de enredo. Chartier e Ginzburg aceitam a forma e insistem na prova.",
+            "onde": "White, \"Teoria literária e escrita da história\"; Chartier, \"A história hoje: dúvidas, desafios, propostas\"",
+            "fazer": "Conte o golpe de 1964 em dois parágrafos, um como tragédia e outro como comédia, com os mesmos fatos. Depois responda: alguma das versões pode ser refutada?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Teoria literária e escrita da história",
+                "a": "Hayden White",
+                "ano": 1994,
+                "url": "https://periodicos.fgv.br/reh/article/view/1978",
+                "nota": "Revista Estudos Históricos."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A história hoje: dúvidas, desafios, propostas",
+                "a": "Roger Chartier",
+                "ano": 1994,
+                "url": "https://periodicos.fgv.br/reh/article/view/1973",
+                "nota": "Estudos Históricos, no mesmo número do artigo de White."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Verdade e prova: história, retórica, literatura, memória",
+                "a": "Roger Chartier",
+                "ano": 2022,
+                "url": "https://doi.org/10.11606/issn.2316-9141.rh.2022.181759",
+                "nota": "A posição dele décadas depois."
+              }
+            ]
+          },
+          {
+            "id": "hist-teoria-7",
+            "t": "Gênero como categoria",
+            "d": "Joan Scott propôs estudar como cada sociedade constrói a diferença entre os sexos e a usa para falar de poder. A proposta foi além de acrescentar mulheres à narrativa existente.",
+            "onde": "Scott, \"Gênero: uma categoria útil de análise histórica\"; Burke (org.), cap. 3, também de Scott, sobre a história das mulheres",
+            "fazer": "Pegue um discurso político brasileiro do século XX e marque as metáforas de família, honra e virilidade. Que relação de poder elas ajudam a justificar?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Gênero: uma categoria útil de análise histórica",
+                "a": "Joan Scott",
+                "ano": 1995,
+                "url": "https://seer.ufrgs.br/index.php/educacaoerealidade/article/view/71721",
+                "nota": "Tradução na revista Educação & Realidade."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Conversations with History: Joan Wallach Scott",
+                "a": "UC Berkeley Events",
+                "url": "https://www.youtube.com/watch?v=MrknwNl818Y",
+                "nota": "Uma hora de entrevista, em inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-teoria-8",
+            "t": "Crítica pós-colonial",
+            "d": "Chakrabarty observa que a Europa continua sendo o modelo silencioso das histórias nacionais de outros lugares. Parte dos marxistas respondeu que isso abandona explicações que valem para todos.",
+            "onde": "Chakrabarty, \"A pós-colonialidade e o artifício da história\", artigo inteiro",
+            "fazer": "Procure num manual escolar brasileiro três períodos definidos por acontecimentos europeus. Proponha outros marcos e diga o que se perde com a troca.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A pós-colonialidade e o artifício da história: quem fala em nome dos passados \"indianos\"?",
+                "a": "Dipesh Chakrabarty",
+                "ano": 2021,
+                "url": "https://doi.org/10.22481/politeia.v19i2.7384",
+                "nota": "Tradução de um ensaio de 1992."
+              }
+            ]
+          },
+          {
+            "id": "hist-teoria-9",
+            "t": "Tempo e historicidade",
+            "d": "Koselleck analisa a distância crescente entre experiência e expectativa na modernidade. Hartog acha que hoje o presente ocupou quase tudo, hipótese discutida por quem estuda outras sociedades.",
+            "onde": "Koselleck, \"Historia magistra vitae\" (p. 41-60) e \"Espaço de experiência e horizonte de expectativa\" (p. 305-327); Hartog, introdução e o capítulo sobre patrimônio",
+            "fazer": "Compare o discurso de inauguração de Brasília com um discurso recente sobre clima. Que futuro cada um promete, e que papel tem o passado?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Tempo e patrimônio",
+                "a": "François Hartog",
+                "ano": 2006,
+                "url": "https://doi.org/10.1590/S0104-87752006000200002",
+                "nota": "Versão curta do argumento, na Varia Historia."
+              },
+              {
+                "tipo": "palestra",
+                "t": "A longa marcha da temporalização do tempo",
+                "a": "François Hartog (IEAT/UFMG)",
+                "url": "https://www.youtube.com/watch?v=dibgMuvDiss",
+                "nota": "Conferência em Belo Horizonte."
+              }
+            ]
+          },
+          {
+            "id": "hist-teoria-10",
+            "t": "História global e conectada",
+            "d": "Seguir pessoas, prata ou ideias através de fronteiras mostra ligações que a história nacional corta. Conrad pergunta quando a conexão explica alguma coisa e quando só impressiona.",
+            "onde": "Conrad, cap. 1 (introdução), cap. 4, sobre a história global como abordagem própria, e cap. 10, sobre a política da história global",
+            "fazer": "Escreva um projeto de duas páginas para estudar uma mercadoria em três continentes. Inclua pergunta, fontes em cada lugar, línguas necessárias e o que o recorte deixa de fora.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Em busca das origens da história global",
+                "a": "Sanjay Subrahmanyam",
+                "ano": 2017,
+                "url": "https://doi.org/10.1590/S2178-1492017000100012",
+                "nota": "Aula inaugural no Collège de France, em português."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0401",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/PROGRAMA_TEORIA_DA_HIST%C3%93RIA_final.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Programa%20junho_1.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/FLH0402-Programa_PedroTellesdaSilveira20252_1.pdf",
+          "https://ocw.mit.edu/courses/21h-390-theories-and-methods-in-the-study-of-history-fall-2022/"
+        ]
+      },
+      {
+        "id": "hist-asia",
+        "titulo": "China, Japão e Índia",
+        "optativo": true,
+        "resumo": "Da China de Confúcio às reformas de Deng, com o Japão dos samurais e da guerra e a Índia dos mogóis à partição.",
+        "fontes": [
+          {
+            "t": "Em busca da China moderna: quatro séculos de história",
+            "a": "Jonathan D. Spence",
+            "tipo": "livro",
+            "isbn": "9788571645103",
+            "nota": "Companhia das Letras, 1996. Do fim da dinastia Ming aos anos 1980. Só em sebo ou biblioteca."
+          },
+          {
+            "t": "História concisa do Japão",
+            "a": "Brett L. Walker",
+            "tipo": "livro",
+            "isbn": "9788572839990",
+            "nota": "Edipro, 2017. Dá atenção ao meio ambiente."
+          },
+          {
+            "t": "História concisa da Índia moderna",
+            "a": "Barbara D. Metcalf e Thomas R. Metcalf",
+            "tipo": "livro",
+            "isbn": "9788572838191",
+            "nota": "Edipro, 2013. Dos sultanatos ao século XXI."
+          },
+          {
+            "t": "World History, Volume 1: to 1500",
+            "a": "OpenStax",
+            "tipo": "livro",
+            "isbn": "9781711471419",
+            "url": "https://openstax.org/details/books/world-history-volume-1",
+            "livre": true,
+            "nota": "Caps. 5, 12 e 14 para o período antigo e medieval. Em inglês."
+          },
+          {
+            "t": "21H.151: Dynastic China",
+            "a": "Tristan Brown (MIT OpenCourseWare)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/21h-151-dynastic-china-fall-2024/",
+            "livre": true,
+            "nota": "Programa completo e quatro aulas em vídeo. Em inglês."
+          },
+          {
+            "t": "21H.152: Modern China",
+            "a": "MIT OpenCourseWare",
+            "tipo": "texto",
+            "url": "https://ocw.mit.edu/courses/21h-152-modern-china-spring-2022/",
+            "livre": true,
+            "nota": "Programa, leituras e perguntas por sessão. Sem vídeo."
+          },
+          {
+            "t": "21H.155: Modern Japan, 1868 to Present",
+            "a": "MIT OpenCourseWare",
+            "tipo": "texto",
+            "url": "https://ocw.mit.edu/courses/21h-155-modern-japan-1868-to-present-spring-2017/",
+            "livre": true,
+            "nota": "Programa, leituras e slides. Sem vídeo."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-asia-1",
+            "t": "A China antiga e o primeiro império",
+            "d": "Confucianos, daoistas e legalistas discutiram como governar enquanto reinos guerreavam. A unificação de 221 a.C. durou pouco, e os Han deram forma estável ao império.",
+            "onde": "OpenStax World History, vol. 1, seção 5.1, 'Ancient China'; MIT 21H.151, aula 1, 'Introduction to China's History', e o roteiro das sessões 4 a 9",
+            "fazer": "Leia os livros 1 e 2 dos Analectos e separe o que é conselho moral do que é regra de governo. Escreva como um legalista responderia a uma das passagens.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Analects",
+                "a": "Confúcio (Chinese Text Project)",
+                "url": "https://ctext.org/analects",
+                "nota": "Chinês com tradução inglesa de James Legge."
+              },
+              {
+                "tipo": "aula",
+                "t": "Lecture 1: Introduction to China's History",
+                "a": "Tristan Brown (MIT)",
+                "ano": 2024,
+                "url": "https://www.youtube.com/watch?v=3dT8Wm5oI_o",
+                "nota": "Panorama e debate sobre o que chamar de China."
+              }
+            ]
+          },
+          {
+            "id": "hist-asia-2",
+            "t": "Budismo, Tang e a corte japonesa",
+            "d": "O budismo atravessou a Ásia Central e mudou a China, a Coreia e o Japão. A corte de Nara e Heian adotou escrita, códigos e cidades de modelo chinês e os modificou.",
+            "onde": "OpenStax World History, vol. 1, seções 12.2 e 12.3; Walker, cap. 1, sobre o Estado Yamato, e cap. 2, sobre a era da corte, 710 a 1185",
+            "fazer": "Faça um mapa das rotas do budismo com datas aproximadas. Marque três pontos em que a doutrina ou a arte mudou e diga com que tradição local se misturou."
+          },
+          {
+            "id": "hist-asia-3",
+            "t": "Song, estepe e Mongóis",
+            "d": "A China dos Song teve papel-moeda, imprensa e cidades enormes, e perdeu o norte e depois tudo para povos da estepe. O império mongol ligou o Pacífico ao mar Negro por cerca de um século.",
+            "onde": "OpenStax World History, vol. 1, seções 14.1 a 14.3; MIT 21H.151, roteiro das sessões 16 a 20",
+            "fazer": "Compare duas imagens dos mongóis, a de destruidores e a de integradores da Eurásia. Liste as fontes que sustentam cada uma e quem as escreveu."
+          },
+          {
+            "id": "hist-asia-4",
+            "t": "Ming, Qing e a ordem regional",
+            "d": "Embaixadas tributárias regulavam comércio e hierarquia entre vizinhos, num modelo que os historiadores hoje consideram mais flexível do que se dizia. Os manchus dobraram o território e governaram muitos povos.",
+            "onde": "Spence, caps. 1 a 6, da queda dos Ming à China no mundo do século XVIII; MIT 21H.151, aulas em vídeo 21 e 23",
+            "fazer": "Desenhe as relações da China com Coreia, Japão, Vietnã e Mongólia por volta de 1750. Indique em cada seta o que circulava e quem ganhava com a cerimônia.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 21: Early Modern? The Ming in the 16th Century",
+                "a": "Tristan Brown (MIT)",
+                "ano": 2024,
+                "url": "https://www.youtube.com/watch?v=mzqKSewPmCM",
+                "nota": "Prata, cidades e a pergunta do título."
+              },
+              {
+                "tipo": "aula",
+                "t": "Lecture 23: The Qing through Qianlong",
+                "a": "Tristan Brown (MIT)",
+                "ano": 2024,
+                "url": "https://www.youtube.com/watch?v=0pu1DjsDsLU",
+                "nota": "A expansão manchu."
+              }
+            ]
+          },
+          {
+            "id": "hist-asia-5",
+            "t": "Índia: mogóis e Companhia",
+            "d": "O império mogol governou muçulmanos e hindus por alianças e impostos. Quando enfraqueceu, reinos regionais cresceram, e uma companhia de comércio inglesa tomou Bengala.",
+            "onde": "Metcalf, cap. 1 (sultões, mogóis e sociedade pré-colonial), cap. 2 (o crepúsculo mogol) e cap. 3 (o domínio da Companhia, 1772-1850)",
+            "fazer": "Responda em uma página se a conquista se explica pela crise mogol ou pela força britânica. Use um fato de antes e um de depois da batalha de Plassey, em 1757."
+          },
+          {
+            "id": "hist-asia-6",
+            "t": "Guerras do Ópio e rebeliões",
+            "d": "A Grã-Bretanha foi à guerra para vender ópio e abrir portos. A Rebelião Taiping, em seguida, matou dezenas de milhões e quase derrubou os Qing.",
+            "onde": "Spence, cap. 7, sobre o primeiro choque com o Ocidente, cap. 8, sobre a crise interna, e cap. 9, sobre a restauração; MIT 21H.152, sessões 5, 6 e 7",
+            "fazer": "Leia a carta de Lin Zexu à rainha Vitória. Separe os argumentos morais dos econômicos e escreva a resposta que um comerciante de Cantão mandaria ao Parlamento.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Letter of Advice to Queen Victoria",
+                "a": "Lin Zexu (Harvard)",
+                "ano": 1839,
+                "url": "https://cyber.harvard.edu/ChinaDragon/lin_xexu.html",
+                "nota": "Tradução inglesa."
+              },
+              {
+                "tipo": "texto",
+                "t": "The First Opium War",
+                "a": "MIT Visualizing Cultures",
+                "url": "https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay01.html",
+                "nota": "Ensaio com gravuras dos dois lados."
+              }
+            ]
+          },
+          {
+            "id": "hist-asia-7",
+            "t": "Tokugawa e Meiji",
+            "d": "Dois séculos de paz sob os xoguns produziram cidades, escolas e mercado. Em 1868 samurais de domínios periféricos tomaram o poder em nome do imperador, e discute-se até hoje se houve revolução.",
+            "onde": "Walker, cap. 7, sobre o Japão de 1600 a 1800, cap. 8, sobre o nacionalismo imperial, cap. 9, 'Iluminismo Meiji', e cap. 10, sobre os descontentes; MIT 21H.155, aulas 3 a 9",
+            "fazer": "Leia os capítulos I e II da Constituição Meiji e marque os direitos concedidos com ressalva. Quem pode limitar cada um?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Constitution of the Empire of Japan",
+                "a": "National Diet Library",
+                "ano": 1889,
+                "url": "https://www.ndl.go.jp/constitution/e/etc/c02.html",
+                "nota": "Tradução inglesa."
+              },
+              {
+                "tipo": "texto",
+                "t": "Black Ships and Samurai",
+                "a": "MIT Visualizing Cultures",
+                "url": "https://visualizingcultures.mit.edu/black_ships_and_samurai/bss_essay01.html",
+                "nota": "A chegada de Perry vista por artistas japoneses e americanos."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A Restauração Meiji e as origens do marxismo japonês",
+                "a": "Gustavo Fonseca",
+                "ano": 2025,
+                "url": "https://doi.org/10.22409/z61bp507",
+                "nota": "A discussão sobre que tipo de mudança ocorreu em 1868."
+              }
+            ]
+          },
+          {
+            "id": "hist-asia-8",
+            "t": "Império japonês e guerra na Ásia",
+            "d": "O Japão anexou a Coreia em 1910, ocupou a Manchúria em 1931 e invadiu a China em 1937. O massacre de Nanquim é fato documentado; o número de mortos e sua memória ainda provocam disputa.",
+            "onde": "Walker, cap. 11, sobre o Estado imperial, cap. 12, sobre império e democracia, e cap. 13, sobre a Guerra do Pacífico; Spence, cap. 17, sobre a Segunda Guerra; MIT 21H.155, aulas 11 a 17",
+            "fazer": "Reúna as explicações dadas em 1945 para lançar as bombas atômicas. Compare com uma crítica feita depois e diga que evidência cada lado considera decisiva.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Atomic Bombings of Hiroshima and Nagasaki",
+                "a": "Avalon Project (Yale)",
+                "ano": 1946,
+                "url": "https://avalon.law.yale.edu/subject_menus/mpmenu.asp",
+                "nota": "Relatório do Exército dos Estados Unidos. Observe o que ele não discute."
+              }
+            ]
+          },
+          {
+            "id": "hist-asia-9",
+            "t": "Independência e partição da Índia",
+            "d": "Gandhi mobilizou camponeses com desobediência civil; Nehru queria indústria e planejamento; Jinnah pediu garantias para os muçulmanos. A partição de 1947 deslocou mais de dez milhões de pessoas e matou centenas de milhares.",
+            "onde": "Metcalf, cap. 6, sobre a crise da ordem colonial, cap. 7, sobre os anos 1940, e cap. 8, sobre o governo do Congresso",
+            "fazer": "Ouça ou leia dois relatos do arquivo da partição, de lados diferentes da fronteira. Compare o que contam sobre vizinhos antes e depois da violência.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Hind Swaraj",
+                "a": "Mohandas Gandhi",
+                "ano": 1909,
+                "url": "https://www.mkgandhi.org/hindswaraj/hindswaraj.php",
+                "nota": "A crítica dele à civilização moderna. Em inglês."
+              },
+              {
+                "tipo": "texto",
+                "t": "The 1947 Partition Archive",
+                "a": "1947 Partition Archive",
+                "url": "https://www.1947partitionarchive.org/",
+                "nota": "História oral recolhida nos dois países e na diáspora."
+              }
+            ]
+          },
+          {
+            "id": "hist-asia-10",
+            "t": "Revolução Chinesa e reformas",
+            "d": "O Partido Comunista venceu em 1949 com base no campo. O Grande Salto causou uma fome cujas estimativas vão de cerca de 15 a 45 milhões de mortos; a Revolução Cultural perseguiu milhões, e as reformas de 1978 mudaram de rumo.",
+            "onde": "Spence, caps. 18 a 22, da queda do Guomindang à Revolução Cultural, e os capítulos finais, sobre a reabertura; MIT 21H.152, sessões 14 a 19",
+            "fazer": "Leia o relatório de Mao sobre Hunan e identifique quem ele considera camponês pobre, médio e rico. Explique por que essa classificação teria consequências depois de 1949.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Report on an Investigation of the Peasant Movement in Hunan",
+                "a": "Mao Zedong (Marxists Internet Archive)",
+                "ano": 1927,
+                "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_2.htm",
+                "nota": "Em inglês."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Mao's Great Famine",
+                "a": "Frank Dikötter (GBH Forum Network)",
+                "url": "https://www.youtube.com/watch?v=DqFBa9ePWpo",
+                "nota": "Defende a estimativa mais alta, com base em arquivos provinciais."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0550",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/programa%20FLH0550%20Leste%20Asi%C3%A1tico_%20Constitui%C3%A7%C3%A3o%20hist%C3%B3rica%20e%20historiogr%C3%A1fica%20de%20uma%20regi%C3%A3o%20%5B5-%20Teoria%2C%20historiografia%20e%20novas%20abordagens%5D%20%20.docx.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/ProgramaFLH0460TerritoriosConectadosHistdaAsia20252_0_0.pdf",
+          "https://ocw.mit.edu/courses/21h-151-dynastic-china-fall-2024/",
+          "https://ocw.mit.edu/courses/21h-152-modern-china-spring-2022/",
+          "https://ocw.mit.edu/courses/21h-155-modern-japan-1868-to-present-spring-2017/"
+        ]
+      },
+      {
+        "id": "hist-oriente",
+        "titulo": "Islã e Oriente Médio",
+        "optativo": true,
+        "resumo": "Da formação dos califados às revoltas de 2011: sociedades islâmicas, Império Otomano, colonialismo, nacionalismos, Palestina e Israel, Irã.",
+        "fontes": [
+          {
+            "t": "Uma história dos povos árabes",
+            "a": "Albert Hourani",
+            "tipo": "livro",
+            "isbn": "9788535908671",
+            "nota": "Companhia de Bolso. Síntese clássica, dividida em cinco partes e 26 capítulos."
+          },
+          {
+            "t": "Os árabes: uma história",
+            "a": "Eugene Rogan",
+            "tipo": "livro",
+            "isbn": "9786559790203",
+            "nota": "Zahar, 2021. Do século XVI à Primavera Árabe, com muitos relatos de época."
+          },
+          {
+            "t": "O Império Otomano: das origens ao século XX",
+            "a": "Donald Quataert",
+            "tipo": "livro",
+            "isbn": "9789724415239",
+            "nota": "Edições 70. Ajuda a desmontar a tese de um declínio contínuo."
+          },
+          {
+            "t": "Orientalismo: o Oriente como invenção do Ocidente",
+            "a": "Edward W. Said",
+            "tipo": "livro",
+            "isbn": "9788535910452",
+            "nota": "Companhia de Bolso."
+          },
+          {
+            "t": "O mundo muçulmano",
+            "a": "Peter Demant",
+            "tipo": "livro",
+            "isbn": "9788572442558",
+            "nota": "Contexto. Introdução escrita por um professor da USP."
+          },
+          {
+            "t": "O conflito Israel-Palestina",
+            "a": "Peter Demant (Canal USP)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLAudUnJeNg4vGHU6TeAdWgu3Y_MlPJgD_",
+            "livre": true,
+            "nota": "Curso de 2015 em quatorze aulas, cada uma em várias partes."
+          },
+          {
+            "t": "21H.161: The Middle East in the 20th Century",
+            "a": "Abigail Jacobson (MIT OpenCourseWare)",
+            "tipo": "texto",
+            "url": "https://ocw.mit.edu/courses/21h-161-the-middle-east-in-the-20th-century-fall-2015/",
+            "livre": true,
+            "nota": "Programa e leituras por sessão. Sem vídeo."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-oriente-1",
+            "t": "Muhammad e os califados",
+            "d": "Em cem anos a comunidade de Medina virou um império de Córdoba ao Indo. As fontes narrativas islâmicas foram escritas gerações depois, e os historiadores discutem quanto confiar nelas.",
+            "onde": "Hourani, caps. 1 a 4, sobre a formação do mundo islâmico entre os séculos VII e X; HIST 210, aulas 14 e 15",
+            "fazer": "Monte uma cronologia de 622 a 750 com califas, guerras civis e conquistas. Marque quais conflitos envolveram a sucessão de Muhammad e em que ponto se separaram sunitas e xiitas.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Mohammed and the Arab Conquests",
+                "a": "Paul Freedman (Yale)",
+                "url": "https://oyc.yale.edu/history/hist-210/lecture-14",
+                "nota": "Aula 14 de HIST 210."
+              },
+              {
+                "tipo": "aula",
+                "t": "Islamic Conquests and Civil War",
+                "a": "Paul Freedman (Yale)",
+                "url": "https://oyc.yale.edu/history/hist-210/lecture-15",
+                "nota": "Aula 15 de HIST 210."
+              }
+            ]
+          },
+          {
+            "id": "hist-oriente-2",
+            "t": "Sociedades islâmicas medievais",
+            "d": "Cidades, peregrinação, direito e língua árabe mantiveram unido um mundo com vários califas. Bagdá traduziu filosofia grega e ciência indiana.",
+            "onde": "Hourani, caps. 5 a 12, sobre campo, cidades, ulemás e cortes; HIST 210, aula 16",
+            "fazer": "Escolha uma cidade, Bagdá, Cairo ou Fez, e descreva onde ficavam mercado, mesquita e palácio. Que grupo tinha interesse em cada lugar?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "The Splendor of the Abbasid Period",
+                "a": "Paul Freedman (Yale)",
+                "url": "https://oyc.yale.edu/history/hist-210/lecture-16",
+                "nota": "Aula 16 de HIST 210."
+              }
+            ]
+          },
+          {
+            "id": "hist-oriente-3",
+            "t": "O Império Otomano",
+            "d": "Durante séculos os otomanos governaram cristãos, judeus e muçulmanos de muitas línguas. A ideia de um declínio longo a partir do século XVI vem sendo trocada pela de adaptação.",
+            "onde": "Quataert, caps. 1 a 3, sobre por que estudar o império e sobre as fases até 1798; Hourani, caps. 13 a 15; Rogan, cap. 1, \"Do Cairo a Istambul\"",
+            "fazer": "Redija a tese do declínio em três frases e a resposta revisionista em outras três. Que tipo de fonte local mudou a discussão?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "O Islã e o Império Otomano: emergência e declínio",
+                "a": "Peter Demant (Canal USP)",
+                "ano": 2013,
+                "url": "https://www.youtube.com/watch?v=svLxOB0WlxA",
+                "nota": "Aula 8 do curso de história das relações internacionais."
+              }
+            ]
+          },
+          {
+            "id": "hist-oriente-4",
+            "t": "Reformas e primeiro colonialismo",
+            "d": "Egito e Istambul tentaram exército, escola e impostos modernos e acabaram endividados. A França invadiu a Argélia em 1830 e a Grã-Bretanha ocupou o Egito em 1882.",
+            "onde": "Rogan, cap. 3, 'O Império Egípcio de Muhammad Ali', cap. 4, 'Os perigos da reforma', e cap. 5, sobre a primeira onda de colonialismo; Hourani, caps. 16 a 18",
+            "fazer": "Trace a sequência entre dívida, controle financeiro estrangeiro e ocupação no Egito. Em que momento havia alternativa?"
+          },
+          {
+            "id": "hist-oriente-5",
+            "t": "Orientalismo e seus críticos",
+            "d": "Said argumentou que o saber europeu sobre o Oriente ajudou a dominá-lo. Especialistas como Bernard Lewis responderam que ele ignorou erudição séria e tratou os textos de modo seletivo.",
+            "onde": "Said, introdução e cap. 1, sobre o alcance do orientalismo; MIT 21H.161, sessão 4, 'Orientalism and its Critiques'",
+            "fazer": "Escolha uma pintura orientalista do século XIX. Escreva uma análise no estilo de Said e, depois, a objeção mais forte a ela."
+          },
+          {
+            "id": "hist-oriente-6",
+            "t": "A Primeira Guerra e os mandatos",
+            "d": "Londres prometeu a mesma região a árabes, franceses e sionistas em termos vagos. A conferência de paz criou mandatos, e levantes no Egito, na Síria e no Iraque mostraram a recusa local.",
+            "onde": "Rogan, cap. 6, 'Dividir para conquistar', cap. 7 e cap. 8, sobre britânicos e franceses; Hourani, cap. 19",
+            "fazer": "Compare o acordo Sykes-Picot, a Declaração Balfour e o texto do mandato. Marque num mapa as promessas incompatíveis.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Sykes-Picot Agreement",
+                "a": "Avalon Project (Yale)",
+                "ano": 1916,
+                "url": "https://avalon.law.yale.edu/20th_century/sykes.asp",
+                "nota": "Em inglês."
+              },
+              {
+                "tipo": "texto",
+                "t": "Balfour Declaration",
+                "a": "Avalon Project (Yale)",
+                "ano": 1917,
+                "url": "https://avalon.law.yale.edu/20th_century/balfour.asp",
+                "nota": "Uma carta de três parágrafos."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Palestine Mandate",
+                "a": "Avalon Project (Yale)",
+                "ano": 1922,
+                "url": "https://avalon.law.yale.edu/20th_century/palmanda.asp",
+                "nota": "Veja o preâmbulo e o artigo 2."
+              }
+            ]
+          },
+          {
+            "id": "hist-oriente-7",
+            "t": "Palestina e Israel, 1917 a 1949",
+            "d": "Imigração judaica, revolta árabe, Holocausto e plano de partilha levaram à guerra de 1948. Cerca de 700 mil palestinos fugiram ou foram expulsos; os historiadores divergem sobre quanto houve de plano e quanto de guerra.",
+            "onde": "Rogan, cap. 9, 'O desastre palestino e suas consequências'; curso de Demant, aulas 2, 3 e 4; MIT 21H.161, sessão 9",
+            "fazer": "Leia a Resolução 181 e a Declaração de Independência de Israel. Escreva como um delegado árabe e um delegado sionista justificariam o voto em 1947.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "UN General Assembly Resolution 181",
+                "a": "Avalon Project (Yale)",
+                "ano": 1947,
+                "url": "https://avalon.law.yale.edu/20th_century/res181.asp",
+                "nota": "O plano de partilha."
+              },
+              {
+                "tipo": "texto",
+                "t": "Declaration of Israel’s Independence",
+                "a": "Avalon Project (Yale)",
+                "ano": 1948,
+                "url": "https://avalon.law.yale.edu/20th_century/israel.asp",
+                "nota": "Tradução inglesa."
+              },
+              {
+                "tipo": "aula",
+                "t": "Palestina otomana e britânica",
+                "a": "Peter Demant (Canal USP)",
+                "ano": 2015,
+                "url": "https://www.youtube.com/watch?v=BahwwQXpldg",
+                "nota": "Aula 4 do curso."
+              }
+            ]
+          },
+          {
+            "id": "hist-oriente-8",
+            "t": "Nacionalismo árabe e petróleo",
+            "d": "Nasser nacionalizou Suez em 1956 e virou símbolo regional; a derrota de 1967 abalou o projeto. Em 1973 os exportadores de petróleo descobriram a força do embargo.",
+            "onde": "Rogan, caps. 10 a 12, da ascensão do nacionalismo árabe à era do petróleo; Hourani, caps. 24 e 25; MIT 21H.161, sessão 7",
+            "fazer": "Analise o discurso de Nasser de setembro de 1956: que argumentos jurídicos e históricos ele usa e que público procura fora do Egito?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Discurso contra a Associação de Usuários do Canal de Suez",
+                "a": "Gamal Abdel Nasser (Fordham)",
+                "ano": 1956,
+                "url": "https://sourcebooks.fordham.edu/mod/1956Nasser-suez1.asp",
+                "nota": "De setembro de 1956, dois meses depois da nacionalização. Em inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-oriente-9",
+            "t": "Irã, de 1953 à Revolução Islâmica",
+            "d": "Um golpe apoiado por Washington e Londres derrubou Mossadegh em 1953. Em 1979 uma coalizão de clérigos, esquerdistas e comerciantes derrubou o xá, e Khomeini venceu a disputa seguinte.",
+            "onde": "Rogan, cap. 13, 'O poder do islã'; MIT 21H.161, sessão 8, 'The Iranian Revolution and its Impact on the Middle East'",
+            "fazer": "Use os documentos da CIA sobre 1953 para montar a cronologia do golpe. Depois avalie quanto ele pesa na explicação de 1979.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "CIA Confirms Role in 1953 Iran Coup",
+                "a": "National Security Archive",
+                "ano": 2013,
+                "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB435/",
+                "nota": "Documentos liberados sessenta anos depois."
+              }
+            ]
+          },
+          {
+            "id": "hist-oriente-10",
+            "t": "De Oslo às revoltas de 2011",
+            "d": "O processo de paz fracassou entre atentados, ocupação e colônias. A Primavera Árabe derrubou governos e abriu guerras na Síria, na Líbia e no Iêmen.",
+            "onde": "Rogan, cap. 14, 'Após a Guerra Fria', e cap. 15, 'Os árabes no século XXI'; curso de Demant, aulas 7, 8 e 10; MIT 21H.161, sessão 14",
+            "fazer": "Escolha Tunísia, Egito ou Síria. Compare 2010 e 2014 em quatro itens: quem governa, papel do exército, economia e imprensa.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "O processo de paz e suas desavenças",
+                "a": "Peter Demant (Canal USP)",
+                "ano": 2015,
+                "url": "https://www.youtube.com/watch?v=D-CLEZEocKI",
+                "nota": "Aula 7 do curso, de Oslo a Camp David."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0550",
+          "https://ocw.mit.edu/courses/21h-161-the-middle-east-in-the-20th-century-fall-2015/",
+          "https://ocw.mit.edu/courses/21h-601-islam-the-middle-east-and-the-west-fall-2006/",
+          "https://oyc.yale.edu/history/hist-210",
+          "https://www.youtube.com/playlist?list=PLAudUnJeNg4vGHU6TeAdWgu3Y_MlPJgD_"
+        ]
+      },
+      {
+        "id": "hist-eua",
+        "titulo": "História dos Estados Unidos",
+        "optativo": true,
+        "resumo": "Colônias, independência, escravidão, guerra civil, indústria, império e direitos civis, com a questão racial como fio condutor.",
+        "fontes": [
+          {
+            "t": "História dos Estados Unidos: das origens ao século XXI",
+            "a": "Leandro Karnal, Sean Purdy, Luiz Estevam Fernandes e Marcus Vinícius de Morais",
+            "tipo": "livro",
+            "isbn": "9788572443616",
+            "nota": "Contexto. Síntese brasileira, da colonização ao começo do século XXI."
+          },
+          {
+            "t": "U.S. History",
+            "a": "P. Scott Corbett e outros (OpenStax)",
+            "tipo": "livro",
+            "isbn": "9781938168369",
+            "url": "https://openstax.org/details/books/us-history",
+            "livre": true,
+            "nota": "Manual aberto, 32 capítulos. Em inglês."
+          },
+          {
+            "t": "Reconstrução negra",
+            "a": "W. E. B. Du Bois",
+            "tipo": "livro",
+            "isbn": "9786557175392",
+            "nota": "Boitempo e Editora da Unicamp, 2026. Publicado em 1935, mudou a história da Reconstrução."
+          },
+          {
+            "t": "Enterrem meu coração na curva do rio",
+            "a": "Dee Brown",
+            "tipo": "livro",
+            "isbn": "9786556661414",
+            "nota": "L&PM. A conquista do Oeste contada pelos povos indígenas, com discursos e registros de tratados."
+          },
+          {
+            "t": "HIST 116: The American Revolution",
+            "a": "Joanne Freeman (Yale)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/history/hist-116",
+            "livre": true,
+            "nota": "25 aulas. Em inglês, com transcrição."
+          },
+          {
+            "t": "HIST 119: The Civil War and Reconstruction Era, 1845-1877",
+            "a": "David Blight (Yale)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/history/hist-119",
+            "livre": true,
+            "nota": "27 aulas. Em inglês, com transcrição."
+          },
+          {
+            "t": "21H.102: American History since 1865",
+            "a": "MIT OpenCourseWare",
+            "tipo": "texto",
+            "url": "https://ocw.mit.edu/courses/21h-102-american-history-since-1865-spring-2018/",
+            "livre": true,
+            "nota": "Programa, leituras e notas de aula."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-eua-1",
+            "t": "Colônias, terra e trabalho",
+            "d": "Virgínia plantou tabaco com servos e depois com africanos escravizados; a Nova Inglaterra formou cidades de famílias religiosas. As duas cresceram sobre terras indígenas.",
+            "onde": "OpenStax, seções 3.3, 'English Settlements in America', 3.4, 'The Impact of Colonization', e 4.3, 'An Empire of Slavery and the Consumer Revolution'; HIST 116, aula 2, 'Being a British Colonist'",
+            "fazer": "Compare Virgínia e Massachusetts por volta de 1680 em trabalho, família, religião e relação com vizinhos indígenas. Explique uma diferença pela economia e outra pela religião."
+          },
+          {
+            "id": "hist-eua-2",
+            "t": "A Revolução Americana",
+            "d": "Impostos, representação e medo de conspiração levaram súditos leais à ruptura. Uma linha de historiadores destaca as ideias, outra os conflitos internos entre colonos, escravizados e indígenas.",
+            "onde": "OpenStax, caps. 5 e 6; HIST 116, aula 5, 'The Stamp Act Crisis', aula 8, 'The Logic of Resistance', aula 9, sobre os lealistas, e aula 10, 'Common Sense'",
+            "fazer": "Separe na Declaração os princípios gerais e as queixas. Qual das queixas fala de indígenas e de revoltas escravas, e o que isso revela?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Declaration of Independence",
+                "a": "Avalon Project (Yale)",
+                "ano": 1776,
+                "url": "https://avalon.law.yale.edu/18th_century/declare.asp",
+                "nota": "Em inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-eua-3",
+            "t": "Constituição e jovem república",
+            "d": "A Constituição criou um governo forte e protegeu a escravidão sem usar a palavra. Madison achava que uma república grande controlaria melhor as facções.",
+            "onde": "OpenStax, seção 7.4, 'The Constitutional Convention and Federal Constitution', e cap. 8; HIST 116, aulas 22 e 23",
+            "fazer": "Reconstrua em cinco frases o argumento de Madison no Federalista 10. Teste a previsão dele com um partido atual de qualquer país.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Federalist Papers: No. 10",
+                "a": "Avalon Project (Yale)",
+                "ano": 1787,
+                "url": "https://avalon.law.yale.edu/18th_century/fed10.asp",
+                "nota": "Em inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-eua-4",
+            "t": "Remoção indígena e fronteira",
+            "d": "Nos anos 1830 o governo expulsou os Cherokee e outros povos do Sudeste para abrir terra ao algodão. Depois da guerra civil, o Exército e a destruição dos bisões fecharam as planícies.",
+            "onde": "OpenStax, seções 10.4, 'Indian Removal', 11.4, 'The Mexican-American War', e 17.4, 'The Assault on American Indian Life and Culture'; Brown, caps. 1, 12 e 19",
+            "fazer": "Leia a Lei Dawes e explique como a divisão em lotes familiares reduziu o território indígena. Compare com as leis liberais do México ou do Peru.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Dawes Act",
+                "a": "National Archives (Estados Unidos)",
+                "ano": 1887,
+                "url": "https://www.archives.gov/milestone-documents/dawes-act",
+                "nota": "Texto e contexto."
+              }
+            ]
+          },
+          {
+            "id": "hist-eua-5",
+            "t": "Algodão e escravidão",
+            "d": "Em 1860 quase quatro milhões de pessoas eram escravizadas, e o algodão liderava as exportações. Discute-se quanto a riqueza do Norte e da Inglaterra dependeu desse trabalho.",
+            "onde": "Karnal e outros, trecho sobre o Sul escravista e a Guerra Civil; OpenStax, seções 12.1, 'The Economics of Cotton', e 12.2, 'African Americans in the Antebellum United States'; HIST 119, aulas 2, 3 e 5",
+            "fazer": "Analise dois capítulos da autobiografia de Douglass. Como ele descreve a violência para um leitor branco do Norte e o que evita contar sobre a fuga?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Narrative of the Life of Frederick Douglass",
+                "a": "Frederick Douglass (Project Gutenberg)",
+                "ano": 1845,
+                "url": "https://www.gutenberg.org/ebooks/23",
+                "nota": "Texto integral em inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-eua-6",
+            "t": "Por que houve guerra civil",
+            "d": "A expansão para o oeste recolocou a escravidão no centro da política a cada novo território. Vários dos estados que saíram da União declararam por escrito que defendiam a escravidão.",
+            "onde": "OpenStax, cap. 14 e seção 15.1; HIST 119, aula 7, sobre a Lei Kansas-Nebraska, aula 8, sobre Dred Scott, e aula 11, 'What Caused the Civil War?'",
+            "fazer": "Conte na declaração da Carolina do Sul as menções a escravidão e a direitos dos estados. Use o resultado para avaliar a versão de que a guerra foi por autonomia estadual.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Declaration of the Immediate Causes of Secession (South Carolina)",
+                "a": "Avalon Project (Yale)",
+                "ano": 1860,
+                "url": "https://avalon.law.yale.edu/19th_century/csa_scarsec.asp",
+                "nota": "Em inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-eua-7",
+            "t": "Emancipação e Reconstrução",
+            "d": "Centenas de milhares fugiram das fazendas durante a guerra, o que Du Bois chamou de greve geral. Homens negros votaram e foram eleitos até que a violência e um acordo político encerraram a experiência em 1877.",
+            "onde": "Du Bois, cap. 4, 'A greve geral', e cap. 17, 'A propaganda da história'; HIST 119, aula 23, sobre a Reconstrução negra, e aula 25, sobre o fim; OpenStax, cap. 16",
+            "fazer": "No capítulo 17, Du Bois acusa historiadores de seu tempo. Escolha uma acusação e descreva como você a verificaria hoje.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Emancipation Proclamation",
+                "a": "National Archives (Estados Unidos)",
+                "ano": 1863,
+                "url": "https://www.archives.gov/milestone-documents/emancipation-proclamation",
+                "nota": "Repare em que lugares ela não valia."
+              }
+            ]
+          },
+          {
+            "id": "hist-eua-8",
+            "t": "Indústria, imigração e império",
+            "d": "Ferrovias, aço e petróleo criaram fortunas e greves sangrentas. O país recebeu milhões de europeus, proibiu a entrada de trabalhadores chineses e tomou Porto Rico e as Filipinas.",
+            "onde": "OpenStax, seções 18.3, 'Building Industrial America on the Backs of Labor', 19.2 e 22.2, 'The Spanish-American War and Overseas Empire'; MIT 21H.102, aulas 6 a 9",
+            "fazer": "Compare a Lei de Exclusão dos Chineses com a política brasileira de imigração da mesma década. Que trabalhadores cada Estado queria e por quê?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Chinese Exclusion Act",
+                "a": "National Archives (Estados Unidos)",
+                "ano": 1882,
+                "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+                "nota": "Texto e contexto."
+              }
+            ]
+          },
+          {
+            "id": "hist-eua-9",
+            "t": "Depressão, New Deal e Guerra Fria",
+            "d": "Roosevelt ampliou o Estado sem desafiar a segregação do Sul. Depois de 1945 o país manteve bases, alianças e um orçamento militar permanente.",
+            "onde": "Karnal e outros, parte 'O século americano', de Sean Purdy; OpenStax, caps. 26 e 28; MIT 21H.102, aulas 11 a 14",
+            "fazer": "No discurso de despedida de Eisenhower, isole o aviso sobre o complexo industrial-militar. Procure números do orçamento de defesa em 1940, 1950 e 1960 e avalie o aviso.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Farewell Address",
+                "a": "Dwight Eisenhower (Miller Center)",
+                "ano": 1961,
+                "url": "https://millercenter.org/the-presidency/presidential-speeches/january-17-1961-farewell-address",
+                "nota": "Transcrição e vídeo."
+              }
+            ]
+          },
+          {
+            "id": "hist-eua-10",
+            "t": "Direitos civis e reação conservadora",
+            "d": "Boicotes, ocupações e marchas derrubaram a segregação legal entre 1954 e 1965. A versão curta da história termina em 1968; a versão longa começa nos anos 1930 e inclui sindicatos, o Norte e o Black Power.",
+            "onde": "OpenStax, seções 28.5, 29.3 e 31.1, 'The Reagan Revolution'; MIT 21H.102, aula 16, 'The Long Civil Rights Movement'",
+            "fazer": "Analise a carta de King da prisão: quem são os moderados criticados e que desobediência ele considera legítima? Compare com uma posição de Malcolm X apresentada por Carson.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Letter from a Birmingham Jail",
+                "a": "Martin Luther King Jr. (University of Pennsylvania)",
+                "ano": 1963,
+                "url": "https://www.africa.upenn.edu/Articles_Gen/Letter_Birmingham.html",
+                "nota": "Em inglês."
+              },
+              {
+                "tipo": "texto",
+                "t": "Brown v. Board of Education",
+                "a": "National Archives (Estados Unidos)",
+                "ano": 1954,
+                "url": "https://www.archives.gov/milestone-documents/brown-v-board-of-education",
+                "nota": "A decisão contra a segregação nas escolas."
+              },
+              {
+                "tipo": "aula",
+                "t": "Lecture 12: Malcolm X and his Ambiguous Legacy",
+                "a": "Clayborne Carson (Stanford)",
+                "ano": 2007,
+                "url": "https://www.youtube.com/watch?v=V0dUAnBWY_A",
+                "nota": "Do curso African-American History: Modern Freedom Struggle."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/Purdy_Course_Outline_Civil_Rights.pdf",
+          "https://oyc.yale.edu/history/hist-116",
+          "https://oyc.yale.edu/history/hist-119",
+          "https://ocw.mit.edu/courses/21h-102-american-history-since-1865-spring-2018/",
+          "https://openstax.org/details/books/us-history"
+        ]
+      },
+      {
+        "id": "hist-ciencia",
+        "titulo": "História das ciências e da saúde",
+        "optativo": true,
+        "resumo": "Como o conhecimento da natureza foi produzido em cada época: Bagdá, Galileu, o mundo colonial, micróbios, eugenia e bomba atômica. A filosofia da ciência fica na trilha de Filosofia.",
+        "fontes": [
+          {
+            "t": "The Scientific Revolution",
+            "a": "Steven Shapin",
+            "tipo": "livro",
+            "isbn": "9780226398341",
+            "nota": "University of Chicago Press, 2ª edição, 2018. Três capítulos: o que se sabia, como se sabia e para quê."
+          },
+          {
+            "t": "Cidade febril: cortiços e epidemias na Corte imperial",
+            "a": "Sidney Chalhoub",
+            "tipo": "livro",
+            "isbn": "9788535930092",
+            "nota": "Companhia das Letras. Febre amarela, varíola e política no Rio do século XIX."
+          },
+          {
+            "t": "Imperialismo ecológico",
+            "a": "Alfred W. Crosby",
+            "tipo": "livro",
+            "isbn": "9788535918595",
+            "nota": "Companhia de Bolso. Plantas, animais e doenças na expansão europeia."
+          },
+          {
+            "t": "A hora da eugenia: raça, gênero e nação na América Latina",
+            "a": "Nancy Leys Stepan",
+            "tipo": "livro",
+            "isbn": "9788589697057",
+            "nota": "Editora Fiocruz, 2005. Compara Brasil, Argentina e México."
+          },
+          {
+            "t": "A recepção do darwinismo no Brasil",
+            "a": "Heloisa Domingues, Magali Romero Sá e Thomas Glick (orgs.)",
+            "tipo": "livro",
+            "isbn": "9788575414965",
+            "url": "https://doi.org/10.7476/9788575414965",
+            "livre": true,
+            "nota": "Editora Fiocruz, aberto na SciELO Livros."
+          },
+          {
+            "t": "HIST 234: Epidemics in Western Society since 1600",
+            "a": "Frank Snowden (Yale)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/history/hist-234",
+            "livre": true,
+            "nota": "26 aulas. Em inglês, com transcrição."
+          },
+          {
+            "t": "STS.002 e STS.003: da Antiguidade à ciência moderna",
+            "a": "David Kaiser e David Jones (MIT)",
+            "tipo": "texto",
+            "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/",
+            "livre": true,
+            "nota": "O link é de STS.003, com slides por aula; o calendário de STS.002 está no primeiro passo."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-ciencia-1",
+            "t": "Ciência árabe e universidades medievais",
+            "d": "Entre os séculos VIII e XI, Bagdá traduziu e corrigiu Ptolomeu, Galeno e Euclides. Parte desse trabalho chegou à Europa latina por traduções feitas em Toledo e na Sicília.",
+            "onde": "MIT STS.002, aula 9, 'Arabic Science', e aula 10, 'Medieval European Universities'; STS.003, slides da aula 6",
+            "fazer": "Escolha álgebra, óptica ou medicina e refaça o percurso de uma obra: língua original, tradução árabe, crítica, tradução latina. Onde entrou conhecimento novo?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Toward the Scientific Revolution: calendário do curso",
+                "a": "David Kaiser (MIT)",
+                "ano": 2003,
+                "url": "https://ocw.mit.edu/courses/sts-002-toward-the-scientific-revolution-fall-2003/",
+                "nota": "Lista de aulas e leituras de STS.002."
+              }
+            ]
+          },
+          {
+            "id": "hist-ciencia-2",
+            "t": "Houve uma revolução científica?",
+            "d": "Shapin abre o livro duvidando de que tenha havido um evento único, embora reconheça mudanças profundas nas práticas. Outros historiadores ainda defendem o termo para o período de Copérnico a Newton.",
+            "onde": "Shapin, introdução e cap. 1, 'What Was Known?'; STS.003, slides da aula 18, sobre Copérnico",
+            "fazer": "Faça duas cronologias de 1500 a 1700, uma que sustente a ideia de ruptura e outra que a enfraqueça. Que fatos aparecem nas duas?"
+          },
+          {
+            "id": "hist-ciencia-3",
+            "t": "Galileu e a Igreja",
+            "d": "O conflito envolveu astronomia, interpretação da Bíblia, disputas de corte e o clima da Contrarreforma. A versão de uma guerra simples entre ciência e religião foi montada no século XIX.",
+            "onde": "STS.002, aula 18, 'Interpreting Scripture and the Heavens'; Shapin, cap. 3, 'What Was the Knowledge For?'",
+            "fazer": "Leia a carta de Galileu a Cristina de Lorena. Que regra ele propõe quando a Escritura parece contradizer uma observação? Como um teólogo de 1616 poderia responder?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Letter to the Grand Duchess Christina",
+                "a": "Galileu Galilei (Fordham)",
+                "ano": 1615,
+                "url": "https://sourcebooks.fordham.edu/mod/galileo-tuscany.asp",
+                "nota": "Em inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-ciencia-4",
+            "t": "Experimento, instrumentos e sociedades",
+            "d": "No século XVII, a Royal Society publicou experimentos para que leitores distantes confiassem no relato. Microscópio e bomba de ar criaram fatos que poucos podiam ver.",
+            "onde": "Shapin, cap. 2, 'How Was It Known?'; STS.002, aula 24, 'England’s Royal Society'",
+            "fazer": "No prefácio e em uma observação da Micrographia, marque os recursos usados por Hooke para convencer: imagem, medida, testemunho, modéstia.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Micrographia",
+                "a": "Robert Hooke (Project Gutenberg)",
+                "ano": 1665,
+                "url": "https://www.gutenberg.org/ebooks/15491",
+                "nota": "Em inglês, com as gravuras."
+              }
+            ]
+          },
+          {
+            "id": "hist-ciencia-5",
+            "t": "Conhecimento nos impérios coloniais",
+            "d": "Médicos, curandeiros, jesuítas e pilotos trocaram plantas, mapas e remédios entre Ásia, África e América. A ideia de que a ciência saiu pronta da Europa perdeu força.",
+            "onde": "Crosby, caps. 7 a 9, 'Ervas', 'Animais' e 'Doenças'; STS.003, slides da aula 7, 'Exploring, collecting, classifying'",
+            "fazer": "Compare o modelo de difusão de Basalla, de 1967, com a crítica de Cañizares-Esguerra. Aplique os dois à quina ou ao tabaco.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Spread of Western Science",
+                "a": "George Basalla",
+                "ano": 1967,
+                "url": "https://doi.org/10.1126/science.156.3775.611",
+                "nota": "Publicado na Science. O modelo em três fases que os trabalhos posteriores criticam; acesso pago."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Iberian Science in the Renaissance: Ignored How Much Longer?",
+                "a": "Jorge Cañizares-Esguerra",
+                "ano": 2004,
+                "url": "https://doi.org/10.1162/106361404773843355",
+                "nota": "Publicado em Perspectives on Science."
+              }
+            ]
+          },
+          {
+            "id": "hist-ciencia-6",
+            "t": "Darwin e sua recepção",
+            "d": "A seleção natural foi lida de modos diferentes por naturalistas, políticos e religiosos. No Brasil, Fritz Müller testou a teoria com crustáceos, enquanto outros a usaram para hierarquizar raças.",
+            "onde": "STS.003, slides da aula 8, 'Evolution and the origin of species'; A recepção do darwinismo no Brasil, capítulos 'Fritz Müller e a comprovação da Teoria de Darwin' e 'O espetáculo da miscigenação'",
+            "fazer": "Leia o capítulo sobre seleção natural em A origem das espécies. Escolha um autor brasileiro citado no livro da Fiocruz e aponte o que ele mudou ou cortou da teoria.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "On the Origin of Species",
+                "a": "Charles Darwin (Project Gutenberg)",
+                "ano": 1859,
+                "url": "https://www.gutenberg.org/ebooks/1228",
+                "nota": "Primeira edição."
+              }
+            ]
+          },
+          {
+            "id": "hist-ciencia-7",
+            "t": "Micróbios e medicina tropical",
+            "d": "Pasteur e Koch mudaram a explicação das doenças, e a medicina tropical cresceu junto com os impérios. Saneamento e renda também reduziram a mortalidade; historiadores discutem o peso de cada fator.",
+            "onde": "HIST 234, aula 11, sobre o movimento sanitário, aula 14, 'The Germ Theory of Disease', e aula 15, 'Tropical Medicine as a Discipline'",
+            "fazer": "Explique um surto de cólera do século XIX com a teoria dos miasmas e com a dos germes. Que medidas práticas coincidem?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "The Germ Theory of Disease",
+                "a": "Frank Snowden (Yale)",
+                "url": "https://oyc.yale.edu/history/hist-234/lecture-14",
+                "nota": "Aula 14 de HIST 234."
+              }
+            ]
+          },
+          {
+            "id": "hist-ciencia-8",
+            "t": "Epidemias, vacina e ciência no Brasil",
+            "d": "Chalhoub mostra higienistas tratando cortiços como focos de doença e a varíola sendo combatida em meio à desconfiança popular. Manguinhos se tornou centro de pesquisa no início do século XX.",
+            "onde": "Chalhoub, cap. 1, 'Cortiços', cap. 2, 'Febre amarela', e cap. 3, 'Varíola, vacina e \"vacinophobia\"'",
+            "fazer": "Com base no capítulo 3, liste as razões dadas pela população para evitar a vacina. Separe medo de efeitos, crença religiosa e reação à coerção.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Os dilemas de uma tradição científica",
+                "a": "Nara Azevedo e Luiz Otávio Ferreira",
+                "ano": 2012,
+                "url": "https://doi.org/10.1590/S0104-59702012000200013",
+                "nota": "Ensino superior, ciência e saúde pública no Instituto Oswaldo Cruz, 1908 a 1953."
+              }
+            ]
+          },
+          {
+            "id": "hist-ciencia-9",
+            "t": "Eugenia",
+            "d": "Entre 1900 e 1945, médicos e políticos de muitos países propuseram controlar a reprodução em nome da ciência. Stepan mostra que na América Latina predominou uma versão ligada ao saneamento, com grupos favoráveis a medidas mais duras.",
+            "onde": "Stepan, introdução e a parte sobre o Brasil; STS.003, slides da aula 16, 'Models of inheritance and genetics'",
+            "fazer": "Compare Renato Kehl e Roquette-Pinto no artigo indicado. Em que ponto discordam sobre raça e o que os dois aceitam?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A eugenia brasileira e suas conexões internacionais",
+                "a": "Vanderlei Sebastião de Souza",
+                "ano": 2016,
+                "url": "https://doi.org/10.1590/s0104-59702016000500006",
+                "nota": "A controvérsia entre Kehl e Roquette-Pinto, de 1920 a 1930."
+              }
+            ]
+          },
+          {
+            "id": "hist-ciencia-10",
+            "t": "Ciência, guerra e ética",
+            "d": "O Projeto Manhattan reuniu Estado, indústria e universidade. O estudo de Tuskegee deixou homens negros com sífilis sem tratamento de 1932 a 1972 e levou a novas regras de pesquisa.",
+            "onde": "HIST 234, aula 21, 'The Tuskegee Experiment'; STS.003, slides da aula 20, 'Einstein, gravity, and politics'; OpenStax World History, vol. 2, seção 15.3",
+            "fazer": "Use dois documentos do dossiê do National Security Archive para avaliar a decisão de lançar a bomba: um que apoie a tese da necessidade militar e outro que a enfraqueça.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Atomic Bomb and the End of World War II",
+                "a": "National Security Archive",
+                "ano": 2020,
+                "url": "https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2020-08-04/atomic-bomb-end-world-war-ii",
+                "nota": "Dossiê de documentos americanos e japoneses."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Entre a bomba atômica e os crimes de guerra",
+                "a": "Mario Marcello Neto",
+                "ano": 2021,
+                "url": "https://doi.org/10.1590/1806-93472021v42n87-04",
+                "nota": "Negacionismo e historiografia japonesa."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLH0444",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/PROGRAMA%20-%20HIST.%20DA%20CI%C3%8ANCIA%20E%20DA%20T%C3%89CNICA%20-%20FRANCISCO%20QUEIROZ%202026_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/gisele%20conceicao%2026_0.pdf",
+          "https://historia.fflch.usp.br/sites/historia.fflch.usp.br/files/inline-files/FLH0444%20-%20Hist%C3%B3ria%20da%20Ci%C3%AAncia%20e%20da%20T%C3%A9cnica%20-%20Profa%20M%C3%A1rcia%20Barros%202026_0.pdf",
+          "https://ocw.mit.edu/courses/sts-002-toward-the-scientific-revolution-fall-2003/",
+          "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/",
+          "https://oyc.yale.edu/history/hist-234"
+        ]
+      },
+      {
+        "id": "hist-economica",
+        "titulo": "História econômica",
+        "optativo": true,
+        "resumo": "Por que algumas regiões enriqueceram antes: população, comércio, escravidão, indústria, instituições e desenvolvimento, com o Brasil no conjunto.",
+        "fontes": [
+          {
+            "t": "História econômica global",
+            "a": "Robert C. Allen",
+            "tipo": "livro",
+            "isbn": "9788525436740",
+            "nota": "L&PM, 2017. Nove capítulos curtos, bom ponto de partida."
+          },
+          {
+            "t": "The British Industrial Revolution in Global Perspective",
+            "a": "Robert C. Allen",
+            "tipo": "livro",
+            "isbn": "9780521687850",
+            "nota": "Cambridge, 2009. A tese dos salários altos e da energia barata."
+          },
+          {
+            "t": "The Great Divergence",
+            "a": "Kenneth Pomeranz",
+            "tipo": "livro",
+            "isbn": "9780691217185",
+            "nota": "Princeton, reedição de 2021. Compara a Inglaterra com o delta do Yangzi."
+          },
+          {
+            "t": "Capitalismo e escravidão",
+            "a": "Eric Williams",
+            "tipo": "livro",
+            "isbn": "9788535920505",
+            "nota": "Companhia das Letras, 2012. Publicado em 1944."
+          },
+          {
+            "t": "Formação econômica do Brasil",
+            "a": "Celso Furtado",
+            "tipo": "livro",
+            "isbn": "9788535909524",
+            "nota": "Companhia das Letras. Publicado em 1959."
+          },
+          {
+            "t": "World Economic History before the Industrial Revolution",
+            "a": "Gregory Clark (UC Davis)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PL_w_qWAQZtAYqD1KnrMdZ5vpxyNUlq_rr",
+            "livre": true,
+            "nota": "26 aulas de 2009. O autor defende uma posição controversa sobre cultura e seleção; leia como parte do debate."
+          },
+          {
+            "t": "African History through the Lens of Economics",
+            "a": "Wheeler Institute (London Business School)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLyoTmPKQf7D4Zq13-oBP9i5XjND-3I2Kp",
+            "livre": true,
+            "nota": "Aulas de vários economistas e historiadores."
+          }
+        ],
+        "passos": [
+          {
+            "id": "hist-economica-1",
+            "t": "Medir economias do passado",
+            "d": "Salários, preços e altura de esqueletos permitem estimar padrões de vida antes das contas nacionais. No modelo malthusiano, ganhos de técnica viravam população maior em vez de renda maior.",
+            "onde": "Allen, História econômica global, cap. 1, sobre a grande divergência; Clark, aulas 2 a 4, sobre a lógica do modelo malthusiano, e aula 6, 'Stagnating Living Standards before 1800'",
+            "fazer": "Com a base Maddison, faça um gráfico do PIB por habitante de Reino Unido, China, Índia e Brasil. Anote em que anos há lacuna e quanto confia nos números antes de 1800.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "GDP per capita: Maddison Project Database",
+                "a": "Our World in Data",
+                "url": "https://ourworldindata.org/grapher/gdp-per-capita-maddison",
+                "nota": "Gráfico interativo com dados para baixar."
+              },
+              {
+                "tipo": "texto",
+                "t": "An Essay on the Principle of Population",
+                "a": "Thomas Malthus (Project Gutenberg)",
+                "ano": 1798,
+                "url": "https://www.gutenberg.org/ebooks/4239",
+                "nota": "Em inglês."
+              }
+            ]
+          },
+          {
+            "id": "hist-economica-2",
+            "t": "Comércio e Estados mercantis",
+            "d": "Entre 1500 e 1800 o comércio atlântico deslocou renda para o noroeste da Europa. Companhias com monopólio, tarifas e marinha de guerra faziam parte desse comércio.",
+            "onde": "Allen, História econômica global, cap. 2, sobre a ascensão do Ocidente; OpenStax World History, vol. 2, seções 5.3, 'The Mercantilist Economy', e 6.2, 'The Rise of a Global Economy'",
+            "fazer": "Leia o capítulo em que Adam Smith critica o sistema mercantil. Resuma a ideia de riqueza que ele ataca e diga que grupos, segundo ele, ganhavam com ela.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Wealth of Nations",
+                "a": "Adam Smith (Project Gutenberg)",
+                "ano": 1776,
+                "url": "https://www.gutenberg.org/ebooks/3300",
+                "nota": "Livro IV, capítulo 1, sobre o sistema mercantil."
+              }
+            ]
+          },
+          {
+            "id": "hist-economica-3",
+            "t": "Por que a Revolução Industrial foi britânica",
+            "d": "Allen responde com salários altos e carvão barato, que tornavam lucrativo trocar gente por máquina. Jane Humphries contesta os dados de salário, que deixam de fora mulheres e crianças.",
+            "onde": "Allen, The British Industrial Revolution, capítulos 'The high-wage economy of pre-industrial Britain', 'The cheap energy economy' e 'Why was the Industrial Revolution British?'; Clark, aulas 23 e 24",
+            "fazer": "Monte um quadro com a tese de Allen, a objeção de Humphries e a tese das instituições. Que dado decidiria entre elas?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Industrial Revolution and the Industrious Revolution",
+                "a": "Jan de Vries",
+                "ano": 1994,
+                "url": "https://doi.org/10.1017/s0022050700014467",
+                "nota": "As famílias passaram a trabalhar mais para consumir. Acesso pago."
+              },
+              {
+                "tipo": "aula",
+                "t": "Theories of the Industrial Revolution",
+                "a": "Gregory Clark (UC Davis)",
+                "ano": 2009,
+                "url": "https://www.youtube.com/watch?v=3EnfFzRxRpU",
+                "nota": "Aula 23 do curso."
+              }
+            ]
+          },
+          {
+            "id": "hist-economica-4",
+            "t": "A grande divergência",
+            "d": "Pomeranz sustenta que, por volta de 1750, o delta do Yangzi e a Inglaterra tinham níveis de vida parecidos. Carvão e terras americanas teriam aberto a distância; outros autores encontram diferença já no século XVII.",
+            "onde": "Pomeranz, cap. 5, 'Shared Constraints', e cap. 6, 'Abolishing the Land Constraint'",
+            "fazer": "Explique o conceito de hectares fantasmas e refaça a conta do apêndice D com os valores que o autor usa. O resultado depende de que suposição?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The early modern great divergence",
+                "a": "Stephen Broadberry e Bishnupriya Gupta",
+                "ano": 2005,
+                "url": "https://doi.org/10.1111/j.1468-0289.2005.00331.x",
+                "nota": "Salários e preços de 1500 a 1800, com conclusão contrária à de Pomeranz. Acesso pago."
+              }
+            ]
+          },
+          {
+            "id": "hist-economica-5",
+            "t": "Escravidão e capitalismo",
+            "d": "Williams ligou lucros do tráfico e do açúcar à industrialização britânica e atribuiu a abolição ao declínio das colônias. A segunda tese foi muito contestada; a primeira voltou ao debate.",
+            "onde": "Williams, cap. 3, 'O comércio britânico e o comércio marítimo triangular', cap. 5 e cap. 7, 'O desenvolvimento do capitalismo britânico, 1783-1833'",
+            "fazer": "Formule as duas teses de Williams em uma frase cada. Use o artigo de Marquese para dizer o que a pesquisa posterior fez com cada uma.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Capitalismo & escravidão e a historiografia sobre a escravidão nas Américas",
+                "a": "Rafael Marquese",
+                "ano": 2012,
+                "url": "https://doi.org/10.1590/s0103-40142012000200023",
+                "nota": "Publicado em Estudos Avançados."
+              }
+            ]
+          },
+          {
+            "id": "hist-economica-6",
+            "t": "África na economia mundial",
+            "d": "O tráfico levou mais de doze milhões de pessoas embarcadas pelo Atlântico e alterou as sociedades de origem. Depois vieram as culturas de exportação e a infraestrutura voltada para os portos.",
+            "onde": "Allen, História econômica global, cap. 7, sobre a África; Wheeler Institute, semana 4, sessões 1 e 2, sobre o tráfico, e semana 7, sessão 1, sobre infraestrutura e extração",
+            "fazer": "Desenhe num mapa as ferrovias coloniais de um país africano, com minas, plantações e portos. O traçado atendia a que comércio?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "The Slave Trades",
+                "a": "Wheeler Institute",
+                "url": "https://www.youtube.com/watch?v=V2S7fo2uOAY",
+                "nota": "Semana 4, sessão 1, do curso de história africana."
+              }
+            ]
+          },
+          {
+            "id": "hist-economica-7",
+            "t": "Américas, instituições e desigualdade",
+            "d": "México, Peru e Nova Inglaterra seguiram caminhos muito diferentes depois da conquista. Acemoglu, Johnson e Robinson explicam a distância por instituições; David Albouy criticou a qualidade dos dados de mortalidade que sustentam o teste.",
+            "onde": "Allen, História econômica global, cap. 6, sobre as Américas; artigo de Acemoglu, Johnson e Robinson, introdução e seção sobre a hipótese",
+            "fazer": "Escreva a cadeia causal do artigo em quatro setas. Aponte em qual delas a história do Brasil colonial encaixa mal.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Colonial Origins of Comparative Development",
+                "a": "Daron Acemoglu, Simon Johnson e James Robinson",
+                "ano": 2001,
+                "url": "https://economics.mit.edu/sites/default/files/publications/colonial-origins-of-comparative-development.pdf",
+                "nota": "PDF na página do departamento de Economia do MIT."
+              }
+            ]
+          },
+          {
+            "id": "hist-economica-8",
+            "t": "O Brasil de Furtado",
+            "d": "Furtado leu a história brasileira como sucessão de economias exportadoras com pouca diversificação interna. Pesquisas posteriores deram mais peso ao mercado interno colonial.",
+            "onde": "Furtado, parte 1, 'Fundamentos econômicos da ocupação territorial', e cap. 20, 'Gestação da economia cafeeira'",
+            "fazer": "Desenhe o fluxo de renda da economia açucareira segundo Furtado. Acrescente o que ele deixa de fora: alimentos, tropas, pequenos produtores.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Formação econômica do Brasil, cinquenta anos depois",
+                "a": "Alexandre de Freitas Barbosa",
+                "ano": 2010,
+                "url": "https://doi.org/10.11606/issn.2316-901x.v0i50p145-162",
+                "nota": "Publicado na Revista do IEB."
+              }
+            ]
+          },
+          {
+            "id": "hist-economica-9",
+            "t": "Crise de 1929 e indústria brasileira",
+            "d": "Para Furtado, a compra de café pelo governo sustentou a renda e empurrou a indústria nos anos 1930. Outros autores encontram crescimento industrial relevante antes de 1930.",
+            "onde": "Furtado, caps. 30 a 33, sobre a crise do café e o deslocamento do centro dinâmico; OpenStax World History, vol. 2, seção 12.3, 'The Great Depression'",
+            "fazer": "Compare a explicação de Furtado com as reunidas por Suzigan. Qual série estatística você usaria para testar cada uma?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Industrialização brasileira em perspectiva histórica",
+                "a": "Wilson Suzigan",
+                "ano": 2000,
+                "url": "https://doi.org/10.29182/hehe.v3i2.143",
+                "nota": "Publicado em História Econômica & História de Empresas."
+              }
+            ]
+          },
+          {
+            "id": "hist-economica-10",
+            "t": "Desenvolvimento depois de 1945",
+            "d": "Bretton Woods criou regras para câmbio e crédito. Japão, Coreia do Sul e China cresceram com planejamento e indústria, enquanto a América Latina entrou em crise de dívida nos anos 1980.",
+            "onde": "Allen, História econômica global, cap. 8, sobre industrialização tardia, e cap. 9, sobre o grande impulso; OpenStax World History, vol. 2, seção 15.1, 'A Global Economy'",
+            "fazer": "Compare Brasil e Coreia do Sul entre 1960 e 2000 em escolaridade, exportação de manufaturados e inflação. Que diferença apareceu primeiro?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Bretton Woods Agreements",
+                "a": "Avalon Project (Yale)",
+                "ano": 1944,
+                "url": "https://avalon.law.yale.edu/20th_century/decad047.asp",
+                "nota": "Texto dos acordos, em inglês."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hh.html",
+          "https://ocw.mit.edu/courses/21h-383-technology-and-the-global-economy-1000-2000-fall-2016/",
+          "https://ocw.mit.edu/courses/14-731-economic-history-spring-2009/",
+          "https://ocw.mit.edu/courses/sts-025j-making-the-modern-world-the-industrial-revolution-in-global-perspective-fall-2009/",
+          "https://www.youtube.com/playlist?list=PL_w_qWAQZtAYqD1KnrMdZ5vpxyNUlq_rr",
+          "https://www.youtube.com/playlist?list=PLyoTmPKQf7D4Zq13-oBP9i5XjND-3I2Kp"
+        ]
+      }
+    ]
   }
 ];
