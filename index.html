@@ -16,6 +16,7 @@
   --surface:#141414;
   --line:#262626;
   --line-strong:#3a3a3a;
+  --control:#707070;
   --ink:#ededed;
   --muted:#a3a3a3;
   --chip:#f4e7bd;
@@ -41,9 +42,9 @@ a:hover{text-decoration-color:currentColor}
 .brand{display:inline-flex;align-items:center;gap:10px;min-height:40px;font-weight:700;font-size:16px;letter-spacing:-.01em;text-decoration:none;margin-inline-end:auto}
 .mark{width:24px;height:24px;flex:none}
 .nav{display:flex;flex-wrap:wrap;gap:4px}
-.nav a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:8px;text-decoration:none;color:var(--muted);font-weight:500;font-size:15px}
-.nav a:hover{color:var(--ink);background:color-mix(in oklab,var(--ink) 6%,transparent)}
-.nav a[aria-current=page]{color:var(--ink);background:color-mix(in oklab,var(--ink) 9%,transparent)}
+.nav a,.plink{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:8px;text-decoration:none;color:var(--muted);font-weight:500;font-size:15px}
+.nav a:hover,.plink:hover{color:var(--ink);background:color-mix(in oklab,var(--ink) 6%,transparent)}
+.nav a[aria-current=page],.plink[aria-current=page]{color:var(--ink);background:color-mix(in oklab,var(--ink) 9%,transparent)}
 main:focus-visible{outline:none}
 main{padding-block:clamp(28px,5vw,56px) 64px}
 h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.025em;margin:0 0 12px;text-wrap:balance;font-weight:700}
@@ -115,13 +116,46 @@ a.chip:hover{text-decoration:underline;text-decoration-color:rgb(42 35 18 / .5)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
 .kind{display:inline-block;padding:0 7px;border-radius:99px;border:1px solid var(--line-strong);font-size:13px;font-weight:500;color:var(--muted)}
 .free{display:inline-block;padding:1px 8px;border-radius:99px;background:color-mix(in oklab,var(--ink) 8%,transparent);font-size:13px;font-weight:500}
+.plan{display:grid;gap:44px;margin-top:36px}
+.plan>*{align-content:start}
+.hint{margin:6px 0 0;font-size:14px;color:var(--muted);max-width:62ch;text-wrap:pretty}
+.week{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.wday{display:grid;grid-template-columns:76px minmax(0,1fr);gap:4px 12px;align-items:start;padding:14px 18px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.wday.is-next{border-color:var(--chip-line)}
+.wd{padding-top:6px;font-size:15px;color:var(--muted)}
+.is-next .wd{color:var(--ink);font-weight:500}
+.setup{display:grid;gap:36px}
+.days{margin:0;padding:0;border:0}
+.days legend{padding:0;font-size:22px;line-height:1.2;letter-spacing:-.015em;font-weight:600}
+.dayset{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:16px}
+.day{position:relative;display:grid;place-items:center;min-height:44px;border:1px solid var(--control);border-radius:8px;color:var(--muted);font-size:15px;font-weight:500;cursor:pointer}
+.day input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.day:has(:checked){background:var(--chip);border-color:var(--chip-line);color:var(--chip-ink)}
+.day:has(:focus-visible){outline:2px solid var(--focus);outline-offset:3px}
+.picks{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.picks:empty{display:none}
+.pick{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:14px 18px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.pt{flex:1 1 180px}
+.pt p{margin:0}
+.pn{font-weight:600;line-height:1.35;text-wrap:pretty}
+.pm{font-size:14px;color:var(--muted);text-wrap:pretty}
+.pc{display:flex;align-items:center;gap:12px}
+.field,.btn,.quiet{min-height:44px;border-radius:8px;font:inherit}
+.field{width:100%;padding:0 10px;background:var(--bg);color:var(--ink);border:1px solid var(--control)}
+.pc .field{width:auto}
+.btn{padding:0 18px;border:0;background:var(--chip);color:var(--chip-ink);font-weight:600;cursor:pointer}
+.quiet{padding:0 10px;border:0;background:none;color:var(--muted);font-size:15px;font-weight:500;cursor:pointer}
+.quiet:hover{color:var(--ink);background:color-mix(in oklab,var(--ink) 6%,transparent)}
+.add{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:end;margin-top:20px}
+.add label{flex:1 1 220px;font-size:15px;font-weight:500}
+.add .field{display:block;margin-top:6px;font-weight:400}
 .note{margin-top:24px;font-size:14px;color:var(--muted)}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer .wrap{padding-block:24px}
 footer p{margin:0;max-width:75ch}
-@media (min-width:960px){.rows{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr);align-items:start}.row .shelf{display:none}}
-@media (prefers-reduced-motion:no-preference){.fill{transition:width .3s cubic-bezier(.2,0,0,1)}}
-@media (hover:none){.nav a:hover{background:none}}
+@media (min-width:960px){.rows{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr);align-items:start}.row .shelf{display:none}.plan{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}}
+@media (prefers-reduced-motion:no-preference){.fill{transition:width .3s cubic-bezier(.2,0,0,1)}.btn{transition:scale .15s cubic-bezier(.2,0,0,1)}.btn:active{scale:.96}}
+@media (hover:none){.nav a:hover,.plink:hover{background:none}}
 @media (max-width:640px){
   .top .wrap{padding-block:8px 4px}
   .nav{flex:1 1 100%;margin-inline:-8px;justify-content:space-between;gap:0}
@@ -146,6 +180,7 @@ footer p{margin:0;max-width:75ch}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#3a3a3a" stroke-width="1.4"><rect x="2.7" y="2.7" width="7.6" height="7.6" rx="2"/><rect x="12.2" y="2.7" width="7.6" height="7.6" rx="2"/><rect x="2.7" y="12.2" width="7.6" height="7.6" rx="2"/></g><g fill="#f4e7bd"><rect x="2" y="21.5" width="9" height="9" rx="2.2"/><rect x="11.5" y="21.5" width="9" height="9" rx="2.2"/><rect x="21" y="21.5" width="9" height="9" rx="2.2"/><rect x="11.5" y="12" width="9" height="9" rx="2.2"/><rect x="21" y="12" width="9" height="9" rx="2.2"/><rect x="21" y="2" width="9" height="9" rx="2.2"/></g></svg>Curriculum</a>
+    <a class="plink" id="plink" href="#plano">Planejamento</a>
     <nav class="nav" aria-label="Trilhas" id="nav"></nav>
   </div>
 </header>
@@ -154,7 +189,7 @@ footer p{margin:0;max-width:75ch}
 </main>
 <footer>
   <div class="wrap">
-    <p>Trilhas montadas em dezembro de 2026 comparando as grades oficiais de cada universidade. Capas da Open Library; quando não há capa, aparece uma capa com o título. O progresso de cada passo fica salvo só neste navegador.</p>
+    <p>Trilhas montadas em dezembro de 2026 comparando as grades oficiais de cada universidade. Capas da Open Library; quando não há capa, aparece uma capa com o título. O progresso e o planejamento ficam salvos só neste navegador.</p>
   </div>
 </footer>
 <div class="sr" role="status" id="status"></div>
@@ -194,7 +229,7 @@ footer p{margin:0;max-width:75ch}
   const nextStep = x => steps(x).find(s => !saved[s.id]);
   const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
   const plural = (n, one, many) => n === 1 ? one : many;
-  const noSave = () => canSave ? "" : '<p class="note">Este navegador não deixa salvar o progresso. As marcações somem ao fechar a página.</p>';
+  const noSave = () => canSave ? "" : '<p class="note">Este navegador não deixa salvar o progresso nem o planejamento. O que você marcar some ao fechar a página.</p>';
   const back = (href, label) => `<a class="back" href="${href}"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg>${esc(label)}</a>`;
 
   const cover = f => {
@@ -365,10 +400,168 @@ footer p{margin:0;max-width:75ch}
     status.textContent = `${s.t} ${box.checked ? "marcado" : "desmarcado"}. ${d} de ${n} passos${d === n ? ", tópico concluído" : ""}.`;
   }
 
+  // Planejamento: frentes {id de trilha ou de tópico, p: 1 baixa, 2 normal, 3 alta} e dias da semana (0 = domingo).
+  const PKEY = "curriculum:plano:v1";
+  const DIAS = [[1, "seg", "Segunda"], [2, "ter", "Terça"], [3, "qua", "Quarta"], [4, "qui", "Quinta"], [5, "sex", "Sexta"], [6, "sáb", "Sábado"], [0, "dom", "Domingo"]];
+  const PRIO = { 3: "Alta", 2: "Normal", 1: "Baixa" };
+  const trilhaDe = id => T.find(t => t.id === id || t.topicos.some(x => x.id === id));
+  const topicoDe = id => trilhaDe(id)?.topicos.find(x => x.id === id);
+
+  const plano = { dias: [1, 2, 3, 4, 5], frentes: [] };
+  try {
+    const p = JSON.parse(localStorage.getItem(PKEY) || "{}") || {};
+    if (Array.isArray(p.dias)) plano.dias = DIAS.map(d => d[0]).filter(d => p.dias.includes(d));
+    if (Array.isArray(p.frentes)) plano.frentes = p.frentes.filter((f, i, all) => f && trilhaDe(f.id) && PRIO[f.p] && all.findIndex(g => g?.id === f.id) === i);
+  } catch {}
+  const storePlano = () => { try { localStorage.setItem(PKEY, JSON.stringify(plano)); } catch { canSave = false; } };
+
+  // Tópico atual da frente. A trilha pula os tópicos que estão separados no plano.
+  const atual = f => {
+    const x = topicoDe(f.id);
+    if (x) return isDone(x) ? undefined : x;
+    const t = trilhaDe(f.id);
+    return [...core(t), ...opt(t)].find(y => !isDone(y) && !plano.frentes.some(g => g.id === y.id));
+  };
+
+  // Um dia para cada frente, da maior prioridade para a menor; o que sobra é proporcional ao peso (Sainte-Laguë).
+  function dividir(frentes, n) {
+    const q = frentes.map(() => 0);
+    for (; n > 0 && q.length; n--) {
+      const nota = i => (q[i] ? 0 : 10) + frentes[i].p / (2 * q[i] + 1);
+      q[q.reduce((b, _, i) => nota(i) > nota(b) ? i : b, 0)]++;
+    }
+    return q;
+  }
+
+  // Espalha os dias de cada frente pela semana, sem juntar os da mesma frente.
+  function espalhar(q) {
+    const total = sum(q, n => n), saldo = q.map(() => 0);
+    return Array.from({ length: total }, () => {
+      q.forEach((n, i) => { saldo[i] += n; });
+      const i = saldo.indexOf(Math.max(...saldo));
+      saldo[i] -= total;
+      return i;
+    });
+  }
+
+  function semana() {
+    const ativas = plano.frentes.filter(atual);
+    const dias = DIAS.filter(d => plano.dias.includes(d[0]));
+    const q = dividir(ativas, dias.length);
+    return { dias: espalhar(q).map((i, k) => ({ dia: dias[k], f: ativas[i] })), cota: f => q[ativas.indexOf(f)] };
+  }
+
+  function semanaHtml(s) {
+    if (!plano.frentes.length) return '<p class="hint">Adicione uma trilha ou um tópico para montar a semana.</p>';
+    if (!plano.dias.length) return '<p class="hint">Marque pelo menos um dia de estudo.</p>';
+    if (!s.dias.length) return '<p class="hint">Você concluiu tudo o que está no plano. Adicione outra trilha ou outro tópico para continuar.</p>';
+    const hoje = new Date().getDay(), falta = d => (d.dia[0] - hoje + 7) % 7;
+    const prox = s.dias.reduce((a, b) => falta(b) < falta(a) ? b : a);
+    return `<ol class="week">${s.dias.map(d => {
+      const x = atual(d.f), on = d === prox;
+      return `<li class="wday${on ? " is-next" : ""}">
+        <span class="wd">${d.dia[2]}</span>
+        <div>
+          <a class="chip" href="#${x.id}">${esc(x.titulo)}${on ? `<span class="tag">${falta(d) ? "Próximo" : "Hoje"}</span>` : ""}</a>
+          <p class="hint">${on ? `Próximo passo: ${esc(nextStep(x).t)}` : esc(trilhaDe(x.id).nome)}</p>
+        </div>
+      </li>`;
+    }).join("")}</ol>`;
+  }
+
+  function frenteHtml(f, s) {
+    const x = topicoDe(f.id), t = trilhaDe(f.id), nome = (x || t).nome || x.titulo, n = s.cota(f);
+    const tipo = x ? `Tópico de ${t.curto || t.nome}` : "Trilha inteira";
+    const estado = !atual(f) ? (x || [...core(t), ...opt(t)].every(isDone) ? "Concluído" : "Os tópicos que faltam já estão separados no plano")
+      : n ? `${n} ${plural(n, "dia", "dias")} por semana`
+      : plano.dias.length ? "Sem dia na semana. Marque mais dias ou aumente a prioridade." : "Nenhum dia marcado";
+    return `<li class="pick">
+      <div class="pt"><p class="pn">${esc(nome)}</p><p class="pm">${esc(tipo)}</p><p class="pm">${estado}</p></div>
+      <div class="pc">
+        <select class="field" id="p-${f.id}" data-prio="${f.id}" aria-label="Prioridade de ${esc(nome)}">${[3, 2, 1].map(p => `<option value="${p}"${p === f.p ? " selected" : ""}>${PRIO[p]}</option>`).join("")}</select>
+        <button class="quiet" type="button" data-tirar="${f.id}" aria-label="Remover ${esc(nome)}">Remover</button>
+      </div>
+    </li>`;
+  }
+
+  function opcoesHtml() {
+    const livre = id => !plano.frentes.some(f => f.id === id);
+    const op = (id, nome) => `<option value="${id}">${esc(nome)}</option>`;
+    const grupo = (nome, ops) => ops.length ? `<optgroup label="${esc(nome)}">${ops.join("")}</optgroup>` : "";
+    return '<option value="">Escolha na lista</option>'
+      + grupo("Trilhas inteiras", T.filter(t => livre(t.id)).map(t => op(t.id, t.nome)))
+      + T.map(t => grupo("Tópicos de " + t.nome, [...core(t), ...opt(t)].filter(x => livre(x.id) && !isDone(x)).map(x => op(x.id, x.titulo)))).join("");
+  }
+
+  function planejamento() {
+    nav.innerHTML = navHtml(null);
+    document.title = "Planejamento · Curriculum";
+    view.innerHTML = `
+      <h1>Planejamento</h1>
+      <p class="lede">Escolha os dias e o que estudar. Quanto maior a prioridade, mais dias na semana.</p>
+      <div class="plan">
+        <section aria-labelledby="h-semana"><h2 id="h-semana">Sua semana</h2><div id="semana"></div></section>
+        <div class="setup">
+          <fieldset class="days"><legend>Dias de estudo</legend>
+            <div class="dayset">${DIAS.map(([d, curto, nome]) => `<label class="day"><input type="checkbox" value="${d}" aria-label="${nome}"${plano.dias.includes(d) ? " checked" : ""}><span aria-hidden="true">${curto}</span></label>`).join("")}</div>
+          </fieldset>
+          <section aria-labelledby="h-frentes"><h2 id="h-frentes">O que estudar</h2>
+            <ul class="picks" id="frentes"></ul>
+            <form class="add" id="add">
+              <label>Trilha ou tópico<select class="field" id="novo" required></select></label>
+              <button class="btn">Adicionar</button>
+            </form>
+            <p class="hint">Para estudar um tópico antes dos outros, adicione-o separado da trilha e dê prioridade alta. A trilha segue sem ele.</p>
+          </section>
+        </div>
+      </div>
+      <div id="aviso"></div>`;
+    const el = id => document.getElementById(id);
+    const desenhar = () => {
+      const s = semana();
+      el("semana").innerHTML = semanaHtml(s);
+      el("frentes").innerHTML = plano.frentes.map(f => frenteHtml(f, s)).join("");
+      el("novo").innerHTML = opcoesHtml();
+      el("aviso").innerHTML = noSave();
+    };
+    const mudar = msg => { storePlano(); desenhar(); status.textContent = msg; };
+    const nomeDe = id => topicoDe(id)?.titulo || trilhaDe(id).nome;
+
+    view.querySelector(".dayset").addEventListener("change", e => {
+      const d = +e.target.value;
+      plano.dias = DIAS.map(x => x[0]).filter(x => x === d ? e.target.checked : plano.dias.includes(x));
+      mudar(`${plano.dias.length} ${plural(plano.dias.length, "dia", "dias")} de estudo por semana.`);
+    });
+    el("frentes").addEventListener("change", e => {
+      const id = e.target.dataset.prio;
+      plano.frentes.find(f => f.id === id).p = +e.target.value;
+      mudar(`${nomeDe(id)}: prioridade ${PRIO[e.target.value].toLowerCase()}.`);
+      el("p-" + id).focus();
+    });
+    el("frentes").addEventListener("click", e => {
+      const id = e.target.dataset.tirar;
+      if (!id) return;
+      plano.frentes = plano.frentes.filter(f => f.id !== id);
+      mudar(`${nomeDe(id)} saiu do plano.`);
+      el("novo").focus();
+    });
+    el("add").addEventListener("submit", e => {
+      e.preventDefault();
+      const id = el("novo").value;
+      plano.frentes.push({ id, p: 2 });
+      mudar(`${nomeDe(id)} entrou no plano.`);
+      el("p-" + id).focus();
+    });
+    desenhar();
+  }
+
   function route() {
     const h = decodeURIComponent(location.hash.slice(1));
+    const plink = document.getElementById("plink");
+    if (h === "plano") plink.setAttribute("aria-current", "page"); else plink.removeAttribute("aria-current");
     const t = T.find(x => x.id === h);
-    if (t) trilha(t);
+    if (h === "plano") planejamento();
+    else if (t) trilha(t);
     else {
       const owner = T.find(x => x.topicos.some(y => y.id === h));
       if (owner) topico(owner, owner.topicos.find(y => y.id === h));

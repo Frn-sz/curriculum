@@ -3886,6 +3886,13 @@ window.TRILHAS = [
             "tipo": "livro",
             "isbn": "9780817639143",
             "nota": "Trigonometria construída a partir da geometria, com exercícios que pedem argumento."
+          },
+          {
+            "t": "Lições de Matemática",
+            "a": "Universo Narrado",
+            "tipo": "aulas",
+            "url": "https://universonarrado.com.br/cursos/licoes-de-matematica",
+            "nota": "Curso pago em português, do zero ao nível dos vestibulares militares. Faça os exercícios do passo primeiro e veja só os módulos em que travar."
           }
         ],
         "passos": [
@@ -3893,33 +3900,33 @@ window.TRILHAS = [
             "id": "mat-elementar-1",
             "t": "Conjuntos e intervalos",
             "d": "Pertinência, inclusão, união, interseção, complementar e diferença, e a notação de intervalos na reta real.",
-            "onde": "Iezzi, vol. 1 (Conjuntos e Funções), parte de conjuntos; MAT0101, item 5 do programa"
+            "onde": "Iezzi, vol. 1 (Conjuntos e Funções), parte de conjuntos; MAT0101, item 5 do programa; Lições de Matemática, Teoria de Conjuntos e Conjuntos Numéricos"
           },
           {
             "id": "mat-elementar-2",
             "t": "Funções",
             "d": "Domínio, contradomínio e imagem, funções injetoras, sobrejetoras e bijetoras, composta, inversa e imagem inversa de um conjunto.",
-            "onde": "Iezzi, vol. 1, parte de funções; Precalculus 2e, seções 1.1, 1.2, 1.4 e 1.7; MAT0101, item 6",
+            "onde": "Iezzi, vol. 1, parte de funções; Precalculus 2e, seções 1.1, 1.2, 1.4 e 1.7; MAT0101, item 6; Lições de Matemática, Funções (definições e intuições) e Função Composta e Inversa",
             "fazer": "Exercícios das seções 1.1, 1.2, 1.4 e 1.7 do Precalculus 2e"
           },
           {
             "id": "mat-elementar-3",
             "t": "Gráficos, transformações e módulo",
             "d": "Ler e esboçar gráficos, deslocar e refletir funções, e resolver equações e inequações com módulo.",
-            "onde": "Precalculus 2e, seções 1.3, 1.5 e 1.6; MAT0101, itens 1 e 7"
+            "onde": "Precalculus 2e, seções 1.3, 1.5 e 1.6; MAT0101, itens 1 e 7; Lições de Matemática, Função Modular e Outras Funções Clássicas"
           },
           {
             "id": "mat-elementar-4",
             "t": "Funções afins, quadráticas e polinomiais",
             "d": "Retas, parábolas e polinômios de grau maior: gráficos, divisão de polinômios, raízes, fatoração e inequações.",
-            "onde": "Precalculus 2e, cap. 2 e seções 3.2 a 3.6; MAT0101, item 1",
+            "onde": "Precalculus 2e, cap. 2 e seções 3.2 a 3.6; MAT0101, item 1; Lições de Matemática, Função Afim e Função Quadrática",
             "fazer": "Exercícios das seções 3.2 a 3.6 do Precalculus 2e"
           },
           {
             "id": "mat-elementar-5",
             "t": "Exponencial e logaritmo",
             "d": "Propriedades das potências e dos logaritmos, gráficos, e equações e inequações exponenciais e logarítmicas.",
-            "onde": "Iezzi, vol. 2 (Logaritmos); Precalculus 2e, seções 4.1 a 4.7; MAT0101, item 4",
+            "onde": "Iezzi, vol. 2 (Logaritmos); Precalculus 2e, seções 4.1 a 4.7; MAT0101, item 4; Lições de Matemática, de Função Exponencial a Equações Logarítmicas",
             "comp": [
               {
                 "tipo": "aula",
@@ -3934,20 +3941,20 @@ window.TRILHAS = [
             "id": "mat-elementar-6",
             "t": "Trigonometria no triângulo e no ciclo",
             "d": "Razões no triângulo retângulo, radianos, ciclo trigonométrico, gráficos de seno e cosseno e funções trigonométricas inversas.",
-            "onde": "Iezzi, vol. 3 (Trigonometria); Precalculus 2e, seções 5.1 a 5.4 e 6.1 a 6.3; MAT0101, item 3",
+            "onde": "Iezzi, vol. 3 (Trigonometria); Precalculus 2e, seções 5.1 a 5.4 e 6.1 a 6.3; MAT0101, item 3; Lições de Matemática, Arcos e Ângulos, Trigonometria no Triângulo Retângulo, Ciclo Trigonométrico e Funções Trigonométricas",
             "fazer": "Exercícios das seções 5.1 a 5.4 do Precalculus 2e"
           },
           {
             "id": "mat-elementar-7",
             "t": "Identidades e equações trigonométricas",
             "d": "Fórmulas de soma, arco duplo e metade, e como resolver equações e inequações trigonométricas.",
-            "onde": "Iezzi, vol. 3; Precalculus 2e, seções 7.1 a 7.5; MAT0101, item 3"
+            "onde": "Iezzi, vol. 3; Precalculus 2e, seções 7.1 a 7.5; MAT0101, item 3; Lições de Matemática, Equações Trigonométricas"
           },
           {
             "id": "mat-elementar-8",
             "t": "Números complexos e polinômios",
             "d": "Operações com complexos, forma polar, e a relação entre raízes e coeficientes de um polinômio.",
-            "onde": "Iezzi, vol. 6 (Complexos, Polinômios, Equações); Precalculus 2e, seções 3.1, 3.5, 3.6 e 8.5",
+            "onde": "Iezzi, vol. 6 (Complexos, Polinômios, Equações); Precalculus 2e, seções 3.1, 3.5, 3.6 e 8.5; Lições de Matemática, Números Complexos e Polinômios",
             "comp": [
               {
                 "tipo": "aula",
@@ -3962,7 +3969,7 @@ window.TRILHAS = [
             "id": "mat-elementar-9",
             "t": "Geometria analítica",
             "d": "Equação da reta, paralelismo e perpendicularidade, distâncias, circunferência e tangência, e as cônicas.",
-            "onde": "Iezzi, vol. 7 (Geometria Analítica); Precalculus 2e, cap. 10; MAT0101, item 2",
+            "onde": "Iezzi, vol. 7 (Geometria Analítica); Precalculus 2e, cap. 10; MAT0101, item 2; Lições de Matemática, Pontos e Coordenadas e Cônicas",
             "comp": [
               {
                 "tipo": "aula",
@@ -4177,6 +4184,13 @@ window.TRILHAS = [
             "tipo": "livro",
             "isbn": "9780471000051",
             "nota": "2ª ed. Cálculo com demonstrações, começando pela integral."
+          },
+          {
+            "t": "Lições de Cálculo",
+            "a": "Felipe Guisoli e Prof. Engenheiro (Universo Narrado)",
+            "tipo": "aulas",
+            "url": "https://universonarrado.com.br/livros/licoes-de-calculo",
+            "nota": "Curso pago em português, com livro (2ª ed.) e resoluções em vídeo. Cobre limites, derivadas e integrais; para convergência de séries, use o MIT ou o Strang."
           }
         ],
         "passos": [
@@ -4184,28 +4198,28 @@ window.TRILHAS = [
             "id": "mat-calc1-1",
             "t": "Limites e continuidade",
             "d": "A ideia de limite, propriedades algébricas, teorema do confronto e funções contínuas.",
-            "onde": "Strang, Calculus, seções 2.6 e 2.7; MAT2453, limites e continuidade",
+            "onde": "Strang, Calculus, seções 2.6 e 2.7; MAT2453, limites e continuidade; Lições de Cálculo, cap. 3",
             "fazer": "Exercícios das seções 2.6 e 2.7 de Strang, Calculus"
           },
           {
             "id": "mat-calc1-2",
             "t": "Derivada e regras de derivação",
             "d": "Derivada como taxa de variação e inclinação da tangente, e as regras de soma, produto, quociente e potência.",
-            "onde": "MIT 18.01SC, unidade 1, parte A; Strang, Calculus, seções 2.1 a 2.5",
+            "onde": "MIT 18.01SC, unidade 1, parte A; Strang, Calculus, seções 2.1 a 2.5; Lições de Cálculo, seções 4.1, 4.2 e 4.4",
             "fazer": "Problem Set 1 do MIT 18.01SC"
           },
           {
             "id": "mat-calc1-3",
             "t": "Regra da cadeia, derivação implícita e inversas",
             "d": "Derivar composições, funções definidas implicitamente, inversas e as trigonométricas inversas.",
-            "onde": "MIT 18.01SC, unidade 1, parte B; Strang, Calculus, seções 4.1 a 4.4",
+            "onde": "MIT 18.01SC, unidade 1, parte B; Strang, Calculus, seções 4.1 a 4.4; Lições de Cálculo, seção 4.3",
             "fazer": "Exam 1 do MIT 18.01SC"
           },
           {
             "id": "mat-calc1-4",
             "t": "Aplicações da derivada",
             "d": "Aproximação linear, esboço de gráficos, máximos e mínimos, taxas relacionadas e método de Newton.",
-            "onde": "MIT 18.01SC, unidade 2, partes A e B; Strang, Calculus, seções 3.1 a 3.4 e 3.7",
+            "onde": "MIT 18.01SC, unidade 2, partes A e B; Strang, Calculus, seções 3.1 a 3.4 e 3.7; Lições de Cálculo, seções 5.1 a 5.3",
             "comp": [
               {
                 "tipo": "aula",
@@ -4221,28 +4235,28 @@ window.TRILHAS = [
             "id": "mat-calc1-5",
             "t": "Teorema do valor médio e antiderivadas",
             "d": "O teorema do valor médio e suas consequências, primitivas e equações diferenciais simples.",
-            "onde": "MIT 18.01SC, unidade 2, parte C; Strang, Calculus, seções 3.8 e 5.2",
+            "onde": "MIT 18.01SC, unidade 2, parte C; Strang, Calculus, seções 3.8 e 5.2; Lições de Cálculo, seções 5.2.3 e 6.3",
             "fazer": "Exam 2 do MIT 18.01SC"
           },
           {
             "id": "mat-calc1-6",
             "t": "Integral definida e teorema fundamental",
             "d": "Somas de Riemann, a integral definida e os dois teoremas fundamentais do cálculo.",
-            "onde": "MIT 18.01SC, unidade 3, partes A e B; Strang, Calculus, seções 5.1 a 5.7; MAT2453",
+            "onde": "MIT 18.01SC, unidade 3, partes A e B; Strang, Calculus, seções 5.1 a 5.7; MAT2453; Lições de Cálculo, seções 6.1, 6.2 e 6.5",
             "fazer": "Problem Set 6 do MIT 18.01SC"
           },
           {
             "id": "mat-calc1-7",
             "t": "Aplicações da integral",
             "d": "Áreas, volumes de sólidos de revolução, valor médio, comprimento de curva e integração numérica.",
-            "onde": "MIT 18.01SC, unidade 3, partes B e C; Strang, Calculus, seções 5.8, 8.1 e 8.2",
+            "onde": "MIT 18.01SC, unidade 3, partes B e C; Strang, Calculus, seções 5.8, 8.1 e 8.2; Lições de Cálculo, cap. 8",
             "fazer": "Exam 3 do MIT 18.01SC"
           },
           {
             "id": "mat-calc1-8",
             "t": "Técnicas de integração",
             "d": "Substituição trigonométrica, frações parciais, integração por partes, e coordenadas paramétricas e polares.",
-            "onde": "MIT 18.01SC, unidade 4; Strang, Calculus, seções 7.1 a 7.4 e cap. 9",
+            "onde": "MIT 18.01SC, unidade 4; Strang, Calculus, seções 7.1 a 7.4 e cap. 9; Lições de Cálculo, seções 7.2 a 7.6 e apêndice E (coordenadas polares)",
             "fazer": "Exam 4 do MIT 18.01SC",
             "comp": [
               {
@@ -4258,7 +4272,7 @@ window.TRILHAS = [
             "id": "mat-calc1-9",
             "t": "L'Hospital, integrais impróprias e séries de Taylor",
             "d": "Limites indeterminados, integrais em intervalos infinitos, convergência de séries e a fórmula de Taylor.",
-            "onde": "MIT 18.01SC, unidade 5; Strang, Calculus, seções 7.5 e 10.1 a 10.5; MAT2453, fórmula de Taylor",
+            "onde": "MIT 18.01SC, unidade 5; Strang, Calculus, seções 7.5 e 10.1 a 10.5; MAT2453, fórmula de Taylor; Lições de Cálculo, seções 5.4, 5.5 e 7.7 (sem convergência de séries)",
             "fazer": "Final Exam do MIT 18.01SC"
           }
         ],
@@ -6546,6 +6560,13 @@ window.TRILHAS = [
             "nota": "Leitura paralela, grátis no site da Caltech.",
             "tipo": "livro",
             "livre": true
+          },
+          {
+            "t": "Lições de Física",
+            "a": "Universo Narrado",
+            "tipo": "aulas",
+            "url": "https://universonarrado.com.br/cursos/licoes-de-fisica",
+            "nota": "Curso pago em português, de nível médio. Serve de primeira passada, antes do livro ou das aulas universitárias."
           }
         ],
         "passos": [
@@ -6703,6 +6724,13 @@ window.TRILHAS = [
             "isbn": "9780393099362",
             "nota": "Coleção MIT Introductory Physics. Mais curto que o Georgi.",
             "tipo": "livro"
+          },
+          {
+            "t": "Lições de Física",
+            "a": "Universo Narrado",
+            "tipo": "aulas",
+            "url": "https://universonarrado.com.br/cursos/licoes-de-fisica",
+            "nota": "Curso pago em português, de nível médio. Serve de primeira passada, antes do livro ou das aulas universitárias."
           }
         ],
         "passos": [
@@ -6866,6 +6894,13 @@ window.TRILHAS = [
             "nota": "24 aulas gravadas: mecânica, relatividade, oscilações, fluidos e termodinâmica.",
             "tipo": "aulas",
             "livre": true
+          },
+          {
+            "t": "Lições de Física",
+            "a": "Universo Narrado",
+            "tipo": "aulas",
+            "url": "https://universonarrado.com.br/cursos/licoes-de-fisica",
+            "nota": "Curso pago em português, de nível médio. Serve de primeira passada, antes do livro ou das aulas universitárias."
           }
         ],
         "passos": [
@@ -7015,6 +7050,13 @@ window.TRILHAS = [
             "nota": "Leitura paralela, grátis no site da Caltech.",
             "tipo": "livro",
             "livre": true
+          },
+          {
+            "t": "Lições de Física",
+            "a": "Universo Narrado",
+            "tipo": "aulas",
+            "url": "https://universonarrado.com.br/cursos/licoes-de-fisica",
+            "nota": "Curso pago em português, de nível médio. Serve de primeira passada, antes do livro ou das aulas universitárias."
           }
         ],
         "passos": [
@@ -7189,6 +7231,13 @@ window.TRILHAS = [
             "nota": "24 aulas gravadas: eletromagnetismo, óptica e introdução à mecânica quântica.",
             "tipo": "aulas",
             "livre": true
+          },
+          {
+            "t": "Lições de Física",
+            "a": "Universo Narrado",
+            "tipo": "aulas",
+            "url": "https://universonarrado.com.br/cursos/licoes-de-fisica",
+            "nota": "Curso pago em português, de nível médio. Serve de primeira passada, antes do livro ou das aulas universitárias."
           }
         ],
         "passos": [
