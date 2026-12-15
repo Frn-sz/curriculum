@@ -124,6 +124,7 @@ a.chip:hover{text-decoration:underline;text-decoration-color:rgb(42 35 18 / .5)}
 .wday.is-next{border-color:var(--chip-line)}
 .wd{margin:0;padding-top:4px;font-size:15px;line-height:1.35;color:var(--muted)}
 .wd b{display:block;font-weight:500}
+.wt{display:block;padding-top:4px;font-weight:600;line-height:1.35;text-wrap:pretty}
 .wd time{font-size:14px;font-variant-numeric:tabular-nums}
 .agenda{margin-top:36px}
 .editar{margin-top:32px}
@@ -287,6 +288,7 @@ footer p{margin:0;max-width:62ch}
     view.innerHTML = `
       <h1>Trilhas de estudo</h1>
       <p class="lede">Montadas a partir das grades de universidades como USP, MIT e Cambridge. Marque cada passo ao terminar.</p>
+      ${estudoHtml()}
       <div class="rows">${T.map(t => {
         const c = core(t), n = atualOuProximo(t);
         const total = sum(c, x => steps(x).length), done = sum(c, stepsDone);
@@ -308,6 +310,13 @@ footer p{margin:0;max-width:62ch}
       }).join("")}</div>
       ${noSave()}`;
     wireCovers();
+  }
+
+  // O próximo dia de estudo do plano, no topo da página inicial.
+  function estudoHtml() {
+    const d = proximos7(semana()).find(d => d.f), x = d && atual(d.f);
+    return x ? `<p class="nextline">${d.nome}: <a class="chip" href="#${x.id}">${esc(x.titulo)}</a></p>
+      <p class="hint">Próximo passo: ${esc(nextStep(x).t)}. <a href="#plano">Ver o planejamento</a></p>` : "";
   }
 
   function trow(x, i, nextId, focoId) {
@@ -490,22 +499,26 @@ footer p{margin:0;max-width:62ch}
     return { dias: espalhar(q).map((i, k) => ({ dia: dias[k], f: ativas[i] })), cota: f => q[ativas.indexOf(f)] };
   }
 
+  // Os próximos 7 dias a partir de hoje, cada um com a frente que cai nele.
+  function proximos7(s) {
+    const hoje = new Date();
+    return Array.from({ length: 7 }, (_, i) => {
+      const data = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate() + i);
+      return { data, nome: ["Hoje", "Amanhã"][i] || DIAS.find(d => d[0] === data.getDay())[2], f: s.dias.find(d => d.dia[0] === data.getDay())?.f };
+    });
+  }
+
   function semanaHtml(s) {
     if (!plano.frentes.length) return '<p class="hint">Seu plano está vazio. Adicione uma trilha ou um tópico em Editar planejamento.</p>';
     if (!plano.dias.length) return '<p class="hint">Nenhum dia de estudo marcado. Marque pelo menos um em Editar planejamento.</p>';
     if (!s.dias.length) return '<p class="hint">Você concluiu tudo o que está no plano. Adicione outra trilha ou outro tópico em Editar planejamento.</p>';
-    const hoje = new Date();
-    const dias = Array.from({ length: 7 }, (_, i) => {
-      const data = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate() + i);
-      return { i, data, nome: DIAS.find(d => d[0] === data.getDay())[2], f: s.dias.find(d => d.dia[0] === data.getDay())?.f };
-    });
-    const prox = dias.find(d => d.f);
+    const dias = proximos7(s), prox = dias.find(d => d.f);
     const dois = n => String(n).padStart(2, "0");
     return `<ol class="week">${dias.map(d => {
       const x = d.f && atual(d.f), dia = dois(d.data.getDate()), mes = dois(d.data.getMonth() + 1);
       return `<li class="wday${d === prox ? " is-next" : ""}">
-        <p class="wd"><b>${["Hoje", "Amanhã"][d.i] || d.nome}</b> <time datetime="${d.data.getFullYear()}-${mes}-${dia}">${dia}/${mes}</time></p>
-        ${x ? `<div><a class="chip" href="#${x.id}">${esc(x.titulo)}</a>
+        <p class="wd"><b>${d.nome}</b> <time datetime="${d.data.getFullYear()}-${mes}-${dia}">${dia}/${mes}</time></p>
+        ${x ? `<div><a class="${d === prox ? "chip" : "wt"}" href="#${x.id}">${esc(x.titulo)}</a>
           <p class="hint">${d === prox ? `Próximo passo: ${esc(nextStep(x).t)}` : esc(trilhaDe(x.id).nome)}</p></div>` : '<p class="hint">Sem estudo</p>'}
       </li>`;
     }).join("")}</ol>${semDia(s)}`;
@@ -532,13 +545,13 @@ footer p{margin:0;max-width:62ch}
     </li>`;
   }
 
-  function opcoesHtml() {
+  // Opções da trilha escolhida: ela inteira e os tópicos que ainda faltam e não estão no plano.
+  function opcoesHtml(tid) {
+    const t = T.find(t => t.id === tid);
+    if (!t) return '<option value="">Escolha a trilha primeiro</option>';
     const livre = id => !plano.frentes.some(f => f.id === id);
-    const op = (id, nome) => `<option value="${id}">${esc(nome)}</option>`;
-    const grupo = (nome, ops) => ops.length ? `<optgroup label="${esc(nome)}">${ops.join("")}</optgroup>` : "";
-    return '<option value="">Escolha na lista</option>'
-      + grupo("Trilhas inteiras", T.filter(t => livre(t.id)).map(t => op(t.id, t.nome)))
-      + T.map(t => grupo("Tópicos de " + t.nome, [...core(t), ...opt(t)].filter(x => livre(x.id) && !isDone(x)).map(x => op(x.id, x.titulo)))).join("");
+    const ops = [...livre(t.id) ? [[t.id, "A trilha inteira"]] : [], ...naOrdem(t).filter(x => livre(x.id) && !isDone(x)).map(x => [x.id, x.titulo])];
+    return `<option value="">${ops.length ? "Escolha na lista" : "Nada a adicionar nesta trilha"}</option>` + ops.map(([id, nome]) => `<option value="${id}">${esc(nome)}</option>`).join("");
   }
 
   function planejamento() {
@@ -555,7 +568,8 @@ footer p{margin:0;max-width:62ch}
           <section aria-labelledby="h-frentes"><h2 id="h-frentes">O que estudar</h2>
             <ul class="picks" id="frentes"></ul>
             <form class="add" id="add">
-              <label>Trilha ou tópico<select class="field" id="novo" required></select></label>
+              <label>Trilha<select class="field" id="trilha-nova"><option value="">Escolha a trilha</option>${T.map(t => `<option value="${t.id}">${esc(t.nome)}</option>`).join("")}</select></label>
+              <label>O que adicionar<select class="field" id="novo" required></select></label>
               <button class="btn">Adicionar</button>
             </form>
             <p class="hint">Para estudar um tópico antes dos outros, adicione-o separado da trilha e dê prioridade alta. A trilha segue sem ele.</p>
@@ -568,7 +582,7 @@ footer p{margin:0;max-width:62ch}
       const s = semana();
       el("semana").innerHTML = semanaHtml(s);
       el("frentes").innerHTML = plano.frentes.map(f => frenteHtml(f, s)).join("");
-      el("novo").innerHTML = opcoesHtml();
+      el("novo").innerHTML = opcoesHtml(el("trilha-nova").value);
       el("aviso").innerHTML = noSave();
     };
     const mudar = msg => { storePlano(); pronta?.mudou(); desenhar(); status.textContent = msg; };
@@ -593,6 +607,7 @@ footer p{margin:0;max-width:62ch}
       mudar(`${nomeDe(id)} saiu do plano.`);
       (el("frentes").querySelectorAll("[data-tirar]")[i] ?? el("novo")).focus();
     });
+    el("trilha-nova").addEventListener("change", e => { el("novo").innerHTML = opcoesHtml(e.target.value); });
     el("add").addEventListener("submit", e => {
       e.preventDefault();
       const id = el("novo").value;
