@@ -1,0 +1,2746 @@
+{
+ "qui-geral1": {
+  "cartas": [
+   {
+    "f": "Qual a diferença entre exatidão e precisão?",
+    "v": "Exatidão é a proximidade do valor verdadeiro; precisão é a concordância entre medidas repetidas. Um conjunto de medidas pode ser preciso e inexato.",
+    "passo": "qui-geral1-1"
+   },
+   {
+    "f": "Quantos algarismos significativos tem 0,00520 g?",
+    "v": "Três: o 5, o 2 e o zero final. Os zeros à esquerda só marcam a posição da vírgula.",
+    "passo": "qui-geral1-1"
+   },
+   {
+    "f": "O que é a massa atômica que aparece na tabela periódica?",
+    "v": "A média das massas dos isótopos, ponderada pelas abundâncias naturais. Por isso o cloro tem 35,45 e não um número inteiro.",
+    "passo": "qui-geral1-2"
+   },
+   {
+    "f": "Como se passa da composição em massa à fórmula mínima?",
+    "v": "Converta a massa de cada elemento em mol e divida tudo pelo menor número de mols. A fórmula molecular é um múltiplo inteiro da mínima.",
+    "passo": "qui-geral1-3"
+   },
+   {
+    "f": "O que é o reagente limitante?",
+    "v": "O reagente que acaba primeiro e por isso fixa quanto produto se forma. Acha-se comparando os mols de cada reagente divididos pelo seu coeficiente na equação.",
+    "passo": "qui-geral1-4"
+   },
+   {
+    "f": "Como se calcula o rendimento percentual?",
+    "v": "Massa obtida dividida pelo rendimento teórico, vezes 100. O rendimento teórico sai do reagente limitante.",
+    "passo": "qui-geral1-4"
+   },
+   {
+    "f": "Quais são os quatro números quânticos de um elétron?",
+    "v": "n (camada e energia), ℓ (forma do orbital, de 0 a n − 1), mℓ (orientação, de −ℓ a +ℓ) e ms (spin, ±1/2). Dois elétrons do mesmo átomo não têm os quatro iguais.",
+    "passo": "qui-geral1-5"
+   },
+   {
+    "f": "Por que o raio atômico diminui ao longo de um período?",
+    "v": "A carga nuclear efetiva cresce, porque elétrons da mesma camada blindam mal uns aos outros. A nuvem eletrônica é puxada para mais perto do núcleo.",
+    "passo": "qui-geral1-6"
+   },
+   {
+    "f": "Por que a primeira energia de ionização cai de N para O?",
+    "v": "No O, o quarto elétron 2p entra em um orbital já ocupado e sofre repulsão de par. Retirá-lo custa menos que retirar um dos três 2p desemparelhados do N.",
+    "passo": "qui-geral1-6"
+   },
+   {
+    "f": "Como se calcula a carga formal de um átomo em uma estrutura de Lewis?",
+    "v": "Elétrons de valência do átomo livre, menos elétrons não ligantes, menos metade dos elétrons ligantes. A melhor estrutura tem cargas formais pequenas e a negativa no átomo mais eletronegativo.",
+    "passo": "qui-geral1-7"
+   },
+   {
+    "f": "Que geometria o VSEPR prevê para uma molécula AX₂E₂, como a água?",
+    "v": "Angular. Quatro domínios em arranjo tetraédrico, dois deles pares isolados.",
+    "passo": "qui-geral1-8"
+   },
+   {
+    "f": "Por que o O₂ é paramagnético?",
+    "v": "Pela teoria de orbitais moleculares, os dois últimos elétrons ocupam os dois orbitais π* degenerados, com spins paralelos. A estrutura de Lewis põe todos os elétrons em pares e não explica isso.",
+    "passo": "qui-geral1-8"
+   },
+   {
+    "f": "O que indica o fator de compressibilidade Z = PV/(nRT)?",
+    "v": "O desvio do gás ideal, para o qual Z = 1. Z < 1 indica que as atrações dominam; Z > 1, que o volume próprio das moléculas domina.",
+    "passo": "qui-geral1-9"
+   },
+   {
+    "f": "Por que a água ferve muito acima do H₂S?",
+    "v": "A água forma ligações de hidrogênio fortes entre as moléculas. Só pela dispersão, que cresce com o tamanho, ela ferveria abaixo do H₂S.",
+    "passo": "qui-geral1-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um retângulo mede 12,52 cm por 3,1 cm. Como deve ser escrita a área?",
+    "opcoes": [
+     "38,8 cm²",
+     "39 cm²",
+     "38,81 cm²",
+     "38,812 cm²"
+    ],
+    "certa": 1,
+    "explica": "Na multiplicação o resultado tem tantos algarismos significativos quanto o fator com menos deles; 3,1 tem dois, então a área é 39 cm². A resposta 38,8 cm² usa a regra das casas decimais, que vale para soma e subtração.",
+    "passo": "qui-geral1-1"
+   },
+   {
+    "q": "O gálio tem dois isótopos: ⁶⁹Ga (68,93 u, 60,1%) e ⁷¹Ga (70,92 u, 39,9%). Qual a massa atômica do gálio?",
+    "opcoes": [
+     "69 u, a massa do isótopo mais abundante",
+     "70,13 u",
+     "69,93 u",
+     "69,72 u"
+    ],
+    "certa": 3,
+    "explica": "A média ponderada é 68,93 × 0,601 + 70,92 × 0,399 = 41,43 + 28,30 = 69,72 u. O valor 69,93 u é a média simples, que ignora as abundâncias; 70,13 u troca as abundâncias.",
+    "passo": "qui-geral1-2"
+   },
+   {
+    "q": "Que massa de NaCl (58,44 g/mol) é preciso pesar para preparar 250,0 mL de solução 0,200 mol/L?",
+    "opcoes": [
+     "0,0500 g",
+     "2,92 g",
+     "29,2 g",
+     "11,7 g"
+    ],
+    "certa": 1,
+    "explica": "São 0,200 mol/L × 0,2500 L = 0,0500 mol, e 0,0500 mol × 58,44 g/mol = 2,92 g. O valor 11,7 g seria para 1 L de solução, e 0,0500 g confunde mol com grama.",
+    "passo": "qui-geral1-3"
+   },
+   {
+    "q": "Na reação 2 H₂ + O₂ → 2 H₂O, misturam-se 4,0 g de H₂ (2,0 g/mol) e 16,0 g de O₂ (32,0 g/mol). Qual o limitante e quanta água se forma no máximo?",
+    "opcoes": [
+     "O O₂ é limitante e formam-se 18 g de água",
+     "O H₂ é limitante, porque há menos massa dele",
+     "O H₂ é limitante e formam-se 36 g de água",
+     "O O₂ é limitante e formam-se 9,0 g de água"
+    ],
+    "certa": 0,
+    "explica": "Há 2,0 mol de H₂ e 0,50 mol de O₂; o O₂ consome só 1,0 mol de H₂, então ele acaba primeiro e dá 1,0 mol, ou 18 g, de água. Comparar massas em vez de mols, ou mols sem dividir pelos coeficientes, leva a escolher o H₂.",
+    "passo": "qui-geral1-4"
+   },
+   {
+    "q": "Qual o comprimento de onda da luz emitida quando o elétron do hidrogênio passa de n = 3 para n = 2? Use 1/λ = R(1/n₁² − 1/n₂²), com R = 1,097 × 10⁷ m⁻¹.",
+    "opcoes": [
+     "656 nm",
+     "365 nm",
+     "122 nm",
+     "486 nm"
+    ],
+    "certa": 0,
+    "explica": "1/λ = 1,097 × 10⁷ × (1/4 − 1/9) = 1,52 × 10⁶ m⁻¹, logo λ ≈ 656 nm, a linha vermelha de Balmer. O valor 486 nm é a transição de n = 4 para n = 2, e 122 nm é a de n = 2 para n = 1.",
+    "passo": "qui-geral1-5"
+   },
+   {
+    "q": "Por que a primeira energia de ionização do boro é menor que a do berílio?",
+    "opcoes": [
+     "O B tem raio menor que o Be, o que deixa o elétron externo mais fácil de remover",
+     "O elétron do B sai de um orbital 2p que já tem par e sofre repulsão entre elétrons",
+     "O B tem carga nuclear menor que o Be e por isso atrai menos os elétrons de valência",
+     "O elétron removido do B é 2p, de energia maior e mais blindado que o 2s"
+    ],
+    "certa": 3,
+    "explica": "No Be sai um elétron 2s; no B sai o único elétron 2p, que penetra menos, é blindado pelos 2s e tem energia maior. A repulsão de par é a explicação da queda de N para O, não de Be para B.",
+    "passo": "qui-geral1-6"
+   },
+   {
+    "q": "No íon nitrato, NO₃⁻, as três ligações N–O têm o mesmo comprimento. Como o modelo de Lewis explica isso?",
+    "opcoes": [
+     "Há três ligações simples iguais, com a carga negativa do íon no nitrogênio",
+     "Uma ligação dupla e duas simples trocam de lugar tão rápido que a medida vê a média",
+     "Há três ligações duplas N=O, possíveis porque o nitrogênio expande o octeto",
+     "Há ressonância entre três estruturas equivalentes; cada ligação tem ordem 4/3"
+    ],
+    "certa": 3,
+    "explica": "A estrutura real é a média das três formas de ressonância, cada uma com uma dupla e duas simples, o que dá ordem 4/3 a todas as ligações. A ressonância não é uma oscilação no tempo: o íon não alterna entre as formas.",
+    "passo": "qui-geral1-7"
+   },
+   {
+    "q": "Pela teoria de orbitais moleculares, qual a ordem de ligação do íon superóxido, O₂⁻, e como seu comprimento de ligação se compara ao do O₂?",
+    "opcoes": [
+     "1,5; mais curto que o do O₂",
+     "1,5; mais longo que o do O₂",
+     "1; igual ao do peróxido, O₂²⁻",
+     "2,5; mais curto que o do O₂"
+    ],
+    "certa": 1,
+    "explica": "O elétron extra entra em um π* antiligante: a ordem cai de 2 no O₂ para 1,5 no O₂⁻, e ligação de ordem menor é mais longa. O valor 2,5 viria de pôr o elétron em orbital ligante.",
+    "passo": "qui-geral1-8"
+   },
+   {
+    "q": "O CO₂ a 300 K e 40 bar tem fator de compressibilidade Z abaixo de 1. Qual a interpretação?",
+    "opcoes": [
+     "As atrações entre as moléculas reduzem a pressão em relação ao gás ideal",
+     "Parte das moléculas se dissociou, o que deixa menos partículas no recipiente",
+     "O volume próprio das moléculas ocupa parte do recipiente e reduz o volume livre",
+     "O gás se comporta como ideal, porque um Z pouco abaixo de 1 fica dentro do erro"
+    ],
+    "certa": 0,
+    "explica": "Com Z < 1 o gás ocupa menos volume, ou exerce menos pressão, que o ideal, sinal de que as atrações dominam; na equação de van der Waals é o termo em a. O volume próprio das moléculas tem o efeito oposto e leva Z acima de 1.",
+    "passo": "qui-geral1-9"
+   },
+   {
+    "q": "O ponto de ebulição cresce de CH₄ para SiH₄, mas a água ferve muito acima do H₂S. Qual a explicação?",
+    "opcoes": [
+     "A água é mais polar porque o oxigênio tem mais elétrons que o enxofre",
+     "No grupo 14 pesa a ligação de hidrogênio; na água, a dispersão",
+     "No grupo 14 pesa a dispersão; na água, a ligação de hidrogênio",
+     "Nos dois casos, a massa molar maior aumenta a dispersão e eleva a ebulição"
+    ],
+    "certa": 2,
+    "explica": "CH₄ e SiH₄ são apolares, e a dispersão cresce com o número de elétrons; a água forma ligações de hidrogênio que o H₂S quase não forma. Se fosse só massa, o H₂S, mais pesado, ferveria acima da água.",
+    "passo": "qui-geral1-10"
+   }
+  ]
+ },
+ "qui-geral2": {
+  "cartas": [
+   {
+    "f": "O que diz a lei de Hess?",
+    "v": "O ΔH de uma reação é a soma dos ΔH das etapas em que ela pode ser escrita. Vale porque a entalpia é função de estado.",
+    "passo": "qui-geral2-1"
+   },
+   {
+    "f": "Como se calcula ΔH° de reação com entalpias de formação?",
+    "v": "Σ n·ΔHf°(produtos) − Σ n·ΔHf°(reagentes). A entalpia de formação de um elemento no estado padrão é zero.",
+    "passo": "qui-geral2-1"
+   },
+   {
+    "f": "Qual o critério de espontaneidade a temperatura e pressão constantes?",
+    "v": "ΔG = ΔH − TΔS < 0. Com ΔH e ΔS positivos, a reação só fica espontânea acima de T = ΔH/ΔS.",
+    "passo": "qui-geral2-2"
+   },
+   {
+    "f": "Como a leitura estatística define a entropia?",
+    "v": "Pelo número de microestados W compatíveis com o estado macroscópico: S = k ln W. É mais preciso que falar em desordem.",
+    "passo": "qui-geral2-2"
+   },
+   {
+    "f": "O que é o fator de van 't Hoff, i?",
+    "v": "O número de partículas por fórmula dissolvida, que multiplica o efeito coligativo: ΔTc = i·Kc·m. Para NaCl o ideal é 2 e para CaCl₂ é 3; os valores medidos são menores por causa dos pares iônicos.",
+    "passo": "qui-geral2-3"
+   },
+   {
+    "f": "Como o quociente Q indica o sentido de uma reação?",
+    "v": "Se Q < K, a reação avança no sentido direto; se Q > K, no inverso; se Q = K, está em equilíbrio.",
+    "passo": "qui-geral2-4"
+   },
+   {
+    "f": "O que muda o valor de K, e o que só desloca o equilíbrio?",
+    "v": "Só a temperatura muda K: aquecer favorece o sentido endotérmico. Mudar concentração ou pressão desloca o equilíbrio sem mudar K.",
+    "passo": "qui-geral2-4"
+   },
+   {
+    "f": "Qual a relação entre Ka de um ácido e Kb de sua base conjugada?",
+    "v": "Ka·Kb = Kw = 1,0 × 10⁻¹⁴ a 25 °C. Quanto mais forte o ácido, mais fraca a sua base conjugada.",
+    "passo": "qui-geral2-5"
+   },
+   {
+    "f": "Equação de Henderson e Hasselbalch",
+    "v": "pH = pKa + log([A⁻]/[HA]). Na metade do volume de equivalência, [A⁻] = [HA] e o pH é igual ao pKa.",
+    "passo": "qui-geral2-6"
+   },
+   {
+    "f": "Por que o pH no ponto de equivalência da titulação de ácido fraco com base forte fica acima de 7?",
+    "v": "No ponto de equivalência só resta a base conjugada do ácido, que hidrolisa e libera OH⁻.",
+    "passo": "qui-geral2-6"
+   },
+   {
+    "f": "Por que o AgCl se dissolve em amônia, apesar do Kps pequeno?",
+    "v": "A amônia forma o complexo [Ag(NH₃)₂]⁺ e consome o Ag⁺ livre. O equilíbrio de solubilidade se desloca e mais sólido se dissolve.",
+    "passo": "qui-geral2-7"
+   },
+   {
+    "f": "Como o potencial de uma pilha se liga à energia livre e às concentrações?",
+    "v": "ΔG° = −nFE° e, pela equação de Nernst, E = E° − (0,0592/n) log Q a 25 °C.",
+    "passo": "qui-geral2-8"
+   },
+   {
+    "f": "Qual a meia-vida de uma reação de primeira ordem?",
+    "v": "t½ = ln 2 / k, que não depende da concentração inicial. A cada meia-vida resta metade do que havia.",
+    "passo": "qui-geral2-9"
+   },
+   {
+    "f": "O que um catalisador muda e o que deixa igual?",
+    "v": "Abre um caminho com energia de ativação menor e acelera os dois sentidos igualmente. Não muda ΔG nem a constante de equilíbrio.",
+    "passo": "qui-geral2-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Dados C(s) + O₂ → CO₂, ΔH = −393,5 kJ, e CO + ½ O₂ → CO₂, ΔH = −283,0 kJ, qual o ΔH de C(s) + ½ O₂ → CO?",
+    "opcoes": [
+     "−676,5 kJ",
+     "+110,5 kJ",
+     "−283,0 kJ",
+     "−110,5 kJ"
+    ],
+    "certa": 3,
+    "explica": "Some a primeira equação com a segunda invertida: −393,5 + 283,0 = −110,5 kJ. Somar as duas sem inverter dá −676,5 kJ, que é o calor de outra reação.",
+    "passo": "qui-geral2-1"
+   },
+   {
+    "q": "Para CaCO₃(s) → CaO(s) + CO₂(g), ΔH° ≈ +179 kJ/mol e ΔS° ≈ +160 J/(K·mol). Em que faixa de temperatura ΔG° é negativo?",
+    "opcoes": [
+     "Acima de cerca de 1,1 K",
+     "Abaixo de cerca de 1100 K",
+     "Em nenhuma temperatura, porque ΔH° é positivo",
+     "Acima de cerca de 1100 K"
+    ],
+    "certa": 3,
+    "explica": "ΔG° = ΔH° − TΔS° fica negativo quando T > ΔH°/ΔS° = 179 000 / 160 ≈ 1100 K. O valor 1,1 K vem de não converter kJ em J, e ΔH° positivo não impede a espontaneidade quando ΔS° também é positivo.",
+    "passo": "qui-geral2-2"
+   },
+   {
+    "q": "Qual o ponto de congelamento previsto, no modelo ideal, para CaCl₂ 0,10 mol/kg em água? Use Kc = 1,86 K·kg/mol.",
+    "opcoes": [
+     "−0,37 °C",
+     "−0,56 °C",
+     "−0,19 °C",
+     "−0,74 °C"
+    ],
+    "certa": 1,
+    "explica": "O CaCl₂ dá três íons, então ΔTc = 3 × 1,86 × 0,10 = 0,56 K e o ponto cai para −0,56 °C. O valor −0,19 °C trata o sal como não eletrólito, e o medido fica um pouco acima do previsto por causa dos pares iônicos.",
+    "passo": "qui-geral2-3"
+   },
+   {
+    "q": "Na solução de cloreto de cobalto, [Co(H₂O)₆]²⁺ (rosa) + 4 Cl⁻ ⇌ [CoCl₄]²⁻ (azul) + 6 H₂O. Ao aquecer, a solução fica azul. O que se conclui?",
+    "opcoes": [
+     "A formação do complexo com cloreto libera calor",
+     "A temperatura não muda K, só a cor dos íons",
+     "A formação do complexo com cloreto absorve calor",
+     "O calor só acelera a reação, por isso aparece mais produto"
+    ],
+    "certa": 2,
+    "explica": "Aquecer desloca o equilíbrio no sentido endotérmico; se o azul aumenta, a formação do [CoCl₄]²⁻ absorve calor. A velocidade não explica, porque ela muda os dois sentidos e não a posição do equilíbrio.",
+    "passo": "qui-geral2-4"
+   },
+   {
+    "q": "Qual o pH de uma solução 0,010 mol/L de ácido acético, com Ka = 1,8 × 10⁻⁵?",
+    "opcoes": [
+     "2,00",
+     "4,74",
+     "6,74",
+     "3,37"
+    ],
+    "certa": 3,
+    "explica": "[H⁺] ≈ √(Ka·C) = √(1,8 × 10⁻⁷) = 4,2 × 10⁻⁴ mol/L, e o pH é 3,37. O valor 2,00 trata o ácido como forte, e 4,74 é o pKa, que só é o pH quando há tanto acetato quanto ácido.",
+    "passo": "qui-geral2-5"
+   },
+   {
+    "q": "Uma solução tem ácido acético 0,10 mol/L e acetato de sódio 0,050 mol/L (pKa 4,74). Qual o pH?",
+    "opcoes": [
+     "4,44",
+     "2,87",
+     "4,74",
+     "5,04"
+    ],
+    "certa": 0,
+    "explica": "pH = 4,74 + log(0,050/0,10) = 4,74 − 0,30 = 4,44. O valor 5,04 inverte a razão na equação, e 2,87 é o pH do ácido sozinho, sem o acetato.",
+    "passo": "qui-geral2-6"
+   },
+   {
+    "q": "O Kps do AgCl é 1,8 × 10⁻¹⁰. Qual a sua solubilidade em NaCl 0,10 mol/L?",
+    "opcoes": [
+     "1,3 × 10⁻⁵ mol/L, igual à da água pura",
+     "1,8 × 10⁻⁹ mol/L",
+     "1,3 × 10⁻⁴ mol/L",
+     "1,8 × 10⁻¹¹ mol/L"
+    ],
+    "certa": 1,
+    "explica": "Com [Cl⁻] fixo em 0,10 mol/L pelo íon comum, s = Kps/0,10 = 1,8 × 10⁻⁹ mol/L, cerca de sete mil vezes menos que em água pura. O valor 1,3 × 10⁻⁵ mol/L é √Kps, que ignora o cloreto já presente.",
+    "passo": "qui-geral2-7"
+   },
+   {
+    "q": "Na pilha Zn | Zn²⁺ || Cu²⁺ | Cu, E° = 1,10 V. Qual o potencial a 25 °C com [Zn²⁺] = 1,0 mol/L e [Cu²⁺] = 0,010 mol/L?",
+    "opcoes": [
+     "0,98 V",
+     "1,04 V",
+     "1,16 V",
+     "1,10 V"
+    ],
+    "certa": 1,
+    "explica": "Q = [Zn²⁺]/[Cu²⁺] = 100 e n = 2, então E = 1,10 − (0,0592/2) × 2 = 1,04 V. O valor 0,98 V usa n = 1, e 1,16 V troca o sinal da correção.",
+    "passo": "qui-geral2-8"
+   },
+   {
+    "q": "Para 2 A + B → C, dobrar [A] quadruplica a velocidade inicial, e dobrar [B] não a muda. Qual a lei de velocidade?",
+    "opcoes": [
+     "v = k[A]²[B], pelos coeficientes da equação",
+     "v = k[A]²",
+     "v = k[A]⁴",
+     "v = k[A][B]"
+    ],
+    "certa": 1,
+    "explica": "Dobrar [A] e ver a velocidade multiplicar por 4 = 2² indica ordem 2 em A; não haver mudança com [B] indica ordem zero em B. Os coeficientes da equação balanceada em geral não dão a lei, que sai do experimento.",
+    "passo": "qui-geral2-9"
+   },
+   {
+    "q": "Uma reação tem Ea = 50 kJ/mol. Quanto aumenta k ao passar de 300 K para 310 K?",
+    "opcoes": [
+     "Cerca de 1,03 vez, na proporção de T",
+     "Cerca de 10 vezes",
+     "Cerca de 1,9 vez",
+     "Não muda, porque Ea é constante"
+    ],
+    "certa": 2,
+    "explica": "ln(k₂/k₁) = (Ea/R)(1/T₁ − 1/T₂) = (50 000/8,314) × (1/300 − 1/310) ≈ 0,65, então k₂/k₁ ≈ 1,9. A razão 310/300 ignora o fator exponencial, que é o que domina na equação de Arrhenius.",
+    "passo": "qui-geral2-10"
+   }
+  ]
+ },
+ "qui-laboratorio": {
+  "cartas": [
+   {
+    "f": "Qual a diferença entre perigo e risco?",
+    "v": "Perigo é a propriedade da substância ou da operação, como ser inflamável ou tóxica. Risco é a chance de dano em uma situação concreta, que depende da quantidade, da exposição e das barreiras.",
+    "passo": "qui-laboratorio-1"
+   },
+   {
+    "f": "Em que ordem se escolhem as medidas para reduzir um risco?",
+    "v": "Primeiro eliminar ou substituir o perigo, depois controles de engenharia como a capela, depois procedimentos. O equipamento de proteção individual é a última barreira.",
+    "passo": "qui-laboratorio-1"
+   },
+   {
+    "f": "O que traz um rótulo no padrão GHS?",
+    "v": "Pictogramas, a palavra de advertência (Perigo ou Atenção), as frases de perigo (H) e as frases de precaução (P).",
+    "passo": "qui-laboratorio-2"
+   },
+   {
+    "f": "Por que não se guarda ácido nítrico junto da acetona?",
+    "v": "O ácido nítrico é oxidante forte e a acetona é inflamável; um vazamento pode causar reação violenta ou incêndio. Reagentes se guardam por classe de compatibilidade, não em ordem alfabética.",
+    "passo": "qui-laboratorio-2"
+   },
+   {
+    "f": "Como se corrige um erro no caderno de laboratório?",
+    "v": "Com um traço sobre o valor errado, deixando-o legível, e o valor certo ao lado. Nada se apaga e tudo se registra na hora.",
+    "passo": "qui-laboratorio-3"
+   },
+   {
+    "f": "Quando usar proveta, pipeta volumétrica e balão volumétrico?",
+    "v": "Proveta para volumes aproximados; pipeta volumétrica para transferir um volume exato; balão volumétrico para preparar uma solução com volume final exato.",
+    "passo": "qui-laboratorio-4"
+   },
+   {
+    "f": "Erro aleatório e erro sistemático: qual a diferença?",
+    "v": "O aleatório espalha os resultados para os dois lados e diminui na média de muitas repetições. O sistemático desloca todos no mesmo sentido e não diminui com repetição.",
+    "passo": "qui-laboratorio-5"
+   },
+   {
+    "f": "Como se propagam incertezas aleatórias e independentes?",
+    "v": "Em soma e subtração, combinam-se as incertezas absolutas em quadratura. Em produto e quociente, combinam-se as relativas.",
+    "passo": "qui-laboratorio-5"
+   },
+   {
+    "f": "Como se calcula o intervalo de confiança da média?",
+    "v": "x̄ ± t·s/√n, com o t de Student para n − 1 graus de liberdade e o nível de confiança escolhido.",
+    "passo": "qui-laboratorio-6"
+   },
+   {
+    "f": "Teste F e teste t: o que cada um compara?",
+    "v": "O teste F compara duas variâncias, isto é, precisões. O teste t compara médias, por exemplo uma média com um valor de referência.",
+    "passo": "qui-laboratorio-6"
+   },
+   {
+    "f": "Uma extração grande ou várias pequenas com o mesmo volume total?",
+    "v": "Várias pequenas removem mais soluto. A fração que resta após n extrações é [1/(1 + K·Vorg/Vaq)]ⁿ, que cai mais depressa com n.",
+    "passo": "qui-laboratorio-7"
+   },
+   {
+    "f": "Como se calcula o Rf na camada delgada?",
+    "v": "Distância percorrida pela mancha dividida pela distância percorrida pela frente do eluente, ambas a partir da linha de aplicação.",
+    "passo": "qui-laboratorio-8"
+   },
+   {
+    "f": "Ponto final e ponto de equivalência são a mesma coisa?",
+    "v": "O ponto de equivalência é onde as quantidades reagiram na proporção estequiométrica; o ponto final é onde o indicador muda. A diferença entre eles é o erro de titulação.",
+    "passo": "qui-laboratorio-9"
+   },
+   {
+    "f": "O que se procura no gráfico de resíduos de uma reta de calibração?",
+    "v": "Resíduos espalhados ao acaso em torno de zero indicam modelo adequado. Curvatura ou tendência indicam que a relação não é linear naquela faixa.",
+    "passo": "qui-laboratorio-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um frasco de 4 L de éter etílico e um de 100 mL do mesmo éter estão na bancada. O que se pode dizer?",
+    "opcoes": [
+     "O perigo do frasco de 4 L é maior, porque perigo depende da quantidade",
+     "O risco é igual, porque risco é uma propriedade da substância",
+     "Os dois deixam de oferecer risco se forem abertos na capela",
+     "O perigo é o mesmo, mas o risco de manusear o frasco de 4 L é maior"
+    ],
+    "certa": 3,
+    "explica": "O perigo, ser inflamável e volátil, é da substância e não muda com o volume; o risco cresce com a quantidade e a exposição. A capela reduz o risco, mas não o anula.",
+    "passo": "qui-laboratorio-1"
+   },
+   {
+    "q": "Qual é a principal razão para não guardar ácido nítrico no mesmo armário que a acetona?",
+    "opcoes": [
+     "O ácido nítrico é oxidante forte e a acetona é inflamável; juntos podem reagir com violência",
+     "Os dois são corrosivos e, se vazarem juntos, atacam a prateleira e os frascos vizinhos",
+     "A acetona neutraliza o ácido nítrico, e um vazamento estragaria os dois reagentes guardados ali",
+     "Os vapores dos dois se somam e passam do limite de exposição na sala de armazenamento"
+    ],
+    "certa": 0,
+    "explica": "A incompatibilidade grave é oxidante com material orgânico inflamável. A acetona não é corrosiva nem base, então as outras justificativas não descrevem o perigo real da mistura.",
+    "passo": "qui-laboratorio-2"
+   },
+   {
+    "q": "Você anotou no caderno 12,45 mL e percebe que leu errado; o valor era 12,54 mL. O que fazer?",
+    "opcoes": [
+     "Riscar com um traço legível e escrever o valor certo ao lado, com uma nota",
+     "Apagar com corretivo e escrever por cima o valor certo, para o caderno ficar limpo",
+     "Deixar 12,45 mL no caderno e corrigir o valor só na hora de escrever o relatório",
+     "Arrancar a página e copiar tudo de novo, já com o valor corrigido"
+    ],
+    "certa": 0,
+    "explica": "O caderno registra o que aconteceu, inclusive os erros, e outra pessoa precisa ver o que foi mudado. Apagar ou arrancar destrói esse registro, e deixar o erro sem nota faz o caderno contradizer o relatório.",
+    "passo": "qui-laboratorio-3"
+   },
+   {
+    "q": "Na calibração de uma pipeta de 10 mL, a massa média de água foi 9,971 g a 22 °C, onde a densidade da água é 0,9978 g/mL. Qual o volume médio entregue?",
+    "opcoes": [
+     "9,971 mL",
+     "9,993 mL",
+     "9,949 mL",
+     "10,000 mL"
+    ],
+    "certa": 1,
+    "explica": "Volume = massa/densidade = 9,971/0,9978 = 9,993 mL, um pouco abaixo do nominal. O valor 9,949 mL multiplica pela densidade em vez de dividir, e 9,971 mL supõe densidade 1.",
+    "passo": "qui-laboratorio-4"
+   },
+   {
+    "q": "Uma massa é obtida pela diferença entre duas pesagens, cada uma com incerteza aleatória e independente de ±0,1 mg. Qual a incerteza da diferença?",
+    "opcoes": [
+     "0 mg, porque os erros se cancelam",
+     "±0,14 mg",
+     "±0,1 mg",
+     "±0,2 mg"
+    ],
+    "certa": 1,
+    "explica": "Na subtração as incertezas absolutas independentes se somam em quadratura: √(0,1² + 0,1²) ≈ 0,14 mg. A soma simples, 0,2 mg, é um limite superior que superestima quando os erros são independentes.",
+    "passo": "qui-laboratorio-5"
+   },
+   {
+    "q": "Quatro medidas dão média 10,00 e desvio-padrão 0,10. Com t = 3,18 para 3 graus de liberdade e 95%, qual o intervalo de confiança?",
+    "opcoes": [
+     "10,00 ± 0,20",
+     "10,00 ± 0,05",
+     "10,00 ± 0,32",
+     "10,00 ± 0,16"
+    ],
+    "certa": 3,
+    "explica": "O intervalo é t·s/√n = 3,18 × 0,10/2 = 0,16. Esquecer o √n dá 0,32, e usar s/√n sem o t dá 0,05.",
+    "passo": "qui-laboratorio-6"
+   },
+   {
+    "q": "Um soluto tem constante de partição 4,0 entre éter e água. Partindo de 100 mL de solução aquosa, compare uma extração com 90 mL de éter e três com 30 mL.",
+    "opcoes": [
+     "Uma de 90 mL deixa cerca de 22%; três de 30 mL deixam cerca de 9%",
+     "Uma de 90 mL deixa cerca de 22%; três de 30 mL deixam cerca de 30%",
+     "As duas deixam o mesmo, porque o volume total de éter é igual",
+     "Uma de 90 mL remove todo o soluto, porque K é maior que 1"
+    ],
+    "certa": 0,
+    "explica": "Uma extração deixa 1/(1 + 4,0 × 0,9) = 1/4,6 ≈ 22%; cada uma de 30 mL deixa 1/(1 + 1,2) = 1/2,2, e três deixam (1/2,2)³ ≈ 9%. O volume total igual não basta, porque a fração restante se multiplica a cada etapa.",
+    "passo": "qui-laboratorio-7"
+   },
+   {
+    "q": "Em placa de sílica, você troca o eluente hexano:acetato de etila 9:1 por 7:3, mais polar. O que acontece com as manchas?",
+    "opcoes": [
+     "Os Rf diminuem, porque o eluente polar retém mais os compostos",
+     "Só as manchas apolares sobem",
+     "Os Rf não mudam, porque dependem só do composto",
+     "Todas sobem e os Rf aumentam"
+    ],
+    "certa": 3,
+    "explica": "Na sílica, que é polar, um eluente mais polar compete melhor pelos sítios de adsorção e arrasta todos os compostos para cima. Quem retém é a fase estacionária, não o eluente, e o Rf depende do par composto e eluente.",
+    "passo": "qui-laboratorio-8"
+   },
+   {
+    "q": "0,5105 g de ftalato ácido de potássio (204,22 g/mol, um H ácido) consomem 25,00 mL de NaOH. Qual a concentração do NaOH?",
+    "opcoes": [
+     "0,2000 mol/L",
+     "0,0500 mol/L, porque o ftalato tem dois grupos carboxila",
+     "1,000 × 10⁻⁴ mol/L",
+     "0,1000 mol/L"
+    ],
+    "certa": 3,
+    "explica": "São 0,5105/204,22 = 2,500 × 10⁻³ mol de ftalato ácido, que reagem 1:1 com NaOH, divididos por 0,02500 L: 0,1000 mol/L. O ftalato ácido tem só um H ácido, porque o outro grupo já está como sal de potássio.",
+    "passo": "qui-laboratorio-9"
+   },
+   {
+    "q": "Uma reta de calibração tem R² = 0,998, mas os resíduos formam um U: positivos nas pontas e negativos no meio. O que concluir?",
+    "opcoes": [
+     "A relação não é linear nessa faixa, e a reta não serve ali",
+     "O modelo é adequado, porque um R² de 0,998 garante a linearidade",
+     "Faltam repetições, porque resíduos desse tamanho indicam ruído alto",
+     "O intercepto deve ser forçado a zero para endireitar os resíduos"
+    ],
+    "certa": 0,
+    "explica": "Resíduos com padrão sistemático mostram curvatura que a reta não descreve, mesmo com R² alto. Mais repetições reduzem o ruído, mas não removem o padrão.",
+    "passo": "qui-laboratorio-10"
+   }
+  ]
+ },
+ "qui-organica1": {
+  "cartas": [
+   {
+    "f": "Qual a hibridização e a geometria de um carbono com quatro ligações simples, com uma dupla e com uma tripla?",
+    "v": "sp³ tetraédrico (109,5°), sp² trigonal plano (120°) e sp linear (180°). Uma dupla tem uma ligação σ e uma π; uma tripla, uma σ e duas π.",
+    "passo": "qui-organica1-1"
+   },
+   {
+    "f": "Como se comparam dois ácidos orgânicos sem tabela?",
+    "v": "Pela estabilidade da base conjugada: ressonância, eletronegatividade do átomo que fica com a carga, efeito indutivo e hibridização. Base conjugada mais estável, ácido mais forte.",
+    "passo": "qui-organica1-2"
+   },
+   {
+    "f": "Para que lado vai um equilíbrio ácido-base?",
+    "v": "Para o lado do ácido mais fraco, isto é, de pKa maior. Compare o pKa do ácido da esquerda com o do ácido da direita.",
+    "passo": "qui-organica1-2"
+   },
+   {
+    "f": "Como se escolhe e se numera a cadeia principal no nome IUPAC?",
+    "v": "A cadeia principal contém o grupo funcional de maior prioridade e é numerada para dar a ele o menor localizador possível.",
+    "passo": "qui-organica1-3"
+   },
+   {
+    "f": "Por que um substituinte no cicloexano prefere a posição equatorial?",
+    "v": "Na axial ele sofre interações 1,3-diaxiais com os hidrogênios axiais do mesmo lado do anel. Quanto maior o grupo, maior a preferência pela equatorial.",
+    "passo": "qui-organica1-4"
+   },
+   {
+    "f": "Qual a origem da barreira de rotação do etano?",
+    "v": "A barreira de cerca de 12 kJ/mol favorece a conformação alternada. A origem é debatida: um grupo a atribui à hiperconjugação, outro à repulsão estérica.",
+    "passo": "qui-organica1-4"
+   },
+   {
+    "f": "Como se atribui R ou S a um centro quiral?",
+    "v": "Ordene os quatro grupos por número atômico (regras CIP), ponha o de menor prioridade para trás e siga 1 → 2 → 3. Sentido horário é R; anti-horário é S.",
+    "passo": "qui-organica1-5"
+   },
+   {
+    "f": "O que é um composto meso?",
+    "v": "Um composto com centros quirais que, mesmo assim, é aquiral, porque tem um plano de simetria interno. Ele é idêntico à sua imagem no espelho.",
+    "passo": "qui-organica1-5"
+   },
+   {
+    "f": "O que diz o postulado de Hammond?",
+    "v": "O estado de transição se parece com a espécie de energia mais próxima dele. Em uma etapa endotérmica, ele se parece com o produto ou intermediário dessa etapa.",
+    "passo": "qui-organica1-6"
+   },
+   {
+    "f": "Regra de Markovnikov na adição de HX a um alceno",
+    "v": "O H vai para o carbono que já tem mais hidrogênios, e o X para o outro. A razão é que se forma o carbocátion mais substituído, que é o mais estável.",
+    "passo": "qui-organica1-7"
+   },
+   {
+    "f": "Hidroboração seguida de oxidação: qual a regioquímica e a estereoquímica?",
+    "v": "Anti-Markovnikov: o OH fica no carbono menos substituído. H e OH entram do mesmo lado da dupla, em adição syn.",
+    "passo": "qui-organica1-7"
+   },
+   {
+    "f": "Como reduzir um alcino a alceno cis ou a alceno trans?",
+    "v": "H₂ com catalisador de Lindlar dá o alceno cis. Sódio em amônia líquida dá o alceno trans.",
+    "passo": "qui-organica1-8"
+   },
+   {
+    "f": "Quais as marcas de uma reação SN2?",
+    "v": "Uma etapa, velocidade de segunda ordem e inversão da configuração. É favorecida em substrato metílico ou primário, com bom nucleófilo e solvente polar aprótico.",
+    "passo": "qui-organica1-9"
+   },
+   {
+    "f": "Onde o nucleófilo abre um epóxido em meio básico e em meio ácido?",
+    "v": "Em meio básico, no carbono menos impedido, como em uma SN2. Em meio ácido, no carbono mais substituído, que suporta melhor a carga positiva parcial.",
+    "passo": "qui-organica1-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Quantos isômeros estruturais tem a fórmula C₄H₁₀O?",
+    "opcoes": [
+     "6",
+     "7",
+     "3",
+     "4"
+    ],
+    "certa": 1,
+    "explica": "São quatro álcoois (butan-1-ol, butan-2-ol, 2-metilpropan-1-ol e 2-metilpropan-2-ol) e três éteres (1-metoxipropano, 2-metoxipropano e etoxietano). Contar só os álcoois dá 4 e esquece que o oxigênio também pode ficar entre dois carbonos.",
+    "passo": "qui-organica1-1"
+   },
+   {
+    "q": "Qual ordem de acidez crescente está correta?",
+    "opcoes": [
+     "acetileno < etanol < fenol < ácido acético",
+     "acetileno < fenol < etanol < ácido acético",
+     "fenol < etanol < acetileno < ácido acético",
+     "etanol < acetileno < fenol < ácido acético"
+    ],
+    "certa": 0,
+    "explica": "Os pKa são cerca de 25, 16, 10 e 4,8: a carga no carbono sp é menos estável que no oxigênio, o fenóxido se estabiliza por ressonância no anel e o acetato por ressonância entre dois oxigênios. O acetileno é ácido para um hidrocarboneto, mas bem menos que o etanol.",
+    "passo": "qui-organica1-2"
+   },
+   {
+    "q": "Qual o nome IUPAC de CH₃CH₂CH(CH₃)CH₂OH?",
+    "opcoes": [
+     "2-metilbutan-1-ol",
+     "3-metilbutan-1-ol",
+     "3-metilbutan-4-ol",
+     "2-etilpropan-1-ol"
+    ],
+    "certa": 0,
+    "explica": "A cadeia mais longa com o OH tem quatro carbonos, numerada a partir do carbono do OH; a metila fica no carbono 2. O nome 3-metilbutan-1-ol é de outro composto, e 2-etilpropan-1-ol escolhe uma cadeia mais curta.",
+    "passo": "qui-organica1-3"
+   },
+   {
+    "q": "Qual conformação predomina no cis-1,3-dimetilcicloexano?",
+    "opcoes": [
+     "Uma metila axial e outra equatorial",
+     "As duas metilas axiais, porque cis exige o mesmo lado",
+     "As duas metilas equatoriais",
+     "As duas cadeiras em proporção igual, porque são equivalentes"
+    ],
+    "certa": 2,
+    "explica": "No isômero cis-1,3 as duas metilas são ambas axiais ou ambas equatoriais; a cadeira diequatorial evita as interações 1,3-diaxiais, inclusive a forte entre as duas metilas. Uma axial e uma equatorial é o caso do trans-1,3.",
+    "passo": "qui-organica1-4"
+   },
+   {
+    "q": "Quantos estereoisômeros tem o 2,3-dibromobutano?",
+    "opcoes": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "certa": 3,
+    "explica": "Com dois centros quirais iguais há um par de enantiômeros (R,R e S,S) e uma forma meso (R,S), que tem plano de simetria e é aquiral. A regra 2ⁿ = 4 é só um máximo e conta a forma meso duas vezes.",
+    "passo": "qui-organica1-5"
+   },
+   {
+    "q": "Na adição de HBr ao etileno, a primeira etapa forma o carbocátion e é endotérmica e lenta. Com que espécie se parece o seu estado de transição?",
+    "opcoes": [
+     "Com o carbocátion, que tem energia mais próxima dele",
+     "Com o produto final, o bromoetano",
+     "Com os reagentes, porque é a primeira etapa",
+     "Com nenhuma, porque o estado de transição não tem estrutura definida"
+    ],
+    "certa": 0,
+    "explica": "Pelo postulado de Hammond, em uma etapa endotérmica o estado de transição fica perto, em energia e em estrutura, do intermediário formado. Ser a primeira etapa não importa; importa qual espécie tem energia mais próxima.",
+    "passo": "qui-organica1-6"
+   },
+   {
+    "q": "Qual o produto do 1-metilcicloexeno com BH₃ seguido de H₂O₂/NaOH?",
+    "opcoes": [
+     "trans-2-metilcicloexanol",
+     "cis-2-metilcicloexanol",
+     "1-metilcicloexanol",
+     "Mistura de 1-metilcicloexanol e 2-metilcicloexanol"
+    ],
+    "certa": 0,
+    "explica": "O boro entra no carbono menos substituído e é trocado por OH com retenção; como H e B entram pelo mesmo lado, o OH fica do lado oposto à metila, em trans. O 1-metilcicloexanol é o produto de Markovnikov, obtido com H₂SO₄ aquoso.",
+    "passo": "qui-organica1-7"
+   },
+   {
+    "q": "Depois de montar o 3-hexino a partir de acetileno e bromoetano, que reagente leva ao trans-3-hexeno?",
+    "opcoes": [
+     "H₂ com Pd/C em excesso",
+     "Sódio em amônia líquida",
+     "HBr seguido de base",
+     "H₂ com catalisador de Lindlar"
+    ],
+    "certa": 1,
+    "explica": "A redução com metal dissolvido passa por um ânion radical vinílico que adota a forma trans. O Lindlar dá o alceno cis, e Pd/C com excesso de H₂ vai até o hexano.",
+    "passo": "qui-organica1-8"
+   },
+   {
+    "q": "O (R)-2-bromobutano reage com NaCN em DMSO. Qual o mecanismo dominante e o produto?",
+    "opcoes": [
+     "SN2, com a nitrila R, porque a configuração se mantém",
+     "SN1, com mistura racêmica de nitrilas",
+     "SN2, com a (S)-2-metilbutanonitrila",
+     "E2, com formação de but-2-eno"
+    ],
+    "certa": 2,
+    "explica": "Cianeto é bom nucleófilo e base fraca, e DMSO é polar aprótico: o caminho é SN2, com inversão; como o CN ocupa a mesma posição de prioridade que o Br, o produto é S. Solvente aprótico e nucleófilo forte não favorecem a SN1.",
+    "passo": "qui-organica1-9"
+   },
+   {
+    "q": "Qual o produto principal do 2,2-dimetiloxirano com metanol e catálise ácida?",
+    "opcoes": [
+     "Mistura 1:1 dos dois, porque o ácido não distingue os carbonos",
+     "1,2-dimetoxi-2-metilpropano, porque o metanol ataca os dois carbonos",
+     "1-metoxi-2-metilpropan-2-ol, com ataque no carbono menos impedido",
+     "2-metoxi-2-metilpropan-1-ol, com ataque no carbono mais substituído"
+    ],
+    "certa": 3,
+    "explica": "Com o oxigênio protonado, a ligação ao carbono terciário se alonga e ele ganha carga positiva parcial, então o metanol ataca ali. O ataque no carbono menos impedido é o que acontece com metóxido, em meio básico.",
+    "passo": "qui-organica1-10"
+   }
+  ]
+ },
+ "qui-organica2": {
+  "cartas": [
+   {
+    "f": "Aduto endo e aduto exo na Diels-Alder: qual se forma mais rápido e qual é mais estável?",
+    "v": "O endo se forma mais rápido (controle cinético), favorecido por interações orbitais secundárias. O exo é mais estável e passa a predominar com aquecimento longo, quando a reação se torna reversível.",
+    "passo": "qui-organica2-1"
+   },
+   {
+    "f": "Que conformação o dieno precisa ter na Diels-Alder, e o que acontece com a estereoquímica do dienófilo?",
+    "v": "O dieno precisa estar em s-cis. A reação é estereoespecífica: substituintes cis no dienófilo ficam cis no anel.",
+    "passo": "qui-organica2-1"
+   },
+   {
+    "f": "Regra de Hückel",
+    "v": "Um anel cíclico, plano e totalmente conjugado com 4n + 2 elétrons π é aromático; com 4n elétrons π é antiaromático.",
+    "passo": "qui-organica2-2"
+   },
+   {
+    "f": "Pirrol e piridina: o par isolado do nitrogênio entra no sexteto aromático?",
+    "v": "No pirrol sim, e por isso ele é base muito fraca. Na piridina o par fica em um orbital sp² fora do sistema π e está disponível para protonação.",
+    "passo": "qui-organica2-2"
+   },
+   {
+    "f": "Que grupos orientam para orto e para e quais orientam para meta na substituição eletrofílica aromática?",
+    "v": "Ativadores como −OH, −OCH₃ e −CH₃ orientam orto e para; desativadores como −NO₂, −COOH e −CN orientam meta. Halogênios desativam, mas orientam orto e para.",
+    "passo": "qui-organica2-3"
+   },
+   {
+    "f": "Como se forma e como se desfaz um acetal?",
+    "v": "Aldeído ou cetona com álcool (ou diol) e catálise ácida, removendo a água. O acetal é estável em base e volta à carbonila com ácido em excesso de água.",
+    "passo": "qui-organica2-4"
+   },
+   {
+    "f": "O que dá um reagente de Grignard com uma cetona?",
+    "v": "Um álcool terciário, depois da hidrólise ácida. O carbono do Grignard ataca a carbonila e forma uma nova ligação C–C.",
+    "passo": "qui-organica2-4"
+   },
+   {
+    "f": "Ordem de reatividade dos derivados de ácido na substituição acílica",
+    "v": "Haleto de acila > anidrido > tioéster > éster > amida. Quanto melhor o grupo de saída e menor a doação por ressonância à carbonila, mais reativo.",
+    "passo": "qui-organica2-5"
+   },
+   {
+    "f": "Enolato cinético e enolato termodinâmico: como obter cada um?",
+    "v": "O cinético sai com LDA, em THF a −78 °C, pela remoção do H α menos impedido. O termodinâmico, o mais substituído, sai com base mais fraca e temperatura maior, em condições de equilíbrio.",
+    "passo": "qui-organica2-6"
+   },
+   {
+    "f": "Aldol, Claisen e Michael: o que cada uma forma?",
+    "v": "A aldol une enolato e aldeído ou cetona e dá β-hidroxicarbonila, que pode desidratar a enona. A Claisen une dois ésteres e dá β-cetoéster; a Michael é a adição 1,4 de um enolato a uma enona.",
+    "passo": "qui-organica2-7"
+   },
+   {
+    "f": "Por que a anilina é base mais fraca que as alquilaminas?",
+    "v": "O par isolado do nitrogênio se deslocaliza no anel aromático e fica menos disponível para o próton.",
+    "passo": "qui-organica2-8"
+   },
+   {
+    "f": "Regras de seleção para eletrociclizações",
+    "v": "Com 4n elétrons π, o fechamento térmico é conrotatório e o fotoquímico disrotatório. Com 4n + 2, o térmico é disrotatório e o fotoquímico conrotatório.",
+    "passo": "qui-organica2-9"
+   },
+   {
+    "f": "O que é economia atômica?",
+    "v": "A massa molar do produto desejado dividida pela soma das massas molares dos reagentes, vezes 100. Mede quanto dos átomos que entram acaba no produto.",
+    "passo": "qui-organica2-10"
+   },
+   {
+    "f": "Sínton e equivalente sintético: qual a diferença?",
+    "v": "O sínton é o fragmento idealizado, muitas vezes com carga, que sai de uma desconexão. O equivalente sintético é o reagente real que faz o papel dele.",
+    "passo": "qui-organica2-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Ciclopentadieno e anidrido maleico reagem à temperatura ambiente. Qual produto predomina?",
+    "opcoes": [
+     "O aduto exo, por ser mais estável",
+     "O aduto endo, que se forma mais rápido",
+     "Mistura 1:1, porque não há preferência",
+     "O aduto exo, porque o endo é impedido estericamente"
+    ],
+    "certa": 1,
+    "explica": "À temperatura ambiente a reação está sob controle cinético, e o estado de transição endo é favorecido pelas interações orbitais secundárias. O exo é o mais estável, mas só predomina com aquecimento longo, quando a retro-Diels-Alder permite chegar ao equilíbrio.",
+    "passo": "qui-organica2-1"
+   },
+   {
+    "q": "Qual destas espécies é aromática?",
+    "opcoes": [
+     "Cátion ciclopentadienila",
+     "Ciclooctatetraeno",
+     "Ciclobutadieno",
+     "Ânion ciclopentadienila"
+    ],
+    "certa": 3,
+    "explica": "O ânion ciclopentadienila é cíclico, plano e conjugado, com 6 elétrons π, número da forma 4n + 2. O cátion tem 4 elétrons π e é antiaromático, e o ciclooctatetraeno escapa da antiaromaticidade dobrando-se em forma de banheira.",
+    "passo": "qui-organica2-2"
+   },
+   {
+    "q": "Qual rota a partir do benzeno leva ao ácido m-nitrobenzoico?",
+    "opcoes": [
+     "Metilar, oxidar a metila a ácido carboxílico e então nitrar",
+     "Metilar, nitrar o tolueno e então oxidar a metila a ácido carboxílico",
+     "Nitrar e depois oxidar o anel até ácido carboxílico",
+     "Nitrar, fazer Friedel-Crafts com CH₃Cl e depois oxidar a metila"
+    ],
+    "certa": 0,
+    "explica": "O −COOH orienta para meta, então ele precisa existir antes da nitração. Nitrar o tolueno põe o NO₂ em orto e para, o que leva ao ácido p-nitrobenzoico; e a Friedel-Crafts não funciona no nitrobenzeno, muito desativado.",
+    "passo": "qui-organica2-3"
+   },
+   {
+    "q": "Na formação do acetal entre benzaldeído e etilenoglicol em meio ácido, como deslocar o equilíbrio para o acetal?",
+    "opcoes": [
+     "Adicionar base para desprotonar o diol e torná-lo nucleófilo melhor",
+     "Remover a água formada, por exemplo com Dean-Stark",
+     "Aumentar a quantidade de catalisador ácido para acelerar a formação",
+     "Adicionar água, que dilui o ácido e favorece o produto"
+    ],
+    "certa": 1,
+    "explica": "A água é produto, e retirá-la desloca o equilíbrio para o acetal pelo princípio de Le Châtelier. Mais catalisador acelera a chegada ao equilíbrio, mas não muda a sua posição.",
+    "passo": "qui-organica2-4"
+   },
+   {
+    "q": "Por que um éster forma amida com amônia, mas a amida quase não forma éster com um álcool?",
+    "opcoes": [
+     "O álcool é nucleófilo melhor que a amônia, mas a carbonila da amida não é eletrofílica",
+     "As duas reações têm a mesma barreira, e a diferença vem só das concentrações usadas",
+     "A amônia é base mais fraca que o alcóxido e por isso sai melhor da amida",
+     "O alcóxido é grupo de saída aceitável e o amideto não, e a amida tem mais ressonância"
+    ],
+    "certa": 3,
+    "explica": "A substituição acílica vai do derivado mais reativo ao menos reativo: no éster sai um alcóxido, e na amida teria de sair NH₂⁻, base muito forte e péssimo grupo de saída. Além disso, a doação do nitrogênio à carbonila deixa a amida mais estável e menos eletrofílica.",
+    "passo": "qui-organica2-5"
+   },
+   {
+    "q": "A 2-metilcicloexanona é tratada com LDA em THF a −78 °C e depois com iodometano. Qual o produto principal?",
+    "opcoes": [
+     "2,2-dimetilcicloexanona",
+     "2,6-dimetilcicloexanona",
+     "1-metoxi-2-metilcicloexeno",
+     "2-metilcicloexanol"
+    ],
+    "certa": 1,
+    "explica": "LDA a frio remove o H α menos impedido, no C6, e forma o enolato cinético, que é alquilado ali. O produto 2,2-dimetil viria do enolato termodinâmico, mais substituído, formado em condições de equilíbrio.",
+    "passo": "qui-organica2-6"
+   },
+   {
+    "q": "Por que o aldol intramolecular da heptano-2,6-diona dá um anel de seis membros, a 3-metilcicloex-2-enona, e não um de quatro?",
+    "opcoes": [
+     "O anel de quatro se forma mais rápido, mas não consegue desidratar e volta à dicetona",
+     "O anel de seis membros quase não tem tensão, e o equilíbrio favorece o mais estável",
+     "O enolato sempre ataca a carbonila mais distante dele na cadeia, por menor impedimento",
+     "Só a metila terminal tem hidrogênio α ácido; o CH₂ interno não forma enolato"
+    ],
+    "certa": 1,
+    "explica": "O enolato da metila terminal fecha um anel de seis membros; o do CH₂ interno fecharia um de quatro, muito tenso. Os dois tipos de hidrogênio α são ácidos, e a escolha vem da estabilidade do anel sob condições reversíveis.",
+    "passo": "qui-organica2-7"
+   },
+   {
+    "q": "Qual a ordem de basicidade decrescente?",
+    "opcoes": [
+     "pirrol > piridina > trietilamina > anilina > p-nitroanilina",
+     "piridina > trietilamina > anilina > pirrol > p-nitroanilina",
+     "trietilamina > anilina > piridina > pirrol > p-nitroanilina",
+     "trietilamina > piridina > anilina > p-nitroanilina > pirrol"
+    ],
+    "certa": 3,
+    "explica": "A trietilamina tem par sp³ localizado; a piridina tem par sp², bem menos básico; na anilina o par se deslocaliza no anel, e o grupo nitro piora isso. No pirrol o par faz parte do sexteto aromático, e protoná-lo destrói a aromaticidade.",
+    "passo": "qui-organica2-8"
+   },
+   {
+    "q": "Como fecha termicamente o (2E,4Z,6E)-octa-2,4,6-trieno, e como ficam as metilas no anel?",
+    "opcoes": [
+     "Disrotatório; metilas trans",
+     "Conrotatório; metilas cis",
+     "Disrotatório; metilas cis",
+     "Conrotatório; metilas trans"
+    ],
+    "certa": 2,
+    "explica": "O trieno tem 6 elétrons π, da forma 4n + 2, e o HOMO térmico exige rotação disrotatória, que leva as duas metilas externas para o mesmo lado: cis-5,6-dimetilcicloexa-1,3-dieno. Com luz o HOMO muda e o fechamento conrotatório dá o isômero trans.",
+    "passo": "qui-organica2-9"
+   },
+   {
+    "q": "Na acetilação do ácido salicílico (138 g/mol) com anidrido acético (102 g/mol), formam-se ácido acetilsalicílico (180 g/mol) e ácido acético. Qual a economia atômica?",
+    "opcoes": [
+     "100%, porque todo o ácido salicílico vira produto",
+     "Cerca de 25%, a parte que sai como ácido acético",
+     "Cerca de 75%",
+     "Cerca de 130%, a massa do produto sobre a do ácido salicílico"
+    ],
+    "certa": 2,
+    "explica": "Economia atômica = 180/(138 + 102) = 180/240 = 75%. Ela não mede o rendimento; mede quanto da massa dos reagentes acaba no produto, e aqui o ácido acético é subproduto.",
+    "passo": "qui-organica2-10"
+   }
+  ]
+ },
+ "qui-analitica": {
+  "cartas": [
+   {
+    "f": "O que vem antes da escolha da técnica analítica?",
+    "v": "A pergunta que o resultado precisa responder. Dela saem a faixa de concentração, a exatidão necessária, os interferentes, o prazo e o custo.",
+    "passo": "qui-analitica-1"
+   },
+   {
+    "f": "Quando a calibração por padrão externo funciona bem?",
+    "v": "Quando a matriz da amostra não muda a sensibilidade do método. Os padrões são preparados à parte e a curva é usada para todas as amostras.",
+    "passo": "qui-analitica-2"
+   },
+   {
+    "f": "Para que serve a adição de padrão?",
+    "v": "Para corrigir o efeito de matriz: quantidades conhecidas do analito são adicionadas à própria amostra. A concentração sai do ponto onde a reta cruza o eixo x, em módulo.",
+    "passo": "qui-analitica-2"
+   },
+   {
+    "f": "Para que serve o padrão interno?",
+    "v": "Uma substância adicionada em quantidade fixa a padrões e amostras. Usar a razão entre o sinal do analito e o dele corrige variações de injeção e do instrumento.",
+    "passo": "qui-analitica-2"
+   },
+   {
+    "f": "Como o erro de amostragem depende do número de partículas?",
+    "v": "Para uma fração p de partículas contaminadas em n partículas, o desvio relativo é √((1 − p)/(np)). Ele cai com a raiz de n.",
+    "passo": "qui-analitica-3"
+   },
+   {
+    "f": "Como se calcula a força iônica?",
+    "v": "I = ½ Σ cᵢzᵢ², somando sobre todos os íons. Íons de carga maior pesam muito mais, por causa do z².",
+    "passo": "qui-analitica-4"
+   },
+   {
+    "f": "O que acontece com a solubilidade de um sal pouco solúvel quando a força iônica aumenta com um sal inerte?",
+    "v": "Aumenta. Os coeficientes de atividade caem abaixo de 1, então mais íons precisam se dissolver para o produto das atividades chegar ao Kps.",
+    "passo": "qui-analitica-4"
+   },
+   {
+    "f": "O que é o balanço de carga?",
+    "v": "A soma das concentrações dos íons positivos, cada uma multiplicada pela carga, é igual à mesma soma para os íons negativos. Toda solução é eletricamente neutra.",
+    "passo": "qui-analitica-5"
+   },
+   {
+    "f": "Por que a gravimetria é chamada de método absoluto?",
+    "v": "A massa pesada leva ao resultado pela estequiometria, sem curva de calibração. Para isso o precipitado tem de ser puro, de composição conhecida, pouco solúvel e filtrável.",
+    "passo": "qui-analitica-6"
+   },
+   {
+    "f": "Como se escolhe o indicador de uma titulação ácido-base?",
+    "v": "A faixa de viragem do indicador deve conter o pH do ponto de equivalência, que fica na parte íngreme da curva.",
+    "passo": "qui-analitica-7"
+   },
+   {
+    "f": "O que é a constante condicional na titulação com EDTA?",
+    "v": "K′ = αY⁴⁻·Kf, onde αY⁴⁻ é a fração do EDTA na forma Y⁴⁻ no pH da titulação. Como αY⁴⁻ cresce com o pH, o Ca²⁺ é titulado em pH 10.",
+    "passo": "qui-analitica-8"
+   },
+   {
+    "f": "Como funciona a iodometria?",
+    "v": "O analito oxidante reage com excesso de I⁻ e libera I₂, que é titulado com tiossulfato. O amido indica o fim pela perda da cor azul.",
+    "passo": "qui-analitica-9"
+   },
+   {
+    "f": "Como se estima o limite de detecção?",
+    "v": "Em geral, como o sinal médio do branco mais três desvios-padrão do branco, convertido em concentração pela sensibilidade.",
+    "passo": "qui-analitica-10"
+   },
+   {
+    "f": "O que são os limites de alerta e de ação em uma carta de controle?",
+    "v": "Linhas a ±2s e ±3s em torno da média do material de controle. Um ponto além do limite de ação indica que o sistema saiu de controle.",
+    "passo": "qui-analitica-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Você precisa dizer se o nitrato na água de uma cidade está abaixo do limite legal. O que se decide primeiro?",
+    "opcoes": [
+     "A técnica mais barata, independentemente da faixa",
+     "A faixa de concentração e a exatidão que o resultado exige, a partir do limite legal",
+     "O instrumento de menor limite de detecção disponível, que serve para qualquer pergunta",
+     "O número de algarismos significativos do laudo"
+    ],
+    "certa": 1,
+    "explica": "A pergunta fixa o que o método precisa atingir: medir com confiança perto do limite legal. O instrumento mais sensível pode ser caro, lento ou sofrer interferências, e só se escolhe depois de saber a faixa e a exatidão necessárias.",
+    "passo": "qui-analitica-1"
+   },
+   {
+    "q": "Uma amostra dá sinal 0,20. Depois de adicionar 1,0 ppm do analito, sem mudar o volume, o sinal vai a 0,30. Qual a concentração na amostra, supondo resposta linear?",
+    "opcoes": [
+     "2,0 ppm",
+     "3,0 ppm",
+     "0,67 ppm",
+     "1,5 ppm"
+    ],
+    "certa": 0,
+    "explica": "O acréscimo de 1,0 ppm aumentou o sinal em 0,10, então a sensibilidade é 0,10 por ppm e a amostra tem 0,20/0,10 = 2,0 ppm. Dividir os sinais entre si, como 0,20/0,30, não leva em conta a sensibilidade.",
+    "passo": "qui-analitica-2"
+   },
+   {
+    "q": "Em um lote com partículas contaminadas, quantas vezes é preciso aumentar o número de partículas da amostra para reduzir o desvio relativo de amostragem à metade?",
+    "opcoes": [
+     "4 vezes",
+     "√2 vezes",
+     "10 vezes",
+     "2 vezes"
+    ],
+    "certa": 0,
+    "explica": "O desvio relativo é proporcional a 1/√n; para cair à metade, √n precisa dobrar, ou seja, n quadruplica. Dobrar n reduz o desvio só por √2.",
+    "passo": "qui-analitica-3"
+   },
+   {
+    "q": "Qual a força iônica de uma solução 0,010 mol/L de Na₂SO₄?",
+    "opcoes": [
+     "0,030 mol/L",
+     "0,060 mol/L",
+     "0,020 mol/L",
+     "0,010 mol/L"
+    ],
+    "certa": 0,
+    "explica": "Há 0,020 mol/L de Na⁺ (z = 1) e 0,010 mol/L de SO₄²⁻ (z = 2): I = ½(0,020 × 1 + 0,010 × 4) = 0,030 mol/L. O valor 0,060 esquece o fator ½.",
+    "passo": "qui-analitica-4"
+   },
+   {
+    "q": "Qual é o balanço de carga de uma solução aquosa de NaH₂PO₄?",
+    "opcoes": [
+     "[Na⁺] + [H⁺] = [OH⁻] + [H₂PO₄⁻] + 2[HPO₄²⁻] + 3[PO₄³⁻]",
+     "[Na⁺] + [H⁺] = [OH⁻] + [H₂PO₄⁻] + [HPO₄²⁻] + [PO₄³⁻]",
+     "[Na⁺] = [H₃PO₄] + [H₂PO₄⁻] + [HPO₄²⁻] + [PO₄³⁻]",
+     "[Na⁺] + [H⁺] + [H₃PO₄] = [OH⁻] + [H₂PO₄⁻] + 2[HPO₄²⁻] + 3[PO₄³⁻]"
+    ],
+    "certa": 0,
+    "explica": "Cada íon entra multiplicado pela sua carga, e espécies neutras como H₃PO₄ não entram. A segunda equação é verdadeira, mas é o balanço de massa do fósforo, não o de carga.",
+    "passo": "qui-analitica-5"
+   },
+   {
+    "q": "Uma amostra de 0,4000 g dá 0,2866 g de AgCl (143,32 g/mol). Qual o teor de cloreto (35,45 g/mol) na amostra?",
+    "opcoes": [
+     "17,7%",
+     "35,5%",
+     "71,7%",
+     "8,9%"
+    ],
+    "certa": 0,
+    "explica": "0,2866/143,32 = 2,000 × 10⁻³ mol de AgCl, que contêm 0,07090 g de Cl; 0,07090/0,4000 = 17,7%. O valor 71,7% é a massa de AgCl sobre a da amostra, sem converter para cloreto.",
+    "passo": "qui-analitica-6"
+   },
+   {
+    "q": "Na titulação de Na₂CO₃ com HCl há dois pontos de equivalência, perto de pH 8,3 e de pH 4. Que indicadores usar?",
+    "opcoes": [
+     "Fenolftaleína no primeiro e alaranjado de metila no segundo",
+     "Alaranjado de metila no primeiro ponto e fenolftaleína no segundo",
+     "Azul de bromotimol nos dois, porque ele vira perto de 7",
+     "Fenolftaleína nos dois, porque ambos ficam em meio básico"
+    ],
+    "certa": 0,
+    "explica": "A fenolftaleína vira entre pH 8 e 10, perto do primeiro ponto, e o alaranjado de metila entre 3,1 e 4,4, perto do segundo. O segundo ponto é ácido, por causa do CO₂ dissolvido, e o azul de bromotimol não coincide com nenhum dos dois.",
+    "passo": "qui-analitica-7"
+   },
+   {
+    "q": "Por que o Ca²⁺ é titulado com EDTA em pH 10 e não em pH 6?",
+    "opcoes": [
+     "Em pH 10 a constante de formação Kf é maior, porque a reação com o EDTA é outra",
+     "Em pH 6 a fração αY⁴⁻ é pequena e a constante condicional fica baixa demais",
+     "Em pH 6 o EDTA forma complexo 2:1 com o Ca²⁺, e a estequiometria deixa de ser 1:1",
+     "Em pH 6 o Ca²⁺ precipita como hidróxido e sai da solução antes de reagir com o EDTA"
+    ],
+    "certa": 1,
+    "explica": "Kf não muda com o pH; o que muda é a fração do EDTA desprotonada, e com ela K′ = αY⁴⁻·Kf. Em pH 6 o EDTA está quase todo protonado e o salto some; hidróxido de cálcio só precipitaria em pH muito alto.",
+    "passo": "qui-analitica-8"
+   },
+   {
+    "q": "Na titulação de Fe²⁺ com Ce⁴⁺ em H₂SO₄ 1 mol/L, com E°′(Fe³⁺/Fe²⁺) = 0,68 V e E°′(Ce⁴⁺/Ce³⁺) = 1,44 V, qual o potencial no ponto de equivalência?",
+    "opcoes": [
+     "0,76 V",
+     "1,06 V",
+     "0,68 V",
+     "1,44 V"
+    ],
+    "certa": 1,
+    "explica": "Com um elétron em cada semirreação, o potencial de equivalência é a média, (0,68 + 1,44)/2 = 1,06 V. O valor 0,68 V é o potencial na metade da titulação, e 0,76 V é a diferença entre os dois potenciais.",
+    "passo": "qui-analitica-9"
+   },
+   {
+    "q": "Na carta de controle de um laboratório, um resultado do material de controle cai fora do limite de ação, a 3s. O que fazer?",
+    "opcoes": [
+     "Recalcular os limites da carta incluindo o novo ponto, para refletir o método",
+     "Nada, porque 5% dos pontos caem fora dos limites por puro acaso",
+     "Parar, achar a causa e repetir as amostras desde o último controle aceito",
+     "Descartar o ponto como valor discrepante e seguir com as análises do dia"
+    ],
+    "certa": 2,
+    "explica": "Fora de ±3s a chance de cair por acaso é de cerca de 0,3%, e o sistema é tratado como fora de controle. Os 5% valem para os limites de alerta, a ±2s, não para os de ação.",
+    "passo": "qui-analitica-10"
+   }
+  ]
+ },
+ "qui-termodinamica": {
+  "cartas": [
+   {
+    "f": "Lei de Kirchhoff",
+    "v": "ΔH(T₂) = ΔH(T₁) + ∫ ΔCp dT, de T₁ a T₂. Com ΔCp constante, ΔH(T₂) = ΔH(T₁) + ΔCp(T₂ − T₁).",
+    "passo": "qui-termodinamica-1"
+   },
+   {
+    "f": "Desigualdade de Clausius",
+    "v": "dS ≥ δq/T, com igualdade só no processo reversível. Para calcular ΔS de um processo irreversível, monta-se um caminho reversível entre os mesmos estados.",
+    "passo": "qui-termodinamica-2"
+   },
+   {
+    "f": "O que a terceira lei permite?",
+    "v": "Como a entropia de um cristal perfeito tende a zero em 0 K, dá para tabelar entropias absolutas integrando Cp/T desde perto de 0 K.",
+    "passo": "qui-termodinamica-2"
+   },
+   {
+    "f": "Como G varia com T e P para uma substância pura?",
+    "v": "dG = V dP − S dT. Logo (∂G/∂T)P = −S e (∂G/∂P)T = V.",
+    "passo": "qui-termodinamica-3"
+   },
+   {
+    "f": "Equação de Gibbs-Helmholtz",
+    "v": "[∂(G/T)/∂T]P = −H/T². Ela permite levar ΔG de uma temperatura para outra conhecendo ΔH.",
+    "passo": "qui-termodinamica-3"
+   },
+   {
+    "f": "Equações de Clapeyron e de Clausius-Clapeyron",
+    "v": "dP/dT = ΔH/(TΔV) vale para qualquer transição de fase. Para vaporização com vapor ideal e líquido de volume desprezível, d ln p / d(1/T) = −ΔHvap/R.",
+    "passo": "qui-termodinamica-4"
+   },
+   {
+    "f": "O que é o volume parcial molar?",
+    "v": "O aumento de volume ao juntar um mol do componente a uma quantidade muito grande da mistura. Na mistura água e etanol ele é menor que o volume molar puro.",
+    "passo": "qui-termodinamica-5"
+   },
+   {
+    "f": "Equação de Gibbs-Duhem",
+    "v": "Σ nᵢ dμᵢ = 0 a T e P constantes. Os potenciais químicos dos componentes de uma mistura não variam independentemente.",
+    "passo": "qui-termodinamica-5"
+   },
+   {
+    "f": "Regra das fases",
+    "v": "F = C − P + 2, onde F são os graus de liberdade, C os componentes e P as fases. Fixar a pressão tira um grau.",
+    "passo": "qui-termodinamica-6"
+   },
+   {
+    "f": "O que é um azeótropo?",
+    "v": "Uma mistura em que líquido e vapor têm a mesma composição. A destilação fracionada não passa dele.",
+    "passo": "qui-termodinamica-6"
+   },
+   {
+    "f": "Lei limite de Debye e Hückel",
+    "v": "log γ± = −A|z₊z₋|√I, com A ≈ 0,509 em água a 25 °C. Vale só em força iônica baixa, até cerca de 0,01 mol/kg.",
+    "passo": "qui-termodinamica-7"
+   },
+   {
+    "f": "Como K depende da temperatura?",
+    "v": "ΔG° = −RT ln K, e pela equação de van 't Hoff d ln K/dT = ΔH°/(RT²). Em reação exotérmica, K cai quando T sobe.",
+    "passo": "qui-termodinamica-8"
+   },
+   {
+    "f": "O que é a função de partição molecular?",
+    "v": "q = Σ gᵢ e^(−εᵢ/kT), uma medida do número de estados acessíveis à temperatura T. Dela saem energia, entropia e constantes de equilíbrio.",
+    "passo": "qui-termodinamica-9"
+   },
+   {
+    "f": "Como se obtêm ΔG°, ΔS° e ΔH° de uma célula galvânica?",
+    "v": "ΔG° = −nFE° e ΔS° = nF(∂E°/∂T)P. Então ΔH° = ΔG° + TΔS°.",
+    "passo": "qui-termodinamica-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Uma reação tem ΔH = −100 kJ/mol a 298 K e ΔCp = +20 J/(K·mol), constante. Qual o ΔH a 398 K?",
+    "opcoes": [
+     "−98 kJ/mol",
+     "+1900 kJ/mol",
+     "−100 kJ/mol, porque ΔH não depende de T",
+     "−102 kJ/mol"
+    ],
+    "certa": 0,
+    "explica": "Pela lei de Kirchhoff, ΔH(398) = −100 kJ/mol + 20 J/(K·mol) × 100 K = −100 + 2,0 = −98 kJ/mol. O valor +1900 vem de somar 2000 J como se fossem kJ.",
+    "passo": "qui-termodinamica-1"
+   },
+   {
+    "q": "Um mol de água super-resfriada a −10 °C congela em um ambiente a −10 °C. O que acontece com as entropias?",
+    "opcoes": [
+     "As duas se anulam, porque o processo ocorre a temperatura constante",
+     "A do sistema sobe, porque todo processo espontâneo aumenta a entropia do sistema",
+     "A do sistema cai, a da vizinhança sobe mais, e a total é positiva",
+     "A total é zero, porque é uma transição de fase em equilíbrio"
+    ],
+    "certa": 2,
+    "explica": "O líquido vira sólido e S do sistema cai; o calor liberado entra na vizinhança fria e aumenta a entropia dela em mais do que isso. A variação total é zero só na transição reversível a 0 °C, não a −10 °C.",
+    "passo": "qui-termodinamica-2"
+   },
+   {
+    "q": "Uma reação tem ΔH° = +50 kJ/mol e ΔS° = +150 J/(K·mol), ambos constantes. Em que faixa ela é espontânea a pressão padrão?",
+    "opcoes": [
+     "Acima de cerca de 0,33 K",
+     "Abaixo de cerca de 333 K",
+     "Em qualquer temperatura, porque ΔS° é positivo",
+     "Acima de cerca de 333 K"
+    ],
+    "certa": 3,
+    "explica": "ΔG° = ΔH° − TΔS° < 0 quando T > 50 000/150 ≈ 333 K. Com ΔH° positivo, o termo −TΔS° só vence acima dessa temperatura; 0,33 K vem de misturar kJ e J.",
+    "passo": "qui-termodinamica-3"
+   },
+   {
+    "q": "O gráfico de ln p contra 1/T para a pressão de vapor de um líquido tem inclinação −5000 K. Qual a entalpia de vaporização?",
+    "opcoes": [
+     "0,60 kJ/mol",
+     "5,0 kJ/mol",
+     "−41,6 kJ/mol",
+     "41,6 kJ/mol"
+    ],
+    "certa": 3,
+    "explica": "Pela equação de Clausius-Clapeyron, a inclinação é −ΔHvap/R, então ΔHvap = 5000 × 8,314 = 41,6 kJ/mol, positiva como toda vaporização. O valor 0,60 kJ/mol vem de dividir por R em vez de multiplicar.",
+    "passo": "qui-termodinamica-4"
+   },
+   {
+    "q": "Em uma mistura binária com xA = 0,25, a T e P constantes, o potencial químico de A sobe 3 J/mol com uma pequena mudança de composição. Quanto muda o de B?",
+    "opcoes": [
+     "−1 J/mol",
+     "−9 J/mol",
+     "−3 J/mol",
+     "+1 J/mol"
+    ],
+    "certa": 0,
+    "explica": "Por Gibbs-Duhem, xA dμA + xB dμB = 0, então dμB = −(0,25/0,75) × 3 = −1 J/mol. O valor −9 J/mol inverte a razão entre as frações molares.",
+    "passo": "qui-termodinamica-5"
+   },
+   {
+    "q": "Benzeno e tolueno, com líquido e vapor em equilíbrio, a pressão fixa de 1 atm. Quantos graus de liberdade restam?",
+    "opcoes": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "certa": 3,
+    "explica": "F = C − P + 2 = 2 − 2 + 2 = 2, e fixar a pressão deixa 1: escolhida a temperatura, as composições do líquido e do vapor ficam determinadas. O valor 2 esquece que a pressão já foi fixada.",
+    "passo": "qui-termodinamica-6"
+   },
+   {
+    "q": "Pela lei limite de Debye e Hückel, como se comparam os γ± de NaCl e CaCl₂ na mesma molalidade baixa?",
+    "opcoes": [
+     "O do NaCl é menor, porque o Na⁺ tem raio menor que o Ca²⁺ e atrai mais",
+     "São iguais, porque a lei limite só depende da molalidade do sal",
+     "O do CaCl₂ é menor: o produto das cargas e a força iônica são maiores",
+     "O do CaCl₂ é maior, porque há mais íons em volta de cada um para blindá-lo"
+    ],
+    "certa": 2,
+    "explica": "Em log γ± = −A|z₊z₋|√I, o CaCl₂ tem |z₊z₋| = 2 e força iônica três vezes maior que a do NaCl na mesma molalidade, então γ± cai mais. A lei limite não usa o tamanho dos íons; ele só entra na forma estendida.",
+    "passo": "qui-termodinamica-7"
+   },
+   {
+    "q": "A síntese da amônia é exotérmica, e K cai quando T sobe. Por que a indústria trabalha perto de 700 K, e não a temperaturas mais baixas?",
+    "opcoes": [
+     "Porque a 700 K o catalisador desloca o equilíbrio para os produtos",
+     "Porque a pressão alta muda K e compensa a perda de conversão a 700 K",
+     "Porque a baixas temperaturas a reação é lenta demais, mesmo com K maior",
+     "Porque perto de 700 K a conversão de equilíbrio da síntese passa por um máximo"
+    ],
+    "certa": 2,
+    "explica": "A termodinâmica favorece temperaturas baixas, mas a velocidade fica pequena demais; 700 K é um compromisso, e a pressão alta aumenta a conversão sem mudar K. O catalisador acelera a chegada ao equilíbrio, mas não muda a sua posição.",
+    "passo": "qui-termodinamica-8"
+   },
+   {
+    "q": "Por que a entropia molar padrão do N₂ não sai só da equação de Sackur-Tetrode, como a do argônio?",
+    "opcoes": [
+     "Porque a equação de Sackur-Tetrode só vale para gases de massa molar abaixo de 30 g/mol",
+     "Porque o N₂ não segue a distribuição de Boltzmann, que vale só para átomos",
+     "Porque a vibração do N₂ já domina a entropia a 298 K e precisa ser somada",
+     "Porque o N₂ também gira, e a rotação soma entropia; a vibração quase não conta"
+    ],
+    "certa": 3,
+    "explica": "Sackur-Tetrode dá só a parte translacional, que basta para um gás monoatômico; o N₂ tem ainda a função de partição rotacional. A temperatura vibracional do N₂ é de mais de 3000 K, então quase nenhuma molécula está excitada a 298 K.",
+    "passo": "qui-termodinamica-9"
+   },
+   {
+    "q": "Em uma célula com n = 1, E° varia com a temperatura a −6,0 × 10⁻⁴ V/K. Qual o ΔS° da reação?",
+    "opcoes": [
+     "+58 J/(K·mol)",
+     "−58 J/(K·mol)",
+     "−6,0 × 10⁻⁴ J/(K·mol)",
+     "−116 J/(K·mol)"
+    ],
+    "certa": 1,
+    "explica": "ΔS° = nF(∂E°/∂T) = 1 × 96 485 × (−6,0 × 10⁻⁴) ≈ −58 J/(K·mol). O sinal acompanha o da derivada; −116 usaria n = 2, e −6,0 × 10⁻⁴ esquece a constante de Faraday.",
+    "passo": "qui-termodinamica-10"
+   }
+  ]
+ },
+ "qui-cinetica": {
+  "cartas": [
+   {
+    "f": "Que gráfico dá reta para cada ordem de reação?",
+    "v": "Ordem zero dá reta em [A] contra t, e primeira ordem em ln[A] contra t, com inclinação −k. Segunda ordem dá reta em 1/[A] contra t, com inclinação k.",
+    "passo": "qui-cinetica-1"
+   },
+   {
+    "f": "Como funciona o método das velocidades iniciais?",
+    "v": "Mede-se a velocidade logo no início, variando uma concentração de cada vez. Como a velocidade muda com cada concentração dá a ordem em relação a ela.",
+    "passo": "qui-cinetica-1"
+   },
+   {
+    "f": "Em A → B → C, quando a concentração de B é máxima?",
+    "v": "Em t = ln(k₁/k₂)/(k₁ − k₂). Se k₂ ≫ k₁, o B nunca se acumula; se k₁ ≫ k₂, ele chega perto de [A]₀ antes de virar C.",
+    "passo": "qui-cinetica-2"
+   },
+   {
+    "f": "Aproximação do estado estacionário",
+    "v": "Para um intermediário reativo e de concentração baixa, faz-se d[I]/dt ≈ 0. Isso dá [I] em função dos reagentes e elimina o intermediário da lei.",
+    "passo": "qui-cinetica-3"
+   },
+   {
+    "f": "Pré-equilíbrio",
+    "v": "Uma etapa rápida e reversível vem antes da etapa lenta. A concentração do intermediário sai da constante dessa etapa, [I] = K[reagentes].",
+    "passo": "qui-cinetica-3"
+   },
+   {
+    "f": "Equação de Arrhenius",
+    "v": "k = A·e^(−Ea/RT). O gráfico de ln k contra 1/T é uma reta de inclinação −Ea/R.",
+    "passo": "qui-cinetica-4"
+   },
+   {
+    "f": "O que é o fator estérico da teoria das colisões?",
+    "v": "A razão entre o fator pré-exponencial medido e o calculado pela teoria das colisões. Costuma ser menor que 1, porque nem toda colisão com energia suficiente tem a orientação certa.",
+    "passo": "qui-cinetica-4"
+   },
+   {
+    "f": "Equação de Eyring",
+    "v": "k = (kB·T/h)·e^(ΔS‡/R)·e^(−ΔH‡/RT). O gráfico de ln(k/T) contra 1/T dá ΔH‡ pela inclinação e ΔS‡ pelo intercepto.",
+    "passo": "qui-cinetica-5"
+   },
+   {
+    "f": "O que é o efeito isotópico cinético primário?",
+    "v": "Trocar H por D em uma ligação que se rompe na etapa lenta reduz k, em geral de 2 a 7 vezes. A causa é a energia de ponto zero menor da ligação C–D.",
+    "passo": "qui-cinetica-5"
+   },
+   {
+    "f": "Que tipo de energia ajuda a atravessar uma barreira adiantada ou atrasada?",
+    "v": "Com barreira adiantada, típica de reação exotérmica, ajuda mais a energia de translação. Com barreira atrasada, típica de reação endotérmica, ajuda mais a de vibração.",
+    "passo": "qui-cinetica-6"
+   },
+   {
+    "f": "Mecanismo de Lindemann",
+    "v": "A molécula é ativada por colisão e depois se decompõe ou é desativada. A reação é de primeira ordem a pressão alta e de segunda ordem a pressão baixa.",
+    "passo": "qui-cinetica-7"
+   },
+   {
+    "f": "O que uma reação química precisa para oscilar de modo sustentado?",
+    "v": "Ficar longe do equilíbrio, com alimentação contínua, e ter retroalimentação, como uma etapa autocatalítica. Em sistema fechado as oscilações morrem quando ele se aproxima do equilíbrio.",
+    "passo": "qui-cinetica-8"
+   },
+   {
+    "f": "Isoterma de Langmuir",
+    "v": "θ = KP/(1 + KP): fração de sítios ocupados em uma monocamada de sítios iguais e independentes. A baixa pressão θ ≈ KP; a alta pressão θ → 1.",
+    "passo": "qui-cinetica-9"
+   },
+   {
+    "f": "Inclinação de Tafel",
+    "v": "Longe do equilíbrio, η = a + b·log i, com b = 2,303RT/(αnF). Com α = 0,5 e n = 1 a 25 °C, b ≈ 118 mV por década.",
+    "passo": "qui-cinetica-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Em uma reação A → produtos, o gráfico de 1/[A] contra t é reta e o de ln[A] é curvo. O que acontece com a meia-vida ao longo da reação?",
+    "opcoes": [
+     "Ordem zero; a meia-vida diminui à medida que [A] cai",
+     "Segunda ordem; a meia-vida é constante, igual a ln 2/k",
+     "Primeira ordem; a meia-vida é constante ao longo da reação",
+     "Segunda ordem; a meia-vida aumenta à medida que [A] cai"
+    ],
+    "certa": 3,
+    "explica": "A reta em 1/[A] indica segunda ordem, em que t½ = 1/(k[A]₀): cada meia-vida dura mais que a anterior. Meia-vida constante é a marca da primeira ordem, que daria reta em ln[A].",
+    "passo": "qui-cinetica-1"
+   },
+   {
+    "q": "Na sequência A → B → C, de primeira ordem, k₂ é muito maior que k₁. Como se comporta [B]?",
+    "opcoes": [
+     "B passa por um máximo alto logo no início e depois cai depressa",
+     "B fica baixa e quase constante, e C se forma no ritmo de A → B",
+     "B acumula até quase [A]₀ e só depois de A acabar começa a virar C",
+     "C se forma com a constante k₂, que é a da etapa mais rápida"
+    ],
+    "certa": 1,
+    "explica": "B some assim que se forma, então fica em estado quase estacionário, e a etapa lenta, A → B, controla a formação de C. O acúmulo de B acontece no caso oposto, k₁ ≫ k₂.",
+    "passo": "qui-cinetica-2"
+   },
+   {
+    "q": "Para 2 NO + O₂ → 2 NO₂, propõe-se 2 NO ⇌ N₂O₂ rápido (constante K) e N₂O₂ + O₂ → 2 NO₂ lento (k₂). Qual a lei de velocidade em termos dos reagentes?",
+    "opcoes": [
+     "v = k₂K[NO]²[O₂]²",
+     "v = k₂K[NO]²",
+     "v = k₂K[NO][O₂]²",
+     "v = k₂K[NO]²[O₂]"
+    ],
+    "certa": 3,
+    "explica": "A etapa lenta dá v = k₂[N₂O₂][O₂], e o pré-equilíbrio dá [N₂O₂] = K[NO]², logo v = k₂K[NO]²[O₂]. Um mecanismo com NO₃ como intermediário leva à mesma lei, por isso a lei sozinha não decide entre eles.",
+    "passo": "qui-cinetica-3"
+   },
+   {
+    "q": "A constante de velocidade dobra quando a temperatura passa de 300 K para 310 K. Qual a energia de ativação aproximada?",
+    "opcoes": [
+     "Cerca de 540 kJ/mol",
+     "Cerca de 23 kJ/mol",
+     "Cerca de 0,58 kJ/mol",
+     "Cerca de 54 kJ/mol"
+    ],
+    "certa": 3,
+    "explica": "Ea = R·ln 2/(1/300 − 1/310) = 8,314 × 0,693/(1,075 × 10⁻⁴) ≈ 54 kJ/mol. O valor 23 kJ/mol usa log₁₀ em vez de ln, e 0,58 kJ/mol usa as temperaturas em °C.",
+    "passo": "qui-cinetica-4"
+   },
+   {
+    "q": "O gráfico de Eyring de uma reação dá ΔS‡ = −100 J/(K·mol). Como interpretar?",
+    "opcoes": [
+     "A reação não é espontânea, porque ΔS‡ negativo deixa ΔG positivo",
+     "A reação é endotérmica, porque perder entropia exige absorver calor",
+     "O estado de transição é dissociativo, com ligações se rompendo e fragmentos mais livres",
+     "O complexo ativado é mais ordenado que os reagentes, como numa etapa associativa"
+    ],
+    "certa": 3,
+    "explica": "ΔS‡ negativo indica perda de liberdade ao formar o complexo ativado, como quando duas moléculas se juntam. Ele não diz nada sobre ΔH ou ΔG da reação, que são grandezas de equilíbrio; uma etapa dissociativa daria ΔS‡ positivo.",
+    "passo": "qui-cinetica-5"
+   },
+   {
+    "q": "Em uma reação exotérmica, a barreira na superfície de energia potencial fica no vale de entrada. Que forma de energia dos reagentes ajuda mais a reagir?",
+    "opcoes": [
+     "Tanto faz, porque só a energia total conta",
+     "Vibração, porque a barreira é atrasada",
+     "Rotação",
+     "Translação, porque a barreira é adiantada"
+    ],
+    "certa": 3,
+    "explica": "Com a barreira no vale de entrada, o movimento ao longo da aproximação, isto é, a translação, leva o sistema por cima dela. A vibração ajuda mais quando a barreira é atrasada, no vale de saída, como em reações endotérmicas.",
+    "passo": "qui-cinetica-6"
+   },
+   {
+    "q": "Pelo mecanismo de Lindemann, qual a ordem de uma reação unimolecular em fase gasosa a pressão muito baixa?",
+    "opcoes": [
+     "Ordem zero, porque faltam colisões",
+     "Segunda ordem, porque a ativação por colisão vira a etapa lenta",
+     "Primeira ordem, porque a decomposição da molécula ativada é lenta",
+     "Primeira ordem em qualquer pressão"
+    ],
+    "certa": 1,
+    "explica": "A pressão baixa quase toda molécula ativada se decompõe antes de ser desativada, e a velocidade fica limitada pelas colisões de ativação, que envolvem duas moléculas. A primeira ordem aparece a pressão alta, quando a decomposição é a etapa lenta.",
+    "passo": "qui-cinetica-7"
+   },
+   {
+    "q": "Uma enzima segue Michaelis-Menten. Com [S] = 3Km, que fração de Vmax ela atinge?",
+    "opcoes": [
+     "0,75 Vmax",
+     "Praticamente Vmax",
+     "0,50 Vmax",
+     "0,33 Vmax"
+    ],
+    "certa": 0,
+    "explica": "v = Vmax[S]/(Km + [S]) = Vmax·3Km/(4Km) = 0,75 Vmax. Metade de Vmax só ocorre em [S] = Km, e Vmax é um limite que só se aproxima com [S] muito maior que Km.",
+    "passo": "qui-cinetica-8"
+   },
+   {
+    "q": "Uma reação unimolecular na superfície tem v = kθ, com θ dado pela isoterma de Langmuir. Qual a ordem em relação à pressão do gás a pressões altas?",
+    "opcoes": [
+     "Um, em qualquer pressão, porque v é proporcional a θ",
+     "Dois, porque cada molécula ocupa dois sítios",
+     "Zero, porque a superfície fica saturada",
+     "Meio, porque a adsorção é dissociativa"
+    ],
+    "certa": 2,
+    "explica": "A pressão alta θ → 1 e a velocidade fica igual a k, sem depender de P. A primeira ordem só vale a pressões baixas, onde θ ≈ KP.",
+    "passo": "qui-cinetica-9"
+   },
+   {
+    "q": "Na região de Tafel, com inclinação de 118 mV por década, quanto o sobrepotencial precisa aumentar para a corrente subir 100 vezes?",
+    "opcoes": [
+     "118 mV",
+     "236 mV",
+     "1,18 V",
+     "59 mV"
+    ],
+    "certa": 1,
+    "explica": "Cem vezes são duas décadas, então η aumenta 2 × 118 = 236 mV. O valor 59 mV lembra a inclinação de Nernst, que é de equilíbrio e não de cinética.",
+    "passo": "qui-cinetica-10"
+   }
+  ]
+ },
+ "qui-bioquimica": {
+  "cartas": [
+   {
+    "f": "O que é o efeito hidrofóbico?",
+    "v": "A água se organiza em volta de superfícies apolares; quando os grupos apolares se juntam, essa água é liberada e a entropia aumenta. É o que empurra as cadeias apolares para o interior das proteínas.",
+    "passo": "qui-bioquimica-1"
+   },
+   {
+    "f": "Qual a razão entre HCO₃⁻ e CO₂ dissolvido no sangue a pH 7,40?",
+    "v": "Cerca de 20, porque 7,40 = 6,1 + log(razão) dá razão = 10^1,3. O tampão funciona longe do pKa porque o CO₂ é trocado pelos pulmões.",
+    "passo": "qui-bioquimica-1"
+   },
+   {
+    "f": "O que é o ponto isoelétrico?",
+    "v": "O pH em que a carga líquida da molécula é zero. Para um aminoácido sem cadeia lateral ionizável, pI = (pKa₁ + pKa₂)/2.",
+    "passo": "qui-bioquimica-2"
+   },
+   {
+    "f": "Na troca catiônica, que peptídeo sai primeiro?",
+    "v": "A resina é negativa e retém o que é positivo. Sai primeiro o peptídeo com menos carga positiva no pH da coluna.",
+    "passo": "qui-bioquimica-2"
+   },
+   {
+    "f": "Onde ficam as ligações de hidrogênio da hélice α?",
+    "v": "Entre o C=O do resíduo n e o N–H do resíduo n + 4, na cadeia principal. As cadeias laterais ficam voltadas para fora da hélice.",
+    "passo": "qui-bioquimica-3"
+   },
+   {
+    "f": "O que significa dizer que a sequência determina a estrutura?",
+    "v": "A informação para a forma nativa está na sequência: muitas proteínas desnaturadas voltam sozinhas à forma ativa. O caminho do enovelamento continua em estudo, mesmo com a boa previsão computacional de estruturas.",
+    "passo": "qui-bioquimica-3"
+   },
+   {
+    "f": "O que é ligação cooperativa na hemoglobina?",
+    "v": "A ligação de O₂ a uma subunidade aumenta a afinidade das outras. A curva de saturação fica sigmoide, com coeficiente de Hill maior que 1.",
+    "passo": "qui-bioquimica-4"
+   },
+   {
+    "f": "Modelo concertado e modelo sequencial: qual a diferença?",
+    "v": "No concertado, todas as subunidades passam juntas da forma de baixa para a de alta afinidade. No sequencial, cada subunidade muda ao ligar e influencia as vizinhas.",
+    "passo": "qui-bioquimica-4"
+   },
+   {
+    "f": "O que cada tipo de inibidor reversível faz com Km e Vmax?",
+    "v": "Competitivo: Km aparente sobe e Vmax não muda. Não competitivo puro: Vmax cai e Km não muda; incompetitivo: os dois caem.",
+    "passo": "qui-bioquimica-5"
+   },
+   {
+    "f": "O que faz a bomba de sódio e potássio por ATP?",
+    "v": "Leva 3 Na⁺ para fora e 2 K⁺ para dentro da célula, contra os gradientes. Por isso ela também deixa o interior mais negativo.",
+    "passo": "qui-bioquimica-6"
+   },
+   {
+    "f": "Por que DNA rico em GC funde a temperatura maior?",
+    "v": "O par GC tem três ligações de hidrogênio, contra duas do AT, e o empilhamento das bases GC é mais forte.",
+    "passo": "qui-bioquimica-7"
+   },
+   {
+    "f": "O que distingue as etapas regulatórias da glicólise?",
+    "v": "Têm ΔG muito negativo nas condições da célula e ficam longe do equilíbrio: hexoquinase, fosfofrutoquinase-1 e piruvato quinase. As outras operam com ΔG perto de zero.",
+    "passo": "qui-bioquimica-8"
+   },
+   {
+    "f": "Quais as duas parcelas da força próton-motriz?",
+    "v": "O potencial elétrico da membrana e o gradiente de pH. A 25 °C cada unidade de ΔpH vale cerca de 59 mV.",
+    "passo": "qui-bioquimica-9"
+   },
+   {
+    "f": "O que rende cada volta da β-oxidação?",
+    "v": "Encurta a cadeia em dois carbonos e gera um FADH₂, um NADH e uma acetil-CoA.",
+    "passo": "qui-bioquimica-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "No sangue, pH = 6,1 + log([HCO₃⁻]/[CO₂]) e o pH normal é 7,40. Se o CO₂ dissolvido dobra sem mudança no HCO₃⁻, qual o novo pH?",
+    "opcoes": [
+     "7,70",
+     "6,80",
+     "7,37, porque o tampão absorve quase toda a mudança",
+     "7,10"
+    ],
+    "certa": 3,
+    "explica": "A razão cai pela metade, e o pH cai log 2 ≈ 0,30, para 7,10. O tampão não segura o pH nesse caso, porque a perturbação é no próprio CO₂, o ácido do par.",
+    "passo": "qui-bioquimica-1"
+   },
+   {
+    "q": "Qual a carga líquida aproximada do peptídeo Ala-Glu-Lys-His em pH 7? Use pKa de cerca de 9,6 para o N-terminal, 2,3 para o C-terminal, 4,3 para o Glu, 10,5 para a Lys e 6,0 para a His.",
+    "opcoes": [
+     "Cerca de +2",
+     "Cerca de 0",
+     "Cerca de +1",
+     "Cerca de −1"
+    ],
+    "certa": 1,
+    "explica": "Em pH 7 o N-terminal e a Lys estão protonados (+2), o C-terminal e o Glu desprotonados (−2), e a His, com pKa 6,0, está quase toda neutra: a carga fica perto de zero. Contar a His como positiva leva a +1.",
+    "passo": "qui-bioquimica-2"
+   },
+   {
+    "q": "Entre que grupos se formam as ligações de hidrogênio que estabilizam a hélice α?",
+    "opcoes": [
+     "Entre o C=O do resíduo n e o N–H do n + 4, na cadeia principal",
+     "Entre o C=O do resíduo n e o N–H do resíduo n + 1, na cadeia principal",
+     "Entre fitas diferentes da cadeia, dispostas lado a lado em paralelo",
+     "Entre cadeias laterais de resíduos vizinhos, voltadas para dentro da hélice"
+    ],
+    "certa": 0,
+    "explica": "A hélice α é estrutura secundária, mantida por ligações da cadeia principal entre resíduos a quatro posições de distância. Ligações entre fitas lado a lado formam a folha β.",
+    "passo": "qui-bioquimica-3"
+   },
+   {
+    "q": "A mioglobina tem P₅₀ de 2,8 torr; a hemoglobina, P₅₀ de 26 torr e coeficiente de Hill 2,8. Entre 100 e 30 torr de O₂, qual entrega mais oxigênio?",
+    "opcoes": [
+     "As duas entregam o mesmo, porque ambas estão quase saturadas a 100 torr",
+     "A mioglobina, porque sua afinidade maior faz ela reter e soltar mais O₂",
+     "A hemoglobina, cerca de 38% da capacidade, contra 6% da mioglobina",
+     "A hemoglobina, porque tem afinidade maior que a mioglobina a qualquer pressão"
+    ],
+    "certa": 2,
+    "explica": "A mioglobina vai de 97% a 92% de saturação nessa faixa e quase não libera O₂; a hemoglobina, com curva sigmoide, cai de cerca de 98% para 60%. Afinidade alta é justamente o que impede a mioglobina de entregar O₂ nessa faixa.",
+    "passo": "qui-bioquimica-4"
+   },
+   {
+    "q": "Em um gráfico de Lineweaver-Burk, como ficam as retas com e sem um inibidor competitivo?",
+    "opcoes": [
+     "São paralelas: Km e Vmax menores",
+     "Cruzam-se no eixo y: Vmax igual e Km aparente menor",
+     "Cruzam-se no eixo x: Km igual e Vmax aparente menor que o real",
+     "Cruzam-se no eixo y: Vmax igual e Km aparente maior"
+    ],
+    "certa": 3,
+    "explica": "O inibidor competitivo é vencido por excesso de substrato, então 1/Vmax, o intercepto em y, não muda, e a inclinação Km/Vmax aumenta. Retas que se cruzam no eixo x são do inibidor não competitivo puro.",
+    "passo": "qui-bioquimica-5"
+   },
+   {
+    "q": "Uma célula tem potencial de membrana de −70 mV (interior negativo), Na⁺ 145 mM fora e 12 mM dentro. O que se pode dizer do ΔG de levar Na⁺ para fora?",
+    "opcoes": [
+     "É negativo, porque o Na⁺ é repelido pelo interior negativo da célula",
+     "É zero, porque a energia do ATP hidrolisado já entra no ΔG do transporte",
+     "É positivo só pela concentração, porque o potencial favorece a saída do Na⁺",
+     "É positivo: o Na⁺ vai contra a concentração e contra o potencial"
+    ],
+    "certa": 3,
+    "explica": "Sair significa ir para onde há mais Na⁺ e deixar um interior negativo que atrai o cátion; as duas parcelas custam energia, cerca de 13 kJ/mol no total. O ATP paga esse custo, mas não o anula.",
+    "passo": "qui-bioquimica-6"
+   },
+   {
+    "q": "Por que o RNA se hidrolisa em meio básico e o DNA não?",
+    "opcoes": [
+     "A 2′-OH do RNA ataca o fósforo vizinho; o DNA não tem essa hidroxila",
+     "O OH⁻ ataca a uracila do RNA e abre o anel da ribose ligada a ela",
+     "O RNA é fita simples, e o OH⁻ alcança as bases e quebra as ligações com o açúcar",
+     "O DNA tem timina, cuja metila protege o esqueleto do ataque do OH⁻"
+    ],
+    "certa": 0,
+    "explica": "A ribose tem a 2′-OH ao lado do fosfodiéster; desprotonada, ela faz um ataque intramolecular e forma um fosfato cíclico 2′,3′, quebrando a cadeia. A desoxirribose do DNA não tem esse nucleófilo, seja qual for a base ou o número de fitas.",
+    "passo": "qui-bioquimica-7"
+   },
+   {
+    "q": "A etapa da aldolase tem ΔG′° ≈ +24 kJ/mol, mas na célula seu ΔG fica perto de zero. O que isso indica?",
+    "opcoes": [
+     "Ela não ocorre na célula, porque ΔG′° é positivo",
+     "Ela é irreversível e regulatória, porque ΔG′° é grande",
+     "Ela opera perto do equilíbrio e não é regulatória",
+     "ΔG′° muda dentro da célula até chegar a zero"
+    ],
+    "certa": 2,
+    "explica": "ΔG = ΔG′° + RT ln Q; com produtos em concentração baixa, o termo em Q compensa o ΔG′° positivo. Quem decide se a etapa avança é ΔG, não ΔG′°, que é fixo e vale nas condições padrão.",
+    "passo": "qui-bioquimica-8"
+   },
+   {
+    "q": "A membrana interna de uma mitocôndria tem ΔpH de 0,75 e potencial de 150 mV, as duas parcelas empurrando os prótons para dentro. Qual a força próton-motriz e a energia por mol de prótons, a 25 °C?",
+    "opcoes": [
+     "Cerca de 194 mV e 19 kJ/mol",
+     "Cerca de 106 mV e 10 kJ/mol",
+     "Cerca de 194 mV e 1,9 kJ/mol",
+     "Cerca de 150 mV e 14 kJ/mol"
+    ],
+    "certa": 0,
+    "explica": "O ΔpH vale 0,75 × 59 mV ≈ 44 mV e se soma ao potencial: Δp ≈ 194 mV, e F × 0,194 V ≈ 19 kJ/mol. O valor 150 mV ignora o gradiente de pH, e 106 mV subtrai as duas parcelas, que na mitocôndria empurram os prótons no mesmo sentido.",
+    "passo": "qui-bioquimica-9"
+   },
+   {
+    "q": "A oxidação completa do palmitato (256 g/mol) rende cerca de 106 ATP e a da glicose (180 g/mol) cerca de 32 ATP. Por grama, quantas vezes o palmitato rende mais?",
+    "opcoes": [
+     "Cerca de 2,3 vezes",
+     "Cerca de 0,7 vez",
+     "Cerca de 3,3 vezes",
+     "Cerca de 1,4 vez"
+    ],
+    "certa": 0,
+    "explica": "Por grama são 106/256 ≈ 0,41 ATP contra 32/180 ≈ 0,18 ATP, uma razão de cerca de 2,3. A razão 3,3 compara por mol e esquece que o palmitato é mais pesado.",
+    "passo": "qui-bioquimica-10"
+   }
+  ]
+ },
+ "qui-quantica": {
+  "cartas": [
+   {
+    "f": "Energias da partícula na caixa unidimensional",
+    "v": "Eₙ = n²h²/(8mL²), com n = 1, 2, 3... Quanto menor a caixa, mais espaçados os níveis.",
+    "passo": "qui-quantica-1"
+   },
+   {
+    "f": "No modelo do elétron livre, o que acontece com a cor de um polieno quando a cadeia conjugada cresce?",
+    "v": "A caixa fica maior, os níveis se aproximam e a primeira transição exige menos energia. A absorção vai para comprimentos de onda maiores.",
+    "passo": "qui-quantica-1"
+   },
+   {
+    "f": "Se ψ é autofunção de um operador Â, o que dá uma medida de A?",
+    "v": "Sempre o autovalor correspondente. Se ψ não é autofunção, cada medida dá um dos autovalores, e a média é ⟨A⟩ = ∫ψ*Âψ dτ.",
+    "passo": "qui-quantica-2"
+   },
+   {
+    "f": "O que significa dois operadores não comutarem?",
+    "v": "Eles não têm um conjunto completo de autofunções comuns, e as duas grandezas não podem ser fixadas ao mesmo tempo. Exemplo: [x, p] = iħ.",
+    "passo": "qui-quantica-2"
+   },
+   {
+    "f": "Energias do oscilador harmônico quântico",
+    "v": "Eᵥ = (v + ½)hν, com ν = (1/2π)√(k/μ). Mesmo em v = 0 sobra a energia de ponto zero, ½hν.",
+    "passo": "qui-quantica-3"
+   },
+   {
+    "f": "Energias do rotor rígido",
+    "v": "E_J = J(J + 1)ħ²/(2I), com degenerescência 2J + 1. I = μr² liga os níveis ao comprimento de ligação.",
+    "passo": "qui-quantica-3"
+   },
+   {
+    "f": "Quantos nós tem um orbital hidrogenoide?",
+    "v": "n − 1 no total: ℓ angulares e n − ℓ − 1 radiais. O 2s tem um nó radial; o 2p, um nó angular.",
+    "passo": "qui-quantica-4"
+   },
+   {
+    "f": "Princípio variacional",
+    "v": "Para qualquer função de teste, a energia média ⟨H⟩ fica acima ou igual à energia exata do estado fundamental. Mais parâmetros bem escolhidos aproximam a energia por cima.",
+    "passo": "qui-quantica-5"
+   },
+   {
+    "f": "Por que a função de onda de muitos elétrons é escrita como determinante de Slater?",
+    "v": "Porque ela precisa trocar de sinal quando dois elétrons trocam de lugar. O determinante garante isso e se anula se dois elétrons estão no mesmo spin-orbital, que é o princípio de Pauli.",
+    "passo": "qui-quantica-6"
+   },
+   {
+    "f": "Regras de Hund para o termo de menor energia",
+    "v": "Primeiro, maior multiplicidade de spin S. Depois, para o mesmo S, maior L.",
+    "passo": "qui-quantica-6"
+   },
+   {
+    "f": "Aproximação de Born-Oppenheimer",
+    "v": "Como os núcleos são muito mais pesados, resolve-se o problema dos elétrons com os núcleos parados. Repetir isso para várias geometrias dá a superfície de energia potencial.",
+    "passo": "qui-quantica-7"
+   },
+   {
+    "f": "Como se monta a matriz de Hückel?",
+    "v": "α em cada diagonal, β entre átomos ligados e zero no resto. As energias saem como α + xβ, e como β é negativo, x positivo é ligante.",
+    "passo": "qui-quantica-8"
+   },
+   {
+    "f": "O que o método de Hartree-Fock despreza?",
+    "v": "Cada elétron sente só o campo médio dos outros, resolvido por campo autoconsistente. Fica de fora a correlação eletrônica, o modo como os elétrons se evitam instante a instante.",
+    "passo": "qui-quantica-9"
+   },
+   {
+    "f": "O que é a energia de correlação?",
+    "v": "A diferença entre a energia exata e a de Hartree-Fock no limite de base completa. MP2, CCSD(T) e os funcionais da densidade tentam recuperá-la.",
+    "passo": "qui-quantica-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "No modelo do elétron livre, o hexatrieno tem 6 elétrons π em uma caixa. Entre que níveis é a primeira transição?",
+    "opcoes": [
+     "De n = 1 para n = 2",
+     "De n = 2 para n = 3",
+     "De n = 6 para n = 7",
+     "De n = 3 para n = 4"
+    ],
+    "certa": 3,
+    "explica": "Cada nível comporta dois elétrons, então os 6 elétrons ocupam n = 1 a 3, e a transição é do HOMO (n = 3) para o LUMO (n = 4). Pôr um elétron por nível leva a n = 6 → 7.",
+    "passo": "qui-quantica-1"
+   },
+   {
+    "q": "Uma partícula na caixa está no estado ψ = (ψ₁ + ψ₂)/√2. O que dá uma medida da energia?",
+    "opcoes": [
+     "E₁ ou 4E₁, com probabilidade 1/2 cada; a média é 2,5E₁",
+     "Sempre E₁, porque a medida leva ao estado fundamental",
+     "Sempre 2,5E₁, a média dos dois níveis, em qualquer medida",
+     "E₁ ou 4E₁, com probabilidade 1/2 cada; a média é 5E₁"
+    ],
+    "certa": 0,
+    "explica": "ψ não é autofunção do hamiltoniano, então cada medida dá um autovalor, E₁ ou E₂ = 4E₁, com peso |1/√2|² = 1/2 cada; a média é (E₁ + 4E₁)/2. A média 2,5E₁ não é resultado possível de uma medida isolada.",
+    "passo": "qui-quantica-2"
+   },
+   {
+    "q": "O H³⁵Cl tem número de onda harmônico de 2991 cm⁻¹. Qual o valor esperado para o D³⁵Cl, com a mesma constante de força?",
+    "opcoes": [
+     "Cerca de 2144 cm⁻¹",
+     "2991 cm⁻¹, porque a constante de força não muda",
+     "Cerca de 4230 cm⁻¹",
+     "Cerca de 1496 cm⁻¹, a metade, porque a massa do isótopo dobrou"
+    ],
+    "certa": 0,
+    "explica": "O número de onda é proporcional a 1/√μ; μ(HCl) ≈ 35/36 e μ(DCl) ≈ 70/37, cuja razão dá um fator de cerca de 0,717, e 2991 × 0,717 ≈ 2144 cm⁻¹. A frequência depende da massa reduzida, não só da constante de força, e não cai na proporção direta da massa.",
+    "passo": "qui-quantica-3"
+   },
+   {
+    "q": "Quantos nós radiais e angulares tem um orbital 3p?",
+    "opcoes": [
+     "Nenhum radial e 2 angulares",
+     "2 radiais e nenhum angular",
+     "1 radial e 1 angular",
+     "2 radiais e 1 angular"
+    ],
+    "certa": 2,
+    "explica": "São n − 1 = 2 nós no total: ℓ = 1 angular e n − ℓ − 1 = 1 radial. Contar n − 1 nós radiais esquece que parte dos nós é angular.",
+    "passo": "qui-quantica-4"
+   },
+   {
+    "q": "Uma gaussiana dá −0,424 hartree para o átomo de hidrogênio, cuja energia exata é −0,5 hartree. Um colega diz que uma nova função de teste deu −0,52 hartree. O que se conclui?",
+    "opcoes": [
+     "Nada, porque o princípio variacional só vale para estados excitados",
+     "Há erro no cálculo: nenhuma função de teste fica abaixo da energia exata",
+     "A nova função é pior, porque se afastou do resultado da gaussiana, −0,424 hartree",
+     "A nova função é melhor, porque energia menor sempre indica função de teste melhor"
+    ],
+    "certa": 1,
+    "explica": "O princípio variacional garante ⟨H⟩ ≥ E₀ = −0,5 hartree para qualquer função de teste; −0,52 hartree é impossível. Energia menor indica função melhor só enquanto ela fica acima da exata.",
+    "passo": "qui-quantica-5"
+   },
+   {
+    "q": "Qual é o termo de menor energia da configuração p², como a do carbono?",
+    "opcoes": [
+     "³D",
+     "³P",
+     "¹D",
+     "¹S"
+    ],
+    "certa": 1,
+    "explica": "A configuração p² dá os termos ¹D, ³P e ¹S, e pela primeira regra de Hund o de maior multiplicidade, ³P, é o mais baixo. O ³D não existe para p², porque exigiria dois elétrons com o mesmo mℓ e o mesmo spin.",
+    "passo": "qui-quantica-6"
+   },
+   {
+    "q": "O que a aproximação de Born-Oppenheimer permite fazer no cálculo do H₂⁺?",
+    "opcoes": [
+     "Supor que o elétron fica sempre a meio caminho entre os núcleos, onde liga",
+     "Desprezar a repulsão entre os dois núcleos, que é pequena perto da atração eletrônica",
+     "Resolver o elétron com os núcleos fixos e montar a curva de energia contra R",
+     "Tratar o elétron como partícula clássica que orbita os dois prótons"
+    ],
+    "certa": 2,
+    "explica": "Separar o movimento eletrônico do nuclear dá uma energia eletrônica para cada distância R, e somando a repulsão nuclear obtém-se a curva com o mínimo de ligação. A repulsão entre núcleos não é desprezada; ela entra como constante em cada R.",
+    "passo": "qui-quantica-7"
+   },
+   {
+    "q": "No método de Hückel, o benzeno tem orbitais π com energias α + 2β, α + β (dois), α − β (dois) e α − 2β. Qual a energia de deslocalização?",
+    "opcoes": [
+     "6β",
+     "8β",
+     "2β",
+     "β"
+    ],
+    "certa": 2,
+    "explica": "Os 6 elétrons dão 2(α + 2β) + 4(α + β) = 6α + 8β, e três ligações π isoladas dariam 6α + 6β; a diferença é 2β. O valor 8β é toda a energia de ligação π, sem descontar a das ligações localizadas.",
+    "passo": "qui-quantica-8"
+   },
+   {
+    "q": "Em Hartree-Fock, aumentar a base de STO-3G até o limite de base completa leva a energia a qual valor?",
+    "opcoes": [
+     "Ao limite de Hartree-Fock, acima da energia exata",
+     "A nenhuma mudança, porque a base não afeta Hartree-Fock",
+     "A um valor abaixo da energia exata, por excesso de funções",
+     "À energia exata, porque a base completa remove todo o erro"
+    ],
+    "certa": 0,
+    "explica": "Uma base maior só remove o erro de base; o erro do campo médio continua, e a diferença que sobra é a energia de correlação. Como o método é variacional, a energia não cai abaixo da exata.",
+    "passo": "qui-quantica-9"
+   },
+   {
+    "q": "Por que a escolha do funcional na teoria do funcional da densidade segue em debate?",
+    "opcoes": [
+     "Porque os funcionais aproximados sempre dão energia acima da exata, como Hartree-Fock",
+     "Porque o funcional exato é desconhecido, e nenhuma aproximação acerta tudo",
+     "Porque os funcionais só foram ajustados para átomos isolados e falham em moléculas",
+     "Porque a teoria do funcional da densidade não inclui correlação eletrônica nenhuma"
+    ],
+    "certa": 1,
+    "explica": "A teoria diz que o funcional exato existe, mas não diz qual é; os funcionais usados são aproximações que se calibram para certas propriedades. Eles incluem correlação, e os aproximados não têm a garantia variacional de ficar acima da energia exata.",
+    "passo": "qui-quantica-10"
+   }
+  ]
+ },
+ "qui-inorganica1": {
+  "cartas": [
+   {
+    "f": "Regras de Slater para a blindagem de um elétron ns ou np",
+    "v": "Cada outro elétron do mesmo grupo (ns, np) blinda 0,35; cada elétron da camada n − 1 blinda 0,85; os de camadas mais internas blindam 1,00. Zef = Z − S.",
+    "passo": "qui-inorganica1-1"
+   },
+   {
+    "f": "Por que Zr e Hf têm raios quase iguais?",
+    "v": "Entre eles entram os 14 elétrons 4f, que blindam mal a carga nuclear. É a contração dos lantanídeos, que anula o aumento esperado de raio ao descer o grupo.",
+    "passo": "qui-inorganica1-1"
+   },
+   {
+    "f": "Em que grupos pontuais uma molécula pode ser polar?",
+    "v": "Só em C₁, Cs, Cn e Cnv. Um centro de inversão, um plano perpendicular ao eixo ou mais de um eixo Cn anulam o dipolo.",
+    "passo": "qui-inorganica1-2"
+   },
+   {
+    "f": "Quando uma molécula é quiral, em termos de simetria?",
+    "v": "Quando não tem nenhum eixo impróprio Sn. Isso inclui não ter plano de simetria, que é S₁, nem centro de inversão, que é S₂.",
+    "passo": "qui-inorganica1-2"
+   },
+   {
+    "f": "Fórmula de redução",
+    "v": "nᵢ = (1/h) Σ g(R)·χ(R)·χᵢ(R): quantas vezes a representação irredutível i aparece na redutível. h é a ordem do grupo e g(R) o número de operações da classe.",
+    "passo": "qui-inorganica1-3"
+   },
+   {
+    "f": "Quantos modos vibracionais tem uma molécula de N átomos?",
+    "v": "3N − 6, ou 3N − 5 se ela for linear. Os 6 (ou 5) graus restantes são translações e rotações.",
+    "passo": "qui-inorganica1-3"
+   },
+   {
+    "f": "O que são combinações adaptadas à simetria?",
+    "v": "Combinações dos orbitais dos ligantes que se transformam como uma representação irredutível do grupo. Elas só interagem com orbitais do átomo central da mesma simetria.",
+    "passo": "qui-inorganica1-4"
+   },
+   {
+    "f": "Princípio HSAB",
+    "v": "Ácidos duros, pequenos e de carga alta como Al³⁺ e Ca²⁺, preferem bases duras como O e F. Ácidos moles, grandes e polarizáveis como Hg²⁺ e Pb²⁺, preferem bases moles como S.",
+    "passo": "qui-inorganica1-5"
+   },
+   {
+    "f": "Como o diagrama de Frost mostra o desproporcionamento?",
+    "v": "O diagrama põe nE° contra o estado de oxidação. Uma espécie acima da reta que liga suas vizinhas tende a desproporcionar nelas.",
+    "passo": "qui-inorganica1-6"
+   },
+   {
+    "f": "O que significam as linhas verticais e horizontais de um diagrama de Pourbaix?",
+    "v": "Verticais separam espécies que diferem só por troca de prótons, sem elétrons. Horizontais separam espécies ligadas por troca de elétrons sem prótons; linhas inclinadas envolvem os dois.",
+    "passo": "qui-inorganica1-6"
+   },
+   {
+    "f": "Lei de Bragg e reflexões de uma rede cúbica de faces centradas",
+    "v": "nλ = 2d sen θ, com d = a/√(h² + k² + l²) no sistema cúbico. Na rede de faces centradas só aparecem reflexões com h, k e l todos pares ou todos ímpares.",
+    "passo": "qui-inorganica1-7"
+   },
+   {
+    "f": "O que indica a diferença entre a energia de rede do ciclo de Born-Haber e a do modelo iônico?",
+    "v": "O ciclo dá o valor experimental, por Hess; o modelo supõe íons esféricos. Quando o ciclo dá bem mais, há contribuição covalente.",
+    "passo": "qui-inorganica1-8"
+   },
+   {
+    "f": "Como a lacuna de banda se liga à cor de um semicondutor?",
+    "v": "λ (nm) ≈ 1240 / Eg (eV): ele absorve luz de comprimento menor que esse. Com Eg acima de cerca de 3,1 eV não absorve no visível e é branco ou incolor.",
+    "passo": "qui-inorganica1-9"
+   },
+   {
+    "f": "Como se descreve a ligação B–H–B no diborano?",
+    "v": "Como ligação de três centros e dois elétrons: um par compartilhado por dois boros e um hidrogênio em ponte.",
+    "passo": "qui-inorganica1-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Pelas regras de Slater, qual a carga nuclear efetiva sobre um elétron 2p do nitrogênio (1s² 2s² 2p³)?",
+    "opcoes": [
+     "3,9",
+     "5,0",
+     "4,6",
+     "2,0"
+    ],
+    "certa": 0,
+    "explica": "Os outros quatro elétrons do grupo 2s, 2p blindam 4 × 0,35 = 1,40 e os dois 1s blindam 2 × 0,85 = 1,70; Zef = 7 − 3,10 = 3,9. O valor 4,6 esquece os elétrons 2s, e 5,0 desconta só o 1s com blindagem total.",
+    "passo": "qui-inorganica1-1"
+   },
+   {
+    "q": "Qual destas moléculas é apolar, mesmo tendo ligações polares, por causa da simetria?",
+    "opcoes": [
+     "H₂O₂ (C₂)",
+     "NH₃ (C₃v)",
+     "CH₂Cl₂ (C₂v)",
+     "XeF₄ (D₄h)"
+    ],
+    "certa": 3,
+    "explica": "O grupo D₄h tem centro de inversão, e os dipolos das ligações se anulam. Grupos Cnv e Cn permitem dipolo ao longo do eixo, como na amônia e na água oxigenada.",
+    "passo": "qui-inorganica1-2"
+   },
+   {
+    "q": "A redução para NH₃ dá, nos modos vibracionais, 2A₁ + 2E. Quantos modos e quantas frequências distintas são?",
+    "opcoes": [
+     "6 modos e 6 frequências distintas",
+     "4 modos e 4 frequências distintas",
+     "6 modos e 4 frequências distintas",
+     "12 modos e 4 frequências distintas"
+    ],
+    "certa": 2,
+    "explica": "São 3N − 6 = 6 modos: cada A₁ conta um e cada E conta dois, que têm a mesma frequência. Por isso há só quatro frequências; 12 é 3N, que inclui translações e rotações.",
+    "passo": "qui-inorganica1-3"
+   },
+   {
+    "q": "Pelo diagrama de orbitais moleculares, por que a água é angular e o BeH₂ é linear?",
+    "opcoes": [
+     "O Be usa orbitais híbridos sp³ e o O usa sp, o que inverte as geometrias esperadas",
+     "Os hidrogênios da água se repelem menos que os do BeH₂, pois o O é mais eletronegativo",
+     "A água tem mais elétrons, e um orbital ocupado a mais se estabiliza ao dobrar",
+     "O BeH₂ tem pares isolados no Be, que se opõem e forçam a forma linear"
+    ],
+    "certa": 2,
+    "explica": "No BeH₂ os quatro elétrons ficam em orbitais ligantes que são mais estáveis na forma linear; na água, um par adicional ocupa um orbital que, ao dobrar, se mistura com os orbitais dos H e baixa de energia. O BeH₂ não tem pares isolados no Be.",
+    "passo": "qui-inorganica1-4"
+   },
+   {
+    "q": "Pelo princípio HSAB, que minérios se esperam para o mercúrio e para o alumínio?",
+    "opcoes": [
+     "Óxido de Hg e sulfeto de Al",
+     "Carbonato de Hg e sulfeto de Al",
+     "Sulfeto de Hg e óxido de Al",
+     "Sulfeto de Hg e sulfeto de Al"
+    ],
+    "certa": 2,
+    "explica": "O Hg²⁺ é ácido mole e se combina com a base mole S²⁻ (cinábrio); o Al³⁺ é ácido duro e fica com o oxigênio, base dura (bauxita). O Al₂S₃ junta um ácido duro com uma base mole e se hidrolisa em água.",
+    "passo": "qui-inorganica1-5"
+   },
+   {
+    "q": "No diagrama de Frost do manganês em meio ácido, o Mn³⁺ fica acima da reta que liga Mn²⁺ e MnO₂. O que isso indica?",
+    "opcoes": [
+     "Mn²⁺ e MnO₂ reagem entre si e formam Mn³⁺",
+     "O Mn³⁺ tende a desproporcionar em Mn²⁺ e MnO₂",
+     "O Mn³⁺ é redutor forte, mas estável em solução",
+     "O Mn³⁺ é o estado mais estável do manganês"
+    ],
+    "certa": 1,
+    "explica": "Ponto acima da reta das vizinhas significa que a média de Mn²⁺ e MnO₂ tem energia livre menor que o Mn³⁺, então 2 Mn³⁺ → Mn²⁺ + MnO₂ é favorável. O comproporcionamento seria o caso oposto, com o ponto abaixo da reta.",
+    "passo": "qui-inorganica1-6"
+   },
+   {
+    "q": "O NaCl tem rede cúbica de faces centradas com a = 564 pm. Com radiação de 154 pm, qual a primeira reflexão e onde ela aparece?",
+    "opcoes": [
+     "(200), em 2θ ≈ 31,7°",
+     "(100), em 2θ ≈ 15,7°",
+     "(110), em 2θ ≈ 22,3°",
+     "(111), em 2θ ≈ 27,4°"
+    ],
+    "certa": 3,
+    "explica": "Na rede de faces centradas (100) e (110) são extintas, e a primeira permitida é (111), com d = 564/√3 ≈ 326 pm e sen θ = 154/652 ≈ 0,236, logo 2θ ≈ 27,4°. A (200) é permitida, mas vem depois, em ângulo maior.",
+    "passo": "qui-inorganica1-7"
+   },
+   {
+    "q": "Para o AgCl, a energia de rede obtida pelo ciclo de Born-Haber é bem maior que a da equação de Kapustinskii. O que isso indica?",
+    "opcoes": [
+     "O ciclo de Born-Haber só vale para sais de metais alcalinos e erra no AgCl",
+     "O AgCl é mais iônico que o NaCl, e o modelo subestima essa ionicidade",
+     "A ligação tem caráter covalente, que o modelo de íons esféricos não inclui",
+     "O Ag⁺ é maior que o Na⁺, e íons maiores aumentam a energia de rede do sólido iônico"
+    ],
+    "certa": 2,
+    "explica": "O modelo iônico só conta atração entre cargas esféricas; a polarização mútua entre Ag⁺ e Cl⁻ dá ao sólido uma estabilização extra, que aparece no valor experimental. Íons maiores diminuiriam a energia de rede, não a aumentariam.",
+    "passo": "qui-inorganica1-8"
+   },
+   {
+    "q": "O CdS tem lacuna de banda de cerca de 2,4 eV. Que cor se espera?",
+    "opcoes": [
+     "Amarela: absorve abaixo de cerca de 520 nm e reflete o resto",
+     "Preta, porque uma lacuna dessas absorve todo o visível",
+     "Incolor, porque a lacuna é maior que a energia da luz visível",
+     "Azul, porque absorve justamente a luz de 520 nm, que é verde"
+    ],
+    "certa": 0,
+    "explica": "λ ≈ 1240/2,4 ≈ 520 nm: ele absorve o violeta e o azul e reflete do verde ao vermelho, o que se vê como amarelo. Um semicondutor absorve tudo abaixo do comprimento da lacuna, não só nele, e só seria incolor com lacuna acima de cerca de 3,1 eV.",
+    "passo": "qui-inorganica1-9"
+   },
+   {
+    "q": "Por que o B₂H₆ não pode ser descrito só com ligações de dois centros e dois elétrons?",
+    "opcoes": [
+     "Porque o boro não forma ligações covalentes, só iônicas com o hidrogênio",
+     "Porque tem elétrons demais para as sete ligações de uma estrutura como a do etano",
+     "Porque só há 12 elétrons de valência, e oito ligações comuns pediriam 16",
+     "Porque o hidrogênio é mais eletronegativo que o boro e não aceita ficar em ponte"
+    ],
+    "certa": 2,
+    "explica": "São 2 × 3 + 6 × 1 = 12 elétrons para oito contatos entre átomos; com dois elétrons por ligação faltariam quatro. As duas pontes B–H–B de três centros e dois elétrons resolvem a falta.",
+    "passo": "qui-inorganica1-10"
+   }
+  ]
+ },
+ "qui-espectroscopia": {
+  "cartas": [
+   {
+    "f": "Qual a condição geral para uma transição aparecer no espectro?",
+    "v": "O momento de transição, a integral ⟨ψf|μ|ψi⟩, precisa ser diferente de zero. Daí saem as regras de seleção de cada técnica.",
+    "passo": "qui-espectroscopia-1"
+   },
+   {
+    "f": "Por que a RMN é pouco sensível?",
+    "v": "A diferença de energia entre os níveis de spin é tão pequena que, a 300 K, as populações diferem só em cerca de uma parte em 10⁵. O sinal vem dessa pequena diferença.",
+    "passo": "qui-espectroscopia-1"
+   },
+   {
+    "f": "Quais as regras de seleção da espectroscopia rotacional pura?",
+    "v": "A molécula precisa ter momento de dipolo permanente, e ΔJ = ±1. As linhas de um rotor rígido ficam igualmente espaçadas de 2B.",
+    "passo": "qui-espectroscopia-2"
+   },
+   {
+    "f": "Como a constante rotacional dá o comprimento de ligação?",
+    "v": "B = h/(8π²cI) e I = μr². Medido B e conhecida a massa reduzida, sai r.",
+    "passo": "qui-espectroscopia-2"
+   },
+   {
+    "f": "Níveis vibracionais com anarmonicidade",
+    "v": "G(v) = ωe(v + ½) − ωexe(v + ½)². Os níveis se aproximam ao subir, e o primeiro harmônico fica um pouco abaixo do dobro da fundamental.",
+    "passo": "qui-espectroscopia-3"
+   },
+   {
+    "f": "Quando um modo normal aparece no infravermelho e quando aparece no Raman?",
+    "v": "No infravermelho, se a vibração muda o momento de dipolo; no Raman, se muda a polarizabilidade. Em moléculas com centro de inversão nenhum modo é ativo nos dois: é a exclusão mútua.",
+    "passo": "qui-espectroscopia-4"
+   },
+   {
+    "f": "Princípio de Franck-Condon",
+    "v": "A transição eletrônica é tão rápida que os núcleos não se movem durante ela. A intensidade de cada banda vibracional depende da sobreposição entre as funções vibracionais dos dois estados.",
+    "passo": "qui-espectroscopia-5"
+   },
+   {
+    "f": "Fluorescência e fosforescência: qual a diferença?",
+    "v": "A fluorescência é emissão de singleto para singleto, permitida e rápida. A fosforescência sai do tripleto, é proibida por spin e por isso é lenta.",
+    "passo": "qui-espectroscopia-5"
+   },
+   {
+    "f": "Bandas de infravermelho que identificam grupos funcionais",
+    "v": "C=O perto de 1715 cm⁻¹; O–H de álcool largo perto de 3300; O–H de ácido muito largo de 2500 a 3300; C≡N perto de 2250 cm⁻¹.",
+    "passo": "qui-espectroscopia-6"
+   },
+   {
+    "f": "Padrão isotópico de cloro e bromo no espectro de massas",
+    "v": "Um Cl dá picos M e M+2 na razão de cerca de 3:1. Um Br dá M e M+2 na razão de cerca de 1:1.",
+    "passo": "qui-espectroscopia-7"
+   },
+   {
+    "f": "Regra do nitrogênio",
+    "v": "Uma molécula com massa nominal ímpar tem número ímpar de átomos de nitrogênio. Com massa par, tem zero ou um número par.",
+    "passo": "qui-espectroscopia-7"
+   },
+   {
+    "f": "Regra n + 1 na RMN de ¹H",
+    "v": "Um sinal acoplado a n hidrogênios vizinhos equivalentes se desdobra em n + 1 linhas. A integral do sinal é proporcional ao número de hidrogênios que ele representa.",
+    "passo": "qui-espectroscopia-8"
+   },
+   {
+    "f": "O que mostram DEPT-135, HSQC e HMBC?",
+    "v": "No DEPT-135, CH e CH₃ ficam positivos, CH₂ negativo, e carbonos sem H somem. O HSQC liga cada H ao carbono em que está, e o HMBC liga H a carbonos a duas ou três ligações.",
+    "passo": "qui-espectroscopia-9"
+   },
+   {
+    "f": "Índice de deficiência de hidrogênio",
+    "v": "IDH = (2C + 2 + N − H − X)/2. Cada anel ou ligação π conta um.",
+    "passo": "qui-espectroscopia-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "A 300 K, qual técnica tem a menor diferença de população entre os níveis da transição e, por isso, é a menos sensível?",
+    "opcoes": [
+     "Absorção no ultravioleta e visível",
+     "Espectroscopia rotacional em micro-ondas",
+     "Infravermelho",
+     "RMN de ¹H"
+    ],
+    "certa": 3,
+    "explica": "A população relativa depende de e^(−ΔE/kT), e a RMN usa frequências de centenas de MHz, com ΔE/kT perto de 10⁻⁵. Na rotacional, com dezenas a centenas de GHz, a diferença já é dezenas a centenas de vezes maior.",
+    "passo": "qui-espectroscopia-1"
+   },
+   {
+    "q": "O CO tem constante rotacional B ≈ 1,93 cm⁻¹. Qual o espaçamento entre linhas vizinhas do espectro rotacional?",
+    "opcoes": [
+     "7,72 cm⁻¹, igual a 4B",
+     "3,86 cm⁻¹, igual a 2B",
+     "Crescente com J, como J(J + 1)",
+     "1,93 cm⁻¹, igual a B"
+    ],
+    "certa": 1,
+    "explica": "As linhas ficam em 2B(J + 1), então vizinhas distam 2B = 3,86 cm⁻¹. São os níveis de energia, BJ(J + 1), que se afastam com J, não as linhas do espectro.",
+    "passo": "qui-espectroscopia-2"
+   },
+   {
+    "q": "O H³⁵Cl tem ωe ≈ 2991 cm⁻¹ e ωexe ≈ 53 cm⁻¹. Onde ficam a fundamental e o primeiro harmônico?",
+    "opcoes": [
+     "2885 e 5664 cm⁻¹",
+     "2885 e 5770 cm⁻¹",
+     "2991 e 5982 cm⁻¹",
+     "2938 e 5770 cm⁻¹"
+    ],
+    "certa": 0,
+    "explica": "Com G(v) = ωe(v + ½) − ωexe(v + ½)², a fundamental é ωe − 2ωexe ≈ 2885 e o harmônico é 2ωe − 6ωexe ≈ 5664 cm⁻¹. Dobrar a fundamental, 5770, ignora que a anarmonicidade cresce com v.",
+    "passo": "qui-espectroscopia-3"
+   },
+   {
+    "q": "Qual modo normal do CO₂ aparece no Raman e não no infravermelho?",
+    "opcoes": [
+     "O estiramento simétrico",
+     "A deformação angular",
+     "O estiramento assimétrico",
+     "Nenhum, porque o CO₂ é apolar"
+    ],
+    "certa": 0,
+    "explica": "O estiramento simétrico não muda o momento de dipolo, mas muda a polarizabilidade; os outros dois mudam o dipolo e aparecem no infravermelho. Ser apolar em equilíbrio não impede que uma vibração crie dipolo.",
+    "passo": "qui-espectroscopia-4"
+   },
+   {
+    "q": "Por que a fluorescência de uma molécula aparece em comprimento de onda maior que a sua absorção?",
+    "opcoes": [
+     "A emissão é proibida por spin, e a molécula perde energia enquanto espera para emitir",
+     "O solvente absorve parte da luz emitida no azul e desloca o pico para o vermelho",
+     "A emissão sai do estado tripleto, que tem energia menor que o singleto excitado",
+     "Relaxação vibracional em S₁ antes da emissão, que termina em níveis excitados de S₀"
+    ],
+    "certa": 3,
+    "explica": "A energia perdida na relaxação vibracional, antes e depois da emissão, faz o fóton emitido ter menos energia que o absorvido. Emissão a partir do tripleto é fosforescência, outro processo.",
+    "passo": "qui-espectroscopia-5"
+   },
+   {
+    "q": "Um espectro de infravermelho tem banda forte em 1715 cm⁻¹ e banda muito larga de 2500 a 3300 cm⁻¹. Qual dos compostos é?",
+    "opcoes": [
+     "Ácido butanoico",
+     "1-butanol",
+     "Butanal",
+     "Acetato de etila"
+    ],
+    "certa": 0,
+    "explica": "A C=O com O–H muito largo, alargado pelos dímeros com ligação de hidrogênio, é a marca do ácido carboxílico. O 1-butanol tem O–H, mas não tem C=O, e o butanal tem C=O com as bandas de C–H de aldeído perto de 2720 e 2820 cm⁻¹, não um O–H.",
+    "passo": "qui-espectroscopia-6"
+   },
+   {
+    "q": "O íon molecular de um composto mostra picos M, M+2 e M+4 na razão 1:2:1. Que halogênios ele tem?",
+    "opcoes": [
+     "Dois Br",
+     "Dois Cl",
+     "Um Br e um Cl",
+     "Um Br"
+    ],
+    "certa": 0,
+    "explica": "Cada Br tem ⁷⁹Br e ⁸¹Br quase meio a meio, e dois Br combinam como (1 + 1)² = 1:2:1. Dois Cl dariam cerca de 9:6:1, e um Br com um Cl, cerca de 3:4:1.",
+    "passo": "qui-espectroscopia-7"
+   },
+   {
+    "q": "Qual o sinal do CH₂ central do 1-bromopropano, CH₃CH₂CH₂Br, na RMN de ¹H, supondo constantes de acoplamento parecidas?",
+    "opcoes": [
+     "Simpleto de 2H",
+     "Sexteto de 2H",
+     "Quarteto de 2H, pelo acoplamento com o CH₃",
+     "Tripleto de 3H"
+    ],
+    "certa": 1,
+    "explica": "O CH₂ central tem 3 + 2 = 5 hidrogênios vizinhos, e com acoplamentos parecidos dá n + 1 = 6 linhas, integrando 2H. Contar só o CH₃ esquece o CH₂ ligado ao Br.",
+    "passo": "qui-espectroscopia-8"
+   },
+   {
+    "q": "No crotonato de etila, CH₃CH=CHCOOCH₂CH₃, que correlação liga o grupo etoxila à carbonila e prova a posição do éster?",
+    "opcoes": [
+     "COSY entre o OCH₂ e o H vinílico",
+     "COSY entre o OCH₂ e o CH₃ do etila",
+     "HSQC entre os H do OCH₂ e o carbono do OCH₂",
+     "HMBC entre os H do OCH₂ e o carbono da C=O"
+    ],
+    "certa": 3,
+    "explica": "Os H do OCH₂ estão a três ligações do carbono da carbonila (H–C–O–C=O), distância que o HMBC detecta. O COSY e o HSQC mostram vizinhanças dentro do etila, mas não atravessam o oxigênio do éster.",
+    "passo": "qui-espectroscopia-9"
+   },
+   {
+    "q": "Um composto tem fórmula C₇H₆O. Qual o índice de deficiência de hidrogênio e qual estrutura ele permite?",
+    "opcoes": [
+     "6, compatível com um anel aromático e duas ligações π",
+     "3, compatível com uma cetona cíclica",
+     "4, compatível com fenol",
+     "5, compatível com benzaldeído"
+    ],
+    "certa": 3,
+    "explica": "IDH = (2 × 7 + 2 − 6)/2 = 5: um anel benzênico conta 4 (anel e três duplas) e a C=O do aldeído conta 1. O valor 4 contaria só o anel benzênico e esqueceria a C=O.",
+    "passo": "qui-espectroscopia-10"
+   }
+  ]
+ },
+ "qui-inorganica2": {
+  "cartas": [
+   {
+    "f": "Que isômeros geométricos têm os complexos octaédricos MA₄B₂ e MA₃B₃?",
+    "v": "MA₄B₂ tem cis e trans. MA₃B₃ tem fac, com os três B em uma face, e mer, com os três B em um meridiano.",
+    "passo": "qui-inorganica2-1"
+   },
+   {
+    "f": "O que é um ligante quelante?",
+    "v": "Um ligante que se prende ao metal por dois ou mais átomos doadores e forma um anel com ele, como a etilenodiamina (en) e o EDTA.",
+    "passo": "qui-inorganica2-1"
+   },
+   {
+    "f": "Como se calcula a energia de estabilização do campo cristalino octaédrico?",
+    "v": "Cada elétron em t₂g vale −0,4Δo e cada elétron em eg vale +0,6Δo. Em spin baixo soma-se o custo de emparelhar elétrons.",
+    "passo": "qui-inorganica2-2"
+   },
+   {
+    "f": "Trecho da série espectroquímica",
+    "v": "I⁻ < Br⁻ < Cl⁻ < F⁻ < H₂O < NH₃ < en < CN⁻ < CO. Os ligantes da direita dão Δ maior.",
+    "passo": "qui-inorganica2-2"
+   },
+   {
+    "f": "Como ligantes π doadores e π aceitadores mudam Δo?",
+    "v": "Os π doadores, como F⁻ e Cl⁻, elevam o t₂g e diminuem Δo. Os π aceitadores, como CO e CN⁻, abaixam o t₂g e aumentam Δo.",
+    "passo": "qui-inorganica2-3"
+   },
+   {
+    "f": "Por que as bandas d-d de complexos octaédricos são fracas?",
+    "v": "Pela regra de Laporte, transições entre orbitais de mesma paridade são proibidas em moléculas com centro de inversão. As bandas de transferência de carga são permitidas e muito mais intensas.",
+    "passo": "qui-inorganica2-4"
+   },
+   {
+    "f": "Momento magnético só de spin",
+    "v": "μ = √(n(n + 2)) μB, com n elétrons desemparelhados. Um, dois, três, quatro e cinco elétrons dão cerca de 1,73, 2,83, 3,87, 4,90 e 5,92 μB.",
+    "passo": "qui-inorganica2-5"
+   },
+   {
+    "f": "O que é mudança de spin em um complexo?",
+    "v": "Quando Δo fica perto da energia de emparelhamento, o complexo passa de spin alto para spin baixo com a temperatura ou a pressão. É comum em Fe(II) d⁶.",
+    "passo": "qui-inorganica2-5"
+   },
+   {
+    "f": "De onde vem o efeito quelato?",
+    "v": "Principalmente da entropia: um ligante bidentado substitui duas moléculas de água e aumenta o número de partículas livres. As entalpias das ligações M–N são parecidas.",
+    "passo": "qui-inorganica2-6"
+   },
+   {
+    "f": "Que íons sofrem distorção de Jahn-Teller forte?",
+    "v": "Os que têm ocupação desigual dos orbitais eg, como d⁹ (Cu²⁺) e d⁴ de spin alto. A distorção tetragonal remove a degenerescência e baixa a energia.",
+    "passo": "qui-inorganica2-6"
+   },
+   {
+    "f": "O que é o efeito trans em complexos quadrado-planares?",
+    "v": "Alguns ligantes tornam lábil o ligante em posição trans a eles. CO e CN⁻ têm efeito trans forte, Cl⁻ intermediário e NH₃ fraco.",
+    "passo": "qui-inorganica2-7"
+   },
+   {
+    "f": "Transferência de elétrons por esfera interna e por esfera externa",
+    "v": "Na esfera interna um ligante faz ponte entre os dois metais durante a transferência. Na externa as esferas de coordenação ficam intactas e o elétron passa entre elas.",
+    "passo": "qui-inorganica2-8"
+   },
+   {
+    "f": "Regra dos 18 elétrons",
+    "v": "Somam-se os elétrons de valência do metal e os doados pelos ligantes. Muitos organometálicos estáveis chegam a 18; Fe(CO)₅ tem 8 + 5 × 2 = 18.",
+    "passo": "qui-inorganica2-9"
+   },
+   {
+    "f": "Adição oxidativa e eliminação redutiva",
+    "v": "Na adição oxidativa o estado de oxidação e o número de coordenação do metal sobem 2, e a contagem de elétrons também. A eliminação redutiva faz o inverso e forma a ligação do produto.",
+    "passo": "qui-inorganica2-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Quantos estereoisômeros tem [CoCl₂(en)₂]⁺?",
+    "opcoes": [
+     "3: o trans e um par de enantiômeros cis",
+     "2: cis e trans",
+     "4: cis e trans, cada um com seu enantiômero",
+     "1, porque a etilenodiamina é simétrica"
+    ],
+    "certa": 0,
+    "explica": "O trans tem plano de simetria e é aquiral; no cis os dois anéis quelato formam uma hélice, e ele existe como par de enantiômeros. O trans não tem enantiômero, por isso 4 é demais.",
+    "passo": "qui-inorganica2-1"
+   },
+   {
+    "q": "Qual a energia de estabilização do campo cristalino de um íon d⁶ octaédrico de spin baixo, sem contar o emparelhamento?",
+    "opcoes": [
+     "−1,2Δo",
+     "−0,6Δo",
+     "−0,4Δo",
+     "−2,4Δo"
+    ],
+    "certa": 3,
+    "explica": "Em spin baixo os seis elétrons ficam em t₂g: 6 × (−0,4Δo) = −2,4Δo. O valor −0,4Δo é o do spin alto, t₂g⁴eg².",
+    "passo": "qui-inorganica2-2"
+   },
+   {
+    "q": "Por que o CO fica no topo da série espectroquímica, apesar de ser neutro e pouco básico?",
+    "opcoes": [
+     "Ele é σ doador fraco, e ligantes σ fracos dão Δo grande pelo campo ligante",
+     "Ele recebe densidade do t₂g em seus π*, o que abaixa o t₂g e aumenta Δo",
+     "Ele tem carga negativa parcial grande no carbono, que repele os orbitais d",
+     "Ele é π doador forte, o que eleva o t₂g e aumenta o desdobramento"
+    ],
+    "certa": 1,
+    "explica": "O campo cristalino, puramente eletrostático, não explica o CO; o campo ligante mostra que a retrodoação π estabiliza o t₂g e alarga o intervalo até o eg. Um π doador faria o oposto e diminuiria Δo.",
+    "passo": "qui-inorganica2-3"
+   },
+   {
+    "q": "No espectro de um complexo d⁸ octaédrico, como o [Ni(H₂O)₆]²⁺, como se obtém Δo?",
+    "opcoes": [
+     "É a energia da banda mais intensa do espectro visível",
+     "É a energia da banda de transferência de carga",
+     "É a energia da banda de menor energia, ³A₂g → ³T₂g",
+     "É a média das energias das três bandas d-d permitidas por spin"
+    ],
+    "certa": 2,
+    "explica": "Para d⁸ octaédrico, a transição ³A₂g → ³T₂g corresponde exatamente a passar um elétron de t₂g para eg, e sua energia é Δo. As outras bandas d-d dependem também do parâmetro de Racah B, e a de transferência de carga não é d-d.",
+    "passo": "qui-inorganica2-4"
+   },
+   {
+    "q": "Qual o momento só de spin de [Fe(H₂O)₆]²⁺ e de [Fe(CN)₆]⁴⁻?",
+    "opcoes": [
+     "0 e 4,90 μB",
+     "2,83 μB e 0",
+     "4,90 μB e 0",
+     "4,90 μB nos dois"
+    ],
+    "certa": 2,
+    "explica": "O Fe²⁺ é d⁶: com a água, de campo fraco, fica em spin alto com 4 elétrons desemparelhados, √24 ≈ 4,90 μB; com o cianeto, de campo forte, fica em spin baixo, t₂g⁶, sem elétrons desemparelhados. A ordem inversa poria a água acima do cianeto na série espectroquímica.",
+    "passo": "qui-inorganica2-5"
+   },
+   {
+    "q": "Por que [Ni(en)₃]²⁺ é muito mais estável que [Ni(NH₃)₆]²⁺?",
+    "opcoes": [
+     "Pela entropia: três en deslocam seis águas e liberam mais partículas",
+     "Pela entalpia: a ligação Ni–N do en é muito mais forte que a do NH₃",
+     "Porque o anel de cinco membros libera energia de tensão ao se fechar no metal",
+     "Porque o en é mais básico que o NH₃, por ter dois nitrogênios doadores"
+    ],
+    "certa": 0,
+    "explica": "As ligações Ni–N são parecidas nos dois complexos, então as entalpias de formação ficam próximas; a diferença vem do ΔS, porque cada en libera duas águas. Um anel de cinco membros com o metal tem pouca tensão, mas não libera energia ao se formar.",
+    "passo": "qui-inorganica2-6"
+   },
+   {
+    "q": "Por que [PtCl₄]²⁻ com duas NH₃ dá o isômero cis, a cisplatina?",
+    "opcoes": [
+     "Porque o Cl⁻ tem efeito trans maior, e a segunda NH₃ entra trans a um Cl⁻",
+     "Porque o isômero cis é termodinamicamente mais estável e é o único que se isola",
+     "Porque o mecanismo é dissociativo, a geometria se perde e o cis predomina por acaso",
+     "Porque a NH₃ tem efeito trans maior que o Cl⁻ e dirige a segunda NH₃ para trans dela"
+    ],
+    "certa": 0,
+    "explica": "Em [PtCl₃(NH₃)]⁻, os dois Cl⁻ que ficam trans entre si são os labilizados, e a segunda NH₃ entra cis à primeira. Se a NH₃ tivesse efeito trans maior, o produto seria o trans, que é o que sai partindo de [Pt(NH₃)₄]²⁺.",
+    "passo": "qui-inorganica2-7"
+   },
+   {
+    "q": "Na reação de [CoCl(NH₃)₅]²⁺ com [Cr(H₂O)₆]²⁺, o produto de cromo é [CrCl(H₂O)₅]²⁺. O que isso indica?",
+    "opcoes": [
+     "Esfera externa, porque os dois complexos mantêm as suas esferas",
+     "Esfera interna, com o Cl⁻ em ponte entre os dois metais",
+     "Substituição dissociativa no cobalto",
+     "O Cr trocou de ligante depois da transferência, por ser lábil"
+    ],
+    "certa": 1,
+    "explica": "O Cl⁻ passa do Co para o Cr junto com o elétron, o que exige uma ponte Co–Cl–Cr. O Cr(III) formado é inerte, então ele não poderia ter pegado o cloreto da solução depois.",
+    "passo": "qui-inorganica2-8"
+   },
+   {
+    "q": "Qual destes complexos tem 16 elétrons de valência, e não 18?",
+    "opcoes": [
+     "Fe(C₅H₅)₂ (ferroceno)",
+     "Ni(CO)₄ (tetracarbonilníquel)",
+     "IrCl(CO)(PPh₃)₂ (Vaska)",
+     "Fe(CO)₅ (pentacarbonilferro)"
+    ],
+    "certa": 2,
+    "explica": "No método iônico, Ir(I) é d⁸ e os quatro ligantes doam 2 cada: 8 + 8 = 16, típico de d⁸ quadrado-planar. Ni(CO)₄, Fe(CO)₅ e o ferroceno têm 18.",
+    "passo": "qui-inorganica2-9"
+   },
+   {
+    "q": "O catalisador de Wilkinson, RhCl(PPh₃)₃, sofre adição oxidativa de H₂. Como mudam o estado de oxidação e a contagem de elétrons do ródio?",
+    "opcoes": [
+     "Rh(I) → Rh(III); de 18 para 20 elétrons",
+     "Rh(I) → Rh(II); de 16 para 17 elétrons",
+     "Rh(III) → Rh(I); de 18 para 16 elétrons",
+     "Rh(I) → Rh(III); de 16 para 18 elétrons"
+    ],
+    "certa": 3,
+    "explica": "O H₂ entra como dois hidretos: o estado de oxidação sobe 2, de Rh(I) d⁸ para Rh(III) d⁶, e a contagem vai de 16 para 18. A volta, Rh(III) → Rh(I), é a eliminação redutiva que libera o alcano.",
+    "passo": "qui-inorganica2-10"
+   }
+  ]
+ },
+ "qui-instrumental": {
+  "cartas": [
+   {
+    "f": "Como a razão sinal-ruído cresce com a média de varreduras?",
+    "v": "Com a raiz do número de varreduras, se o ruído for aleatório. Para dobrar a razão é preciso quadruplicar as varreduras.",
+    "passo": "qui-instrumental-1"
+   },
+   {
+    "f": "O que é o ruído 1/f, ou de cintilação?",
+    "v": "Um ruído que cresce em frequências baixas e por isso atrapalha sinais lentos. Modular o sinal para uma frequência mais alta o contorna.",
+    "passo": "qui-instrumental-1"
+   },
+   {
+    "f": "Lei de Beer",
+    "v": "A = εbc, com A = −log T. A absorbância é proporcional à concentração e ao caminho óptico.",
+    "passo": "qui-instrumental-2"
+   },
+   {
+    "f": "Quais as causas de desvio da lei de Beer?",
+    "v": "Concentrações altas, radiação não monocromática, luz espúria e equilíbrios químicos que mudam a espécie absorvente com a diluição.",
+    "passo": "qui-instrumental-2"
+   },
+   {
+    "f": "Por que a fluorescência costuma ser mais sensível que a absorção?",
+    "v": "Ela mede luz emitida sobre um fundo escuro, e o sinal cresce com a potência da fonte. A absorção mede uma pequena diferença entre duas intensidades grandes.",
+    "passo": "qui-instrumental-3"
+   },
+   {
+    "f": "Equação de Stern-Volmer",
+    "v": "I₀/I = 1 + K_SV[Q]. O gráfico de I₀/I contra a concentração do supressor é reta de inclinação K_SV.",
+    "passo": "qui-instrumental-3"
+   },
+   {
+    "f": "Forno de grafite, chama e ICP-MS: para que serve cada um?",
+    "v": "A chama é rápida e serve para concentrações moderadas; o forno de grafite atomiza toda a amostra e chega a traços de um elemento por vez. O ICP-MS mede dezenas de elementos em traços na mesma corrida.",
+    "passo": "qui-instrumental-4"
+   },
+   {
+    "f": "Inclinação ideal de um eletrodo íon-seletivo",
+    "v": "59,16/z mV por década de atividade a 25 °C, pela equação de Nernst. Para íon de carga 2, cerca de 29,6 mV por década.",
+    "passo": "qui-instrumental-5"
+   },
+   {
+    "f": "Corrente faradaica e corrente capacitiva",
+    "v": "A faradaica vem da oxidação ou redução do analito; a capacitiva vem de carregar a dupla camada do eletrodo. As técnicas de pulso medem depois que a capacitiva decai.",
+    "passo": "qui-instrumental-6"
+   },
+   {
+    "f": "Equação de Randles-Ševčík",
+    "v": "Para um par reversível, a corrente de pico é proporcional a n^(3/2), à área, à concentração, a √D e a √v, a raiz da velocidade de varredura.",
+    "passo": "qui-instrumental-6"
+   },
+   {
+    "f": "Equação da resolução em cromatografia",
+    "v": "Rs = (√N/4)·((α − 1)/α)·(k/(1 + k)): eficiência, seletividade e retenção. A seletividade α é o termo que mais rende.",
+    "passo": "qui-instrumental-7"
+   },
+   {
+    "f": "Equação de van Deemter",
+    "v": "H = A + B/u + C·u: caminhos múltiplos, difusão longitudinal e transferência de massa. A altura de prato é mínima em uma vazão intermediária.",
+    "passo": "qui-instrumental-7"
+   },
+   {
+    "f": "Quando usar cromatografia gasosa, líquida ou eletroforese capilar?",
+    "v": "Gasosa para analitos voláteis e estáveis ao calor; líquida para não voláteis e polares. A eletroforese capilar separa íons pela razão entre carga e tamanho.",
+    "passo": "qui-instrumental-8"
+   },
+   {
+    "f": "Resolução em espectrometria de massas",
+    "v": "R = m/Δm: a massa dividida pela menor diferença de massa que o analisador separa. Separar íons de mesma massa nominal exige alta resolução.",
+    "passo": "qui-instrumental-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Quanto melhora a razão sinal-ruído ao fazer a média de 64 varreduras em vez de uma, com ruído aleatório?",
+    "opcoes": [
+     "32 vezes",
+     "64 vezes",
+     "4 vezes",
+     "8 vezes"
+    ],
+    "certa": 3,
+    "explica": "O sinal soma em proporção a n e o ruído aleatório em proporção a √n, então a razão cresce √64 = 8 vezes. Crescer 64 vezes exigiria um ruído que não se somasse.",
+    "passo": "qui-instrumental-1"
+   },
+   {
+    "q": "Por que se faz a curva de calibração no comprimento de onda de máximo de absorção?",
+    "opcoes": [
+     "Ali ε é maior e quase não varia com λ: mais sensibilidade e menos desvio",
+     "Ali a absorbância não depende do caminho óptico, só da concentração",
+     "Ali a luz espúria é nula, porque toda a luz é absorvida pela amostra",
+     "Ali a lei de Beer vale para qualquer concentração, sem desvio em soluções concentradas"
+    ],
+    "certa": 0,
+    "explica": "No máximo ε é maior e a curva é plana, então a banda de comprimentos de onda que passa pelo monocromador sente quase o mesmo ε. A lei de Beer continua falhando em concentrações altas também no máximo.",
+    "passo": "qui-instrumental-2"
+   },
+   {
+    "q": "Com 0,010 mol/L de supressor, a intensidade de fluorescência cai à metade. Qual a constante de Stern-Volmer?",
+    "opcoes": [
+     "100 L/mol",
+     "0,010 L/mol",
+     "50 L/mol",
+     "200 L/mol"
+    ],
+    "certa": 0,
+    "explica": "I₀/I = 2 = 1 + K_SV × 0,010, então K_SV = 1/0,010 = 100 L/mol. O valor 200 L/mol divide I₀/I inteiro pela concentração, esquecendo o 1 da equação.",
+    "passo": "qui-instrumental-3"
+   },
+   {
+    "q": "Que técnica é adequada para determinar 30 elementos em uma rocha dissolvida?",
+    "opcoes": [
+     "Forno de grafite, por ter o menor limite de detecção entre as técnicas atômicas",
+     "Espectrofotometria no ultravioleta e visível, com um reagente de cor por elemento",
+     "Emissão em plasma ou ICP-MS, que medem muitos elementos por corrida",
+     "Absorção atômica em chama, trocando a lâmpada de cátodo oco para cada elemento"
+    ],
+    "certa": 2,
+    "explica": "O plasma excita ou ioniza todos os elementos ao mesmo tempo, e o espectrômetro lê muitos de uma vez. A absorção atômica, em chama ou forno, mede um elemento por vez com uma lâmpada própria, o que torna 30 elementos muito lento.",
+    "passo": "qui-instrumental-4"
+   },
+   {
+    "q": "Qual a inclinação ideal de um eletrodo seletivo a Ca²⁺ a 25 °C?",
+    "opcoes": [
+     "118,4 mV por década",
+     "19,7 mV por década",
+     "29,6 mV por década",
+     "59,2 mV por década"
+    ],
+    "certa": 2,
+    "explica": "A inclinação de Nernst é 59,16/z mV por década, e com z = 2 dá 29,6. O valor 59,2 vale para íons monovalentes, como o H⁺ do pHmetro.",
+    "passo": "qui-instrumental-5"
+   },
+   {
+    "q": "Em voltametria cíclica de um par reversível, a velocidade de varredura é multiplicada por 4. O que acontece com a corrente de pico?",
+    "opcoes": [
+     "Cai à metade",
+     "Quadruplica",
+     "Não muda",
+     "Dobra"
+    ],
+    "certa": 3,
+    "explica": "Pela equação de Randles-Ševčík a corrente de pico é proporcional a √v, e √4 = 2. A proporcionalidade direta com v vale para espécies adsorvidas, não para o par em solução controlado por difusão.",
+    "passo": "qui-instrumental-6"
+   },
+   {
+    "q": "Com fator de retenção grande, passar a seletividade α de 1,05 para 1,10 muda o número de pratos necessário para Rs = 1,5 em quanto?",
+    "opcoes": [
+     "Cai cerca de 3,6 vezes",
+     "Cai cerca de 1,9 vez",
+     "Cai à metade",
+     "Não muda, porque N só depende da coluna"
+    ],
+    "certa": 0,
+    "explica": "N necessário é proporcional a (α/(α − 1))²: (1,05/0,05)² = 441 e (1,10/0,10)² = 121, uma razão de cerca de 3,6. Esquecer o quadrado dá 21/11 ≈ 1,9.",
+    "passo": "qui-instrumental-7"
+   },
+   {
+    "q": "Que técnica é mais adequada para separar e quantificar açúcares?",
+    "opcoes": [
+     "Cromatografia gasosa com detector de ionização em chama, sem preparo",
+     "Cromatografia líquida com detector ultravioleta em 254 nm",
+     "Cromatografia gasosa com detector de captura de elétrons",
+     "Cromatografia líquida com detector de índice de refração"
+    ],
+    "certa": 3,
+    "explica": "Açúcares não são voláteis e quase não absorvem no ultravioleta, então a cromatografia líquida com detector universal, como o de índice de refração, serve. A gasosa exigiria derivatizar os açúcares antes.",
+    "passo": "qui-instrumental-8"
+   },
+   {
+    "q": "Os íons [M+H]⁺ de C₁₀H₁₂N₂O e C₁₁H₁₂O₂ têm m/z perto de 177 e diferem em 0,0112. Que resolução é necessária para separá-los?",
+    "opcoes": [
+     "Cerca de 1 800",
+     "Cerca de 16 000",
+     "Cerca de 177",
+     "Cerca de 160 000"
+    ],
+    "certa": 1,
+    "explica": "R = m/Δm = 177/0,0112 ≈ 16 000, ao alcance de tempo de voo de alta resolução ou Orbitrap. Um quadrupolo comum, com resolução unitária, não separa os dois.",
+    "passo": "qui-instrumental-9"
+   },
+   {
+    "q": "Dois corantes têm espectros sobrepostos. Por que a calibração por mínimos quadrados parciais prevê melhor que a regressão em um só comprimento de onda?",
+    "opcoes": [
+     "Porque em um só λ há menos variáveis, e modelos com poucas variáveis têm erro maior",
+     "Porque em um só λ o outro corante soma ao sinal, e o PLS usa o espectro todo",
+     "Porque a lei de Beer não vale em um só comprimento de onda quando há dois corantes",
+     "Porque usa mais amostras de calibração, e mais amostras sempre reduzem o erro de previsão"
+    ],
+    "certa": 1,
+    "explica": "Em um λ o sinal mistura os dois corantes, e a curva univariada atribui tudo ao analito, com erro que varia de amostra para amostra. A lei de Beer vale em cada λ; o problema é a interferência, não a lei.",
+    "passo": "qui-instrumental-10"
+   }
+  ]
+ }
+}

@@ -1,0 +1,3319 @@
+{
+ "bio-celular": {
+  "cartas": [
+   {
+    "f": "O que todos os seres vivos partilham?",
+    "v": "Células, hereditariedade, metabolismo e uma história comum de descendência.",
+    "passo": "bio-celular-1"
+   },
+   {
+    "f": "Níveis de organização",
+    "v": "Molécula, célula, tecido, órgão, organismo, população, comunidade, ecossistema e biosfera. Cada nível tem perguntas próprias.",
+    "passo": "bio-celular-1"
+   },
+   {
+    "f": "Por que a barra de escala importa numa imagem de microscópio?",
+    "v": "O aumento da imagem muda com a tela e com a impressão. Só a barra permite medir o tamanho real da célula.",
+    "passo": "bio-celular-2"
+   },
+   {
+    "f": "Microscópio óptico x eletrônico",
+    "v": "O óptico vê células vivas, mas não separa detalhes menores que cerca de 0,2 micrômetro. O eletrônico mostra organelas e membranas, com a amostra fixada.",
+    "passo": "bio-celular-2"
+   },
+   {
+    "f": "Procarioto x eucarioto",
+    "v": "Bactérias e arqueias não têm núcleo nem organelas com membrana. Plantas, animais, fungos e protistas têm núcleo.",
+    "passo": "bio-celular-3"
+   },
+   {
+    "f": "Teoria endossimbiótica",
+    "v": "Mitocôndrias e cloroplastos descendem de bactérias que passaram a viver dentro de outra célula. Têm DNA circular, ribossomos de tipo bacteriano, membrana dupla e se dividem por fissão.",
+    "passo": "bio-celular-3"
+   },
+   {
+    "f": "Transporte passivo x ativo",
+    "v": "No passivo, por difusão ou canal, o soluto desce o gradiente e o fluxo líquido para no equilíbrio. No ativo, uma bomba gasta energia e move o soluto contra o gradiente.",
+    "passo": "bio-celular-4"
+   },
+   {
+    "f": "Como uma proteína chega ao compartimento certo?",
+    "v": "Por um sinal de endereço na própria sequência de aminoácidos, ou viajando dentro de vesículas entre retículo, Golgi e membrana.",
+    "passo": "bio-celular-5"
+   },
+   {
+    "f": "Onde se acumulam os prótons na mitocôndria e no cloroplasto?",
+    "v": "Na mitocôndria, no espaço entre as membranas; no cloroplasto, dentro do tilacoide. Nos dois, voltam pela ATP-sintase e fabricam ATP.",
+    "passo": "bio-celular-6"
+   },
+   {
+    "f": "Os três filamentos do citoesqueleto",
+    "v": "Actina, microtúbulos e filamentos intermediários. Motores como miosina, cinesina e dineína andam sobre actina e microtúbulos gastando ATP.",
+    "passo": "bio-celular-7"
+   },
+   {
+    "f": "Por que o mesmo sinal tem efeitos diferentes em células diferentes?",
+    "v": "O efeito depende do receptor e da maquinaria de cada célula. A adrenalina libera glicose no fígado e acelera o coração.",
+    "passo": "bio-celular-8"
+   },
+   {
+    "f": "Proto-oncogene x supressor de tumor",
+    "v": "O proto-oncogene vira oncogene com ganho de função numa só cópia, como um acelerador travado. O supressor de tumor, como o p53, causa problema quando perde as duas cópias, como um freio quebrado.",
+    "passo": "bio-celular-9"
+   },
+   {
+    "f": "Os quatro tecidos animais",
+    "v": "Epitelial, conjuntivo, muscular e nervoso. O epitélio tem células coladas sobre uma lâmina basal; o conjuntivo tem muita matriz entre as células.",
+    "passo": "bio-celular-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um estudante supõe que uma planta de vaso cresce mais perto da janela por causa da luz. Que observação derrubaria essa hipótese?",
+    "opcoes": [
+     "Um segundo vaso também crescer mais perto da janela.",
+     "A planta ficar verde nos dois lugares.",
+     "Plantas iguais crescerem igual perto e longe da janela, com a mesma rega e a mesma temperatura.",
+     "A planta perto da janela ter mais folhas, mas também receber mais água e ficar num lugar mais quente que a outra."
+    ],
+    "certa": 2,
+    "explica": "Uma hipótese cai diante de um resultado que ela proíbe: se a luz importa, plantas com tudo igual menos a distância da janela deveriam crescer diferente. Mais folhas com mais água não derruba nada, só mistura duas causas.",
+    "passo": "bio-celular-1"
+   },
+   {
+    "q": "Numa foto de microscópio, a barra de escala de 10 μm mede 2 cm, e uma célula mede 6 cm. Qual o tamanho real da célula?",
+    "opcoes": [
+     "60 μm",
+     "12 μm",
+     "3 μm",
+     "30 μm"
+    ],
+    "certa": 3,
+    "explica": "A célula tem 3 vezes o comprimento da barra, então mede 3 × 10 μm = 30 μm. Quem responde 60 μm multiplicou os 6 cm pela escala sem dividir pelo tamanho da barra.",
+    "passo": "bio-celular-2"
+   },
+   {
+    "q": "Qual evidência mais favorece que a mitocôndria descende de uma bactéria, e não de uma dobra da membrana da própria célula?",
+    "opcoes": [
+     "A membrana da mitocôndria é feita de fosfolipídios.",
+     "A mitocôndria fica no citoplasma, perto do núcleo, e se move junto com as correntes do citoplasma da célula.",
+     "A mitocôndria tem DNA circular próprio e ribossomos parecidos com os de bactérias.",
+     "A mitocôndria produz ATP, como muitas bactérias."
+    ],
+    "certa": 2,
+    "explica": "Uma dobra da membrana não traria genoma nem ribossomos próprios; DNA circular e ribossomos de tipo bacteriano só se explicam por uma origem bacteriana. Produzir ATP não distingue as hipóteses, porque a célula poderia ter montado essa função sozinha.",
+    "passo": "bio-celular-3"
+   },
+   {
+    "q": "Um soluto atravessa a membrana em três casos: difusão simples, canal e bomba. Em qual caso a concentração dentro da célula pode ficar maior que fora e continuar subindo?",
+    "opcoes": [
+     "Só pela bomba, porque ela gasta energia.",
+     "Só por difusão simples, que não gasta nada.",
+     "Só pelo canal, porque ele é seletivo para o soluto.",
+     "Pelo canal e pela bomba, porque os dois são proteínas."
+    ],
+    "certa": 0,
+    "explica": "Difusão e canal são passivos: o fluxo líquido para quando as concentrações se igualam. Só a bomba, gastando ATP, move o soluto contra o gradiente; ser proteína ou ser seletivo não basta.",
+    "passo": "bio-celular-4"
+   },
+   {
+    "q": "A insulina é uma proteína secretada. Se o peptídeo-sinal que a leva ao retículo endoplasmático for removido do gene, o que se espera?",
+    "opcoes": [
+     "Ela é secretada normalmente, por outra via de saída.",
+     "Ela é fabricada no citosol e não é secretada.",
+     "Ela não é fabricada, porque o ribossomo não começa a tradução.",
+     "Ela vai para o núcleo, levada por outro sinal."
+    ],
+    "certa": 1,
+    "explica": "Sem o sinal, o ribossomo termina a proteína no citosol, fora da via retículo, Golgi e vesícula, e ela não sai da célula. A tradução começa normalmente, porque o sinal só indica o endereço.",
+    "passo": "bio-celular-5"
+   },
+   {
+    "q": "O que a mitocôndria e o cloroplasto têm em comum na produção de ATP?",
+    "opcoes": [
+     "Os dois bombeiam prótons através de uma membrana e os deixam voltar pela ATP-sintase.",
+     "Os dois acumulam prótons no estroma, o espaço interno da organela, e os usam ali para fabricar ATP.",
+     "Os dois quebram água para obter elétrons e com eles bombeiam prótons para dentro da organela.",
+     "Os dois fabricam ATP no citosol, fora da organela."
+    ],
+    "certa": 0,
+    "explica": "O mecanismo comum é o gradiente de prótons que volta pela ATP-sintase. Só o cloroplasto quebra água, e nele os prótons se acumulam dentro do tilacoide, não no estroma.",
+    "passo": "bio-celular-6"
+   },
+   {
+    "q": "Uma cinesina anda a 1 μm por segundo. Quanto tempo leva para percorrer um axônio de 1 metro?",
+    "opcoes": [
+     "Cerca de 12 dias.",
+     "Cerca de 1 ano inteiro.",
+     "Cerca de 3 horas e meia.",
+     "Cerca de 17 minutos."
+    ],
+    "certa": 0,
+    "explica": "Um metro tem um milhão de micrômetros, logo leva um milhão de segundos, cerca de 11,6 dias. Por difusão livre levaria anos, e por isso o neurônio depende do transporte por motores.",
+    "passo": "bio-celular-7"
+   },
+   {
+    "q": "Na cascata da adrenalina no fígado, por que poucas moléculas de hormônio liberam muita glicose?",
+    "opcoes": [
+     "Porque uma molécula de adrenalina se liga a centenas de receptores ao mesmo tempo.",
+     "Porque cada enzima ativada ativa muitas moléculas da etapa seguinte.",
+     "Porque, depois de ativado, o receptor nunca mais é desligado pela célula.",
+     "Porque cada molécula de adrenalina entra na célula e é convertida em glicose."
+    ],
+    "certa": 1,
+    "explica": "A amplificação vem das etapas enzimáticas: um receptor ativa várias proteínas G, cada adenilato ciclase faz muito AMP cíclico, e assim por diante. A adrenalina não entra na célula, e o sinal é desligado, por exemplo pela degradação do AMP cíclico.",
+    "passo": "bio-celular-8"
+   },
+   {
+    "q": "Uma pessoa herda uma cópia mutada de um gene supressor de tumor. Por que o risco de câncer aumenta, se a cópia normal ainda funciona?",
+    "opcoes": [
+     "Porque a cópia mutada é dominante e, sozinha, faz a célula se dividir sem parar desde o nascimento.",
+     "Porque a cópia mutada fabrica uma proteína que desliga a cópia normal em todas as células.",
+     "Porque basta uma nova mutação na outra cópia, numa célula qualquer, para perder o freio.",
+     "Porque o gene só funciona quando há duas cópias normais."
+    ],
+    "certa": 2,
+    "explica": "Na célula, o supressor de tumor só deixa de agir quando as duas cópias estão alteradas, e quem já herdou uma depende de um só golpe a mais. Ganho de função numa cópia é o modo de agir do oncogene, não do supressor.",
+    "passo": "bio-celular-9"
+   },
+   {
+    "q": "Numa lâmina de intestino, como distinguir o epitélio do conjuntivo logo abaixo?",
+    "opcoes": [
+     "O epitélio é rico em vasos sanguíneos, que o nutrem por dentro, e o conjuntivo logo abaixo não tem nenhum vaso.",
+     "O epitélio é feito de fibras e o conjuntivo, de células.",
+     "O epitélio tem células coladas sobre uma lâmina basal; o conjuntivo, células esparsas em muita matriz.",
+     "O epitélio fica sempre embaixo e o conjuntivo, na superfície."
+    ],
+    "certa": 2,
+    "explica": "Epitélio é uma camada de células justapostas sobre a lâmina basal, sem vasos; o conjuntivo tem poucas células espalhadas em matriz com fibras e vasos. A opção que põe vasos no epitélio inverte os dois.",
+    "passo": "bio-celular-10"
+   }
+  ]
+ },
+ "bio-genetica": {
+  "cartas": [
+   {
+    "f": "Mitose x meiose",
+    "v": "A mitose dá duas células iguais à mãe. A meiose dá quatro células com metade dos cromossomos, um de cada par, em combinações novas.",
+    "passo": "bio-genetica-1"
+   },
+   {
+    "f": "Quantos tipos de gameta sem recombinação?",
+    "v": "2ⁿ, em que n é o número de pares de cromossomos com homólogos diferentes. Com dois pares, quatro tipos.",
+    "passo": "bio-genetica-1"
+   },
+   {
+    "f": "Lei da segregação",
+    "v": "Cada caráter depende de dois fatores, que se separam nos gametas. Do cruzamento de dois heterozigotos sai a razão 3:1.",
+    "passo": "bio-genetica-2"
+   },
+   {
+    "f": "Segregação independente",
+    "v": "Genes em cromossomos diferentes vão para os gametas de modo independente. Do cruzamento de dois duplo-heterozigotos sai 9:3:3:1.",
+    "passo": "bio-genetica-3"
+   },
+   {
+    "f": "Para que serve o qui-quadrado num cruzamento?",
+    "v": "Mede se o desvio entre o observado e o esperado cabe no acaso. Um valor grande diante dos graus de liberdade sugere outra causa.",
+    "passo": "bio-genetica-3"
+   },
+   {
+    "f": "Epistasia",
+    "v": "O efeito de um gene esconde o de outro. A razão 9:3:3:1 vira, por exemplo, 9:3:4 ou 9:7.",
+    "passo": "bio-genetica-4"
+   },
+   {
+    "f": "Alelos múltiplos e codominância",
+    "v": "Um gene pode ter mais de dois alelos na população, como no sistema ABO. Na codominância os dois alelos aparecem no heterozigoto, como no tipo AB.",
+    "passo": "bio-genetica-4"
+   },
+   {
+    "f": "Por que um caráter recessivo ligado ao X aparece mais em machos?",
+    "v": "O macho tem um só X, então o alelo recessivo nele sempre se manifesta. A fêmea precisa de duas cópias.",
+    "passo": "bio-genetica-5"
+   },
+   {
+    "f": "Frequência de recombinação e mapa",
+    "v": "Quanto mais longe dois genes no cromossomo, mais vezes um crossing-over os separa. 1% de recombinantes vale 1 unidade de mapa.",
+    "passo": "bio-genetica-6"
+   },
+   {
+    "f": "Não disjunção",
+    "v": "Um par de cromossomos, ou de cromátides, não se separa na meiose. Saem gametas com um cromossomo a mais ou a menos.",
+    "passo": "bio-genetica-7"
+   },
+   {
+    "f": "Poliploidia em plantas",
+    "v": "Conjuntos extras de cromossomos são comuns em plantas e originaram várias espécies cultivadas. A banana comum é triploide e quase não forma gametas viáveis, por isso não tem sementes.",
+    "passo": "bio-genetica-7"
+   },
+   {
+    "f": "O que a genética humana usa no lugar de cruzamentos?",
+    "v": "Heredogramas de famílias, estudos de populações e genomas. Com eles se deduz o modo de herança.",
+    "passo": "bio-genetica-8"
+   },
+   {
+    "f": "Cor autodeclarada e ancestralidade",
+    "v": "No Brasil, a cor que a pessoa declara prevê mal a ancestralidade medida no genoma. Raça, no uso cotidiano, descreve mal a variação genética humana.",
+    "passo": "bio-genetica-8"
+   },
+   {
+    "f": "Herdabilidade",
+    "v": "Fração da variação de um caráter, numa população e num ambiente, que se deve a diferenças genéticas. Não vale para um indivíduo nem explica a diferença entre grupos.",
+    "passo": "bio-genetica-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um organismo tem dois pares de cromossomos, com alelos diferentes em cada homólogo. Sem recombinação, quantos tipos de gameta ele pode formar?",
+    "opcoes": [
+     "4",
+     "16, quatro por par",
+     "2, um por par",
+     "8, dois por cromossomo"
+    ],
+    "certa": 0,
+    "explica": "Cada par se orienta na meiose de forma independente do outro, dando 2 × 2 = 4 combinações. A resposta 8 seria a de três pares.",
+    "passo": "bio-genetica-1"
+   },
+   {
+    "q": "Mendel cruzou entre si plantas F1 de semente amarela, heterozigotas. De 8.000 sementes, quantas verdes se esperam?",
+    "opcoes": [
+     "2.000",
+     "4.000, metade do total",
+     "1.000, um oitavo",
+     "6.000, as amarelas"
+    ],
+    "certa": 0,
+    "explica": "Aa × Aa dá 1/4 de aa, e verde é o recessivo: 8.000 / 4 = 2.000. 6.000 é o número esperado de amarelas.",
+    "passo": "bio-genetica-2"
+   },
+   {
+    "q": "Mendel contou 315, 101, 108 e 32 sementes, contra a razão esperada de 9:3:3:1. O qui-quadrado dá cerca de 0,47, com 3 graus de liberdade (valor crítico de 7,8 a 5%). Que conclusão é correta?",
+    "opcoes": [
+     "Os dados se afastam de 9:3:3:1, e os genes devem estar ligados.",
+     "Os dados provam que a razão é exatamente 9:3:3:1.",
+     "O valor é tão baixo que mostra fraude nos dados.",
+     "O desvio é compatível com o acaso, e os dados não contrariam a segregação independente."
+    ],
+    "certa": 3,
+    "explica": "0,47 está muito abaixo de 7,8, então o desvio cabe no acaso e a hipótese não é rejeitada. Não rejeitar não é provar: o teste nunca mostra que a razão é exata.",
+    "passo": "bio-genetica-3"
+   },
+   {
+    "q": "Em cães labradores, um gene define pigmento preto (B) ou marrom (bb), e outro decide se o pigmento é depositado no pelo (E) ou não (ee, amarelo). Do cruzamento BbEe × BbEe, que razão se espera entre preto, marrom e amarelo?",
+    "opcoes": [
+     "9:3:4",
+     "9:7",
+     "12:3:1",
+     "9:3:3:1"
+    ],
+    "certa": 0,
+    "explica": "B_E_ é preto (9), bbE_ é marrom (3), e todo ee é amarelo, juntando 3 + 1 = 4. 9:3:3:1 seria o caso sem epistasia, em que os ee formariam duas classes visíveis.",
+    "passo": "bio-genetica-4"
+   },
+   {
+    "q": "Num heredograma, um caráter raro aparece em filhos e filhas de pais que não o têm, e os pais são primos. Que modo de herança é mais provável?",
+    "opcoes": [
+     "Ligado ao cromossomo Y",
+     "Autossômico dominante",
+     "Ligado ao cromossomo X, dominante",
+     "Autossômico recessivo"
+    ],
+    "certa": 3,
+    "explica": "Pais sem o caráter com filhos afetados indicam um alelo recessivo que os dois carregavam, e a consanguinidade aumenta essa chance; afetar os dois sexos aponta autossomo. Dominante exigiria que um dos pais tivesse o caráter.",
+    "passo": "bio-genetica-8"
+   },
+   {
+    "q": "Uma fêmea de drosófila de olhos vermelhos, filha de pai de olhos brancos, cruza com um macho de olhos brancos. O gene está no X e branco é recessivo. Que fração das filhas terá olhos brancos?",
+    "opcoes": [
+     "Todas",
+     "Nenhuma",
+     "1/2",
+     "1/4"
+    ],
+    "certa": 2,
+    "explica": "A fêmea é heterozigota (X⁺Xʷ), porque recebeu Xʷ do pai, e o macho passa Xʷ a todas as filhas. Metade delas recebe Xʷ da mãe e fica XʷXʷ; responder nenhuma esquece que o pai dá o seu X a toda filha.",
+    "passo": "bio-genetica-5"
+   },
+   {
+    "q": "Num cruzamento-teste, os genes A e B dão 8% de recombinantes, B e C dão 5%, e A e C dão 13%. Qual a ordem dos genes no cromossomo?",
+    "opcoes": [
+     "A–B–C",
+     "Não dá para saber sem um quarto gene",
+     "B–A–C, com A no meio",
+     "A–C–B, com C no meio"
+    ],
+    "certa": 0,
+    "explica": "A maior distância (13) fica entre os genes das pontas, A e C, e 8 + 5 = 13 põe B no meio. Se A estivesse no meio, a distância A–C seria menor que B–C.",
+    "passo": "bio-genetica-6"
+   },
+   {
+    "q": "Por que, entre genes distantes, a frequência de recombinação medida fica menor que a soma das distâncias dos trechos intermediários?",
+    "opcoes": [
+     "Porque a recombinação só acontece na mitose.",
+     "Porque dois crossing-overs entre os genes devolvem a combinação original e não aparecem como recombinantes.",
+     "Porque genes distantes ficam em cromossomos diferentes.",
+     "Porque os gametas recombinantes morrem mais."
+    ],
+    "certa": 1,
+    "explica": "Um número par de trocas entre dois genes recompõe a combinação dos pais, e esses eventos não são contados. Genes em cromossomos diferentes dariam 50% de recombinantes, não um valor menor que a soma.",
+    "passo": "bio-genetica-6"
+   },
+   {
+    "q": "Numa não disjunção na primeira divisão da meiose, que gametas resultam para aquele cromossomo?",
+    "opcoes": [
+     "Quatro com o cromossomo a mais.",
+     "Dois normais, um com o cromossomo a mais e um com ele a menos.",
+     "Dois com o cromossomo a mais e dois com ele a menos.",
+     "Todos normais, porque a segunda divisão corrige o erro."
+    ],
+    "certa": 2,
+    "explica": "Se os homólogos não se separam na primeira divisão, uma célula leva os dois e a outra nenhum, e a segunda divisão só reparte esse erro: dois n+1 e dois n−1. Dois normais é o resultado da não disjunção na segunda divisão.",
+    "passo": "bio-genetica-7"
+   },
+   {
+    "q": "Num rebanho, a inclinação da regressão da produção de leite das filhas sobre a das mães é 0,15. Qual a estimativa da herdabilidade?",
+    "opcoes": [
+     "0,85, o que falta para 1",
+     "0,30",
+     "0,15, a própria inclinação",
+     "0,075"
+    ],
+    "certa": 1,
+    "explica": "A filha recebe só metade dos genes da mãe, então a inclinação sobre um só genitor estima metade da herdabilidade: 2 × 0,15 = 0,30. Usar 0,15 direto só valeria para a regressão sobre a média dos dois genitores.",
+    "passo": "bio-genetica-9"
+   }
+  ]
+ },
+ "bio-molecular": {
+  "cartas": [
+   {
+    "f": "O experimento de Avery, MacLeod e McCarty",
+    "v": "O extrato de pneumococos mortos transformava bactérias inofensivas em virulentas. Só a enzima que destrói DNA eliminava o efeito.",
+    "passo": "bio-molecular-1"
+   },
+   {
+    "f": "O que mostrou o experimento com vírus de bactérias marcados?",
+    "v": "O fósforo radioativo, que marca o DNA, entrava na bactéria; o enxofre, que marca a proteína, ficava fora. O que o vírus injeta é DNA.",
+    "passo": "bio-molecular-1"
+   },
+   {
+    "f": "Pareamento de bases",
+    "v": "A pareia com T e G com C, por pontes de hidrogênio. Cada fita define a sequência da outra.",
+    "passo": "bio-molecular-2"
+   },
+   {
+    "f": "Cromatina e expressão gênica",
+    "v": "Nos eucariotos, o DNA se enrola em histonas. Regiões muito compactadas costumam ser pouco transcritas.",
+    "passo": "bio-molecular-2"
+   },
+   {
+    "f": "Replicação semiconservativa",
+    "v": "Cada nova dupla hélice tem uma fita antiga e uma nova. O experimento de Meselson e Stahl, com nitrogênio pesado e leve, confirmou o modelo.",
+    "passo": "bio-molecular-3"
+   },
+   {
+    "f": "Fita contínua e fita descontínua",
+    "v": "A DNA-polimerase só alonga no sentido 5' → 3'. Uma fita é copiada de forma contínua e a outra em fragmentos de Okazaki.",
+    "passo": "bio-molecular-3"
+   },
+   {
+    "f": "Tipos de mutação pontual",
+    "v": "A silenciosa não muda o aminoácido, a de sentido trocado muda um, e a sem sentido cria um códon de parada. Inserir uma base desloca o quadro de leitura.",
+    "passo": "bio-molecular-4"
+   },
+   {
+    "f": "Splicing alternativo",
+    "v": "Os íntrons são retirados e os éxons podem ser unidos de mais de um jeito. Assim um gene dá várias proteínas.",
+    "passo": "bio-molecular-5"
+   },
+   {
+    "f": "Código genético",
+    "v": "Cada trinca de bases, o códon, indica um aminoácido ou o fim da proteína. O código é redundante e quase igual em todos os seres vivos.",
+    "passo": "bio-molecular-6"
+   },
+   {
+    "f": "Operon lac",
+    "v": "Sem lactose, o repressor bloqueia a transcrição, e a lactose o desliga. Sem glicose, o complexo CAP-AMPc estimula a transcrição.",
+    "passo": "bio-molecular-7"
+   },
+   {
+    "f": "Como um neurônio e uma célula do fígado diferem com o mesmo genoma?",
+    "v": "Usam partes diferentes dele. Fatores de transcrição, marcas na cromatina e pequenos RNAs decidem quais genes são lidos.",
+    "passo": "bio-molecular-8"
+   },
+   {
+    "f": "PCR",
+    "v": "Ciclos de desnaturação, ligação dos primers e extensão por uma polimerase resistente ao calor. Em teoria, cada ciclo dobra o número de cópias.",
+    "passo": "bio-molecular-9"
+   },
+   {
+    "f": "Edição com CRISPR-Cas9",
+    "v": "Um RNA-guia leva a enzima Cas9 a um trecho complementar do DNA, onde ela corta. O reparo do corte altera ou insere sequência.",
+    "passo": "bio-molecular-9"
+   },
+   {
+    "f": "BLAST",
+    "v": "Compara uma sequência com as depositadas em bancos públicos e lista as mais parecidas, com a porcentagem de identidade.",
+    "passo": "bio-molecular-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Avery e colegas trataram o extrato que transformava pneumococos com protease, RNase e DNase, uma de cada vez. Que resultado apontou o DNA como o princípio transformante?",
+    "opcoes": [
+     "A transformação sumiu só com a protease.",
+     "A transformação sumiu só com a DNase.",
+     "A transformação sumiu com a RNase e com a DNase.",
+     "A transformação continuou com as três enzimas."
+    ],
+    "certa": 1,
+    "explica": "Se só destruir o DNA elimina o efeito, é o DNA que transforma. Sumir com a protease apontaria para proteína, a aposta da época.",
+    "passo": "bio-molecular-1"
+   },
+   {
+    "q": "Uma molécula de DNA de fita dupla tem 30% de adenina. Qual a porcentagem de guanina?",
+    "opcoes": [
+     "30%, igual à adenina",
+     "20%",
+     "70%, o que sobra da adenina",
+     "40%, somando G e C"
+    ],
+    "certa": 1,
+    "explica": "A pareia com T, então T = 30% e A + T = 60%; os 40% restantes se dividem entre G e C, 20% cada. 30% repete o valor de A sem considerar o pareamento.",
+    "passo": "bio-molecular-2"
+   },
+   {
+    "q": "Bactérias crescidas em nitrogênio pesado passam para meio leve. Pelo modelo semiconservativo, que bandas aparecem depois de duas gerações?",
+    "opcoes": [
+     "Uma banda pesada e outra leve, separadas.",
+     "Uma banda única, entre a intermediária e a leve.",
+     "Metade intermediária e metade leve.",
+     "Só uma banda intermediária, como antes."
+    ],
+    "certa": 2,
+    "explica": "Na primeira geração toda molécula é híbrida; na segunda, cada híbrida dá uma híbrida e uma leve. Uma banda única entre a intermediária e a leve é a previsão do modelo dispersivo.",
+    "passo": "bio-molecular-3"
+   },
+   {
+    "q": "Por que uma das fitas é copiada aos pedaços na replicação?",
+    "opcoes": [
+     "Porque a helicase só abre a dupla hélice em trechos curtos.",
+     "Porque as polimerases só alongam no sentido 5' → 3', e as fitas são antiparalelas.",
+     "Porque a fita descontínua tem mais erros e precisa ser revisada.",
+     "Porque uma das fitas é de RNA."
+    ],
+    "certa": 1,
+    "explica": "Com as fitas antiparalelas, a polimerase só acompanha a forquilha numa delas; na outra, recomeça a cada trecho e forma fragmentos de Okazaki. Abrir a hélice em trechos curtos afetaria as duas fitas por igual.",
+    "passo": "bio-molecular-3"
+   },
+   {
+    "q": "A sequência ATG GAA TTC TGG TAA codifica Met-Glu-Phe-Trp e para. Que troca é uma mutação sem sentido?",
+    "opcoes": [
+     "TGG → TGA",
+     "GAA → GAG (fim do códon)",
+     "GAA → GTA (meio do códon)",
+     "TTC → TTT (troca na terceira base)"
+    ],
+    "certa": 0,
+    "explica": "TGA é códon de parada, então a proteína termina antes do Trp. GAA → GTA troca Glu por Val, mutação de sentido trocado; GAG e TTT mantêm o aminoácido.",
+    "passo": "bio-molecular-4"
+   },
+   {
+    "q": "A partir de uma só molécula, quantas cópias uma PCR perfeita daria depois de 30 ciclos?",
+    "opcoes": [
+     "60 cópias, 2 por ciclo (2 × 30)",
+     "2³⁰, cerca de 1 bilhão",
+     "900 cópias, 30 por ciclo (30 × 30)",
+     "Cerca de 30 mil (1.000 por ciclo)"
+    ],
+    "certa": 1,
+    "explica": "Cada ciclo dobra o número, então são 2³⁰ ≈ 1,07 bilhão. Na prática se obtém menos, porque os reagentes se esgotam e a eficiência fica abaixo de 100%.",
+    "passo": "bio-molecular-9"
+   },
+   {
+    "q": "Um gene tem quatro éxons, e o segundo e o terceiro podem ser incluídos ou não. Quantos mRNAs maduros diferentes são possíveis, mantendo a ordem dos éxons?",
+    "opcoes": [
+     "3, um a menos que os éxons",
+     "2, com ou sem os opcionais juntos",
+     "6 (pares de éxons, 4 escolhe 2)",
+     "4"
+    ],
+    "certa": 3,
+    "explica": "Cada éxon opcional entra ou não, então são 2 × 2 = 4 combinações: 1-2-3-4, 1-2-4, 1-3-4 e 1-4. Responder 3 esquece o caso em que os dois opcionais saem juntos.",
+    "passo": "bio-molecular-5"
+   },
+   {
+    "q": "Por que a cópia em DNA de um mRNA humano, posta numa bactéria, pode produzir a proteína humana correta?",
+    "opcoes": [
+     "Porque o ribossomo bacteriano lê seis bases de cada vez.",
+     "Porque o código genético é quase o mesmo em todos os seres vivos.",
+     "Porque cada aminoácido tem um só códon.",
+     "Porque bactérias retiram íntrons como as células humanas."
+    ],
+    "certa": 1,
+    "explica": "A bactéria lê os mesmos códons com o mesmo significado, então traduz a mensagem humana igual. Ela não retira íntrons, por isso se usa a cópia do mRNA, que já não os tem.",
+    "passo": "bio-molecular-6"
+   },
+   {
+    "q": "Uma bactéria está num meio com lactose e glicose. O que acontece com o operon lac?",
+    "opcoes": [
+     "Expressão baixa, porque com glicose o CAP-AMPc não estimula a transcrição.",
+     "Nenhuma expressão, porque o repressor continua ligado ao operador enquanto houver glicose no meio.",
+     "Expressão alta, porque a lactose presente basta para soltar o repressor do operador.",
+     "Expressão alta, porque a glicose ativa o operon."
+    ],
+    "certa": 0,
+    "explica": "A lactose tira o repressor, mas com glicose presente o AMPc fica baixo e o CAP não ajuda a polimerase, então a expressão é fraca. Dizer que o repressor está ligado ignora que a lactose o desliga.",
+    "passo": "bio-molecular-7"
+   },
+   {
+    "q": "Por BLAST, a beta-globina humana é mais parecida com a do chimpanzé, depois a do camundongo, depois a da galinha e por fim a de um peixe. O que essa ordem permite dizer?",
+    "opcoes": [
+     "Que o peixe é o ancestral dos outros animais da lista, e os demais descendem dele em sequência.",
+     "Que o ser humano descende do chimpanzé.",
+     "Que essa ordem, sozinha, já prova a árvore inteira dos vertebrados, sem precisar de outros genes nem de fósseis.",
+     "Que a ordem combina com o parentesco esperado, mas um só gene não basta para provar a árvore."
+    ],
+    "certa": 3,
+    "explica": "Semelhança maior com parentes mais próximos é o que a descendência comum prevê, mas taxas diferentes de mudança num só gene podem enganar. Peixe e chimpanzé vivos não são ancestrais de ninguém; são parentes.",
+    "passo": "bio-molecular-10"
+   }
+  ]
+ },
+ "bio-bioestatistica": {
+  "cartas": [
+   {
+    "f": "Unidade amostral",
+    "v": "A unidade medida de forma independente e à qual o tratamento se aplica. Defini-la antes da coleta evita a maior parte dos erros de análise.",
+    "passo": "bio-bioestatistica-1"
+   },
+   {
+    "f": "Tipos de variável",
+    "v": "Contínua, discreta (contagem) ou categórica. O tipo da resposta e do preditor já indica quase toda a estatística a usar.",
+    "passo": "bio-bioestatistica-1"
+   },
+   {
+    "f": "Planilha organizada",
+    "v": "Uma linha por observação e uma coluna por variável. Assim o R e qualquer planilha leem os dados sem conserto.",
+    "passo": "bio-bioestatistica-2"
+   },
+   {
+    "f": "Por que rodar o script de novo do zero?",
+    "v": "Para garantir que a análise se reproduz só com os dados e o código, sem passos feitos à mão.",
+    "passo": "bio-bioestatistica-2"
+   },
+   {
+    "f": "Por que mostrar os pontos, e não só barras?",
+    "v": "Barras com média e erro escondem grupos, valores extremos e o tamanho da amostra. Os pontos mostram a distribuição real.",
+    "passo": "bio-bioestatistica-3"
+   },
+   {
+    "f": "Pseudorrepetição",
+    "v": "Tratar como repetições medidas que não são independentes. Dez folhas da mesma planta não são dez plantas.",
+    "passo": "bio-bioestatistica-4"
+   },
+   {
+    "f": "Os três pilares do delineamento",
+    "v": "Aleatorização, repetição e controle. Juntos, separam o efeito que interessa do resto.",
+    "passo": "bio-bioestatistica-4"
+   },
+   {
+    "f": "Desvio-padrão x erro-padrão",
+    "v": "O desvio-padrão mede a variação entre indivíduos. O erro-padrão, DP/√n, mede a incerteza da média e encolhe com amostras maiores.",
+    "passo": "bio-bioestatistica-5"
+   },
+   {
+    "f": "Intervalo de confiança de 95%",
+    "v": "Se o estudo se repetisse muitas vezes, cerca de 95% dos intervalos construídos assim conteriam o valor verdadeiro.",
+    "passo": "bio-bioestatistica-5"
+   },
+   {
+    "f": "Valor p",
+    "v": "Probabilidade de dados tão extremos quanto os observados se a hipótese nula fosse verdadeira. Não é a probabilidade de a hipótese nula ser verdadeira.",
+    "passo": "bio-bioestatistica-6"
+   },
+   {
+    "f": "Teste t x ANOVA",
+    "v": "O teste t compara as médias de dois grupos, e a ANOVA as de vários. Os pressupostos se conferem olhando os resíduos.",
+    "passo": "bio-bioestatistica-7"
+   },
+   {
+    "f": "Qui-quadrado de independência",
+    "v": "Compara as contagens de uma tabela com as esperadas se as duas variáveis fossem independentes.",
+    "passo": "bio-bioestatistica-8"
+   },
+   {
+    "f": "Correlação não é causa",
+    "v": "Duas variáveis podem andar juntas por uma terceira causa comum. Teste t, ANOVA e regressão são casos do mesmo modelo linear.",
+    "passo": "bio-bioestatistica-9"
+   },
+   {
+    "f": "Correção de Benjamini-Hochberg",
+    "v": "Ajusta os valores p de muitos testes para controlar a fração esperada de descobertas falsas entre as declaradas.",
+    "passo": "bio-bioestatistica-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Pergunta: árvores maiores têm mais líquens? Qual é a unidade amostral mais adequada?",
+    "opcoes": [
+     "Cada líquen encontrado",
+     "Cada medida de diâmetro",
+     "Cada árvore",
+     "Cada bairro amostrado"
+    ],
+    "certa": 2,
+    "explica": "A hipótese fala de árvores: o tamanho e a cobertura de líquen são medidos em cada árvore. Tomar cada líquen como unidade confunde a resposta com a unidade.",
+    "passo": "bio-bioestatistica-1"
+   },
+   {
+    "q": "Um pesquisador põe 50 peixes em dois aquários, 25 com o tratamento e 25 sem. Quantas repetições verdadeiras há por tratamento?",
+    "opcoes": [
+     "1",
+     "25",
+     "2",
+     "50"
+    ],
+    "certa": 0,
+    "explica": "O tratamento foi aplicado ao aquário, então cada tratamento tem um só aquário, e qualquer diferença entre os aquários se mistura com o efeito. Contar os 25 peixes é pseudorrepetição.",
+    "passo": "bio-bioestatistica-4"
+   },
+   {
+    "q": "Como redesenhar o mesmo estudo, com os mesmos 50 peixes, para ter repetição verdadeira?",
+    "opcoes": [
+     "Dividir os peixes em vários aquários e sortear o tratamento entre os aquários.",
+     "Pôr o tratamento no aquário com os peixes maiores, para ver melhor o efeito.",
+     "Pôr os 50 peixes num só aquário e medir antes e depois do tratamento.",
+     "Medir cada peixe duas vezes para dobrar o n."
+    ],
+    "certa": 0,
+    "explica": "Com vários aquários por tratamento, sorteados, a variação entre aquários entra no erro e o n passa a ser o número de aquários. Antes e depois num só aquário confunde o tratamento com o tempo.",
+    "passo": "bio-bioestatistica-4"
+   },
+   {
+    "q": "Uma amostra de 25 pinguins tem desvio-padrão de 500 g na massa. Qual o erro-padrão da média?",
+    "opcoes": [
+     "500 g, o próprio DP",
+     "20 g (500 / 25)",
+     "100 g",
+     "2.500 g"
+    ],
+    "certa": 2,
+    "explica": "EP = DP / √n = 500 / 5 = 100 g. Responder 20 g é dividir por n em vez de √n.",
+    "passo": "bio-bioestatistica-5"
+   },
+   {
+    "q": "Em 100 comparações nas quais não existe diferença nenhuma, quantas devem dar p < 0,05 só por acaso?",
+    "opcoes": [
+     "Nenhuma",
+     "Cerca de 5",
+     "Cerca de 95",
+     "Cerca de 50"
+    ],
+    "certa": 1,
+    "explica": "Se a hipótese nula é verdadeira, cada teste tem 5% de chance de dar p < 0,05, então se esperam cerca de 5 em 100. Esperar nenhuma é esquecer que o limite de 5% aceita esse erro em cada teste.",
+    "passo": "bio-bioestatistica-10"
+   },
+   {
+    "q": "Um teste dá p = 0,03. Qual leitura está correta?",
+    "opcoes": [
+     "Se a hipótese nula fosse verdadeira, dados tão extremos sairiam em cerca de 3% das repetições.",
+     "Há 3% de chance de a hipótese nula ser verdadeira, e portanto 97% de chance de o efeito existir de fato.",
+     "O efeito é grande.",
+     "Há 97% de chance de o efeito ser real e de o resultado se repetir se o estudo for feito de novo."
+    ],
+    "certa": 0,
+    "explica": "O p é calculado supondo a nula verdadeira e fala dos dados, não da hipótese. Ler como chance de a nula ser verdadeira é o erro mais comum.",
+    "passo": "bio-bioestatistica-6"
+   },
+   {
+    "q": "Benjamin e colegas e Amrhein e colegas discutem o valor p. O que cada grupo propõe?",
+    "opcoes": [
+     "Os dois querem manter 0,05 e exigir amostras maiores.",
+     "Benjamin quer abandonar de vez o valor p; Amrhein quer manter a palavra significativo, mas com limite de 0,005.",
+     "Benjamin quer baixar o limite para 0,005; Amrhein quer abandonar a palavra significativo e o corte rígido.",
+     "Os dois propõem trocar o valor p por métodos bayesianos."
+    ],
+    "certa": 2,
+    "explica": "Benjamin e colegas propõem endurecer o limite para 0,005 em descobertas novas; Amrhein e colegas pedem o fim da divisão entre significativo e não significativo. A opção que troca os dois é a armadilha.",
+    "passo": "bio-bioestatistica-6"
+   },
+   {
+    "q": "Ao comparar a massa de três espécies de pinguins, por que usar uma ANOVA em vez de três testes t?",
+    "opcoes": [
+     "Porque três testes t aumentam a chance de ao menos um falso positivo.",
+     "Porque a ANOVA não tem pressupostos.",
+     "Porque o teste t não serve para massa.",
+     "Porque a ANOVA diz sozinha qual espécie é a maior."
+    ],
+    "certa": 0,
+    "explica": "Com três comparações a 5%, a chance de pelo menos um falso positivo sobe para perto de 14%. A ANOVA tem pressupostos, como resíduos normais e variâncias parecidas, que se conferem nos resíduos.",
+    "passo": "bio-bioestatistica-7"
+   },
+   {
+    "q": "Numa tabela 2 × 2 (lugar A ou B; com flor ou sem), há 50 plantas em cada lugar e 30 com flor no total. Quantas plantas com flor se esperam no lugar A se as duas variáveis forem independentes?",
+    "opcoes": [
+     "25, metade de cada lugar",
+     "30, o total com flor",
+     "10, um terço de 30",
+     "15"
+    ],
+    "certa": 3,
+    "explica": "O esperado é total da linha × total da coluna ÷ total geral: 50 × 30 / 100 = 15. 30 é o total com flor, sem dividir entre os lugares.",
+    "passo": "bio-bioestatistica-8"
+   },
+   {
+    "q": "Com todos os pinguins juntos, a regressão entre comprimento e profundidade do bico tem inclinação negativa; dentro de cada espécie, positiva. Por quê?",
+    "opcoes": [
+     "Porque bico longo faz o bico ficar raso.",
+     "Porque a espécie afeta as duas medidas e, misturada, inverte a tendência de cada grupo.",
+     "Porque dentro de cada espécie há poucos pontos, e o sinal positivo que aparece ali é só acaso.",
+     "Porque a regressão com todos os pinguins juntos tem mais pontos e, por isso, é a que mostra a relação correta."
+    ],
+    "certa": 1,
+    "explica": "É o paradoxo de Simpson: as espécies de bico mais longo têm bico mais raso, e misturá-las cria uma inclinação que nenhuma espécie tem. Mais pontos não corrigem uma variável escondida.",
+    "passo": "bio-bioestatistica-9"
+   }
+  ]
+ },
+ "bio-evolucao": {
+  "cartas": [
+   {
+    "f": "Quatro tipos de evidência da evolução",
+    "v": "Fósseis, anatomia comparada, distribuição geográfica e DNA. Todas apontam para a mesma história de descendência comum.",
+    "passo": "bio-evolucao-1"
+   },
+   {
+    "f": "Evolução no nível da população",
+    "v": "Mudança na frequência dos alelos ao longo das gerações.",
+    "passo": "bio-evolucao-2"
+   },
+   {
+    "f": "Equilíbrio de Hardy-Weinberg",
+    "v": "Sem seleção, mutação, migração e deriva, e com acasalamento ao acaso, os genótipos ficam em p², 2pq e q². O desvio indica que algo está agindo.",
+    "passo": "bio-evolucao-2"
+   },
+   {
+    "f": "Condições para a seleção natural",
+    "v": "Variação, herança dessa variação e efeito dela sobre a sobrevivência ou a reprodução. Com as três, a população muda.",
+    "passo": "bio-evolucao-3"
+   },
+   {
+    "f": "Deriva genética",
+    "v": "Mudança ao acaso das frequências de alelos, por amostragem, em populações finitas. É mais forte em populações pequenas.",
+    "passo": "bio-evolucao-4"
+   },
+   {
+    "f": "Teoria neutra de Kimura",
+    "v": "A maior parte das mudanças no DNA seria neutra e se fixaria por deriva. Quanto do genoma segue essa regra ainda se discute.",
+    "passo": "bio-evolucao-4"
+   },
+   {
+    "f": "Custo do sexo",
+    "v": "Numa linhagem com machos, só metade dos filhos põe ovos. Uma linhagem só de fêmeas cresce duas vezes mais rápido.",
+    "passo": "bio-evolucao-5"
+   },
+   {
+    "f": "A crítica de Gould e Lewontin",
+    "v": "Nem todo traço é adaptação: pode ser subproduto, acaso ou herança. Inventar uma função para cada traço, sem testar, é contar histórias.",
+    "passo": "bio-evolucao-6"
+   },
+   {
+    "f": "Seleção de parentesco",
+    "v": "Um gene que leva a ajudar parentes pode se espalhar, porque os parentes carregam cópias dele. Se o parentesco basta para explicar os insetos sociais é disputado.",
+    "passo": "bio-evolucao-7"
+   },
+   {
+    "f": "Conceito biológico de espécie",
+    "v": "Espécies são grupos que se cruzam entre si e estão isolados reprodutivamente de outros. Não se aplica a seres assexuados nem a fósseis.",
+    "passo": "bio-evolucao-8"
+   },
+   {
+    "f": "Especiação alopátrica",
+    "v": "Uma barreira geográfica separa populações, que divergem até não se cruzarem mais. É a via de especiação mais documentada.",
+    "passo": "bio-evolucao-8"
+   },
+   {
+    "f": "Seleção sexual",
+    "v": "Seleção pela disputa por parceiros, por competição entre machos ou escolha das fêmeas. Explica traços caros, como caudas enormes.",
+    "passo": "bio-evolucao-9"
+   },
+   {
+    "f": "Coevolução",
+    "v": "Duas espécies mudam em resposta uma à outra, como flores e polinizadores ou parasitas e hospedeiros.",
+    "passo": "bio-evolucao-9"
+   },
+   {
+    "f": "Síntese estendida",
+    "v": "Proposta de dar mais peso a desenvolvimento, plasticidade e construção de nicho. Os críticos respondem que a teoria atual já os inclui.",
+    "passo": "bio-evolucao-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Que achado contrariaria a ancestralidade comum?",
+    "opcoes": [
+     "Um gene partilhado por humanos e leveduras.",
+     "Duas espécies muito parecidas em ilhas vizinhas.",
+     "Uma espécie nova de sapo na Mata Atlântica.",
+     "Um fóssil de coelho em rochas de 500 milhões de anos, antes de qualquer vertebrado terrestre."
+    ],
+    "certa": 3,
+    "explica": "A árvore prevê uma ordem: mamíferos só depois dos primeiros tetrápodes. Genes partilhados com leveduras são justamente o que a descendência comum prevê.",
+    "passo": "bio-evolucao-1"
+   },
+   {
+    "q": "Numa população há 360 pessoas MM, 480 MN e 160 NN. Qual a frequência do alelo M e o que se conclui?",
+    "opcoes": [
+     "0,36; a população não está em equilíbrio.",
+     "0,6; há excesso de heterozigotos em relação ao esperado, sinal de vantagem do heterozigoto.",
+     "0,6; os genótipos batem com p², 2pq e q², e a população está em equilíbrio.",
+     "0,5; há excesso de homozigotos, porque MM e NN juntos somam mais do que o equilíbrio prevê."
+    ],
+    "certa": 2,
+    "explica": "p = (2 × 360 + 480) / 2.000 = 0,6, e os esperados 0,36, 0,48 e 0,16 de 1.000 pessoas são exatamente os observados. 0,36 é a frequência do genótipo MM, não do alelo.",
+    "passo": "bio-evolucao-2"
+   },
+   {
+    "q": "Uma população tem mais homozigotos do que Hardy-Weinberg prevê. Qual destas causas pode explicar isso?",
+    "opcoes": [
+     "Acasalamento entre parentes.",
+     "Acasalamento ao acaso numa população grande.",
+     "Mutação rara e constante de M para N.",
+     "Vantagem dos heterozigotos na sobrevivência."
+    ],
+    "certa": 0,
+    "explica": "O endocruzamento aumenta os homozigotos sem mudar as frequências dos alelos. Vantagem do heterozigoto faria o contrário, com excesso de heterozigotos.",
+    "passo": "bio-evolucao-2"
+   },
+   {
+    "q": "Em que situação a seleção natural não muda a composição da população?",
+    "opcoes": [
+     "Quando a variação é herdável e afeta a reprodução.",
+     "Quando a população é muito grande.",
+     "Quando o ambiente muda de uma geração para outra e a seleção passa a favorecer, a cada vez, uma característica diferente.",
+     "Quando a variação afeta a sobrevivência, mas é toda causada pelo ambiente, sem base genética."
+    ],
+    "certa": 3,
+    "explica": "Sem herança, os sobreviventes não passam a diferença adiante, e a geração seguinte volta a ser igual. População grande não impede a seleção; só reduz a deriva.",
+    "passo": "bio-evolucao-3"
+   },
+   {
+    "q": "Um alelo neutro tem frequência 0,5 em populações de 10 e de 100 indivíduos. O que se espera depois de 20 gerações?",
+    "opcoes": [
+     "A de 10 sempre perde o alelo, porque em população pequena há poucas cópias e cada uma pode sumir por acaso.",
+     "A de 100 fixa o alelo mais rápido, porque tem mais indivíduos e, com eles, mais chances de copiar o alelo.",
+     "A de 10 tende a fixar ou perder o alelo mais rápido, e a chance de fixação é 0,5 nas duas.",
+     "As duas mantêm a frequência 0,5, porque o alelo é neutro."
+    ],
+    "certa": 2,
+    "explica": "A deriva é mais forte em populações pequenas, mas não tem direção: a chance de um alelo neutro se fixar é igual à sua frequência. Neutro não quer dizer estável, porque o acaso muda a frequência.",
+    "passo": "bio-evolucao-4"
+   },
+   {
+    "q": "Uma linhagem só de fêmeas e uma com machos e fêmeas começam com 10 fêmeas cada, e toda fêmea deixa 2 filhos. Na linhagem sexuada, metade dos filhos é macho. Quantas fêmeas cada linhagem terá depois de 3 gerações?",
+    "opcoes": [
+     "30 e 15, somando 10 por geração",
+     "20 e 10, uma geração só",
+     "80 e 10",
+     "80 e 40, metade da outra"
+    ],
+    "certa": 2,
+    "explica": "Sem machos, cada fêmea gera duas fêmeas e o número dobra: 10, 20, 40, 80. Com metade de machos, cada fêmea só se repõe e a linhagem fica em 10; 80 e 40 aplica o custo uma vez só, em vez de a cada geração.",
+    "passo": "bio-evolucao-5"
+   },
+   {
+    "q": "Segundo Gould e Lewontin, qual é o erro do programa adaptacionista?",
+    "opcoes": [
+     "Propor uma função para cada traço sem testar alternativas como subproduto, acaso ou herança.",
+     "Atribuir todos os traços à deriva.",
+     "Usar experimentos de campo e comparações entre espécies para testar hipóteses sobre a função de cada traço.",
+     "Duvidar de que a seleção natural exista."
+    ],
+    "certa": 0,
+    "explica": "A crítica é contra histórias adaptativas aceitas sem teste, não contra a seleção. Testar hipóteses adaptativas é justamente o que os defensores do método propõem.",
+    "passo": "bio-evolucao-6"
+   },
+   {
+    "q": "Cães, lobos e coiotes podem cruzar e deixar filhos férteis. Como o conceito biológico de espécie trata esse caso?",
+    "opcoes": [
+     "Separa os três, porque têm aparência diferente.",
+     "Não se aplica, porque são mamíferos.",
+     "Separa os três, porque vivem em lugares diferentes.",
+     "Tende a juntá-los, porque não há isolamento reprodutivo completo."
+    ],
+    "certa": 3,
+    "explica": "O conceito biológico exige isolamento reprodutivo, e cruzamentos férteis o enfraquecem. Aparência diferente é critério morfológico, não biológico.",
+    "passo": "bio-evolucao-8"
+   },
+   {
+    "q": "Em que discordam Nowak, Tarnita e Wilson, de um lado, e Abbot e colegas, de outro, sobre os insetos sociais?",
+    "opcoes": [
+     "Se a eusocialidade surgiu uma só vez ou várias vezes na história das formigas, abelhas e vespas.",
+     "Se as operárias são parentes da rainha.",
+     "Se formigas e abelhas de fato cooperam na colônia ou se apenas parecem cooperar quando observadas de fora.",
+     "Se a aptidão inclusiva, baseada no parentesco, é necessária para explicar a eusocialidade."
+    ],
+    "certa": 3,
+    "explica": "Os dois lados aceitam os fatos da cooperação; Nowak e colegas dizem que a aptidão inclusiva é dispensável, e Abbot e colegas a defendem como teoria geral. A disputa está na teoria e no que conta como explicação, não nos fatos.",
+    "passo": "bio-evolucao-7"
+   },
+   {
+    "q": "Na discussão sobre a síntese estendida, o que sustentam os que a defendem?",
+    "opcoes": [
+     "Que desenvolvimento, plasticidade e construção de nicho deveriam ter papel causal maior na teoria.",
+     "Que a teoria atual já inclui desenvolvimento, plasticidade e construção de nicho, e por isso não precisa mudar.",
+     "Que a seleção natural deixou de ser importante.",
+     "Que os genes não têm papel na evolução."
+    ],
+    "certa": 0,
+    "explica": "Os defensores pedem mais peso a esses processos, sem negar a seleção nem os genes. Dizer que a teoria já inclui tudo é a posição dos críticos.",
+    "passo": "bio-evolucao-10"
+   }
+  ]
+ },
+ "bio-sistematica": {
+  "cartas": [
+   {
+    "f": "Para que serve o exemplar depositado em museu ou herbário?",
+    "v": "O nome científico fica preso a esse exemplar. Assim se sabe sempre a que organismo o nome se refere.",
+    "passo": "bio-sistematica-1"
+   },
+   {
+    "f": "Princípio da prioridade",
+    "v": "Quando uma espécie recebeu dois nomes, vale o mais antigo publicado de forma válida.",
+    "passo": "bio-sistematica-1"
+   },
+   {
+    "f": "Categorias acima de espécie",
+    "v": "Gênero, família, ordem e as demais são convenções. A classificação atual procura que cada grupo reflita parentesco.",
+    "passo": "bio-sistematica-1"
+   },
+   {
+    "f": "Homologia x convergência",
+    "v": "Homologia é semelhança herdada de um ancestral comum. Convergência é semelhança surgida de forma independente, por adaptações parecidas.",
+    "passo": "bio-sistematica-2"
+   },
+   {
+    "f": "Como ler uma árvore",
+    "v": "O que conta é a ordem dos ramos: quem partilha o ancestral comum mais recente. Girar os nós não muda nada.",
+    "passo": "bio-sistematica-3"
+   },
+   {
+    "f": "Monofilético x parafilético",
+    "v": "Monofilético reúne um ancestral e todos os seus descendentes. Parafilético deixa de fora alguns descendentes, como répteis sem as aves.",
+    "passo": "bio-sistematica-3"
+   },
+   {
+    "f": "Parcimônia",
+    "v": "Entre as árvores possíveis, prefere a que pede menos mudanças de caráter.",
+    "passo": "bio-sistematica-4"
+   },
+   {
+    "f": "Grupo externo",
+    "v": "Um parente de fora do grupo estudado. O estado de caráter que ele tem é tomado como o mais antigo.",
+    "passo": "bio-sistematica-4"
+   },
+   {
+    "f": "Árvores com DNA",
+    "v": "Dependem de um modelo de como as bases mudam. Máxima verossimilhança e inferência bayesiana são hoje os métodos mais usados.",
+    "passo": "bio-sistematica-5"
+   },
+   {
+    "f": "Os três domínios de Woese",
+    "v": "Bactérias, arqueias e eucariotos, separados pela comparação do RNA dos ribossomos. Com mais genomas, muitos estudos põem os eucariotos dentro das arqueias.",
+    "passo": "bio-sistematica-6"
+   },
+   {
+    "f": "Datação relativa x absoluta",
+    "v": "As camadas dão a ordem dos acontecimentos; os isótopos dão a idade em anos.",
+    "passo": "bio-sistematica-7"
+   },
+   {
+    "f": "Por que o registro fóssil é incompleto?",
+    "v": "Só uma fração mínima dos seres vivos vira fóssil, e o registro favorece partes duras e ambientes com sedimento.",
+    "passo": "bio-sistematica-8"
+   },
+   {
+    "f": "Extinções em massa",
+    "v": "O registro mostra cinco grandes extinções. A do fim do Cretáceo está ligada ao impacto de um asteroide.",
+    "passo": "bio-sistematica-8"
+   },
+   {
+    "f": "O que explica onde as espécies vivem?",
+    "v": "O ambiente de hoje e a história: continentes que se separaram, rios que mudaram e dispersões raras. A América do Sul ficou isolada por dezenas de milhões de anos e tem fauna própria.",
+    "passo": "bio-sistematica-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Asa de morcego e asa de pombo: em que sentido são homólogas?",
+    "opcoes": [
+     "Como asas, porque os dois animais voam batendo as asas e herdaram o voo de um ancestral voador.",
+     "São homólogas também à asa da borboleta, porque as três servem para voar e batem no ar do mesmo jeito.",
+     "Como membros anteriores de tetrápode, mas não como asas, que surgiram de forma independente.",
+     "Não são homólogas em nenhum nível."
+    ],
+    "certa": 2,
+    "explica": "Os ossos do braço vêm do mesmo ancestral tetrápode, mas esse ancestral não voava, então a asa surgiu duas vezes. A asa da borboleta nem é membro: é convergência em qualquer nível.",
+    "passo": "bio-sistematica-2"
+   },
+   {
+    "q": "Numa árvore, humano e chimpanzé partilham um nó, e esse par se junta ao camundongo num nó mais profundo. Qual afirmação é correta?",
+    "opcoes": [
+     "Girar o nó de humano e chimpanzé muda o parentesco.",
+     "Humano e chimpanzé partilham um ancestral mais recente que o de qualquer um deles com o camundongo.",
+     "O camundongo é mais primitivo que o humano, porque se separou antes e ficou mais parecido com o ancestral.",
+     "O chimpanzé é ancestral do humano."
+    ],
+    "certa": 1,
+    "explica": "A árvore só informa quem partilha o ancestral mais recente. Espécies vivas não são ancestrais umas das outras, e girar nós não muda a topologia.",
+    "passo": "bio-sistematica-3"
+   },
+   {
+    "q": "Os répteis no sentido tradicional (lagartos, serpentes, tartarugas e crocodilos, sem as aves) formam um grupo:",
+    "opcoes": [
+     "monofilético, porque todos põem ovos com casca.",
+     "polifilético, porque reúne linhagens que vieram de ancestrais diferentes e ficaram parecidas.",
+     "parafilético, porque exclui as aves, que descendem do mesmo ancestral.",
+     "monofilético, porque todos têm escamas."
+    ],
+    "certa": 2,
+    "explica": "O ancestral comum dos répteis também deu origem às aves, e deixá-las de fora torna o grupo parafilético. Polifilético seria juntar linhagens sem incluir o ancestral comum delas.",
+    "passo": "bio-sistematica-3"
+   },
+   {
+    "q": "Para que serve o grupo externo numa análise de parcimônia?",
+    "opcoes": [
+     "Para escolher a árvore com mais mudanças.",
+     "Para aumentar o número de espécies da análise.",
+     "Para enraizar a árvore e indicar qual estado de cada caráter é o mais antigo.",
+     "Para servir de ancestral de todas as espécies do grupo."
+    ],
+    "certa": 2,
+    "explica": "O estado presente no grupo externo é tomado como o mais antigo, o que dá direção às mudanças. O grupo externo é um parente, não o ancestral do grupo.",
+    "passo": "bio-sistematica-4"
+   },
+   {
+    "q": "Duas árvores explicam a mesma matriz de caracteres: a árvore 1 pede 9 mudanças e a árvore 2 pede 12. Qual a parcimônia escolhe?",
+    "opcoes": [
+     "Nenhuma das duas, porque a parcimônia só vale para sequências de DNA, e não para caracteres de forma.",
+     "A árvore 1, porque pede menos mudanças e supõe menos convergências e reversões.",
+     "A árvore 2, porque mostra mais evolução e por isso explica melhor a diversidade do grupo.",
+     "A árvore 2, porque tem mais grupos."
+    ],
+    "certa": 1,
+    "explica": "A parcimônia escolhe a árvore mais curta, que pede menos passos e por isso menos homoplasias. Ela funciona com caracteres morfológicos, e não só com DNA.",
+    "passo": "bio-sistematica-4"
+   },
+   {
+    "q": "Por que árvores feitas com DNA precisam de um modelo de substituição?",
+    "opcoes": [
+     "Porque uma posição pode mudar várias vezes, e as diferenças contadas subestimam as mudanças reais.",
+     "Porque o modelo escolhe o grupo externo.",
+     "Porque, com só quatro bases possíveis, o DNA sozinho não serve para fazer árvores sem a ajuda da morfologia.",
+     "Porque o DNA não muda com o tempo."
+    ],
+    "certa": 0,
+    "explica": "Com só quatro estados possíveis, mudanças repetidas e reversões ficam escondidas, e o modelo estima quantas ocorreram. Ele não escolhe o grupo externo, que é decisão do pesquisador.",
+    "passo": "bio-sistematica-5"
+   },
+   {
+    "q": "O que mudou na árvore da vida com a comparação de muitos genomas?",
+    "opcoes": [
+     "Os três domínios de Woese foram confirmados sem mudança.",
+     "As bactérias passaram a ser vistas como ancestrais dos animais.",
+     "Os eucariotos passaram a aparecer, em muitos estudos, dentro das arqueias.",
+     "Os vírus viraram um quarto domínio aceito por todos."
+    ],
+    "certa": 2,
+    "explica": "Com mais genomas de arqueias, vários estudos acham os eucariotos aninhados nelas, o que aproxima a árvore de dois domínios. Vírus como quarto domínio não é consenso.",
+    "passo": "bio-sistematica-6"
+   },
+   {
+    "q": "Numa linha do tempo de 4,6 metros, com 1 mm por milhão de anos, a que distância do fim (o presente) ficam os primeiros dinossauros, de uns 230 milhões de anos?",
+    "opcoes": [
+     "2,3 m",
+     "23 cm",
+     "2,3 cm",
+     "2,3 mm"
+    ],
+    "certa": 1,
+    "explica": "230 milhões de anos × 1 mm = 230 mm, ou 23 cm. 2,3 m seria a metade do barbante, ou 2,3 bilhões de anos.",
+    "passo": "bio-sistematica-7"
+   },
+   {
+    "q": "Num depósito do Cretáceo, por que é raro achar fósseis de animais de terra firme de corpo mole?",
+    "opcoes": [
+     "Porque fósseis formados em terra firme se dissolvem com o tempo, por causa da chuva e da água do solo.",
+     "Porque ainda não existiam animais de corpo mole vivendo em terra firme durante todo o período Cretáceo.",
+     "Porque só se escavam rochas marinhas.",
+     "Porque o registro favorece partes duras e ambientes com sedimentação, como lagos e mares."
+    ],
+    "certa": 3,
+    "explica": "Partes moles se decompõem antes do soterramento, e em terra firme quase não há sedimento cobrindo os restos. Os animais existiam; o que falta é a chance de virar fóssil.",
+    "passo": "bio-sistematica-8"
+   },
+   {
+    "q": "Suponha que o relógio molecular mostre que a ema, da América do Sul, e o avestruz, da África, se separaram quando o Atlântico Sul já estava aberto. Que explicação essa data favorece?",
+    "opcoes": [
+     "Convergência, porque as duas aves não são parentes próximas.",
+     "Nenhuma delas, porque datas do relógio molecular não dizem nada sobre biogeografia.",
+     "Dispersão, porque o oceano já existia quando se separaram.",
+     "Separação dos continentes, que dividiu a população ancestral."
+    ],
+    "certa": 2,
+    "explica": "Se as linhagens divergiram com o oceano já aberto, a separação dos continentes não pode tê-las dividido, e a dispersão fica mais provável. É isso que a comparação de datas do passo serve para decidir.",
+    "passo": "bio-sistematica-9"
+   }
+  ]
+ },
+ "bio-microbiologia": {
+  "cartas": [
+   {
+    "f": "Frasco de pescoço de cisne",
+    "v": "O caldo fervido ficava estéril com o ar entrando pelo pescoço curvo, que retinha a poeira. Ao quebrar o pescoço, os micróbios apareciam.",
+    "passo": "bio-microbiologia-1"
+   },
+   {
+    "f": "Por que vários antibióticos poupam nossas células?",
+    "v": "Atacam o que bactérias têm e nós não, como a parede de peptideoglicano e os ribossomos bacterianos.",
+    "passo": "bio-microbiologia-2"
+   },
+   {
+    "f": "Razão entre superfície e volume",
+    "v": "Numa esfera, é 3/r. Células pequenas têm muita superfície para o volume e absorvem nutrientes direto pela membrana.",
+    "passo": "bio-microbiologia-2"
+   },
+   {
+    "f": "Diversidade respiratória",
+    "v": "Há microrganismos que respiram oxigênio, nitrato, ferro ou enxofre. O que varia é o aceptor final de elétrons.",
+    "passo": "bio-microbiologia-3"
+   },
+   {
+    "f": "Crescimento de uma população bacteriana",
+    "v": "Com recursos de sobra, dobra a cada tempo de geração, em progressão geométrica. Depois os recursos acabam e o crescimento para.",
+    "passo": "bio-microbiologia-3"
+   },
+   {
+    "f": "Três vias de transferência de genes",
+    "v": "Transformação, com DNA livre do meio; transdução, com DNA levado por vírus; conjugação, com DNA passado por contato, como plasmídeos.",
+    "passo": "bio-microbiologia-4"
+   },
+   {
+    "f": "O que é um vírus",
+    "v": "Material genético dentro de uma capa de proteína, sem metabolismo próprio. Só se multiplica dentro de uma célula.",
+    "passo": "bio-microbiologia-5"
+   },
+   {
+    "f": "Classificação de Baltimore",
+    "v": "Agrupa os vírus pelo tipo de genoma e pelo caminho até o mRNA. O HIV, retrovírus, é do grupo VI; a influenza, de RNA de sentido negativo, do grupo V.",
+    "passo": "bio-microbiologia-5"
+   },
+   {
+    "f": "Cianobactérias",
+    "v": "Fazem fotossíntese que libera oxigênio e mudaram a atmosfera da Terra. Os cloroplastos descendem delas.",
+    "passo": "bio-microbiologia-6"
+   },
+   {
+    "f": "Protista",
+    "v": "Nome de conveniência para eucariotos que não são planta, animal nem fungo. Reúne ramos muito distantes, e não um grupo natural.",
+    "passo": "bio-microbiologia-7"
+   },
+   {
+    "f": "Como os fungos se alimentam",
+    "v": "Liberam enzimas para fora do corpo e absorvem o que foi digerido. São mais próximos dos animais que das plantas.",
+    "passo": "bio-microbiologia-8"
+   },
+   {
+    "f": "Líquen",
+    "v": "Associação de um fungo com uma alga ou uma cianobactéria. Muitos são sensíveis à poluição do ar.",
+    "passo": "bio-microbiologia-8"
+   },
+   {
+    "f": "Quantas bactérias há no corpo humano?",
+    "v": "A conta revisada dá cerca de uma bactéria para cada célula humana, e não dez. A maior parte está no cólon.",
+    "passo": "bio-microbiologia-9"
+   },
+   {
+    "f": "Resistência a antibióticos",
+    "v": "O antibiótico mata as bactérias sensíveis e deixa as resistentes se multiplicarem. É seleção natural observada em tempo real.",
+    "passo": "bio-microbiologia-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "No experimento de Pasteur com o frasco de pescoço de cisne, qual resultado refutava a geração espontânea?",
+    "opcoes": [
+     "O caldo turvou nos dois casos.",
+     "O caldo turvou com o pescoço intacto, porque o ar que entrava trazia a força vital.",
+     "O caldo ficou estéril com o pescoço intacto e turvou quando o pescoço foi quebrado.",
+     "O caldo ficou estéril nos dois casos, com o pescoço intacto e também depois de quebrado."
+    ],
+    "certa": 2,
+    "explica": "Com ar livre mas sem poeira o caldo não muda; quando os micróbios do ar chegam, ele turva. Estéril nos dois casos deixaria a objeção de que a fervura destruiu a capacidade do caldo de gerar vida.",
+    "passo": "bio-microbiologia-1"
+   },
+   {
+    "q": "Compare uma célula esférica de 1 μm de diâmetro com uma de 20 μm. Qual a relação entre as razões superfície/volume?",
+    "opcoes": [
+     "As duas têm a mesma razão, porque são esferas.",
+     "A pequena tem 400 vezes mais, porque a superfície cresce com o quadrado.",
+     "A grande tem 20 vezes mais.",
+     "A pequena tem 20 vezes mais superfície por volume."
+    ],
+    "certa": 3,
+    "explica": "Na esfera a razão é 3/r, então cai na mesma proporção em que o raio cresce: 20 vezes. 400 é a razão entre as superfícies, que crescem com r².",
+    "passo": "bio-microbiologia-2"
+   },
+   {
+    "q": "A penicilina impede a montagem do peptideoglicano. Por que ela quase não afeta as células humanas?",
+    "opcoes": [
+     "Porque ela não atravessa o núcleo das nossas células.",
+     "Porque nossos ribossomos são diferentes dos bacterianos.",
+     "Porque nossas células não têm parede de peptideoglicano.",
+     "Porque nossas células são grandes demais para ela."
+    ],
+    "certa": 2,
+    "explica": "O alvo dela simplesmente não existe em células animais. Ribossomos diferentes explicam outros antibióticos, como a tetraciclina, e não a penicilina.",
+    "passo": "bio-microbiologia-2"
+   },
+   {
+    "q": "Com tempo de geração de 20 minutos e recursos sem limite, quantas gerações uma bactéria faz em 48 horas?",
+    "opcoes": [
+     "2.880",
+     "144",
+     "48, uma por hora",
+     "96, duas por hora"
+    ],
+    "certa": 1,
+    "explica": "São 3 gerações por hora, e 3 × 48 = 144, o que daria 2¹⁴⁴ células, com mais massa que a Terra. 2.880 é o número de minutos, não de gerações.",
+    "passo": "bio-microbiologia-3"
+   },
+   {
+    "q": "Uma bactéria recebe, por contato com outra célula, um plasmídeo com um gene de resistência vindo de outra espécie. Que via é essa?",
+    "opcoes": [
+     "Mutação espontânea",
+     "Transformação",
+     "Transdução por vírus",
+     "Conjugação"
+    ],
+    "certa": 3,
+    "explica": "A conjugação passa DNA, em geral plasmídeos, por contato direto entre células. A transformação é a captura de DNA livre do meio, sem contato.",
+    "passo": "bio-microbiologia-4"
+   },
+   {
+    "q": "O HIV tem genoma de RNA e o converte em DNA, que se integra ao da célula. Que passo ele faz que a célula hospedeira não sabe fazer?",
+    "opcoes": [
+     "Replicar DNA.",
+     "Copiar RNA em DNA, a transcrição reversa.",
+     "Traduzir RNA em proteína.",
+     "Transcrever DNA em RNA."
+    ],
+    "certa": 1,
+    "explica": "A transcriptase reversa vem do vírus; as células humanas não copiam o genoma viral de RNA em DNA. Transcrever e traduzir a célula já faz, e o vírus usa essa maquinaria.",
+    "passo": "bio-microbiologia-5"
+   },
+   {
+    "q": "Por que protista não é um grupo natural?",
+    "opcoes": [
+     "Porque todos os protistas são unicelulares, e um grupo natural de eucariotos precisaria ter seres multicelulares.",
+     "Porque os protistas não têm núcleo.",
+     "Porque todos os protistas são parasitas de outros seres, e o parasitismo não define parentesco entre grupos.",
+     "Porque reúne eucariotos de ramos distantes e deixa de fora parentes deles, como animais, plantas e fungos."
+    ],
+    "certa": 3,
+    "explica": "O parasita da malária e a diatomácea estão em ramos distantes, e as algas verdes são mais próximas das plantas que das algas pardas. Protistas têm núcleo, por isso são eucariotos.",
+    "passo": "bio-microbiologia-7"
+   },
+   {
+    "q": "Segundo as filogenias moleculares, os fungos são mais próximos de qual grupo?",
+    "opcoes": [
+     "Das plantas, porque não se movem e têm parede celular.",
+     "Das bactérias, porque decompõem matéria orgânica.",
+     "Dos animais.",
+     "Das algas, porque vivem em lugares úmidos."
+    ],
+    "certa": 2,
+    "explica": "Fungos e animais formam um só ramo, os opistocontes. A parede dos fungos é de quitina, e a semelhança com as plantas no modo de vida não indica parentesco.",
+    "passo": "bio-microbiologia-8"
+   },
+   {
+    "q": "Refazendo a estimativa de Sender, Fuchs e Milo: se o cólon tem cerca de 10¹¹ bactérias por mililitro e volume de 400 mL, quantas bactérias há ali?",
+    "opcoes": [
+     "4 × 10¹³",
+     "4 × 10¹¹ (sem o volume)",
+     "Cerca de 10¹⁵",
+     "4 × 10¹⁴ (400 como 4 × 10³)"
+    ],
+    "certa": 0,
+    "explica": "10¹¹ × 400 = 4 × 10¹³, da mesma ordem das cerca de 3 × 10¹³ células humanas, por isso a razão fica perto de 1 para 1. 4 × 10¹⁴ trata 400 como 4 × 10³.",
+    "passo": "bio-microbiologia-9"
+   },
+   {
+    "q": "O sarampo tem número básico de reprodução igual a 15. Que fração da população precisa estar imune para impedir a transmissão?",
+    "opcoes": [
+     "Cerca de 85% (100 menos 15)",
+     "Cerca de 7% (1/15)",
+     "Cerca de 50%, como numa gripe com R₀ = 2",
+     "Cerca de 93%"
+    ],
+    "certa": 3,
+    "explica": "O limiar é 1 − 1/R₀ = 1 − 1/15 ≈ 0,93. Para uma gripe com R₀ = 2 bastariam 50%, e por isso o sarampo exige cobertura vacinal tão alta.",
+    "passo": "bio-microbiologia-10"
+   }
+  ]
+ },
+ "bio-botanica": {
+  "cartas": [
+   {
+    "f": "De onde vêm as plantas terrestres?",
+    "v": "De algas verdes. Sair da água exigiu cutícula, estômatos, esporos resistentes e um embrião protegido pela mãe.",
+    "passo": "bio-botanica-1"
+   },
+   {
+    "f": "Cutícula e estômatos",
+    "v": "A cutícula de cera reduz a perda de água. Os estômatos são poros que se abrem para trocar gases.",
+    "passo": "bio-botanica-1"
+   },
+   {
+    "f": "O que distingue a célula vegetal",
+    "v": "Parede celular, vacúolo grande e cloroplastos.",
+    "passo": "bio-botanica-2"
+   },
+   {
+    "f": "Meristemas",
+    "v": "Tecidos com células que se dividem a vida toda, nas pontas e no câmbio. Por isso a árvore nunca para de crescer.",
+    "passo": "bio-botanica-2"
+   },
+   {
+    "f": "Raiz ou caule?",
+    "v": "Tubérculos e rizomas são caules, e muitas raízes guardam reserva. A presença de gemas indica caule.",
+    "passo": "bio-botanica-3"
+   },
+   {
+    "f": "Folha simples x composta",
+    "v": "Na composta, a lâmina se divide em folíolos presos a um eixo. A gema fica na base da folha inteira, e não de cada folíolo.",
+    "passo": "bio-botanica-4"
+   },
+   {
+    "f": "Alternância de gerações",
+    "v": "Toda planta alterna um gametófito haploide e um esporófito diploide.",
+    "passo": "bio-botanica-5"
+   },
+   {
+    "f": "Fase verde nas briófitas",
+    "v": "Nos musgos, a planta verde que se vê é o gametófito haploide. O esporófito cresce preso a ela.",
+    "passo": "bio-botanica-5"
+   },
+   {
+    "f": "O que as samambaias ganharam e o que ainda falta",
+    "v": "Ganharam vasos condutores, que permitiram altura. Ainda precisam de água para o gameta masculino nadar.",
+    "passo": "bio-botanica-6"
+   },
+   {
+    "f": "Soros",
+    "v": "Grupos de esporângios no verso das folhas das samambaias. Liberam esporos, e não sementes.",
+    "passo": "bio-botanica-6"
+   },
+   {
+    "f": "O que pólen e semente resolveram",
+    "v": "Livraram a reprodução da água livre: o pólen leva o gameta masculino pelo ar, e a semente protege e alimenta o embrião.",
+    "passo": "bio-botanica-7"
+   },
+   {
+    "f": "Fruto",
+    "v": "Vem do ovário da flor. Cor, cheiro e forma costumam corresponder a quem dispersa as sementes.",
+    "passo": "bio-botanica-8"
+   },
+   {
+    "f": "Famílias que concentram a flora brasileira",
+    "v": "Fabaceae, Orchidaceae, Asteraceae e Myrtaceae estão entre as que reúnem mais espécies de plantas com flor no Brasil.",
+    "passo": "bio-botanica-9"
+   },
+   {
+    "f": "Exsicata de herbário",
+    "v": "Planta prensada com data, local e coletor. É um dado que dura séculos e pode ser consultado on-line.",
+    "passo": "bio-botanica-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Qual problema da vida fora da água a cutícula resolve?",
+    "opcoes": [
+     "Perda de água por evaporação",
+     "Falta de luz sob a água turva",
+     "Sustentação do corpo sem a água em volta",
+     "Fecundação sem água para os gametas"
+    ],
+    "certa": 0,
+    "explica": "A camada de cera impermeabiliza a superfície e reduz a desidratação. A fecundação sem água foi resolvida bem depois, pelo pólen.",
+    "passo": "bio-botanica-1"
+   },
+   {
+    "q": "Um talo de salsão fica uma hora em água com corante. Que tecido fica corado e por quê?",
+    "opcoes": [
+     "A epiderme, porque o corante entra pela superfície.",
+     "O floema, porque é ele que leva os líquidos absorvidos da base para cima.",
+     "O meristema, porque é o tecido que mais cresce e absorve.",
+     "O xilema, por onde a água sobe até as folhas."
+    ],
+    "certa": 3,
+    "explica": "A água sobe pelo xilema, puxada pela transpiração, e leva o corante junto. O floema transporta açúcar e não é o caminho da água que sobe da base.",
+    "passo": "bio-botanica-2"
+   },
+   {
+    "q": "A batata tem olhos de onde brotam ramos; a batata-doce não tem gemas organizadas. Como classificar cada uma?",
+    "opcoes": [
+     "Batata é caule (tubérculo); batata-doce é raiz.",
+     "As duas são caules subterrâneos.",
+     "As duas são raízes de reserva.",
+     "Batata é raiz; batata-doce é caule."
+    ],
+    "certa": 0,
+    "explica": "Os olhos da batata são gemas, e gemas são marca de caule. A batata-doce é uma raiz de reserva, apesar do nome e da aparência.",
+    "passo": "bio-botanica-3"
+   },
+   {
+    "q": "O gengibre cresce na horizontal sob o solo e tem nós e gemas. O que ele é?",
+    "opcoes": [
+     "Fruto subterrâneo",
+     "Bulbo, formado por folhas",
+     "Raiz tuberosa",
+     "Rizoma, um caule subterrâneo"
+    ],
+    "certa": 3,
+    "explica": "Nós e gemas indicam caule, e um caule horizontal subterrâneo é um rizoma. O bulbo, como a cebola, é formado sobretudo por folhas carnosas em volta de um caule curto.",
+    "passo": "bio-botanica-3"
+   },
+   {
+    "q": "Num musgo, qual a ploidia da planta verde e da cápsula com haste que sai dela?",
+    "opcoes": [
+     "Verde n (gametófito); cápsula 2n (esporófito).",
+     "Ambas 2n.",
+     "Ambas n.",
+     "Verde 2n (esporófito); cápsula n (gametófito) com os esporos."
+    ],
+    "certa": 0,
+    "explica": "Nos musgos a fase verde dominante é o gametófito haploide, e o esporófito diploide cresce preso a ele. Nas samambaias e nas plantas com semente, a relação se inverte.",
+    "passo": "bio-botanica-5"
+   },
+   {
+    "q": "Por que samambaias vivem melhor em lugares úmidos, apesar de terem vasos condutores?",
+    "opcoes": [
+     "Porque suas folhas não têm cutícula.",
+     "Porque os esporos só germinam dentro da água, e não sobrevivem em solo seco.",
+     "Porque não têm raízes.",
+     "Porque o gameta masculino precisa nadar numa película de água até a oosfera."
+    ],
+    "certa": 3,
+    "explica": "Os vasos resolveram o transporte de água, mas a fecundação ainda depende de água livre. Samambaias têm raízes verdadeiras.",
+    "passo": "bio-botanica-6"
+   },
+   {
+    "q": "No pinhão, a reserva que alimenta o embrião vem de que tecido?",
+    "opcoes": [
+     "Do gametófito feminino, haploide.",
+     "Do endosperma triploide, como no milho.",
+     "Da parede do fruto, que envolve a semente.",
+     "Dos cotilédones, como no feijão."
+    ],
+    "certa": 0,
+    "explica": "Nas gimnospermas não há dupla fecundação, e a reserva é o próprio gametófito feminino, haploide. Endosperma triploide é coisa de angiosperma, e o pinhão nem é fruto: é uma semente nua.",
+    "passo": "bio-botanica-7"
+   },
+   {
+    "q": "No morango, a parte carnosa vermelha vem de onde?",
+    "opcoes": [
+     "Das pétalas, que engrossam e ficam vermelhas depois da polinização.",
+     "Do ovário, como no tomate, que incha e fica vermelho depois da fecundação.",
+     "Das sementes, que incham.",
+     "Do receptáculo da flor; os pontinhos são os frutos verdadeiros."
+    ],
+    "certa": 3,
+    "explica": "No morango o receptáculo cresce, e os aquênios, cada um vindo de um ovário, ficam na superfície. No tomate, sim, a polpa vem do ovário.",
+    "passo": "bio-botanica-8"
+   },
+   {
+    "q": "Uma flor tubular, vermelha, sem cheiro e com muito néctar. Que polinizador ela mais provavelmente atrai?",
+    "opcoes": [
+     "Vento, sem animal",
+     "Beija-flores",
+     "Abelhas sem ferrão",
+     "Morcegos noturnos"
+    ],
+    "certa": 1,
+    "explica": "Aves enxergam bem o vermelho, têm olfato fraco, e o tubo longo combina com o bico. Morcegos visitam flores claras, de cheiro forte e abertas à noite.",
+    "passo": "bio-botanica-8"
+   },
+   {
+    "q": "Por que uma exsicata precisa de data e local de coleta?",
+    "opcoes": [
+     "Porque sem esses dados a planta apodrece na prensa antes de secar por completo.",
+     "Porque o herbário só aceita plantas raras, e sem local conhecido não dá para saber se é rara.",
+     "Porque sem eles o exemplar não diz onde e quando a espécie ocorria.",
+     "Porque servem para calcular a idade da planta."
+    ],
+    "certa": 2,
+    "explica": "O valor científico do exemplar está em ligar a espécie a um lugar e a uma data. A secagem na prensa é o que evita que ela apodreça, não a etiqueta.",
+    "passo": "bio-botanica-10"
+   }
+  ]
+ },
+ "bio-invertebrados": {
+  "cartas": [
+   {
+    "f": "O que é um animal",
+    "v": "Multicelular, heterótrofo e, quase sempre, com uma fase embrionária em que se forma a gástrula.",
+    "passo": "bio-invertebrados-1"
+   },
+   {
+    "f": "Caracteres usados para classificar os animais",
+    "v": "Simetria, folhetos embrionários e cavidades do corpo. O DNA confirmou parte desses grupos e desmentiu outra parte.",
+    "passo": "bio-invertebrados-1"
+   },
+   {
+    "f": "Esponjas",
+    "v": "Não têm tecidos verdadeiros. Filtram água com coanócitos, as células de colarinho.",
+    "passo": "bio-invertebrados-2"
+   },
+   {
+    "f": "Esponjas ou ctenóforos primeiro?",
+    "v": "Disputa aberta. Se os ctenóforos se separaram primeiro, os neurônios surgiram duas vezes ou se perderam nas esponjas.",
+    "passo": "bio-invertebrados-2"
+   },
+   {
+    "f": "Cnidários",
+    "v": "Caçam com cnidócitos, células urticantes, e alternam as formas de pólipo e medusa.",
+    "passo": "bio-invertebrados-3"
+   },
+   {
+    "f": "Branqueamento de corais",
+    "v": "Com a água quente, a associação com as algas que vivem no pólipo se rompe, e o coral perde cor e alimento. Se o calor dura, o coral morre.",
+    "passo": "bio-invertebrados-3"
+   },
+   {
+    "f": "Rotíferos",
+    "v": "Animais com menos de um milímetro e órgãos completos. Algumas linhagens vivem há milhões de anos sem machos.",
+    "passo": "bio-invertebrados-4"
+   },
+   {
+    "f": "Plano corporal dos moluscos",
+    "v": "Pé, manto e massa visceral, muito modificados em cada classe.",
+    "passo": "bio-invertebrados-5"
+   },
+   {
+    "f": "Esqueleto hidrostático",
+    "v": "O celoma cheio de líquido funciona como esqueleto: músculos circulares e longitudinais o apertam em direções opostas.",
+    "passo": "bio-invertebrados-6"
+   },
+   {
+    "f": "Ecdisozoários",
+    "v": "Animais que crescem trocando a cutícula, por mudas. Inclui nematódeos e artrópodes.",
+    "passo": "bio-invertebrados-7"
+   },
+   {
+    "f": "Exoesqueleto articulado",
+    "v": "Permitiu aos artrópodes tamanhos, formas e ambientes muito variados, mas exige mudas para crescer.",
+    "passo": "bio-invertebrados-8"
+   },
+   {
+    "f": "Por que há tantos insetos?",
+    "v": "Voo, metamorfose completa e as relações com as plantas explicam boa parte da diversidade. Mais da metade das espécies descritas são insetos.",
+    "passo": "bio-invertebrados-9"
+   },
+   {
+    "f": "Deuterostômios",
+    "v": "Equinodermos, hemicordados e cordados. A estrela-do-mar é mais próxima de nós que dos insetos.",
+    "passo": "bio-invertebrados-10"
+   },
+   {
+    "f": "Simetria dos equinodermos",
+    "v": "Os adultos têm simetria radial de cinco partes, mas as larvas são bilaterais.",
+    "passo": "bio-invertebrados-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Na árvore dos animais, a segmentação aparece em anelídeos, artrópodes e cordados, que estão em ramos separados por grupos sem segmentos. O que isso sugere?",
+    "opcoes": [
+     "Que anelídeos e artrópodes formam um só grupo, separado dos cordados.",
+     "Que ela surgiu mais de uma vez, ou se perdeu em vários ramos.",
+     "Que a segmentação não tem função.",
+     "Que a segmentação surgiu uma só vez e nunca se perdeu."
+    ],
+    "certa": 1,
+    "explica": "Um caráter em ramos separados por grupos que não o têm surgiu várias vezes ou se perdeu muitas vezes. Juntar anelídeos e artrópodes por isso foi desmentido pelo DNA, que põe os artrópodes com os nematódeos.",
+    "passo": "bio-invertebrados-1"
+   },
+   {
+    "q": "Se os ctenóforos, que têm neurônios, forem o primeiro ramo dos animais, e as esponjas, sem neurônios, vierem depois, o que se conclui sobre o sistema nervoso?",
+    "opcoes": [
+     "Que surgiu uma só vez, depois que as esponjas se separaram.",
+     "Que surgiu duas vezes, ou se perdeu nas esponjas.",
+     "Que as esponjas têm neurônios escondidos que ainda não foram achados.",
+     "Nada muda na história conhecida dos neurônios dos animais."
+    ],
+    "certa": 1,
+    "explica": "Nesse cenário, ou o ancestral comum de todos os animais já tinha neurônios, perdidos nas esponjas, ou eles surgiram de forma independente nos ctenóforos. Uma origem única depois das esponjas só vale se as esponjas forem o primeiro ramo.",
+    "passo": "bio-invertebrados-2"
+   },
+   {
+    "q": "O que acontece num coral quando a água fica quente por semanas?",
+    "opcoes": [
+     "A associação com as algas se rompe, o coral perde cor e alimento e pode morrer.",
+     "Ele passa à fase de medusa e se desloca para águas frias.",
+     "As algas se multiplicam com o calor, e o coral fica mais escuro e mais bem alimentado.",
+     "Ele cresce mais rápido, porque o calor acelera o metabolismo do pólipo e das algas."
+    ],
+    "certa": 0,
+    "explica": "O calor rompe a associação: as algas são expulsas, e com elas sai a maior parte da comida do coral. Corais de recife não viram medusa para fugir; o pólipo é fixo.",
+    "passo": "bio-invertebrados-3"
+   },
+   {
+    "q": "No ciclo do Schistosoma mansoni, em que ponto o saneamento básico interrompe a transmissão?",
+    "opcoes": [
+     "Impede que ovos nas fezes cheguem à água onde vive o caramujo.",
+     "Evita que a pessoa coma carne mal cozida.",
+     "Elimina o caramujo de toda a região.",
+     "Mata os vermes adultos no corpo da pessoa."
+    ],
+    "certa": 0,
+    "explica": "Com esgoto tratado, os ovos não chegam à água, o caramujo não é infectado e não há larvas para penetrar na pele. Carne mal cozida é o caminho da tênia, não do esquistossomo.",
+    "passo": "bio-invertebrados-4"
+   },
+   {
+    "q": "Polvos e mexilhões partilham pé, manto e massa visceral. O que isso indica?",
+    "opcoes": [
+     "Que essas partes surgiram por convergência, em resposta a ambientes parecidos no mar.",
+     "Que têm o mesmo modo de vida, presos ao fundo do mar e filtrando a água para comer.",
+     "Que o polvo descende do mexilhão.",
+     "Que são moluscos com um plano corporal comum, muito modificado em cada classe."
+    ],
+    "certa": 3,
+    "explica": "O plano comum vem do ancestral dos moluscos e foi modificado em cada classe, como o pé que virou braços nos cefalópodes. Um grupo vivo não descende de outro grupo vivo.",
+    "passo": "bio-invertebrados-5"
+   },
+   {
+    "q": "Uma minhoca contrai os músculos circulares de um segmento. O que acontece com esse segmento?",
+    "opcoes": [
+     "Fica mais curto e mais fino.",
+     "Fica mais fino e mais longo, porque o líquido do celoma é empurrado.",
+     "Encurta e engrossa.",
+     "Não muda de forma, porque o líquido do celoma não se comprime nem se desloca."
+    ],
+    "certa": 1,
+    "explica": "O líquido do celoma não muda de volume, então apertar o diâmetro empurra o segmento no comprimento. Encurtar e engrossar é o efeito dos músculos longitudinais.",
+    "passo": "bio-invertebrados-6"
+   },
+   {
+    "q": "O que nematódeos e artrópodes têm em comum que justifica o grupo dos ecdisozoários?",
+    "opcoes": [
+     "Crescem trocando a cutícula, por mudas",
+     "Corpo dividido em segmentos repetidos ao longo do eixo",
+     "Celoma verdadeiro, cheio de líquido, no corpo",
+     "Patas articuladas, cobertas de cutícula dura"
+    ],
+    "certa": 0,
+    "explica": "A muda é o caráter partilhado que dá nome ao grupo. Nematódeos não têm segmentos nem patas.",
+    "passo": "bio-invertebrados-7"
+   },
+   {
+    "q": "Tatuzinhos-de-jardim se concentram sob pedras úmidas e evitam lugares secos. Qual a explicação mais direta?",
+    "opcoes": [
+     "São insetos que fogem da luz por instinto e procuram sempre o lugar mais escuro do jardim.",
+     "Escondem-se só de predadores.",
+     "Precisam de sombra para se aquecer.",
+     "São crustáceos que respiram por apêndices do abdome e perdem água com facilidade."
+    ],
+    "certa": 3,
+    "explica": "Tatuzinhos são crustáceos terrestres, com trocas gasosas por apêndices do abdome que precisam ficar úmidos. Não são insetos: têm sete pares de patas.",
+    "passo": "bio-invertebrados-8"
+   },
+   {
+    "q": "Por que se diz que a metamorfose completa favoreceu a diversidade dos insetos?",
+    "opcoes": [
+     "Porque a larva dispensa as mudas.",
+     "Porque os adultos vivem mais que as larvas.",
+     "Porque larva e adulto usam recursos diferentes e não competem entre si.",
+     "Porque as larvas já podem voar."
+    ],
+    "certa": 2,
+    "explica": "A lagarta come folha e a borboleta toma néctar: cada fase explora um nicho. As larvas também crescem por mudas.",
+    "passo": "bio-invertebrados-9"
+   },
+   {
+    "q": "Por que a estrela-do-mar está mais perto de nós que a minhoca?",
+    "opcoes": [
+     "Porque equinodermos e cordados são deuterostômios, com um ancestral comum exclusivo.",
+     "Porque a larva dela tem uma notocorda, como a dos cordados, que some quando o animal vira adulto.",
+     "Porque vive no mar, como nossos ancestrais.",
+     "Porque tem simetria radial quando adulta."
+    ],
+    "certa": 0,
+    "explica": "Equinodermos e cordados partilham um ancestral comum mais recente, o dos deuterostômios, e o embrião mostra isso. A larva da estrela-do-mar é bilateral, mas não tem notocorda.",
+    "passo": "bio-invertebrados-10"
+   }
+  ]
+ },
+ "bio-vertebrados": {
+  "cartas": [
+   {
+    "f": "As quatro características dos cordados",
+    "v": "Notocorda, tubo nervoso dorsal, fendas faríngeas e cauda depois do ânus. Aparecem no embrião de todo cordado.",
+    "passo": "bio-vertebrados-1"
+   },
+   {
+    "f": "Anfioxo e ascídias",
+    "v": "Cordados sem coluna. Mostram como podia ser o corpo antes da cabeça e da coluna vertebral.",
+    "passo": "bio-vertebrados-1"
+   },
+   {
+    "f": "Origem da mandíbula",
+    "v": "Veio de arcos que sustentavam as brânquias.",
+    "passo": "bio-vertebrados-2"
+   },
+   {
+    "f": "Peixes ósseos",
+    "v": "São a maioria dos vertebrados vivos. O Brasil tem uma das maiores faunas de peixes de água doce.",
+    "passo": "bio-vertebrados-2"
+   },
+   {
+    "f": "Homologia nos esqueletos",
+    "v": "O mesmo conjunto de ossos, como úmero, rádio e ulna, foi alongado, fundido ou perdido em cada grupo.",
+    "passo": "bio-vertebrados-3"
+   },
+   {
+    "f": "Tiktaalik",
+    "v": "Peixe de nadadeiras carnosas do Devoniano, com pescoço, pulmão e ossos do braço. Mostra a transição para a terra prevista pela anatomia.",
+    "passo": "bio-vertebrados-4"
+   },
+   {
+    "f": "O que prende os anfíbios à água",
+    "v": "Pele que respira e precisa ficar úmida, ovos sem casca e, em muitos, uma larva aquática.",
+    "passo": "bio-vertebrados-5"
+   },
+   {
+    "f": "Ovo amniótico",
+    "v": "Ovo com casca e membranas que guardam água e trocam gases. Liberou a reprodução da água.",
+    "passo": "bio-vertebrados-6"
+   },
+   {
+    "f": "Répteis e aves",
+    "v": "Réptil sem as aves não é um grupo natural. Crocodilos são mais próximos das aves que dos lagartos.",
+    "passo": "bio-vertebrados-6"
+   },
+   {
+    "f": "Pulmão das aves",
+    "v": "Com os sacos aéreos, o ar passa pelo pulmão num fluxo contínuo e num só sentido, o que melhora a troca de gases.",
+    "passo": "bio-vertebrados-7"
+   },
+   {
+    "f": "Aves são dinossauros",
+    "v": "Descendem de dinossauros terópodes, o grupo do tiranossauro e do velocirraptor.",
+    "passo": "bio-vertebrados-7"
+   },
+   {
+    "f": "O que define os mamíferos",
+    "v": "Pelos, glândulas mamárias e um ouvido médio com três ossos.",
+    "passo": "bio-vertebrados-8"
+   },
+   {
+    "f": "Dentes e dieta",
+    "v": "Carnívoros têm dentes cortantes; roedores, incisivos que crescem sempre; herbívoros grandes, molares largos que trituram.",
+    "passo": "bio-vertebrados-8"
+   },
+   {
+    "f": "Hominíneos",
+    "v": "Houve várias espécies, às vezes vivendo ao mesmo tempo. Os Homo sapiens mais antigos, do Marrocos, têm cerca de 300 mil anos.",
+    "passo": "bio-vertebrados-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "No adulto humano, onde foi parar a notocorda do embrião?",
+    "opcoes": [
+     "Restou no centro dos discos entre as vértebras.",
+     "Virou a medula espinal.",
+     "Virou as costelas.",
+     "Virou o cóccix."
+    ],
+    "certa": 0,
+    "explica": "A coluna vertebral substitui a notocorda, que sobra no núcleo dos discos intervertebrais. A medula espinal vem do tubo nervoso dorsal, outra das quatro características.",
+    "passo": "bio-vertebrados-1"
+   },
+   {
+    "q": "Qual a origem da mandíbula dos vertebrados?",
+    "opcoes": [
+     "De arcos que sustentavam as brânquias.",
+     "De placas do crânio que cresceram para baixo.",
+     "Das nadadeiras peitorais, que migraram para a cabeça.",
+     "De dentes que se fundiram."
+    ],
+    "certa": 0,
+    "explica": "Arcos de cartilagem que apoiavam as brânquias foram modificados em maxilas. Nadadeiras peitorais deram os membros anteriores, não a boca.",
+    "passo": "bio-vertebrados-2"
+   },
+   {
+    "q": "Ao comparar o membro anterior de humano, morcego e baleia, o que indica homologia?",
+    "opcoes": [
+     "A mesma função nos três membros, que servem para mover o corpo no ambiente.",
+     "A mesma posição dos músculos do voo.",
+     "Os mesmos ossos, úmero, rádio, ulna e dedos, em proporções diferentes.",
+     "O mesmo tamanho relativo do membro."
+    ],
+    "certa": 2,
+    "explica": "Homologia se reconhece pela correspondência das partes, não pela função: o membro serve para pegar, voar e nadar com os mesmos ossos. Mesma função com ossos diferentes seria sinal de convergência.",
+    "passo": "bio-vertebrados-3"
+   },
+   {
+    "q": "Como os autores escolheram onde procurar um fóssil como o Tiktaalik?",
+    "opcoes": [
+     "Usaram DNA antigo para localizar o fóssil.",
+     "Rochas do Devoniano, de água doce, de idade entre peixes de nadadeira carnosa e tetrápodes.",
+     "Procuraram em rochas do Cretáceo, que são as mais ricas em fósseis de vertebrados no mundo.",
+     "Cavaram em vários pontos, ao acaso, até achar algo."
+    ],
+    "certa": 1,
+    "explica": "A previsão veio da árvore: a forma de transição devia estar em rochas de idade intermediária e de ambiente raso de água doce. DNA não se preserva por 375 milhões de anos.",
+    "passo": "bio-vertebrados-4"
+   },
+   {
+    "q": "Por que um fungo de pele causa tanto dano aos anfíbios?",
+    "opcoes": [
+     "Porque a pele deles faz parte da respiração e do equilíbrio de água e sais.",
+     "Porque o fungo destrói a casca dos ovos.",
+     "Porque anfíbios não têm sistema imune.",
+     "Porque anfíbios vivem em água salgada, onde o fungo prospera."
+    ],
+    "certa": 0,
+    "explica": "A infecção prejudica a pele que respira e regula água e sais, e o animal morre. Anfíbios têm sistema imune, e seus ovos não têm casca.",
+    "passo": "bio-vertebrados-5"
+   },
+   {
+    "q": "Por que o crocodilo é mais aparentado ao pombo que ao lagarto?",
+    "opcoes": [
+     "Porque crocodilos e pombos põem ovos com casca.",
+     "Porque crocodilos e aves têm escamas nas patas.",
+     "Porque o crocodilo é um dinossauro que perdeu as penas, assim como alguns lagartos perderam as patas.",
+     "Porque crocodilos e aves partilham um ancestral comum mais recente, o dos arcossauros."
+    ],
+    "certa": 3,
+    "explica": "Parentesco é ancestral comum mais recente, e crocodilos e aves formam juntos os arcossauros. Ovo com casca todo amniota tem, então não separa ninguém.",
+    "passo": "bio-vertebrados-6"
+   },
+   {
+    "q": "O que torna o pulmão das aves mais eficiente que o dos mamíferos?",
+    "opcoes": [
+     "Tem alvéolos em fundo de saco, como os nossos, mas em número muito maior por centímetro.",
+     "A ave também respira pela pele.",
+     "O ar passa pelo pulmão num só sentido e de forma contínua, graças aos sacos aéreos.",
+     "É maior em relação ao corpo e ocupa quase toda a cavidade do tórax e do abdome da ave."
+    ],
+    "certa": 2,
+    "explica": "Os sacos aéreos guardam o ar e o empurram pelo pulmão num fluxo único, sem misturar ar velho com novo. Alvéolos em fundo de saco são o desenho dos mamíferos, em que o ar entra e sai pelo mesmo caminho.",
+    "passo": "bio-vertebrados-7"
+   },
+   {
+    "q": "Um crânio tem incisivos grandes e curvos, que crescem sem parar, nenhum canino e um espaço vazio entre incisivos e molares. Que dieta é mais provável?",
+    "opcoes": [
+     "Insetos, perfurados por dentes pontudos e finos.",
+     "Carne, cortada por dentes afiados e fortes.",
+     "Néctar e frutas moles, que não pedem mastigação.",
+     "Sementes e partes duras de plantas, roídas."
+    ],
+    "certa": 3,
+    "explica": "Incisivos curvos de crescimento contínuo e o espaço sem dentes são o desenho dos roedores, que gastam os dentes roendo. Carnívoros teriam caninos, e uma dieta de néctar não gastaria dentes que crescem sem parar.",
+    "passo": "bio-vertebrados-8"
+   },
+   {
+    "q": "O que o registro fóssil diz sobre as espécies de hominíneos?",
+    "opcoes": [
+     "Formam uma escada, em que cada espécie substitui a anterior.",
+     "Os humanos descendem dos chimpanzés que vivem hoje na África.",
+     "Houve várias espécies, às vezes vivendo ao mesmo tempo.",
+     "O Homo sapiens surgiu na África há cerca de 3 milhões de anos."
+    ],
+    "certa": 2,
+    "explica": "A árvore dos hominíneos tem ramos que conviveram, como neandertais e sapiens. A escada é a imagem que os fósseis desmentiram, e os sapiens mais antigos têm cerca de 300 mil anos.",
+    "passo": "bio-vertebrados-9"
+   },
+   {
+    "q": "Num embrião humano de quatro semanas há fendas faríngeas e cauda. O que isso indica?",
+    "opcoes": [
+     "Que o embrião passa por uma fase de peixe adulto.",
+     "Que o embrião ainda não é de vertebrado.",
+     "Que essas estruturas vão formar brânquias funcionais por alguns dias, que depois caem antes do nascimento.",
+     "Que partilhamos com os outros cordados um plano embrionário herdado de um ancestral comum."
+    ],
+    "certa": 3,
+    "explica": "As estruturas embrionárias são herdadas do ancestral cordado e depois se modificam, como as fendas que dão partes da garganta e do ouvido. O embrião não repete um peixe adulto; essa é a ideia exagerada da recapitulação.",
+    "passo": "bio-vertebrados-1"
+   }
+  ]
+ },
+ "bio-fisanimal": {
+  "cartas": [
+   {
+    "f": "Retroalimentação negativa",
+    "v": "Um desvio do valor de referência dispara uma resposta que o reduz. É o modo principal de manter o meio interno.",
+    "passo": "bio-fisanimal-1"
+   },
+   {
+    "f": "Taxa metabólica e massa",
+    "v": "O gasto total cresce com a massa elevada a cerca de 3/4, menos que a massa. Por grama, animais pequenos gastam muito mais.",
+    "passo": "bio-fisanimal-1"
+   },
+   {
+    "f": "Endotermo x ectotermo",
+    "v": "O endotermo produz o próprio calor e gasta muita energia nisso. O ectotermo depende do ambiente e do comportamento, e gasta pouco.",
+    "passo": "bio-fisanimal-2"
+   },
+   {
+    "f": "Potencial de ação",
+    "v": "Canais de sódio abrem e o sódio entra, despolarizando; depois canais de potássio abrem e o potássio sai, repolarizando.",
+    "passo": "bio-fisanimal-3"
+   },
+   {
+    "f": "Sinapse química",
+    "v": "O sinal elétrico libera um neurotransmissor, que atravessa a fenda e abre canais na célula seguinte.",
+    "passo": "bio-fisanimal-3"
+   },
+   {
+    "f": "Ponto cego",
+    "v": "Onde o nervo óptico sai da retina não há fotorreceptores, e a imagem que cai ali não é vista.",
+    "passo": "bio-fisanimal-4"
+   },
+   {
+    "f": "Cada animal percebe uma faixa do mundo",
+    "v": "Os sentidos transformam estímulos em sinais elétricos. Abelhas veem ultravioleta, e morcegos ouvem ultrassom.",
+    "passo": "bio-fisanimal-4"
+   },
+   {
+    "f": "Contração muscular",
+    "v": "A miosina puxa os filamentos de actina, gastando ATP, e o músculo encurta.",
+    "passo": "bio-fisanimal-5"
+   },
+   {
+    "f": "Hormônio x sinal nervoso",
+    "v": "Hormônios coordenam processos lentos e espalhados pelo corpo. O efeito depende dos receptores de cada tecido.",
+    "passo": "bio-fisanimal-6"
+   },
+   {
+    "f": "Eixo hipotálamo-hipófise-tireoide",
+    "v": "O hipotálamo estimula a hipófise a liberar TSH, que estimula a tireoide a fazer T4. O T4 alto inibe o hipotálamo e a hipófise.",
+    "passo": "bio-fisanimal-6"
+   },
+   {
+    "f": "Troca de gases eficiente",
+    "v": "Exige superfície grande, parede fina e fluxo de ar ou de água. Brânquias, traqueias e pulmões resolvem isso de jeitos diferentes.",
+    "passo": "bio-fisanimal-7"
+   },
+   {
+    "f": "Circulação aberta x fechada",
+    "v": "Na aberta, o fluido banha os tecidos direto; na fechada, o sangue fica nos vasos. O coração de quatro câmaras separa o circuito do pulmão do circuito do corpo.",
+    "passo": "bio-fisanimal-8"
+   },
+   {
+    "f": "Como o rim trabalha",
+    "v": "Filtra quase todo o plasma e depois recupera o que interessa, como água, glicose e sais.",
+    "passo": "bio-fisanimal-9"
+   },
+   {
+    "f": "Resposta primária x secundária",
+    "v": "Na segunda exposição ao mesmo antígeno, a resposta vem mais rápida e mais forte, graças às células de memória.",
+    "passo": "bio-fisanimal-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "O gasto de energia cresce com a massa elevada a 3/4. Se um animal tem massa 10.000 vezes maior que outro, quantas vezes maior é o gasto por grama do animal pequeno?",
+    "opcoes": [
+     "1.000 vezes",
+     "100 vezes",
+     "10.000 vezes",
+     "10 vezes"
+    ],
+    "certa": 3,
+    "explica": "Por grama, o gasto varia com M^(−1/4), e 10.000^(1/4) = 10. 1.000 é o que sai ao usar o expoente 3/4 em vez de 1/4.",
+    "passo": "bio-fisanimal-1"
+   },
+   {
+    "q": "Um lagarto e um rato de mesma massa ficam uma semana sem comer num ambiente fresco. Quem sobrevive melhor, e por quê?",
+    "opcoes": [
+     "Os dois igualmente, porque têm a mesma massa.",
+     "O rato, porque mantém a temperatura do corpo.",
+     "O rato, porque tem mais reservas de gordura e consegue gastá-las devagar quando sente frio.",
+     "O lagarto, porque, sem produzir calor interno, gasta muito menos energia."
+    ],
+    "certa": 3,
+    "explica": "O ectotermo gasta uma fração da energia do endotermo de mesma massa, então suas reservas duram mais. Manter a temperatura é justamente o que custa caro ao rato.",
+    "passo": "bio-fisanimal-2"
+   },
+   {
+    "q": "Uma toxina bloqueia os canais de sódio dependentes de voltagem. O que acontece com o potencial de ação?",
+    "opcoes": [
+     "Não ocorre, porque a despolarização depende da entrada de sódio.",
+     "Fica mais longo, porque a repolarização atrasa.",
+     "Ocorre normalmente, porque o potássio compensa.",
+     "Fica mais alto, porque sobra sódio fora."
+    ],
+    "certa": 0,
+    "explica": "Sem a entrada de sódio não há a subida rápida do potencial. Um potencial mais longo é o efeito de bloquear os canais de potássio, que atrasa a repolarização.",
+    "passo": "bio-fisanimal-3"
+   },
+   {
+    "q": "Duas pontas a 3 mm uma da outra são sentidas como dois toques na ponta do dedo, mas como um só nas costas. Por quê?",
+    "opcoes": [
+     "As costas ficam mais longe do cérebro, e o sinal chega fraco demais para ser separado.",
+     "O dedo é mais quente e conduz melhor.",
+     "No dedo há mais receptores, com campos receptivos menores.",
+     "A pele das costas é mais grossa e abafa o toque antes que ele chegue aos receptores."
+    ],
+    "certa": 2,
+    "explica": "Dois toques só são separados se ativarem receptores diferentes, o que depende da densidade deles. A distância até o cérebro muda o tempo do sinal, não a resolução.",
+    "passo": "bio-fisanimal-4"
+   },
+   {
+    "q": "O que acontece no músculo quando o ATP acaba, como na rigidez depois da morte?",
+    "opcoes": [
+     "Os filamentos de actina se desfazem, e o músculo perde a forma até endurecer.",
+     "O músculo relaxa totalmente.",
+     "O músculo se alonga sozinho.",
+     "A miosina fica presa à actina, porque o ATP é necessário para soltá-la."
+    ],
+    "certa": 3,
+    "explica": "O ATP é usado tanto para o golpe quanto para soltar a miosina da actina; sem ele, as ligações ficam travadas. Por isso o músculo endurece em vez de relaxar.",
+    "passo": "bio-fisanimal-5"
+   },
+   {
+    "q": "Na falta de iodo na dieta, o que acontece com o T4 e o TSH?",
+    "opcoes": [
+     "T4 cai e TSH cai.",
+     "T4 cai e TSH sobe, e a tireoide cresce (bócio).",
+     "Os dois ficam iguais, porque o eixo compensa.",
+     "T4 sobe e TSH cai."
+    ],
+    "certa": 1,
+    "explica": "Sem iodo a tireoide não faz T4, e a falta da retroalimentação negativa libera mais TSH, que faz a glândula crescer. TSH cair exigiria T4 alto.",
+    "passo": "bio-fisanimal-6"
+   },
+   {
+    "q": "Os quimiorreceptores que ajustam o ritmo da respiração respondem principalmente a qual sinal do sangue?",
+    "opcoes": [
+     "O aumento da temperatura do corpo no esforço.",
+     "O aumento de CO₂ e a queda do pH do sangue.",
+     "A queda de O₂ no sangue arterial, sentida pelos receptores.",
+     "A falta de glicose nos músculos que trabalham."
+    ],
+    "certa": 1,
+    "explica": "Os quimiorreceptores centrais e periféricos respondem sobretudo ao CO₂ e ao pH. O O₂ arterial só pesa quando cai muito, como em grandes altitudes.",
+    "passo": "bio-fisanimal-7"
+   },
+   {
+    "q": "No coração de um anfíbio, com dois átrios e um só ventrículo, o que acontece com o sangue?",
+    "opcoes": [
+     "O sangue oxigenado e o não oxigenado ficam totalmente separados no coração.",
+     "O anfíbio não tem circulação pulmonar, só pela pele.",
+     "Há mistura de sangue oxigenado e não oxigenado no ventrículo.",
+     "O sangue nunca passa pelos pulmões."
+    ],
+    "certa": 2,
+    "explica": "Com um só ventrículo, parte do sangue se mistura, o que pode ser vantagem para desviar sangue do pulmão quando o animal mergulha. Separação total exige dois ventrículos, como em aves e mamíferos.",
+    "passo": "bio-fisanimal-8"
+   },
+   {
+    "q": "Por que um peixe de água doce quase não bebe água?",
+    "opcoes": [
+     "Porque ele obtém toda a água da comida.",
+     "Porque seu corpo é mais concentrado que a água e ganha água por osmose.",
+     "Porque suas brânquias e sua pele são impermeáveis e não deixam a água entrar no corpo.",
+     "Porque seu corpo é menos concentrado que a água em volta e por isso perde água o tempo todo."
+    ],
+    "certa": 1,
+    "explica": "O meio interno é mais concentrado que a água doce, então a água entra pela pele e pelas brânquias, e o peixe produz urina diluída. O peixe marinho, menos concentrado que o mar, é que perde água e precisa beber.",
+    "passo": "bio-fisanimal-9"
+   },
+   {
+    "q": "Por que algumas vacinas pedem dose de reforço?",
+    "opcoes": [
+     "Porque a primeira dose some do corpo em poucos dias sem deixar nada, e é preciso começar de novo.",
+     "Porque o reforço troca o antígeno da primeira dose.",
+     "Porque o reforço é só para quem ficou doente.",
+     "Porque a segunda exposição gera resposta mais rápida e mais forte, graças à memória."
+    ],
+    "certa": 3,
+    "explica": "A primeira dose forma células de memória, e o reforço provoca a resposta secundária, maior e mais duradoura. Dizer que a primeira dose some sem deixar nada ignora justamente a memória que ela forma.",
+    "passo": "bio-fisanimal-10"
+   }
+  ]
+ },
+ "bio-imunologia": {
+  "cartas": [
+   {
+    "f": "Onde nascem e amadurecem os linfócitos",
+    "v": "Os leucócitos nascem na medula óssea, e os linfócitos T amadurecem no timo. As respostas começam nos linfonodos, no baço e nas mucosas.",
+    "passo": "bio-imunologia-1"
+   },
+   {
+    "f": "Imunidade inata",
+    "v": "Barreiras, fagócitos e complemento agem em minutos e reconhecem padrões comuns a grupos de micróbios, como o LPS das bactérias.",
+    "passo": "bio-imunologia-2"
+   },
+   {
+    "f": "As três vias do complemento",
+    "v": "Clássica (disparada por anticorpos), das lectinas e alternativa. Juntam-se em C3 e levam a opsonização, inflamação e lise.",
+    "passo": "bio-imunologia-2"
+   },
+   {
+    "f": "Janeway x Matzinger",
+    "v": "Para Janeway, o gatilho da resposta é reconhecer padrões microbianos. Para Matzinger, são sinais de dano nos tecidos.",
+    "passo": "bio-imunologia-2"
+   },
+   {
+    "f": "Sinais da inflamação",
+    "v": "Calor, vermelhidão, inchaço e dor, por vasos dilatados e permeáveis e por mediadores como histamina, prostaglandinas e citocinas.",
+    "passo": "bio-imunologia-3"
+   },
+   {
+    "f": "Como a inflamação liga a defesa inata à adaptativa",
+    "v": "Células dendríticas capturam o antígeno no foco e o levam aos linfonodos, onde ativam linfócitos.",
+    "passo": "bio-imunologia-3"
+   },
+   {
+    "f": "Estrutura do anticorpo",
+    "v": "Duas cadeias pesadas e duas leves. A ponta variável liga o antígeno, e a região constante define a classe e o que acontece depois.",
+    "passo": "bio-imunologia-4"
+   },
+   {
+    "f": "Recombinação V(D)J",
+    "v": "Cada linfócito junta ao acaso um segmento V, um D e um J, com bases acrescentadas ou perdidas nas junções. Poucas centenas de segmentos geram bilhões de receptores.",
+    "passo": "bio-imunologia-5"
+   },
+   {
+    "f": "Seleção clonal",
+    "v": "O antígeno seleciona e multiplica os clones de linfócitos que o reconhecem.",
+    "passo": "bio-imunologia-5"
+   },
+   {
+    "f": "MHC I x MHC II",
+    "v": "O MHC I mostra peptídeos feitos dentro da célula a linfócitos T CD8. O MHC II mostra o que a célula apresentadora engoliu a T CD4.",
+    "passo": "bio-imunologia-6"
+   },
+   {
+    "f": "Seleção no timo",
+    "v": "Morrem os timócitos que não reconhecem o MHC próprio. Os que reagem forte a peptídeos próprios são eliminados ou viram T reguladores.",
+    "passo": "bio-imunologia-7"
+   },
+   {
+    "f": "Troca de classe e maturação de afinidade",
+    "v": "Com ajuda do T CD4, o linfócito B muda a classe do anticorpo e aumenta a afinidade nos centros germinativos.",
+    "passo": "bio-imunologia-8"
+   },
+   {
+    "f": "Hipersensibilidade, tipos I a IV",
+    "v": "Tipo I, por IgE e mastócitos; II, por anticorpos contra células; III, por imunocomplexos; IV, por linfócitos T.",
+    "passo": "bio-imunologia-9"
+   },
+   {
+    "f": "Vacina x soro",
+    "v": "A vacina induz imunidade ativa e memória. O soro transfere anticorpos prontos, que protegem logo e por pouco tempo.",
+    "passo": "bio-imunologia-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Uma bactéria entra por um corte no pé. Onde um linfócito T virgem tem mais chance de encontrar o antígeno dela?",
+    "opcoes": [
+     "Na medula óssea",
+     "No próprio corte, no primeiro minuto",
+     "No timo",
+     "Num linfonodo que drena a perna"
+    ],
+    "certa": 3,
+    "explica": "Células dendríticas levam o antígeno pela linfa ao linfonodo da região, por onde os linfócitos virgens circulam. O timo é onde os T amadurecem, não onde encontram antígenos de fora.",
+    "passo": "bio-imunologia-1"
+   },
+   {
+    "q": "Uma bactéria tem parede que o complexo de ataque à membrana não consegue furar. Que efeito do complemento ainda a combate?",
+    "opcoes": [
+     "A troca de classe dos anticorpos.",
+     "A opsonização, que marca a bactéria para os fagócitos.",
+     "Nenhum, porque o complemento só age por lise.",
+     "A lise, que fura a membrana."
+    ],
+    "certa": 1,
+    "explica": "O C3b depositado na superfície age sem furar nada e facilita a fagocitose, e os fragmentos liberados ainda chamam inflamação. Reduzir o complemento à lise é o erro comum.",
+    "passo": "bio-imunologia-2"
+   },
+   {
+    "q": "Num arranhão, que células predominam no foco nas primeiras horas, e quais depois de um ou dois dias?",
+    "opcoes": [
+     "Neutrófilos primeiro, monócitos depois.",
+     "Monócitos primeiro, e neutrófilos depois.",
+     "Mastócitos o tempo todo, do início ao fim.",
+     "Linfócitos B primeiro, linfócitos T depois."
+    ],
+    "certa": 0,
+    "explica": "Neutrófilos saem do sangue nas primeiras horas, e os monócitos chegam depois e viram macrófagos. A ordem inversa é o erro mais comum.",
+    "passo": "bio-imunologia-3"
+   },
+   {
+    "q": "Num ELISA sanduíche para dosar um antígeno no soro, qual falha pode gerar falso positivo?",
+    "opcoes": [
+     "O anticorpo de captura, preso à placa, não consegue ligar o antígeno presente na amostra.",
+     "O antígeno está ausente da amostra.",
+     "O substrato da enzima está vencido e não muda de cor, mesmo com o antígeno presente na amostra.",
+     "Reação cruzada de um anticorpo com outra proteína do soro, ou lavagem insuficiente."
+    ],
+    "certa": 3,
+    "explica": "Sinal sem o antígeno vem de ligação a outra coisa ou de anticorpo de detecção que sobrou sem lavar. Substrato vencido ou captura falha dariam falso negativo.",
+    "passo": "bio-imunologia-4"
+   },
+   {
+    "q": "Suponha 40 segmentos V, 25 D e 6 J para a cadeia pesada, e 40 V e 5 J para a cadeia leve kappa. Quantas combinações de receptor saem só da escolha dos segmentos?",
+    "opcoes": [
+     "1,2 milhão",
+     "116, somando os segmentos",
+     "Alguns bilhões",
+     "6.200, somando as duas cadeias"
+    ],
+    "certa": 0,
+    "explica": "Pesada: 40 × 25 × 6 = 6.000; leve: 40 × 5 = 200; juntas, 6.000 × 200 = 1,2 milhão. Os bilhões reais vêm das junções imprecisas, com bases acrescentadas ou perdidas.",
+    "passo": "bio-imunologia-5"
+   },
+   {
+    "q": "Um vírus infecta células do fígado. Que molécula mostra os peptídeos virais, e a que linfócito?",
+    "opcoes": [
+     "Anticorpos, a T CD8",
+     "MHC I, a linfócitos B",
+     "MHC I, a T CD8",
+     "MHC II, a T CD4"
+    ],
+    "certa": 2,
+    "explica": "Proteínas feitas dentro da célula são mostradas no MHC I, que toda célula com núcleo tem, e o T CD8 mata a célula infectada. O MHC II fica nas células apresentadoras e mostra o que foi engolido.",
+    "passo": "bio-imunologia-6"
+   },
+   {
+    "q": "Duas pessoas com alelos de HLA diferentes recebem a mesma vacina. Por que podem responder a peptídeos diferentes?",
+    "opcoes": [
+     "Porque o MHC é igual em todos, e só os anticorpos variam.",
+     "Porque a vacina muda dentro de cada pessoa.",
+     "Porque cada variante do MHC prende um conjunto diferente de peptídeos.",
+     "Porque só uma delas tem linfócitos T."
+    ],
+    "certa": 2,
+    "explica": "O MHC é muito variável, e cada variante tem um sulco que prende peptídeos diferentes. A vacina é a mesma; o que muda é o que cada pessoa consegue apresentar.",
+    "passo": "bio-imunologia-6"
+   },
+   {
+    "q": "Por que uma mutação no AIRE causa autoimunidade em vários órgãos ao mesmo tempo?",
+    "opcoes": [
+     "Porque o timo para de produzir linfócitos T, e os poucos que restam atacam os próprios órgãos.",
+     "Porque os linfócitos B deixam de fazer anticorpos.",
+     "Porque as células perdem o MHC de classe I.",
+     "Porque o timo deixa de exibir proteínas de outros órgãos, e os T que as reconhecem escapam."
+    ],
+    "certa": 3,
+    "explica": "Sem o AIRE, proteínas de outros órgãos, como a insulina, não aparecem no timo, e os T autorreativos saem para o corpo. Se o timo parasse de produzir T, o resultado seria imunodeficiência, não autoimunidade.",
+    "passo": "bio-imunologia-7"
+   },
+   {
+    "q": "A doença do soro depois de soro antiofídico e a dermatite de contato por níquel são, respectivamente, de que tipos?",
+    "opcoes": [
+     "I (IgE) e IV",
+     "II (anticorpos) e I",
+     "III e IV",
+     "III e II (anticorpos)"
+    ],
+    "certa": 2,
+    "explica": "Na doença do soro, anticorpos contra as proteínas do cavalo formam imunocomplexos que se depositam nos vasos (tipo III); a dermatite por níquel é mediada por linfócitos T (tipo IV). Tipo I exigiria IgE e reação em minutos.",
+    "passo": "bio-imunologia-9"
+   },
+   {
+    "q": "Por que o soro antiofídico serve logo após a picada, mas não evita a próxima?",
+    "opcoes": [
+     "Porque o veneno da serpente destrói as células de memória que o próprio soro tinha formado.",
+     "Porque é feito de veneno atenuado, que estimula pouco.",
+     "Porque induz uma memória que dura poucos dias, e depois disso a pessoa volta a ficar desprotegida.",
+     "Porque transfere anticorpos prontos, que agem na hora e são eliminados sem formar memória."
+    ],
+    "certa": 3,
+    "explica": "Imunidade passiva não ativa os linfócitos de quem recebe, então nada fica guardado. Memória é o que a vacina produz, porque induz imunidade ativa.",
+    "passo": "bio-imunologia-10"
+   }
+  ]
+ },
+ "bio-fisvegetal": {
+  "cartas": [
+   {
+    "f": "Por que a água sobe na planta?",
+    "v": "A água evapora nas folhas e puxa a coluna de baixo, presa por coesão. A subida não gasta energia da planta.",
+    "passo": "bio-fisvegetal-1"
+   },
+   {
+    "f": "Nódulos de leguminosas",
+    "v": "Bactérias nos nódulos transformam o N₂ do ar em amônia. O interior rosado vem da leg-hemoglobina.",
+    "passo": "bio-fisvegetal-2"
+   },
+   {
+    "f": "Micorrizas",
+    "v": "Fungos associados às raízes ajudam a absorver nutrientes, como o fósforo, em troca de açúcar.",
+    "passo": "bio-fisvegetal-2"
+   },
+   {
+    "f": "Fase luminosa",
+    "v": "Pigmentos captam luz e passam a energia a centros de reação, que quebram água e liberam oxigênio.",
+    "passo": "bio-fisvegetal-3"
+   },
+   {
+    "f": "O problema da rubisco",
+    "v": "Fixa CO₂, mas também reage com O₂, e esse desperdício cresce no calor.",
+    "passo": "bio-fisvegetal-4"
+   },
+   {
+    "f": "C4 x CAM",
+    "v": "A C4 separa a captura de CO₂ no espaço, entre dois tipos de célula. A CAM separa no tempo, capturando o CO₂ à noite.",
+    "passo": "bio-fisvegetal-4"
+   },
+   {
+    "f": "O dilema do estômato",
+    "v": "Aberto, deixa entrar CO₂ e sair água. A planta equilibra a fotossíntese com a perda de água.",
+    "passo": "bio-fisvegetal-5"
+   },
+   {
+    "f": "Folhas de sol x de sombra",
+    "v": "Folhas de sol são mais grossas e têm mais estômatos. As de sombra são mais finas e largas.",
+    "passo": "bio-fisvegetal-5"
+   },
+   {
+    "f": "Transporte no floema",
+    "v": "O açúcar vai de onde é feito, a folha, para onde é usado ou guardado, como raiz e fruto, empurrado por diferença de pressão.",
+    "passo": "bio-fisvegetal-6"
+   },
+   {
+    "f": "A planta respira?",
+    "v": "Sim, de dia e de noite, como qualquer célula viva. De dia a fotossíntese costuma superar a respiração.",
+    "passo": "bio-fisvegetal-6"
+   },
+   {
+    "f": "Hormônios vegetais",
+    "v": "Auxinas, giberelinas, citocininas, etileno e ácido abscísico. O etileno amadurece frutos, e a auxina participa da curvatura em direção à luz.",
+    "passo": "bio-fisvegetal-7"
+   },
+   {
+    "f": "Fitocromo",
+    "v": "Pigmento que mede a cor da luz: o vermelho o ativa e o vermelho-distante o desativa.",
+    "passo": "bio-fisvegetal-7"
+   },
+   {
+    "f": "Florescimento e duração do dia",
+    "v": "A folha sente o comprimento do dia e manda ao ápice uma proteína que dispara a formação da flor.",
+    "passo": "bio-fisvegetal-8"
+   },
+   {
+    "f": "O custo do estresse",
+    "v": "Seca, calor, sal e herbívoros disparam defesas que custam crescimento. À noite, com os estômatos fechados, a planta murcha recupera água.",
+    "passo": "bio-fisvegetal-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Três ramos ficam duas horas dentro de sacos plásticos: um ao sol, um à sombra e um sem folhas. Em que ordem se espera mais água acumulada?",
+    "opcoes": [
+     "Sol > sombra > sem folhas",
+     "Sem folhas > sombra > sol, porque o sol seca o saco",
+     "Sombra > sol > sem folhas, pela umidade da sombra",
+     "Todos iguais, porque o saco impede a evaporação"
+    ],
+    "certa": 0,
+    "explica": "A transpiração sai sobretudo pelos estômatos das folhas e aumenta com luz e calor. O ramo sem folhas quase não perde água, ao contrário do que supõe a primeira ordem.",
+    "passo": "bio-fisvegetal-1"
+   },
+   {
+    "q": "Uma árvore move centenas de litros de água por dia até a copa. De onde vem a energia para essa subida?",
+    "opcoes": [
+     "Da evaporação nas folhas, movida pela energia do sol.",
+     "Da pressão da seiva do floema.",
+     "Do ATP gasto pelas células do xilema para empurrar a água.",
+     "Da respiração das raízes, que gastam energia para bombear a água para cima."
+    ],
+    "certa": 0,
+    "explica": "A evaporação, alimentada pelo sol e pelo ar seco, cria a tensão que puxa a coluna, e a planta não gasta ATP nisso. O xilema maduro é feito de células mortas, que nem poderiam bombear.",
+    "passo": "bio-fisvegetal-1"
+   },
+   {
+    "q": "Uma planta de feijão em vaso com terra estéril não tem nódulos nas raízes. O que faltou?",
+    "opcoes": [
+     "Luz suficiente para as folhas.",
+     "As bactérias (rizóbios) que formam os nódulos.",
+     "Fósforo no solo.",
+     "Nitrogênio no ar do vaso."
+    ],
+    "certa": 1,
+    "explica": "Nódulos só se formam se rizóbios do solo infectarem a raiz, e terra estéril não os tem. N₂ sobra no ar; o que falta é quem o fixe.",
+    "passo": "bio-fisvegetal-2"
+   },
+   {
+    "q": "Ao contar as bolhas de uma elódea ao sol e à sombra, que outra variável mudou junto com a luz?",
+    "opcoes": [
+     "A temperatura da água.",
+     "A espécie da planta.",
+     "O número de folhas do ramo.",
+     "A quantidade de clorofila nas folhas."
+    ],
+    "certa": 0,
+    "explica": "O sol também aquece a água, e a temperatura muda a velocidade das reações e a quantidade de gás que a água dissolve. A clorofila não muda em minutos, e a planta é a mesma.",
+    "passo": "bio-fisvegetal-3"
+   },
+   {
+    "q": "O abacaxi, uma planta CAM, abre os estômatos à noite. Que vantagem isso dá?",
+    "opcoes": [
+     "Captura CO₂ à noite, quando perde menos água, e o usa de dia com os estômatos fechados.",
+     "Aproveita a luz da lua para a fotossíntese.",
+     "Dispensa a rubisco na fixação do carbono, usando só a enzima que trabalha à noite, sem o ciclo de Calvin.",
+     "Faz a fase luminosa no escuro."
+    ],
+    "certa": 0,
+    "explica": "O CO₂ capturado à noite fica guardado como ácido e é liberado de dia para a rubisco, sem abrir estômatos no calor. A rubisco continua necessária; muda só o momento da captura.",
+    "passo": "bio-fisvegetal-4"
+   },
+   {
+    "q": "Por que a vantagem das plantas C4 sobre as C3 cresce em lugares quentes?",
+    "opcoes": [
+     "Porque plantas C4 abrem os estômatos só à noite, quando o ar está mais fresco e úmido.",
+     "Porque no calor a rubisco reage mais com O₂, e a C4 concentra CO₂ em volta dela.",
+     "Porque plantas C4 não têm rubisco.",
+     "Porque o calor aumenta o CO₂ do ar."
+    ],
+    "certa": 1,
+    "explica": "A reação da rubisco com O₂ aumenta com a temperatura, e a C4 a evita bombeando CO₂ para as células em volta dos vasos. Abrir estômatos à noite é a solução CAM, não C4.",
+    "passo": "bio-fisvegetal-4"
+   },
+   {
+    "q": "Como diferem as folhas de sol e de sombra da mesma árvore?",
+    "opcoes": [
+     "As de sol fecham os estômatos de vez para não secar.",
+     "As de sol são mais grossas e têm mais estômatos.",
+     "São iguais, porque todas as folhas da árvore têm o mesmo genoma.",
+     "As de sombra são mais grossas, para captar mais luz."
+    ],
+    "certa": 1,
+    "explica": "Com mais luz há mais fotossíntese possível, e a folha investe em camadas e estômatos. O mesmo genoma produz folhas diferentes conforme o ambiente.",
+    "passo": "bio-fisvegetal-5"
+   },
+   {
+    "q": "Por que tirar um anel de casca em volta do tronco mata a árvore devagar, e não de imediato?",
+    "opcoes": [
+     "Porque corta o xilema junto com a casca, e a água das raízes deixa de subir até a copa.",
+     "Porque corta o floema; as raízes, sem açúcar, morrem quando as reservas acabam.",
+     "Porque a árvore perde as folhas no mesmo dia.",
+     "Porque a casca é o principal órgão de fotossíntese."
+    ],
+    "certa": 1,
+    "explica": "O floema fica na casca e o xilema mais para dentro; sem açúcar chegando, as raízes vivem das reservas até esgotá-las. Se o xilema fosse cortado, a copa murcharia em dias.",
+    "passo": "bio-fisvegetal-6"
+   },
+   {
+    "q": "Bananas verdes fechadas num saco com uma maçã madura amadurecem antes. Por quê?",
+    "opcoes": [
+     "O escuro do saco dispara o amadurecimento.",
+     "A maçã libera etileno, um gás que acelera o amadurecimento.",
+     "A maçã aquece o saco.",
+     "A maçã libera auxina pelo ar."
+    ],
+    "certa": 1,
+    "explica": "O etileno é um hormônio gasoso, e frutos maduros produzem muito dele. A auxina não age como gás.",
+    "passo": "bio-fisvegetal-7"
+   },
+   {
+    "q": "Sementes de alface germinam no claro e quase não germinam no escuro. Qual é a explicação?",
+    "opcoes": [
+     "O escuro estimula o etileno, que bloqueia a semente.",
+     "A luz vermelha converte o fitocromo na forma ativa, que libera a germinação.",
+     "No escuro falta oxigênio dentro da semente, e sem ele o embrião não consegue respirar.",
+     "A semente precisa fazer fotossíntese logo cedo para ter energia para germinar e crescer."
+    ],
+    "certa": 1,
+    "explica": "O fitocromo ativo indica que a semente está perto da superfície, com luz. A semente ainda não tem folhas e vive da própria reserva, então não depende de fotossíntese para germinar.",
+    "passo": "bio-fisvegetal-8"
+   }
+  ]
+ },
+ "bio-ecologia": {
+  "cartas": [
+   {
+    "f": "A pergunta da ecologia",
+    "v": "Onde estão os organismos, quantos são e por quê. A escala escolhida, de uma folha a um continente, muda a resposta.",
+    "passo": "bio-ecologia-1"
+   },
+   {
+    "f": "Por que chove muito no equador?",
+    "v": "O ar aquecido e úmido sobe, esfria e a água condensa. Esse ar desce seco perto de 30° de latitude, onde ficam muitos desertos.",
+    "passo": "bio-ecologia-2"
+   },
+   {
+    "f": "Clima e bioma",
+    "v": "O clima, sobretudo a temperatura e o regime de chuvas, define em grande parte onde fica cada bioma.",
+    "passo": "bio-ecologia-2"
+   },
+   {
+    "f": "Nicho de Hutchinson",
+    "v": "Espaço de muitas dimensões, de condições e recursos, em que a espécie consegue manter uma população.",
+    "passo": "bio-ecologia-3"
+   },
+   {
+    "f": "Nicho fundamental x realizado",
+    "v": "O fundamental é o que a espécie tolera. O realizado é o que ela ocupa de fato, encolhido por competição e outras interações.",
+    "passo": "bio-ecologia-3"
+   },
+   {
+    "f": "Registros de coleções",
+    "v": "Mostram onde a espécie foi vista. Plantios e erros de identificação podem distorcer o mapa da distribuição natural.",
+    "passo": "bio-ecologia-4"
+   },
+   {
+    "f": "Crescimento exponencial x logístico",
+    "v": "Sem limite, a taxa por indivíduo é constante e a população explode. No logístico, o crescimento desacelera perto da capacidade de suporte K.",
+    "passo": "bio-ecologia-5"
+   },
+   {
+    "f": "Histórias de vida",
+    "v": "Viver rápido e morrer cedo ou crescer devagar e viver muito são estratégias moldadas pela seleção.",
+    "passo": "bio-ecologia-6"
+   },
+   {
+    "f": "Matriz de Leslie",
+    "v": "Tabela com sobrevivência e fecundidade por idade ou estágio. Projeta a população e dá a taxa de crescimento λ.",
+    "passo": "bio-ecologia-6"
+   },
+   {
+    "f": "Metapopulação",
+    "v": "Conjunto de populações em manchas, ligadas por migração. Persiste porque manchas vazias são recolonizadas enquanto outras se extinguem.",
+    "passo": "bio-ecologia-7"
+   },
+   {
+    "f": "Teorema do valor marginal",
+    "v": "O forrageador deve deixar uma mancha quando o ganho ali cai ao ganho médio do ambiente. Manchas mais distantes justificam ficar mais tempo.",
+    "passo": "bio-ecologia-8"
+   },
+   {
+    "f": "Competição",
+    "v": "Espécies que usam o mesmo recurso se prejudicam. Uma pode excluir a outra, ou cada uma fica com uma parte do nicho.",
+    "passo": "bio-ecologia-9"
+   },
+   {
+    "f": "O sinal das interações",
+    "v": "Predação e parasitismo são +/−, e mutualismo é +/+. A mesma interação pode mudar de sinal conforme o ambiente.",
+    "passo": "bio-ecologia-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Qual destas perguntas sobre formigas é do nível de população?",
+    "opcoes": [
+     "Quantos ninhos há por hectare e como esse número muda ao longo do ano?",
+     "Quantas espécies de formiga há na mata?",
+     "Quanto nitrogênio as formigas movem no solo da mata?",
+     "Quanto calor uma operária aguenta?"
+    ],
+    "certa": 0,
+    "explica": "População é o conjunto de indivíduos de uma espécie num lugar, e a pergunta é quantos são e como variam. Contar espécies é pergunta de comunidade.",
+    "passo": "bio-ecologia-1"
+   },
+   {
+    "q": "Petrolina tem chuva escassa e irregular, e Manaus tem chuva o ano todo. Que biomas se esperam em cada uma?",
+    "opcoes": [
+     "Amazônia nas duas.",
+     "Caatinga em Petrolina, Amazônia em Manaus.",
+     "Pampa em Petrolina, Mata Atlântica em Manaus.",
+     "Cerrado em Petrolina, Pantanal em Manaus, por causa da estação seca."
+    ],
+    "certa": 1,
+    "explica": "Seca longa e chuva irregular combinam com a floresta seca da Caatinga; chuva o ano todo, com a floresta úmida amazônica. O Cerrado tem estação seca marcada, mas chove bem mais nele que no semiárido.",
+    "passo": "bio-ecologia-2"
+   },
+   {
+    "q": "Uma planta cresce em vaso tanto em solo seco quanto úmido, mas no campo só aparece no seco, porque outra espécie a exclui do úmido. O que isso mostra?",
+    "opcoes": [
+     "Que o nicho fundamental dela é só o solo seco, que é onde ela aparece no campo.",
+     "Que o nicho realizado é menor que o fundamental, por causa da competição.",
+     "Que o nicho realizado é maior que o fundamental.",
+     "Que ela não tolera umidade, mesmo que consiga crescer no vaso úmido por algum tempo."
+    ],
+    "certa": 1,
+    "explica": "O vaso mostra que ela tolera o úmido, então isso faz parte do nicho fundamental; no campo, a competidora a confina. Dizer que ela não tolera umidade contradiz o vaso.",
+    "passo": "bio-ecologia-3"
+   },
+   {
+    "q": "Muitos registros de pau-brasil aparecem em praças de cidades longe da costa. Que efeito isso tem sobre o mapa da espécie?",
+    "opcoes": [
+     "Reduz a distribuição conhecida.",
+     "Não muda nada, porque todo registro de coleção é válido, seja de planta plantada ou nativa.",
+     "Mostra que a espécie é comum na natureza em boa parte do Brasil, e não só perto da costa.",
+     "Amplia de forma artificial a distribuição natural, porque são árvores plantadas."
+    ],
+    "certa": 3,
+    "explica": "Árvores plantadas mostram onde a espécie sobrevive com ajuda, não onde ocorre por conta própria. Tratar todo registro como natural é o erro que o passo quer evitar.",
+    "passo": "bio-ecologia-4"
+   },
+   {
+    "q": "No modelo logístico dN/dt = rN(1 − N/K), com que tamanho a população cresce mais rápido?",
+    "opcoes": [
+     "Em K/2",
+     "Perto de zero",
+     "Em K",
+     "Acima de K"
+    ],
+    "certa": 0,
+    "explica": "O produto N(1 − N/K) é máximo em N = K/2. Em K o crescimento é zero, e perto de zero há poucos indivíduos para se reproduzir.",
+    "passo": "bio-ecologia-5"
+   },
+   {
+    "q": "Uma população cresce exponencialmente com r = 0,07 por ano. Em quanto tempo ela dobra, aproximadamente?",
+    "opcoes": [
+     "10 anos",
+     "35 anos (metade de 70)",
+     "Cerca de 7 anos",
+     "14 anos (2 × 7)"
+    ],
+    "certa": 0,
+    "explica": "O tempo de dobra é ln 2 / r ≈ 0,69 / 0,07 ≈ 10 anos. Responder 7 anos é confundir a taxa de 7% com o tempo de dobra.",
+    "passo": "bio-ecologia-5"
+   },
+   {
+    "q": "Numa palmeira que vive muitas décadas e se reproduz devagar, a taxa de crescimento λ costuma ser mais sensível a qual parâmetro?",
+    "opcoes": [
+     "Germinação das sementes",
+     "Número de sementes por fruto",
+     "Sobrevivência dos adultos",
+     "Fecundidade dos adultos jovens"
+    ],
+    "certa": 2,
+    "explica": "Em espécies que vivem muito e se reproduzem devagar, λ depende sobretudo de os adultos continuarem vivos, porque cada adulto gera filhos por muitos anos. A fecundidade pesa mais em espécies de vida curta.",
+    "passo": "bio-ecologia-6"
+   },
+   {
+    "q": "No modelo de chuva de propágulos, a fração de manchas ocupadas no equilíbrio é c/(c + e). Com colonização c = 0,3 e extinção e = 0,1, quanto dá?",
+    "opcoes": [
+     "0,33, um terço",
+     "0,67 (2/3)",
+     "0,25, um quarto",
+     "0,75"
+    ],
+    "certa": 3,
+    "explica": "0,3 / (0,3 + 0,1) = 0,75. 0,25 é e/(c + e), a fração de manchas vazias.",
+    "passo": "bio-ecologia-7"
+   },
+   {
+    "q": "Pelo teorema do valor marginal, um beija-flor deve ficar mais tempo em cada planta quando:",
+    "opcoes": [
+     "há muitas plantas floridas por perto.",
+     "as plantas estão muito próximas umas das outras.",
+     "as flores da planta têm pouco néctar.",
+     "as plantas estão mais distantes umas das outras."
+    ],
+    "certa": 3,
+    "explica": "Com viagem mais longa entre manchas, o ganho médio do ambiente cai, e vale a pena esgotar mais a mancha atual. Plantas próximas tornam o deslocamento barato e favorecem sair cedo.",
+    "passo": "bio-ecologia-8"
+   },
+   {
+    "q": "No experimento de Krebs com lebres, comida extra e exclusão de predadores tiveram cada uma algum efeito, e as duas juntas tiveram o maior. Que conclusão sai?",
+    "opcoes": [
+     "Comida e predadores agem juntos no ciclo.",
+     "O ciclo é causado só pela pressão dos predadores.",
+     "O ciclo é causado só pela falta de comida.",
+     "Nenhum dos dois afeta o ciclo, que vem do clima."
+    ],
+    "certa": 0,
+    "explica": "Se cada fator sozinho muda pouco e os dois juntos mudam mais, a explicação envolve os dois. Escolher um só fator ignora metade dos tratamentos.",
+    "passo": "bio-ecologia-10"
+   }
+  ]
+ },
+ "bio-comunidades": {
+  "cartas": [
+   {
+    "f": "Clements x Gleason",
+    "v": "Para Clements, a comunidade era quase um organismo, com espécies ligadas. Para Gleason, um encontro de espécies que respondem cada uma ao ambiente.",
+    "passo": "bio-comunidades-1"
+   },
+   {
+    "f": "Riqueza, equitabilidade e composição",
+    "v": "Riqueza é o número de espécies; equitabilidade, quão iguais são as abundâncias; composição, quais espécies estão lá.",
+    "passo": "bio-comunidades-2"
+   },
+   {
+    "f": "Rarefação",
+    "v": "Compara a riqueza de comunidades no mesmo número de indivíduos, porque o número de espécies cresce com o esforço de amostragem.",
+    "passo": "bio-comunidades-2"
+   },
+   {
+    "f": "Os três mecanismos de Connell e Slatyer",
+    "v": "Facilitação, tolerância e inibição. Podem agir ao mesmo tempo na sucessão.",
+    "passo": "bio-comunidades-3"
+   },
+   {
+    "f": "Cascata trófica",
+    "v": "O efeito do predador de topo desce pela teia: menos predador, mais herbívoro, menos vegetação.",
+    "passo": "bio-comunidades-4"
+   },
+   {
+    "f": "Regra dos 10%",
+    "v": "Só cerca de 10% da energia de um nível trófico passa ao seguinte. O resto é gasto na respiração ou não é consumido.",
+    "passo": "bio-comunidades-5"
+   },
+   {
+    "f": "Onde a produtividade é alta",
+    "v": "Florestas tropicais e recifes estão entre os ambientes mais produtivos. O oceano aberto tem produtividade baixa por área.",
+    "passo": "bio-comunidades-5"
+   },
+   {
+    "f": "Ciclos biogeoquímicos",
+    "v": "Carbono, nitrogênio, fósforo e água circulam entre seres vivos, solo, ar e oceano. A Amazônia recicla boa parte da própria chuva.",
+    "passo": "bio-comunidades-6"
+   },
+   {
+    "f": "Biogeografia de ilhas",
+    "v": "O número de espécies é o equilíbrio entre chegadas e extinções. Ilhas grandes e próximas do continente têm mais espécies.",
+    "passo": "bio-comunidades-7"
+   },
+   {
+    "f": "Teoria neutra",
+    "v": "Supõe espécies equivalentes e explica os padrões de abundância só com nascimento, morte, dispersão e acaso.",
+    "passo": "bio-comunidades-7"
+   },
+   {
+    "f": "Pantanal",
+    "v": "Depende do pulso anual de cheia e seca. Coutinho prefere falar em vários biomas dentro de cada grande região.",
+    "passo": "bio-comunidades-8"
+   },
+   {
+    "f": "O fogo no Cerrado",
+    "v": "Faz parte do Cerrado, que tem plantas adaptadas a ele. Como manejá-lo é tema de debate entre ecólogos e gestores.",
+    "passo": "bio-comunidades-9"
+   },
+   {
+    "f": "Poupar terra x compartilhar terra",
+    "v": "Poupar terra é produzir muito em pouca área e proteger o resto. Compartilhar é conservar dentro de paisagens agrícolas.",
+    "passo": "bio-comunidades-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Ao longo de uma encosta, cada espécie de planta começa e termina em altitudes diferentes, sem limites em comum. Esse padrão apoia quem?",
+    "opcoes": [
+     "Clements, porque as espécies formam unidades.",
+     "Os dois igualmente.",
+     "Gleason, porque cada espécie responde ao ambiente de forma individual.",
+     "Nenhum, porque encostas não têm comunidades."
+    ],
+    "certa": 2,
+    "explica": "Limites desencontrados mostram espécies se distribuindo cada uma por conta própria, como dizia Gleason. Pelo modelo de Clements se veriam faixas com bordas comuns a várias espécies.",
+    "passo": "bio-comunidades-1"
+   },
+   {
+    "q": "A comunidade A tem 30 espécies em 1.000 indivíduos contados; a B, 25 espécies em 200 indivíduos. O que se pode dizer da riqueza?",
+    "opcoes": [
+     "A é mais rica, porque tem mais espécies, e o número de indivíduos contados não importa.",
+     "Não dá para comparar direto; é preciso rarefazer A para 200 indivíduos.",
+     "As duas são igualmente ricas.",
+     "B é mais rica, porque tem proporcionalmente mais espécies para cada indivíduo contado."
+    ],
+    "certa": 1,
+    "explica": "A riqueza cresce com o número de indivíduos amostrados, e A teve cinco vezes mais esforço. Só com o mesmo número de indivíduos a comparação é justa.",
+    "passo": "bio-comunidades-2"
+   },
+   {
+    "q": "Num terreno abandonado, as primeiras plantas criam sombra e solo que permitem a chegada das árvores, que depois as substituem. Que mecanismo é esse?",
+    "opcoes": [
+     "Facilitação",
+     "Inibição pelas pioneiras",
+     "Tolerância mútua",
+     "Exclusão competitiva"
+    ],
+    "certa": 0,
+    "explica": "As pioneiras mudam o ambiente a favor das que vêm depois, o que define a facilitação. Na inibição, as primeiras atrasam a chegada das seguintes.",
+    "passo": "bio-comunidades-3"
+   },
+   {
+    "q": "Lontras-marinhas comem ouriços, que comem algas. Se as lontras somem, o que se espera?",
+    "opcoes": [
+     "Mais ouriços e menos algas.",
+     "Menos ouriços e mais algas no fundo.",
+     "Mais ouriços e também mais algas.",
+     "Nada muda, porque as algas crescem sozinhas."
+    ],
+    "certa": 0,
+    "explica": "Sem o predador, os ouriços aumentam e consomem as florestas de algas: é uma cascata trófica. O efeito desce alternando o sinal a cada nível.",
+    "passo": "bio-comunidades-4"
+   },
+   {
+    "q": "Com 10% de eficiência entre níveis, quantos quilos de capim sustentam 1 kg de onça, numa cadeia capim → herbívoro → onça?",
+    "opcoes": [
+     "20 kg, 10 kg por nível",
+     "100 kg",
+     "1.000 kg",
+     "10 kg, um nível só"
+    ],
+    "certa": 1,
+    "explica": "1 kg de onça exige 10 kg de herbívoro, que exigem 100 kg de capim. 1.000 kg contaria um nível a mais do que a cadeia tem.",
+    "passo": "bio-comunidades-5"
+   },
+   {
+    "q": "Na série de CO₂ de Mauna Loa, o CO₂ cai todo ano entre maio e setembro. Por quê?",
+    "opcoes": [
+     "Porque as florestas do hemisfério sul crescem mais nesse período, que é a primavera e o verão de lá.",
+     "Porque se queima menos combustível no verão.",
+     "Porque no verão do hemisfério norte, onde há mais terra com vegetação, a fotossíntese aumenta.",
+     "Porque o oceano esquenta e absorve mais CO₂."
+    ],
+    "certa": 2,
+    "explica": "O hemisfério norte tem mais terra coberta de vegetação, e no verão dele a fotossíntese retira CO₂ do ar. Oceano mais quente guarda menos CO₂, e não mais.",
+    "passo": "bio-comunidades-6"
+   },
+   {
+    "q": "Duas ilhas do mesmo tamanho estão a 10 km e a 500 km do continente. Pela teoria de biogeografia de ilhas, qual terá mais espécies, e por quê?",
+    "opcoes": [
+     "As duas igualmente, porque o tamanho é o mesmo.",
+     "A próxima, porque recebe mais chegadas.",
+     "A distante, porque sofre menos competição.",
+     "A distante, porque nela as extinções são mais raras."
+    ],
+    "certa": 1,
+    "explica": "A distância afeta a taxa de chegada, e com mais chegadas o equilíbrio fica num número maior de espécies. A extinção depende sobretudo do tamanho, que é igual nas duas.",
+    "passo": "bio-comunidades-7"
+   },
+   {
+    "q": "Qual suposição da teoria neutra gerou mais críticas?",
+    "opcoes": [
+     "Que as espécies são equivalentes nas taxas de nascimento, morte e dispersão.",
+     "Que há um equilíbrio entre a chegada e a extinção de espécies em cada lugar estudado.",
+     "Que a competição sempre acaba excluindo alguma espécie quando duas usam o mesmo recurso.",
+     "Que ilhas grandes têm mais espécies."
+    ],
+    "certa": 0,
+    "explica": "A teoria neutra trata todas as espécies como iguais e explica os padrões sem diferenças de nicho, o que muitos acham irreal. O equilíbrio entre chegadas e extinções já estava na biogeografia de ilhas.",
+    "passo": "bio-comunidades-7"
+   },
+   {
+    "q": "Se barragens rio acima reduzissem as cheias do Pantanal, o que mudaria?",
+    "opcoes": [
+     "Ganharia mais áreas alagadas o ano todo, porque a água ficaria represada dentro da planície.",
+     "Nada, porque o Pantanal depende só da chuva local.",
+     "Perderia o pulso de cheia que renova nutrientes e alterna hábitats alagados e secos.",
+     "Viraria Mata Atlântica em poucos anos."
+    ],
+    "certa": 2,
+    "explica": "O Pantanal se organiza em torno do pulso de cheia e seca, que traz água e nutrientes e alterna os hábitats. Barragens que regulam a vazão achatam esse pulso.",
+    "passo": "bio-comunidades-8"
+   },
+   {
+    "q": "Phalan e colegas defendem poupar terra, e Perfecto e colegas, compartilhar terra. O que cada lado propõe?",
+    "opcoes": [
+     "Phalan: conservar a natureza dentro das próprias fazendas; Perfecto: proteger grandes áreas sem gente nem agricultura.",
+     "Phalan: produzir muito em pouca área e proteger o resto; Perfecto: conservar em paisagens agrícolas diversas.",
+     "Os dois defendem apenas parques nacionais.",
+     "Os dois propõem reduzir a área agrícola total pela metade."
+    ],
+    "certa": 1,
+    "explica": "Phalan e colegas defendem intensificar a produção e poupar terra para áreas protegidas; Perfecto e colegas apostam numa paisagem agrícola que abrigue espécies. A opção que inverte os autores é a armadilha.",
+    "passo": "bio-comunidades-10"
+   }
+  ]
+ },
+ "bio-desenvolvimento": {
+  "cartas": [
+   {
+    "f": "As perguntas da embriologia",
+    "v": "Como surgem tipos celulares diferentes, como se organizam no espaço e como o processo se repete igual a cada geração.",
+    "passo": "bio-desenvolvimento-1"
+   },
+   {
+    "f": "Os desenhos de Haeckel",
+    "v": "Exageraram as semelhanças entre embriões de grupos distantes. Embriões parecidos existem, mas já diferem desde cedo.",
+    "passo": "bio-desenvolvimento-1"
+   },
+   {
+    "f": "O mesmo genoma em quase todas as células",
+    "v": "As células do corpo diferem nos genes que expressam, não nos genes que têm.",
+    "passo": "bio-desenvolvimento-2"
+   },
+   {
+    "f": "Gurdon x Yamanaka",
+    "v": "Gurdon pôs o núcleo de uma célula especializada num óvulo sem núcleo e obteve uma rã. Yamanaka reprogramou células adultas com quatro fatores de transcrição.",
+    "passo": "bio-desenvolvimento-2"
+   },
+   {
+    "f": "Bloqueios à polispermia",
+    "v": "O rápido é uma mudança elétrica da membrana, em segundos. O lento é a liberação dos grânulos corticais, que levanta um envelope de fecundação.",
+    "passo": "bio-desenvolvimento-3"
+   },
+   {
+    "f": "Os três folhetos",
+    "v": "O ectoderma dá pele e sistema nervoso; o mesoderma, músculo, osso, sangue e rim; o endoderma, o revestimento do intestino, os pulmões e o fígado.",
+    "passo": "bio-desenvolvimento-4"
+   },
+   {
+    "f": "Vitelo e clivagem",
+    "v": "Muito vitelo atrapalha a divisão do ovo, que fica parcial, como na galinha. Pouco vitelo permite divisão completa.",
+    "passo": "bio-desenvolvimento-4"
+   },
+   {
+    "f": "A cascata da drosófila",
+    "v": "Genes maternos, gap, pair-rule e de polaridade segmentar dividem o corpo em segmentos, do geral ao detalhe.",
+    "passo": "bio-desenvolvimento-5"
+   },
+   {
+    "f": "O organizador de Spemann",
+    "v": "O lábio dorsal do blastóporo, transplantado, induz um segundo embrião, feito em boa parte de células do hospedeiro.",
+    "passo": "bio-desenvolvimento-6"
+   },
+   {
+    "f": "Crista neural",
+    "v": "Células que migram a partir do tubo neural e formam partes do crânio, gânglios e células de pigmento.",
+    "passo": "bio-desenvolvimento-7"
+   },
+   {
+    "f": "Relógio da segmentação",
+    "v": "Genes que ligam e desligam em ciclos marcam o momento em que cada somito se forma.",
+    "passo": "bio-desenvolvimento-8"
+   },
+   {
+    "f": "Zona de atividade polarizante",
+    "v": "Região na parte de trás do broto do membro que organiza a identidade dos dedos, do polegar ao mínimo.",
+    "passo": "bio-desenvolvimento-8"
+   },
+   {
+    "f": "Regra dos 14 dias",
+    "v": "Limite para o cultivo de embriões humanos em laboratório, por volta do aparecimento da linha primitiva. As diretrizes de 2021 deixaram de tratá-lo como proibição fixa.",
+    "passo": "bio-desenvolvimento-9"
+   },
+   {
+    "f": "Plasticidade fenotípica",
+    "v": "O mesmo genoma dá fenótipos diferentes conforme temperatura, alimento ou predadores. Em tartarugas marinhas, a temperatura do ninho define o sexo.",
+    "passo": "bio-desenvolvimento-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "No experimento de Gurdon, que resultado teria indicado que células especializadas perdem genes?",
+    "opcoes": [
+     "Nenhum núcleo de célula especializada gerar um girino completo, mesmo com muitas tentativas.",
+     "Obter girinos a partir de núcleos de embriões jovens.",
+     "Obter rãs da mesma cor da doadora do núcleo.",
+     "Obter rãs adultas completas a partir de núcleos de células do intestino, depois de muitas tentativas."
+    ],
+    "certa": 0,
+    "explica": "Se os genes se perdessem, o núcleo especializado nunca poderia comandar um organismo inteiro. Basta um sucesso para mostrar que o genoma estava completo, e foi isso que Gurdon obteve.",
+    "passo": "bio-desenvolvimento-2"
+   },
+   {
+    "q": "Por que a figura de Haeckel é criticada?",
+    "opcoes": [
+     "Porque comparou embriões em vez de adultos.",
+     "Porque mostrou embriões de espécies que não existem.",
+     "Porque exagerou as semelhanças entre embriões de grupos distantes.",
+     "Porque negou a evolução."
+    ],
+    "certa": 2,
+    "explica": "Os desenhos deixaram os embriões mais iguais do que são, o que alimentou a ideia de que o embrião repete os ancestrais adultos. Semelhanças reais existem e são evidência de descendência comum; o problema é o exagero.",
+    "passo": "bio-desenvolvimento-1"
+   },
+   {
+    "q": "No ouriço-do-mar, qual a diferença entre o bloqueio rápido e o lento à polispermia?",
+    "opcoes": [
+     "O rápido usa os grânulos corticais e o envelope de fecundação; o lento é a mudança elétrica da membrana.",
+     "O lento só começa depois da primeira divisão.",
+     "O rápido é elétrico, em segundos; o lento usa grânulos corticais e leva cerca de um minuto.",
+     "Os dois são elétricos, com velocidades diferentes, e nenhum deles deixa marca visível no ovo."
+    ],
+    "certa": 2,
+    "explica": "A despolarização da membrana barra outros espermatozoides em segundos, mas é temporária; o envelope levantado pelos grânulos corticais é a barreira duradoura. Trocar os dois é o erro mais comum.",
+    "passo": "bio-desenvolvimento-3"
+   },
+   {
+    "q": "Um corante marca só o mesoderma de um embrião. Onde ele vai aparecer no adulto?",
+    "opcoes": [
+     "No revestimento do intestino e no fígado",
+     "No músculo, no osso e no sangue",
+     "Na epiderme, no cabelo e no cérebro",
+     "Só no sistema nervoso e na medula"
+    ],
+    "certa": 1,
+    "explica": "Músculo, esqueleto, sangue e rins vêm do mesoderma. Pele e sistema nervoso vêm do ectoderma, e o revestimento do intestino, do endoderma.",
+    "passo": "bio-desenvolvimento-4"
+   },
+   {
+    "q": "Uma larva de drosófila não recebeu da mãe o produto do gene bicoid. Que fenótipo se espera?",
+    "opcoes": [
+     "Falta só da cauda.",
+     "Falta de cabeça e tórax, com estruturas da cauda também na frente.",
+     "Duas cabeças, uma em cada ponta, porque o gradiente passa a vir dos dois lados.",
+     "Larva normal, porque o gene bicoid recebido do pai compensa a falta do materno."
+    ],
+    "certa": 1,
+    "explica": "O bicoid forma o gradiente que define a frente, então sem ele a frente vira cauda. Como é gene materno, o fenótipo depende da mãe, e o gene do pai não ajuda.",
+    "passo": "bio-desenvolvimento-5"
+   },
+   {
+    "q": "Spemann e Mangold usaram espécies de salamandra de cores diferentes como doadora e receptora. Para quê?",
+    "opcoes": [
+     "Para evitar que o embrião receptor rejeitasse o enxerto, como costuma acontecer entre espécies.",
+     "Porque eram as únicas espécies disponíveis.",
+     "Para ver se a cor era herdada.",
+     "Para saber quais células do segundo embrião vinham do enxerto e quais do hospedeiro."
+    ],
+    "certa": 3,
+    "explica": "A diferença de pigmento mostrou que o segundo embrião era feito em boa parte de células do hospedeiro, induzidas pelo enxerto. Sem marca de cor, não se saberia que o enxerto organizou células vizinhas em vez de formar tudo sozinho.",
+    "passo": "bio-desenvolvimento-6"
+   },
+   {
+    "q": "Por que o ácido fólico na gestação reduz defeitos de fechamento do tubo neural?",
+    "opcoes": [
+     "Porque impede a crista neural de migrar.",
+     "Porque é um hormônio que age na placa neural e faz as bordas se dobrarem e se encontrarem no meio do dorso.",
+     "Porque age só depois do nascimento, fortalecendo a medula.",
+     "Porque é necessário para fazer DNA, e o tubo se fecha com muita divisão celular nas primeiras semanas."
+    ],
+    "certa": 3,
+    "explica": "O folato entra na produção de nucleotídeos, e a placa neural se dobra e fecha nas primeiras quatro semanas, com muita divisão celular. Por isso a suplementação começa antes da gravidez, e não depois do nascimento.",
+    "passo": "bio-desenvolvimento-7"
+   },
+   {
+    "q": "Uma zona de atividade polarizante extra é enxertada na frente do broto do membro de uma galinha. O que acontece?",
+    "opcoes": [
+     "O membro fica normal, porque a zona original domina.",
+     "O membro perde todos os dedos da mão.",
+     "Os dedos se duplicam em espelho.",
+     "O membro não se forma, por excesso de sinal."
+    ],
+    "certa": 2,
+    "explica": "A zona libera um sinal que define a identidade dos dedos; com uma fonte de cada lado, o padrão se repete em espelho. O membro se forma, porque a crista ectodérmica apical continua lá.",
+    "passo": "bio-desenvolvimento-8"
+   },
+   {
+    "q": "Qual é o argumento principal de quem quer estender a regra dos 14 dias?",
+    "opcoes": [
+     "Que estudar o embrião depois dessa fase ajudaria a entender abortos e doenças do desenvolvimento.",
+     "Que a regra dos 14 dias nunca teve base em nenhuma etapa do embrião e foi escolhida só por conveniência.",
+     "Que a linha primitiva só aparece no dia 28.",
+     "Que embriões não merecem nenhuma proteção."
+    ],
+    "certa": 0,
+    "explica": "O argumento é o ganho de conhecimento sobre um período hoje inacessível. Quem quer manter o limite diz que a linha primitiva marca o início do indivíduo e dá uma fronteira clara e aceita.",
+    "passo": "bio-desenvolvimento-9"
+   },
+   {
+    "q": "Em tartarugas marinhas, ninhos mais quentes produzem mais fêmeas. Se as praias esquentarem 2 °C, o que se espera?",
+    "opcoes": [
+     "Ovos sem sexo definido.",
+     "A razão sexual se desviar ainda mais para fêmeas.",
+     "Nenhuma mudança, porque o sexo é genético.",
+     "Mais machos nos ninhos."
+    ],
+    "certa": 1,
+    "explica": "Nessas espécies o sexo é definido pela temperatura de incubação, e ninhos mais quentes dão mais fêmeas. Dizer que o sexo é genético ignora justamente o caso de plasticidade do passo.",
+    "passo": "bio-desenvolvimento-10"
+   }
+  ]
+ },
+ "bio-geologia": {
+  "cartas": [
+   {
+    "f": "Idade da Terra",
+    "v": "Cerca de 4,5 bilhões de anos, medida com isótopos de chumbo de meteoritos.",
+    "passo": "bio-geologia-1"
+   },
+   {
+    "f": "Camadas da Terra",
+    "v": "Crosta, manto, núcleo externo líquido e núcleo interno sólido, reveladas pelas ondas sísmicas.",
+    "passo": "bio-geologia-1"
+   },
+   {
+    "f": "Três tipos de rocha",
+    "v": "As ígneas cristalizam do magma; as sedimentares se formam na superfície; as metamórficas mudam no estado sólido sob calor e pressão.",
+    "passo": "bio-geologia-2"
+   },
+   {
+    "f": "A textura conta a história",
+    "v": "Cristais grandes indicam resfriamento lento; grãos arredondados, transporte; minerais alinhados, pressão.",
+    "passo": "bio-geologia-2"
+   },
+   {
+    "f": "Evidências de Wegener",
+    "v": "Continentes que se encaixam e fósseis iguais dos dois lados do Atlântico, como o réptil Mesosaurus no Brasil e na África.",
+    "passo": "bio-geologia-3"
+   },
+   {
+    "f": "Três tipos de limite de placas",
+    "v": "Divergente, em que as placas se afastam; convergente, em que se chocam ou uma afunda; transformante, em que deslizam lado a lado.",
+    "passo": "bio-geologia-3"
+   },
+   {
+    "f": "Onde está o registro fóssil",
+    "v": "Quase todo nas rochas sedimentares, formadas onde os restos podem ser soterrados.",
+    "passo": "bio-geologia-4"
+   },
+   {
+    "f": "Princípios de Steno",
+    "v": "As camadas se depositam na horizontal, e a de baixo é a mais antiga.",
+    "passo": "bio-geologia-5"
+   },
+   {
+    "f": "Discordância",
+    "v": "Superfície de erosão ou de falta de depósito entre camadas. Representa uma lacuna de tempo no registro.",
+    "passo": "bio-geologia-5"
+   },
+   {
+    "f": "Meia-vida",
+    "v": "Tempo para metade dos átomos de um isótopo instável decair. Depois de duas meias-vidas resta um quarto.",
+    "passo": "bio-geologia-6"
+   },
+   {
+    "f": "Limite do carbono-14",
+    "v": "Só data os últimos 50 mil anos, mais ou menos. Fósseis antigos se datam por camadas vulcânicas acima e abaixo deles.",
+    "passo": "bio-geologia-6"
+   },
+   {
+    "f": "Tafonomia",
+    "v": "Estuda o que acontece entre a morte e a descoberta: decomposição, desarticulação, transporte, soterramento e diagênese.",
+    "passo": "bio-geologia-7"
+   },
+   {
+    "f": "Oxigênio na atmosfera",
+    "v": "A fotossíntese das cianobactérias encheu a atmosfera de oxigênio a partir de cerca de 2,4 bilhões de anos. Antes, a vida foi só microbiana por quase 3 bilhões de anos.",
+    "passo": "bio-geologia-8"
+   },
+   {
+    "f": "Decreto-Lei 4.146, de 1942",
+    "v": "Os depósitos fossilíferos são propriedade da Nação, e a extração de fósseis depende de autorização.",
+    "passo": "bio-geologia-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Por que as ondas S de um terremoto não chegam ao lado oposto da Terra?",
+    "opcoes": [
+     "Porque o núcleo interno é sólido.",
+     "Porque são absorvidas pela crosta.",
+     "Porque são mais lentas que as ondas P e perdem a energia antes de cruzar o planeta.",
+     "Porque ondas S não atravessam líquidos, e o núcleo externo é líquido."
+    ],
+    "certa": 3,
+    "explica": "Ondas S são de cisalhamento e não se propagam em líquidos, então o núcleo externo cria uma zona de sombra. Ser mais lenta atrasa a chegada, mas não a impede.",
+    "passo": "bio-geologia-1"
+   },
+   {
+    "q": "Um granito tem cristais grandes, visíveis a olho nu; um basalto tem cristais minúsculos. O que isso indica?",
+    "opcoes": [
+     "O granito esfriou rápido na superfície; o basalto, devagar em profundidade.",
+     "O granito esfriou devagar em profundidade; o basalto esfriou rápido na superfície.",
+     "Os dois se formaram por acúmulo de grãos transportados pela água, com tamanhos diferentes.",
+     "O granito foi metamorfizado e o basalto não."
+    ],
+    "certa": 1,
+    "explica": "O resfriamento lento dá tempo para os cristais crescerem, o que ocorre no magma que fica em profundidade. A ordem inversa é o erro comum.",
+    "passo": "bio-geologia-2"
+   },
+   {
+    "q": "Por que o Brasil tem poucos terremotos fortes?",
+    "opcoes": [
+     "Porque fica numa zona de subducção antiga e estável, em que as placas afundam sem tremer.",
+     "Porque fica no interior da placa Sul-Americana, longe dos limites de placa.",
+     "Porque fica sobre uma dorsal oceânica.",
+     "Porque a crosta ali é mais fina e flexível e se dobra sem quebrar quando as placas se movem."
+    ],
+    "certa": 1,
+    "explica": "Terremotos fortes se concentram nos limites de placas, como a subducção na costa do Pacífico. O Brasil está no meio da placa, longe da dorsal e da fossa.",
+    "passo": "bio-geologia-3"
+   },
+   {
+    "q": "Numa obra, um operário acha ossos fossilizados. Pela lei brasileira, o que deve ser feito?",
+    "opcoes": [
+     "Vender o fóssil a um colecionador, com recibo.",
+     "Continuar a obra, porque fósseis achados em terreno particular não têm proteção legal.",
+     "Parar a retirada e avisar as autoridades ou uma instituição de pesquisa.",
+     "Levar o fóssil para casa, porque quem acha é o dono."
+    ],
+    "certa": 2,
+    "explica": "Os depósitos fossilíferos são propriedade da Nação, e a extração depende de autorização, então quem acha não vira dono. Levar ou vender também arranca o fóssil do contexto que lhe dá valor científico.",
+    "passo": "bio-geologia-10"
+   },
+   {
+    "q": "Por que quase todo o registro fóssil está em rochas sedimentares?",
+    "opcoes": [
+     "Porque não há rochas ígneas perto da superfície.",
+     "Porque só animais marinhos viram fósseis.",
+     "Porque os restos precisam ser soterrados por sedimento, e o calor das outras rochas os destrói.",
+     "Porque as sedimentares são as rochas mais antigas da Terra, formadas antes de surgirem as ígneas."
+    ],
+    "certa": 2,
+    "explica": "O fóssil se forma onde sedimento cobre o organismo, e o magma ou o calor e a pressão o apagam. Animais de terra também viram fósseis, quando soterrados em rios ou lagos.",
+    "passo": "bio-geologia-4"
+   },
+   {
+    "q": "Um dique de basalto corta três camadas sedimentares, e uma camada horizontal cobre o dique. Qual a ordem dos eventos?",
+    "opcoes": [
+     "As três camadas, depois o dique, depois a camada de cima.",
+     "A camada de cima, depois as três camadas, depois o dique.",
+     "O dique e a camada de cima ao mesmo tempo, depois as camadas.",
+     "O dique, depois as camadas, depois a camada de cima."
+    ],
+    "certa": 0,
+    "explica": "O que corta é mais novo do que o que é cortado, e a camada que cobre o dique é mais nova que ele. Pôr o dique primeiro ignora que ele atravessa as camadas.",
+    "passo": "bio-geologia-5"
+   },
+   {
+    "q": "Um zircão tem um átomo de chumbo-206 para cada três de urânio-238, cuja meia-vida é de 4,47 bilhões de anos. Qual a idade aproximada? (log₂(4/3) ≈ 0,415)",
+    "opcoes": [
+     "Cerca de 1,9 bilhão de anos",
+     "Cerca de 3,4 bilhões de anos",
+     "Cerca de 0,6 bilhão de anos",
+     "Cerca de 4,5 bilhões de anos"
+    ],
+    "certa": 0,
+    "explica": "Resta 3/4 do urânio original, e t = 4,47 × log₂(4/3) ≈ 4,47 × 0,415 ≈ 1,9 bilhão de anos. Uma meia-vida inteira, 4,5 bilhões, deixaria um átomo de chumbo para cada um de urânio.",
+    "passo": "bio-geologia-6"
+   },
+   {
+    "q": "Um esqueleto é achado inteiro e articulado; outro tem só ossos longos soltos, gastos e orientados na mesma direção. O que cada um sugere?",
+    "opcoes": [
+     "Os dois foram soterrados logo depois da morte, e a diferença vem só do tamanho e da idade dos animais.",
+     "O primeiro ficou exposto por anos; o segundo foi soterrado na hora.",
+     "O primeiro foi soterrado rápido, sem transporte; o segundo ficou exposto e foi levado pela água.",
+     "O segundo é mais antigo, porque tem menos ossos."
+    ],
+    "certa": 2,
+    "explica": "Esqueleto inteiro exige soterramento antes da decomposição e da desarticulação; ossos soltos, gastos e alinhados indicam exposição e transporte por correnteza. A idade não se lê pelo número de ossos.",
+    "passo": "bio-geologia-7"
+   },
+   {
+    "q": "Nutman e colegas descreveram estromatólitos de 3,7 bilhões de anos na Groenlândia, e Allwood e colegas contestaram. Qual é o centro da disputa?",
+    "opcoes": [
+     "Se a Groenlândia já existia há 3,7 bilhões de anos ou se aquelas rochas são muito mais novas que isso.",
+     "Se as estruturas foram feitas por micróbios ou são rocha deformada, sem origem biológica.",
+     "Se ainda existem estromatólitos vivos hoje, como os da Austrália, que sirvam de comparação.",
+     "Se a vida veio de Marte."
+    ],
+    "certa": 1,
+    "explica": "Allwood e colegas argumentam que as formas vêm de deformação e alteração das rochas, sem micróbios. A idade das rochas não está em disputa; a origem das estruturas, sim.",
+    "passo": "bio-geologia-8"
+   },
+   {
+    "q": "Trilobitas aparecem no registro até o Permiano, e amonoides até o Cretáceo. A que eventos se ligam esses desaparecimentos?",
+    "opcoes": [
+     "Às glaciações do Pleistoceno.",
+     "Ao fim do Cambriano e ao fim do Jurássico.",
+     "À competição com os mamíferos.",
+     "Às extinções em massa do fim do Permiano e do fim do Cretáceo."
+    ],
+    "certa": 3,
+    "explica": "O último registro de cada grupo coincide com a maior extinção conhecida, a do fim do Permiano, e com a do fim do Cretáceo. O fim do Cambriano foi uma crise, mas os trilobitas seguiram existindo depois dela.",
+    "passo": "bio-geologia-9"
+   }
+  ]
+ }
+}

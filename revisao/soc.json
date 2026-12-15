@@ -1,0 +1,3063 @@
+{
+ "soc-intro": {
+  "cartas": [
+   {
+    "f": "Por que a sociologia trata o desemprego como mais que um problema pessoal?",
+    "v": "Porque as taxas variam por grupo, lugar e época. Essa variação aponta para causas que vão além da biografia de cada um.",
+    "passo": "soc-intro-1"
+   },
+   {
+    "f": "Diante de que mudanças a sociologia se formou no século XIX?",
+    "v": "A indústria, o crescimento das cidades e a política de massas.",
+    "passo": "soc-intro-2"
+   },
+   {
+    "f": "Como a sociologia muda de lugar no Brasil a partir dos anos 1930?",
+    "v": "Passa de ensaístas e juristas para cursos universitários.",
+    "passo": "soc-intro-2"
+   },
+   {
+    "f": "Que pergunta fazem o funcionalismo, a teoria do conflito e o interacionismo?",
+    "v": "Funcionalismo: o que mantém a sociedade unida. Conflito: quem ganha e quem perde; interacionismo: como as pessoas dão sentido ao que fazem.",
+    "passo": "soc-intro-3"
+   },
+   {
+    "f": "De onde parte a teoria da escolha racional?",
+    "v": "Dos objetivos de cada indivíduo e das restrições que ele enfrenta.",
+    "passo": "soc-intro-3"
+   },
+   {
+    "f": "O que transforma uma ideia geral numa pesquisa?",
+    "v": "Um conceito definido, um indicador que o meça e um caso de comparação.",
+    "passo": "soc-intro-4"
+   },
+   {
+    "f": "Experimento, levantamento, trabalho de campo e documentos: o que têm em comum e o que os separa?",
+    "v": "Todos produzem evidência. Cada um responde a um tipo diferente de pergunta.",
+    "passo": "soc-intro-4"
+   },
+   {
+    "f": "Etnocentrismo",
+    "v": "Julgar outra cultura pelos padrões da própria. O método pede primeiro compreender a prática no contexto dela; o julgamento, se houver, vem depois.",
+    "passo": "soc-intro-5"
+   },
+   {
+    "f": "Agentes de socialização",
+    "v": "Família, escola, amigos e mídia, que ensinam papéis. As pessoas também negociam esses papéis no dia a dia.",
+    "passo": "soc-intro-6"
+   },
+   {
+    "f": "O que o regulamento de uma organização formal não mostra?",
+    "v": "As relações pessoais e os atalhos que fazem a organização funcionar de fato.",
+    "passo": "soc-intro-7"
+   },
+   {
+    "f": "Índice de Gini",
+    "v": "Vai de 0, igualdade total, a 1, concentração total. O do rendimento domiciliar per capita no Brasil foi de 0,540 em 2012 para 0,511 em 2025.",
+    "passo": "soc-intro-8"
+   },
+   {
+    "f": "Cinco elementos a separar ao fichar um texto sociológico",
+    "v": "Problema, tese, conceitos, prova e limites.",
+    "passo": "soc-intro-9"
+   },
+   {
+    "f": "Por que uma citação famosa não demonstra uma tese?",
+    "v": "Porque autoridade não substitui prova. O que sustenta a tese são os dados e o argumento.",
+    "passo": "soc-intro-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Uma pesquisadora quer mostrar que a demissão de João tem causas sociais, além das pessoais. Que dado ajuda mais?",
+    "opcoes": [
+     "A taxa de desemprego no setor e na região dele, comparada com a de outros setores",
+     "Uma entrevista longa em que João conta como se sentiu e o que fez depois da demissão",
+     "A opinião dos colegas de trabalho sobre o desempenho e a conduta de João na equipe",
+     "O histórico de faltas, atrasos e avaliações de João nos últimos anos na empresa"
+    ],
+    "certa": 0,
+    "explica": "A comparação entre setores e regiões mostra se a demissão segue um padrão coletivo. A entrevista é valiosa, mas descreve a experiência de uma pessoa e não separa a causa individual da social.",
+    "passo": "soc-intro-1"
+   },
+   {
+    "q": "Um estudo pergunta que grupos se beneficiam do vestibular e quais ficam de fora. A que tradição a pergunta pertence?",
+    "opcoes": [
+     "Teoria do conflito",
+     "Escolha racional",
+     "Interacionismo simbólico",
+     "Funcionalismo"
+    ],
+    "certa": 0,
+    "explica": "Perguntar quem ganha e quem perde é a marca da teoria do conflito. O funcionalismo perguntaria que função o vestibular cumpre para a sociedade como um todo, como selecionar e distribuir talentos.",
+    "passo": "soc-intro-3"
+   },
+   {
+    "q": "Qual frase sobre o vestibular um interacionista escreveria?",
+    "opcoes": [
+     "O vestibular põe os mais capazes nas posições que pedem mais formação, o que serve a toda a sociedade",
+     "O vestibular reproduz a vantagem das famílias com mais recursos",
+     "Cada candidato compara o custo de um ano de cursinho com o retorno que espera do diploma ao longo da vida",
+     "O sentido de 'passar' se forma nas conversas com família e colegas e muda como o candidato se vê"
+    ],
+    "certa": 3,
+    "explica": "O interacionismo olha para o significado que se forma na interação. A terceira opção parte de objetivos e custos de cada indivíduo, e por isso é escolha racional.",
+    "passo": "soc-intro-3"
+   },
+   {
+    "q": "Qual destas perguntas transforma 'a família está em crise' em algo que uma pesquisa pode responder?",
+    "opcoes": [
+     "A família brasileira perdeu os valores que a mantinham unida nas últimas décadas?",
+     "A família como instituição vai deixar de existir no Brasil nas próximas gerações?",
+     "A crise da família é culpa da televisão e das redes sociais, que mudaram os costumes?",
+     "A proporção de domicílios com um adulto sozinho e filhos mudou de 2012 a 2022?"
+    ],
+    "certa": 3,
+    "explica": "Ela tem conceito definido, indicador mensurável e comparação no tempo. 'Perdeu seus valores' parece empírica, mas não diz que valores nem como medi-los.",
+    "passo": "soc-intro-4"
+   },
+   {
+    "q": "Que método serve melhor para saber quantos brasileiros adultos fazem trabalho voluntário?",
+    "opcoes": [
+     "Trabalho de campo numa ONG de voluntários",
+     "Experimento com dois grupos sorteados",
+     "Levantamento com amostra da população",
+     "Análise dos relatórios anuais de ONGs"
+    ],
+    "certa": 2,
+    "explica": "Contar a frequência na população pede um levantamento com amostra. O trabalho de campo numa ONG mostra como e por que as pessoas se envolvem, mas não diz quantas são no país.",
+    "passo": "soc-intro-4"
+   },
+   {
+    "q": "Um pesquisador estuda um ritual que o choca. O que o passo de método recomenda?",
+    "opcoes": [
+     "Nunca julgar, porque todas as práticas culturais se equivalem em valor",
+     "Julgar logo, para deixar claros ao leitor os valores do próprio pesquisador",
+     "Entender o ritual no contexto do grupo antes de qualquer julgamento",
+     "Comparar o ritual com os costumes do próprio país para medir o atraso do grupo"
+    ],
+    "certa": 2,
+    "explica": "Compreender no contexto é um passo de método, separado do julgamento que pode vir depois. A primeira opção confunde esse cuidado de método com a tese de que tudo se equivale.",
+    "passo": "soc-intro-5"
+   },
+   {
+    "q": "Uma regra de convivência ensinada em casa deixa de valer no estádio. O que isso ilustra?",
+    "opcoes": [
+     "Que papéis aprendidos são negociados e mudam com a situação",
+     "Que a mídia substituiu a família como principal agente de socialização",
+     "Que o estádio é um lugar sem regras",
+     "Que a socialização na família não tem efeito duradouro"
+    ],
+    "certa": 0,
+    "explica": "A regra continua valendo em casa; no estádio valem outras, e a pessoa ajusta o papel à situação. Dizer que a socialização não dura ignora que ela persiste onde a regra se aplica.",
+    "passo": "soc-intro-6"
+   },
+   {
+    "q": "Num hospital, o regulamento manda que exames urgentes passem pela chefia, mas os técnicos resolvem entre si por telefone. O que isso mostra?",
+    "opcoes": [
+     "Que a ação informal é sempre mais eficiente que a regra escrita e deveria substituí-la",
+     "Que o hospital não é uma organização formal",
+     "Que o regulamento é inútil e deveria ser abolido para agilizar os exames urgentes",
+     "Que o funcionamento real também depende de relações e atalhos fora do regulamento"
+    ],
+    "certa": 3,
+    "explica": "Organizações formais funcionam com regras escritas e também com relações pessoais. O caso não prova que a informalidade seja sempre melhor: o atalho pode falhar justamente onde a regra protegia.",
+    "passo": "soc-intro-7"
+   },
+   {
+    "q": "O Gini do rendimento domiciliar per capita foi de 0,540 em 2012 para 0,511 em 2025. O que se pode concluir?",
+    "opcoes": [
+     "A pobreza caiu cerca de 3 pontos percentuais",
+     "A renda ficou menos concentrada, o que não diz se ela subiu ou caiu",
+     "Todos os estados ficaram menos desiguais",
+     "A renda média dos brasileiros subiu cerca de 5%"
+    ],
+    "certa": 1,
+    "explica": "O Gini mede só a concentração, não o nível da renda nem a pobreza. E a média nacional pode esconder estados em que a desigualdade subiu.",
+    "passo": "soc-intro-8"
+   },
+   {
+    "q": "Num ensaio, um aluno usa uma frase célebre de Durkheim como prova de que a escola reduz o crime. Qual é a falha?",
+    "opcoes": [
+     "Misturar sociologia e criminologia",
+     "Citar sem indicar a página",
+     "Usar um autor clássico em vez de um atual",
+     "Tratar a autoridade de uma citação como prova, sem dados nem argumento"
+    ],
+    "certa": 3,
+    "explica": "Uma citação mostra o que o autor pensou, não que a tese seja verdadeira. Usar um clássico não é problema; o problema é parar na autoridade em vez de apresentar prova.",
+    "passo": "soc-intro-9"
+   }
+  ]
+ },
+ "soc-marx": {
+  "cartas": [
+   {
+    "f": "O trabalho alienado nos Manuscritos de 1844",
+    "v": "O trabalhador perde o controle sobre o produto e sobre a própria atividade, e se afasta dos outros e do que Marx chama de ser genérico.",
+    "passo": "soc-marx-1"
+   },
+   {
+    "f": "Que debate cerca a alienação na obra de Marx?",
+    "v": "Se a tese continua na obra madura, por exemplo no fetichismo, ou se Marx a abandona.",
+    "passo": "soc-marx-1"
+   },
+   {
+    "f": "Ponto de partida da concepção materialista da história",
+    "v": "O modo como as pessoas produzem a própria vida. Daí se explicam leis, ideias e política.",
+    "passo": "soc-marx-2"
+   },
+   {
+    "f": "Por que o prefácio de 1859 alimenta o debate sobre determinismo?",
+    "v": "Porque resume a tese em uma página que pode ser lida como 'a economia determina tudo' ou como 'a economia limita o possível'.",
+    "passo": "soc-marx-2"
+   },
+   {
+    "f": "Como o Manifesto descreve a burguesia?",
+    "v": "Como força revolucionária, que transformou a produção e a sociedade. O texto anuncia o conflito dela com o proletariado.",
+    "passo": "soc-marx-3"
+   },
+   {
+    "f": "O que O 18 Brumário acrescenta ao esquema de duas classes?",
+    "v": "Frações de classe, o Estado, os camponeses e o peso dos símbolos do passado na explicação de um golpe.",
+    "passo": "soc-marx-4"
+   },
+   {
+    "f": "Valor de uso e valor de troca",
+    "v": "Valor de uso é a utilidade da mercadoria para quem a usa. Valor de troca é a proporção em que ela se troca por outras.",
+    "passo": "soc-marx-5"
+   },
+   {
+    "f": "Fetichismo da mercadoria",
+    "v": "Relações entre as pessoas que produzem as mercadorias aparecem como relações entre coisas e preços.",
+    "passo": "soc-marx-5"
+   },
+   {
+    "f": "De onde vem o mais-valor, para Marx?",
+    "v": "Da força de trabalho, mercadoria que produz mais valor do que custa. O capitalista paga o valor dela e fica com o excedente.",
+    "passo": "soc-marx-6"
+   },
+   {
+    "f": "Mais-valor absoluto e relativo",
+    "v": "Absoluto: alongar a jornada. Relativo: reduzir o tempo que repõe o salário, com mais produtividade.",
+    "passo": "soc-marx-6"
+   },
+   {
+    "f": "Como Marx conta a história da jornada de trabalho?",
+    "v": "Como disputa decidida por leis, greves e fiscalização, documentada em relatórios oficiais britânicos. Com a maquinaria, o ritmo passa a ser ditado pela máquina e por quem a controla.",
+    "passo": "soc-marx-7"
+   },
+   {
+    "f": "Acumulação primitiva",
+    "v": "A origem do capital na expropriação de camponeses, na colonização e no tráfico, e não na poupança. É a resposta de Marx aos economistas do seu tempo.",
+    "passo": "soc-marx-8"
+   },
+   {
+    "f": "O que fizeram os marxistas analíticos com a exploração?",
+    "v": "Refizeram o conceito sem apoiá-lo na teoria do valor-trabalho.",
+    "passo": "soc-marx-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Numa jornada de 8 horas, 5 repõem o salário. Qual é a taxa de mais-valor?",
+    "opcoes": [
+     "60%",
+     "62,5%",
+     "160%",
+     "37,5%"
+    ],
+    "certa": 0,
+    "explica": "A taxa é trabalho excedente ÷ trabalho necessário = 3/5 = 60%. Os 37,5% dividem o excedente pela jornada inteira (3/8), o que não é a taxa de Marx.",
+    "passo": "soc-marx-6"
+   },
+   {
+    "q": "Na mesma situação, a jornada sobe para 9 horas e o salário continua o mesmo. Que tipo de mais-valor aparece e qual é a nova taxa?",
+    "opcoes": [
+     "Absoluto, 80%",
+     "Relativo, 80%",
+     "Relativo, 125%",
+     "Absoluto, 44%"
+    ],
+    "certa": 0,
+    "explica": "Alongar a jornada gera mais-valor absoluto, e a taxa passa a 4/5 = 80%. Os 44% dividem o excedente pela jornada inteira (4/9).",
+    "passo": "soc-marx-6"
+   },
+   {
+    "q": "A jornada volta a 8 horas, mas a produtividade nos bens que os trabalhadores consomem reduz o tempo que repõe o salário para 4 horas. O que acontece?",
+    "opcoes": [
+     "Mais-valor absoluto, com taxa de 100%",
+     "Mais-valor relativo, com taxa de 100%",
+     "Nenhum mais-valor novo, porque a jornada não mudou",
+     "Mais-valor relativo, com taxa de 50%"
+    ],
+    "certa": 1,
+    "explica": "A jornada é a mesma, mas cai o tempo necessário: é mais-valor relativo, com taxa de 4/4 = 100%. Dizer que nada muda ignora que a divisão da jornada entre tempo necessário e excedente mudou.",
+    "passo": "soc-marx-6"
+   },
+   {
+    "q": "Um motorista de aplicativo não decide o preço, a rota nem quais corridas recebe. Que forma de alienação dos Manuscritos isso ilustra mais diretamente?",
+    "opcoes": [
+     "Divisão forçada do trabalho",
+     "Alienação da própria atividade, controlada por outro",
+     "Fetichismo da mercadoria",
+     "Alienação do produto, que pertence a outro e se volta contra ele"
+    ],
+    "certa": 1,
+    "explica": "O que escapa ao motorista é o controle sobre o próprio ato de trabalhar. A alienação do produto supõe um objeto produzido que vira propriedade alheia, o que se encaixa mal num serviço de transporte; divisão forçada é conceito de Durkheim.",
+    "passo": "soc-marx-1"
+   },
+   {
+    "q": "Qual leitura do prefácio de 1859 é a não determinista?",
+    "opcoes": [
+     "A base econômica fixa cada lei, cada ideia e cada decisão política de uma época, sem exceção",
+     "As relações de produção limitam o possível, e política e ideias agem dentro desse limite",
+     "As ideias e as instituições políticas movem a história, e a economia apenas as acompanha",
+     "Economia e política são esferas sem relação entre si"
+    ],
+    "certa": 1,
+    "explica": "A segunda opção mantém a prioridade da produção, mas como limite e não como causa de cada detalhe. A terceira inverte a tese e volta ao idealismo que Marx e Engels criticam.",
+    "passo": "soc-marx-2"
+   },
+   {
+    "q": "Por que o Manifesto deve ser lido como texto de intervenção?",
+    "opcoes": [
+     "Porque Marx o renegou na velhice",
+     "Porque trata só da Alemanha",
+     "Porque resume os dados estatísticos de O capital",
+     "Porque foi escrito para um partido, para orientar a ação política"
+    ],
+    "certa": 3,
+    "explica": "O Manifesto foi escrito para um partido, num momento de revoluções, e mistura descrição com previsão e convocação. Ele é anterior a O capital e não resume seus dados.",
+    "passo": "soc-marx-3"
+   },
+   {
+    "q": "Em O 18 Brumário, por que os camponeses parcelares apoiam Bonaparte em vez de agir como classe organizada?",
+    "opcoes": [
+     "Porque eram, na maioria, assalariados urbanos das fábricas de Paris, sem terra nem propriedade",
+     "Porque vivem em condições parecidas, mas isolados, sem laços que os organizem politicamente",
+     "Porque não têm condições de vida em comum nem interesses econômicos que os aproximem entre si",
+     "Porque a burguesia lhes pagava para votar"
+    ],
+    "certa": 1,
+    "explica": "Marx diz que as condições de vida comuns fazem dos camponeses uma classe em certo sentido, mas o isolamento impede que se organizem. O que falta não são condições comuns, e sim ligação entre eles.",
+    "passo": "soc-marx-4"
+   },
+   {
+    "q": "A etiqueta de uma camiseta mostra só 'R$ 49,90' e o país de fabricação. Segundo a ideia de fetichismo, o que fica escondido?",
+    "opcoes": [
+     "As relações de trabalho entre quem produziu a camiseta, que aparecem só como preço",
+     "O lucro do lojista, que a lei manda esconder",
+     "A marca, que dá à camiseta um valor simbólico acima do valor do trabalho gasto nela",
+     "A utilidade da camiseta para quem a veste"
+    ],
+    "certa": 0,
+    "explica": "No fetichismo, a relação entre pessoas aparece como relação entre coisas, expressa num preço. A utilidade não fica escondida: é o que o comprador vê primeiro.",
+    "passo": "soc-marx-5"
+   },
+   {
+    "q": "Contra que explicação Marx escreve o capítulo 24 de O capital?",
+    "opcoes": [
+     "A de que os salários tendem a subir com a acumulação",
+     "A de que o capital nasceu do comércio colonial",
+     "A de que o capital nasceu da poupança de uns poucos diligentes",
+     "A de que a maquinaria cria valor"
+    ],
+    "certa": 2,
+    "explica": "Marx responde à história de que alguns pouparam e outros gastaram, e põe no lugar a expropriação, a colonização e o tráfico. O comércio colonial não é o alvo: ele aparece na própria explicação de Marx.",
+    "passo": "soc-marx-8"
+   },
+   {
+    "q": "Um marxista analítico aceita que a teoria do valor-trabalho falha. O que ele ainda pode sustentar?",
+    "opcoes": [
+     "Nada: sem a teoria do valor-trabalho não sobra conceito de exploração que se defenda",
+     "Que o lucro vem só do risco assumido pelo capitalista",
+     "Que há exploração vinda da propriedade desigual dos meios de produção",
+     "Que as classes se definem por prestígio, estilo de vida e honra social, e não por propriedade"
+    ],
+    "certa": 2,
+    "explica": "Os marxistas analíticos refizeram a exploração a partir da desigualdade de propriedade, sem a teoria do valor. A primeira opção é justamente o que eles contestam; a última é a noção weberiana de estamento.",
+    "passo": "soc-marx-9"
+   }
+  ]
+ },
+ "soc-durkheim": {
+  "cartas": [
+   {
+    "f": "Fato social",
+    "v": "Maneira de agir, pensar ou sentir que existe fora de cada indivíduo e exerce pressão sobre ele.",
+    "passo": "soc-durkheim-1"
+   },
+   {
+    "f": "Por que a definição de fato social importa para a disciplina?",
+    "v": "Dá à sociologia um objeto próprio, que a psicologia individual não cobre.",
+    "passo": "soc-durkheim-1"
+   },
+   {
+    "f": "Tratar os fatos sociais como coisas",
+    "v": "Afastar as ideias prontas e definir o fenômeno por traços exteriores e observáveis antes de explicá-lo.",
+    "passo": "soc-durkheim-2"
+   },
+   {
+    "f": "Por que o crime é normal para Durkheim?",
+    "v": "Porque existe em toda sociedade. Patológica seria uma taxa muito fora do comum para sociedades do mesmo tipo.",
+    "passo": "soc-durkheim-2"
+   },
+   {
+    "f": "Solidariedade mecânica e orgânica",
+    "v": "Mecânica: coesão pela semelhança entre as pessoas. Orgânica: coesão pela dependência entre funções diferentes.",
+    "passo": "soc-durkheim-3"
+   },
+   {
+    "f": "O direito como indicador da solidariedade",
+    "v": "Direito repressivo, penal, indica solidariedade mecânica. Direito restitutivo, que repara, indica a orgânica.",
+    "passo": "soc-durkheim-3"
+   },
+   {
+    "f": "O que Durkheim responde a Spencer sobre os contratos?",
+    "v": "Todo contrato depende de regras anteriores que as partes não negociaram. A sociedade não é só uma rede de acordos livres.",
+    "passo": "soc-durkheim-4"
+   },
+   {
+    "f": "Anomia e divisão forçada",
+    "v": "Formas em que a divisão do trabalho deixa de gerar solidariedade. Na anomia faltam regras; na divisão forçada, as posições são impostas por desigualdades de origem.",
+    "passo": "soc-durkheim-5"
+   },
+   {
+    "f": "O que o estudo do suicídio quer mostrar?",
+    "v": "Que um ato íntimo tem taxas regulares que variam entre grupos, e por isso pede explicação social.",
+    "passo": "soc-durkheim-6"
+   },
+   {
+    "f": "O risco de passar de regiões para indivíduos no Suicídio",
+    "v": "Uma região protestante com mais suicídios não prova que eram protestantes os que se mataram. A correlação entre grupos pode diferir da correlação entre indivíduos.",
+    "passo": "soc-durkheim-6"
+   },
+   {
+    "f": "Os quatro tipos de suicídio",
+    "v": "Integração: egoísta, quando é fraca, e altruísta, quando é excessiva. Regulação: anômico, quando é fraca, e fatalista, quando é excessiva.",
+    "passo": "soc-durkheim-7"
+   },
+   {
+    "f": "Definição de religião em Durkheim",
+    "v": "Crenças e práticas relativas a coisas sagradas que unem uma comunidade moral. No ritual, o grupo sente a própria força.",
+    "passo": "soc-durkheim-8"
+   },
+   {
+    "f": "Origem social das categorias",
+    "v": "Com Mauss, Durkheim propõe que categorias como espaço e gênero das coisas vêm da organização do grupo. Críticos dizem que sua obra subestima conflito e indivíduo.",
+    "passo": "soc-durkheim-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Qual destes é o melhor exemplo de fato social no sentido de Durkheim?",
+    "opcoes": [
+     "A preferência de alguém por café sem açúcar",
+     "Uma lembrança de infância que só a pessoa guarda e relembra",
+     "O medo de altura de uma pessoa",
+     "A obrigação de usar a moeda nacional para pagar impostos"
+    ],
+    "certa": 3,
+    "explica": "A moeda existe antes de cada indivíduo e quem não a usa sofre sanção. Medo, preferência e lembrança privados não têm essa exterioridade nem essa coerção.",
+    "passo": "soc-durkheim-1"
+   },
+   {
+    "q": "Para Durkheim, quando o crime seria patológico numa sociedade?",
+    "opcoes": [
+     "Quando a taxa foge muito do comum em sociedades do mesmo tipo",
+     "Sempre, porque todo crime ofende a consciência coletiva do grupo",
+     "Quando é cometido por pessoas com doença mental, e não por pessoas comuns",
+     "Nunca, porque tudo o que existe é normal"
+    ],
+    "certa": 0,
+    "explica": "O crime é normal porque existe em toda sociedade; o anormal é uma taxa muito fora do padrão. Ofender a consciência coletiva é o que define o crime, não o que o torna patológico.",
+    "passo": "soc-durkheim-2"
+   },
+   {
+    "q": "Num país, a maior parte das leis prevê indenização e reparo, e poucas preveem punição. Que solidariedade predomina, segundo Durkheim?",
+    "opcoes": [
+     "Mecânica",
+     "Altruísta",
+     "Anômica",
+     "Orgânica"
+    ],
+    "certa": 3,
+    "explica": "Direito restitutivo é o indicador da solidariedade orgânica, baseada na dependência entre funções. Direito penal predominante indicaria solidariedade mecânica; 'anômica' e 'altruísta' não são tipos de solidariedade.",
+    "passo": "soc-durkheim-3"
+   },
+   {
+    "q": "Um locador e um inquilino assinam um contrato. O que Durkheim destacaria?",
+    "opcoes": [
+     "Que o acordo vale porque as duas partes o quiseram livremente",
+     "Que o contrato é um caso de solidariedade mecânica",
+     "Que a lei já impõe regras ao contrato antes de as partes conversarem",
+     "Que o Estado só deve intervir em caso de fraude"
+    ],
+    "certa": 2,
+    "explica": "Para Durkheim, todo contrato se apoia em regras anteriores que ninguém ali negociou. A primeira opção é a visão de Spencer, que ele critica.",
+    "passo": "soc-durkheim-4"
+   },
+   {
+    "q": "Filhos de famílias ricas ocupam os cargos de comando sem disputa, e os de famílias pobres ficam com os piores, qualquer que seja o talento. Que forma anormal da divisão do trabalho é essa?",
+    "opcoes": [
+     "Solidariedade mecânica",
+     "Anomia",
+     "Divisão forçada",
+     "Suicídio fatalista"
+    ],
+    "certa": 2,
+    "explica": "Na divisão forçada, as posições são impostas por desigualdades de origem. Na anomia o problema é a falta de regras, e aqui as regras existem, só que favorecem a origem.",
+    "passo": "soc-durkheim-5"
+   },
+   {
+    "q": "Regiões com mais protestantes têm taxas de suicídio maiores. Por que isso, sozinho, não prova que protestantes se matam mais?",
+    "opcoes": [
+     "Porque as taxas de suicídio são sempre subnotificadas, sobretudo em regiões católicas",
+     "Porque a religião de cada um é assunto da psicologia individual, e não da sociologia",
+     "Porque o clima explica as diferenças entre regiões",
+     "Porque a correlação entre regiões pode diferir da correlação entre indivíduos"
+    ],
+    "certa": 3,
+    "explica": "Passar de dados agregados para conclusões sobre indivíduos é um salto que os dados de região não sustentam. A subnotificação é um problema real, mas não resolve nem cria esse salto.",
+    "passo": "soc-durkheim-6"
+   },
+   {
+    "q": "Antes de propor sua explicação do suicídio, o que Durkheim faz com clima, raça e imitação?",
+    "opcoes": [
+     "Combina os três num modelo com a religião",
+     "Aceita-os para casos individuais e os rejeita para grupos",
+     "Mostra que não bastam para explicar as variações das taxas",
+     "Ignora-os, por serem temas de outras ciências"
+    ],
+    "certa": 2,
+    "explica": "Ele examina e descarta essas causas como explicações suficientes, para abrir espaço à explicação social. Não os ignora: discute cada um nos primeiros capítulos.",
+    "passo": "soc-durkheim-6"
+   },
+   {
+    "q": "Um trabalhador perde de repente toda a renda numa crise e fica sem saber o que esperar ou desejar. Que tipo de suicídio esse quadro favorece?",
+    "opcoes": [
+     "Fatalista",
+     "Egoísta",
+     "Anômico",
+     "Altruísta"
+    ],
+    "certa": 2,
+    "explica": "A crise desfaz as regras que limitavam desejos e expectativas: é falta de regulação, o tipo anômico. O egoísta vem de integração fraca ao grupo, não de desregulação.",
+    "passo": "soc-durkheim-7"
+   },
+   {
+    "q": "Um soldado de elite se sacrifica pelo grupo, seguindo um código rígido de honra. Em que tipo Durkheim o poria?",
+    "opcoes": [
+     "Altruísta, por integração excessiva ao grupo",
+     "Fatalista, por regulação excessiva dos desejos",
+     "Anômico, por falta de regras",
+     "Egoísta, por integração fraca"
+    ],
+    "certa": 0,
+    "explica": "O indivíduo vale menos que o grupo: é integração excessiva, e Durkheim usa os militares como exemplo do tipo altruísta. O fatalista vem de uma disciplina opressiva sem saída, como a do escravo.",
+    "passo": "soc-durkheim-7"
+   },
+   {
+    "q": "Na entrada de um time em campo, a torcida canta junta e trata a bandeira com reverência. Como Durkheim interpretaria essa emoção?",
+    "opcoes": [
+     "É entretenimento, sem relação com o que Durkheim chama de religião",
+     "O grupo sente a própria força e a projeta no símbolo sagrado",
+     "A bandeira tem uma força própria, que causa a emoção de quem a vê",
+     "Cada torcedor exprime uma crença privada"
+    ],
+    "certa": 1,
+    "explica": "No ritual, o grupo reunido sente sua força e a atribui ao objeto sagrado. A ideia de que o objeto tem força própria é o ponto de vista do participante, que Durkheim quer explicar.",
+    "passo": "soc-durkheim-8"
+   }
+  ]
+ },
+ "soc-weber": {
+  "cartas": [
+   {
+    "f": "O que Weber quer explicar quando estuda a ação?",
+    "v": "O sentido que a ação tem para quem age.",
+    "passo": "soc-weber-1"
+   },
+   {
+    "f": "As quatro orientações da ação em Weber",
+    "v": "Racional por fins, racional por valores, afetiva e tradicional.",
+    "passo": "soc-weber-1"
+   },
+   {
+    "f": "Tipo ideal",
+    "v": "Construção que exagera traços de um fenômeno para servir de medida. Nenhum caso real precisa coincidir com ela.",
+    "passo": "soc-weber-2"
+   },
+   {
+    "f": "Valores e objetividade em Weber",
+    "v": "Os valores do pesquisador orientam a escolha do tema. A prova tem de convencer também quem tem outros valores.",
+    "passo": "soc-weber-2"
+   },
+   {
+    "f": "O 'espírito' do capitalismo",
+    "v": "Uma ética em que ganhar dinheiro de modo metódico é dever moral, e não só meio de vida.",
+    "passo": "soc-weber-3"
+   },
+   {
+    "f": "Da predestinação à conduta econômica",
+    "v": "Sem certeza da salvação, o fiel calvinista buscava sinais dela no trabalho metódico e na vida ascética.",
+    "passo": "soc-weber-4"
+   },
+   {
+    "f": "Religião e capitalismo: o que Weber afirma e o que evita afirmar",
+    "v": "Afirma uma afinidade entre a ética protestante e a conduta capitalista. Evita apresentar a religião como causa única.",
+    "passo": "soc-weber-4"
+   },
+   {
+    "f": "Os testes da tese de Weber com dados alemães",
+    "v": "Um estudo explica a vantagem protestante pela alfabetização. Outro não encontra efeito sobre o crescimento das cidades.",
+    "passo": "soc-weber-5"
+   },
+   {
+    "f": "Três bases da dominação legítima",
+    "v": "Tradição, carisma e regras. Os casos reais misturam os três tipos.",
+    "passo": "soc-weber-6"
+   },
+   {
+    "f": "Traços da burocracia weberiana",
+    "v": "Cargos definidos por regra, carreira, documentos e impessoalidade. Dão previsibilidade e eficiência técnica, e ameaçam a liberdade.",
+    "passo": "soc-weber-7"
+   },
+   {
+    "f": "Classe, estamento e partido",
+    "v": "Classe depende da posição no mercado; estamento, da honra e do estilo de vida; partido, da disputa por poder organizado.",
+    "passo": "soc-weber-8"
+   },
+   {
+    "f": "Desencantamento e secularização, segundo Pierucci",
+    "v": "Desencantamento é a retirada da magia como meio de salvação, processo que começa dentro da própria religião. Secularização é a perda de peso da religião no direito e no Estado.",
+    "passo": "soc-weber-9"
+   },
+   {
+    "f": "Atitude blasé (Simmel)",
+    "v": "Reserva e indiferença do morador da cidade grande diante do excesso de estímulos e da economia do dinheiro. Junto com ela vem mais liberdade pessoal.",
+    "passo": "soc-weber-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Uma eleitora vota no candidato do pai, como a família sempre fez, sem comparar propostas. Que orientação da ação é essa?",
+    "opcoes": [
+     "Racional por fins",
+     "Afetiva",
+     "Tradicional",
+     "Racional por valores"
+    ],
+    "certa": 2,
+    "explica": "Votar como sempre se votou, por costume, é ação tradicional. A afetiva viria de uma emoção do momento, e o que move a eleitora é o hábito.",
+    "passo": "soc-weber-1"
+   },
+   {
+    "q": "Um eleitor vota num candidato que sabe que vai perder, porque considera um dever votar contra a corrupção. Que orientação é essa?",
+    "opcoes": [
+     "Racional por valores",
+     "Tradicional",
+     "Racional por fins",
+     "Afetiva"
+    ],
+    "certa": 0,
+    "explica": "Agir por convicção, sem depender do resultado, é ação racional por valores. Quem age por fins pesaria as chances de vitória e talvez mudasse o voto.",
+    "passo": "soc-weber-1"
+   },
+   {
+    "q": "Um pesquisador diz: 'nenhuma burocracia real é totalmente impessoal, logo o tipo ideal de Weber está errado'. Qual é o problema do argumento?",
+    "opcoes": [
+     "Ele deveria ter estudado mais casos de burocracia antes de propor um modelo",
+     "Weber só aplicava o tipo ideal à burocracia prussiana do seu tempo, e não a outras",
+     "O tipo ideal não descreve casos reais; serve de medida para os desvios",
+     "O tipo ideal é uma norma moral que diz como toda burocracia deveria ser"
+    ],
+    "certa": 2,
+    "explica": "O tipo ideal exagera traços de propósito, e nenhum caso precisa coincidir com ele. Lê-lo como modelo moral confunde 'ideal' no sentido de construção mental com 'ideal' no sentido de desejável.",
+    "passo": "soc-weber-2"
+   },
+   {
+    "q": "Nas citações de Benjamin Franklin, o que interessa a Weber?",
+    "opcoes": [
+     "Que os conselhos de Franklin de fato tornavam os negócios mais lucrativos",
+     "Que ganhar dinheiro aparece como dever moral, não só como conselho",
+     "Que Franklin era calvinista praticante",
+     "Que Franklin defendia o luxo e o consumo como sinais de sucesso nos negócios"
+    ],
+    "certa": 1,
+    "explica": "Weber usa Franklin para mostrar uma ética em que o ganho metódico é obrigação. A utilidade dos conselhos não basta: a questão é por que ganhar dinheiro virou dever.",
+    "passo": "soc-weber-3"
+   },
+   {
+    "q": "Qual cadeia corresponde ao argumento de Weber em A ética protestante?",
+    "opcoes": [
+     "A Igreja católica proibia o lucro → o protestantismo o liberou → nasceu o capitalismo",
+     "Predestinação → certeza da salvação → despreocupação com o trabalho",
+     "Predestinação → incerteza da salvação → trabalho metódico como sinal → acumulação",
+     "Capitalismo → riqueza dos protestantes → adoção posterior da doutrina da predestinação"
+    ],
+    "certa": 2,
+    "explica": "O ponto de Weber é a incerteza, que leva à conduta metódica e ascética. A versão da 'liberação do lucro' perde a ascese: Weber fala de uma disciplina nova, não de uma simples permissão.",
+    "passo": "soc-weber-4"
+   },
+   {
+    "q": "Um estudo atribui a vantagem econômica protestante na Prússia à alfabetização, ligada à leitura da Bíblia. Isso refuta Weber?",
+    "opcoes": [
+     "Contesta o mecanismo: a religião importa, mas por outro canal",
+     "Sim, porque mostra que a religião não teve papel nenhum",
+     "Não, porque confirma que a ética do trabalho causou a alfabetização",
+     "Sim, porque a alfabetização era maior entre católicos"
+    ],
+    "certa": 0,
+    "explica": "O protestantismo continua na explicação, só que pela leitura e não pela ética do trabalho. Por isso não se pode dizer que a religião não teve papel.",
+    "passo": "soc-weber-5"
+   },
+   {
+    "q": "Um líder chega ao poder por eleição, mas mantém a obediência sobretudo pela devoção pessoal dos seguidores. Como classificar a dominação?",
+    "opcoes": [
+     "Mistura de legal e carismática, com mais peso no carisma",
+     "Puramente legal, porque houve eleição",
+     "Não é dominação, porque não há coerção",
+     "Tradicional, porque se apoia na devoção pessoal dos seguidores"
+    ],
+    "certa": 0,
+    "explica": "Os tipos se misturam nos casos reais, e aqui a eleição convive com a devoção ao líder. Devoção não basta para ser tradicional, que se apoia no costume herdado.",
+    "passo": "soc-weber-6"
+   },
+   {
+    "q": "Um juiz de carreira, filho de família humilde, frequenta círculos de prestígio e não tem filiação partidária. O que o esquema de Weber permite dizer?",
+    "opcoes": [
+     "Que classe, estamento e partido podem divergir na mesma pessoa",
+     "Que ele mudou de classe, por isso seu estamento é o da origem",
+     "Que sua posição se resume à relação com os meios de produção",
+     "Que, sem partido, ele não tem poder"
+    ],
+    "certa": 0,
+    "explica": "Weber separa as três distribuições, que podem não coincidir. Reduzir tudo à relação com os meios de produção é a leitura de Marx, que Weber quis complicar.",
+    "passo": "soc-weber-8"
+   },
+   {
+    "q": "Segundo Pierucci, qual situação mostra desencantamento sem secularização?",
+    "opcoes": [
+     "Um Estado que separa direito e religião, enquanto a população segue fazendo simpatias",
+     "Uma seita puritana que condena amuletos e ritos mágicos e rege a vida pela fé",
+     "Uma sociedade em que a religião perde fiéis e a ciência passa a explicar a natureza",
+     "Um governo que proíbe os cultos religiosos"
+    ],
+    "certa": 1,
+    "explica": "O puritano tira a magia do caminho da salvação, mas a religião domina sua vida: há desencantamento sem secularização. O Estado laico com simpatias populares é o caso oposto.",
+    "passo": "soc-weber-9"
+   },
+   {
+    "q": "Para Simmel, que efeito a cidade grande tem sobre o indivíduo?",
+    "opcoes": [
+     "Volta à tradição, como defesa contra o dinheiro",
+     "Reserva e cálculo diante de estímulos demais, e também mais liberdade",
+     "Laços mais intensos com os vizinhos, por causa da proximidade",
+     "Perda completa da individualidade, dissolvida na massa"
+    ],
+    "certa": 1,
+    "explica": "Simmel vê ganho e perda: a atitude blasé protege do excesso de estímulos, e a impessoalidade também liberta. Falar em perda completa da individualidade ignora esse segundo lado.",
+    "passo": "soc-weber-10"
+   }
+  ]
+ },
+ "soc-contemp": {
+  "cartas": [
+   {
+    "f": "O projeto de Parsons",
+    "v": "Uma teoria geral da ação e da ordem social, apoiada em valores compartilhados.",
+    "passo": "soc-contemp-1"
+   },
+   {
+    "f": "Teorias de alcance médio (Merton)",
+    "v": "Teorias que explicam um conjunto limitado de fatos e podem ser testadas, em vez de uma teoria geral da sociedade.",
+    "passo": "soc-contemp-1"
+   },
+   {
+    "f": "As cinco respostas de Merton à pressão por metas",
+    "v": "Conformidade, inovação, ritualismo, retraimento e rebelião. Saem da aceitação ou recusa das metas valorizadas e dos meios legítimos.",
+    "passo": "soc-contemp-1"
+   },
+   {
+    "f": "O que a teoria do conflito cobrou do funcionalismo?",
+    "v": "A falta de poder e interesse na explicação. O conflito passou a ser parte regular da vida social, e às vezes fonte de integração.",
+    "passo": "soc-contemp-2"
+   },
+   {
+    "f": "Interacionismo simbólico",
+    "v": "As pessoas agem conforme o significado que as coisas têm para elas, e esse significado se forma na interação. Para Mead, o eu nasce ao assumir o ponto de vista dos outros.",
+    "passo": "soc-contemp-3"
+   },
+   {
+    "f": "O que Garfinkel faz para revelar o conhecimento comum?",
+    "v": "Rompe pequenas expectativas do dia a dia e observa o trabalho que as pessoas fazem para consertar a situação.",
+    "passo": "soc-contemp-4"
+   },
+   {
+    "f": "Goffman: fachada e bastidores",
+    "v": "Encontros cotidianos são encenações, com palco, bastidores e equipes. A crítica pergunta onde entram poder e desigualdade nessa dramaturgia.",
+    "passo": "soc-contemp-5"
+   },
+   {
+    "f": "Desvio para Becker",
+    "v": "Um ato vira desvio quando um grupo cria uma regra, a aplica e rotula alguém. A atenção vai para quem faz as regras.",
+    "passo": "soc-contemp-6"
+   },
+   {
+    "f": "O problema de Olson",
+    "v": "Interesse comum não garante ação comum, porque quem não contribui também recebe o benefício. Críticos dizem que normas e identidades ficam subestimadas.",
+    "passo": "soc-contemp-7"
+   },
+   {
+    "f": "Habitus e capitais (Bourdieu)",
+    "v": "Habitus são disposições aprendidas cedo que ligam posição social e gosto. Capital cultural e social explicam desigualdades que a renda não cobre.",
+    "passo": "soc-contemp-8"
+   },
+   {
+    "f": "Disciplina em Foucault",
+    "v": "Técnicas que treinam corpos por horário, vigilância, norma e exame. É um poder que produz condutas, e não só proíbe.",
+    "passo": "soc-contemp-9"
+   },
+   {
+    "f": "Giddens, Luhmann e Connell",
+    "v": "Giddens tenta juntar ação e estrutura; Luhmann descreve sistemas que operam por comunicação. Connell pergunta por que quase toda a teoria geral foi escrita na Europa e nos Estados Unidos.",
+    "passo": "soc-contemp-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Numa escola competitiva, um aluno desiste de entrar numa boa faculdade, mas continua cumprindo à risca todas as tarefas. Que resposta de Merton é essa?",
+    "opcoes": [
+     "Ritualismo",
+     "Inovação",
+     "Retraimento",
+     "Conformidade"
+    ],
+    "certa": 0,
+    "explica": "Abandonar a meta e manter os meios é ritualismo. No retraimento, o aluno abandonaria as duas coisas.",
+    "passo": "soc-contemp-1"
+   },
+   {
+    "q": "Qual frase um teórico do conflito usaria contra o funcionalismo?",
+    "opcoes": [
+     "A sociedade é um sistema de partes que cumprem funções para manter o equilíbrio do todo",
+     "O significado das coisas se forma na interação",
+     "Valores compartilhados não explicam quem impõe as regras nem o choque de interesses",
+     "Toda ação social resulta de um cálculo individual de custo e benefício, e não de valores"
+    ],
+    "certa": 2,
+    "explica": "A crítica do conflito é a ausência de poder e interesse na explicação funcionalista. A segunda opção é o interacionismo, que critica o funcionalismo por outro motivo.",
+    "passo": "soc-contemp-2"
+   },
+   {
+    "q": "Garfinkel pede a estudantes que ajam em casa como hóspedes educados. Os parentes se irritam e buscam explicações. O que o experimento revela?",
+    "opcoes": [
+     "Que a vida familiar é regulada por regras escritas que os estudantes desobedeceram",
+     "Que os estudantes estavam alienados da família e não conheciam as regras da casa",
+     "Que as famílias são autoritárias",
+     "O conhecimento comum, tomado como dado, que sustenta a interação cotidiana"
+    ],
+    "certa": 3,
+    "explica": "A ruptura torna visível o fundo de expectativas que ninguém nota até ser quebrado. A irritação não mede autoritarismo: é a reação de quem tenta consertar uma situação que deixou de fazer sentido.",
+    "passo": "soc-contemp-4"
+   },
+   {
+    "q": "Segundo Mead, como nasce o eu?",
+    "opcoes": [
+     "Do ato de assumir o ponto de vista dos outros na interação",
+     "Da maturação biológica do cérebro",
+     "Da posição de classe da família",
+     "Da repressão dos impulsos pela sociedade"
+    ],
+    "certa": 0,
+    "explica": "Para Mead, a pessoa se vê como objeto ao assumir a perspectiva dos outros. A repressão dos impulsos é a imagem freudiana, outra teoria.",
+    "passo": "soc-contemp-3"
+   },
+   {
+    "q": "Um restaurante tem salão impecável e uma cozinha bagunçada, onde os garçons zombam dos clientes. Para Goffman, a cozinha é",
+    "opcoes": [
+     "a equipe, que atua em conjunto",
+     "a plateia, que assiste à encenação",
+     "a região de fundo, ou bastidor",
+     "a fachada, parte do cenário da representação"
+    ],
+    "certa": 2,
+    "explica": "Os bastidores são onde a encenação é preparada e relaxada, longe da plateia. A equipe são os garçons, que atuam juntos; a cozinha é o lugar.",
+    "passo": "soc-contemp-5"
+   },
+   {
+    "q": "Para Becker, o que faz de um ato um desvio?",
+    "opcoes": [
+     "Ser raro na população",
+     "A personalidade de quem o pratica",
+     "O dano que o ato causa",
+     "A aplicação de uma regra de um grupo e o rótulo posto em alguém"
+    ],
+    "certa": 3,
+    "explica": "Becker desloca a atenção do ato para quem cria e aplica regras. O dano não basta: atos danosos podem não ser rotulados, e atos inofensivos podem ser.",
+    "passo": "soc-contemp-6"
+   },
+   {
+    "q": "São 20 moradores. Cada contribuição custa 10 a quem paga e dá ganho de 2 a cada um dos 20. Para um morador sozinho, contribuir compensa?",
+    "opcoes": [
+     "Não: ele paga 10 e recebe 2, embora o grupo ganhe 40",
+     "Sim: cada contribuição gera 40 para o grupo, e ele faz parte do grupo",
+     "Não: o grupo perde 10 a cada contribuição",
+     "Sim, desde que todos contribuam ao mesmo tempo"
+    ],
+    "certa": 0,
+    "explica": "Para o indivíduo, contribuir dá saldo de −8; para o grupo, +30. Mesmo que todos contribuam, cada um ganha ainda mais deixando de pagar, e por isso o acordo é frágil.",
+    "passo": "soc-contemp-7"
+   },
+   {
+    "q": "No mesmo caso, que multa para quem não contribui faria a contribuição compensar para cada morador?",
+    "opcoes": [
+     "Qualquer multa acima de 8",
+     "Qualquer multa acima de 10",
+     "Qualquer multa acima de 40",
+     "Qualquer multa acima de 2"
+    ],
+    "certa": 0,
+    "explica": "Contribuir custa 10 e devolve 2, uma perda líquida de 8; uma multa maior que 8 inverte o cálculo. Quem responde 10 esquece os 2 que o próprio contribuinte recebe.",
+    "passo": "soc-contemp-7"
+   },
+   {
+    "q": "Dois jovens de famílias com a mesma renda têm lazeres muito diferentes: um vai a concertos, o outro a rodas de pagode. Como Bourdieu explicaria?",
+    "opcoes": [
+     "Por diferenças de capital cultural e de habitus, que a renda não capta",
+     "Pela renda, que é o único capital relevante",
+     "Por gostos individuais, formados por escolhas livres sem explicação social",
+     "Por um cálculo do custo e do benefício de cada evento, feito por cada jovem"
+    ],
+    "certa": 0,
+    "explica": "O gosto, para Bourdieu, sai de disposições aprendidas e do volume e tipo de capital da família. Dizer que é só gosto individual é justamente a ideia que A distinção quer desmontar.",
+    "passo": "soc-contemp-8"
+   },
+   {
+    "q": "Uma empresa mede a produtividade a cada hora, ranqueia os funcionários e premia quem se aproxima da meta. Que noção de Foucault isso ilustra?",
+    "opcoes": [
+     "Disciplina: vigilância, norma e exame que produzem condutas",
+     "Suplício, a punição pública e exemplar aplicada ao corpo do condenado",
+     "Poder soberano, que só proíbe e castiga",
+     "Ideologia, que esconde a exploração com ideias falsas sobre o mérito"
+    ],
+    "certa": 0,
+    "explica": "Medir, comparar com uma norma e premiar é o poder disciplinar, que produz comportamentos. O poder soberano só proíbe e castiga; aqui o poder molda a conduta todos os dias.",
+    "passo": "soc-contemp-9"
+   }
+  ]
+ },
+ "soc-quanti": {
+  "cartas": [
+   {
+    "f": "Pergunta descritiva e pergunta causal",
+    "v": "'Quanto ganham' descreve; 'por que ganham' pede causa. Cada uma pede um tipo diferente de prova.",
+    "passo": "soc-quanti-1"
+   },
+   {
+    "f": "O que uma hipótese causal precisa ter?",
+    "v": "Um mecanismo, uma comparação e uma resposta para a possibilidade de a causa correr ao contrário.",
+    "passo": "soc-quanti-1"
+   },
+   {
+    "f": "Validade",
+    "v": "Se o indicador mede de fato o conceito que se quer medir.",
+    "passo": "soc-quanti-2"
+   },
+   {
+    "f": "Confiabilidade",
+    "v": "Se o indicador repete o resultado nas mesmas condições.",
+    "passo": "soc-quanti-2"
+   },
+   {
+    "f": "Por que uma amostra probabilística pequena vence uma enquete enorme de voluntários?",
+    "v": "Porque todos têm chance conhecida de entrar na amostra. Na enquete, quem responde se escolhe, e isso distorce o resultado de modo que o tamanho não corrige.",
+    "passo": "soc-quanti-3"
+   },
+   {
+    "f": "O que faz parte do resultado de uma pesquisa por amostra, além dos números?",
+    "v": "O plano amostral, os pesos e a não resposta.",
+    "passo": "soc-quanti-3"
+   },
+   {
+    "f": "Pergunta dupla",
+    "v": "Pergunta que trata de duas coisas ao mesmo tempo, como 'confia no governo e no Congresso?'. A resposta não diz a qual delas se refere.",
+    "passo": "soc-quanti-4"
+   },
+   {
+    "f": "Média e mediana na renda",
+    "v": "A média sobe com poucos valores muito altos. A mediana, o valor do meio, quase não se move.",
+    "passo": "soc-quanti-5"
+   },
+   {
+    "f": "Como ler uma tabela cruzada",
+    "v": "Compare percentuais calculados dentro de cada grupo. Ao controlar por uma terceira variável, a relação pode sumir, crescer ou trocar de sinal.",
+    "passo": "soc-quanti-6"
+   },
+   {
+    "f": "O que o valor p não diz",
+    "v": "Não mede o tamanho do efeito nem a chance de a hipótese ser verdadeira.",
+    "passo": "soc-quanti-7"
+   },
+   {
+    "f": "Inclinação da reta de regressão",
+    "v": "Quanto Y muda, em média, quando X aumenta uma unidade. Os resíduos mostram os casos que a reta explica mal.",
+    "passo": "soc-quanti-8"
+   },
+   {
+    "f": "Coeficiente numa regressão múltipla",
+    "v": "A relação de uma variável com Y mantendo constantes as outras do modelo. Tamanho, unidade, erro padrão e o que ficou de fora importam mais que os asteriscos.",
+    "passo": "soc-quanti-9"
+   },
+   {
+    "f": "Confundidor num diagrama causal",
+    "v": "Variável que afeta a causa e o efeito ao mesmo tempo. Deve ser controlada para fechar o caminho alternativo.",
+    "passo": "soc-quanti-10"
+   },
+   {
+    "f": "Comparação antes e depois com grupo não afetado",
+    "v": "Compara a mudança no grupo afetado com a do grupo não afetado. Só vale se for defensável que os dois teriam tendências parecidas sem a intervenção.",
+    "passo": "soc-quanti-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Manchete: 'Cidades com mais academias têm menos obesidade'. Qual explicação alternativa ameaça a leitura causal?",
+    "opcoes": [
+     "A amostra de cidades pode ser grande demais",
+     "O número de academias pode ter crescido ao longo dos anos",
+     "Renda mais alta pode trazer mais academias e menos obesidade",
+     "A obesidade pode ser medida em quilos ou pelo IMC"
+    ],
+    "certa": 2,
+    "explica": "Uma terceira variável que afeta as duas cria a associação sem que academias causem nada. O crescimento das academias no tempo não explica por que as cidades diferem entre si.",
+    "passo": "soc-quanti-1"
+   },
+   {
+    "q": "Uma balança marca sempre 2 kg a mais que o peso real. Ela é",
+    "opcoes": [
+     "nem confiável nem válida",
+     "válida, mas pouco confiável",
+     "confiável, mas não válida",
+     "confiável e válida"
+    ],
+    "certa": 2,
+    "explica": "Ela repete o mesmo resultado (confiável), mas não mede o peso real (não válida). Errar sempre do mesmo jeito é falta de validade, não de confiabilidade.",
+    "passo": "soc-quanti-2"
+   },
+   {
+    "q": "Qual dá a melhor estimativa da intenção de voto no país?",
+    "opcoes": [
+     "Enquete on-line com 500 mil votos voluntários",
+     "Amostra probabilística de 2.000 pessoas, com pesos",
+     "Entrevistas com 10 mil pessoas num shopping",
+     "Pesquisa com todos os seguidores de um canal de notícias"
+    ],
+    "certa": 1,
+    "explica": "Na amostra probabilística, cada pessoa tem chance conhecida de entrar, e o erro pode ser calculado. Na enquete, quem responde se escolhe, e meio milhão de respostas não corrige esse viés.",
+    "passo": "soc-quanti-3"
+   },
+   {
+    "q": "Qual é o problema da pergunta 'Você confia no governo e no Congresso?'",
+    "opcoes": [
+     "É fechada demais",
+     "É carregada",
+     "É vaga por não definir confiança",
+     "É dupla"
+    ],
+    "certa": 3,
+    "explica": "Ela pergunta sobre duas instituições de uma vez, e quem confia em uma e não na outra não sabe o que responder. Não há palavra que empurre a resposta, então não é carregada.",
+    "passo": "soc-quanti-4"
+   },
+   {
+    "q": "As rendas anuais de cinco pessoas, em mil reais, são 1, 2, 2, 3 e 92. Quais são a média e a mediana?",
+    "opcoes": [
+     "Média 20, mediana 2,5",
+     "Média 2, mediana 2",
+     "Média 20, mediana 2",
+     "Média 2, mediana 20"
+    ],
+    "certa": 2,
+    "explica": "A soma é 100, e a média, 100/5 = 20; a mediana é o valor do meio, 2. Um único valor alto puxa a média e quase não mexe na mediana.",
+    "passo": "soc-quanti-5"
+   },
+   {
+    "q": "Em cada um de dois hospitais, a taxa de recuperação com o tratamento A é maior que com o B. No total dos dois hospitais, B parece melhor. Como é possível?",
+    "opcoes": [
+     "Houve erro de conta, porque o total precisa seguir o que ocorre em cada grupo",
+     "As amostras eram pequenas demais",
+     "B é de fato melhor, e as tabelas separadas por hospital enganam quem as lê",
+     "A foi mais usado no hospital de casos graves, e a composição muda o total"
+    ],
+    "certa": 3,
+    "explica": "Quando a terceira variável (gravidade, via hospital) se distribui de forma desigual, a relação no total pode trocar de sinal. Não há erro de conta: é o efeito da composição dos grupos.",
+    "passo": "soc-quanti-6"
+   },
+   {
+    "q": "Uma pesquisa com 1.200 pessoas dá 52%, e outra, com 800, dá 48%. Usando margem de 95% ≈ 1/√n, o que a manchete pode dizer?",
+    "opcoes": [
+     "A segunda pesquisa não vale, porque tem amostra menor",
+     "A opinião caiu 4 pontos",
+     "A opinião caiu, porque cada margem (cerca de 3 pontos) é menor que 4",
+     "Os números não permitem afirmar que as duas medições diferem"
+    ],
+    "certa": 3,
+    "explica": "As margens são cerca de 2,9 e 3,5 pontos, e a da diferença fica perto de √(2,9² + 3,5²) ≈ 4,5, maior que os 4 pontos observados. Comparar a diferença com cada margem isolada subestima a incerteza.",
+    "passo": "soc-quanti-7"
+   },
+   {
+    "q": "Um estudo com 1 milhão de pessoas encontra p < 0,001 para um efeito de 0,1% na renda. O que concluir?",
+    "opcoes": [
+     "O resultado não vale, porque com amostra grande demais tudo vira significativo",
+     "O efeito é grande, porque p é minúsculo",
+     "Os dados são pouco compatíveis com efeito zero, mas o efeito é pequeno",
+     "Há 99,9% de chance de que o efeito exista e a hipótese do estudo seja verdadeira"
+    ],
+    "certa": 2,
+    "explica": "Com amostra enorme, até efeitos mínimos dão p baixo; o valor p não mede tamanho. Também não é a probabilidade de a hipótese ser verdadeira.",
+    "passo": "soc-quanti-7"
+   },
+   {
+    "q": "Uma reta por estados dá: informalidade (%) = 20 + 50 × Gini. Como ler a inclinação?",
+    "opcoes": [
+     "Gini 0,1 maior se associa, em média, a 5 pontos a mais de informalidade",
+     "Um aumento de 0,01 no Gini aumenta a informalidade em 50 pontos",
+     "Cada ponto de informalidade aumenta o Gini em 50",
+     "Estados com Gini 0 têm 50% de informalidade"
+    ],
+    "certa": 0,
+    "explica": "O Gini vai de 0 a 1, então 0,1 a mais vezes 50 dá 5 pontos. A última opção confunde inclinação com intercepto, que é 20.",
+    "passo": "soc-quanti-8"
+   },
+   {
+    "q": "Você quer o efeito da escolaridade na renda, e a origem familiar afeta as duas. O que fazer com a origem no modelo?",
+    "opcoes": [
+     "Deixar de fora, porque não é a variável de interesse",
+     "Usá-la como variável dependente",
+     "Controlar também a ocupação, que fica entre escolaridade e renda",
+     "Controlá-la, porque é um confundidor da relação"
+    ],
+    "certa": 3,
+    "explica": "A origem afeta causa e efeito, e deixá-la fora mistura seu efeito com o da escolaridade. Controlar a ocupação, que está no caminho entre as duas, apagaria parte do efeito que se quer medir.",
+    "passo": "soc-quanti-10"
+   }
+  ]
+ },
+ "soc-quali": {
+  "cartas": [
+   {
+    "f": "O que poucos casos estudados a fundo mostram",
+    "v": "Processos, significados e mecanismos.",
+    "passo": "soc-quali-1"
+   },
+   {
+    "f": "Erro comum na pesquisa qualitativa",
+    "v": "Tentar dizer com que frequência algo ocorre no país a partir de poucos casos.",
+    "passo": "soc-quali-1"
+   },
+   {
+    "f": "O que Becker sugere ao escolher casos?",
+    "v": "Procurar de propósito o caso que derrubaria a ideia. A indução analítica transforma isso num procedimento.",
+    "passo": "soc-quali-2"
+   },
+   {
+    "f": "O que se decide antes do primeiro contato no campo?",
+    "v": "Consentimento, sigilo e risco para os participantes.",
+    "passo": "soc-quali-3"
+   },
+   {
+    "f": "Resolução 510, de 2016",
+    "v": "Norma brasileira de ética para pesquisa em ciências humanas e sociais. Lista os casos que dispensam avaliação do sistema CEP/Conep, como o uso de informações de acesso público.",
+    "passo": "soc-quali-3"
+   },
+   {
+    "f": "O que o diário de campo separa?",
+    "v": "O que foi visto, o que foi dito e o que o pesquisador achou.",
+    "passo": "soc-quali-4"
+   },
+   {
+    "f": "Por que a nota de campo vem no mesmo dia?",
+    "v": "Porque a memória apaga detalhes em poucas horas.",
+    "passo": "soc-quali-4"
+   },
+   {
+    "f": "O informante de Whyte em Boston",
+    "v": "Abriu portas no bairro e também moldou o que Whyte viu. Posição, gênero, classe e acaso entram na explicação do que se conseguiu saber.",
+    "passo": "soc-quali-5"
+   },
+   {
+    "f": "O que uma boa entrevista pede?",
+    "v": "Histórias e exemplos concretos. Também deixa o entrevistado discordar da pergunta.",
+    "passo": "soc-quali-6"
+   },
+   {
+    "f": "Para que serve um grupo focal?",
+    "v": "Para observar como as pessoas discutem entre si, um dado que a entrevista individual não produz.",
+    "passo": "soc-quali-6"
+   },
+   {
+    "f": "Codificar uma entrevista",
+    "v": "Dar um nome curto a cada trecho e reunir trechos parecidos em temas. O tema diz algo sobre a pergunta; 'família' sozinho é só um assunto.",
+    "passo": "soc-quali-7"
+   },
+   {
+    "f": "Teorização enraizada",
+    "v": "Coleta e análise andam juntas, e cada comparação refina a categoria. O risco é achar nos dados só o que já se esperava.",
+    "passo": "soc-quali-8"
+   },
+   {
+    "f": "Quando cruzar fontes aumenta a confiança?",
+    "v": "Quando os erros de cada fonte são diferentes. Documentos também foram feitos por alguém, para alguém, com um fim.",
+    "passo": "soc-quali-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Qual pergunta sobre entregadores de aplicativo pede pesquisa qualitativa, e não uma amostra nacional?",
+    "opcoes": [
+     "Quantos entregadores têm outro emprego?",
+     "Que proporção dos entregadores trabalha mais de 10 horas por dia, sete dias por semana?",
+     "A renda média dos entregadores caiu no último ano em relação à inflação?",
+     "Como os entregadores decidem aceitar corridas e que sentido dão a isso?"
+    ],
+    "certa": 3,
+    "explica": "Processos de decisão e significados são o que poucos casos a fundo mostram bem. As outras perguntas pedem frequências na população, que só uma amostra responde.",
+    "passo": "soc-quali-1"
+   },
+   {
+    "q": "Depois de 20 entrevistas, uma pesquisadora escreve que '70% dos entregadores odeiam o aplicativo'. Qual é o problema?",
+    "opcoes": [
+     "Usar poucos casos para estimar uma frequência na população",
+     "Entrevistas não servem para estudar entregadores",
+     "Ela deveria ter usado grupo focal",
+     "Vinte entrevistas são demais; bastariam cinco"
+    ],
+    "certa": 0,
+    "explica": "Vinte casos não sustentam uma porcentagem para todos os entregadores. As entrevistas servem, sim, mas para mostrar processos e sentidos, não frequências.",
+    "passo": "soc-quali-1"
+   },
+   {
+    "q": "Na indução analítica, o que fazer quando aparece um caso que contraria a hipótese?",
+    "opcoes": [
+     "Reformular a hipótese ou redefinir o fenômeno para cobrir o caso",
+     "Publicar o estudo sem o caso",
+     "Aumentar a amostra até que o caso contrário pese pouco no resultado",
+     "Descartar o caso como exceção que não altera o padrão já encontrado"
+    ],
+    "certa": 0,
+    "explica": "O procedimento usa o caso contrário para corrigir a explicação. Aumentar a amostra trata o caso como ruído estatístico, o que contraria a lógica da indução analítica.",
+    "passo": "soc-quali-2"
+   },
+   {
+    "q": "Pela Resolução 510/2016, qual estudo tende a dispensar avaliação do sistema CEP/Conep?",
+    "opcoes": [
+     "Grupos focais com vítimas de violência doméstica",
+     "Entrevistas gravadas com moradores de rua que podem ser identificados",
+     "Análise de atas públicas de câmaras municipais",
+     "Observação numa escola, com fotos dos alunos no recreio"
+    ],
+    "certa": 2,
+    "explica": "A resolução dispensa pesquisas que usam informações de acesso público. As outras envolvem pessoas identificáveis ou vulneráveis e pedem avaliação.",
+    "passo": "soc-quali-3"
+   },
+   {
+    "q": "Ao anotar uma sessão de câmara municipal em três colunas (cena, fala, interpretação), qual registro vai na coluna de interpretação?",
+    "opcoes": [
+     "O vereador falou por 12 minutos",
+     "'Isso é um absurdo', disse a vereadora",
+     "O presidente da câmara parecia nervoso com a plateia",
+     "Três pessoas saíram da plateia durante a votação do projeto"
+    ],
+    "certa": 2,
+    "explica": "'Parecia nervoso' é uma leitura do pesquisador, não algo visto ou dito. A frase entre aspas é fala, e as outras são cena.",
+    "passo": "soc-quali-4"
+   },
+   {
+    "q": "O informante de Whyte abriu portas no bairro. Que efeito isso teve sobre os dados?",
+    "opcoes": [
+     "Nenhum, porque Whyte conferia tudo sozinho com outros moradores",
+     "Tornou os dados representativos de todo o bairro e de Boston",
+     "Invalidou o estudo",
+     "Ampliou o acesso e também filtrou o que ele viu"
+    ],
+    "certa": 3,
+    "explica": "O informante deu acesso e, ao mesmo tempo, filtrou o que Whyte podia ver. Isso não invalida o estudo: entra na explicação do que se conseguiu saber.",
+    "passo": "soc-quali-5"
+   },
+   {
+    "q": "Qual pergunta de entrevista é melhor para obter um relato concreto?",
+    "opcoes": [
+     "Você concorda que o trabalho de vocês é precário?",
+     "Me conte como foi seu último dia de trabalho",
+     "Você trabalha muito?",
+     "Por que o aplicativo explora vocês?"
+    ],
+    "certa": 1,
+    "explica": "Ela pede uma história com detalhes e não sugere a resposta. 'Você concorda que é precário?' induz o entrevistado e convida um sim.",
+    "passo": "soc-quali-6"
+   },
+   {
+    "q": "O que um grupo focal permite que a entrevista individual não permite?",
+    "opcoes": [
+     "Garantir mais sigilo aos participantes, que falam menos de si mesmos",
+     "Observar como as pessoas discutem e formam opiniões entre si",
+     "Eliminar a influência do pesquisador",
+     "Ouvir mais gente em menos tempo, como se o grupo fosse uma amostra"
+    ],
+    "certa": 1,
+    "explica": "O dado próprio do grupo focal é a interação entre os participantes. Tratá-lo como amostra rápida é um erro: os participantes não representam a população.",
+    "passo": "soc-quali-6"
+   },
+   {
+    "q": "Ao codificar uma entrevista sobre desemprego, qual destes é um tema, e não só um assunto?",
+    "opcoes": [
+     "Família, o assunto mais citado ao longo de toda a entrevista",
+     "A família como substituta da proteção do Estado",
+     "Infância",
+     "Trabalho"
+    ],
+    "certa": 1,
+    "explica": "O tema diz algo sobre a pergunta de pesquisa. 'Família' sozinho só nomeia o assunto do trecho.",
+    "passo": "soc-quali-7"
+   },
+   {
+    "q": "Uma lei, uma entrevista e uma série estatística apontam para a mesma conclusão. Quando isso aumenta a confiança?",
+    "opcoes": [
+     "Quando os erros típicos de cada fonte são diferentes",
+     "Quando a fonte principal é oficial",
+     "Sempre, porque três fontes valem mais que uma",
+     "Quando as três foram produzidas pelo mesmo órgão"
+    ],
+    "certa": 0,
+    "explica": "Fontes com erros diferentes dificilmente concordam por acaso. Se as três vêm do mesmo órgão, podem repetir o mesmo viés, e a concordância prova pouco.",
+    "passo": "soc-quali-9"
+   }
+  ]
+ },
+ "soc-antropologia": {
+  "cartas": [
+   {
+    "f": "A escada evolucionista do século XIX",
+    "v": "Ideia de que os povos estão em degraus de uma única escada de progresso, que termina na Europa.",
+    "passo": "soc-antropologia-1"
+   },
+   {
+    "f": "O que Boas propõe contra o evolucionismo?",
+    "v": "Estudar cada cultura em sua própria história. Ele também separa cultura de raça.",
+    "passo": "soc-antropologia-1"
+   },
+   {
+    "f": "O trabalho de campo segundo Malinowski",
+    "v": "Convivência longa, domínio da língua e registro do cotidiano.",
+    "passo": "soc-antropologia-2"
+   },
+   {
+    "f": "O que o diário de Malinowski expôs?",
+    "v": "Desprezo e tédio que o livro não mostra. Isso abriu um debate sobre a autoridade do etnógrafo.",
+    "passo": "soc-antropologia-2"
+   },
+   {
+    "f": "As três obrigações da dádiva (Mauss)",
+    "v": "Dar, receber e retribuir. A troca junta interesse e generosidade, economia e aliança.",
+    "passo": "soc-antropologia-3"
+   },
+   {
+    "f": "Descendência, aliança e residência",
+    "v": "Três regras de parentesco: de quem se descende, com quem se casa e onde o casal mora. Variam entre sociedades.",
+    "passo": "soc-antropologia-4"
+   },
+   {
+    "f": "Lévi-Strauss e o parentesco",
+    "v": "Põe a troca entre grupos no centro do parentesco. Estudos posteriores dão mais peso ao cuidado e ao convívio.",
+    "passo": "soc-antropologia-4"
+   },
+   {
+    "f": "Ordem política sem Estado",
+    "v": "Linhagens, conselhos e chefes sem poder de coerção resolvem conflitos e tomam decisões. Ordem e Estado são coisas distintas.",
+    "passo": "soc-antropologia-5"
+   },
+   {
+    "f": "O que a bruxaria explica entre os Azande?",
+    "v": "Por que o infortúnio atingiu aquela pessoa naquele momento. A causa física não é negada.",
+    "passo": "soc-antropologia-6"
+   },
+   {
+    "f": "Ritos de passagem",
+    "v": "Van Gennep separa três fases: separação, margem e agregação. Turner se interessa pela margem, em que as posições ficam suspensas.",
+    "passo": "soc-antropologia-7"
+   },
+   {
+    "f": "Onde está o sentido do mito, para Lévi-Strauss?",
+    "v": "Nas relações entre as partes e entre as versões. Críticos perguntam se a oposição está no mito ou no analista.",
+    "passo": "soc-antropologia-8"
+   },
+   {
+    "f": "Descrição densa (Geertz)",
+    "v": "Descrição que separa um piscar de olhos de um tique pelo sentido da ação. A objeção é que faltam critérios para decidir entre duas boas interpretações.",
+    "passo": "soc-antropologia-9"
+   },
+   {
+    "f": "Perspectivismo",
+    "v": "Corrente que leva a sério as teorias indígenas sobre humanos e não humanos. É uma das respostas à crítica do passado colonial da disciplina.",
+    "passo": "soc-antropologia-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um texto diz que um povo indígena 'ainda não chegou' à agricultura intensiva. Qual crítica de Boas se aplica?",
+    "opcoes": [
+     "Supõe uma escada única de evolução e ignora a história daquela cultura",
+     "Ignora que a técnica agrícola de cada povo depende de sua capacidade racial",
+     "Esquece que todas as culturas são iguais em tudo",
+     "Usa dados demais e teoria de menos"
+    ],
+    "certa": 0,
+    "explica": "'Ainda não chegou' supõe um caminho único que todos percorrem. Boas não diz que as culturas são iguais em tudo; diz que cada uma tem sua história e não pode ser posta num degrau.",
+    "passo": "soc-antropologia-1"
+   },
+   {
+    "q": "Para Lévi-Strauss, onde está o sentido de um mito?",
+    "opcoes": [
+     "Nas relações entre as partes e entre as versões",
+     "Na intenção de quem o narra",
+     "No acontecimento histórico que o mito deforma",
+     "Na versão mais antiga, que seria a autêntica"
+    ],
+    "certa": 0,
+    "explica": "A análise estrutural junta todas as versões e procura oposições entre os elementos. Buscar a versão original é o que ela recusa: nenhuma versão é a verdadeira.",
+    "passo": "soc-antropologia-8"
+   },
+   {
+    "q": "Num estudo sobre uma feira livre, o que só uma convivência longa mostraria?",
+    "opcoes": [
+     "O número de barracas",
+     "A lei municipal sobre feiras",
+     "As regras implícitas de fiado, de lugar e de confiança",
+     "O preço médio do tomate e a variação dele ao longo do ano"
+    ],
+    "certa": 2,
+    "explica": "Regras que ninguém escreve só aparecem com tempo de convívio e observação do cotidiano. Preço, número de barracas e lei podem ser obtidos numa visita ou num documento.",
+    "passo": "soc-antropologia-2"
+   },
+   {
+    "q": "Que debate a publicação do diário de Malinowski abriu?",
+    "opcoes": [
+     "Sobre a veracidade dos dados do circuito de trocas",
+     "Sobre a autoridade do etnógrafo e o que o texto final esconde",
+     "Sobre a necessidade de aprender a língua nativa",
+     "Sobre o uso de questionários na antropologia"
+    ],
+    "certa": 1,
+    "explica": "O diário mostrou desprezo e tédio ausentes do livro e pôs em questão a imagem do etnógrafo que tudo vê. Aprender a língua já era defendido por Malinowski e não estava em disputa.",
+    "passo": "soc-antropologia-2"
+   },
+   {
+    "q": "Num casamento, um convidado dá um presente muito mais caro que o que recebeu no casamento dele. Na lógica de Mauss, o efeito é",
+    "opcoes": [
+     "criar uma nova obrigação e afirmar posição na relação",
+     "um ato puramente desinteressado, sem expectativa de volta",
+     "encerrar a relação, já que a dívida antiga foi paga com sobra",
+     "uma compra, com preço combinado"
+    ],
+    "certa": 0,
+    "explica": "Dar mais do que se recebeu cria obrigação do outro lado e marca prestígio. A troca não encerra a relação: a mantém viva.",
+    "passo": "soc-antropologia-3"
+   },
+   {
+    "q": "Numa sociedade, os filhos pertencem ao grupo da mãe e o casal mora com a família do marido. Que regras estão em jogo?",
+    "opcoes": [
+     "Descendência matrilinear e residência matrilocal",
+     "Descendência matrilinear e residência patrilocal",
+     "Descendência bilateral e residência neolocal do casal",
+     "Descendência patrilinear e residência matrilocal"
+    ],
+    "certa": 1,
+    "explica": "Pertencer ao grupo da mãe é descendência matrilinear; morar com a família do marido é residência patrilocal. As regras são independentes, e confundir uma com a outra é o erro mais comum.",
+    "passo": "soc-antropologia-4"
+   },
+   {
+    "q": "Um celeiro cai e fere quem estava sentado embaixo. Os Azande sabem que cupins roeram as vigas. O que a bruxaria explica?",
+    "opcoes": [
+     "Por que caiu justo quando aquelas pessoas estavam ali",
+     "Por que as vigas cederam",
+     "Por que há cupins na região e como eles roem a madeira das vigas",
+     "Nada, porque os Azande rejeitam a causa física da queda"
+    ],
+    "certa": 0,
+    "explica": "A bruxaria responde ao 'por que comigo, por que agora', sem negar os cupins. A causa física e a mística respondem a perguntas diferentes.",
+    "passo": "soc-antropologia-6"
+   },
+   {
+    "q": "O que sociedades com chefes sem poder de coerção mostram?",
+    "opcoes": [
+     "Que não têm conflitos",
+     "Que ordem e Estado são coisas distintas",
+     "Que vivem em desordem permanente",
+     "Que estão num estágio anterior ao Estado"
+    ],
+    "certa": 1,
+    "explica": "Linhagens e conselhos resolvem conflitos sem governo central. Ler essas sociedades como estágio anterior ao Estado repete a escada evolucionista.",
+    "passo": "soc-antropologia-5"
+   },
+   {
+    "q": "Numa formatura, há um momento em que os formandos, de beca e todos iguais, já não são alunos e ainda não receberam o diploma. Que fase é essa?",
+    "opcoes": [
+     "Margem, a fase liminar de Van Gennep",
+     "Instituição, a consagração da nova posição",
+     "Agregação, a entrada na condição de formado",
+     "Separação, a saída da condição de aluno"
+    ],
+    "certa": 0,
+    "explica": "É a fase intermediária de Van Gennep, em que as posições ficam suspensas; Turner desenvolveu essa ideia como liminaridade. A separação é a saída da condição anterior, e a agregação, a entrada na nova.",
+    "passo": "soc-antropologia-7"
+   },
+   {
+    "q": "Por que Geertz distingue um piscar de olhos de um tique?",
+    "opcoes": [
+     "Porque um dura mais que o outro, e essa duração pode ser medida pelo observador",
+     "Porque só um pode ser medido",
+     "Porque o tique é um sinal cultural e a piscadela, um reflexo biológico involuntário",
+     "Porque o movimento é igual e só o sentido, num código compartilhado, os separa"
+    ],
+    "certa": 3,
+    "explica": "A descrição só de movimentos não separa os dois; é preciso interpretar o sentido. A terceira opção inverte os termos: o tique é involuntário, e a piscadela, um sinal.",
+    "passo": "soc-antropologia-9"
+   }
+  ]
+ },
+ "soc-politica": {
+  "cartas": [
+   {
+    "f": "Pergunta normativa e pergunta empírica",
+    "v": "A normativa pergunta o que deveria ser; a empírica, o que é e por quê. Separá-las evita confundir o que se deseja com o que se observa.",
+    "passo": "soc-politica-1"
+   },
+   {
+    "f": "Como, para Tilly, a guerra produziu os Estados europeus?",
+    "v": "A guerra exigiu impostos, exércitos e burocracia para cobrá-los. Assim surgiu o aparelho do Estado.",
+    "passo": "soc-politica-2"
+   },
+   {
+    "f": "Capital e coerção em Tilly",
+    "v": "O caminho variou conforme a região tinha mais cidades e capital mercantil ou mais senhores e coerção. Daí trajetórias distintas de formação do Estado.",
+    "passo": "soc-politica-2"
+   },
+   {
+    "f": "Pluralistas, teóricos das elites e marxistas",
+    "v": "Pluralistas veem vários grupos disputando decisões; teóricos das elites, uma minoria estável no comando. Marxistas veem um Estado preso aos interesses do capital.",
+    "passo": "soc-politica-3"
+   },
+   {
+    "f": "As duas dimensões de Dahl",
+    "v": "Contestação: o direito de se opor ao governo. Inclusão: a parcela da população que participa.",
+    "passo": "soc-politica-4"
+   },
+   {
+    "f": "Parlamentarismo e presidencialismo",
+    "v": "No parlamentarismo, o governo depende da maioria no parlamento. No presidencialismo, executivo e legislativo têm mandatos separados.",
+    "passo": "soc-politica-5"
+   },
+   {
+    "f": "Linz e seus críticos",
+    "v": "Linz via risco no presidencialismo. Pesquisas posteriores deram mais peso aos poderes do presidente e ao sistema partidário.",
+    "passo": "soc-politica-5"
+   },
+   {
+    "f": "Efeito da regra eleitoral",
+    "v": "O voto majoritário favorece poucos partidos e governos claros. O proporcional favorece mais partidos e coalizões.",
+    "passo": "soc-politica-6"
+   },
+   {
+    "f": "Presidencialismo de coalizão segundo Figueiredo e Limongi",
+    "v": "Os poderes de agenda do presidente e o controle dos líderes sobre as bancadas dão ao Executivo alta taxa de aprovação. Isso contesta a ideia de paralisia.",
+    "passo": "soc-politica-7"
+   },
+   {
+    "f": "Putnam e a crítica a ele",
+    "v": "Putnam liga o bom desempenho dos governos regionais italianos a redes de associação e confiança. Críticos lembram que a confiança também pode ser efeito de boas instituições.",
+    "passo": "soc-politica-8"
+   },
+   {
+    "f": "Fases de uma política pública",
+    "v": "Agenda, formulação, implementação e avaliação. Em cada fase o resultado pode mudar.",
+    "passo": "soc-politica-9"
+   },
+   {
+    "f": "Federalismo brasileiro nas políticas públicas",
+    "v": "A União define regras e financia boa parte do que estados e municípios executam.",
+    "passo": "soc-politica-9"
+   },
+   {
+    "f": "O que testa uma democracia além da eleição?",
+    "v": "Accountability, Estado de direito e alternância no poder. A pesquisa recente compara erosões graduais em vários países.",
+    "passo": "soc-politica-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Qual é uma pergunta empírica sobre a reforma tributária?",
+    "opcoes": [
+     "É justo isentar a cesta básica?",
+     "O Estado deveria arrecadar menos?",
+     "Quanto muda a carga de impostos dos 10% mais pobres?",
+     "A reforma deve taxar mais os ricos?"
+    ],
+    "certa": 2,
+    "explica": "Ela pode ser respondida com dados, qualquer que seja a opinião de quem pergunta. As outras pedem um juízo sobre o que é desejável ou justo.",
+    "passo": "soc-politica-1"
+   },
+   {
+    "q": "Por que, para Tilly, a guerra produziu Estados na Europa?",
+    "opcoes": [
+     "Porque destruiu as cidades comerciais",
+     "Porque exigiu impostos, exércitos e burocracia para cobrá-los",
+     "Porque gerou constituições democráticas",
+     "Porque unificou culturas por meio do nacionalismo"
+    ],
+    "certa": 1,
+    "explica": "Preparar a guerra obrigou os governantes a cobrar recursos de forma regular, e o aparelho de cobrança virou Estado. O nacionalismo não é o mecanismo central do argumento.",
+    "passo": "soc-politica-2"
+   },
+   {
+    "q": "Regiões com mais associações têm governos regionais melhores. Que objeção os críticos fazem a Putnam?",
+    "opcoes": [
+     "Não há correlação entre associações e desempenho dos governos",
+     "A confiança pode ser efeito de boas instituições",
+     "As associações reduzem a confiança",
+     "O desempenho de governos regionais não pode ser medido com dados"
+    ],
+    "certa": 1,
+    "explica": "A correlação existe, mas a direção da causa está em disputa. A objeção não nega a associação: questiona qual lado causa o outro.",
+    "passo": "soc-politica-8"
+   },
+   {
+    "q": "Qual achado favoreceria a visão pluralista?",
+    "opcoes": [
+     "Grupos diferentes vencem em áreas diferentes, e nenhum vence sempre",
+     "As decisões sempre favorecem a acumulação de capital, quem quer que governe",
+     "Uma minoria estável vence em todas as áreas de decisão",
+     "Os eleitores não sabem o nome dos seus deputados"
+    ],
+    "certa": 0,
+    "explica": "O pluralismo prevê poder disperso entre grupos que ganham e perdem conforme o tema. A minoria que vence sempre é a prova que a teoria das elites procura.",
+    "passo": "soc-politica-3"
+   },
+   {
+    "q": "Um país tem eleições livres e competitivas, mas só homens proprietários votam. Na classificação de Dahl, ele é",
+    "opcoes": [
+     "uma poliarquia",
+     "uma hegemonia fechada",
+     "uma hegemonia inclusiva",
+     "uma oligarquia competitiva"
+    ],
+    "certa": 3,
+    "explica": "Há muita contestação e pouca inclusão, a combinação da oligarquia competitiva. Seria poliarquia se as duas dimensões fossem altas.",
+    "passo": "soc-politica-4"
+   },
+   {
+    "q": "Num impasse orçamentário, a maioria do parlamento retira o apoio ao governo. Em qual sistema o governo cai, e por quê?",
+    "opcoes": [
+     "Em nenhum; o impasse dura até a próxima eleição",
+     "Nos dois sistemas",
+     "No parlamentarismo, porque o governo depende da maioria",
+     "No presidencialismo, porque o Congresso pode votar desconfiança"
+    ],
+    "certa": 2,
+    "explica": "No parlamentarismo, perder a maioria derruba o governo. No presidencialismo os mandatos são separados, e o impasse não derruba o presidente por si só.",
+    "passo": "soc-politica-5"
+   },
+   {
+    "q": "O que pesquisas posteriores a Linz encontraram sobre o presidencialismo?",
+    "opcoes": [
+     "Que os poderes do presidente e os partidos pesam mais que o tipo de regime",
+     "Que o parlamentarismo é sempre instável, com quedas frequentes de gabinete",
+     "Que ele sempre leva a golpe quando o presidente perde a maioria no Congresso",
+     "Que o tipo de regime não tem efeito algum sobre a estabilidade democrática"
+    ],
+    "certa": 0,
+    "explica": "A pesquisa deslocou o foco para como o regime é desenhado e para os partidos. Ela não diz que o regime é irrelevante, só que ele não explica tudo sozinho.",
+    "passo": "soc-politica-5"
+   },
+   {
+    "q": "Dez cadeiras são distribuídas pelo método D'Hondt entre quatro partidos com 42%, 28%, 18% e 12% dos votos. Qual é o resultado?",
+    "opcoes": [
+     "4, 3, 2 e 1",
+     "5, 3, 1 e 1",
+     "4, 4, 1 e 1",
+     "5, 3, 2 e 0"
+    ],
+    "certa": 0,
+    "explica": "Dividindo os votos por 1, 2, 3..., os dez maiores quocientes são 42, 28, 21, 18, 14, 14, 12, 10,5, 9,3 e 9, o que dá 4, 3, 2 e 1. O último lugar vai para o 9 do terceiro partido, à frente do 8,4 do primeiro.",
+    "passo": "soc-politica-6"
+   },
+   {
+    "q": "Com os mesmos votos espalhados igualmente por dez distritos de uma cadeira cada, por maioria simples, quantas cadeiras leva o partido de 42%?",
+    "opcoes": [
+     "6",
+     "5",
+     "4",
+     "10"
+    ],
+    "certa": 3,
+    "explica": "Ele tem mais votos em todos os distritos e vence os dez. É o caso extremo de como o voto majoritário favorece o maior partido.",
+    "passo": "soc-politica-6"
+   },
+   {
+    "q": "Segundo Figueiredo e Limongi, por que o Executivo brasileiro aprova a maior parte do que propõe?",
+    "opcoes": [
+     "Porque os deputados votam um a um conforme suas bases",
+     "Porque o presidente controla a agenda e os líderes controlam as bancadas",
+     "Porque o presidente costuma ter maioria de um só partido na Câmara e no Senado",
+     "Porque o Congresso não pode rejeitar nem emendar projetos enviados pelo Executivo"
+    ],
+    "certa": 1,
+    "explica": "O argumento é institucional: agenda do presidente e centralização nos líderes. A primeira opção é a visão de paralisia que o artigo contesta.",
+    "passo": "soc-politica-7"
+   }
+  ]
+ },
+ "soc-economia": {
+  "cartas": [
+   {
+    "f": "Duas portas de entrada da economia",
+    "v": "Os manuais começam pela escolha sob escassez e pelo custo de oportunidade. A economia política clássica e marxista começa pela produção e pela divisão do produto entre salários, lucros e impostos.",
+    "passo": "soc-economia-1"
+   },
+   {
+    "f": "Equilíbrio num mercado competitivo",
+    "v": "O preço tende ao ponto em que a quantidade oferecida iguala a procurada. Muda quando custos, renda ou gostos mudam.",
+    "passo": "soc-economia-2"
+   },
+   {
+    "f": "Elasticidade-preço da demanda",
+    "v": "Mede quanto a quantidade reage a uma mudança de preço. Também decide quem arca com um imposto.",
+    "passo": "soc-economia-2"
+   },
+   {
+    "f": "Preço e custo marginal nas estruturas de mercado",
+    "v": "Na concorrência perfeita, o preço iguala o custo marginal; no monopólio, fica acima dele. Na tradição de Marx e Schumpeter, a concorrência é um processo de inovação que tende a concentrar os mercados.",
+    "passo": "soc-economia-3"
+   },
+   {
+    "f": "Índice HHI",
+    "v": "Soma dos quadrados das participações de mercado das empresas. Quanto maior, mais concentrado o mercado.",
+    "passo": "soc-economia-3"
+   },
+   {
+    "f": "Repartição da renda: marginalistas e tradição clássica",
+    "v": "Para os marginalistas, cada fator recebe o valor do que acrescenta ao produto. Na tradição clássica e marxista, o preço é custo mais margem, e a divisão depende de poder de mercado e de barganha.",
+    "passo": "soc-economia-4"
+   },
+   {
+    "f": "As três óticas do PIB",
+    "v": "Soma do valor adicionado, soma das rendas e soma das despesas finais. As três contas precisam fechar.",
+    "passo": "soc-economia-5"
+   },
+   {
+    "f": "O que o PIB deixa de fora",
+    "v": "O trabalho doméstico não pago e o dano ambiental. Por isso não mede bem-estar.",
+    "passo": "soc-economia-5"
+   },
+   {
+    "f": "Keynes e o desemprego",
+    "v": "O desemprego persistente vem da falta de demanda, que o gasto público pode suprir com efeito multiplicado.",
+    "passo": "soc-economia-6"
+   },
+   {
+    "f": "Quem cria a maior parte do dinheiro?",
+    "v": "Os bancos, quando emprestam. O banco central age pelo preço do dinheiro, a taxa de juros; no Brasil, o Copom fixa a Selic para cumprir uma meta de inflação.",
+    "passo": "soc-economia-7"
+   },
+   {
+    "f": "Vantagem comparativa (Ricardo)",
+    "v": "Dois países ganham ao se especializar no que produzem com menor custo relativo, mesmo que um seja mais eficiente em tudo.",
+    "passo": "soc-economia-8"
+   },
+   {
+    "f": "A resposta de Prebisch e da Cepal",
+    "v": "Os preços dos produtos primários caem diante dos industriais. Sem indústria, o crescimento da periferia esbarra na falta de divisas.",
+    "passo": "soc-economia-8"
+   },
+   {
+    "f": "As duas leituras do II PND",
+    "v": "Para uns, uma resposta racional ao choque do petróleo que completou a indústria. Para outros, a origem da crise da dívida.",
+    "passo": "soc-economia-9"
+   },
+   {
+    "f": "Inflação inercial",
+    "v": "Com contratos indexados, a inflação passada se repete na seguinte. A ideia inspirou o Cruzado e o desenho do Real, com a URV.",
+    "passo": "soc-economia-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Uma pessoa estuda em tempo integral por um ano. Paga mensalidade de R$ 500 e deixa de ganhar um salário de R$ 1.500 por mês. Qual é o custo de oportunidade do ano?",
+    "opcoes": [
+     "R$ 6.000",
+     "R$ 12.000",
+     "R$ 24.000",
+     "R$ 18.000"
+    ],
+    "certa": 2,
+    "explica": "Somam-se o gasto e a renda que se deixou de ganhar: 12 × (500 + 1.500) = 24.000. Contar só a mensalidade (6.000) esquece o principal custo, a renda perdida.",
+    "passo": "soc-economia-1"
+   },
+   {
+    "q": "A tarifa de ônibus sobe de R$ 4 para R$ 5, e as passagens vendidas caem de 100 para 90. Pelo método do ponto médio, qual é a elasticidade e o que acontece com a receita?",
+    "opcoes": [
+     "Cerca de −0,47; demanda inelástica; a receita sobe",
+     "Cerca de −0,40; demanda inelástica; a receita da empresa cai",
+     "Cerca de −0,47; demanda inelástica; a receita cai",
+     "Cerca de −2,1; demanda elástica; a receita da empresa cai"
+    ],
+    "certa": 0,
+    "explica": "ΔQ/Q médio = −10/95 ≈ −10,5% e ΔP/P médio = 1/4,5 ≈ 22,2%, o que dá cerca de −0,47; a receita vai de 400 para 450. O −0,40 usa porcentagens sobre os valores iniciais, e não pelo ponto médio.",
+    "passo": "soc-economia-2"
+   },
+   {
+    "q": "Quem arca com a maior parte de um imposto sobre um bem de demanda muito inelástica?",
+    "opcoes": [
+     "Quem recolhe o imposto ao governo, qualquer que seja a elasticidade",
+     "Os vendedores",
+     "Os compradores",
+     "Compradores e vendedores, sempre em partes iguais"
+    ],
+    "certa": 2,
+    "explica": "Quem não consegue deixar de comprar absorve o aumento de preço. Quem recolhe o imposto não decide quem paga: a divisão depende das elasticidades.",
+    "passo": "soc-economia-2"
+   },
+   {
+    "q": "Qual é o HHI de um mercado com quatro empresas de 25% cada, e o de outro com 55%, 25%, 15% e 5%?",
+    "opcoes": [
+     "625 e 3.025",
+     "2.500 e 2.500",
+     "2.500 e 3.900",
+     "100 e 100"
+    ],
+    "certa": 2,
+    "explica": "No primeiro, 4 × 25² = 2.500; no segundo, 3.025 + 625 + 225 + 25 = 3.900. Somar as participações sem elevar ao quadrado dá 100 nos dois e esconde a concentração.",
+    "passo": "soc-economia-3"
+   },
+   {
+    "q": "Num monopólio, comparado à concorrência perfeita, o preço",
+    "opcoes": [
+     "iguala o custo marginal",
+     "sempre iguala o custo médio",
+     "fica acima do custo marginal",
+     "fica abaixo do custo marginal, por causa das economias de escala"
+    ],
+    "certa": 2,
+    "explica": "O monopolista restringe a quantidade e cobra acima do custo marginal. Preço igual ao custo marginal é o resultado da concorrência perfeita.",
+    "passo": "soc-economia-3"
+   },
+   {
+    "q": "A parcela dos salários no PIB cai. Como a tradição da margem de lucro explicaria isso?",
+    "opcoes": [
+     "A produtividade marginal do trabalho caiu",
+     "Empresas ganharam poder de mercado ou trabalhadores perderam barganha, e a margem subiu",
+     "Os trabalhadores passaram a preferir mais lazer",
+     "O governo passou a tributar mais os lucros"
+    ],
+    "certa": 1,
+    "explica": "Nessa tradição, a divisão entre salários e lucros depende de poder e barganha. A produtividade marginal é a explicação marginalista.",
+    "passo": "soc-economia-4"
+   },
+   {
+    "q": "Consumo das famílias 600, consumo do governo 200, formação bruta de capital fixo 170, variação de estoque 10, exportações 150, importações 130. Qual é o PIB?",
+    "opcoes": [
+     "1.260",
+     "850",
+     "1.130",
+     "1.000"
+    ],
+    "certa": 3,
+    "explica": "PIB = 600 + 200 + 170 + 10 + 150 − 130 = 1.000. O 1.130 esquece de subtrair as importações, que são produção de outro país.",
+    "passo": "soc-economia-5"
+   },
+   {
+    "q": "Pela lógica do multiplicador keynesiano, um corte de 10 no gasto público durante uma recessão tende a",
+    "opcoes": [
+     "reduzir a renda em mais de 10",
+     "reduzir a renda em exatamente 10",
+     "aumentar a renda, porque libera recursos para o setor privado",
+     "não afetar a renda, porque o desemprego é voluntário"
+    ],
+    "certa": 0,
+    "explica": "O gasto de um é renda de outro, e a queda se propaga em rodadas. A terceira opção é a leitura de quem dá mais peso às contas públicas e à confiança, não a de Keynes.",
+    "passo": "soc-economia-6"
+   },
+   {
+    "q": "Segundo o CORE, como é criada a maior parte do dinheiro, e como age o banco central?",
+    "opcoes": [
+     "O Tesouro cria o dinheiro, e o banco central fixa o câmbio",
+     "O banco central imprime quase todo o dinheiro e fixa a quantidade",
+     "Os bancos só repassam depósitos que já existiam",
+     "Bancos criam depósitos ao emprestar; o banco central age pela taxa de juros"
+    ],
+    "certa": 3,
+    "explica": "O empréstimo cria um depósito novo, e o banco central influencia esse processo pela taxa de juros. A ideia de que bancos só repassam depósitos existentes é a confusão mais comum.",
+    "passo": "soc-economia-7"
+   },
+   {
+    "q": "O país A gasta 1 hora para fazer tecido e 2 para fazer vinho; o país B, 3 horas para o tecido e 4 para o vinho. Quem deve se especializar em quê?",
+    "opcoes": [
+     "A nos dois bens, porque é mais eficiente em ambos",
+     "Nenhum, porque B não tem vantagem absoluta em nada",
+     "A em vinho e B em tecido",
+     "A em tecido e B em vinho"
+    ],
+    "certa": 3,
+    "explica": "Em A, o tecido custa meio vinho; em B, 0,75 vinho; logo A tem vantagem comparativa no tecido, e B, no vinho. A ter vantagem absoluta nos dois não elimina o ganho da troca.",
+    "passo": "soc-economia-8"
+   }
+  ]
+ },
+ "soc-brasil": {
+  "cartas": [
+   {
+    "f": "Como avaliar um intérprete do Brasil",
+    "v": "Separar a pergunta da época, a tese, o tipo de prova e o projeto de país.",
+    "passo": "soc-brasil-1"
+   },
+   {
+    "f": "Oliveira Vianna: diagnóstico e remédio",
+    "v": "Um país dominado por clãs, sem nação. O remédio é um Estado forte capaz de criá-la.",
+    "passo": "soc-brasil-2"
+   },
+   {
+    "f": "O lado da obra de Oliveira Vianna que não se sustenta",
+    "v": "Teses raciais já refutadas. A obra também influenciou a legislação trabalhista.",
+    "passo": "soc-brasil-2"
+   },
+   {
+    "f": "A virada de Freyre",
+    "v": "Troca a explicação racial pela cultural e põe a casa-grande no centro da formação brasileira.",
+    "passo": "soc-brasil-3"
+   },
+   {
+    "f": "Críticas a Casa-grande & senzala",
+    "v": "Suaviza a violência da escravidão e generaliza a partir do Nordeste açucareiro.",
+    "passo": "soc-brasil-3"
+   },
+   {
+    "f": "Homem cordial",
+    "v": "Quem age pelo coração, na amizade e no ódio, e estranha regras impessoais. Não quer dizer gentil.",
+    "passo": "soc-brasil-4"
+   },
+   {
+    "f": "O sentido da colonização (Caio Prado Júnior)",
+    "v": "Fornecer produtos ao mercado europeu, o que organizou trabalho, terra e povoamento. Pesquisas posteriores deram mais peso ao mercado interno e às elites locais.",
+    "passo": "soc-brasil-5"
+   },
+   {
+    "f": "Patrimonialismo em Faoro",
+    "v": "Um estamento burocrático que usa o Estado como coisa sua, herança de Portugal.",
+    "passo": "soc-brasil-6"
+   },
+   {
+    "f": "Coronelismo em Victor Nunes Leal",
+    "v": "Uma troca entre chefes locais enfraquecidos e um governo que depende dos votos deles.",
+    "passo": "soc-brasil-6"
+   },
+   {
+    "f": "Furtado e a crise de 1929",
+    "v": "A defesa do café sustentou a renda, e a economia se deslocou para o mercado interno.",
+    "passo": "soc-brasil-7"
+   },
+   {
+    "f": "Florestan Fernandes e Hasenbalg",
+    "v": "Florestan: a abolição deixou a população negra em desvantagem na ordem competitiva. Hasenbalg: a discriminação atual pesa tanto quanto a herança da escravidão.",
+    "passo": "soc-brasil-8"
+   },
+   {
+    "f": "Dependência em Cardoso e Faletto",
+    "v": "Dependência externa e classes internas formam um mesmo arranjo, com resultados diferentes em cada país.",
+    "passo": "soc-brasil-9"
+   },
+   {
+    "f": "Guerreiro Ramos e a redução sociológica",
+    "v": "Uma sociologia que não importa problemas prontos e adapta conceitos de fora à situação brasileira.",
+    "passo": "soc-brasil-9"
+   },
+   {
+    "f": "O que muda quando o cânone inclui Lélia Gonzalez, Virgínia Bicudo e Guerreiro Ramos?",
+    "v": "Mudam as perguntas, além dos nomes.",
+    "passo": "soc-brasil-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Ao avaliar um livro como Raízes do Brasil, que separação o passo recomenda?",
+    "opcoes": [
+     "Posição à esquerda ou à direita",
+     "Biografia do autor, estilo e influência",
+     "Pergunta da época, tese, tipo de prova e projeto de país",
+     "Só os acertos e erros factuais"
+    ],
+    "certa": 2,
+    "explica": "Esses livros misturam pesquisa, ensaio e proposta, e cada parte se avalia de um jeito. Checar só os fatos deixa de fora a tese e o projeto, que são o centro do livro.",
+    "passo": "soc-brasil-1"
+   },
+   {
+    "q": "Um liberal aceita o diagnóstico de Oliveira Vianna, de clãs fortes e nação fraca, mas recusa o remédio. O que tenderia a propor?",
+    "opcoes": [
+     "Um Estado ainda mais centralizado, capaz de dissolver os clãs pela força da lei",
+     "Instituições representativas e direitos individuais, sem Estado autoritário",
+     "A abolição do Estado",
+     "O fortalecimento dos clãs locais, que já organizavam a vida política no interior"
+    ],
+    "certa": 1,
+    "explica": "O liberal combate os clãs com regras e direitos, não com um Estado autoritário. Centralizar mais seria aceitar o remédio de Oliveira Vianna.",
+    "passo": "soc-brasil-2"
+   },
+   {
+    "q": "Qual é a mudança central de Freyre em relação a autores anteriores?",
+    "opcoes": [
+     "Troca a explicação cultural pela econômica",
+     "Troca a explicação racial pela cultural",
+     "Põe a violência da escravidão no centro da análise",
+     "Toma o Sul do país como modelo"
+    ],
+    "certa": 1,
+    "explica": "Freyre explica a formação brasileira pela cultura, e não pela raça. A violência da escravidão é justamente o que seus críticos dizem que ele suaviza.",
+    "passo": "soc-brasil-3"
+   },
+   {
+    "q": "Qual é uma crítica comum a Casa-grande & senzala?",
+    "opcoes": [
+     "Usa só estatísticas",
+     "Ignora a família patriarcal e trata só da economia do açúcar e do comércio",
+     "Suaviza a violência da escravidão e generaliza a partir do Nordeste",
+     "Defende a superioridade racial dos portugueses sobre africanos e indígenas"
+    ],
+    "certa": 2,
+    "explica": "As críticas mais fortes miram a imagem branda da escravidão e a generalização regional. Freyre recusa a explicação racial, e por isso a quarta opção erra o alvo.",
+    "passo": "soc-brasil-3"
+   },
+   {
+    "q": "Um jornal chama o brasileiro de 'cordial' por ser simpático com turistas. O que está errado, à luz de Raízes do Brasil?",
+    "opcoes": [
+     "O conceito trata de raça",
+     "Cordial vem de coração: agir por afeto, no amor e no ódio, não ser polido",
+     "Sérgio Buarque usava o termo só para a elite rural, e não para o brasileiro comum",
+     "Nada: cordial quer dizer gentil"
+    ],
+    "certa": 1,
+    "explica": "O homem cordial pode ser tão hostil quanto amável, porque age pelo coração. Ler 'cordial' como 'gentil' é o uso mais comum e o mais distante do conceito.",
+    "passo": "soc-brasil-4"
+   },
+   {
+    "q": "Qual achado de pesquisas posteriores enfraquece um elo da tese de Caio Prado Júnior?",
+    "opcoes": [
+     "O uso de trabalho escravo",
+     "Mercado interno e elites locais que acumulavam riqueza na colônia",
+     "A grande propriedade",
+     "A exportação de açúcar para a Europa"
+    ],
+    "certa": 1,
+    "explica": "Se havia acumulação e mercado internos, a colônia não se resumia a fornecer produtos à Europa. As outras opções fazem parte da própria tese.",
+    "passo": "soc-brasil-5"
+   },
+   {
+    "q": "Qual é a diferença entre Faoro e Victor Nunes Leal?",
+    "opcoes": [
+     "Faoro estuda chefes locais fortes; Leal, a burocracia central",
+     "Os dois dizem que o coronel é mais forte que o Estado",
+     "Faoro vê um estamento que se apropria do Estado; Leal, uma troca entre coronéis enfraquecidos e governo",
+     "Leal vê um patrimonialismo herdado de Portugal; Faoro, uma troca de votos entre chefes locais e governo estadual"
+    ],
+    "certa": 2,
+    "explica": "Faoro olha para o Estado e seu estamento; Leal, para o compromisso entre poder local e governo. A última opção troca os autores.",
+    "passo": "soc-brasil-6"
+   },
+   {
+    "q": "Hoje, um vereador troca empregos na prefeitura por votos, sem ser dono de terras. Pelos conceitos do artigo de José Murilo de Carvalho, isso é",
+    "opcoes": [
+     "coronelismo",
+     "clientelismo",
+     "patrimonialismo estamental",
+     "mandonismo"
+    ],
+    "certa": 1,
+    "explica": "Troca de favores por apoio é clientelismo, que atravessa épocas. Coronelismo, no artigo, é um sistema datado, ligado ao chefe local e ao governo estadual da Primeira República.",
+    "passo": "soc-brasil-6"
+   },
+   {
+    "q": "Segundo Furtado, por que a defesa do café depois de 1929 sustentou a economia?",
+    "opcoes": [
+     "Porque atraiu capital estrangeiro para a indústria nascente, que passou a puxar o crescimento",
+     "Porque aumentou as exportações de café",
+     "Porque baixou os salários reais e elevou os lucros, o que estimulou novos investimentos",
+     "Porque comprar e destruir café manteve a renda, e a demanda se voltou ao mercado interno"
+    ],
+    "certa": 3,
+    "explica": "Ao sustentar a renda do setor cafeeiro, o governo manteve a demanda, que passou a ser atendida pela produção interna. As exportações não subiram: o café foi comprado e destruído.",
+    "passo": "soc-brasil-7"
+   },
+   {
+    "q": "Se a desigualdade racial atual se deve só à herança da escravidão, o que se espera? E se pesa a discriminação presente?",
+    "opcoes": [
+     "Herança: a distância cresce com o tempo, porque a desvantagem se acumula; discriminação: ela some",
+     "Nos dois casos, a distância some com mais escolaridade",
+     "Nos dois casos a distância bruta é a mesma, então nenhuma comparação consegue separar as explicações",
+     "Herança: some a distância entre pessoas de mesma origem e escolaridade; discriminação: ela fica"
+    ],
+    "certa": 3,
+    "explica": "Comparar pessoas de mesma origem e escolaridade separa as duas explicações. A distância bruta pode ser igual nos dois casos, mas essa comparação não é a única possível.",
+    "passo": "soc-brasil-8"
+   }
+  ]
+ },
+ "soc-classes": {
+  "cartas": [
+   {
+    "f": "Desigualdade de quê?",
+    "v": "Renda, riqueza, educação e prestígio não se distribuem do mesmo jeito. Também é diferente falar de desigualdade de resultados e de oportunidades.",
+    "passo": "soc-classes-1"
+   },
+   {
+    "f": "Por que dados do imposto de renda mudam a medida do topo?",
+    "v": "Pesquisas domiciliares captam mal os mais ricos, e o imposto de renda corrige parte disso. A fatia do 1% mais rico muda bastante conforme a fonte.",
+    "passo": "soc-classes-2"
+   },
+   {
+    "f": "O Gini brasileiro de 2019 a 2025",
+    "v": "Foi de 0,543 em 2019 para 0,504 em 2024 e 0,511 em 2025. Antes, tinha subido com a recessão de 2015 e 2016.",
+    "passo": "soc-classes-3"
+   },
+   {
+    "f": "A tese de Davis e Moore",
+    "v": "Posições importantes precisam pagar mais para atrair os mais capazes, e por isso a desigualdade seria funcional.",
+    "passo": "soc-classes-4"
+   },
+   {
+    "f": "A resposta de Tumin",
+    "v": "A desigualdade também restringe quem pode competir pelas posições.",
+    "passo": "soc-classes-4"
+   },
+   {
+    "f": "Três modos de definir classe",
+    "v": "Neomarxistas: exploração e controle. Neoweberianos: relação de emprego e chances de vida; Bourdieu: capitais.",
+    "passo": "soc-classes-5"
+   },
+   {
+    "f": "A 'nova classe média' dos anos 2000",
+    "v": "Foi definida por faixas de renda, e sociólogos discutiram se aquilo era classe. A autoclassificação das pessoas nem sempre bate com a renda.",
+    "passo": "soc-classes-6"
+   },
+   {
+    "f": "Mobilidade absoluta e relativa",
+    "v": "A absoluta conta quantos mudaram de classe. A relativa compara as chances de filhos de origens diferentes.",
+    "passo": "soc-classes-7"
+   },
+   {
+    "f": "Mobilidade no Brasil",
+    "v": "Houve muita mobilidade estrutural com a urbanização. A fluidez relativa mudou menos.",
+    "passo": "soc-classes-7"
+   },
+   {
+    "f": "Educação: equalizadora ou reprodutora?",
+    "v": "A escolaridade explica boa parte da renda, e a origem explica boa parte da escolaridade. O ensino superior se expandiu, mas cursos e instituições continuam estratificados.",
+    "passo": "soc-classes-8"
+   },
+   {
+    "f": "O que dados administrativos dos EUA mostraram sobre bairro e mobilidade?",
+    "v": "A chance de subir varia muito por bairro, e mudar cedo de bairro altera a renda adulta. Dados assim ainda são raros no Brasil.",
+    "passo": "soc-classes-9"
+   },
+   {
+    "f": "Diagnósticos em disputa sobre a desigualdade",
+    "v": "Para uns, ela vem sobretudo do mercado de trabalho e da educação; para outros, da tributação, da herança e das instituições. Cada diagnóstico leva a políticas diferentes.",
+    "passo": "soc-classes-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Jovens com a mesma nota no fim do ensino médio entram na faculdade em proporções muito diferentes conforme a renda dos pais. Isso é sobretudo desigualdade de",
+    "opcoes": [
+     "resultados",
+     "renda corrente",
+     "prestígio",
+     "oportunidades"
+    ],
+    "certa": 3,
+    "explica": "Com o mesmo desempenho, a origem muda as chances de acesso: é desigualdade de oportunidades. Resultados seriam as diferenças finais de renda ou diploma, qualquer que fosse a origem.",
+    "passo": "soc-classes-1"
+   },
+   {
+    "q": "Por que a fatia do 1% mais rico costuma ser maior quando medida com dados do imposto de renda?",
+    "opcoes": [
+     "Porque pesquisas domiciliares captam mal rendas altas, como dividendos",
+     "Porque as pesquisas domiciliares entrevistam só os ricos",
+     "Porque os ricos declaram mais renda do que têm",
+     "Porque o imposto de renda superestima a renda dos ricos"
+    ],
+    "certa": 0,
+    "explica": "Os mais ricos respondem menos e declaram menos nas pesquisas, sobretudo rendas de capital. Não há razão para supor que o imposto de renda exagere a renda: o incentivo é o contrário.",
+    "passo": "soc-classes-2"
+   },
+   {
+    "q": "Os 10% mais ricos ficam com 40% da renda, e os 40% mais pobres, com 10%. Quantas vezes a renda média de uma pessoa do topo é a de uma pessoa da base?",
+    "opcoes": [
+     "0,25",
+     "4",
+     "16",
+     "1"
+    ],
+    "certa": 2,
+    "explica": "A média do topo é 40/10 = 4 e a da base, 10/40 = 0,25; 4 / 0,25 = 16. O 4 é a razão entre as fatias, que não leva em conta o tamanho de cada grupo.",
+    "passo": "soc-classes-2"
+   },
+   {
+    "q": "O Gini da renda domiciliar per capita foi de 0,543 em 2019 para 0,504 em 2024 e 0,511 em 2025. Qual leitura é correta?",
+    "opcoes": [
+     "Subiu sem parar desde 2019",
+     "Caiu 39% entre 2019 e 2024",
+     "Caiu até 2024 e subiu um pouco em 2025, abaixo de 2019",
+     "Em 2025, voltou ao mesmo nível de 2019, antes da pandemia"
+    ],
+    "certa": 2,
+    "explica": "A série cai de 0,543 para 0,504 e sobe para 0,511, ainda abaixo do ponto de partida. A queda foi de 0,039 no índice, cerca de 7%, e não de 39%.",
+    "passo": "soc-classes-3"
+   },
+   {
+    "q": "Médicos ganham muito e há poucos médicos. Como Tumin responderia a Davis e Moore?",
+    "opcoes": [
+     "A diferença salarial é pequena demais para atrair os mais capazes à medicina",
+     "Barreiras de acesso, como o custo da formação, também produzem a escassez",
+     "Concordaria inteiramente, pois a escassez de médicos justifica o salário alto",
+     "Médicos não são socialmente importantes o bastante para justificar a diferença"
+    ],
+    "certa": 1,
+    "explica": "Tumin não nega a importância da posição; mostra que a desigualdade fecha a disputa para muitos. Por isso a escassez não prova que o salário alto seja necessário.",
+    "passo": "soc-classes-4"
+   },
+   {
+    "q": "Um gerente assalariado com autoridade sobre outros e um operário sem qualificação não são donos de meios de produção. Como o esquema de Wright os separa?",
+    "opcoes": [
+     "Pelo controle sobre o trabalho alheio e pela qualificação",
+     "Só pela renda",
+     "Pela classe com que cada um se identifica numa pesquisa de opinião",
+     "Pela honra e pelo estilo de vida"
+    ],
+    "certa": 0,
+    "explica": "O esquema neomarxista de Wright usa exploração e controle, e o gerente fica numa posição contraditória entre capital e trabalho. Honra e estilo de vida são critérios do estamento weberiano.",
+    "passo": "soc-classes-5"
+   },
+   {
+    "q": "Por que sociólogos questionaram chamar de classe a 'nova classe média' dos anos 2000?",
+    "opcoes": [
+     "Porque não existe classe média no Brasil, só ricos e pobres em polos opostos",
+     "Porque a renda dessas famílias não subiu de fato, só o crédito para consumo",
+     "Porque foi definida só por faixa de renda, sem ocupação nem patrimônio",
+     "Porque eram, na maioria, empresários"
+    ],
+    "certa": 2,
+    "explica": "A crítica é ao critério: uma faixa de renda não diz que posição as pessoas ocupam. A renda subiu, sim; o que se discutia era se isso bastava para formar uma classe.",
+    "passo": "soc-classes-6"
+   },
+   {
+    "q": "Filhos de origem alta: 60 chegam a posições altas e 40 a baixas. Filhos de origem baixa: 20 chegam a altas e 80 a baixas. Qual é a razão de chances de chegar ao alto?",
+    "opcoes": [
+     "1,5",
+     "0,25",
+     "6",
+     "3"
+    ],
+    "certa": 2,
+    "explica": "As chances são 60/40 = 1,5 e 20/80 = 0,25, e a razão entre elas é 6. O 3 compara proporções (60% contra 20%), e não chances.",
+    "passo": "soc-classes-7"
+   },
+   {
+    "q": "Pesquisas nos EUA mostram que crianças em certos condados ganham mais na vida adulta que em condados vizinhos. Por que a comparação entre condados, sozinha, não prova o efeito do lugar?",
+    "opcoes": [
+     "Porque as famílias não se distribuem ao acaso entre os lugares",
+     "Porque a renda adulta não pode ser medida com dados de imposto de renda",
+     "Porque só a escola importa",
+     "Porque a amostra de condados é pequena demais para dar resultado seguro"
+    ],
+    "certa": 0,
+    "explica": "Quem mora em cada condado difere em renda, escolhas e outras coisas, e qualquer uma pode explicar a diferença. Por isso as pesquisas usam mudanças de bairro em idades diferentes para isolar o efeito do lugar.",
+    "passo": "soc-classes-9"
+   },
+   {
+    "q": "Muitos filhos de agricultores viraram operários urbanos, mas as chances relativas de filhos de origens diferentes quase não mudaram. Como descrever o caso?",
+    "opcoes": [
+     "Muita mobilidade relativa e pouca absoluta",
+     "Nenhuma mobilidade",
+     "Uma sociedade aberta, porque muita gente mudou de classe",
+     "Muita mobilidade absoluta, estrutural, e pouca mudança na fluidez"
+    ],
+    "certa": 3,
+    "explica": "A mudança na estrutura ocupacional move muita gente sem alterar as chances relativas. Concluir que a sociedade ficou aberta confunde mobilidade absoluta com fluidez.",
+    "passo": "soc-classes-7"
+   }
+  ]
+ },
+ "soc-raca": {
+  "cartas": [
+   {
+    "f": "Por que a sociologia estuda raça se a genética não sustenta raças humanas distintas?",
+    "v": "Porque a classificação racial continua a orientar tratamento, oportunidades e identidades.",
+    "passo": "soc-raca-1"
+   },
+   {
+    "f": "Dupla consciência (Du Bois)",
+    "v": "A experiência de se ver pelos olhos de uma sociedade que despreza quem é negro.",
+    "passo": "soc-raca-2"
+   },
+   {
+    "f": "Du Bois além do ensaio",
+    "v": "Ele também fez pesquisa empírica sobre a população negra americana.",
+    "passo": "soc-raca-2"
+   },
+   {
+    "f": "Como o IBGE mede cor ou raça",
+    "v": "Por autodeclaração em cinco categorias: branca, preta, parda, amarela e indígena.",
+    "passo": "soc-raca-3"
+   },
+   {
+    "f": "Cor ou raça no Censo de 2022",
+    "v": "Pardos 45,3%, brancos 43,5%, pretos 10,2%, indígenas 0,6% e amarelos 0,4%. Em 2010, os brancos eram o maior grupo.",
+    "passo": "soc-raca-3"
+   },
+   {
+    "f": "Preconceito de marca e de origem (Nogueira)",
+    "v": "O de marca, que Nogueira via no Brasil, se liga à aparência; o de origem, que via nos Estados Unidos, à ascendência. Por isso, no Brasil, a mesma pessoa pode ser classificada de modos diferentes conforme a situação.",
+    "passo": "soc-raca-4"
+   },
+   {
+    "f": "O projeto Unesco dos anos 1950",
+    "v": "Financiou pesquisas esperando um caso de harmonia racial. Os estudos encontraram discriminação, sobretudo em São Paulo, e abriram a crítica ao mito da democracia racial.",
+    "passo": "soc-raca-5"
+   },
+   {
+    "f": "Rendimento médio do trabalho por cor, 3º trimestre de 2026",
+    "v": "R$ 4.695 para brancos, R$ 2.765 para pretos e R$ 2.892 para pardos.",
+    "passo": "soc-raca-6"
+   },
+   {
+    "f": "O que Hasenbalg e Valle Silva mostraram?",
+    "v": "Pretos e pardos de mesma origem e escolaridade que brancos ainda ganham e ascendem menos. Daí falarem em discriminação atual, e não só em herança da escravidão.",
+    "passo": "soc-raca-7"
+   },
+   {
+    "f": "Experimento de currículo",
+    "v": "Candidaturas iguais, com nomes ou fotos diferentes, são enviadas e as respostas comparadas.",
+    "passo": "soc-raca-8"
+   },
+   {
+    "f": "O limite das decomposições de salário",
+    "v": "Mostram quanto da diferença escolaridade e experiência não explicam. Não provam, sozinhas, a causa do resto.",
+    "passo": "soc-raca-8"
+   },
+   {
+    "f": "Racismo estrutural (Almeida) e seus críticos",
+    "v": "Almeida trata o racismo como parte do funcionamento normal da economia, do direito e da política. Críticos preferem separar mecanismos e medir cada um.",
+    "passo": "soc-raca-9"
+   },
+   {
+    "f": "Lei 12.711 de 2012 e Lei 14.723 de 2023",
+    "v": "A primeira reservou vagas nas universidades federais para estudantes de escola pública, com subcotas por renda e cor. A segunda revisou o programa e manteve a avaliação periódica.",
+    "passo": "soc-raca-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Se a genética não sustenta a divisão em raças humanas distintas, por que a sociologia mantém o conceito de raça na análise?",
+    "opcoes": [
+     "Porque a genética ainda não chegou a uma conclusão",
+     "Porque cor e raça biológica são a mesma coisa",
+     "Porque a classificação racial orienta tratamento, oportunidades e identidades",
+     "Porque o IBGE obriga o uso do termo"
+    ],
+    "certa": 2,
+    "explica": "A raça existe como classificação social com efeitos reais, mesmo sem base biológica. A primeira opção trata o problema como dúvida genética, quando a razão sociológica é outra.",
+    "passo": "soc-raca-1"
+   },
+   {
+    "q": "Que explicação para o crescimento de pretos e pardos entre 2010 e 2022 é de mudança na autodeclaração, e não demográfica?",
+    "opcoes": [
+     "Menor mortalidade entre pretos e pardos",
+     "Pessoas antes declaradas brancas passaram a se declarar pardas ou pretas",
+     "Maior fecundidade de pretos e pardos, que tiveram mais filhos no período todo",
+     "Chegada de imigrantes"
+    ],
+    "certa": 1,
+    "explica": "Com autodeclaração, a mesma pessoa pode mudar de categoria entre dois censos. Fecundidade, mortalidade e migração mudam quem existe, e por isso são explicações demográficas.",
+    "passo": "soc-raca-3"
+   },
+   {
+    "q": "Almeida e um crítico analisam a baixa presença negra no ensino superior. Em que diferem?",
+    "opcoes": [
+     "Os dois explicam tudo pela renda",
+     "O crítico atribui a desigualdade só a preconceitos individuais e conscientes de quem seleciona",
+     "Almeida vê efeito do funcionamento normal das instituições; o crítico quer medir mecanismos",
+     "Almeida nega que haja desigualdade de acesso e atribui a diferença só à escolha dos candidatos"
+    ],
+    "certa": 2,
+    "explica": "A divergência é de método: um conceito amplo ou mecanismos medidos um a um. O crítico não precisa reduzir tudo a preconceito individual; quer só distinguir as causas.",
+    "passo": "soc-raca-9"
+   },
+   {
+    "q": "Filho de pai negro e mãe branca, um homem tem pele clara. Como a distinção de Nogueira o classificaria?",
+    "opcoes": [
+     "Negro nos dois sistemas",
+     "Na marca, conforme a aparência, branco ou pardo; na origem, negro pela ascendência",
+     "Branco nos dois sistemas",
+     "Na marca, negro pela ascendência; na origem, branco ou pardo, conforme a aparência dele"
+    ],
+    "certa": 1,
+    "explica": "A marca olha para a aparência, e a origem, para a ascendência. A última opção inverte os dois tipos.",
+    "passo": "soc-raca-4"
+   },
+   {
+    "q": "O que o projeto Unesco esperava encontrar no Brasil e o que encontrou?",
+    "opcoes": [
+     "Esperava discriminação forte em todo o país e a confirmou só no Nordeste",
+     "Esperava harmonia e a confirmou",
+     "Esperava segregação legal como a dos Estados Unidos e a encontrou no Sul",
+     "Esperava harmonia racial e achou discriminação, sobretudo em São Paulo"
+    ],
+    "certa": 3,
+    "explica": "A expectativa de harmonia não resistiu aos estudos, e daí veio a crítica ao mito da democracia racial. A confirmação da harmonia era o que se esperava, não o que se achou.",
+    "passo": "soc-raca-5"
+   },
+   {
+    "q": "No 3º trimestre de 2026, o rendimento médio era de R$ 4.695 para brancos e R$ 2.765 para pretos. Pretos recebiam cerca de quanto do que recebiam brancos?",
+    "opcoes": [
+     "41%",
+     "59%",
+     "170%",
+     "70%"
+    ],
+    "certa": 1,
+    "explica": "2.765 / 4.695 ≈ 0,59. O 41% é a distância (1 − 0,59), e não a razão.",
+    "passo": "soc-raca-6"
+   },
+   {
+    "q": "Pretos e pardos com a mesma origem social e escolaridade que brancos ainda ganham e ascendem menos. Que tese isso favorece?",
+    "opcoes": [
+     "A de que a desigualdade é só de classe, e não de raça",
+     "A de que a discriminação atual pesa, além da herança",
+     "A de que tudo se explica pela herança da escravidão",
+     "A de que a escolaridade não afeta a renda"
+    ],
+    "certa": 1,
+    "explica": "Igualando origem e escolaridade, o que resta não pode ser só herança. A tese de pura classe preveria que a diferença sumisse com a mesma origem.",
+    "passo": "soc-raca-7"
+   },
+   {
+    "q": "Uma decomposição mostra que 40% da diferença salarial entre brancos e negros não é explicada por escolaridade e experiência. O que se pode afirmar?",
+    "opcoes": [
+     "Que parte da diferença fica sem explicação, sem provar por si a discriminação",
+     "Que 40% da diferença é discriminação, porque o restante já foi explicado pelas variáveis",
+     "Que a escolaridade explica toda a diferença, e o resíduo é apenas erro de medida",
+     "Que não há discriminação"
+    ],
+    "certa": 0,
+    "explica": "O resíduo inclui discriminação e tudo o que não foi medido, como qualidade da escola ou redes de contato. Chamá-lo inteiro de discriminação é o erro mais comum.",
+    "passo": "soc-raca-8"
+   },
+   {
+    "q": "Num experimento de currículo, o que se varia e o que se mede?",
+    "opcoes": [
+     "Varia-se só o sinal de raça, com o resto igual, e mede-se a resposta",
+     "Compara-se a renda de negros e brancos já contratados na mesma empresa",
+     "Varia-se a escolaridade e a raça ao mesmo tempo, e mede-se o salário oferecido",
+     "Pergunta-se aos recrutadores, de forma anônima, se discriminam candidatos"
+    ],
+    "certa": 0,
+    "explica": "Mudar só o sinal de raça isola o efeito dela na resposta do empregador. Comparar contratados não separa discriminação de outras diferenças entre os grupos.",
+    "passo": "soc-raca-8"
+   },
+   {
+    "q": "Na Lei 12.711, qual é o critério primeiro da reserva de vagas?",
+    "opcoes": [
+     "Escola pública no ensino médio, com subcotas por renda e cor",
+     "Cor ou raça, com subcotas por renda dentro dela",
+     "Nota do Enem acima da média nacional",
+     "Renda familiar, com subcotas por cor dentro dela"
+    ],
+    "certa": 0,
+    "explica": "A reserva parte da escola pública, e renda e cor definem subcotas dentro dela. Por isso não se trata de uma cota só racial.",
+    "passo": "soc-raca-10"
+   }
+  ]
+ },
+ "soc-genero": {
+  "cartas": [
+   {
+    "f": "O que abriu a frase de Beauvoir de que não se nasce mulher?",
+    "v": "O estudo do gênero como coisa aprendida e imposta. O debate atual discute como corpo e sociedade se combinam.",
+    "passo": "soc-genero-1"
+   },
+   {
+    "f": "As quatro dimensões do gênero (Connell e Pearse)",
+    "v": "Produção, poder, emoção e símbolos. Permitem estudar homens e mulheres na mesma análise e comparar sociedades.",
+    "passo": "soc-genero-2"
+   },
+   {
+    "f": "Horas de afazeres domésticos e cuidado em 2022",
+    "v": "Mulheres: 21,3 horas por semana; homens: 11,7, segundo a PNAD Contínua. A diferença existe em todas as faixas de renda e cor.",
+    "passo": "soc-genero-3"
+   },
+   {
+    "f": "Família: o que mudou e quem explica",
+    "v": "Casamento, filiação, coabitação e as leis que os regulam mudaram muito no último século. Funcionalistas, feministas e demógrafos explicam isso por caminhos diferentes.",
+    "passo": "soc-genero-4"
+   },
+   {
+    "f": "Marcos legais da família no Brasil",
+    "v": "Código Civil de 1916, Lei do Divórcio de 1977, Constituição de 1988 e Código Civil de 2002.",
+    "passo": "soc-genero-4"
+   },
+   {
+    "f": "A diferença de rendimentos por sexo, 3º trimestre de 2026",
+    "v": "Mulheres ocupadas recebiam em média R$ 3.197 e homens R$ 4.038, cerca de 79%.",
+    "passo": "soc-genero-5"
+   },
+   {
+    "f": "Onde Goldin localiza a diferença atual de rendimentos?",
+    "v": "Depois do primeiro filho, em empregos que pagam muito pela disponibilidade total.",
+    "passo": "soc-genero-5"
+   },
+   {
+    "f": "O que mostram os experimentos com currículos de mães e pais?",
+    "v": "Ser mãe reduz a chance de entrevista; ser pai não reduz, ou até aumenta. Fica em aberto quanto pesa a discriminação e quanto pesam escolhas feitas sob restrição.",
+    "passo": "soc-genero-6"
+   },
+   {
+    "f": "Interseccionalidade",
+    "v": "Gênero, raça e classe não se somam como camadas separadas. Crenshaw nomeou a interseção para casos que o direito não via.",
+    "passo": "soc-genero-7"
+   },
+   {
+    "f": "Davis sobre a escravidão e as mulheres negras",
+    "v": "A escravidão moldou o trabalho das mulheres negras de um modo que a análise só por gênero não alcança.",
+    "passo": "soc-genero-7"
+   },
+   {
+    "f": "Como cresceu no Brasil o estudo de sexualidade e identidade de gênero?",
+    "v": "Com a pesquisa sobre HIV e com os movimentos LGBT. A sociologia estuda como sexualidade e identidade são classificadas, reguladas e vividas.",
+    "passo": "soc-genero-8"
+   },
+   {
+    "f": "Por que há poucas mulheres eleitas, se são maioria do eleitorado?",
+    "v": "Regras de cota, financiamento e recrutamento partidário explicam parte da distância.",
+    "passo": "soc-genero-9"
+   },
+   {
+    "f": "Preferências ou normas?",
+    "v": "Para uns, as diferenças restantes refletem preferências; para outros, normas, discriminação e instituições que moldam as escolhas. A pesquisa empírica tenta separar esses fatores.",
+    "passo": "soc-genero-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "O que sustenta a frase de Beauvoir sobre não se nascer mulher?",
+    "opcoes": [
+     "Que o corpo não tem importância alguma",
+     "Que ser mulher é aprendido e imposto pela sociedade, não dado pelo corpo",
+     "Que as diferenças entre os sexos são todas biológicas",
+     "Que as mulheres escolhem livremente seu papel"
+    ],
+    "certa": 1,
+    "explica": "A frase desloca o foco do corpo para a formação social. Dizer que o corpo não importa vai além dela, e é justamente o que o debate atual discute.",
+    "passo": "soc-genero-1"
+   },
+   {
+    "q": "Numa escola, só professoras dão aulas nas séries iniciais e a direção é toda masculina. Que dimensões de Connell e Pearse aparecem mais claramente?",
+    "opcoes": [
+     "Nenhuma, porque se trata de escolhas individuais",
+     "Produção, como divisão do trabalho, e poder",
+     "Só a dimensão simbólica",
+     "Emoção e símbolos"
+    ],
+    "certa": 1,
+    "explica": "Quem faz que trabalho é produção, e quem manda é poder. Símbolos e emoção podem estar presentes, mas o caso descrito mostra sobretudo divisão de tarefas e autoridade.",
+    "passo": "soc-genero-2"
+   },
+   {
+    "q": "Mulheres dedicaram 21,3 horas semanais a afazeres domésticos e cuidado em 2022, e homens 11,7. Quantas horas a mais, e cerca de quantas vezes?",
+    "opcoes": [
+     "9,6 horas; cerca de 1,8 vez",
+     "33 horas; cerca de 1,8 vez",
+     "9,6 horas; cerca de 2,5 vezes",
+     "10,6 horas; cerca de 2 vezes"
+    ],
+    "certa": 0,
+    "explica": "21,3 − 11,7 = 9,6 e 21,3 / 11,7 ≈ 1,8. O 33 soma as duas médias em vez de subtrair.",
+    "passo": "soc-genero-3"
+   },
+   {
+    "q": "Como uma leitura funcionalista e uma feminista explicariam o declínio do modelo de marido provedor e esposa dona de casa?",
+    "opcoes": [
+     "Funcionalista: disputa de poder entre os sexos; feminista: adaptação a novas funções",
+     "As duas: apenas a queda da fecundidade e o aumento da escolaridade feminina",
+     "As duas: apenas a urbanização",
+     "Funcionalista: adaptação a novas funções; feminista: disputa de poder"
+    ],
+    "certa": 3,
+    "explica": "O funcionalismo pensa a família pelas funções que cumpre na sociedade, e o feminismo, pelas relações de poder. A primeira opção troca as duas leituras.",
+    "passo": "soc-genero-4"
+   },
+   {
+    "q": "Mulheres ocupadas recebiam em média R$ 3.197 e homens R$ 4.038. A razão entre os rendimentos é de cerca de",
+    "opcoes": [
+     "21%",
+     "79%",
+     "84%",
+     "126%"
+    ],
+    "certa": 1,
+    "explica": "3.197 / 4.038 ≈ 0,79. O 126% é a conta invertida, homens sobre mulheres.",
+    "passo": "soc-genero-5"
+   },
+   {
+    "q": "Segundo Goldin, onde se concentra a diferença atual de rendimentos entre homens e mulheres?",
+    "opcoes": [
+     "Depois do primeiro filho, em empregos que premiam disponibilidade total",
+     "Na entrada no mercado, por menor escolaridade e experiência das mulheres",
+     "Em profissões de baixa qualificação",
+     "Em salários-hora diferentes para o mesmo trabalho, desde o primeiro emprego"
+    ],
+    "certa": 0,
+    "explica": "Goldin mostra que a distância se abre com os filhos e nos empregos que premiam disponibilidade. Hoje as mulheres têm escolaridade igual ou maior, por isso a segunda opção não explica a diferença atual.",
+    "passo": "soc-genero-5"
+   },
+   {
+    "q": "Num experimento com currículos iguais, mães recebem menos chamadas, e pais recebem o mesmo ou mais. O que continua em aberto?",
+    "opcoes": [
+     "Se a maternidade afeta a contratação",
+     "Se os pais são discriminados",
+     "Quanto da diferença salarial vem dessa discriminação e quanto de escolhas sob restrição",
+     "Se há diferença de tratamento entre mães e mulheres sem filhos que têm currículos iguais"
+    ],
+    "certa": 2,
+    "explica": "O experimento prova a discriminação na triagem, mas não diz que parte da diferença total ela explica. As outras perguntas o próprio experimento já responde.",
+    "passo": "soc-genero-6"
+   },
+   {
+    "q": "Uma análise mostra horas de cuidado por sexo, e outra, por cor. O que a interseccionalidade acrescenta?",
+    "opcoes": [
+     "Somar o efeito do sexo ao efeito da cor para chegar ao efeito total de cada grupo",
+     "Escolher a variável que mais explica as horas de cuidado e descartar a outra",
+     "Excluir a classe da análise",
+     "Olhar combinações, como mulheres pretas, que não são a soma dos efeitos"
+    ],
+    "certa": 3,
+    "explica": "A interseção pode produzir uma situação que nenhuma das análises separadas prevê. Somar efeitos é exatamente o que a ideia recusa.",
+    "passo": "soc-genero-7"
+   },
+   {
+    "q": "Mulheres são maioria do eleitorado e minoria dos eleitos. Que explicação o passo apresenta?",
+    "opcoes": [
+     "Regras de cota, financiamento e recrutamento partidário",
+     "Mulheres votam menos que homens",
+     "A lei impede candidaturas femininas a alguns cargos",
+     "Mulheres preferem não se candidatar, por razões sem relação com regras"
+    ],
+    "certa": 0,
+    "explica": "As regras e os partidos explicam parte da distância. Atribuí-la só à preferência individual ignora que financiamento e recrutamento filtram quem chega a candidata.",
+    "passo": "soc-genero-9"
+   },
+   {
+    "q": "Qual resultado favoreceria a explicação por normas e instituições sobre a explicação por preferências?",
+    "opcoes": [
+     "A diferença salarial existe em todos os países",
+     "Mulheres dizem em pesquisas que preferem empregos flexíveis",
+     "Mulheres escolhem cursos diferentes dos homens",
+     "Com licença-paternidade longa, os pais dividem mais o cuidado e a diferença cai"
+    ],
+    "certa": 3,
+    "explica": "Se mudar a regra muda o comportamento, as escolhas dependiam da instituição. Preferências declaradas podem já ser efeito das normas, e por isso não separam as explicações.",
+    "passo": "soc-genero-10"
+   }
+  ]
+ },
+ "soc-economica": {
+  "cartas": [
+   {
+    "f": "Economistas e sociólogos diante do mercado",
+    "v": "Economistas modelam escolhas. Sociólogos perguntam pelas redes, normas e instituições que tornam as trocas possíveis.",
+    "passo": "soc-economica-1"
+   },
+   {
+    "f": "Mercadorias fictícias (Polanyi)",
+    "v": "Trabalho, terra e dinheiro, que não foram produzidos para venda. Tratá-los como mercadorias foi uma construção política do século XIX.",
+    "passo": "soc-economica-2"
+   },
+   {
+    "f": "Movimento duplo",
+    "v": "A expansão do mercado autorregulado e a reação da sociedade com leis de proteção.",
+    "passo": "soc-economica-2"
+   },
+   {
+    "f": "Imersão (Granovetter)",
+    "v": "A ação econômica está inserida em relações pessoais. Granovetter critica tanto o indivíduo isolado dos economistas quanto o indivíduo programado por normas.",
+    "passo": "soc-economica-3"
+   },
+   {
+    "f": "O que as relações pessoais trazem às trocas?",
+    "v": "Confiança e informação. Também abrem espaço para a fraude.",
+    "passo": "soc-economica-3"
+   },
+   {
+    "f": "Mercados como instituições (Fligstein)",
+    "v": "Mercados dependem de regras de propriedade, concorrência e troca. Os setores são arenas em que as maiores firmas buscam estabilidade.",
+    "passo": "soc-economica-4"
+   },
+   {
+    "f": "Zelizer e o dinheiro",
+    "v": "As pessoas separam dinheiros por origem e uso e misturam afeto e pagamento. A ideia de que o dinheiro corrói relações aparece mais nos discursos do que nas práticas.",
+    "passo": "soc-economica-5"
+   },
+   {
+    "f": "Braverman e a gerência científica",
+    "v": "A gerência separou concepção e execução e reduziu a qualificação de muitos ofícios. Críticos apontam resistência dos trabalhadores e novas qualificações.",
+    "passo": "soc-economica-6"
+   },
+   {
+    "f": "Sennett e a flexibilidade",
+    "v": "A flexibilidade aumenta opções e corrói a capacidade de contar a própria vida como uma trajetória.",
+    "passo": "soc-economica-7"
+   },
+   {
+    "f": "Informalidade no 3º trimestre de 2026",
+    "v": "37,5% dos ocupados, segundo a PNAD Contínua. O conceito mistura situações distintas, do empregado sem carteira ao pequeno empresário sem CNPJ.",
+    "passo": "soc-economica-8"
+   },
+   {
+    "f": "Como os aplicativos organizam o trabalho?",
+    "v": "Por algoritmo, avaliação e pagamento por tarefa. Cada tribunal e país responde de um jeito se essas pessoas são autônomas ou empregadas.",
+    "passo": "soc-economica-9"
+   },
+   {
+    "f": "O declínio da sindicalização",
+    "v": "Teorias de ação coletiva, reestruturação produtiva e mudanças nas leis concorrem para explicá-lo.",
+    "passo": "soc-economica-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Na compra de um carro usado, que informação só a descrição sociológica usaria?",
+    "opcoes": [
+     "Que o comprador confiou no vendedor, primo de um colega",
+     "O orçamento do comprador",
+     "O preço de mercado do modelo",
+     "A quilometragem do carro"
+    ],
+    "certa": 0,
+    "explica": "A rede pessoal dá confiança e informação que o modelo de mercado não inclui. Preço, quilometragem e orçamento entram em qualquer descrição econômica.",
+    "passo": "soc-economica-1"
+   },
+   {
+    "q": "Por que Polanyi chama trabalho, terra e dinheiro de mercadorias fictícias?",
+    "opcoes": [
+     "Porque não foram produzidos para venda, e seu mercado foi construção política",
+     "Porque não têm preço",
+     "Porque o Estado os produz e os distribui fora de qualquer mercado de concorrência",
+     "Porque só funcionam como mercadorias plenas quando o Estado fixa os seus preços"
+    ],
+    "certa": 0,
+    "explica": "O ponto é a origem: nada disso nasce para ser vendido, e foi preciso montar mercados para eles. Eles têm preço (salário, aluguel, juros), e por isso a segunda opção erra.",
+    "passo": "soc-economica-2"
+   },
+   {
+    "q": "No esquema de Polanyi, o salário mínimo é",
+    "opcoes": [
+     "uma distorção que impede o mercado de se regular, e por isso fica fora da teoria",
+     "um resto da economia anterior ao capitalismo",
+     "parte do movimento de proteção da sociedade contra o mercado autorregulado",
+     "um exemplo de mercadoria fictícia"
+    ],
+    "certa": 2,
+    "explica": "Leis que tiram algo do mercado são a reação da sociedade no movimento duplo. Ver nelas só uma distorção é a crítica liberal, não a leitura de Polanyi.",
+    "passo": "soc-economica-2"
+   },
+   {
+    "q": "Que duas visões Granovetter critica?",
+    "opcoes": [
+     "O indivíduo isolado dos economistas e o indivíduo programado por normas",
+     "O marxismo e o funcionalismo",
+     "A teoria do conflito de Marx e o interacionismo simbólico de Mead e Blumer",
+     "O Estado forte dos desenvolvimentistas e o mercado livre dos economistas liberais"
+    ],
+    "certa": 0,
+    "explica": "Uma subestima e a outra superestima o peso do social; para ele, a ação está inserida em relações concretas. As demais opções não são os alvos do artigo.",
+    "passo": "soc-economica-3"
+   },
+   {
+    "q": "Três pessoas conseguiram emprego: uma pelo pai, outra por um ex-colega de curso que via pouco, outra por anúncio. Na tese dos laços fracos, qual contato tende a trazer informação nova?",
+    "opcoes": [
+     "Os três trazem a mesma informação",
+     "O anúncio",
+     "O pai",
+     "O ex-colega pouco frequente"
+    ],
+    "certa": 3,
+    "explica": "Laços fracos ligam a pessoa a círculos diferentes do seu, por onde circulam vagas que ela não conhece. O pai, laço forte, tende a saber o mesmo que o círculo próximo.",
+    "passo": "soc-economica-3"
+   },
+   {
+    "q": "Para Fligstein, o que buscam as maiores empresas de um setor?",
+    "opcoes": [
+     "Concorrência máxima de preço",
+     "Maximizar só o lucro de curto prazo, mesmo com risco de guerra de preços",
+     "Eliminar todas as regras do Estado que limitam a entrada no setor",
+     "Estabilidade, observando umas às outras dentro de regras"
+    ],
+    "certa": 3,
+    "explica": "Os mercados são arenas em que as grandes firmas tentam evitar disputas que as ameacem. Querer o fim das regras contraria a ideia de que mercados dependem delas.",
+    "passo": "soc-economica-4"
+   },
+   {
+    "q": "Uma família proíbe gastar o 13º salário com contas do mês e não dá dinheiro vivo de presente aos avós. Que tese de Zelizer isso ilustra?",
+    "opcoes": [
+     "O dinheiro corrói as relações pessoais",
+     "O dinheiro acaba com a reciprocidade",
+     "O dinheiro é neutro: todo real é igual",
+     "As pessoas separam dinheiros por origem e uso e misturam afeto e pagamento"
+    ],
+    "certa": 3,
+    "explica": "A família marca dinheiros e regula como entram nas relações. A ideia de que o dinheiro corrói relações é a visão que Zelizer contesta.",
+    "passo": "soc-economica-5"
+   },
+   {
+    "q": "Num telemarketing com roteiro fixo, o que Braverman destacaria?",
+    "opcoes": [
+     "A separação entre quem concebe o roteiro e quem só o executa",
+     "A autonomia que o atendente mantém para resolver problemas fora do roteiro",
+     "A cooperação entre gerência e atendentes na redação conjunta do roteiro",
+     "A criação de novas qualificações, como lidar com sistemas e clientes difíceis"
+    ],
+    "certa": 0,
+    "explica": "O roteiro tira do atendente a concepção do trabalho, como na gerência científica. Novas qualificações são o argumento dos críticos de Braverman.",
+    "passo": "soc-economica-6"
+   },
+   {
+    "q": "Uma taxa de informalidade de 37,5% mistura situações diferentes. Qual par está de fato dentro dela?",
+    "opcoes": [
+     "Empregado sem carteira e pequeno empresário sem CNPJ",
+     "Desempregado que procura vaga e empregado sem carteira assinada",
+     "Aposentado e trabalhador por conta própria",
+     "Servidor público e empregado sem carteira"
+    ],
+    "certa": 0,
+    "explica": "A taxa é calculada sobre os ocupados, e inclui do empregado sem carteira ao empresário sem CNPJ. O desempregado não está ocupado e fica fora dela.",
+    "passo": "soc-economica-8"
+   },
+   {
+    "q": "Que ponto está no centro da disputa sobre o vínculo de emprego de entregadores de aplicativo?",
+    "opcoes": [
+     "Se recebem por tarefa",
+     "Se trabalham para mais de um aplicativo ao mesmo tempo, sem exclusividade",
+     "Se usam veículo próprio",
+     "Se o controle por algoritmo e avaliação equivale a subordinação"
+    ],
+    "certa": 3,
+    "explica": "Na CLT, a subordinação é o critério decisivo, e a disputa é se o algoritmo a exerce. Receber por tarefa não exclui vínculo, porque existe empregado pago por produção.",
+    "passo": "soc-economica-9"
+   }
+  ]
+ },
+ "soc-urbana": {
+  "cartas": [
+   {
+    "f": "A cidade como laboratório (Escola de Chicago)",
+    "v": "Park e Burgess estudaram a cidade com mapas, histórias de vida e estatísticas de bairro.",
+    "passo": "soc-urbana-1"
+   },
+   {
+    "f": "A crítica à ecologia urbana",
+    "v": "Ela tratava a segregação como processo natural, e não como produto de decisões e poder.",
+    "passo": "soc-urbana-1"
+   },
+   {
+    "f": "Olhos na rua (Jacobs)",
+    "v": "Ruas com usos misturados e gente circulando têm vigilância natural. Urbanistas discutem até onde as observações sobre Nova York valem em outras cidades.",
+    "passo": "soc-urbana-2"
+   },
+   {
+    "f": "A mudança da segregação em São Paulo (Caldeira)",
+    "v": "Do padrão centro e periferia para enclaves ricos perto de áreas pobres.",
+    "passo": "soc-urbana-3"
+   },
+   {
+    "f": "A proposta de Villaça",
+    "v": "Estudar a segregação junto com a estrutura do espaço urbano como um todo.",
+    "passo": "soc-urbana-3"
+   },
+   {
+    "f": "Pedaço e circuito (Magnani)",
+    "v": "Os lugares e redes que as pessoas usam de fato. A etnografia mostra sociabilidade onde os mapas mostram só carência.",
+    "passo": "soc-urbana-4"
+   },
+   {
+    "f": "Por que o homicídio é o crime mais bem medido?",
+    "v": "Porque deixa corpo e registro.",
+    "passo": "soc-urbana-5"
+   },
+   {
+    "f": "Homicídios no Brasil em 2024, segundo o Atlas da Violência de 2026",
+    "v": "42.590 homicídios, 20,1 por 100 mil habitantes. Mais 7.083 homicídios ocultos, registrados como mortes de causa indeterminada.",
+    "passo": "soc-urbana-5"
+   },
+   {
+    "f": "Eficácia coletiva (Sampson)",
+    "v": "Confiança entre vizinhos somada à disposição para intervir.",
+    "passo": "soc-urbana-6"
+   },
+   {
+    "f": "Teorias do crime",
+    "v": "Desorganização social, tensão, aprendizado, controle, rotulação e escolha racional. Cada uma explica uma parte diferente do fenômeno.",
+    "passo": "soc-urbana-6"
+   },
+   {
+    "f": "A fala do crime (Caldeira)",
+    "v": "As histórias de crime organizam o medo e justificam muros, segurança privada e distância social.",
+    "passo": "soc-urbana-7"
+   },
+   {
+    "f": "Sujeição criminal (Misse)",
+    "v": "O processo que transforma certos grupos em suspeitos permanentes.",
+    "passo": "soc-urbana-8"
+   },
+   {
+    "f": "Explicações para a queda dos homicídios em São Paulo",
+    "v": "Polícia e prisões, demografia, desarmamento e a hegemonia do PCC, que teria passado a regular a violência nas periferias.",
+    "passo": "soc-urbana-9"
+   },
+   {
+    "f": "Por que juntar censo, registro de crime e observação num bairro?",
+    "v": "Para comparar explicações num lugar concreto. Os limites de cada fonte entram na conclusão.",
+    "passo": "soc-urbana-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Que crítica foi feita à ecologia urbana de Park e Burgess?",
+    "opcoes": [
+     "Estudar só o centro da cidade e esquecer os subúrbios em crescimento",
+     "Não usar dados quantitativos e depender só de histórias de vida",
+     "Tratar a segregação como natural, e não como produto de poder",
+     "Ignorar histórias de vida"
+    ],
+    "certa": 2,
+    "explica": "A ecologia urbana descrevia a ocupação da cidade como competição natural entre grupos. Mapas, estatísticas e histórias de vida eram justamente os métodos da Escola de Chicago.",
+    "passo": "soc-urbana-1"
+   },
+   {
+    "q": "Por que Jacobs acha que uma rua com comércio e moradias misturados é mais segura que uma de muros altos?",
+    "opcoes": [
+     "Porque atrai menos gente de fora",
+     "Porque tem menos moradores pobres e mais comércio de alto padrão",
+     "Porque tem mais policiamento e câmeras de segurança nas esquinas",
+     "Porque há gente circulando e olhando a rua o dia todo"
+    ],
+    "certa": 3,
+    "explica": "Os 'olhos na rua' vêm do uso misturado ao longo do dia. Afastar gente de fora é o contrário do que ela propõe: a circulação é parte da segurança.",
+    "passo": "soc-urbana-2"
+   },
+   {
+    "q": "Que mudança Caldeira descreve na segregação de São Paulo?",
+    "opcoes": [
+     "Do padrão centro e periferia para enclaves ricos perto de áreas pobres",
+     "Da periferia para o centro",
+     "O fim da segregação",
+     "Dos enclaves para o padrão centro e periferia"
+    ],
+    "certa": 0,
+    "explica": "A distância física diminui, e os muros fazem a separação. A última opção inverte a ordem histórica.",
+    "passo": "soc-urbana-3"
+   },
+   {
+    "q": "O que a abordagem de Magnani, com pedaços e circuitos, mostra que um mapa de carências não mostra?",
+    "opcoes": [
+     "A falta de equipamentos públicos, como escolas e postos de saúde",
+     "A renda média do bairro",
+     "A taxa de homicídio",
+     "Redes e lugares de sociabilidade usados de fato"
+    ],
+    "certa": 3,
+    "explica": "A etnografia de perto e de dentro registra como as pessoas vivem e se encontram. Renda, carências e homicídios são justamente o que os mapas já mostram.",
+    "passo": "soc-urbana-4"
+   },
+   {
+    "q": "Em 2024 houve 42.590 homicídios, 20,1 por 100 mil habitantes. Somando os 7.083 homicídios ocultos, a taxa ficaria perto de",
+    "opcoes": [
+     "27,2",
+     "16,8",
+     "23,4",
+     "21,8"
+    ],
+    "certa": 2,
+    "explica": "A população é cerca de 42.590 / 20,1 ≈ 2.119 vezes 100 mil, e 7.083 / 2.119 ≈ 3,3; a taxa vai a cerca de 23,4. O 27,2 soma 7,1 direto à taxa, como se os milhares fossem pontos da taxa.",
+    "passo": "soc-urbana-5"
+   },
+   {
+    "q": "Por que o homicídio é o crime mais bem medido?",
+    "opcoes": [
+     "Porque deixa corpo e registro, sem depender da queixa da vítima",
+     "Porque é o crime mais frequente",
+     "Porque a polícia investiga todos os casos até identificar o autor do crime",
+     "Porque não há homicídio que escape do registro oficial da polícia"
+    ],
+    "certa": 0,
+    "explica": "O corpo gera registro mesmo sem queixa da vítima. Mas há subregistro, como mostram os homicídios ocultos, e por isso a última opção é falsa.",
+    "passo": "soc-urbana-5"
+   },
+   {
+    "q": "Num bairro pobre, os vizinhos confiam uns nos outros e intervêm quando veem jovens pichando muros. Sampson chamaria isso de",
+    "opcoes": [
+     "controle formal",
+     "capital cultural",
+     "desorganização social",
+     "eficácia coletiva"
+    ],
+    "certa": 3,
+    "explica": "Confiança mais disposição para intervir é a definição de eficácia coletiva. Controle formal seria o da polícia e das instituições, não o dos vizinhos.",
+    "passo": "soc-urbana-6"
+   },
+   {
+    "q": "Os homicídios se concentram em homens jovens. Qual dado favoreceria a teoria do aprendizado?",
+    "opcoes": [
+     "Bairros em que os vizinhos se conhecem pouco têm mais crimes",
+     "Jovens com amigos no crime cometem mais crimes, com renda igual",
+     "Jovens sem acesso a meios legítimos de consumo cometem mais crimes",
+     "Jovens com vínculos fracos com escola e família cometem mais crimes"
+    ],
+    "certa": 1,
+    "explica": "A teoria do aprendizado diz que o crime se aprende com quem está próximo. A última opção é a teoria do controle, que fala de vínculos que seguram a pessoa.",
+    "passo": "soc-urbana-6"
+   },
+   {
+    "q": "Segundo Caldeira, o que faz a fala do crime?",
+    "opcoes": [
+     "Descreve com exatidão as taxas de crime de cada bairro",
+     "Reduz o medo ao dar nome aos problemas",
+     "Aproxima as classes sociais",
+     "Organiza o medo e justifica muros e distância social"
+    ],
+    "certa": 3,
+    "explica": "As histórias de crime ordenam o mundo em perigosos e protegidos e legitimam a separação. Elas não buscam exatidão estatística, e por isso a primeira opção erra.",
+    "passo": "soc-urbana-7"
+   },
+   {
+    "q": "Uma das explicações para a queda dos homicídios em São Paulo dá papel ao PCC. Qual é o mecanismo?",
+    "opcoes": [
+     "A facção deixou o estado",
+     "A facção foi desmontada pela polícia",
+     "A facção perdeu membros para a política",
+     "A facção hegemônica passou a regular a violência nas periferias"
+    ],
+    "certa": 3,
+    "explica": "O argumento é de regulação: um poder único no crime reduz as mortes por disputa. Atribuir a queda ao desmonte da facção é outra explicação, a da polícia e das prisões.",
+    "passo": "soc-urbana-9"
+   }
+  ]
+ }
+}

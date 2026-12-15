@@ -1,0 +1,342 @@
+[
+ {
+  "id": "mit-21l012-2004-final",
+  "univ": "MIT",
+  "codigo": "21L.012",
+  "disciplina": "Formas da narrativa ocidental",
+  "titulo": "prova final, primavera de 2004",
+  "original": "https://ocw.mit.edu/courses/21l-012-forms-of-western-narrative-spring-2004/f920f08cb3110eb4714b80c0adf46afd_finalexam.pdf",
+  "curso": "https://ocw.mit.edu/courses/21l-012-forms-of-western-narrative-spring-2004/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Adaptado da prova final de 21L.012 Forms of Western Narrative (primavera de 2004), de James Cain, MIT OpenCourseWare. Tradução; as obras de exemplo foram trocadas pelas da trilha.",
+  "topicos": [
+   "let-analise",
+   "let-classicos"
+  ],
+  "tipo": "dissertativa",
+  "questoes": [
+   {
+    "q": "Escolha três destes termos: peripécia, reconhecimento (anagnórise), prolepse, foco narrativo, composição em anel, fórmula oral. Para cada um, diga o traço que o distingue, a função que cumpre na narrativa e o efeito que produz, e dê um exemplo de uma obra lida na trilha.",
+    "roteiro": [
+     "Peripécia e reconhecimento como na Poética de Aristóteles (cap. 11): a inversão da ação e a passagem da ignorância ao conhecimento, com Édipo Rei como caso em que as duas coincidem.",
+     "Prolepse como antecipação na ordem do discurso, separando a ordem dos fatos da ordem em que são contados; por exemplo, o proêmio da Ilíada, que anuncia de saída as mortes causadas pela ira, ao lado do conselho de Horácio de começar no meio dos acontecimentos.",
+     "Foco narrativo distinguindo quem vê de quem narra, com um exemplo como Ulisses narrando as próprias aventuras nos cantos 9 a 12 da Odisseia.",
+     "Fórmula oral e composição em anel ligadas à questão homérica: epítetos e cenas típicas como ferramentas de composição de um poeta que canta sem texto escrito.",
+     "Cada definição traz função e efeito, não só o nome, e o exemplo mostra o termo funcionando no trecho escolhido."
+    ],
+    "origem": "Parte I"
+   },
+   {
+    "q": "Provas e testes aparecem em muitas narrativas. Explique como funcionam em tipos diferentes de narrativa e o que se destinam a demonstrar, com exemplos de duas obras da trilha de gêneros diferentes.",
+    "roteiro": [
+     "Situa a prova como função narrativa recorrente, como na Morfologia do conto de Propp, que a prova original pressupõe, e no formalismo russo da etapa 8 de Teoria literária: provação do herói, prova difícil, reconhecimento.",
+     "Distingue provas de força ou astúcia de provas de identidade, como o arco e o segredo do leito no fim da Odisseia, em que Penélope testa Ulisses.",
+     "Mostra o que a prova demonstra em cada gênero: na épica, o valor e a identidade do herói; na tragédia, a prova de conhecimento se volta contra quem a vence, como Édipo, que decifrou o enigma da Esfinge.",
+     "Compara com uma narrativa moderna da trilha em que o teste é interior ou falha, e diz o que essa mudança revela sobre o gênero."
+    ],
+    "origem": "Parte III, 1"
+   },
+   {
+    "q": "Na narrativa, a organização do tempo e do espaço tem papel decisivo: coordena a informação, dá forma ao relato e controla o sentido. Examine como tempo e espaço se organizam de modo diferente em três narrativas da trilha, com as vantagens e desvantagens de cada escolha. Defina os termos que usar e mantenha critérios claros de comparação.",
+    "roteiro": [
+     "Define cronotopo a partir de Bakhtin, texto da disciplina original, como a ligação entre tempo e espaço que dá forma a um gênero, e o usa como critério constante.",
+     "Analisa a épica homérica: o passado heroico fechado e o espaço da guerra na Ilíada, ou a viagem e o retorno na Odisseia.",
+     "Analisa a concentração da ação trágica, que Aristóteles mede por “um período do sol” (Poética, cap. 5), e o espaço único diante do palácio em Édipo Rei.",
+     "Analisa um romance da trilha, por exemplo o tempo da memória em Dom Casmurro ou o sertão em Grande sertão: veredas, e o que essa escolha permite ou impede.",
+     "Pesa vantagens e desvantagens de cada organização, em vez de só descrevê-las."
+    ],
+    "origem": "Parte IV, 1"
+   },
+   {
+    "q": "Acontecimentos são casuais e imprevistos, e é a novidade que os torna dignos de nota. O discurso é uma estrutura lógica prévia, sobreposta à narrativa para dar sentido à experiência, e é a regularidade dele que torna a narrativa compreensível. Discuta como essas duas funções se equilibram em três tipos de narrativa (épica, tragédia, romance, conto, crônica histórica) e que sentidos diferentes nascem das diferentes estruturas.",
+    "roteiro": [
+     "Separa história (o que acontece) de discurso (como é contado), na linha dos formalistas e estruturalistas estudados na trilha.",
+     "Mostra a tragédia como forma em que o discurso prevalece: o oráculo antecipa o fim, e o acaso só confirma o destino.",
+     "Mostra um gênero em que o imprevisto ganha mais espaço, como o romance ou o conto moderno, e como a forma o absorve.",
+     "Usa uma crônica histórica, como a de Fernão Lopes, para discutir como a narração ordena fatos reais.",
+     "Conclui com o sentido que cada equilíbrio produz, com exemplos concretos, sem ficar só na oposição abstrata."
+    ],
+    "origem": "Parte IV, 2"
+   }
+  ]
+ },
+ {
+  "id": "mit-21l012-2004-edipo",
+  "univ": "MIT",
+  "codigo": "21L.012",
+  "disciplina": "Formas da narrativa ocidental",
+  "titulo": "exercício em aula sobre Édipo Rei (quiz 2), primavera de 2004",
+  "original": "https://ocw.mit.edu/courses/21l-012-forms-of-western-narrative-spring-2004/07b7391a73bc5614a55e87c1e7d5e9e9_quiz2oedipusexer.pdf",
+  "curso": "https://ocw.mit.edu/courses/21l-012-forms-of-western-narrative-spring-2004/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Adaptado do quiz 2 de 21L.012 Forms of Western Narrative (primavera de 2004), de James Cain, MIT OpenCourseWare. Tradução.",
+  "topicos": [
+   "let-classicos"
+  ],
+  "tipo": "dissertativa",
+  "questoes": [
+   {
+    "q": "Na tragédia ateniense, todas as falas, fora as do coro e do corifeu, cabiam a três atores, e o mesmo papel era sempre do mesmo ator. Divida Édipo Rei em seis episódios, separados pelos cantos do coro, e distribua os papéis entre os três atores, sabendo que Édipo é sempre do mesmo ator e que cada troca de máscara e figurino exige tempo. Depois, compare os papéis que cada um dos outros dois atores faz e diga que função de enredo eles têm em comum.",
+    "roteiro": [
+     "Expõe a convenção dos três atores e do coro, e a consequência prática: cada ator acumula vários papéis, e personagens do mesmo ator não podem estar juntas em cena.",
+     "Monta a distribuição episódio a episódio, com Édipo fixo e as outras personagens (Creonte, Tirésias, Jocasta, os mensageiros, o pastor) repartidas sem conflito de cena.",
+     "Identifica a função comum dos papéis de cada ator em termos de enredo, por exemplo quem traz a informação que empurra a revelação e quem tenta contê-la.",
+     "Justifica com cenas da peça, apoiando-se na leitura de Édipo Rei e no capítulo da Poética sobre peripécia e reconhecimento."
+    ],
+    "origem": "1 e 2"
+   },
+   {
+    "q": "Que efeitos narrativos se obtêm ao repartir a história entre vários intérpretes, em vez de um só cantor, como na épica?",
+    "roteiro": [
+     "Distingue os modos de imitação: na épica o aedo narra e empresta a voz a todos; no drama não há narrador, e as personagens agem diante do público (Aristóteles, Poética, cap. 3).",
+     "Discute a ironia dramática: o público sabe o que as personagens ignoram, efeito forte em Édipo Rei.",
+     "Mostra o coro como voz coletiva que comenta a ação e faz a ponte entre palco e cidade.",
+     "Aponta o que se perde: a mediação de um narrador, as digressões e o comentário que a épica permite."
+    ],
+    "origem": "3"
+   }
+  ]
+ },
+ {
+  "id": "mit-21l009-2004-final",
+  "univ": "MIT",
+  "codigo": "21L.009",
+  "disciplina": "Shakespeare",
+  "titulo": "instruções da prova final (anos anteriores), primavera de 2004",
+  "original": "https://ocw.mit.edu/courses/21l-009-shakespeare-spring-2004/pages/exams/",
+  "curso": "https://ocw.mit.edu/courses/21l-009-shakespeare-spring-2004/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Adaptado das instruções da prova final de 21L.009 Shakespeare (primavera de 2004), de Diana Henderson, Peter S. Donaldson e Shankar Raman, MIT OpenCourseWare. Tradução; as peças de Shakespeare foram trocadas pelo teatro da trilha.",
+  "topicos": [
+   "let-classicos",
+   "let-lp1"
+  ],
+  "tipo": "dissertativa",
+  "questoes": [
+   {
+    "q": "Em muitas peças, uma personagem ou um grupo encena uma representação dentro da peça, ou a peça se volta para a plateia e expõe a própria convenção teatral. Escolha três cenas metateatrais do teatro estudado na trilha, por exemplo a disputa entre Ésquilo e Eurípides em As rãs, e analise a forma e o sentido de cada uma dentro da peça.",
+    "roteiro": [
+     "Define metateatro como o momento em que a peça mostra a si mesma como representação.",
+     "Analisa a disputa de As rãs, em que o teatro julga o teatro: a comédia vira crítica literária encenada sobre a linguagem, o enredo e o efeito das tragédias.",
+     "Analisa a parábase da comédia antiga, em que o coro fala diretamente ao público em nome do poeta.",
+     "Analisa uma terceira cena, de outra peça, com o mesmo critério: quem encena, para quem, com que convenção à vista.",
+     "Diz o que cada cena faz dentro da peça (distância crítica, sátira, comentário sobre a cidade) e cita passagens concretas."
+    ],
+    "origem": "Parte 3, B, tema 1"
+   },
+   {
+    "q": "Muitas personagens testam ou afirmam a própria identidade atravessando fronteiras sociais de gênero, classe ou religião. Que oportunidades e riscos essas travessias trazem? As peças aceitam algumas contestações às categorias sociais e condenam outras? Responda com exemplos de três peças da trilha, entre elas a Farsa de Inês Pereira, de Gil Vicente.",
+    "roteiro": [
+     "Lê a Farsa de Inês Pereira como travessia de classe: Inês quer casar acima da sua condição, e o provérbio que organiza o enredo julga essa escolha.",
+     "Mostra como Gil Vicente põe em cena padres, fidalgos, judeus e camponeses, cada um com sua fala, e o que essa caracterização pela linguagem revela das fronteiras sociais.",
+     "Traz Medeia, de Eurípides: a estrangeira e mulher que argumenta contra quem a feriu, e o que a peça faz com essa travessia.",
+     "Traz uma terceira peça e compara: o que cada uma aceita e o que condena, e se a sátira contesta a ordem social ou a confirma.",
+     "Apoia cada ponto em cenas e falas concretas."
+    ],
+    "origem": "Parte 3, B, tema 2"
+   },
+   {
+    "q": "Escolha peças de três gêneros diferentes (tragédia, comédia, farsa ou auto) que partilhem uma situação ou conflito parecido. Como as convenções de cada gênero dão forma à situação? Até que ponto alguma peça desafia a própria categoria?",
+    "roteiro": [
+     "Expõe as convenções de cada gênero com base na Poética de Aristóteles e na Arte poética de Horácio, estudadas na trilha.",
+     "Escolhe uma situação comum, por exemplo a cidade em crise: a peste em Tebas no Édipo Rei e Atenas em guerra em As rãs, em que Dioniso desce ao Hades atrás de um poeta que salve a cidade.",
+     "Mostra como o gênero muda o desfecho da mesma situação: catástrofe e reconhecimento na tragédia, inversão cômica na comédia, castigo do erro na farsa.",
+     "Discute um caso de peça que força o gênero, como o desfecho por intervenção divina em Medeia, que Aristóteles critica (Poética, cap. 15)."
+    ],
+    "origem": "Parte 3, B, tema 5"
+   }
+  ]
+ },
+ {
+  "id": "yale-engl310-2007-final",
+  "univ": "Yale",
+  "codigo": "ENGL 310",
+  "disciplina": "Poesia moderna",
+  "titulo": "prova final (folha de estudo com os temas), primavera de 2007",
+  "original": "https://oyc.yale.edu/sites/default/files/finalexamstudysheet_0.pdf",
+  "curso": "https://oyc.yale.edu/english/engl-310",
+  "licenca": "CC BY-NC-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+  "credito": "Adaptado da folha de estudo da prova final de ENGL 310 Modern Poetry (primavera de 2007), de Langdon Hammer, Open Yale Courses. Tradução; os poetas de língua inglesa foram trocados pelos da trilha.",
+  "topicos": [
+   "let-analise",
+   "let-lb3",
+   "let-lp2"
+  ],
+  "tipo": "dissertativa",
+  "questoes": [
+   {
+    "q": "Defina brevemente e dê um exemplo, tirado de um poema lido na trilha, de cada uma destas formas e noções de versificação: decassílabo heroico, redondilha maior, soneto, verso livre, cavalgamento (enjambement).",
+    "roteiro": [
+     "Conta sílabas poéticas pela regra do português, até a última tônica, com elisões.",
+     "Decassílabo heroico com acentos na 6ª e na 10ª sílabas, exemplificado em Camões.",
+     "Redondilha maior, de sete sílabas, na “Canção do exílio”, escandida na trilha, nas cantigas medievais ou em Morte e vida severina.",
+     "Soneto como forma fixa de catorze versos, em dois quartetos e dois tercetos; verso livre como ruptura modernista, por exemplo em Bandeira.",
+     "Cavalgamento como a frase que passa de um verso para o seguinte, com o efeito que produz no exemplo escolhido."
+    ],
+    "origem": "Seção 1"
+   },
+   {
+    "q": "Use o ensaio de T. S. Eliot “Tradição e talento individual” como ponto de partida para comentar três destes poetas: Camões, Fernando Pessoa, Manuel Bandeira, Carlos Drummond de Andrade, João Cabral de Melo Neto. Mais que um ensaio pronto, aponte ligações e contrastes, com exemplos dos poemas.",
+    "roteiro": [
+     "Resume a tese de Eliot: o poeta novo reordena a tradição inteira, e a poesia é fuga da personalidade, não expressão dela.",
+     "Liga a ideia de impessoalidade aos heterônimos de Pessoa.",
+     "Mostra como Bandeira ou Drummond dialogam com a tradição, aproveitando formas fixas e ao mesmo tempo rompendo com elas no Modernismo.",
+     "Traz Cabral como poeta antilírico, que recusa a confissão, ou Camões como a tradição com que os modernos se medem.",
+     "Apoia cada ponto em versos concretos e compara os três poetas, em vez de tratá-los em separado."
+    ],
+    "origem": "Seção 3, tema 1"
+   },
+   {
+    "q": "“A poesia é um meio de redenção”, escreveu Wallace Stevens nos seus Adágios. Discuta como a frase se aplica, ou não, a três destes poetas: Florbela Espanca, Fernando Pessoa, Manuel Bandeira, Carlos Drummond de Andrade, João Cabral de Melo Neto.",
+    "roteiro": [
+     "Diz em que sentido toma redenção (consolo, salvação pela forma, resgate do cotidiano) e mantém esse sentido do começo ao fim.",
+     "Testa a frase em Bandeira, por exemplo na relação entre a doença, a morte e o humor em Libertinagem.",
+     "Testa a frase em Drummond, como em “Sentimento do mundo”, em que a poesia enfrenta a história sem prometer salvação.",
+     "Traz um caso em que a frase não serve, como a recusa do consolo lírico em Cabral, e diz por quê.",
+     "Compara os três poetas com exemplos e conclui sobre os limites da frase."
+    ],
+    "origem": "Seção 3, tema 2"
+   }
+  ]
+ },
+ {
+  "id": "yale-engl220-2007-parcial",
+  "univ": "Yale",
+  "codigo": "ENGL 220",
+  "disciplina": "Milton",
+  "titulo": "prova parcial, outono de 2007",
+  "original": "https://oyc.yale.edu/sites/default/files/midtermexam_0_0.pdf",
+  "curso": "https://oyc.yale.edu/english/engl-220",
+  "licenca": "CC BY-NC-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+  "credito": "Adaptado da prova parcial de ENGL 220 Milton (outono de 2007), de John Rogers, Open Yale Courses. Tradução; os trechos de Milton foram trocados por trechos de Camões, em domínio público.",
+  "topicos": [
+   "let-lp1",
+   "let-analise"
+  ],
+  "tipo": "dissertativa",
+  "questoes": [
+   {
+    "q": "Identifique o mais completamente possível cada trecho: título, autor, quem fala, contexto e lugar na obra maior. Depois, escreva duas ou três frases sobre a importância dele. (a) “As armas e os barões assinalados / Que da ocidental praia Lusitana”; (b) “Estavas, linda Inês, posta em sossego”; (c) “Ó glória de mandar! Ó vã cobiça”; (d) “Amor é fogo que arde sem se ver”.",
+    "roteiro": [
+     "(a) Os Lusíadas, canto I, estância 1: a proposição, na voz do poeta, que anuncia o assunto do poema.",
+     "(b) Os Lusíadas, canto III: o episódio de Inês de Castro, contado por Vasco da Gama ao rei de Melinde, com o lirismo dentro da épica.",
+     "(c) Os Lusíadas, canto IV: a fala do Velho do Restelo na partida da armada, a crítica à expansão dentro do próprio poema que a celebra.",
+     "(d) Soneto da lírica de Camões que define o amor por antíteses e paradoxos.",
+     "Para cada trecho, a importância vem ligada ao conjunto da obra, e não fica na paráfrase."
+    ],
+    "origem": "itens 1 a 12"
+   },
+   {
+    "q": "Identifique o termo cavalgamento (enjambement), dê um exemplo em Camões ou em outro poeta da trilha e diga que efeito ele produz no trecho.",
+    "roteiro": [
+     "Define cavalgamento como a continuação da frase além do fim do verso, sem pausa sintática.",
+     "Distingue o fim de verso métrico do fim da frase.",
+     "Dá um exemplo concreto, citando os versos.",
+     "Descreve o efeito no trecho: suspensão, destaque da palavra que abre o verso seguinte ou aceleração."
+    ],
+    "origem": "item 14"
+   }
+  ]
+ },
+ {
+  "id": "yale-engl291-2008-final",
+  "univ": "Yale",
+  "codigo": "ENGL 291",
+  "disciplina": "O romance americano desde 1945",
+  "titulo": "prova final A, primavera de 2008",
+  "original": "https://oyc.yale.edu/sites/default/files/final_1.pdf",
+  "curso": "https://oyc.yale.edu/english/engl-291",
+  "licenca": "CC BY-NC-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+  "credito": "Adaptado da prova final A de ENGL 291 The American Novel Since 1945 (primavera de 2008), de Amy Hungerford, Open Yale Courses. Tradução; os romances americanos foram trocados por romances da trilha, e o trecho citado é de Machado de Assis, em domínio público.",
+  "topicos": [
+   "let-analise",
+   "let-lb2",
+   "let-lb4"
+  ],
+  "tipo": "dissertativa",
+  "questoes": [
+   {
+    "q": "Identifique a fonte e o contexto do trecho e desenvolva uma interpretação, atenta à linguagem e aos temas. Termine com uma ou duas frases sobre a importância do trecho para a obra inteira: “Ao verme que primeiro roeu as frias carnes do meu cadáver dedico como saudosa lembrança estas memórias póstumas.”",
+    "roteiro": [
+     "Identifica a dedicatória de Memórias póstumas de Brás Cubas, de Machado de Assis, escrita pelo defunto autor.",
+     "Lê a ironia da dedicatória: o tom de homenagem afetuosa aplicado ao verme, e o humor macabro que rebaixa o próprio livro.",
+     "Liga o trecho ao ponto de vista do morto, que fala de fora da vida, sem compromisso com nada, e à volubilidade do narrador, como a lê Roberto Schwarz.",
+     "Conclui com a importância do trecho: anuncia o pacto de leitura do romance inteiro."
+    ],
+    "origem": "Parte II"
+   },
+   {
+    "q": "Desde a origem do romance, amor, namoro e casamento estão entre os seus assuntos centrais. Mesmo assim, poucos romances da trilha contam uma história de amor convencional. Construa um argumento sobre o amor em três romances da trilha. Considere o tema (como aparece a atração, quem ama e quem é amado, como o amor molda o caráter) e a forma (como o enredo de namoro, com encontro, obstáculos e final feliz, se relaciona com o enredo de cada livro).",
+    "roteiro": [
+     "Define o enredo de namoro convencional e o usa como medida para os três livros.",
+     "Lê Dom Casmurro: o narrador ciumento que conta o próprio amor e a ambiguidade sobre Capitu, com a leitura de Helen Caldwell.",
+     "Lê o amor entre Riobaldo e Diadorim em Grande sertão: veredas como amor interdito, que só se revela no fim.",
+     "Traz um terceiro romance, como Memórias de um sargento de milícias, em que o casamento final parodia o enredo convencional.",
+     "Mostra como o amor molda a linguagem de cada narrador, com exemplos."
+    ],
+    "origem": "Parte III, 1"
+   }
+  ]
+ },
+ {
+  "id": "mit-24900-2012-guia",
+  "univ": "MIT",
+  "codigo": "24.900",
+  "disciplina": "Introdução à linguística",
+  "titulo": "guia de estudo da prova final, outono de 2012",
+  "original": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/9c4ee8899e99744302b675e5d29b4c98_MIT24_900F12_FinlExamGuide.pdf",
+  "curso": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "MIT OpenCourseWare, 24.900 Introduction to Linguistics, outono de 2012. É um guia do que a prova cobre, não a prova.",
+  "topicos": [
+   "let-linguistica",
+   "let-fonologia",
+   "let-gramatica",
+   "let-semantica"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "mit-24902-2003-guia",
+  "univ": "MIT",
+  "codigo": "24.902",
+  "disciplina": "Sintaxe",
+  "titulo": "guia de estudo da prova final, outono de 2003",
+  "original": "https://ocw.mit.edu/courses/24-902-language-and-its-structure-ii-syntax-fall-2003/pages/exams/",
+  "curso": "https://ocw.mit.edu/courses/24-902-language-and-its-structure-ii-syntax-fall-2003/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "MIT OpenCourseWare, 24.902 Language and its Structure II: Syntax, outono de 2003. É um guia do que a prova cobre, não a prova.",
+  "topicos": [
+   "let-gramatica"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "mit-21l601j-2023-simulado",
+  "univ": "MIT",
+  "codigo": "21L.601J",
+  "disciplina": "Inglês antigo e Beowulf",
+  "titulo": "simulado da prova 1 (paradigmas de casos, vocabulário e gramática), primavera de 2023",
+  "original": "https://ocw.mit.edu/courses/21l-601j-old-english-and-beowulf-spring-2023/mit21l_601j_s23_mock_exam01.pdf",
+  "curso": "https://ocw.mit.edu/courses/21l-601j-old-english-and-beowulf-spring-2023/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "MIT OpenCourseWare, 21L.601J Old English and Beowulf, primavera de 2023. Serve de comparação para quem estuda declinações no Latim e a história de uma língua antiga.",
+  "topicos": [
+   "let-latim",
+   "let-historia"
+  ],
+  "tipo": "link",
+  "questoes": []
+ }
+]

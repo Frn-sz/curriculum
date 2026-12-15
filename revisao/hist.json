@@ -1,0 +1,3862 @@
+{
+ "hist-intro": {
+  "cartas": [
+   {
+    "f": "Quais são os três sentidos da palavra história?",
+    "v": "O passado, o conhecimento que se tem sobre ele e a disciplina que o estuda.",
+    "passo": "hist-intro-1"
+   },
+   {
+    "f": "Como Bloch define a história?",
+    "v": "Como a ciência dos homens no tempo. O objeto são pessoas vivendo num tempo que muda, não o passado em si.",
+    "passo": "hist-intro-1"
+   },
+   {
+    "f": "Quando a história virou disciplina universitária, e com que instrumentos?",
+    "v": "No século XIX, com seminário, trabalho de arquivo e revista especializada.",
+    "passo": "hist-intro-2"
+   },
+   {
+    "f": "O que significa dizer que o lugar de onde se escreve condiciona a história?",
+    "v": "A instituição, a época e o grupo do historiador definem que perguntas ele faz. A mesma fonte rende histórias diferentes conforme a pergunta.",
+    "passo": "hist-intro-2"
+   },
+   {
+    "f": "Quando um vestígio vira fonte?",
+    "v": "Quando alguém lhe faz uma pergunta. Qualquer vestígio pode virar fonte.",
+    "passo": "hist-intro-3"
+   },
+   {
+    "f": "O que Le Goff quer dizer com documento/monumento?",
+    "v": "Todo documento foi produzido e conservado por quem tinha poder para isso. Ele também é uma imagem que alguém quis deixar de si.",
+    "passo": "hist-intro-3"
+   },
+   {
+    "f": "Crítica externa e crítica interna: o que cada uma testa?",
+    "v": "A externa testa a autenticidade do documento. A interna testa o que ele pode de fato provar.",
+    "passo": "hist-intro-4"
+   },
+   {
+    "f": "O que é o paradigma indiciário de Ginzburg?",
+    "v": "Um conhecimento por sinais, como o do médico e do detetive. Detalhes marginais revelam o que o documento não quis dizer.",
+    "passo": "hist-intro-5"
+   },
+   {
+    "f": "Quais são os quatro momentos em que o silêncio entra na história, para Trouillot?",
+    "v": "Na criação da fonte, na montagem do arquivo, na construção da narrativa e no significado dado depois.",
+    "passo": "hist-intro-6"
+   },
+   {
+    "f": "Quais são os três tempos de Braudel?",
+    "v": "O acontecimento, a conjuntura e a longa duração. Cada um anda num ritmo diferente.",
+    "passo": "hist-intro-7"
+   },
+   {
+    "f": "Como o historiador testa se algo foi causa?",
+    "v": "Compara o que houve com o que poderia ter havido sem aquele fator. Nem toda condição é causa.",
+    "passo": "hist-intro-8"
+   },
+   {
+    "f": "O que o relato oral informa além do acontecimento?",
+    "v": "O que o narrador fez do acontecido. Esquecimentos e erros também são dados a analisar.",
+    "passo": "hist-intro-9"
+   },
+   {
+    "f": "O que uma pesquisa em jornais digitalizados deve declarar?",
+    "v": "Onde procurou, o que o reconhecimento de texto perde e o que ficou de fora. A busca por palavra acha muito e esconde muito.",
+    "passo": "hist-intro-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um estudante diz: \"A história estuda o passado\". Qual correção estaria mais próxima de Bloch?",
+    "opcoes": [
+     "A história estuda os documentos escritos, e onde não há escrita ainda não existe história",
+     "A história estuda o passado tal como realmente aconteceu, sem nenhuma interferência do presente",
+     "A história estuda os homens no tempo, e não um passado em abstrato separado do presente",
+     "A história estuda os grandes acontecimentos políticos e militares que mudaram as nações"
+    ],
+    "certa": 2,
+    "explica": "Bloch define a história como a ciência dos homens no tempo: o objeto são pessoas, não o passado em abstrato. A ideia de reconstituir o passado tal como aconteceu, sem o presente, é justamente o que ele critica.",
+    "passo": "hist-intro-1"
+   },
+   {
+    "q": "Dois historiadores leem as mesmas atas de uma câmara municipal. Um, ligado a um programa de história do trabalho, procura salários; outro, numa linha de história urbana, procura obras. O que esse caso ilustra?",
+    "opcoes": [
+     "Que só um dos dois está lendo a fonte do jeito correto, e o outro distorce o documento",
+     "Que atas de câmara são fontes pouco confiáveis e pedem confirmação por outras fontes",
+     "Que um dos dois está fazendo crítica externa e o outro está fazendo crítica interna",
+     "Que o lugar de onde se escreve condiciona as perguntas à fonte"
+    ],
+    "certa": 3,
+    "explica": "As perguntas nascem do lugar institucional e do debate em que o historiador está. Não há nada aqui sobre autenticidade, então a distinção entre crítica externa e interna não se aplica.",
+    "passo": "hist-intro-2"
+   },
+   {
+    "q": "Segundo Le Goff, por que um arquivo de registros de batismo de uma paróquia colonial é também um monumento?",
+    "opcoes": [
+     "Porque é antigo e, por isso, ganhou valor de patrimônio que deve ser preservado",
+     "Porque todo documento oficial deve ser tratado como falso até que se prove o contrário",
+     "Porque foi escrito em latim, a língua da elite letrada, e não na língua do povo",
+     "Porque foi produzido e guardado pela Igreja, que tinha poder para registrar e decidir o que conservar"
+    ],
+    "certa": 3,
+    "explica": "Monumento, para Le Goff, é o documento visto como produto de quem tinha poder de produzi-lo e conservá-lo. Ser antigo não basta, e a ideia de que todo documento oficial é falso confunde a crítica com desconfiança total.",
+    "passo": "hist-intro-3"
+   },
+   {
+    "q": "Lorenzo Valla usou palavras e títulos que não existiam no século IV para decidir se a Doação de Constantino era mesmo do imperador. Pelo critério do passo, que operação é essa?",
+    "opcoes": [
+     "Crítica interna, porque avalia a credibilidade do que o documento relata",
+     "História oral, porque compara versões diferentes da mesma história",
+     "Crítica externa, porque testa a autenticidade e a data do documento",
+     "Paradigma indiciário, porque reconstrói costumes a partir de detalhes banais"
+    ],
+    "certa": 2,
+    "explica": "Anacronismos de vocabulário provam que o documento não é o que diz ser, e testar a autenticidade é crítica externa. A interna pergunta o que um documento autêntico pode provar, e Valla não chegou a essa pergunta.",
+    "passo": "hist-intro-4"
+   },
+   {
+    "q": "Um historiador nota que, em cartas de um fazendeiro, os nomes dos escravizados aparecem sempre no fim das listas, junto com ferramentas. O que Ginzburg diria desse procedimento?",
+    "opcoes": [
+     "Que é crítica externa, porque o detalhe testa a autenticidade das cartas do fazendeiro",
+     "Que é um uso do paradigma indiciário: um detalhe marginal revela o que o documento não quis dizer",
+     "Que é irrelevante, porque o autor não quis falar disso e o historiador não deve forçar a fonte",
+     "Que só tem valor se for confirmado por uma estatística de longa duração sobre a região"
+    ],
+    "certa": 1,
+    "explica": "Ginzburg defende ler detalhes involuntários como sinais, como faz o médico com sintomas. Que o autor não quisesse falar disso é justamente o que torna o detalhe revelador.",
+    "passo": "hist-intro-5"
+   },
+   {
+    "q": "Num arquivo de polícia do século XIX, os trabalhadores pobres só aparecem descritos por delegados. Em qual dos momentos de Trouillot esse silêncio entrou primeiro?",
+    "opcoes": [
+     "Na digitalização do arquivo",
+     "No significado dado depois pela memória pública",
+     "Na criação da fonte, que foi registrada pela polícia",
+     "Na narrativa escrita depois por historiadores, que escolheram não ouvir os trabalhadores"
+    ],
+    "certa": 2,
+    "explica": "O silêncio começa quando a fonte é criada: só quem tinha poder de registrar deixou sua versão. Os outros momentos podem aumentar o silêncio, mas não são o primeiro.",
+    "passo": "hist-intro-6"
+   },
+   {
+    "q": "Um estudo mostra que o regime alimentar de uma região quase não mudou entre 1500 e 1900, apesar de guerras e trocas de governo. Em qual tempo de Braudel ele trabalha?",
+    "opcoes": [
+     "Acontecimento",
+     "Conjuntura",
+     "Longa duração",
+     "Periodização política"
+    ],
+    "certa": 2,
+    "explica": "Estruturas que mudam devagar durante séculos são o objeto da longa duração. Guerras e trocas de governo são acontecimentos, que esse estudo justamente mostra não alterarem a estrutura.",
+    "passo": "hist-intro-7"
+   },
+   {
+    "q": "Um aluno diz que o rio Ipiranga foi causa da independência porque a proclamação ocorreu às suas margens. Qual o erro, segundo Prost?",
+    "opcoes": [
+     "Nenhum, porque todo antecedente de um acontecimento conta como causa dele",
+     "Confundir circunstância com causa: sem o rio, nada no processo político mudaria",
+     "O erro é ficar no acontecimento e não usar a longa duração para explicar a independência",
+     "O erro é usar fontes orais sobre a proclamação em vez de documentos escritos"
+    ],
+    "certa": 1,
+    "explica": "A imputação causal compara o que houve com o que teria havido sem o fator. Sem o rio a independência ocorreria igual, então ele é cenário, não causa.",
+    "passo": "hist-intro-8"
+   },
+   {
+    "q": "Um ex-operário conta, com detalhes, que participou de uma greve em 1980, mas o jornal da época mostra que ele já tinha saído da fábrica. Como Portelli trataria essa diferença?",
+    "opcoes": [
+     "Concluiria que o jornal da época mentiu e que o relato do operário é o correto",
+     "Usaria o erro como dado sobre o sentido que a greve de 1980 passou a ter para ele",
+     "Descartaria a entrevista, porque um narrador que erra um fato não é confiável no resto",
+     "Corrigiria o relato pelo jornal e publicaria só a versão verificada dos fatos"
+    ],
+    "certa": 1,
+    "explica": "Para Portelli, o relato oral informa também sobre o que o narrador fez do acontecido, e o erro é um dado a analisar. Descartar a entrevista joga fora exatamente essa informação.",
+    "passo": "hist-intro-9"
+   },
+   {
+    "q": "Você busca \"febre amarela\" em jornais digitalizados de 1890 e acha poucas ocorrências. O que é preciso considerar antes de concluir que o tema era pouco discutido?",
+    "opcoes": [
+     "Que é preciso trocar a pesquisa em jornais por entrevistas de história oral",
+     "Que o OCR falha em impressos antigos e a época usava outros nomes",
+     "Que jornais não são fontes válidas para medir o que uma sociedade discutia",
+     "Que a doença ainda não existia no Brasil de 1890 e só apareceu depois nos jornais"
+    ],
+    "certa": 1,
+    "explica": "A busca por palavra esconde o que o OCR leu mal e o que a época chamava por outro nome. Uma boa pesquisa declara essas perdas em vez de tomar o resultado vazio como prova.",
+    "passo": "hist-intro-10"
+   }
+  ]
+ },
+ "hist-antiga": {
+  "cartas": [
+   {
+    "f": "Quem montou o período chamado História Antiga?",
+    "v": "A Europa moderna, que escolheu Grécia e Roma como seus antepassados.",
+    "passo": "hist-antiga-1"
+   },
+   {
+    "f": "Que unidade Guarinello propõe para a História Antiga?",
+    "v": "Os processos que foram ligando as sociedades do Mediterrâneo, em vez de uma soma de civilizações separadas.",
+    "passo": "hist-antiga-1"
+   },
+   {
+    "f": "O que aparece junto em Uruk no fim do IV milênio a.C.?",
+    "v": "Cidade, templo, especialização do trabalho e escrita.",
+    "passo": "hist-antiga-2"
+   },
+   {
+    "f": "Para que serviam os primeiros textos escritos da Mesopotâmia?",
+    "v": "Para registrar entrada e saída de bens. A escrita nasceu como ferramenta de administração.",
+    "passo": "hist-antiga-2"
+   },
+   {
+    "f": "Que categorias de pessoas as leis de Hamurábi distinguem?",
+    "v": "Homem livre, dependente e escravo. A pena muda conforme a condição da vítima.",
+    "passo": "hist-antiga-3"
+   },
+   {
+    "f": "Qual o debate sobre as leis de Hamurábi?",
+    "v": "Se eram aplicadas como código nos tribunais ou se serviam para celebrar o rei como juiz justo.",
+    "passo": "hist-antiga-3"
+   },
+   {
+    "f": "O que foi o sistema do Bronze Tardio?",
+    "v": "Entre 1500 e 1200 a.C., Egito, hititas, Babilônia e Mitani trocaram cartas, presentes e noivas. Por volta de 1200 a.C. o sistema ruiu.",
+    "passo": "hist-antiga-4"
+   },
+   {
+    "f": "Que duas explicações Liverani separa para a crise de 1200 a.C.?",
+    "v": "Fatores internos das sociedades e migrações de povos. As causas continuam em debate.",
+    "passo": "hist-antiga-4"
+   },
+   {
+    "f": "Qual a relação entre os fenícios e Cartago?",
+    "v": "Cidades fenícias do Levante fundaram portos até a Península Ibérica. Cartago nasceu dessa rede e virou potência própria.",
+    "passo": "hist-antiga-5"
+   },
+   {
+    "f": "O que define uma pólis?",
+    "v": "Uma comunidade de cidadãos com território, culto e assembleia, surgida entre os séculos VIII e VI a.C.",
+    "passo": "hist-antiga-6"
+   },
+   {
+    "f": "Qual a tensão central da Atenas clássica?",
+    "v": "Pagava cidadãos pobres para participar e ao mesmo tempo cobrava tributo dos aliados e excluía mulheres, metecos e escravos.",
+    "passo": "hist-antiga-7"
+   },
+   {
+    "f": "O que foi revisto na ideia de helenização?",
+    "v": "A ideia de mão única. O mundo helenístico juntou cortes gregas, templos babilônicos e administração egípcia.",
+    "passo": "hist-antiga-8"
+   },
+   {
+    "f": "Como a expansão romana minou a República?",
+    "v": "Trouxe riqueza, escravos e exércitos leais a generais. De Tibério Graco a César, a política passou a se resolver pela violência.",
+    "passo": "hist-antiga-9"
+   },
+   {
+    "f": "Por que o termo romanização é criticado?",
+    "v": "Porque esconde trocas desiguais e resistências. O Império durou por acordos com elites locais.",
+    "passo": "hist-antiga-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um livro didático dá 40 páginas a Grécia e Roma e 6 a Egito e Mesopotâmia juntos. O que essa divisão supõe, segundo Guarinello?",
+    "opcoes": [
+     "Que a Europa moderna escolheu Grécia e Roma como antepassados e organizou o período a partir delas",
+     "Que Grécia e Roma vieram antes de Egito e Mesopotâmia e por isso ocupam o centro",
+     "Que o Mediterrâneo antigo não tinha ligações com o Oriente e pode ser estudado sozinho",
+     "Que Egito e Mesopotâmia deixaram poucas fontes escritas e por isso rendem menos páginas"
+    ],
+    "certa": 0,
+    "explica": "O período foi montado pela Europa moderna em busca de antepassados, e a divisão de páginas reflete essa escolha. A Mesopotâmia deixou fontes abundantes, então a falta de fontes não explica o desequilíbrio.",
+    "passo": "hist-antiga-1"
+   },
+   {
+    "q": "A baixa Mesopotâmia tinha terra fértil, mas não tinha madeira, cobre nem pedra. Por que isso ajuda a explicar o surgimento da administração em Uruk?",
+    "opcoes": [
+     "Porque os reis precisavam de leis escritas para punir ladrões e controlar a população",
+     "Porque a escrita foi inventada para registrar mitos e preces sobre a escassez de recursos",
+     "Porque a falta de recursos impediu o comércio, isolou a cidade e obrigou a viver só do que tinha",
+     "Porque era preciso registrar os excedentes e as trocas com regiões que tinham esses materiais"
+    ],
+    "certa": 3,
+    "explica": "O excedente de grãos tinha de ser contado, armazenado e trocado por materiais vindos de longe, e os primeiros textos são justamente registros de bens. Leis escritas como as de Hamurábi vêm mais de mil anos depois.",
+    "passo": "hist-antiga-2"
+   },
+   {
+    "q": "Nas leis de Hamurábi, quem fura o olho de um homem livre perde o próprio olho, e quem fura o olho de um escravo paga parte do valor dele ao dono. O que isso mostra?",
+    "opcoes": [
+     "Que todas as pessoas eram iguais perante a lei, e só o valor da multa variava",
+     "Que a Babilônia não tinha escravidão hereditária e o escravo podia comprar a liberdade",
+     "Que as leis eram só religiosas, sem penas reais aplicadas pelo rei aos culpados",
+     "Que a pena dependia da condição social da vítima, e o escravo era tratado como bem do dono"
+    ],
+    "certa": 3,
+    "explica": "A diferença de pena revela uma hierarquia jurídica em que o dano ao escravo é um prejuízo ao proprietário. A leitura da igualdade perante a lei é exatamente o oposto do que a tabela mostra.",
+    "passo": "hist-antiga-3"
+   },
+   {
+    "q": "Se as leis de Hamurábi quase nunca são citadas nos milhares de contratos e processos da época, qual interpretação ganha força?",
+    "opcoes": [
+     "Que foram escritas depois da morte do rei para dar a ele uma fama que não tinha",
+     "Que celebravam o rei como juiz justo mais do que eram aplicadas nos tribunais",
+     "Que eram falsificações modernas feitas por arqueólogos europeus do século XIX",
+     "Que eram um código aplicado diariamente nos tribunais, sem que fosse preciso citá-lo"
+    ],
+    "certa": 1,
+    "explica": "Se os juízes não as citam, a hipótese de que a estela era sobretudo propaganda do rei como juiz justo fica mais forte. A leitura como código aplicado é a que esse silêncio enfraquece.",
+    "passo": "hist-antiga-3"
+   },
+   {
+    "q": "Um historiador atribui o colapso de 1200 a.C. aos Povos do Mar. Qual objeção Liverani levantaria a uma explicação só por migrações?",
+    "opcoes": [
+     "Que não houve colapso nenhum, e o sistema de palácios continuou depois de 1200 a.C.",
+     "Que os Povos do Mar são uma invenção moderna, sem base nas fontes egípcias",
+     "Que o sistema durou até o Império Romano, e a crise de 1200 a.C. foi passageira",
+     "Que fatores internos também pesaram, e a migração sozinha não explica tudo"
+    ],
+    "certa": 3,
+    "explica": "Liverani contrapõe fatores internos às migrações e mostra que cada explicação deixa algo sem resposta. Negar o colapso contraria a própria evidência do fim do sistema.",
+    "passo": "hist-antiga-4"
+   },
+   {
+    "q": "Num mapa com Tiro, Cartago, Gadir, Mozia e as colônias gregas da Sicília e do sul da Itália, onde as redes fenícia e grega mais se encostam?",
+    "opcoes": [
+     "No Mar Negro",
+     "Na Sicília",
+     "No Egito",
+     "Na Mesopotâmia"
+    ],
+    "certa": 1,
+    "explica": "Mozia, fenícia, fica no oeste da Sicília, e o leste da ilha está cheio de fundações gregas. O Mar Negro foi área de colonização grega, sem presença fenícia relevante.",
+    "passo": "hist-antiga-5"
+   },
+   {
+    "q": "Na formação da pólis, qual disputa está no centro da política entre os séculos VIII e VI a.C.?",
+    "opcoes": [
+     "Qual deus deve ser cultuado pela cidade e quem controla os templos e os sacrifícios",
+     "Se a cidade deve ter território próprio ou viver só do comércio com outras",
+     "Se a escrita alfabética deve ser adotada para registrar as leis da cidade",
+     "Quem conta como cidadão"
+    ],
+    "certa": 3,
+    "explica": "Hoplitas, tiranos e legisladores disputam a definição de quem participa da comunidade. Território e culto fazem parte da pólis, mas não são a disputa central.",
+    "passo": "hist-antiga-6"
+   },
+   {
+    "q": "A oração fúnebre de Péricles exalta a liberdade ateniense; o diálogo de Melos mostra Atenas dizendo que o forte faz o que pode. Qual leitura combina com o debate de Finley e outros?",
+    "opcoes": [
+     "Atenas era democrática por dentro e imperial por fora",
+     "Os dois textos descrevem cidades diferentes, uma democrática e outra imperial",
+     "Tucídides inventou o diálogo de Melos para criticar Esparta, não Atenas",
+     "A democracia ateniense só surgiu depois do fim do império, quando o tributo acabou"
+    ],
+    "certa": 0,
+    "explica": "O tributo dos aliados ajudava a pagar a participação dos cidadãos pobres, e o debate é sobre essa dependência. Dizer que são cidades diferentes ignora que ambos os textos falam de Atenas no mesmo período.",
+    "passo": "hist-antiga-7"
+   },
+   {
+    "q": "Em Alexandria, os Ptolomeus promoveram o culto a Serápis, um deus com traços gregos e egípcios. O que esse caso sustenta?",
+    "opcoes": [
+     "Que Alexandre não conquistou o Egito",
+     "Que o mundo helenístico misturou elementos e criou coisas novas",
+     "Que a helenização foi de mão única, com os gregos impondo seus deuses aos egípcios",
+     "Que os egípcios rejeitaram tudo o que era grego"
+    ],
+    "certa": 1,
+    "explica": "Um deus novo com traços das duas tradições mostra troca e criação, não imposição simples. A ideia de mão única é justamente a que foi revista.",
+    "passo": "hist-antiga-8"
+   },
+   {
+    "q": "Augusto diz nos Feitos que recusou poderes e restaurou a República. Por que, segundo Beard, isso não basta para descrever seu regime?",
+    "opcoes": [
+     "Porque a República já tinha acabado com os Gracos, e não havia o que restaurar",
+     "Porque o Senado foi abolido em 27 a.C. e Augusto passou a governar sozinho",
+     "Porque ele de fato concentrou poderes sob formas republicanas",
+     "Porque os Feitos foram escritos por inimigos de Augusto depois de sua morte"
+    ],
+    "certa": 2,
+    "explica": "O texto é a autoimagem de um governante que acumulou poderes sob formas republicanas. O Senado não foi abolido, o que mostra justamente que Augusto manteve as formas enquanto concentrava o poder.",
+    "passo": "hist-antiga-10"
+   }
+  ]
+ },
+ "hist-medieval": {
+  "cartas": [
+   {
+    "f": "Quem criou a ideia de Idade Média, e para quê?",
+    "v": "Os humanistas, para separar a si mesmos dos antigos e marcar um período intermediário entre os dois.",
+    "passo": "hist-medieval-1"
+   },
+   {
+    "f": "Quais duas imagens da Idade Média ainda atrapalham o estudo?",
+    "v": "A de trevas e a romântica, de cavaleiros. As duas foram criadas depois do período.",
+    "passo": "hist-medieval-1"
+   },
+   {
+    "f": "Que tipos de evidência sustentam a ruptura e a continuidade no fim de Roma?",
+    "v": "A arqueologia mostra perda de conforto material, que favorece a ruptura. Os textos mostram reinos usando leis e cargos romanos, que favorecem a continuidade.",
+    "passo": "hist-medieval-2"
+   },
+   {
+    "f": "O que Justiniano fez, e o que cobrou o preço?",
+    "v": "Codificou o direito romano e tentou reconquistar o Ocidente. A praga e a guerra com a Pérsia cobraram o preço.",
+    "passo": "hist-medieval-3"
+   },
+   {
+    "f": "Como cristãos e judeus viviam sob os califados?",
+    "v": "Sob um estatuto próprio, com obrigações e garantias. A conversão da população ao Islã foi lenta.",
+    "passo": "hist-medieval-4"
+   },
+   {
+    "f": "Com que meios Carlos Magno reuniu o Ocidente?",
+    "v": "Guerra anual, alianças e uma Igreja reformada.",
+    "passo": "hist-medieval-5"
+   },
+   {
+    "f": "O que os capitulários mostram sobre o rei carolíngio?",
+    "v": "Um rei que se dizia responsável por preços, pobres e pela gestão dos domínios.",
+    "passo": "hist-medieval-5"
+   },
+   {
+    "f": "O que mudou na dominação entre os séculos X e XII?",
+    "v": "Ela passou a se organizar em torno da terra e do castelo, com senhores exercendo poder direto sobre camponeses.",
+    "passo": "hist-medieval-6"
+   },
+   {
+    "f": "Qual o debate sobre a palavra feudalismo?",
+    "v": "Parte dos medievalistas a abandonou por ser vaga ou anacrônica. Outra parte a mantém como conceito.",
+    "passo": "hist-medieval-6"
+   },
+   {
+    "f": "O que o papado reivindicou nos séculos XI e XII?",
+    "v": "Autoridade sobre bispos e reis. A perseguição aos hereges cresceu junto.",
+    "passo": "hist-medieval-7"
+   },
+   {
+    "f": "Quais três fatores explicam a expedição de 1095?",
+    "v": "O pedido de ajuda bizantino, a reforma papal e a cultura dos cavaleiros.",
+    "passo": "hist-medieval-8"
+   },
+   {
+    "f": "O que caracteriza o período de 950 a 1300 no Ocidente?",
+    "v": "Crescimento da população, campos avançando sobre florestas e cidades com governo próprio. Reis e parlamentos negociavam impostos e limites.",
+    "passo": "hist-medieval-9"
+   },
+   {
+    "f": "Por que o trabalho ficou mais caro depois da peste de 1348?",
+    "v": "Porque morreu muita gente e sobraram menos trabalhadores. Senhores e reis tentaram congelar os salários por lei.",
+    "passo": "hist-medieval-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um jogo mostra cavaleiros com armadura de placas completa, castelos de pedra e camponeses sujos que acreditam que a Terra é plana. Qual desses elementos é mais claramente uma invenção posterior ao período?",
+    "opcoes": [
+     "Cavaleiros com armadura de placas completa",
+     "A ideia de que os medievais criam numa Terra plana",
+     "Castelos de pedra espalhados pela paisagem de toda a Europa",
+     "Camponeses como a grande maioria da população"
+    ],
+    "certa": 1,
+    "explica": "A ideia de que os medievais criam numa Terra plana é um mito moderno, ligado à imagem de trevas. Castelos de pedra, cavaleiros e maioria camponesa existiram, embora o jogo possa exagerá-los.",
+    "passo": "hist-medieval-1"
+   },
+   {
+    "q": "Um historiador mostra que, no século VI, a cerâmica fica mais grosseira e os telhados de telha somem em várias regiões. Que tese essa evidência favorece?",
+    "opcoes": [
+     "Continuidade, porque a Igreja manteve o latim",
+     "Continuidade, porque os reinos usavam leis romanas",
+     "Ruptura, porque indica perda de conforto material",
+     "Nenhuma, porque arqueologia não serve para esse debate"
+    ],
+    "certa": 2,
+    "explica": "A arqueologia da cultura material é a evidência típica da tese da ruptura. Leis e latim são evidência textual, que o lado da continuidade prefere.",
+    "passo": "hist-medieval-2"
+   },
+   {
+    "q": "Entre 527 e 717 o Império do Oriente perdeu Síria, Egito e o norte da África e sofreu epidemias. Que argumento sustenta dizer que ele mudou de natureza nesse período?",
+    "opcoes": [
+     "Ficou menor, sem as províncias ricas, centrado na Anatólia",
+     "Ele deixou de ter imperador e passou a ser governado pelo Senado",
+     "Ele deixou de se chamar romano e passou a se chamar grego",
+     "Ele abandonou o cristianismo oficial e tolerou todas as religiões"
+    ],
+    "certa": 0,
+    "explica": "A perda das províncias ricas reduziu o Império a um núcleo menor e mais militarizado, e isso é uma mudança de natureza defensável. Ele continuou a se chamar romano, então dizer que deixou de se chamar romano é falso.",
+    "passo": "hist-medieval-3"
+   },
+   {
+    "q": "Em um século os califados governavam do Indo à Península Ibérica. Por que isso não significa que essas populações já eram majoritariamente muçulmanas?",
+    "opcoes": [
+     "Porque a conversão foi lenta, e havia estatuto protegido para cristãos e judeus",
+     "Porque os califas proibiam a conversão e cobravam impostos para mantê-la proibida",
+     "Porque os califados duraram poucos anos e logo voltaram a ser reinos cristãos",
+     "Porque o Islã só chegou à Península Ibérica no século XV, com os reinos de Granada"
+    ],
+    "certa": 0,
+    "explica": "Conquista política e conversão religiosa andaram em ritmos diferentes, e não muçulmanos tinham estatuto reconhecido. Os califas não proibiam a conversão, apenas não a forçavam em massa.",
+    "passo": "hist-medieval-4"
+   },
+   {
+    "q": "Um capitulário de Carlos Magno fixa preços de grãos em tempo de fome. O que isso indica sobre a ideia carolíngia de realeza?",
+    "opcoes": [
+     "Que não havia moeda no reino e todos os preços eram calculados em grãos",
+     "Que o comércio de grãos era controlado pelo papa, e o rei apenas executava as ordens",
+     "Que o rei não tinha poder fora de seus domínios e só regulava suas próprias fazendas",
+     "Que o rei se dizia responsável pelos preços e pela proteção dos pobres em crise"
+    ],
+    "certa": 3,
+    "explica": "Os capitulários mostram um rei que se via responsável por preços e pobres, uma realeza com missão moral e cristã. Nada no texto diz que o papa controlava o comércio.",
+    "passo": "hist-medieval-5"
+   },
+   {
+    "q": "Para Bloch, o feudalismo é um tipo de sociedade, com vassalagem, feudo e dominação sobre camponeses. Uma definição que fala só da dominação senhorial sobre camponeses deixa de lado o quê?",
+    "opcoes": [
+     "O papel dos camponeses como trabalhadores",
+     "A posse da terra pelos senhores e pela Igreja",
+     "O castelo como centro do poder do senhor",
+     "Os laços de vassalagem e feudo entre membros da aristocracia"
+    ],
+    "certa": 3,
+    "explica": "Ao centrar no senhorio, a definição perde os laços entre senhores e vassalos que Bloch incluía. Os camponeses e a terra continuam no centro da dominação senhorial.",
+    "passo": "hist-medieval-6"
+   },
+   {
+    "q": "Entre as proposições do Dictatus Papae, qual um rei consideraria mais perigosa?",
+    "opcoes": [
+     "Que o papa tem o poder de depor imperadores",
+     "Que a Igreja romana foi fundada só por Deus",
+     "Que o nome do papa é único no mundo",
+     "Que só o papa pode usar as insígnias imperiais"
+    ],
+    "certa": 0,
+    "explica": "A afirmação de que o papa pode depor imperadores ataca diretamente o poder dos reis e foi o centro do conflito com Henrique IV. As outras proposições afirmam a dignidade papal sem tirar o trono de ninguém.",
+    "passo": "hist-medieval-7"
+   },
+   {
+    "q": "As versões do discurso de Urbano II em Clermont diferem bastante. Por que isso importa para a crítica?",
+    "opcoes": [
+     "Porque os relatos foram escritos depois da tomada de Jerusalém e podem projetar o resultado sobre o discurso",
+     "Porque a diferença prova que o discurso de Clermont nunca ocorreu de fato",
+     "Porque mostra que Urbano II escreveu várias versões para públicos diferentes",
+     "Porque só a versão mais longa pode ser autêntica, e as outras são resumos tardios"
+    ],
+    "certa": 0,
+    "explica": "Os autores escreveram sabendo que a cruzada tinha vencido, e isso pode moldar o que dizem que o papa disse. Diferenças entre versões não provam que o discurso não aconteceu.",
+    "passo": "hist-medieval-8"
+   },
+   {
+    "q": "A Magna Carta de 1215 limita impostos e garante julgamento pelos pares aos homens livres. Por que um servo camponês ganharia pouco com ela?",
+    "opcoes": [
+     "Porque ela proibia expressamente os camponeses de recorrer à justiça do rei",
+     "Porque ela protegia sobretudo barões e homens livres",
+     "Porque ela foi anulada no mesmo dia em que foi assinada pelo rei João",
+     "Porque ela só valia para o clero e para as terras que pertenciam à Igreja"
+    ],
+    "certa": 1,
+    "explica": "Foi um acordo entre o rei e os barões, e suas cláusulas favoreciam sobretudo esse grupo. O papa anulou a carta meses depois, não no mesmo dia, e ela foi reeditada depois.",
+    "passo": "hist-medieval-9"
+   },
+   {
+    "q": "O Estatuto dos Trabalhadores de 1351 proíbe pagar e receber salários acima do nível de antes da peste. O que a existência dessa lei prova?",
+    "opcoes": [
+     "Que os salários estavam subindo",
+     "Que os salários tinham caído depois da peste, e a lei queria recuperá-los",
+     "Que os senhores apoiavam salários mais altos para atrair trabalhadores",
+     "Que a peste não matou muitos trabalhadores e havia mão de obra sobrando"
+    ],
+    "certa": 0,
+    "explica": "Uma lei proíbe o que está acontecendo: com menos gente, o trabalho encareceu e os trabalhadores buscavam pagamento melhor. Se os salários tivessem caído, ninguém precisaria proibir aumentos.",
+    "passo": "hist-medieval-10"
+   }
+  ]
+ },
+ "hist-africa": {
+  "cartas": [
+   {
+    "f": "De onde vinha a ideia de uma África sem história?",
+    "v": "Era argumento colonial: um continente sem passado próprio justificava a dominação.",
+    "passo": "hist-africa-1"
+   },
+   {
+    "f": "Que fontes a historiografia africana combinou para responder a essa ideia?",
+    "v": "Arqueologia, linguística, textos árabes e tradição oral, cada uma com sua própria crítica.",
+    "passo": "hist-africa-1"
+   },
+   {
+    "f": "O que o vale do Nilo e o mar Vermelho ligavam?",
+    "v": "O interior africano ao Mediterrâneo e à Índia. Egito, Kush e Axum viveram dessas ligações.",
+    "passo": "hist-africa-2"
+   },
+   {
+    "f": "O que aconteceu no colóquio da UNESCO de 1974 sobre o Egito antigo?",
+    "v": "Discutiu-se o povoamento do Egito antigo, com Cheikh Anta Diop de um lado e objeções de outros participantes. Não houve consenso.",
+    "passo": "hist-africa-2"
+   },
+   {
+    "f": "De que disciplinas vem o quadro da expansão banto?",
+    "v": "Da linguística histórica e da arqueologia. Os ritmos e as rotas seguem em discussão.",
+    "passo": "hist-africa-3"
+   },
+   {
+    "f": "De que viviam Gana, Mali e Songhai?",
+    "v": "Do controle das rotas de ouro e sal e do diálogo com o Islã.",
+    "passo": "hist-africa-4"
+   },
+   {
+    "f": "O que era Tombuctu?",
+    "v": "Um centro de ensino e de cópia de manuscritos no Sahel.",
+    "passo": "hist-africa-4"
+   },
+   {
+    "f": "Por que Kilwa e o Grande Zimbábue só se entendem juntos?",
+    "v": "O ouro vinha do planalto do Zimbábue e saía pelas cidades suaílis, como Kilwa, para o comércio do Índico.",
+    "passo": "hist-africa-5"
+   },
+   {
+    "f": "Como o reino do Congo se relacionou com Portugal?",
+    "v": "Converteu a corte ao cristianismo e trocou embaixadas. Ao mesmo tempo o tráfico corroía a autoridade do rei.",
+    "passo": "hist-africa-6"
+   },
+   {
+    "f": "Quantas pessoas foram embarcadas da África para as Américas, aproximadamente?",
+    "v": "Cerca de 12,5 milhões.",
+    "passo": "hist-africa-7"
+   },
+   {
+    "f": "Lovejoy e Thornton: como cada um vê o efeito do tráfico atlântico na África?",
+    "v": "Lovejoy sustenta que o tráfico transformou as sociedades africanas. Thornton vê elites africanas negociando com instituições que já existiam.",
+    "passo": "hist-africa-7"
+   },
+   {
+    "f": "O que aconteceu com a escravidão na África depois do fim do tráfico atlântico?",
+    "v": "Aumentou dentro do continente, ligada à produção para exportação de óleo de palma, cravo e amendoim.",
+    "passo": "hist-africa-8"
+   },
+   {
+    "f": "O que os novos países africanos herdaram da colonização?",
+    "v": "Fronteiras, dívidas e economias voltadas para fora.",
+    "passo": "hist-africa-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um historiador quer estudar um reino da savana sem documentos escritos internos. Qual combinação de fontes segue a proposta da História geral da África?",
+    "opcoes": [
+     "Só a tradição oral, por ser africana e preservar a voz dos próprios povos",
+     "Nenhuma combinação, porque sem escrita interna não se faz história desse reino",
+     "Tradição oral, arqueologia, linguística e textos árabes, cada um com sua crítica",
+     "Só relatos de viajantes europeus, por serem escritos e datados com precisão"
+    ],
+    "certa": 2,
+    "explica": "A proposta é combinar tipos de fonte e criticar cada um, sem privilegiar um só. Usar só a tradição oral troca um viés por outro, e a ideia de que sem escrita não há história é o argumento colonial que a obra contesta.",
+    "passo": "hist-africa-1"
+   },
+   {
+    "q": "Kush, no Sudão atual, governou o Egito por algumas décadas no século VIII a.C. O que esse fato ajuda a mostrar?",
+    "opcoes": [
+     "Que Axum foi fundado pelos egípcios para controlar o comércio do mar Vermelho",
+     "Que Kush foi sempre uma província governada pelo Egito, sem poder próprio",
+     "Que o vale do Nilo ligava o Egito ao interior africano, nos dois sentidos",
+     "Que o Egito estava isolado do resto da África e voltado só para o Mediterrâneo"
+    ],
+    "certa": 2,
+    "explica": "A dinastia kushita mostra o vale do Nilo como eixo de ligação entre o Egito e o interior. A ideia de um Egito isolado da África é a que esse caso desmente.",
+    "passo": "hist-africa-2"
+   },
+   {
+    "q": "Línguas bantas aparentadas são faladas de Camarões até a África do Sul. Por que a linguística sozinha não basta para datar a expansão?",
+    "opcoes": [
+     "Porque a expansão foi recente e já está documentada por viajantes europeus",
+     "Porque mostra parentesco e rotas, mas não datas firmes",
+     "Porque as línguas bantas não têm parentesco entre si e não formam uma família",
+     "Porque a linguística histórica só consegue estudar línguas que têm escrita antiga"
+    ],
+    "certa": 1,
+    "explica": "A linguística histórica mostra parentesco e sugere rotas, mas datas firmes vêm da arqueologia. As línguas bantas são aparentadas, e é justamente esse parentesco que permite reconstruir a expansão.",
+    "passo": "hist-africa-3"
+   },
+   {
+    "q": "Por que controlar as rotas de ouro e sal dava poder aos Estados do Sahel?",
+    "opcoes": [
+     "Porque o Sahel produzia ouro e sal no mesmo lugar e vendia os dois para o norte",
+     "Porque o Islã proibia o comércio de ouro",
+     "Porque não havia agricultura na região, e o comércio era a única fonte de comida",
+     "Porque ouro e sal tinham de passar pelo Sahel"
+    ],
+    "certa": 3,
+    "explica": "O Sahel ficava entre as minas de ouro e as jazidas de sal do deserto, e o controle da troca sustentava Gana, Mali e Songhai. O Islã não proibia o comércio de ouro e foi parceiro dessas trocas.",
+    "passo": "hist-africa-4"
+   },
+   {
+    "q": "Um prato de porcelana chinesa foi encontrado em Kilwa. Que caminho é o mais provável?",
+    "opcoes": [
+     "Foi trazido por portugueses no século XII, quando chegaram à costa oriental",
+     "Chegou pelo Índico, trocado por ouro do interior com mercadores da costa",
+     "Foi fabricado no Grande Zimbábue imitando peças chinesas vistas em Kilwa",
+     "Veio por terra, atravessando o Saara em caravanas até a costa do Índico"
+    ],
+    "certa": 1,
+    "explica": "Kilwa ligava o ouro do planalto do Zimbábue ao comércio do Índico, por onde chegavam produtos asiáticos. Os portugueses só chegaram ao Índico no fim do século XV.",
+    "passo": "hist-africa-5"
+   },
+   {
+    "q": "Njinga aliou-se aos portugueses, depois aos holandeses e por fim negociou de novo com Portugal. Como interpretar essas mudanças?",
+    "opcoes": [
+     "Como indecisão pessoal, sem lógica política, de uma rainha pressionada por todos os lados",
+     "Como uso de guerra e diplomacia para manter o poder",
+     "Como sinal de que ela não tinha exército próprio e dependia sempre de aliados europeus",
+     "Como submissão constante a Portugal, disfarçada por breves alianças com rivais"
+    ],
+    "certa": 1,
+    "explica": "Cada aliança respondia ao interesse de preservar seu poder diante de rivais e europeus. A leitura de submissão constante ignora as décadas de guerra contra Portugal.",
+    "passo": "hist-africa-6"
+   },
+   {
+    "q": "Um historiador mostra que reinos da costa da Guiné já tinham escravidão e mercados antes dos europeus e que suas elites controlavam os termos do comércio. Ele se aproxima de qual autor?",
+    "opcoes": [
+     "Mudimbe, que estuda como o saber europeu inventou a ideia de África",
+     "Nenhum dos dois, porque Lovejoy e Thornton concordam em tudo",
+     "Thornton, que vê elites negociando com instituições prévias",
+     "Lovejoy, que vê transformação profunda causada pelo tráfico"
+    ],
+    "certa": 2,
+    "explica": "A ênfase em instituições prévias e na agência das elites é a posição de Thornton. Lovejoy não nega que a escravidão existisse antes, mas sustenta que o tráfico a transformou.",
+    "passo": "hist-africa-7"
+   },
+   {
+    "q": "Por que a abolição do tráfico atlântico aumentou o uso de escravos na África Ocidental no século XIX?",
+    "opcoes": [
+     "Porque os escravizados passaram a produzir dentro da África para exportação",
+     "Porque os europeus passaram a comprar mais escravos no interior, longe das patrulhas",
+     "Porque a abolição foi ignorada por todos os países e o tráfico seguiu igual",
+     "Porque o Mfecane levou escravizados do sul para o oeste do continente"
+    ],
+    "certa": 0,
+    "explica": "Com o tráfico fechado, a mão de obra escravizada foi usada dentro do continente na produção para exportação. O Mfecane foi um processo no sul e não explica a África Ocidental.",
+    "passo": "hist-africa-8"
+   },
+   {
+    "q": "Pela Ata de Berlim de 1885, o que uma potência europeia precisava fazer para reivindicar um trecho de costa africana?",
+    "opcoes": [
+     "Obter o consentimento escrito dos chefes e povos locais do território",
+     "Notificar as outras potências e garantir uma autoridade efetiva no território",
+     "Ganhar uma votação na conferência, com maioria das potências presentes",
+     "Pagar uma taxa às outras potências pelo direito de explorar o território"
+    ],
+    "certa": 1,
+    "explica": "Os artigos 34 e 35 exigem notificação e ocupação efetiva. Os povos africanos não foram consultados, e por isso a opção do consentimento é o erro mais tentador.",
+    "passo": "hist-africa-9"
+   },
+   {
+    "q": "Gana ficou independente em 1957 por negociação; Angola em 1975, depois de guerra longa. O que explica melhor a diferença de forma?",
+    "opcoes": [
+     "As duas tiveram exatamente o mesmo processo, e só a data foi diferente",
+     "Angola foi colônia britânica, e os britânicos resistiram mais do que em Gana",
+     "Gana não tinha movimento nacionalista, e o Reino Unido decidiu sair por conta própria",
+     "Portugal, sob ditadura, recusou negociar até 1974"
+    ],
+    "certa": 3,
+    "explica": "A potência colonial e seu regime pesaram na forma da independência: Portugal só cedeu após 1974. Gana teve um forte movimento nacionalista, liderado por Nkrumah.",
+    "passo": "hist-africa-10"
+   }
+  ]
+ },
+ "hist-indigena": {
+  "cartas": [
+   {
+    "f": "Como os indígenas apareciam na historiografia mais antiga?",
+    "v": "Como gente do passado que sumiria aos poucos, sem papel na história depois da conquista.",
+    "passo": "hist-indigena-1"
+   },
+   {
+    "f": "O que mudou na pesquisa sobre história indígena desde os anos 1990?",
+    "v": "Ela passou a tratar das escolhas políticas dos indígenas, e autores indígenas entraram na conversa.",
+    "passo": "hist-indigena-1"
+   },
+   {
+    "f": "Por que as datas do povoamento da América mudam?",
+    "v": "Porque aparecem novos sítios, e a discussão envolve genética, geologia e o que conta como ferramenta.",
+    "passo": "hist-indigena-2"
+   },
+   {
+    "f": "Qual o problema político de falar em pré-história indígena?",
+    "v": "O termo sugere que a história só começa com a escrita, ou com a chegada dos europeus.",
+    "passo": "hist-indigena-2"
+   },
+   {
+    "f": "Que evidências mostram uma Amazônia habitada e transformada?",
+    "v": "Terras pretas, montículos e grandes aldeias, que indicam populações densas que manejaram a floresta.",
+    "passo": "hist-indigena-3"
+   },
+   {
+    "f": "O que era, de fato, o chamado império asteca?",
+    "v": "Uma aliança de três cidades que cobrava tributos de muitas outras.",
+    "passo": "hist-indigena-4"
+   },
+   {
+    "f": "Como o Estado inca integrou ecologias diferentes?",
+    "v": "Com estradas, depósitos e trabalho por turnos.",
+    "passo": "hist-indigena-5"
+   },
+   {
+    "f": "O que eram os quipos?",
+    "v": "Cordões com nós em que os incas registravam contas.",
+    "passo": "hist-indigena-5"
+   },
+   {
+    "f": "De onde vem a versão de poucos espanhóis derrubando impérios?",
+    "v": "Dos próprios conquistadores. Restall põe em primeiro plano os aliados indígenas, os africanos e as epidemias.",
+    "passo": "hist-indigena-6"
+   },
+   {
+    "f": "De que dependeu a colonização na costa do Brasil?",
+    "v": "De alianças com grupos tupis que tinham suas próprias guerras.",
+    "passo": "hist-indigena-7"
+   },
+   {
+    "f": "Que distinção a Coroa fazia entre os índios?",
+    "v": "Entre índios livres aldeados e índios que podiam ser escravizados em guerra justa.",
+    "passo": "hist-indigena-8"
+   },
+   {
+    "f": "O que o Diretório pombalino pretendia?",
+    "v": "Transformar os aldeados em súditos comuns, sem estatuto próprio.",
+    "passo": "hist-indigena-9"
+   },
+   {
+    "f": "O que a Constituição de 1988 reconheceu aos indígenas?",
+    "v": "Os direitos originários sobre as terras que ocupam. A mudança passou pela organização indígena na Constituinte.",
+    "passo": "hist-indigena-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Num livro didático, os indígenas aparecem nos capítulos sobre 1500 e somem depois do século XVII. Que ideia esse padrão reforça?",
+    "opcoes": [
+     "A de que eram gente do passado, destinada a sumir",
+     "A de que os indígenas fizeram escolhas políticas próprias ao longo de toda a colonização",
+     "A de que os indígenas nunca resistiram à conquista e aceitaram os colonos sem conflito",
+     "A de que os indígenas foram aliados constantes dos portugueses em todas as guerras"
+    ],
+    "certa": 0,
+    "explica": "Sumir das páginas depois da conquista reproduz a imagem de povos que se extinguiriam aos poucos. A ideia de escolhas políticas é justamente a da pesquisa posterior aos anos 1990, que critica esse padrão.",
+    "passo": "hist-indigena-1"
+   },
+   {
+    "q": "Um sítio arqueológico apresenta pedras lascadas com 30 mil anos. Que objeção é a mais típica nesse debate?",
+    "opcoes": [
+     "Que pedras lascadas não podem ser datadas por nenhum método conhecido",
+     "Que as lascas podem ter origem natural, e não ser ferramentas humanas",
+     "Que a genética já provou que não havia ninguém na América antes de 1492",
+     "Que as datas da ocupação só avançam com novos sítios e nunca recuam"
+    ],
+    "certa": 1,
+    "explica": "Uma das discussões centrais é o que conta como ferramenta, e lascas naturais podem imitar trabalho humano. As datas da ocupação recuam com novos sítios, ao contrário da ideia de que só avançam.",
+    "passo": "hist-indigena-2"
+   },
+   {
+    "q": "Que evidência mais claramente separa uma floresta manejada de uma intocada?",
+    "opcoes": [
+     "A presença de rios grandes e navegáveis, que facilitavam a circulação",
+     "Solos escuros e férteis com cerâmica e restos orgânicos, formados por ocupação humana",
+     "A presença de muitas espécies de árvores diferentes num mesmo trecho de mata",
+     "A ausência de cidades de pedra, sinal de que ninguém vivia ali em grande número"
+    ],
+    "certa": 1,
+    "explica": "As terras pretas são solos antrópicos e indicam ocupação longa e densa. A ausência de cidades de pedra não prova floresta intocada, porque as populações amazônicas construíam com terra e madeira.",
+    "passo": "hist-indigena-3"
+   },
+   {
+    "q": "Por que chamar o domínio mexica de império unificado pode enganar?",
+    "opcoes": [
+     "Porque era uma aliança de três cidades que cobrava tributos",
+     "Porque os mexicas não tinham cidades",
+     "Porque Tenochtitlan foi fundada depois da conquista, sobre ruínas mais antigas",
+     "Porque os mexicas governavam só o vale do México e não cobravam tributo de fora"
+    ],
+    "certa": 0,
+    "explica": "A Tríplice Aliança cobrava tributo de cidades que conservavam governos locais, e isso explica por que muitas se aliaram aos espanhóis. Tenochtitlan existia antes da conquista e era a maior cidade da aliança.",
+    "passo": "hist-indigena-4"
+   },
+   {
+    "q": "O Estado inca não tinha moeda nem mercado amplo. Como mobilizava recursos?",
+    "opcoes": [
+     "Com trabalho por turnos, depósitos de reserva e uma rede de estradas",
+     "Cobrando impostos em prata das comunidades andinas",
+     "Por mercados locais em que as comunidades trocavam excedentes, sem papel do Estado",
+     "Importando alimentos da Mesoamérica pelas rotas da costa do Pacífico"
+    ],
+    "certa": 0,
+    "explica": "O trabalho por turnos, os depósitos e as estradas integravam zonas ecológicas diferentes sem mercado. A prata só virou base de tributo sob os espanhóis.",
+    "passo": "hist-indigena-5"
+   },
+   {
+    "q": "Guaman Poma escreveu sua crônica ilustrada ao rei da Espanha no início do século XVII. O que isso exige na leitura de seus desenhos sobre o governo inca?",
+    "opcoes": [
+     "Que sejam descartados por serem tardios e posteriores à conquista",
+     "Que se considere o que ele queria obter do rei ao escrever a crônica",
+     "Que sejam lidos como fotografia exata do passado inca, por serem de autor andino",
+     "Que sejam lidos como fonte espanhola, sem nenhum valor como visão indígena"
+    ],
+    "certa": 1,
+    "explica": "Saber a quem o autor escrevia e o que queria é parte da crítica da fonte. Descartar por ser tardio joga fora um dos raros registros de um autor andino.",
+    "passo": "hist-indigena-5"
+   },
+   {
+    "q": "Restall chama os aliados indígenas de Cortés de guerreiros invisíveis. Por que invisíveis?",
+    "opcoes": [
+     "Porque eram poucos diante dos milhares de espanhóis",
+     "Porque as versões dos conquistadores os apagaram para engrandecer os espanhóis",
+     "Porque usavam armas europeias e se confundiam com os espanhóis nas crônicas",
+     "Porque só entraram na guerra depois da queda de Tenochtitlan"
+    ],
+    "certa": 1,
+    "explica": "As cartas e crônicas espanholas puseram os conquistadores no centro e deixaram de lado os milhares de aliados, como os tlaxcaltecas. Eles não eram poucos: eram a maior parte das tropas.",
+    "passo": "hist-indigena-6"
+   },
+   {
+    "q": "Por volta de 1560, tupiniquins se aliavam a portugueses e tupinambás a franceses. O que isso mostra sobre a colonização da costa?",
+    "opcoes": [
+     "Que os europeus entraram em guerras indígenas que já existiam antes deles",
+     "Que portugueses e franceses impuseram alianças a grupos que antes viviam em paz",
+     "Que todas as alianças foram permanentes, do primeiro contato até o fim do século",
+     "Que os tupis eram passivos e foram escolhidos como aliados pelos europeus"
+    ],
+    "certa": 0,
+    "explica": "As alianças seguiam rivalidades indígenas anteriores, e a colonização dependeu delas. Guerra e epidemias mudaram aliados e inimigos, então as alianças não foram permanentes.",
+    "passo": "hist-indigena-7"
+   },
+   {
+    "q": "Um colono quer escravizar índios de uma aldeia vizinha. Segundo a legislação colonial, que caminho legal ele tentaria usar?",
+    "opcoes": [
+     "Registrá-los como aldeados",
+     "Comprá-los de um padre",
+     "Declarar uma guerra justa contra eles",
+     "Pedir que a Câmara os declare estrangeiros"
+    ],
+    "certa": 2,
+    "explica": "A guerra justa era a via legal de escravização, e por isso foi tão disputada. Registrar como aldeados faria o oposto: daria a eles o estatuto de livres.",
+    "passo": "hist-indigena-8"
+   },
+   {
+    "q": "No século XIX, autoridades declararam que certas aldeias já não tinham índios. Quem ganhava com isso?",
+    "opcoes": [
+     "Os missionários, que passavam a administrar as terras em nome do governo",
+     "A Igreja, que recebia as aldeias e as transformava em paróquias",
+     "Fazendeiros e câmaras, que ficavam com as terras",
+     "Os próprios aldeados, que ganhavam lotes individuais de terra para cultivar"
+    ],
+    "certa": 2,
+    "explica": "Declarar a aldeia extinta abria suas terras para particulares e municípios, já que a disputa no século XIX era pela terra. A opção dos aldeados ganharem terra é tentadora, mas eles costumavam perder as terras coletivas.",
+    "passo": "hist-indigena-9"
+   }
+  ]
+ },
+ "hist-moderna": {
+  "cartas": [
+   {
+    "f": "Quem ajudou a criar o rótulo de época moderna?",
+    "v": "Os humanistas, ao inventar uma Idade Média entre eles e os antigos.",
+    "passo": "hist-moderna-1"
+   },
+   {
+    "f": "Do que depende o início e o fim da época moderna?",
+    "v": "Do que se escolhe medir: política, economia ou outras regiões do mundo dão datas diferentes.",
+    "passo": "hist-moderna-1"
+   },
+   {
+    "f": "O que Burckhardt viu no Renascimento italiano?",
+    "v": "O nascimento do indivíduo moderno.",
+    "passo": "hist-moderna-2"
+   },
+   {
+    "f": "Como a historiografia posterior revisou Burckhardt?",
+    "v": "Mostrou continuidades com a Idade Média e perguntou quem ficou de fora, a começar pelas mulheres.",
+    "passo": "hist-moderna-2"
+   },
+   {
+    "f": "De onde partiu Lutero?",
+    "v": "De uma disputa acadêmica sobre indulgências. Príncipes, cidades e camponeses deram usos diferentes à sua mensagem.",
+    "passo": "hist-moderna-3"
+   },
+   {
+    "f": "O que os portugueses encontraram no Índico?",
+    "v": "Um oceano já cheio de mercadores, com rotas e portos antigos. A Europa de 1500 era uma região entre outras.",
+    "passo": "hist-moderna-4"
+   },
+   {
+    "f": "Para onde foi boa parte da prata americana?",
+    "v": "Para a China.",
+    "passo": "hist-moderna-4"
+   },
+   {
+    "f": "Por que só conhecemos Menocchio?",
+    "v": "Porque foi julgado pela Inquisição. A fonte é o registro de quem o perseguiu.",
+    "passo": "hist-moderna-5"
+   },
+   {
+    "f": "Federici e Levack: como cada um explica a caça às bruxas?",
+    "v": "Federici liga a perseguição à formação do capitalismo. Levack dá mais peso ao direito, à religião e às crises locais.",
+    "passo": "hist-moderna-6"
+   },
+   {
+    "f": "Como Anderson define o absolutismo?",
+    "v": "Como reorganização do poder da nobreza, não como um Estado acima das classes.",
+    "passo": "hist-moderna-7"
+   },
+   {
+    "f": "O que as pesquisas recentes mostram sobre os reis absolutos?",
+    "v": "Reis que governavam negociando com elites e corpos, e por isso se discute se o conceito ainda serve.",
+    "passo": "hist-moderna-7"
+   },
+   {
+    "f": "O que foi a crise do século XVII?",
+    "v": "Guerra, fome, revolta e queda de população em lugares distantes ao mesmo tempo. Há quem duvide de que tenha sido uma só crise.",
+    "passo": "hist-moderna-8"
+   },
+   {
+    "f": "Como terminaram as revoluções inglesas de 1640 a 1689?",
+    "v": "Com uma monarquia limitada pelo Parlamento, depois de um rei executado e de uma república.",
+    "passo": "hist-moderna-9"
+   },
+   {
+    "f": "O que criou um público que julgava o governo no século XVIII?",
+    "v": "Jornais, cafés, academias e livros proibidos. Fica em aberto o que essa leitura teve a ver com 1789.",
+    "passo": "hist-moderna-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um historiador da China e outro da Europa ocidental discordam sobre quando começa a época moderna. Qual conclusão segue a proposta do tópico?",
+    "opcoes": [
+     "O corte depende do que cada um mede, e cronologias diferentes dão inícios diferentes",
+     "Não há época moderna fora da Europa, e a China deve ter outra periodização",
+     "Os dois estão errados, porque o período começa em 1500 em todo lugar do mundo",
+     "O da Europa está certo, porque o conceito de época moderna nasceu na Europa"
+    ],
+    "certa": 0,
+    "explica": "O início do período depende do que se escolhe medir, e cronologias políticas, econômicas ou de outras regiões não coincidem. Dizer que o europeu está certo porque o conceito é europeu é tomar a origem do rótulo como prova.",
+    "passo": "hist-moderna-1"
+   },
+   {
+    "q": "Maquiavel aconselha o príncipe a ser temido em vez de amado quando não puder ser os dois. Por que isso contraria os espelhos de príncipes medievais?",
+    "opcoes": [
+     "Porque os espelhos mandavam o príncipe obedecer ao papa em todas as decisões políticas",
+     "Porque os espelhos proibiam a guerra e mandavam o príncipe buscar sempre a paz",
+     "Porque Maquiavel defende a república ali, e os espelhos defendiam a monarquia",
+     "Porque separa a política da virtude cristã que os espelhos de príncipes pediam"
+    ],
+    "certa": 3,
+    "explica": "O conselho rompe a equação entre bom príncipe e príncipe virtuoso no sentido cristão. O príncipe é um livro sobre principados, então dizer que ele defende a república ali é o erro mais tentador.",
+    "passo": "hist-moderna-2"
+   },
+   {
+    "q": "Na Guerra dos Camponeses de 1525, camponeses invocaram Lutero para exigir o fim de cargas senhoriais, e Lutero os condenou. O que o episódio ilustra?",
+    "opcoes": [
+     "Que a Reforma foi só uma questão acadêmica entre teólogos, sem efeito no campo",
+     "Que Lutero apoiava a revolução social e só recuou depois da derrota dos camponeses",
+     "Que grupos sociais diferentes deram usos diferentes à mesma Reforma",
+     "Que a Reforma foi imposta de cima, sem participação popular"
+    ],
+    "certa": 2,
+    "explica": "Príncipes, cidades e camponeses leram a Reforma conforme seus interesses, e Lutero se alinhou aos príncipes. Ele condenou a revolta, então não apoiava a revolução social.",
+    "passo": "hist-moderna-3"
+   },
+   {
+    "q": "Em Calicute, mercadores locais riram dos presentes de Vasco da Gama, como panos simples e chapéus. O que a cena mostra?",
+    "opcoes": [
+     "Que os portugueses dominavam o Índico desde a chegada e podiam impor seus produtos",
+     "Que os indianos não conheciam o comércio de longa distância e desprezavam estrangeiros",
+     "Que o samorim era aliado de Portugal e os mercadores zombavam dele",
+     "Que os portugueses tinham pouco a oferecer num comércio já rico e antigo"
+    ],
+    "certa": 3,
+    "explica": "O riso mostra um Índico com mercadores ricos, para quem os produtos europeus valiam pouco. A ideia de domínio português desde a chegada inverte a situação inicial.",
+    "passo": "hist-moderna-4"
+   },
+   {
+    "q": "Ginzburg reconstrói a cosmologia de Menocchio a partir dos processos da Inquisição. Qual a principal cautela com essa fonte?",
+    "opcoes": [
+     "Que a Inquisição registrava só nomes, datas e sentenças, sem as falas do réu",
+     "Que as falas foram registradas por quem o perseguia, em interrogatório, e as perguntas moldam as respostas",
+     "Que os processos foram falsificados no século XIX por críticos da Igreja",
+     "Que o moleiro escreveu os processos sozinho, sem mediação de inquisidores"
+    ],
+    "certa": 1,
+    "explica": "A voz de Menocchio chega pelo filtro de inquisidores que buscavam heresia, e isso pede leitura crítica. Os processos registram longas falas, não só nomes e datas, e por isso o livro é possível.",
+    "passo": "hist-moderna-5"
+   },
+   {
+    "q": "A Inglaterra, que proibia a tortura em julgamentos comuns, executou relativamente poucas bruxas; territórios alemães fragmentados executaram muitas. Que explicação esse contraste favorece?",
+    "opcoes": [
+     "A de que a caça às bruxas foi igual em toda a Europa, com variações só aparentes",
+     "A de Levack, que dá peso ao direito local e às regras sobre o uso da tortura",
+     "A de que a Igreja católica controlava os tribunais ingleses e evitava condenações",
+     "A de que a Inglaterra não tinha crença em bruxas nem leis contra a bruxaria"
+    ],
+    "certa": 1,
+    "explica": "O contraste aponta para regras jurídicas e para o controle sobre tribunais locais, que Levack enfatiza. A Inglaterra tinha crença em bruxas e julgamentos, só que com outro direito.",
+    "passo": "hist-moderna-6"
+   },
+   {
+    "q": "Um estudo mostra que Luís XIV negociava impostos com estados provinciais e comprava a lealdade de nobres com cargos e pensões. Esse dado pesa contra qual ideia?",
+    "opcoes": [
+     "A de que nobres recebiam cargos e pensões da Coroa em troca de lealdade",
+     "A de que a nobreza ainda existia como grupo privilegiado no século XVII",
+     "A de um rei absoluto que governava sozinho, sem negociar e sem limites",
+     "A de que a França era uma monarquia hereditária no século XVII"
+    ],
+    "certa": 2,
+    "explica": "Pesquisas recentes mostram reis que governavam negociando, e isso enfraquece a imagem de poder ilimitado. Cargos e pensões em troca de lealdade não são contrariados pelo dado: são o próprio dado.",
+    "passo": "hist-moderna-7"
+   },
+   {
+    "q": "Hobsbawm explica a crise do século XVII como um problema da economia na passagem para o capitalismo; Trevor-Roper, como um conflito entre as sociedades e Estados com cortes caras. Em que os dois concordam?",
+    "opcoes": [
+     "Que a crise teve uma única causa, a Guerra dos Trinta Anos",
+     "Que a crise foi só religiosa, causada pelas guerras entre católicos e protestantes",
+     "Que não houve crise geral, só problemas locais sem relação entre si",
+     "Que houve uma crise geral, explicada de modos diferentes"
+    ],
+    "certa": 3,
+    "explica": "Os dois aceitam uma crise geral e divergem na causa, econômica para um e política para o outro. Quem duvida de que tenha sido uma só crise é uma terceira posição.",
+    "passo": "hist-moderna-8"
+   },
+   {
+    "q": "A Paz de Vestfália é chamada de nascimento do Estado soberano. O que a leitura dos tratados permite avaliar?",
+    "opcoes": [
+     "Se o papa assinou os tratados e aceitou a divisão religiosa do Império",
+     "Se a ideia está no texto ou foi atribuída depois",
+     "Se a Guerra dos Trinta Anos de fato ocorreu na Europa central",
+     "Se a Inglaterra participou da paz e assinou os tratados com as outras potências"
+    ],
+    "certa": 1,
+    "explica": "Ler os artigos permite comparar o que dizem sobre religião e direitos dos príncipes com a tese atribuída a eles. A existência da guerra não está em discussão.",
+    "passo": "hist-moderna-8"
+   },
+   {
+    "q": "O Bill of Rights de 1689 exige consentimento do Parlamento para impostos e exército e exclui católicos do trono. Que leitura das revoluções inglesas essa combinação apoia?",
+    "opcoes": [
+     "Que limitaram o rei e tiveram dimensão religiosa",
+     "Que aboliram a monarquia de vez e criaram uma república parlamentar",
+     "Que foram só uma revolução social de camponeses contra os senhores de terra",
+     "Que restauraram o absolutismo depois do fracasso da república"
+    ],
+    "certa": 0,
+    "explica": "O texto limita o rei e trata a sucessão em termos religiosos, o que dá peso às leituras política e religiosa. A monarquia não foi abolida em 1689: foi limitada.",
+    "passo": "hist-moderna-9"
+   }
+  ]
+ },
+ "hist-americacol": {
+  "cartas": [
+   {
+    "f": "Onde Colombo achou que tinha chegado?",
+    "v": "À Ásia. Morreu convencido disso, e a ideia de um continente novo foi construída depois.",
+    "passo": "hist-americacol-1"
+   },
+   {
+    "f": "Por que a palavra usada para 1492 importa?",
+    "v": "Descoberta, invenção, encontro ou conquista: cada uma carrega uma interpretação do que aconteceu.",
+    "passo": "hist-americacol-1"
+   },
+   {
+    "f": "O que era o Requerimento?",
+    "v": "Um texto lido aos indígenas exigindo submissão ao rei e à Igreja, sob ameaça de guerra. Era lido em espanhol a quem não entendia espanhol.",
+    "passo": "hist-americacol-2"
+   },
+   {
+    "f": "Sepúlveda e Las Casas: o que cada um defendia?",
+    "v": "Sepúlveda justificava a guerra contra os indígenas como servos por natureza. Las Casas defendia a conversão pacífica e denunciava a violência da conquista.",
+    "passo": "hist-americacol-2"
+   },
+   {
+    "f": "Quais as causas da queda da população indígena no século XVI?",
+    "v": "Doença, guerra, trabalho forçado e fome, somadas. Os números anteriores a 1492 são estimativas muito distantes entre si.",
+    "passo": "hist-americacol-3"
+   },
+   {
+    "f": "Como o poder se dividia na América espanhola?",
+    "v": "Entre vice-reis, audiências e cabildos, que dividiam poder e se vigiavam.",
+    "passo": "hist-americacol-4"
+   },
+   {
+    "f": "O que significa uma ordem acatada sem ser cumprida?",
+    "v": "A autoridade local reconhecia a ordem do rei, mas adiava a execução. Com ordens que levavam meses, isso dava margem de negociação.",
+    "passo": "hist-americacol-4"
+   },
+   {
+    "f": "O que era a mita em Potosí?",
+    "v": "Trabalho indígena por turnos nas minas de prata. Convivia com trabalhadores que vendiam minério por conta própria.",
+    "passo": "hist-americacol-5"
+   },
+   {
+    "f": "Onde a hacienda cresceu?",
+    "v": "Onde havia mercado para abastecer, como cidades e minas.",
+    "passo": "hist-americacol-6"
+   },
+   {
+    "f": "Como a hierarquia de cor funcionava nas cidades coloniais?",
+    "v": "Existia na lei e nas pinturas de castas, e era contornada no dia a dia.",
+    "passo": "hist-americacol-6"
+   },
+   {
+    "f": "Que papel a Igreja tinha na América espanhola?",
+    "v": "Controlava registro, escola e boa parte do crédito.",
+    "passo": "hist-americacol-7"
+   },
+   {
+    "f": "Qual a tese de Eric Williams?",
+    "v": "Os lucros do açúcar e da escravidão no Caribe ajudaram a financiar a indústria inglesa. A medida desse vínculo é debatida até hoje.",
+    "passo": "hist-americacol-8"
+   },
+   {
+    "f": "Qual a pergunta de Edmund Morgan sobre a Virgínia?",
+    "v": "Como homens que viviam da escravidão formularam uma teoria da liberdade.",
+    "passo": "hist-americacol-9"
+   },
+   {
+    "f": "O que as reformas bourbônicas queriam?",
+    "v": "Cobrar mais e controlar melhor as colônias. Nos Andes, a rebelião de Túpac Amaru começou em 1780.",
+    "passo": "hist-americacol-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um livro chama 1492 de \"encontro de dois mundos\". Que crítica um historiador poderia fazer a essa escolha de palavra?",
+    "opcoes": [
+     "Que ela confirma que Colombo sabia ter chegado a um continente novo",
+     "Que ela é neutra e por isso não tem problema",
+     "Que ela é a mesma coisa que dizer descoberta",
+     "Que ela suaviza a violência e a desigualdade da conquista"
+    ],
+    "certa": 3,
+    "explica": "Cada palavra para 1492 carrega uma interpretação, e encontro sugere uma troca entre iguais. Nenhuma palavra é neutra, e Colombo morreu achando que estava na Ásia.",
+    "passo": "hist-americacol-1"
+   },
+   {
+    "q": "Por que o Requerimento ilustra o problema da legitimidade da conquista?",
+    "opcoes": [
+     "Porque foi escrito por Las Casas para justificar a conquista pacífica",
+     "Porque proibia a guerra contra os indígenas que aceitassem ouvir a leitura",
+     "Porque exigia submissão de quem não entendia a língua em que era lido",
+     "Porque foi aprovado pelos chefes indígenas antes de ser lido nas aldeias"
+    ],
+    "certa": 2,
+    "explica": "Lido em espanhol, o texto era uma formalidade jurídica que transformava a recusa em pretexto para guerra. Las Casas foi um crítico dessa prática, não seu autor.",
+    "passo": "hist-americacol-2"
+   },
+   {
+    "q": "Na disputa de Valladolid, quem sustentava que os indígenas eram servos por natureza e que a guerra contra eles era justa?",
+    "opcoes": [
+     "Colombo, em suas cartas aos reis",
+     "Vitoria",
+     "Sepúlveda",
+     "Las Casas"
+    ],
+    "certa": 2,
+    "explica": "Sepúlveda usou Aristóteles para defender a servidão natural e a guerra justa. Las Casas foi seu oponente direto e defendia a conversão pacífica.",
+    "passo": "hist-americacol-2"
+   },
+   {
+    "q": "Estimativas da população do México central antes de 1519 vão de cerca de 5 a 25 milhões. O que isso implica para medir a queda demográfica?",
+    "opcoes": [
+     "Que não houve queda real, só erro de contagem nos registros espanhóis",
+     "Que só as doenças importam, e o número inicial não muda a explicação",
+     "Que a escala da queda populacional depende muito da estimativa inicial",
+     "Que a queda pode ser calculada com precisão a partir dos registros de tributo"
+    ],
+    "certa": 2,
+    "explica": "Com pontos de partida tão distantes, a proporção da queda muda muito, embora todos concordem que foi brutal. A ideia de cálculo preciso ignora a incerteza das fontes anteriores a 1492.",
+    "passo": "hist-americacol-3"
+   },
+   {
+    "q": "Uma audiência recebe do rei uma ordem de libertar escravos indígenas e responde que a acata, mas suspende a execução enquanto consulta o Conselho. O que isso mostra sobre o governo colonial?",
+    "opcoes": [
+     "Que a colônia era independente de fato e só mantinha o rei como símbolo",
+     "Que o rei não tinha autoridade nenhuma sobre os tribunais americanos",
+     "Que a distância e a divisão de poderes davam espaço para negociar e adiar ordens",
+     "Que a audiência desobedecia abertamente ao rei sem medo de punição"
+    ],
+    "certa": 2,
+    "explica": "Acatar sem cumprir reconhecia o rei e ao mesmo tempo negociava a aplicação, num sistema de meses de viagem. O rei continuava a ser a fonte de legitimidade, então dizer que ele não tinha autoridade nenhuma vai longe demais.",
+    "passo": "hist-americacol-4"
+   },
+   {
+    "q": "Parte da prata de Potosí acabou em Manila e dali na China. Que ligação isso revela?",
+    "opcoes": [
+     "Que o trabalho indígena andino estava ligado a um comércio de escala mundial",
+     "Que a prata circulava só dentro do império espanhol, entre Lima e Sevilha",
+     "Que a mita foi abolida no século XVI e trocada por trabalho assalariado",
+     "Que a prata ficava toda em Sevilha e dali pagava as guerras da Coroa"
+    ],
+    "certa": 0,
+    "explica": "A prata extraída por turnos de trabalho indígena circulava até a Ásia, ligando Andes, Sevilha e Manila. A ideia de que toda a prata ficava em Sevilha é o erro mais comum.",
+    "passo": "hist-americacol-5"
+   },
+   {
+    "q": "Um mestiço rico consegue ser registrado como espanhol e obter um cargo na Lima colonial. O que o caso indica?",
+    "opcoes": [
+     "Que as pinturas de castas eram retratos fiéis da sociedade colonial",
+     "Que a hierarquia existia na lei e podia ser contornada com dinheiro",
+     "Que não havia hierarquia de cor na prática nem na lei",
+     "Que só a Igreja decidia a cor de cada um no registro de batismo, sem apelação"
+    ],
+    "certa": 1,
+    "explica": "A classificação legal era real, mas dinheiro e relações permitiam mudar de categoria. Se não houvesse hierarquia, não seria preciso contorná-la.",
+    "passo": "hist-americacol-6"
+   },
+   {
+    "q": "Uma comunidade indígena do México colonial mantém um cabildo próprio, defende suas terras na justiça e organiza festas a um santo padroeiro. Como interpretar?",
+    "opcoes": [
+     "Como recusa a qualquer contato com o império, mantendo só as formas antigas",
+     "Como reorganização das próprias instituições para sobreviver dentro do império",
+     "Como prova de que a Igreja não atuava ali e os indígenas se organizavam sozinhos",
+     "Como abandono total da cultura indígena em favor das instituições espanholas"
+    ],
+    "certa": 1,
+    "explica": "As comunidades usaram instituições coloniais, como o cabildo e o santo padroeiro, para manter terra e coesão. Não se trata de abandono, porque essas formas foram apropriadas.",
+    "passo": "hist-americacol-7"
+   },
+   {
+    "q": "Um estudo calcula que os lucros do comércio escravista eram uma parte pequena do investimento total da Inglaterra no século XVIII. Esse estudo pesa contra qual tese?",
+    "opcoes": [
+     "A de Morgan, de que escravidão e liberdade cresceram juntas na Virgínia",
+     "A de Williams, sobre lucros escravistas e indústria",
+     "A de Las Casas, de que a conquista destruiu as populações indígenas",
+     "A de que houve escravidão africana em grande escala no Caribe britânico"
+    ],
+    "certa": 1,
+    "explica": "O debate sobre Williams é justamente a medida do vínculo entre lucros escravistas e indústria. Morgan trata de liberdade e escravidão na Virgínia, não de investimento industrial.",
+    "passo": "hist-americacol-8"
+   },
+   {
+    "q": "Na Virgínia, os primeiros trabalhadores eram servos contratados por alguns anos, e depois a mão de obra passou a ser de africanos em escravidão hereditária. Qual a diferença essencial entre os dois regimes?",
+    "opcoes": [
+     "Não havia diferença, os dois eram hereditários e passavam de pais para filhos",
+     "Os servos eram africanos, e os escravizados eram ingleses pobres trazidos à força",
+     "O servo contratado não podia ser vendido nem punido pelo patrão durante o contrato",
+     "O servo tinha prazo; a escravidão passava aos filhos"
+    ],
+    "certa": 3,
+    "explica": "O contrato tinha prazo, enquanto a escravidão racial passava aos filhos. A ideia de que o servo não podia ser vendido nem punido é tentadora, mas servos contratados podiam ter o contrato transferido e sofrer punições.",
+    "passo": "hist-americacol-9"
+   }
+  ]
+ },
+ "hist-brasilcol": {
+  "cartas": [
+   {
+    "f": "Por que Portugal levou três décadas para ocupar o Brasil?",
+    "v": "Porque chegou a caminho da Índia, que era a prioridade. O Brasil só passou a ser ocupado de forma sistemática por volta de 1530.",
+    "passo": "hist-brasilcol-1"
+   },
+   {
+    "f": "Quando a carta de Caminha foi publicada, e por que isso importa?",
+    "v": "No século XIX, quando o país independente procurava uma certidão de nascimento. O uso do documento diz muito sobre quem o publicou.",
+    "passo": "hist-brasilcol-1"
+   },
+   {
+    "f": "Como a Coroa organizou a ocupação no século XVI?",
+    "v": "Primeiro delegou a particulares, com as capitanias. Depois centralizou parte do governo em Salvador, com o governo-geral.",
+    "passo": "hist-brasilcol-2"
+   },
+   {
+    "f": "Qual trabalho veio primeiro nos engenhos?",
+    "v": "O indígena escravizado. A troca pelo trabalho africano durou décadas.",
+    "passo": "hist-brasilcol-2"
+   },
+   {
+    "f": "Por que o engenho era lavoura e fábrica?",
+    "v": "Plantava a cana e a transformava em açúcar no mesmo lugar, com ritmo de safra que varava a noite.",
+    "passo": "hist-brasilcol-3"
+   },
+   {
+    "f": "Quem vivia em volta do engenho?",
+    "v": "Senhores, lavradores de cana, artesãos livres e a maioria escravizada.",
+    "passo": "hist-brasilcol-3"
+   },
+   {
+    "f": "Qual a tese de Alencastro sobre o Atlântico Sul?",
+    "v": "As duas margens formam um só espaço: a produção ficava no Brasil e a reprodução da mão de obra em Angola.",
+    "passo": "hist-brasilcol-4"
+   },
+   {
+    "f": "Quanto tempo durou o Brasil holandês, e o que estava em jogo?",
+    "v": "De 1630 a 1654. Estavam em jogo o açúcar, a guerra entre Portugal e Espanha e os portos negreiros da África.",
+    "passo": "hist-brasilcol-5"
+   },
+   {
+    "f": "Que instituições vigiavam a vida religiosa na colônia?",
+    "v": "Missionários, irmandades e as visitações do Santo Ofício.",
+    "passo": "hist-brasilcol-6"
+   },
+   {
+    "f": "O que as bandeiras buscavam antes dos metais?",
+    "v": "Cativos indígenas.",
+    "passo": "hist-brasilcol-7"
+   },
+   {
+    "f": "Qual o problema das fontes sobre Palmares?",
+    "v": "Quase tudo o que se sabe veio de quem o combateu.",
+    "passo": "hist-brasilcol-7"
+   },
+   {
+    "f": "O que o ouro mudou na colônia?",
+    "v": "Deslocou gente, gado e impostos para o interior e criou uma rede de vilas, com mais mobilidade e muita pobreza.",
+    "passo": "hist-brasilcol-8"
+   },
+   {
+    "f": "O que ligava as reformas pombalinas?",
+    "v": "Companhias de comércio, expulsão dos jesuítas e tratados de limites faziam parte do esforço de tirar mais da colônia e defendê-la.",
+    "passo": "hist-brasilcol-9"
+   },
+   {
+    "f": "Quais duas teses disputam o sentido da colonização?",
+    "v": "O antigo sistema colonial, de Fernando Novais, e a monarquia negociada, que vê acordos entre a Coroa e elites locais.",
+    "passo": "hist-brasilcol-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "A carta de Caminha ficou guardada por séculos e foi publicada no século XIX, logo depois da independência. Que leitura crítica isso sugere?",
+    "opcoes": [
+     "Que Caminha já queria fundar uma nação ao escrever ao rei de Portugal",
+     "Que a carta é falsa e foi publicada para inventar uma origem nobre",
+     "Que ela virou certidão de nascimento do novo país recém-independente",
+     "Que a carta foi escrita no século XIX e atribuída a Caminha por nacionalistas"
+    ],
+    "certa": 2,
+    "explica": "O uso de um documento pode ser bem posterior à sua produção, e a carta virou peça da memória nacional no século XIX. A data tardia de publicação não prova que seja falsa.",
+    "passo": "hist-brasilcol-1"
+   },
+   {
+    "q": "Por que a substituição do trabalho indígena pelo africano nos engenhos levou décadas?",
+    "opcoes": [
+     "Porque os africanos só chegaram ao Brasil no século XVIII, com o ouro",
+     "Porque os indígenas eram todos livres desde 1500 e não podiam ser escravizados",
+     "Porque exigiu capital e expansão do tráfico",
+     "Porque a lei portuguesa proibiu a escravidão africana no Brasil até 1600"
+    ],
+    "certa": 2,
+    "explica": "Comprar africanos exigia capital e redes de tráfico, e o trabalho indígena escravizado continuou enquanto isso. Africanos já trabalhavam no Brasil no século XVI, então dizer que só chegaram no século XVIII é falso.",
+    "passo": "hist-brasilcol-2"
+   },
+   {
+    "q": "Na safra, a moenda e as caldeiras trabalhavam dia e noite. Por que o engenho não podia parar?",
+    "opcoes": [
+     "Porque a lei exigia trabalho noturno nos engenhos reais durante a safra",
+     "Porque os senhores moravam longe e só vinham ao engenho uma vez por semana",
+     "Porque a cana cortada estraga rápido e precisa ser moída logo",
+     "Porque os senhores queriam evitar o calor do dia"
+    ],
+    "certa": 2,
+    "explica": "A cana perde o caldo pouco depois de cortada, e isso impunha o ritmo da fábrica. Não havia lei exigindo trabalho noturno: o ritmo vinha da própria produção.",
+    "passo": "hist-brasilcol-3"
+   },
+   {
+    "q": "Navios saíam do Rio de Janeiro com cachaça e tabaco direto para Luanda e voltavam com escravizados, sem passar por Lisboa. Que tese esse fato apoia?",
+    "opcoes": [
+     "A de que Angola não tinha relação econômica com o Brasil",
+     "A de Alencastro, de um Atlântico Sul que unia as duas margens",
+     "A de que o tráfico era controlado por holandeses durante todo o período colonial",
+     "A de que todo comércio colonial passava pela metrópole antes de chegar à colônia"
+    ],
+    "certa": 1,
+    "explica": "As rotas diretas Brasil–África são a base da tese de um espaço bilateral no Atlântico Sul. A ideia de que tudo passava por Lisboa é o que esse fato contradiz.",
+    "passo": "hist-brasilcol-4"
+   },
+   {
+    "q": "Os holandeses tomaram Olinda em 1630 e Luanda em 1641. Por que as duas conquistas fazem sentido juntas?",
+    "opcoes": [
+     "Porque Luanda também produzia açúcar e competia com Pernambuco",
+     "Porque Olinda e Luanda eram as duas capitais do império português",
+     "Porque os engenhos dependiam dos escravizados trazidos de Angola",
+     "Porque Luanda era a base da armada portuguesa no Atlântico Sul"
+    ],
+    "certa": 2,
+    "explica": "Açúcar e tráfico eram partes do mesmo negócio, e controlar só uma delas não bastava. Luanda era porto negreiro, não produtora de açúcar.",
+    "passo": "hist-brasilcol-5"
+   },
+   {
+    "q": "Vieira pregou a escravizados de um engenho que seu sofrimento os unia à paixão de Cristo. Que dupla leitura política o sermão permite?",
+    "opcoes": [
+     "Que critica os senhores e pede aos escravizados paciência",
+     "Que ele negava a existência da escravidão e chamava os cativos de servos",
+     "Que ele defendia a abolição imediata e, ao mesmo tempo, apoiava o tráfico",
+     "Que ele era contra a Igreja e a favor dos holandeses que ocupavam o Nordeste"
+    ],
+    "certa": 0,
+    "explica": "O sermão reconhece o sofrimento e critica os senhores, mas o transforma em caminho de salvação pela paciência, e por isso seu sentido político é discutido. Vieira não defendeu a abolição.",
+    "passo": "hist-brasilcol-6"
+   },
+   {
+    "q": "As primeiras bandeiras paulistas atacavam missões jesuíticas do Guairá. O que buscavam?",
+    "opcoes": [
+     "Cativos indígenas para trabalhar e vender",
+     "Converter os indígenas das missões à fé",
+     "Terras para plantar café no interior",
+     "Ouro, que já era explorado nas missões"
+    ],
+    "certa": 0,
+    "explica": "As bandeiras buscavam cativos antes de metais, e as missões concentravam indígenas já aldeados. O ouro das Minas só seria descoberto no fim do século XVII.",
+    "passo": "hist-brasilcol-7"
+   },
+   {
+    "q": "Um historiador estuda Palmares com relatos de expedições militares e cartas de governadores. Que cuidado é essencial?",
+    "opcoes": [
+     "Lembrar que as fontes vêm de quem combateu Palmares",
+     "Nenhum, porque fontes oficiais de governadores são neutras e bem informadas",
+     "Descartar tudo e usar só a tradição oral das comunidades quilombolas",
+     "Supor que Palmares não existiu, já que só há relatos de inimigos"
+    ],
+    "certa": 0,
+    "explica": "Quase tudo sobre Palmares vem de quem o combateu, e isso molda números, termos e julgamentos. Descartar as fontes deixaria o historiador sem quase nada para trabalhar.",
+    "passo": "hist-brasilcol-7"
+   },
+   {
+    "q": "Comparada à sociedade do engenho, a sociedade das Minas no século XVIII tinha mais de quê?",
+    "opcoes": [
+     "Mais mobilidade, com vilas, comércio e alforrias, embora com muita pobreza",
+     "Mais concentração da riqueza numa só família por vila, como nos engenhos",
+     "Mais trabalho indígena do que africano nas lavras e nos serviços",
+     "Mais isolamento do resto da colônia, por causa da distância do litoral"
+    ],
+    "certa": 0,
+    "explica": "O ouro criou uma rede urbana com mais mobilidade social do que no engenho, sem eliminar a pobreza. A região não ficou isolada: atraiu gente, gado e comércio de toda a colônia.",
+    "passo": "hist-brasilcol-8"
+   },
+   {
+    "q": "A Inconfidência Mineira teve participantes da elite letrada e falava em república; a Conjuração Baiana teve alfaiates e soldados pardos e falava em igualdade. Quem lê as duas pela tese de Novais vê nelas o quê?",
+    "opcoes": [
+     "Movimentos iguais com os mesmos projetos",
+     "Prova de que a monarquia negociava tudo com as elites",
+     "Revoltas sem nenhuma relação com a colônia",
+     "Sinais da crise do antigo sistema colonial"
+    ],
+    "certa": 3,
+    "explica": "Para Novais, essas crises expressam o esgotamento do antigo sistema colonial. A leitura pela negociação entre Coroa e elites é a da tese rival da monarquia negociada.",
+    "passo": "hist-brasilcol-10"
+   }
+  ]
+ },
+ "hist-seculo19": {
+  "cartas": [
+   {
+    "f": "O que mudou a Inglaterra na Revolução Industrial?",
+    "v": "Algodão, carvão e fábrica, em poucas gerações.",
+    "passo": "hist-seculo19-1"
+   },
+   {
+    "f": "Que respostas se dão a por que a industrialização começou na Inglaterra?",
+    "v": "Vão de instituições a colônias e ao preço do carvão. É uma das perguntas mais discutidas da área.",
+    "passo": "hist-seculo19-1"
+   },
+   {
+    "f": "Como Thompson mudou a pergunta sobre os trabalhadores industriais?",
+    "v": "Em vez de perguntar só se a vida melhorou ou piorou, estudou como os próprios trabalhadores se entenderam como classe.",
+    "passo": "hist-seculo19-2"
+   },
+   {
+    "f": "O que derrubou o Antigo Regime na França em 1789?",
+    "v": "Crise fiscal, fome e disputa de representação, em poucas semanas.",
+    "passo": "hist-seculo19-3"
+   },
+   {
+    "f": "Quem cobrou a Declaração dos Direitos de 1789 por ter ficado de fora?",
+    "v": "Mulheres, negros livres e escravizados.",
+    "passo": "hist-seculo19-3"
+   },
+   {
+    "f": "Como a tradição de Lefebvre e Soboul lê a Revolução Francesa?",
+    "v": "Como obra de classes sociais: uma revolução burguesa com participação popular.",
+    "passo": "hist-seculo19-4"
+   },
+   {
+    "f": "Como Furet lê a Revolução Francesa?",
+    "v": "Como fenômeno político. Para ele, o Terror já estava contido na própria linguagem de 1789.",
+    "passo": "hist-seculo19-4"
+   },
+   {
+    "f": "O que os escravizados de São Domingos conseguiram?",
+    "v": "Derrotaram franceses, espanhóis e ingleses e fundaram um Estado, o Haiti, em 1804.",
+    "passo": "hist-seculo19-5"
+   },
+   {
+    "f": "Como terminaram as revoluções de 1848?",
+    "v": "Em um ano e meio quase todos os governos antigos estavam de volta. Marx escreveu no calor da hora para explicar a derrota.",
+    "passo": "hist-seculo19-6"
+   },
+   {
+    "f": "Como Benedict Anderson define a nação?",
+    "v": "Como comunidade imaginada. Procura suas condições na imprensa e no Estado colonial.",
+    "passo": "hist-seculo19-7"
+   },
+   {
+    "f": "O que ligou os mercados no século XIX?",
+    "v": "Ferrovias, vapores e telégrafos. Dezenas de milhões de pessoas mudaram de continente.",
+    "passo": "hist-seculo19-8"
+   },
+   {
+    "f": "Que causas se propõem para o imperialismo de 1876 a 1915?",
+    "v": "Investimento, rivalidade política e crises nas próprias periferias.",
+    "passo": "hist-seculo19-9"
+   },
+   {
+    "f": "O que mudou na política europeia antes de 1914?",
+    "v": "O voto masculino se ampliou, sindicatos e partidos socialistas cresceram e mulheres fizeram campanha pelo sufrágio. As alianças militares ficaram mais rígidas.",
+    "passo": "hist-seculo19-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um historiador argumenta que a Inglaterra industrializou primeiro porque tinha salários altos e carvão barato, o que tornava lucrativo trocar trabalho por máquinas. Em que tipo de explicação ele se encaixa?",
+    "opcoes": [
+     "Explicação pelo nacionalismo e pela competição entre Estados",
+     "Explicação pela consciência de classe dos operários",
+     "Explicação pelas colônias e pelo comércio atlântico",
+     "Explicação pelo preço relativo do carvão e do trabalho"
+    ],
+    "certa": 3,
+    "explica": "O argumento depende do preço do carvão e do trabalho, uma das respostas citadas para o porquê da Inglaterra. As colônias são outra explicação, que esse historiador não usa.",
+    "passo": "hist-seculo19-1"
+   },
+   {
+    "q": "Um estudo calcula salários reais e expectativa de vida de operários entre 1790 e 1850. Thompson diria que isso responde a qual pergunta, e qual fica de fora?",
+    "opcoes": [
+     "Não responde a nenhuma das duas",
+     "Responde às duas perguntas ao mesmo tempo, porque números mostram experiência",
+     "Responde ao padrão de vida, não à formação da classe",
+     "Responde como surgiu a classe operária; fica de fora o padrão de vida"
+    ],
+    "certa": 2,
+    "explica": "Thompson não rejeita o debate do padrão de vida, mas muda o foco para a experiência e a formação da classe. Os números podem servir, só não respondem à pergunta dele.",
+    "passo": "hist-seculo19-2"
+   },
+   {
+    "q": "Em 1791 Olympe de Gouges publicou uma declaração dos direitos da mulher. O que isso mostra sobre a declaração de 1789?",
+    "opcoes": [
+     "Que a declaração de 1789 já garantia direitos políticos iguais às mulheres",
+     "Que sua linguagem universal foi cobrada pelos que ela excluía",
+     "Que a declaração de 1789 foi revogada em 1791 pela Assembleia",
+     "Que as mulheres francesas, em geral, apoiavam o Antigo Regime"
+    ],
+    "certa": 1,
+    "explica": "A declaração falava em direitos universais, e grupos excluídos usaram essa linguagem para exigir inclusão. Se ela já garantisse igualdade às mulheres, não haveria o que cobrar.",
+    "passo": "hist-seculo19-3"
+   },
+   {
+    "q": "Um historiador escreve que o Terror não foi um desvio causado pela guerra, mas uma consequência da ideia de vontade geral presente desde 1789. Ele segue qual leitura?",
+    "opcoes": [
+     "A de Soboul, que vê a Revolução como obra de classes sociais em luta",
+     "A de Furet, que lê a Revolução como fenômeno político e vê o Terror na linguagem de 1789",
+     "A de Lefebvre, que vê a Revolução como uma revolução camponesa contra os senhores",
+     "A de Vovelle, que nega a existência do Terror como política de governo"
+    ],
+    "certa": 1,
+    "explica": "Ligar o Terror à própria linguagem política de 1789 é a tese de Furet. A tradição de Lefebvre e Soboul tende a explicar o Terror pelas circunstâncias e pelos conflitos de classe.",
+    "passo": "hist-seculo19-4"
+   },
+   {
+    "q": "Por que a Revolução Haitiana teve pouco espaço nos livros de história europeus por mais de um século?",
+    "opcoes": [
+     "Porque não houve fontes escritas sobre ela, só tradição oral no Caribe",
+     "Porque ocorreu antes de 1789 e foi vista como revolta colonial menor",
+     "Porque escravizados vencendo a Europa não cabiam na narrativa europeia",
+     "Porque fracassou e São Domingos continuou colônia francesa até o fim do século"
+    ],
+    "certa": 2,
+    "explica": "Escravizados que venceram três potências e fundaram um Estado não cabiam numa história centrada na Europa. A revolução venceu e fundou o Haiti em 1804, então ela não fracassou.",
+    "passo": "hist-seculo19-5"
+   },
+   {
+    "q": "Em 1848 houve barricadas de Paris a Budapeste, mas em um ano e meio quase todos os governos antigos estavam de volta. Que fator ajuda a explicar a derrota?",
+    "opcoes": [
+     "A falta de jornais na Europa, que impediu a difusão das ideias revolucionárias",
+     "A divisão entre liberais moderados e radicais, que os governos exploraram",
+     "A vitória dos socialistas em todos os países, que assustou os liberais",
+     "A ausência total de participação popular nas barricadas e nas assembleias"
+    ],
+    "certa": 1,
+    "explica": "A ruptura entre moderados e radicais, como nas jornadas de junho em Paris, abriu caminho à reação. Houve muita participação popular, nas barricadas, então falar em ausência de participação popular é falso.",
+    "passo": "hist-seculo19-6"
+   },
+   {
+    "q": "Por que, para Benedict Anderson, a imprensa é uma condição da nação?",
+    "opcoes": [
+     "Porque a imprensa criou a guerra entre Estados, e a guerra criou nações",
+     "Porque leitores de uma língua se imaginavam como comunidade",
+     "Porque a imprensa era controlada pelos reis, que a usavam para criar súditos leais",
+     "Porque só quem lia jornal podia votar, e o voto criava a nação"
+    ],
+    "certa": 1,
+    "explica": "Leitores de um mesmo jornal se imaginam como comunidade sem se conhecerem. A nação imaginada não depende de quem votava, mas de como as pessoas passaram a se ver.",
+    "passo": "hist-seculo19-7"
+   },
+   {
+    "q": "Uma cidade industrial dobra de população em vinte anos, e epidemias de cólera se repetem. O que o caso ilustra?",
+    "opcoes": [
+     "Que a migração para as cidades diminuiu no século XIX por causa das epidemias",
+     "Que a cólera era causada pelo trabalho nas fábricas e não pela água",
+     "Que as cidades eram planejadas para o crescimento e mesmo assim adoeciam",
+     "Que as cidades cresceram mais rápido do que sua infraestrutura de água e esgoto"
+    ],
+    "certa": 3,
+    "explica": "Crescimento rápido sem esgoto e água limpa favorecia epidemias. Planejamento para o crescimento é exatamente o que faltou.",
+    "passo": "hist-seculo19-8"
+   },
+   {
+    "q": "Um historiador explica uma anexação britânica na África pela instabilidade política local, que ameaçava interesses já presentes. Que tipo de causa ele privilegia?",
+    "opcoes": [
+     "Rivalidade entre potências europeias",
+     "Crises nas próprias periferias",
+     "Nacionalismo britânico de massa",
+     "Investimento de capital excedente"
+    ],
+    "certa": 1,
+    "explica": "A explicação parte da situação na região anexada, não da metrópole, e isso é causa periférica. Investimento é outra explicação, que põe a causa no centro.",
+    "passo": "hist-seculo19-9"
+   },
+   {
+    "q": "Antes de 1914, partidos socialistas cresciam e o voto masculino se ampliava. Por que isso não impediu a guerra?",
+    "opcoes": [
+     "Porque os socialistas eram a favor da guerra desde o início do século",
+     "Porque as mulheres já votavam em toda a Europa e apoiavam o nacionalismo",
+     "Porque os governos proibiram os partidos socialistas em toda a Europa em 1913",
+     "Porque as alianças ficaram rígidas e os partidos apoiaram seus governos"
+    ],
+    "certa": 3,
+    "explica": "A política de massas cresceu ao lado de alianças rígidas, e na crise a maioria dos socialistas votou com seus governos. Eles não eram a favor da guerra desde o início: muitos fizeram campanha contra ela antes de 1914.",
+    "passo": "hist-seculo19-10"
+   }
+  ]
+ },
+ "hist-brasilimp": {
+  "cartas": [
+   {
+    "f": "Por que a chegada da corte em 1808 inverteu a relação colonial?",
+    "v": "O Rio de Janeiro virou sede da monarquia, e a colônia passou a abrigar o centro do império.",
+    "passo": "hist-brasilimp-1"
+   },
+   {
+    "f": "A Independência foi um ato pacífico de 1822?",
+    "v": "Não. Foi construída entre 1820 e 1823, com guerra na Bahia, no Piauí, no Maranhão e no Pará.",
+    "passo": "hist-brasilimp-1"
+   },
+   {
+    "f": "Como nasceu a Constituição de 1824?",
+    "v": "Dom Pedro fechou a Constituinte e outorgou o texto. Ele reunia liberdades modernas e um quarto poder, o Moderador, nas mãos do imperador.",
+    "passo": "hist-brasilimp-2"
+   },
+   {
+    "f": "Como o Nordeste reagiu ao fechamento da Constituinte?",
+    "v": "Com a Confederação do Equador, em 1824.",
+    "passo": "hist-brasilimp-2"
+   },
+   {
+    "f": "Por que o rótulo revolta regional engana para as revoltas da Regência?",
+    "v": "Porque os rebeldes iam de fazendeiros a indígenas e escravizados, com projetos muito diferentes entre si.",
+    "passo": "hist-brasilimp-3"
+   },
+   {
+    "f": "Como José Murilo de Carvalho explica a unidade do Brasil?",
+    "v": "Por uma elite política homogênea, treinada em Coimbra e no serviço público.",
+    "passo": "hist-brasilimp-4"
+   },
+   {
+    "f": "Como Miriam Dolhnikoff explica a unidade do Brasil?",
+    "v": "Pela autonomia das províncias e pela negociação entre elites regionais e o centro.",
+    "passo": "hist-brasilimp-4"
+   },
+   {
+    "f": "O que dizia a lei de 1831 sobre o tráfico?",
+    "v": "Declarava livres os africanos desembarcados dali em diante. Centenas de milhares entraram depois e foram escravizados com a tolerância do Estado.",
+    "passo": "hist-brasilimp-5"
+   },
+   {
+    "f": "O que foi o levante dos malês?",
+    "v": "Em janeiro de 1835, africanos muçulmanos tomaram as ruas de Salvador por algumas horas.",
+    "passo": "hist-brasilimp-6"
+   },
+   {
+    "f": "O que fez a Lei de Terras de 1850?",
+    "v": "Fixou a compra como forma de acesso à terra pública. Saiu duas semanas depois da lei que acabou com o tráfico.",
+    "passo": "hist-brasilimp-7"
+   },
+   {
+    "f": "Que versão da Guerra do Paraguai perdeu força?",
+    "v": "A que culpava o imperialismo inglês. Pesquisas mostraram o peso das disputas entre os países do Prata.",
+    "passo": "hist-brasilimp-8"
+   },
+   {
+    "f": "Em que arenas se fez a abolição?",
+    "v": "Associações, jornais, teatro, fugas em massa e votação no Parlamento. Discute-se quanto pesaram os próprios escravizados.",
+    "passo": "hist-brasilimp-9"
+   },
+   {
+    "f": "Que fatores pesaram na queda da monarquia em 1889?",
+    "v": "A questão militar, a insatisfação dos fazendeiros e a propaganda republicana. A ordem desses fatores varia com o autor.",
+    "passo": "hist-brasilimp-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Em 1823 tropas leais às Cortes de Lisboa ainda ocupavam Salvador e foram expulsas depois de meses de combate. O que esse fato contesta?",
+    "opcoes": [
+     "Que houve guerra no Pará entre 1822 e 1823",
+     "Que a corte portuguesa se mudou para o Rio de Janeiro em 1808",
+     "Que o Brasil se tornou um Império, e não uma república",
+     "A ideia de uma Independência pacífica em 1822"
+    ],
+    "certa": 3,
+    "explica": "A separação foi construída entre 1820 e 1823, com guerra em várias províncias. A guerra no Pará é parte do mesmo processo e não é contestada pelo fato.",
+    "passo": "hist-brasilimp-1"
+   },
+   {
+    "q": "A Constituição de 1824 garantia liberdade de imprensa e propriedade, mas dava ao imperador o poder de dissolver a Câmara. Como classificar essa combinação?",
+    "opcoes": [
+     "Uma constituição republicana com um imperador como chefe simbólico",
+     "Um texto sem nenhuma liberdade moderna, feito só para o imperador",
+     "Liberdades modernas junto com o Poder Moderador do imperador",
+     "Um texto feito e aprovado pela Constituinte eleita em 1823"
+    ],
+    "certa": 2,
+    "explica": "A Carta combinava direitos liberais com o Poder Moderador. Não foi feita pela Constituinte, que Dom Pedro fechou antes de outorgar o texto.",
+    "passo": "hist-brasilimp-2"
+   },
+   {
+    "q": "A Cabanagem, no Pará, envolveu indígenas, mestiços pobres e, no início, parte da elite. A Farroupilha, no Sul, foi liderada por estancieiros. O que a comparação mostra?",
+    "opcoes": [
+     "Que todas eram movimentos de escravizados contra os senhores de engenho",
+     "Que as revoltas da Regência tinham participantes e projetos muito diferentes",
+     "Que só houve revoltas no Nordeste, e o Norte e o Sul ficaram em paz",
+     "Que todas queriam restaurar Dom Pedro I no trono e acabar com a Regência"
+    ],
+    "certa": 1,
+    "explica": "O rótulo de revolta regional esconde projetos e bases sociais distintos, como mostra a comparação. Houve revoltas do Pará ao Rio Grande do Sul, não só no Nordeste.",
+    "passo": "hist-brasilimp-3"
+   },
+   {
+    "q": "Um estudo mostra que as assembleias provinciais criavam impostos e controlavam a polícia local, e que deputados negociavam com o governo central. Esse estudo apoia qual autor?",
+    "opcoes": [
+     "Dolhnikoff, que destaca a autonomia e o peso das elites provinciais",
+     "Carvalho, pela elite homogênea treinada em Coimbra e no serviço público",
+     "Nenhum dos dois, porque Carvalho e Dolhnikoff dizem o mesmo",
+     "Chalhoub, pela ilegalidade tolerada pelo Estado imperial"
+    ],
+    "certa": 0,
+    "explica": "Autonomia das províncias e negociação com o centro são a tese de Dolhnikoff. Carvalho enfatiza a homogeneidade da elite central, uma explicação diferente.",
+    "passo": "hist-brasilimp-4"
+   },
+   {
+    "q": "Um africano desembarcado no Brasil em 1840 era mantido como escravo. Pela lei de 1831, qual era sua condição jurídica?",
+    "opcoes": [
+     "Escravo legal, porque a lei de 1831 foi revogada no ano seguinte, em 1832",
+     "Escravo legal, porque a lei de 1831 só valia para as províncias do Norte",
+     "Livre só se pagasse a própria alforria ao senhor que o comprou",
+     "Livre, porque entrou depois da proibição, e sua escravização era ilegal"
+    ],
+    "certa": 3,
+    "explica": "A lei declarava livres os africanos desembarcados depois dela, então ele foi escravizado ilegalmente, com a tolerância do Estado. A lei não foi revogada: foi ignorada.",
+    "passo": "hist-brasilimp-5"
+   },
+   {
+    "q": "Na greve de 1857 em Salvador, carregadores negros pararam a cidade contra um imposto e uma exigência de registro. O que os processos dessa greve e do levante malê revelam?",
+    "opcoes": [
+     "Que só havia africanos muçulmanos em Salvador naquele período",
+     "Que as revoltas urbanas foram organizadas por fazendeiros contra o governo",
+     "Que os escravizados urbanos viviam isolados uns dos outros, vigiados pelos senhores",
+     "Que havia redes de trabalho, língua e fé entre os africanos da cidade"
+    ],
+    "certa": 3,
+    "explica": "Os grupos de ganho e as redes religiosas e de origem organizavam a vida e a ação coletiva. O isolamento é o contrário do que as fontes mostram.",
+    "passo": "hist-brasilimp-6"
+   },
+   {
+    "q": "Por que a Lei de Terras de 1850, aprovada logo depois do fim do tráfico, interessava aos fazendeiros?",
+    "opcoes": [
+     "Porque distribuía terras de graça aos libertos e aos pobres livres do campo",
+     "Porque entregava as terras públicas aos indígenas, afastando os posseiros",
+     "Porque proibia a venda de terras e mantinha as grandes propriedades intactas",
+     "Porque, sem terra de graça, imigrantes iam trabalhar nas fazendas"
+    ],
+    "certa": 3,
+    "explica": "Com a compra como única via de acesso à terra pública, imigrantes e pobres livres tinham dificuldade de virar proprietários e ficavam disponíveis como mão de obra. A lei não distribuía terra de graça.",
+    "passo": "hist-brasilimp-7"
+   },
+   {
+    "q": "Que tipo de pesquisa enfraqueceu a tese de que a Inglaterra provocou a Guerra do Paraguai?",
+    "opcoes": [
+     "Pesquisas que mostraram que o Paraguai era uma potência industrial ameaçadora",
+     "Pesquisas sobre as disputas entre Brasil, Argentina, Uruguai e Paraguai pela região do Prata",
+     "Pesquisas sobre a dívida do Brasil com bancos ingleses durante a guerra",
+     "Pesquisas sobre o número de mortos paraguaios durante e depois da guerra"
+    ],
+    "certa": 1,
+    "explica": "Os estudos das rivalidades no Prata mostraram motivos regionais para a guerra. O número de mortos é outro debate e não trata das causas.",
+    "passo": "hist-brasilimp-8"
+   },
+   {
+    "q": "Em 1887 e 1888 fazendas paulistas perderam boa parte de seus trabalhadores com fugas em massa. Que argumento esse fato apoia no debate sobre a abolição?",
+    "opcoes": [
+     "Que a abolição foi só uma decisão da princesa, tomada por convicção pessoal",
+     "Que a escravidão já tinha acabado de fato em 1850, com o fim do tráfico",
+     "Que o Parlamento era a única arena em que a abolição podia ser decidida",
+     "Que os próprios escravizados pesaram no fim"
+    ],
+    "certa": 3,
+    "explica": "As fugas em massa tornaram a escravidão inviável em várias regiões e mostram a ação dos escravizados. Reduzir a abolição ao ato da princesa ignora essa e outras arenas.",
+    "passo": "hist-brasilimp-9"
+   },
+   {
+    "q": "Dom Pedro II ainda tinha prestígio popular em 1889. Por que mesmo assim a monarquia caiu?",
+    "opcoes": [
+     "Porque Dom Pedro II abdicou em favor da república para evitar uma guerra",
+     "Por um golpe militar apoiado por fazendeiros e republicanos",
+     "Porque houve um plebiscito em que a maioria votou pela república",
+     "Porque uma revolução popular tomou as ruas do Rio e cercou o palácio"
+    ],
+    "certa": 1,
+    "explica": "A queda foi um golpe militar, não um movimento popular nem uma consulta. O prestígio do imperador não bastou diante da aliança desses fatores.",
+    "passo": "hist-brasilimp-10"
+   }
+  ]
+ },
+ "hist-americacont": {
+  "cartas": [
+   {
+    "f": "Que fato abriu a crise das independências hispano-americanas?",
+    "v": "A prisão do rei da Espanha por Napoleão em 1808, que abriu uma crise de soberania e virou guerra civil.",
+    "passo": "hist-americacont-1"
+   },
+   {
+    "f": "Leitura nacionalista e pesquisa recente: como cada uma vê as nações hispano-americanas?",
+    "v": "A nacionalista fala de nações à espera de libertação. A pesquisa recente vê nações criadas no próprio processo de independência.",
+    "passo": "hist-americacont-1"
+   },
+   {
+    "f": "O que unitários e federalistas disputavam no Prata?",
+    "v": "Se o poder ficaria concentrado em Buenos Aires ou dividido entre as províncias. A briga durou décadas.",
+    "passo": "hist-americacont-2"
+   },
+   {
+    "f": "Como Sarmiento explicou Rosas?",
+    "v": "Pela natureza do pampa, que produziria caudilhos bárbaros. O retrato virou arma política contra Rosas.",
+    "passo": "hist-americacont-2"
+   },
+   {
+    "f": "O que as leis liberais fizeram com as terras comunais indígenas?",
+    "v": "Extinguiram essas terras em nome da igualdade. As comunidades responderam com processos, alianças e levantes.",
+    "passo": "hist-americacont-3"
+   },
+   {
+    "f": "Que produtos ligaram a América Latina ao mercado mundial entre 1870 e 1930?",
+    "v": "Trigo, cobre, café e petróleo, entre outros.",
+    "passo": "hist-americacont-4"
+   },
+   {
+    "f": "O que mudou no Caribe com a guerra de 1898?",
+    "v": "Os Estados Unidos tomaram o lugar da Espanha como potência na região.",
+    "passo": "hist-americacont-5"
+   },
+   {
+    "f": "Como intelectuais hispano-americanos responderam a 1898?",
+    "v": "Com a ideia de uma América comum, que por muito tempo não incluiu o Brasil.",
+    "passo": "hist-americacont-5"
+   },
+   {
+    "f": "Quem lutou junto na Revolução Mexicana?",
+    "v": "Liberais que queriam eleições e camponeses que queriam terra, em dez anos de guerra.",
+    "passo": "hist-americacont-6"
+   },
+   {
+    "f": "Como Perón, Cárdenas e Vargas incorporaram os trabalhadores urbanos?",
+    "v": "Com direitos e tutela ao mesmo tempo.",
+    "passo": "hist-americacont-7"
+   },
+   {
+    "f": "Que efeitos regionais teve a Revolução Cubana?",
+    "v": "Inspirou guerrilhas e serviu de justificativa para golpes em toda a região.",
+    "passo": "hist-americacont-8"
+   },
+   {
+    "f": "O que os documentos liberados nos Estados Unidos mostram sobre as ditaduras do Cone Sul?",
+    "v": "O que Washington sabia e apoiou nos golpes e na repressão.",
+    "passo": "hist-americacont-9"
+   },
+   {
+    "f": "Como Argentina e Chile diferem na saída da ditadura?",
+    "v": "A Argentina julgou as juntas em 1985. O Chile conviveu com Pinochet como senador.",
+    "passo": "hist-americacont-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Em 1808 juntas se formaram em várias cidades americanas dizendo governar em nome do rei preso. Por que isso levou à independência?",
+    "opcoes": [
+     "Porque a crise de soberania virou guerra aberta e depois ruptura com a Espanha",
+     "Porque Napoleão apoiou as juntas para enfraquecer a Espanha",
+     "Porque as juntas já eram nações formadas que só esperavam a chance de se separar",
+     "Porque a Espanha concedeu a independência às colônias em 1808"
+    ],
+    "certa": 0,
+    "explica": "A ausência do rei abriu a pergunta sobre quem tinha soberania, e as disputas evoluíram para guerra e ruptura. A ideia de nações prontas à espera é a leitura nacionalista que a pesquisa recente questiona.",
+    "passo": "hist-americacont-1"
+   },
+   {
+    "q": "Sarmiento opôs civilização e barbárie ao descrever Rosas como produto do pampa. Como um historiador deve tratar esse texto?",
+    "opcoes": [
+     "Como descrição neutra da geografia e dos costumes do pampa argentino",
+     "Como arma política de um opositor de Rosas",
+     "Como texto literário sem relação com a política de seu tempo",
+     "Como prova de que todos os caudilhos eram iguais e nasciam do pampa"
+    ],
+    "certa": 1,
+    "explica": "O retrato de Sarmiento virou arma política contra Rosas e deve ser lido assim. Tratá-lo como descrição neutra ignora a posição do autor.",
+    "passo": "hist-americacont-2"
+   },
+   {
+    "q": "Uma lei liberal do século XIX transforma terras comunais indígenas em lotes individuais vendáveis, em nome da igualdade. Qual efeito era o mais provável?",
+    "opcoes": [
+     "Fortalecimento das comunidades indígenas, agora donas legais dos lotes",
+     "Concentração de terras, com lotes comprados ou tomados por fazendeiros e especuladores",
+     "Fim das fazendas grandes, divididas entre os novos pequenos proprietários",
+     "Volta das terras à Coroa espanhola, que voltava a administrá-las"
+    ],
+    "certa": 1,
+    "explica": "Lotes individuais podiam ser vendidos ou perdidos, e muitos acabaram em mãos de grandes proprietários. As comunidades perderam o apoio coletivo da terra, e por isso reagiram com processos e levantes.",
+    "passo": "hist-americacont-3"
+   },
+   {
+    "q": "Buenos Aires teve greves gerais no início do século XX. O que ajuda a explicar isso?",
+    "opcoes": [
+     "O fim do comércio com a Europa, que provocou desemprego em massa",
+     "A economia baseada só em mineração, com trabalhadores concentrados nas minas",
+     "A falta de imigração, que deixava a mão de obra escassa e forte",
+     "Milhões de imigrantes numa cidade exportadora"
+    ],
+    "certa": 3,
+    "explica": "A imigração massiva e o crescimento urbano ligado à exportação criaram uma classe trabalhadora organizada. A Argentina exportava sobretudo trigo e carne, não mineração.",
+    "passo": "hist-americacont-4"
+   },
+   {
+    "q": "Por que a ideia de América Latina, formulada por intelectuais em resposta aos Estados Unidos, por muito tempo não incluiu o Brasil?",
+    "opcoes": [
+     "Porque a ideia partia da herança hispânica, não da portuguesa",
+     "Porque o Brasil apoiou a Espanha contra os Estados Unidos em 1898",
+     "Porque o Brasil ficou independente muito depois dos vizinhos",
+     "Porque o Brasil não tinha intelectuais que participassem do debate"
+    ],
+    "certa": 0,
+    "explica": "A América comum dos intelectuais era pensada a partir da herança hispânica, e o Brasil ficava de fora. A data da independência não explica, porque o Brasil ficou independente na mesma época dos vizinhos.",
+    "passo": "hist-americacont-5"
+   },
+   {
+    "q": "Um historiador mostra que Zapata e seus camponeses foram derrotados e que o Estado pós-revolucionário foi dominado por generais do norte, mas que a reforma agrária veio depois com Cárdenas. Que leitura da Revolução Mexicana isso sustenta?",
+    "opcoes": [
+     "Que nada mudou no México, e as mesmas famílias continuaram no poder",
+     "Que os camponeses venceram em 1920 e passaram a governar o país",
+     "Que foi só uma guerra entre elites, sem nenhum efeito para os camponeses",
+     "Que foi revolução popular e vitória de nova elite, em momentos diferentes"
+    ],
+    "certa": 3,
+    "explica": "Derrota camponesa e nova elite num momento, reforma agrária noutro: as duas coisas em momentos diferentes. A leitura de nenhum efeito para camponeses ignora a reforma agrária posterior.",
+    "passo": "hist-americacont-6"
+   },
+   {
+    "q": "Vargas criou a CLT e o salário mínimo, mas atrelou os sindicatos ao Ministério do Trabalho. Que par de palavras descreve essa incorporação?",
+    "opcoes": [
+     "Direitos e tutela estatal",
+     "Repressão e exclusão total",
+     "Autonomia e liberdade sindical",
+     "Revolução e socialismo"
+    ],
+    "certa": 0,
+    "explica": "Os trabalhadores ganharam direitos, mas sob controle do Estado, a combinação que o passo descreve. Exclusão total contradiz os direitos concedidos.",
+    "passo": "hist-americacont-7"
+   },
+   {
+    "q": "Alguém chama um governo de populista para criticá-lo. Outro historiador usa populismo para analisar a incorporação de trabalhadores nos anos 1930 e 1940. O que isso mostra sobre o termo?",
+    "opcoes": [
+     "Que só se aplica à Argentina de Perón e não serve para outros países",
+     "Que foi abandonado pelos historiadores por ser vago demais",
+     "Que tem um sentido único e preciso, aceito por todos os historiadores",
+     "Que o termo é disputado, usado ora como conceito, ora como acusação"
+    ],
+    "certa": 3,
+    "explica": "O mesmo termo serve como ferramenta analítica e como insulto político, e por isso é disputado. Ele não tem sentido único, nem se restringe à Argentina.",
+    "passo": "hist-americacont-7"
+   },
+   {
+    "q": "Militares brasileiros e chilenos citaram a Revolução Cubana ao justificar golpes nos anos 1960 e 1970. Que efeito duplo de Cuba isso ilustra?",
+    "opcoes": [
+     "Acabou com as guerrilhas e fortaleceu as democracias da região",
+     "Inspirou guerrilhas e serviu para justificar golpes militares",
+     "Levou os Estados Unidos a se afastar da região e a deixar de intervir",
+     "Afastou a América Latina da disputa da Guerra Fria"
+    ],
+    "certa": 1,
+    "explica": "O exemplo cubano animou guerrilhas e foi usado por militares como ameaça a combater. A região entrou ainda mais na lógica da Guerra Fria, e não saiu dela.",
+    "passo": "hist-americacont-8"
+   },
+   {
+    "q": "A Argentina julgou as juntas militares em 1985, enquanto no Chile Pinochet virou senador vitalício. Que fator explica melhor a diferença?",
+    "opcoes": [
+     "Na Argentina não houve desaparecidos, e por isso o julgamento foi mais fácil",
+     "A ditadura argentina caiu após as Malvinas; a chilena negociou",
+     "O Chile não teve ditadura, só um governo militar de transição",
+     "Os dois países tiveram transições idênticas, e a diferença veio depois"
+    ],
+    "certa": 1,
+    "explica": "Derrota militar e pacto levam a transições diferentes e moldam a memória e a justiça. O Chile teve ditadura e repressão, então dizer que não houve ditadura é falso.",
+    "passo": "hist-americacont-10"
+   }
+  ]
+ },
+ "hist-seculo20": {
+  "cartas": [
+   {
+    "f": "Fischer e Clark: quem tem a culpa pela Primeira Guerra?",
+    "v": "Fischer atribuiu a guerra aos planos de Berlim. Clark distribui a responsabilidade entre as capitais.",
+    "passo": "hist-seculo20-1"
+   },
+   {
+    "f": "O que caracteriza a guerra total?",
+    "v": "Trincheiras, economia de guerra e colônias mobilizadas: toda a sociedade a serviço do conflito.",
+    "passo": "hist-seculo20-2"
+   },
+   {
+    "f": "O que aconteceu com os armênios no Império Otomano?",
+    "v": "O governo os deportou e massacrou. Os especialistas reconhecem o caso como genocídio, e a Turquia nega até hoje.",
+    "passo": "hist-seculo20-2"
+   },
+   {
+    "f": "Quais foram as duas revoluções russas de 1917?",
+    "v": "Em fevereiro caiu o czarismo. Em outubro os bolcheviques tomaram o poder.",
+    "passo": "hist-seculo20-3"
+   },
+   {
+    "f": "Qual o debate sobre outubro de 1917?",
+    "v": "Quanto houve de golpe de partido e quanto de revolução operária, camponesa e de soldados.",
+    "passo": "hist-seculo20-3"
+   },
+   {
+    "f": "O que a coletivização forçada provocou?",
+    "v": "Fome em massa, com milhões de mortos na Ucrânia e no Cazaquistão.",
+    "passo": "hist-seculo20-4"
+   },
+   {
+    "f": "Em que os historiadores concordam e divergem sobre a fome soviética?",
+    "v": "Concordam sobre a responsabilidade do regime. Divergem sobre chamá-la de genocídio.",
+    "passo": "hist-seculo20-4"
+   },
+   {
+    "f": "Como Paxton propõe definir o fascismo?",
+    "v": "Pelo que os movimentos fizeram em cada etapa, das ruas ao governo, e não por uma doutrina fixa.",
+    "passo": "hist-seculo20-5"
+   },
+   {
+    "f": "Como o Holocausto começou e como continuou?",
+    "v": "Começou com fuzilamentos no leste e seguiu nas câmaras de gás. Seis milhões de judeus foram mortos.",
+    "passo": "hist-seculo20-6"
+   },
+   {
+    "f": "Browning e Goldhagen: como explicam os executores?",
+    "v": "Browning, pela pressão do grupo e pela obediência. Goldhagen, pelo antissemitismo alemão.",
+    "passo": "hist-seculo20-6"
+   },
+   {
+    "f": "O que o telegrama de Kennan de 1946 fundamentou?",
+    "v": "A política americana de contenção da União Soviética.",
+    "passo": "hist-seculo20-7"
+   },
+   {
+    "f": "O que Bandung tentou?",
+    "v": "Abrir um caminho para os países recém-independentes fora dos dois blocos da Guerra Fria.",
+    "passo": "hist-seculo20-8"
+   },
+   {
+    "f": "Que mudanças sociais o crescimento do pós-guerra trouxe?",
+    "v": "Esvaziou o campo, levou mulheres ao trabalho assalariado e multiplicou os estudantes. Foi também a época de 1968.",
+    "passo": "hist-seculo20-9"
+   },
+   {
+    "f": "O que aconteceu em Ruanda em 1994?",
+    "v": "Um genocídio matou centenas de milhares de tutsis diante da inação internacional.",
+    "passo": "hist-seculo20-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um historiador mostra que a Rússia mobilizou cedo, que a França encorajou a Rússia e que a Sérvia tolerou redes nacionalistas, além das decisões alemãs. Ele se aproxima de quem?",
+    "opcoes": [
+     "De Clark, que divide a culpa entre as várias capitais",
+     "De Fischer, que atribui a guerra aos planos de Berlim",
+     "De Kennan, que explica a guerra pela contenção da Rússia",
+     "De Paxton, que explica a guerra pelo fascismo nascente"
+    ],
+    "certa": 0,
+    "explica": "Distribuir a responsabilidade entre várias capitais é a posição de Clark. Fischer concentra a culpa em Berlim, o oposto do que o historiador faz.",
+    "passo": "hist-seculo20-1"
+   },
+   {
+    "q": "Na Primeira Guerra, fábricas foram convertidas para munição, mulheres substituíram homens nas indústrias e soldados vieram das colônias. Que conceito descreve isso?",
+    "opcoes": [
+     "Guerra fria",
+     "Guerra de movimento",
+     "Guerra total",
+     "Contenção"
+    ],
+    "certa": 2,
+    "explica": "Mobilizar economia, sociedade e colônias para o conflito é o que define a guerra total. Guerra de movimento é um tipo de combate, o contrário das trincheiras.",
+    "passo": "hist-seculo20-2"
+   },
+   {
+    "q": "Em outubro de 1917 os bolcheviques tomaram o poder com uma ação armada, mas tinham maioria em sovietes de Petrogrado e Moscou e havia ocupações de terra no campo. Que debate esses fatos alimentam?",
+    "opcoes": [
+     "Se o czarismo caiu mesmo em fevereiro ou só em outubro",
+     "Se a Rússia participou da Primeira Guerra ao lado da França",
+     "Se os bolcheviques eram um partido fascista disfarçado",
+     "Quanto houve de golpe de partido e quanto de revolução popular"
+    ],
+    "certa": 3,
+    "explica": "A ação armada sugere golpe; o apoio nos sovietes e a revolta camponesa sugerem revolução popular. A queda do czarismo em fevereiro não está em discussão.",
+    "passo": "hist-seculo20-3"
+   },
+   {
+    "q": "Dois historiadores concordam que a fome na Ucrânia em 1932 e 1933 foi causada pelas políticas de Stalin. Um a chama de genocídio, outro não. Sobre o que discordam?",
+    "opcoes": [
+     "Se houve coletivização forçada na Ucrânia nesses anos",
+     "Se houve intenção de destruir os ucranianos como grupo",
+     "Se houve mortos em grande número ou só escassez",
+     "Se o regime soviético teve alguma responsabilidade pela fome"
+    ],
+    "certa": 1,
+    "explica": "Genocídio exige intenção de destruir um grupo como tal, e é aí que está a divergência. Os dois já concordam sobre a responsabilidade do regime.",
+    "passo": "hist-seculo20-4"
+   },
+   {
+    "q": "Paxton define o fascismo pelo que os movimentos fizeram em cada etapa. Por que ele prefere isso a uma definição pela doutrina?",
+    "opcoes": [
+     "Porque a doutrina fascista era idêntica ao comunismo e não o distingue",
+     "Porque o programa mudava conforme a etapa, e as ações dizem mais",
+     "Porque o fascismo não teve líderes nem programa escrito em nenhum país",
+     "Porque o fascismo só existiu na Itália e não pode ser comparado"
+    ],
+    "certa": 1,
+    "explica": "Os programas fascistas eram mutáveis, e as etapas, das ruas ao governo e às alianças com elites, mostram melhor o fenômeno. Paxton compara vários países, então dizer que o fascismo só existiu na Itália é falso.",
+    "passo": "hist-seculo20-5"
+   },
+   {
+    "q": "No Batalhão 101, homens de meia-idade, a maioria sem filiação ao partido, puderam recusar fuzilamentos e poucos recusaram. Que explicação Browning tira disso?",
+    "opcoes": [
+     "Que foram obrigados sob ameaça de morte e não podiam recusar",
+     "Que não sabiam o que estavam fazendo nem quem eram as vítimas",
+     "Que pressão do grupo e obediência pesaram mais que ideologia",
+     "Que eram todos antissemitas fanáticos, formados pela propaganda"
+    ],
+    "certa": 2,
+    "explica": "Browning explica a participação pela conformidade ao grupo e pela obediência, já que a recusa era possível e quase não tinha punição. A explicação pelo antissemitismo alemão é a de Goldhagen.",
+    "passo": "hist-seculo20-6"
+   },
+   {
+    "q": "Por que a Guerra Fria foi fria entre os dois blocos e quente na Coreia, no Vietnã e em Angola?",
+    "opcoes": [
+     "Porque os blocos evitaram o choque direto",
+     "Porque a contenção americana proibia qualquer guerra fora da Europa",
+     "Porque os conflitos regionais não tinham relação com a disputa entre os blocos",
+     "Porque as duas potências não tinham exércitos capazes de se enfrentar"
+    ],
+    "certa": 0,
+    "explica": "O risco do confronto direto, sobretudo nuclear, empurrou a disputa para guerras em outras regiões. A contenção americana não proibia guerra: justificou intervenções como a do Vietnã.",
+    "passo": "hist-seculo20-7"
+   },
+   {
+    "q": "A Argélia e Angola ficaram independentes depois de guerras longas; Gana, por negociação. Que fator ajuda a explicar a diferença?",
+    "opcoes": [
+     "A falta de movimentos nacionalistas organizados na Argélia",
+     "A participação de Gana na conferência de Bandung, que pressionou Londres",
+     "A resistência da potência colonial",
+     "O apoio da União Soviética a Gana, que forçou a saída britânica"
+    ],
+    "certa": 2,
+    "explica": "Colonos franceses na Argélia e a ditadura portuguesa em Angola tornaram a saída negociada muito mais difícil. A Argélia teve um forte movimento nacionalista, a FLN.",
+    "passo": "hist-seculo20-8"
+   },
+   {
+    "q": "Entre 1950 e 1975, em muitos países, a população rural caiu, as universidades se multiplicaram e mais mulheres entraram no trabalho assalariado. Que acontecimento esses dados ajudam a explicar?",
+    "opcoes": [
+     "A crise de 1929",
+     "A crise do petróleo de 1973",
+     "As revoltas estudantis de 1968",
+     "A Revolução Russa de 1917"
+    ],
+    "certa": 2,
+    "explica": "Uma geração numerosa de estudantes, numa sociedade que mudava rápido, está na base das revoltas de 1968. A crise de 1929 é anterior a essas mudanças.",
+    "passo": "hist-seculo20-9"
+   },
+   {
+    "q": "O genocídio em Ruanda ocorreu em 1994, três anos depois do fim da União Soviética. O que o caso mostra sobre o mundo pós-Guerra Fria?",
+    "opcoes": [
+     "Que não veio paz, e o mundo não agiu",
+     "Que o fim dos blocos encerrou a violência em massa no mundo",
+     "Que o genocídio foi uma guerra por procuração entre os dois blocos",
+     "Que as Nações Unidas intervieram a tempo e reduziram as mortes"
+    ],
+    "certa": 0,
+    "explica": "Novas violências surgiram depois de 1991, e a inação internacional em Ruanda é parte do caso. Os blocos já não existiam, então não pode ter sido uma guerra entre eles.",
+    "passo": "hist-seculo20-10"
+   }
+  ]
+ },
+ "hist-brasilrep1": {
+  "cartas": [
+   {
+    "f": "Quem derrubou a monarquia em 1889?",
+    "v": "Militares, fazendeiros e republicanos de várias correntes, com pouca participação popular.",
+    "passo": "hist-brasilrep1-1"
+   },
+   {
+    "f": "O que Carvalho mostra sobre o povo do Rio na Primeira República?",
+    "v": "Longe das urnas, mas ativo em outros espaços, como festas, associações e revoltas.",
+    "passo": "hist-brasilrep1-1"
+   },
+   {
+    "f": "O que libertos e descendentes disputaram no pós-abolição?",
+    "v": "Terra, trabalho, escola e respeito, num país que preferiu subsidiar imigrantes europeus.",
+    "passo": "hist-brasilrep1-2"
+   },
+   {
+    "f": "Onde a população negra fez política no pós-abolição, além dos partidos?",
+    "v": "Em festas, jornais e clubes negros.",
+    "passo": "hist-brasilrep1-2"
+   },
+   {
+    "f": "Por que Leal vê o coronel como sinal de fraqueza?",
+    "v": "Porque o coronel depende do governo estadual: troca votos por verbas e cargos.",
+    "passo": "hist-brasilrep1-3"
+   },
+   {
+    "f": "Como a época descreveu Canudos, a Revolta da Vacina e a Revolta da Chibata?",
+    "v": "Como atraso ou loucura, em vez de reconhecer as razões dos revoltosos.",
+    "passo": "hist-brasilrep1-4"
+   },
+   {
+    "f": "O que o café financiou?",
+    "v": "Ferrovias, cidades e fábricas.",
+    "passo": "hist-brasilrep1-5"
+   },
+   {
+    "f": "Como os trabalhadores se organizaram na Primeira República?",
+    "v": "Com sindicatos, imprensa própria e greves, como a greve geral de 1917 em São Paulo.",
+    "passo": "hist-brasilrep1-5"
+   },
+   {
+    "f": "Onde os modernistas buscaram o que seria brasileiro?",
+    "v": "No samba, no barroco e na mestiçagem. O Estado adotou parte desse repertório.",
+    "passo": "hist-brasilrep1-6"
+   },
+   {
+    "f": "Que tese sobre 1930 perdeu força?",
+    "v": "A de uma revolução da burguesia industrial. Ganhou força a explicação pela divisão das elites regionais.",
+    "passo": "hist-brasilrep1-7"
+   },
+   {
+    "f": "O que fez o Código Eleitoral de 1932?",
+    "v": "Deu o voto às mulheres e criou a Justiça Eleitoral.",
+    "passo": "hist-brasilrep1-8"
+   },
+   {
+    "f": "Qual foi o pretexto do golpe de 1937?",
+    "v": "Um plano comunista forjado. Vargas fechou o Congresso e outorgou uma Constituição.",
+    "passo": "hist-brasilrep1-9"
+   },
+   {
+    "f": "O que é o pacto trabalhista, segundo Angela de Castro Gomes?",
+    "v": "Os trabalhadores aderiram porque havia ganhos e porque o discurso retomava valores deles, não por pura manipulação.",
+    "passo": "hist-brasilrep1-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Carvalho mostra que pouquíssimos cariocas votavam na Primeira República, mas que a cidade tinha festas, associações e revoltas. Qual conclusão ele tira?",
+    "opcoes": [
+     "Que o povo participava fora das urnas",
+     "Que o povo era apático e indiferente à política da República",
+     "Que o voto era obrigatório e quase todos os cariocas votavam",
+     "Que só os imigrantes europeus faziam política na cidade"
+    ],
+    "certa": 0,
+    "explica": "O povo estava longe das urnas, mas ativo em outros espaços. Concluir apatia é justamente a leitura que Carvalho corrige.",
+    "passo": "hist-brasilrep1-1"
+   },
+   {
+    "q": "Depois de 1888, o governo de São Paulo pagava passagens de imigrantes europeus para as fazendas. Que efeito isso teve sobre os libertos?",
+    "opcoes": [
+     "Garantiu terra e trabalho para todos os libertos do Oeste paulista",
+     "Não teve efeito, porque os libertos não queriam trabalhar no café",
+     "Proibiu por lei os libertos de trabalhar nas fazendas de café",
+     "Os libertos disputaram trabalho em desvantagem com imigrantes subsidiados"
+    ],
+    "certa": 3,
+    "explica": "O país preferiu subsidiar imigrantes, e os libertos tiveram de disputar trabalho e terra nessas condições. A ideia de que não queriam trabalhar é um preconceito da época, não uma explicação.",
+    "passo": "hist-brasilrep1-2"
+   },
+   {
+    "q": "Um coronel garante os votos de seu município ao candidato do governador e recebe em troca a nomeação do delegado e verbas para uma estrada. Por que Leal vê nisso fraqueza, e não força?",
+    "opcoes": [
+     "Porque dependia de cargos e verbas que o governo estadual dava",
+     "Porque o governador era eleito pelos coronéis e mandava neles",
+     "Porque o coronel não tinha terras e vivia só de cargos públicos",
+     "Porque o voto era secreto e o coronel não controlava os eleitores"
+    ],
+    "certa": 0,
+    "explica": "O coronel precisava do Estado para manter sua posição, e essa troca mostra dependência. O voto não era secreto na Primeira República, o que facilitava o controle.",
+    "passo": "hist-brasilrep1-3"
+   },
+   {
+    "q": "A imagem de uma política do café com leite, com São Paulo e Minas se revezando de forma estável na presidência, foi revista. Que evidência sustenta a revisão?",
+    "opcoes": [
+     "Houve presidentes de outros estados e brigas entre São Paulo e Minas",
+     "São Paulo e Minas nunca tiveram presidentes eleitos na Primeira República",
+     "Havia eleições livres e competitivas, que impediam o revezamento",
+     "A presidência era hereditária e passava entre famílias paulistas"
+    ],
+    "certa": 0,
+    "explica": "Presidentes como Hermes da Fonseca e Epitácio Pessoa e as brigas entre paulistas e mineiros mostram que o revezamento não era estável. As eleições não eram livres, então falar em eleições livres e competitivas é falso.",
+    "passo": "hist-brasilrep1-3"
+   },
+   {
+    "q": "Em 1904 a população do Rio se levantou contra a vacinação obrigatória. Que leitura os historiadores, como Sevcenko, opõem à da época?",
+    "opcoes": [
+     "Que a vacina contra a varíola ainda não existia em 1904",
+     "Que reagia a uma reforma urbana autoritária, que derrubou cortiços",
+     "Que foi pura ignorância de uma população que temia a ciência",
+     "Que a vacinação obrigatória era apoiada pelos moradores dos cortiços"
+    ],
+    "certa": 1,
+    "explica": "A revolta se explica pela violência da reforma e da campanha sanitária sobre os pobres. A leitura da ignorância é a da própria época, que o passo critica.",
+    "passo": "hist-brasilrep1-4"
+   },
+   {
+    "q": "A greve geral de 1917 parou São Paulo. Que condição a tornou possível?",
+    "opcoes": [
+     "A proibição de jornais operários, que levou os trabalhadores às ruas",
+     "O apoio do governo federal aos grevistas contra os industriais paulistas",
+     "A inexistência de imigrantes, que deixava a mão de obra nacional unida",
+     "Indústria financiada pelo café e trabalhadores organizados"
+    ],
+    "certa": 3,
+    "explica": "O café financiou fábricas e cidades, e trabalhadores organizados com sindicatos e imprensa fizeram a greve. O governo reprimiu a greve, não a apoiou.",
+    "passo": "hist-brasilrep1-5"
+   },
+   {
+    "q": "Nos anos 1930 e 1940, o samba passou de música perseguida a símbolo nacional promovido pelo rádio oficial. O que isso mostra?",
+    "opcoes": [
+     "Que o Estado adotou parte do repertório que os modernistas propunham",
+     "Que o samba surgiu no Estado Novo, criado pela propaganda oficial",
+     "Que o modernismo rejeitava a cultura popular em favor da europeia",
+     "Que a perseguição policial ao samba continuou igual durante todo o período"
+    ],
+    "certa": 0,
+    "explica": "O Estado incorporou o samba e a mestiçagem como marcas nacionais. O modernismo buscou na cultura popular a resposta sobre o brasileiro, não a rejeitou.",
+    "passo": "hist-brasilrep1-6"
+   },
+   {
+    "q": "Em 1930, a Aliança Liberal juntou Minas, Rio Grande do Sul e Paraíba, com apoio de tenentes, contra o candidato de São Paulo. Que explicação da Revolução de 1930 esse fato favorece?",
+    "opcoes": [
+     "Revolução operária liderada pelos sindicatos de São Paulo",
+     "Intervenção dos Estados Unidos contra o café paulista",
+     "Divisão das elites regionais somada à crise do café e aos tenentes",
+     "Revolução da burguesia industrial contra os fazendeiros"
+    ],
+    "certa": 2,
+    "explica": "A ruptura começou com oligarquias dissidentes contra São Paulo, e isso sustenta a explicação pela divisão das elites. A tese da burguesia industrial é a que perdeu força.",
+    "passo": "hist-brasilrep1-7"
+   },
+   {
+    "q": "Em 1937, o Plano Cohen, apresentado como plano comunista, foi usado para justificar o fechamento do Congresso. O que se sabe sobre ele?",
+    "opcoes": [
+     "Que nunca foi divulgado",
+     "Que era um plano real da Aliança Nacional Libertadora",
+     "Que era um documento forjado, usado como pretexto para o golpe",
+     "Que era um plano real do Partido Comunista, descoberto pela polícia"
+    ],
+    "certa": 2,
+    "explica": "O plano foi forjado e serviu de pretexto para o Estado Novo. A ANL já tinha sido fechada em 1935, e o plano não era dela.",
+    "passo": "hist-brasilrep1-9"
+   },
+   {
+    "q": "A CLT reuniu leis obtidas em décadas de greves e foi apresentada como doação de Vargas. Como Angela de Castro Gomes explica a adesão dos trabalhadores ao trabalhismo?",
+    "opcoes": [
+     "Por um pacto de ganhos materiais e valores comuns",
+     "Porque os trabalhadores não sabiam das lutas anteriores",
+     "Por manipulação pura da propaganda do DIP",
+     "Pelo medo da polícia política do Estado Novo"
+    ],
+    "certa": 0,
+    "explica": "Gomes propõe um pacto com ganhos e valores compartilhados. A manipulação pura é a interpretação que ela critica.",
+    "passo": "hist-brasilrep1-10"
+   }
+  ]
+ },
+ "hist-brasilrep2": {
+  "cartas": [
+   {
+    "f": "Quais eram os limites da democracia de 1946?",
+    "v": "Os analfabetos não votavam e o Partido Comunista foi cassado em 1947.",
+    "passo": "hist-brasilrep2-1"
+   },
+   {
+    "f": "Quais as duas leituras da democracia de 1946?",
+    "v": "Uma viu ali manipulação populista. Outra vê uma democracia que se consolidava.",
+    "passo": "hist-brasilrep2-1"
+   },
+   {
+    "f": "O que marcou o segundo governo Vargas?",
+    "v": "A criação da Petrobras e o fim com o suicídio do presidente, em 1954.",
+    "passo": "hist-brasilrep2-2"
+   },
+   {
+    "f": "O que marcou o governo Juscelino?",
+    "v": "Indústria automobilística, Brasília e inflação, entre tentativas de golpe.",
+    "passo": "hist-brasilrep2-2"
+   },
+   {
+    "f": "O que abriu a crise da posse de Goulart?",
+    "v": "A renúncia de Jânio Quadros, em 1961.",
+    "passo": "hist-brasilrep2-3"
+   },
+   {
+    "f": "Que temas dividiram o país no governo Goulart?",
+    "v": "Reforma agrária, voto do analfabeto e mobilização de sargentos, em plena Guerra Fria.",
+    "passo": "hist-brasilrep2-3"
+   },
+   {
+    "f": "Quem apoiou o golpe de 1964?",
+    "v": "Governadores, empresários, imprensa, parte da Igreja e os Estados Unidos, além das tropas.",
+    "passo": "hist-brasilrep2-4"
+   },
+   {
+    "f": "O que veio antes do AI-5?",
+    "v": "Atos institucionais, cassações, eleições indiretas e bipartidarismo. Napolitano usa isso contra a ideia de anos iniciais brandos.",
+    "passo": "hist-brasilrep2-5"
+   },
+   {
+    "f": "O que a Comissão Nacional da Verdade concluiu?",
+    "v": "Confirmou 434 mortos e desaparecidos e concluiu que as violações foram política de Estado. Estimou ainda pelo menos 8.350 indígenas mortos, fora dessa lista.",
+    "passo": "hist-brasilrep2-6"
+   },
+   {
+    "f": "O que foi o milagre econômico?",
+    "v": "Crescimento médio acima de 10% ao ano entre 1968 e 1973, com arrocho salarial e concentração de renda.",
+    "passo": "hist-brasilrep2-7"
+   },
+   {
+    "f": "Como Motta descreve a relação da sociedade com a ditadura?",
+    "v": "Houve resistência e adesão, e muita gente só se ajustou.",
+    "passo": "hist-brasilrep2-7"
+   },
+   {
+    "f": "Por que a Lei da Anistia segue em discussão?",
+    "v": "Porque também protegeu torturadores, e a discussão jurídica continua.",
+    "passo": "hist-brasilrep2-8"
+   },
+   {
+    "f": "Como os analistas se dividem sobre a saída de Dilma Rousseff em 2016?",
+    "v": "Uns a veem como impeachment regular. Outros como golpe parlamentar.",
+    "passo": "hist-brasilrep2-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um historiador mostra que, entre 1945 e 1964, o eleitorado cresceu, os partidos se nacionalizaram e os sindicatos ganharam força. Essa evidência apoia qual leitura?",
+    "opcoes": [
+     "A de manipulação populista sem participação real",
+     "A de que o Partido Comunista governou o país",
+     "A de uma democracia que se consolidava",
+     "A de que não houve eleições no período"
+    ],
+    "certa": 2,
+    "explica": "Crescimento do eleitorado, partidos nacionais e sindicatos fortes são os argumentos de quem vê consolidação democrática. A leitura da manipulação populista é a que essa evidência questiona.",
+    "passo": "hist-brasilrep2-1"
+   },
+   {
+    "q": "Na democracia de 1946, um trabalhador rural analfabeto queria votar. O que acontecia?",
+    "opcoes": [
+     "Não podia, porque a lei proibia o voto dos analfabetos",
+     "Votava só nas eleições municipais, não nas nacionais",
+     "Votava normalmente, como todos os adultos do país",
+     "Votava só se fosse sindicalizado e indicado pelo sindicato"
+    ],
+    "certa": 0,
+    "explica": "Os analfabetos não votavam, e por isso o voto do analfabeto virou bandeira das reformas de base. O voto não dependia de sindicalização.",
+    "passo": "hist-brasilrep2-1"
+   },
+   {
+    "q": "Em 1961 Jânio renunciou e ministros militares tentaram impedir a posse do vice, Goulart. Por que isso abriu uma crise?",
+    "opcoes": [
+     "Porque Goulart tinha renunciado junto com Jânio Quadros",
+     "Porque ele era visto como herdeiro trabalhista e de esquerda",
+     "Porque a Constituição de 1946 não previa vice-presidente",
+     "Porque Goulart era do mesmo partido dos militares e dividia o Exército"
+    ],
+    "certa": 1,
+    "explica": "A oposição militar a Goulart vinha de sua ligação com o trabalhismo e com a esquerda, num cenário de Guerra Fria. A Constituição previa o vice, e por isso a posse era legalmente devida.",
+    "passo": "hist-brasilrep2-3"
+   },
+   {
+    "q": "Historiadores discutem se cabe chamar o golpe de 1964 de civil-militar. Qual argumento sustenta o uso do termo?",
+    "opcoes": [
+     "Houve amplo apoio civil ao golpe",
+     "Os militares não participaram do golpe, só deram apoio depois",
+     "O golpe foi decidido por um plebiscito convocado pelo Congresso",
+     "O presidente deposto era militar, e os civis o derrubaram"
+    ],
+    "certa": 0,
+    "explica": "O apoio amplo de civis é o argumento de quem usa civil-militar. Quem critica o termo lembra que o regime foi comandado pelos militares, mas não nega que eles participaram.",
+    "passo": "hist-brasilrep2-4"
+   },
+   {
+    "q": "Napolitano contesta a ideia de que a ditadura foi branda até 1968. Que evidência ele usa?",
+    "opcoes": [
+     "Que não houve nenhuma cassação de mandato até o fim de 1968",
+     "Que já havia atos, cassações e bipartidarismo",
+     "Que o AI-5 foi assinado já em 1964",
+     "Que a tortura começou só depois de 1975, no governo Geisel"
+    ],
+    "certa": 1,
+    "explica": "A estrutura autoritária foi montada antes do AI-5, com atos e cassações. O AI-5 é de dezembro de 1968, não de 1964.",
+    "passo": "hist-brasilrep2-5"
+   },
+   {
+    "q": "Por que a Comissão Nacional da Verdade concluiu que as violações foram política de Estado, e não excessos de agentes isolados?",
+    "opcoes": [
+     "Porque os casos foram poucos e sem padrão claro entre os órgãos",
+     "Porque não encontrou documentos e concluiu pela ausência de controle",
+     "Porque os torturadores foram condenados pela Justiça Militar",
+     "Porque mostrou cadeias de comando, órgãos e práticas sistemáticas de repressão"
+    ],
+    "certa": 3,
+    "explica": "Uma política de Estado se demonstra por estrutura, comando e repetição, e foi isso que a Comissão documentou. Os torturadores não foram condenados, em parte por causa da Lei da Anistia.",
+    "passo": "hist-brasilrep2-6"
+   },
+   {
+    "q": "Entre 1968 e 1973 o PIB cresceu mais de 10% ao ano, mas o salário mínimo real caiu. O que isso indica?",
+    "opcoes": [
+     "Que a inflação acabou e os salários perderam importância",
+     "Que houve arrocho e concentração de renda",
+     "Que a economia estava em recessão disfarçada pelos números oficiais",
+     "Que todos ficaram mais ricos na mesma proporção que o PIB"
+    ],
+    "certa": 1,
+    "explica": "Crescimento com salário real em queda significa que os ganhos foram concentrados. Dizer que todos enriqueceram igual contradiz o arrocho.",
+    "passo": "hist-brasilrep2-7"
+   },
+   {
+    "q": "Um estudo mostra muita gente comum que não resistiu nem apoiou ativamente a ditadura, mas seguiu a vida e se adaptou. Que categoria de Motta descreve esse comportamento?",
+    "opcoes": [
+     "Adesão",
+     "Colaboração armada",
+     "Resistência",
+     "Acomodação"
+    ],
+    "certa": 3,
+    "explica": "Motta mostra que, ao lado de resistência e adesão, muita gente só se ajustou, e isso é acomodação. Adesão supõe apoio ativo, que não é o caso descrito.",
+    "passo": "hist-brasilrep2-7"
+   },
+   {
+    "q": "A abertura começou como projeto dos militares, lento e gradual. Que papel tiveram as greves do ABC e a campanha das Diretas?",
+    "opcoes": [
+     "Impediram a aprovação da Lei da Anistia de 1979",
+     "Fizeram a eleição direta para presidente em 1985",
+     "Pressionaram e aceleraram uma abertura que os militares queriam controlar",
+     "Nenhum, porque a abertura seguiu só o calendário do plano militar"
+    ],
+    "certa": 2,
+    "explica": "Os movimentos sociais pressionaram o ritmo e o conteúdo da abertura. A eleição de 1985 foi indireta, porque a emenda das Diretas foi derrotada.",
+    "passo": "hist-brasilrep2-8"
+   },
+   {
+    "q": "Sobre a saída de Dilma Rousseff em 2016, o que sustentam os analistas que a chamam de golpe parlamentar?",
+    "opcoes": [
+     "Que houve rito, mas sem crime de responsabilidade",
+     "Que os militares tomaram o poder e fecharam o Congresso",
+     "Que o Supremo cassou a presidente sem processo no Congresso",
+     "Que não houve votação no Congresso, só uma decisão do Executivo"
+    ],
+    "certa": 0,
+    "explica": "Quem fala em golpe parlamentar aceita que houve rito e votação, mas contesta a base jurídica. Quem fala em impeachment regular sustenta que o rito e a base foram válidos.",
+    "passo": "hist-brasilrep2-9"
+   }
+  ]
+ },
+ "hist-teoria": {
+  "cartas": [
+   {
+    "f": "Por que o retrato de Ranke como historiador neutro e sem teoria é contestado?",
+    "v": "Porque ele unia crítica de arquivos, convicção religiosa e defesa dos grandes Estados.",
+    "passo": "hist-teoria-1"
+   },
+   {
+    "f": "Como Marx explica o golpe de Luís Bonaparte no 18 Brumário?",
+    "v": "Pela luta de classes, sem apagar acaso, medo e encenação.",
+    "passo": "hist-teoria-2"
+   },
+   {
+    "f": "Que ideia de Marx orienta o debate sobre estrutura e ação?",
+    "v": "Os homens fazem a história, mas em condições que não escolheram.",
+    "passo": "hist-teoria-2"
+   },
+   {
+    "f": "O que Bloch e Febvre mudaram na história?",
+    "v": "Trocaram a narrativa de governos por problemas, com apoio da geografia e da sociologia.",
+    "passo": "hist-teoria-3"
+   },
+   {
+    "f": "Qual a crítica principal à história de Braudel?",
+    "v": "Com as estruturas lentas em primeiro plano, perguntou-se onde ficavam as pessoas.",
+    "passo": "hist-teoria-3"
+   },
+   {
+    "f": "O que é a história vista de baixo?",
+    "v": "A história de gente comum, como tecelões, ladrões de lenha e amotinados, estudada por historiadores marxistas britânicos.",
+    "passo": "hist-teoria-4"
+   },
+   {
+    "f": "Como Thompson trata o relógio e a disciplina do trabalho?",
+    "v": "Como resultado de conflito entre patrões e trabalhadores, não como simples efeito da técnica.",
+    "passo": "hist-teoria-4"
+   },
+   {
+    "f": "O que a micro-história ganha ao reduzir a escala?",
+    "v": "Vê escolhas que a média estatística apaga. Os críticos perguntam o que autoriza passar do caso ao geral.",
+    "passo": "hist-teoria-5"
+   },
+   {
+    "f": "O que Hayden White sustentou sobre a escrita da história?",
+    "v": "Que o historiador dá forma literária ao passado ao escolher um tipo de enredo.",
+    "passo": "hist-teoria-6"
+   },
+   {
+    "f": "Como Chartier e Ginzburg respondem a White?",
+    "v": "Aceitam que a história tem forma narrativa e insistem na prova.",
+    "passo": "hist-teoria-6"
+   },
+   {
+    "f": "O que Joan Scott propôs com gênero como categoria?",
+    "v": "Estudar como cada sociedade constrói a diferença entre os sexos e a usa para falar de poder, indo além de acrescentar mulheres à narrativa.",
+    "passo": "hist-teoria-7"
+   },
+   {
+    "f": "O que Chakrabarty critica nas histórias nacionais fora da Europa?",
+    "v": "Que a Europa continua sendo o modelo silencioso com que elas se medem.",
+    "passo": "hist-teoria-8"
+   },
+   {
+    "f": "Koselleck e Hartog: o que cada um diz sobre o tempo?",
+    "v": "Koselleck vê a modernidade abrir distância entre experiência e expectativa. Hartog acha que hoje o presente ocupou quase tudo.",
+    "passo": "hist-teoria-9"
+   },
+   {
+    "f": "Qual a pergunta de Conrad à história global?",
+    "v": "Quando a conexão explica alguma coisa e quando só impressiona.",
+    "passo": "hist-teoria-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um manual diz que Ranke fazia história sem teoria, só com fatos dos arquivos. O que os especialistas objetam?",
+    "opcoes": [
+     "Que Ranke nunca trabalhou em arquivos e escrevia a partir de crônicas",
+     "Que Ranke foi um historiador marxista",
+     "Que Ranke escrevia só romances históricos",
+     "Que ele tinha fé religiosa e defendia os grandes Estados"
+    ],
+    "certa": 3,
+    "explica": "O retrato de neutralidade apaga as convicções que orientavam o trabalho de Ranke. Ele foi justamente um defensor do uso crítico dos arquivos, então dizer que ele nunca usou arquivos inverte os fatos.",
+    "passo": "hist-teoria-1"
+   },
+   {
+    "q": "Um historiador explica uma greve só pela estrutura econômica, sem considerar decisões dos líderes nem acasos. Que crítica a leitura do 18 Brumário permite fazer?",
+    "opcoes": [
+     "Que Marx rejeitava a luta de classes como explicação de golpes políticos",
+     "Que Marx explicava tudo pelo acaso e pelas escolhas dos líderes",
+     "Que ele junta classes, acaso e encenação para explicar o golpe de 1851",
+     "Que Marx só estudava a economia inglesa e não tratava de política francesa"
+    ],
+    "certa": 2,
+    "explica": "No 18 Brumário a estrutura de classes convive com escolhas, acasos e encenação. Dizer que Marx explicava tudo pelo acaso inverte o erro em vez de corrigi-lo.",
+    "passo": "hist-teoria-2"
+   },
+   {
+    "q": "Em vez de narrar os reinados da França, um historiador pergunta por que a crença no toque curativo dos reis durou séculos e usa antropologia e sociologia. Que proposta ele segue?",
+    "opcoes": [
+     "A dos Annales: história-problema, guiada por uma pergunta",
+     "A de Ranke: narrativa política dos Estados e de seus reis",
+     "A de White: a escolha de um tipo de enredo para contar a crença",
+     "A da micro-história, que reduz a escala a uma aldeia ou a um processo"
+    ],
+    "certa": 0,
+    "explica": "Trocar a narrativa de governos por um problema e chamar outras ciências é o programa de Bloch e Febvre. A narrativa política dos Estados é o que eles quiseram superar.",
+    "passo": "hist-teoria-3"
+   },
+   {
+    "q": "Braudel dá o primeiro plano ao clima, às montanhas e às rotas do Mediterrâneo. Que crítica seus leitores fizeram?",
+    "opcoes": [
+     "Que ele ignorou a geografia e o clima do Mediterrâneo",
+     "Que ele escrevia só sobre reis e batalhas, como a história tradicional",
+     "Que, com as estruturas lentas em primeiro plano, as pessoas e suas escolhas sumiam",
+     "Que ele usava fontes orais demais e poucas fontes de arquivo"
+    ],
+    "certa": 2,
+    "explica": "A crítica à longa duração foi perguntar onde ficavam as pessoas. Braudel deu à geografia um peso enorme, então dizer que ele ignorou a geografia é o contrário.",
+    "passo": "hist-teoria-3"
+   },
+   {
+    "q": "Thompson mostra que, nas primeiras fábricas, patrões impuseram horários pelo relógio, e trabalhadores resistiram com faltas às segundas-feiras e greves. Como ele interpreta a disciplina do tempo?",
+    "opcoes": [
+     "Como resultado de conflito entre patrões e trabalhadores na fábrica",
+     "Como herança direta dos mosteiros da Idade Média, sem mudança",
+     "Como invenção dos próprios trabalhadores para organizar o dia",
+     "Como efeito natural da máquina a vapor, que impunha seu ritmo a todos"
+    ],
+    "certa": 0,
+    "explica": "Para Thompson a nova disciplina do tempo foi imposta e contestada, ou seja, resultado de conflito. Atribuí-la só à máquina apaga a luta que ele estuda.",
+    "passo": "hist-teoria-4"
+   },
+   {
+    "q": "Um historiador estuda o processo de um único moleiro e conclui algo sobre a cultura camponesa de toda uma região. Que pergunta os críticos da micro-história fariam?",
+    "opcoes": [
+     "Se o processo foi escrito em latim ou na língua falada pelo moleiro",
+     "O que autoriza ir do caso de um moleiro à cultura de toda a região",
+     "Se o caso é recente demais para ser estudado com distância",
+     "Se o moleiro sabia ler os livros que dizia ter lido"
+    ],
+    "certa": 1,
+    "explica": "A dúvida central sobre a micro-história é a passagem do caso para a generalização. Saber ler é um dado do caso, não a objeção de método.",
+    "passo": "hist-teoria-5"
+   },
+   {
+    "q": "Dois historiadores escrevem sobre a mesma revolução: um como tragédia, outro como comédia. White diria que a diferença vem de onde?",
+    "opcoes": [
+     "De um deles ser marxista e o outro não, o que muda os fatos que cada um vê",
+     "Da falta de fontes, que obriga cada um a preencher lacunas",
+     "Da escolha do tipo de enredo",
+     "De um deles ter falsificado ou omitido documentos sobre a revolução"
+    ],
+    "certa": 2,
+    "explica": "Para White, o tipo de enredo é escolha do historiador e molda o sentido do relato. Chartier e Ginzburg aceitam essa forma, mas exigem que a prova limite o que se pode dizer.",
+    "passo": "hist-teoria-6"
+   },
+   {
+    "q": "Um livro acrescenta um capítulo sobre mulheres numa história da Revolução Francesa, sem mudar o resto. Joan Scott diria que isso basta?",
+    "opcoes": [
+     "Sim, porque o problema da historiografia era só a ausência de mulheres",
+     "Não, porque gênero deve ser abolido como categoria e trocado por classe",
+     "Sim, desde que o capítulo seja longo e baseado em fontes escritas por mulheres",
+     "Não, porque gênero é uma forma de pensar o poder"
+    ],
+    "certa": 3,
+    "explica": "Scott propõe gênero como categoria de análise do poder, o que vai além de acrescentar mulheres. Abolir a categoria é o oposto do que ela defende.",
+    "passo": "hist-teoria-7"
+   },
+   {
+    "q": "Uma história da Índia descreve o país como tendo uma modernidade incompleta ou atrasada. Que crítica Chakrabarty faria, e que resposta parte dos marxistas daria?",
+    "opcoes": [
+     "Que não existe história da Índia antes dos ingleses; marxistas diriam o mesmo",
+     "Que o problema é a falta de fontes indianas; marxistas diriam que é o excesso delas",
+     "Que a Europa é a régua oculta; marxistas defenderiam categorias universais",
+     "Que a Índia era mais moderna que a Europa; marxistas concordariam com ele"
+    ],
+    "certa": 2,
+    "explica": "Medir a Índia como atrasada supõe a Europa como régua, a crítica de Chakrabarty. Parte dos marxistas respondeu que explicações que valem para todos não devem ser abandonadas.",
+    "passo": "hist-teoria-8"
+   },
+   {
+    "q": "Hartog sustenta que hoje o presente ocupou quase tudo. Que fenômeno contemporâneo ilustraria essa hipótese?",
+    "opcoes": [
+     "A crítica pós-colonial às histórias nacionais feitas a partir da Europa",
+     "A crença no progresso como promessa de um futuro melhor que o presente",
+     "O estudo das estruturas lentas e da longa duração pelos historiadores",
+     "A obsessão com memória, patrimônio e comemorações, junto com um futuro visto como ameaça"
+    ],
+    "certa": 3,
+    "explica": "O presentismo aparece quando o passado vira memória do presente e o futuro deixa de prometer. A crença no progresso marca a modernidade descrita por Koselleck, que o presentismo teria substituído.",
+    "passo": "hist-teoria-9"
+   }
+  ]
+ },
+ "hist-asia": {
+  "cartas": [
+   {
+    "f": "Que escolas discutiram como governar na China dos reinos combatentes?",
+    "v": "Confucianos, daoistas e legalistas.",
+    "passo": "hist-asia-1"
+   },
+   {
+    "f": "Quem deu forma estável ao império chinês?",
+    "v": "Os Han. A unificação de 221 a.C. durou pouco.",
+    "passo": "hist-asia-1"
+   },
+   {
+    "f": "Por onde o budismo chegou à China?",
+    "v": "Pela Ásia Central. Depois mudou também a Coreia e o Japão.",
+    "passo": "hist-asia-2"
+   },
+   {
+    "f": "O que a corte de Nara e Heian adotou da China?",
+    "v": "Escrita, códigos e cidades de modelo chinês, que modificou.",
+    "passo": "hist-asia-2"
+   },
+   {
+    "f": "O que a China dos Song tinha?",
+    "v": "Papel-moeda, imprensa e cidades enormes. Perdeu o norte e depois tudo para povos da estepe.",
+    "passo": "hist-asia-3"
+   },
+   {
+    "f": "O que o império mongol ligou?",
+    "v": "O Pacífico ao mar Negro, por cerca de um século.",
+    "passo": "hist-asia-3"
+   },
+   {
+    "f": "Para que serviam as embaixadas tributárias?",
+    "v": "Regulavam comércio e hierarquia entre a China e os vizinhos. Hoje o modelo é visto como mais flexível do que se dizia.",
+    "passo": "hist-asia-4"
+   },
+   {
+    "f": "Como o império mogol governava?",
+    "v": "Por alianças e impostos, sobre muçulmanos e hindus.",
+    "passo": "hist-asia-5"
+   },
+   {
+    "f": "Por que a Grã-Bretanha foi à guerra com a China no século XIX?",
+    "v": "Para vender ópio e abrir portos.",
+    "passo": "hist-asia-6"
+   },
+   {
+    "f": "O que produziram os dois séculos de paz Tokugawa?",
+    "v": "Cidades, escolas e mercado.",
+    "passo": "hist-asia-7"
+   },
+   {
+    "f": "O que aconteceu em 1868 no Japão?",
+    "v": "Samurais de domínios periféricos tomaram o poder em nome do imperador. Discute-se se houve revolução.",
+    "passo": "hist-asia-7"
+   },
+   {
+    "f": "O que está em disputa sobre o massacre de Nanquim?",
+    "v": "Não o fato, que é documentado, mas o número de mortos e a memória.",
+    "passo": "hist-asia-8"
+   },
+   {
+    "f": "Gandhi, Nehru e Jinnah: o que cada um queria?",
+    "v": "Gandhi mobilizou camponeses com desobediência civil e Nehru queria indústria e planejamento. Jinnah pediu garantias para os muçulmanos.",
+    "passo": "hist-asia-9"
+   },
+   {
+    "f": "Em que base o Partido Comunista Chinês venceu em 1949?",
+    "v": "No campo, entre os camponeses.",
+    "passo": "hist-asia-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um conselheiro defende que o Estado deve governar por leis claras e punições duras, sem depender da virtude do governante. A que escola ele pertence?",
+    "opcoes": [
+     "Budismo",
+     "Legalismo",
+     "Confucianismo",
+     "Daoísmo"
+    ],
+    "certa": 1,
+    "explica": "Leis e punições como base do governo são o centro do legalismo. O confucianismo põe o exemplo moral e os ritos no centro, o oposto do que o conselheiro diz.",
+    "passo": "hist-asia-1"
+   },
+   {
+    "q": "A capital japonesa de Heian copiava o traçado de Chang'an, mas o Japão não adotou os exames para funcionários e manteve uma aristocracia hereditária. O que isso mostra?",
+    "opcoes": [
+     "Que o Japão rejeitou tudo o que vinha da China e manteve suas próprias formas",
+     "Que o Japão copiou a China sem nenhuma mudança, inclusive os exames",
+     "Que a China conquistou o Japão e impôs o traçado de suas cidades",
+     "Que o Japão adotou modelos chineses e os adaptou às próprias instituições"
+    ],
+    "certa": 3,
+    "explica": "Adotar o traçado e recusar os exames é exemplo de adoção com modificação. A cópia sem mudanças é o que o caso desmente.",
+    "passo": "hist-asia-2"
+   },
+   {
+    "q": "Os Song tinham papel-moeda, imprensa e grandes cidades, mas perderam o norte e depois todo o território. O que isso indica?",
+    "opcoes": [
+     "Que os Song não tinham exército e dependiam de mercenários da estepe",
+     "Que os Song não tinham comércio de longa distância nem rotas para o oeste",
+     "Que a riqueza e a técnica não garantiam força militar diante dos povos da estepe",
+     "Que os mongóis eram mais ricos que os Song e compraram aliados no sul"
+    ],
+    "certa": 2,
+    "explica": "Uma economia avançada não bastou contra a cavalaria da estepe. Nada indica que os mongóis fossem mais ricos: foram militarmente mais fortes.",
+    "passo": "hist-asia-3"
+   },
+   {
+    "q": "Um reino vizinho mandava embaixadas à corte Ming com presentes e, ao mesmo tempo, comerciava intensamente e mantinha governo próprio. Como os historiadores hoje leem o sistema tributário?",
+    "opcoes": [
+     "Como dominação direta da China, que nomeava os reis dos vizinhos",
+     "Como ordem tributária flexível, sem controle direto da corte Ming",
+     "Como sistema que proibia o comércio privado entre a China e os vizinhos",
+     "Como invenção europeia, sem base nas fontes chinesas da época"
+    ],
+    "certa": 1,
+    "explica": "O modelo é visto como mais flexível, com hierarquia simbólica e comércio. Dominação direta é a imagem antiga que foi revista.",
+    "passo": "hist-asia-4"
+   },
+   {
+    "q": "Em 1757 e 1765, a Companhia Inglesa das Índias Orientais passou a controlar Bengala e a cobrar seus impostos. Que condição tornou isso possível?",
+    "opcoes": [
+     "O império mogol estava no auge e delegou Bengala à Companhia",
+     "A Índia não tinha governos locais capazes de cobrar impostos",
+     "O enfraquecimento do império mogol",
+     "A Companhia era uma ordem religiosa protegida pelos reis locais"
+    ],
+    "certa": 2,
+    "explica": "Com o império mogol fraco, reinos regionais cresceram e a Companhia explorou as disputas. Se o império estivesse no auge, a tomada seria muito mais difícil.",
+    "passo": "hist-asia-5"
+   },
+   {
+    "q": "Na primeira Guerra do Ópio, a China tentava impedir a entrada da droga e a Grã-Bretanha queria vendê-la. O que o tratado de paz impôs?",
+    "opcoes": [
+     "A independência de Taiwan sob proteção britânica",
+     "A proibição do comércio de ópio em todos os portos chineses",
+     "A abertura de portos ao comércio britânico e a cessão de Hong Kong",
+     "A anexação de toda a costa chinesa pela Grã-Bretanha"
+    ],
+    "certa": 2,
+    "explica": "A guerra serviu para abrir portos e garantir o comércio, incluindo o ópio. A proibição era o que a China queria e perdeu.",
+    "passo": "hist-asia-6"
+   },
+   {
+    "q": "Na Restauração Meiji, samurais derrubaram o xogunato, aboliram os domínios e depois a própria condição de samurai. Por que se discute se houve revolução?",
+    "opcoes": [
+     "Porque foi feita por samurais, mas aboliu a própria ordem samurai",
+     "Porque nada mudou no Japão além do nome de quem governava em Edo",
+     "Porque foi uma revolta camponesa sem liderança da elite samurai",
+     "Porque o imperador perdeu todo o poder em 1868 para os comerciantes"
+    ],
+    "certa": 0,
+    "explica": "Agentes da elite e legitimidade tradicional pesam contra a ideia de revolução; mudanças profundas pesam a favor. Não foi revolta camponesa: foi liderada por samurais.",
+    "passo": "hist-asia-7"
+   },
+   {
+    "q": "Sobre o massacre de Nanquim em 1937, em que ponto está a disputa entre historiadores?",
+    "opcoes": [
+     "Se a invasão começou em 1937",
+     "Se o massacre aconteceu ou é invenção da propaganda chinesa",
+     "Se houve de fato guerra entre Japão e China a partir de 1937",
+     "No número de mortos e na memória"
+    ],
+    "certa": 3,
+    "explica": "O massacre é fato documentado, e o que se discute é o número de mortos e a memória. Negar que tenha acontecido é negacionismo, não uma posição do debate.",
+    "passo": "hist-asia-8"
+   },
+   {
+    "q": "Jinnah pediu garantias para os muçulmanos numa Índia independente; sem acordo, a Liga Muçulmana passou a defender o Paquistão. Qual foi uma consequência da partição de 1947?",
+    "opcoes": [
+     "A unificação pacífica de hindus e muçulmanos num só Estado federal",
+     "A permanência britânica até 1970 para garantir a paz entre os dois países",
+     "Mais de dez milhões de deslocados e muitos mortos",
+     "A volta do império mogol como federação dos príncipes muçulmanos"
+    ],
+    "certa": 2,
+    "explica": "A partição deslocou mais de dez milhões e matou centenas de milhares. Foi o fracasso da unidade, não uma unificação pacífica.",
+    "passo": "hist-asia-9"
+   },
+   {
+    "q": "As estimativas de mortos na fome do Grande Salto vão de cerca de 15 a 45 milhões. O que essa amplitude indica?",
+    "opcoes": [
+     "Que a fome foi causada pela Revolução Cultural, e não pelo Grande Salto",
+     "Que a fome não aconteceu e os números são propaganda ocidental",
+     "Que os métodos variam, mas a fome é aceita",
+     "Que só morreram soldados, e não camponeses, durante o Grande Salto"
+    ],
+    "certa": 2,
+    "explica": "Estimativas tão distantes vêm de dados e métodos diferentes, sem negar a fome. A Revolução Cultural começou em 1966, depois da fome do Grande Salto.",
+    "passo": "hist-asia-10"
+   }
+  ]
+ },
+ "hist-oriente": {
+  "cartas": [
+   {
+    "f": "Qual o problema das fontes narrativas sobre Muhammad e os primeiros califas?",
+    "v": "Foram escritas gerações depois, e os historiadores discutem quanto confiar nelas.",
+    "passo": "hist-oriente-1"
+   },
+   {
+    "f": "Até onde se estendia o império islâmico cem anos depois de Medina?",
+    "v": "De Córdoba ao Indo.",
+    "passo": "hist-oriente-1"
+   },
+   {
+    "f": "O que manteve unido o mundo islâmico medieval com vários califas?",
+    "v": "Cidades, peregrinação, direito e língua árabe.",
+    "passo": "hist-oriente-2"
+   },
+   {
+    "f": "O que Bagdá traduziu?",
+    "v": "Filosofia grega e ciência indiana.",
+    "passo": "hist-oriente-2"
+   },
+   {
+    "f": "Que ideia sobre o Império Otomano vem sendo revista?",
+    "v": "A de um declínio longo a partir do século XVI, trocada pela de adaptação.",
+    "passo": "hist-oriente-3"
+   },
+   {
+    "f": "Como terminaram as reformas no Egito e em Istambul no século XIX?",
+    "v": "Tentaram exército, escola e impostos modernos e acabaram endividados.",
+    "passo": "hist-oriente-4"
+   },
+   {
+    "f": "Quando França e Grã-Bretanha ocuparam a Argélia e o Egito?",
+    "v": "A França invadiu a Argélia em 1830. A Grã-Bretanha ocupou o Egito em 1882.",
+    "passo": "hist-oriente-4"
+   },
+   {
+    "f": "Qual o argumento central de Said em Orientalismo?",
+    "v": "O saber europeu sobre o Oriente ajudou a dominá-lo.",
+    "passo": "hist-oriente-5"
+   },
+   {
+    "f": "O que Bernard Lewis e outros responderam a Said?",
+    "v": "Que ele ignorou erudição séria e tratou os textos de modo seletivo.",
+    "passo": "hist-oriente-5"
+   },
+   {
+    "f": "O que Londres prometeu durante a Primeira Guerra?",
+    "v": "A mesma região a árabes, franceses e sionistas, em termos vagos.",
+    "passo": "hist-oriente-6"
+   },
+   {
+    "f": "O que aconteceu com os palestinos na guerra de 1948?",
+    "v": "Cerca de 700 mil fugiram ou foram expulsos. Os historiadores divergem sobre quanto houve de plano e quanto de guerra.",
+    "passo": "hist-oriente-7"
+   },
+   {
+    "f": "Por que Nasser virou símbolo regional?",
+    "v": "Porque nacionalizou o canal de Suez em 1956. A derrota de 1967 abalou seu projeto.",
+    "passo": "hist-oriente-8"
+   },
+   {
+    "f": "Quem derrubou o xá em 1979?",
+    "v": "Uma coalizão de clérigos, esquerdistas e comerciantes. Khomeini venceu a disputa seguinte.",
+    "passo": "hist-oriente-9"
+   },
+   {
+    "f": "O que a Primavera Árabe produziu?",
+    "v": "Derrubou governos e abriu guerras na Síria, na Líbia e no Iêmen.",
+    "passo": "hist-oriente-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um historiador usa uma biografia de Muhammad escrita mais de cem anos após sua morte para datar um acontecimento de 625. Que cautela é necessária?",
+    "opcoes": [
+     "Lembrar que foi escrita gerações depois e pode refletir a época do autor",
+     "Descartar a biografia, porque fontes escritas tanto tempo depois não servem para nada",
+     "Nenhuma, porque toda fonte religiosa transmite com exatidão o que aconteceu",
+     "Supor que o acontecimento não existiu, já que não há fonte contemporânea"
+    ],
+    "certa": 0,
+    "explica": "A distância entre os fatos e a escrita é o centro do debate sobre essas fontes. Descartá-las de todo é uma posição extrema que a maioria dos historiadores não adota.",
+    "passo": "hist-oriente-1"
+   },
+   {
+    "q": "No século IX, sob califas abássidas, havia também um emirado independente em Córdoba. Como um viajante de Córdoba podia se sentir parte do mesmo mundo em Bagdá?",
+    "opcoes": [
+     "Porque ambos eram cidades cristãs sob governo muçulmano tolerante",
+     "Porque o mesmo exército defendia as duas cidades contra os cristãos",
+     "Pela peregrinação comum, pelo direito islâmico e pela língua árabe",
+     "Porque um só califa governava os dois lugares e nomeava os juízes"
+    ],
+    "certa": 2,
+    "explica": "Cidades, peregrinação, direito e árabe uniam um mundo com vários governantes. A ideia de um só califa é justamente o que o caso de Córdoba desmente.",
+    "passo": "hist-oriente-2"
+   },
+   {
+    "q": "Um estudo mostra que o governo otomano do século XVII mudou o sistema de impostos, arrendando a coleta, e que as províncias ganharam poder. Como a historiografia recente leria isso?",
+    "opcoes": [
+     "Como prova do declínio contínuo desde o século XVI",
+     "Como conquista do império pelos europeus",
+     "Como adaptação do império a novas condições",
+     "Como fim do Império Otomano"
+    ],
+    "certa": 2,
+    "explica": "A leitura recente vê essas mudanças como adaptação, e não como sinal de decadência. O império durou até o século XX, então falar em fim do império é falso.",
+    "passo": "hist-oriente-3"
+   },
+   {
+    "q": "O Egito tomou empréstimos europeus para exército, canal e escolas. Em 1882 a Grã-Bretanha o ocupou. Que ligação há entre os dois fatos?",
+    "opcoes": [
+     "O Egito pediu a ocupação britânica para modernizar o exército",
+     "Nenhuma, foram fatos independentes ligados a causas diferentes",
+     "A ocupação aconteceu antes dos empréstimos e os provocou",
+     "As dívidas abriram caminho à ocupação"
+    ],
+    "certa": 3,
+    "explica": "As reformas terminaram em dívida, e a dívida deu aos europeus meios de intervir. A ordem é empréstimos, controle financeiro e depois ocupação, e não o contrário.",
+    "passo": "hist-oriente-4"
+   },
+   {
+    "q": "Said analisa romances, relatos de viagem e estudos acadêmicos europeus sobre o Oriente. Qual é o ponto central de seu argumento?",
+    "opcoes": [
+     "Que só historiadores árabes podem escrever sobre o Oriente",
+     "Que o saber sobre o Oriente fazia parte da dominação dele",
+     "Que o Oriente nunca foi colonizado",
+     "Que todo conhecimento europeu sobre o Oriente era falso"
+    ],
+    "certa": 1,
+    "explica": "Said liga saber e poder, e não sustenta que todo conhecimento era simplesmente falso. Seus críticos, como Lewis, dizem que ele tratou os textos de modo seletivo.",
+    "passo": "hist-oriente-5"
+   },
+   {
+    "q": "Na Primeira Guerra, Londres acenou com um reino árabe, dividiu a região com a França e apoiou um lar nacional judeu na Palestina. Que consequência isso teve?",
+    "opcoes": [
+     "A volta do Império Otomano como protetor dos árabes",
+     "A independência imediata de toda a região sob reis árabes aliados",
+     "Expectativas incompatíveis, mandatos e levantes locais contra eles",
+     "A paz definitiva entre árabes e sionistas sob mediação britânica"
+    ],
+    "certa": 2,
+    "explica": "Promessas vagas e contraditórias levaram aos mandatos, e levantes no Egito, na Síria e no Iraque mostraram a recusa. A região não ficou independente: ficou sob mandatos.",
+    "passo": "hist-oriente-6"
+   },
+   {
+    "q": "Um historiador sustenta que a fuga e a expulsão de palestinos em 1948 resultaram sobretudo do caos da guerra. Outro, de decisões e operações planejadas. Sobre o que divergem?",
+    "opcoes": [
+     "Se houve guerra em 1948 ou só conflitos locais isolados",
+     "Sobre a data em que a ONU aprovou o plano de partilha",
+     "Sobre o peso de plano e de guerra",
+     "Se houve de fato refugiados palestinos em 1948"
+    ],
+    "certa": 2,
+    "explica": "Os dois aceitam que cerca de 700 mil palestinos saíram, e divergem sobre o peso de plano e guerra. A existência de refugiados não está em disputa.",
+    "passo": "hist-oriente-7"
+   },
+   {
+    "q": "Em 1973 países exportadores árabes cortaram a venda de petróleo a países que apoiavam Israel, e os preços quadruplicaram. O que esse episódio revelou?",
+    "opcoes": [
+     "Que o petróleo não tinha importância",
+     "Que os Estados Unidos produziam todo o petróleo que consumiam",
+     "Que Nasser tinha vencido a guerra de 1967",
+     "A força política do embargo para os exportadores de petróleo"
+    ],
+    "certa": 3,
+    "explica": "O embargo mostrou que o petróleo era arma política. Nasser foi derrotado em 1967, e morreu em 1970.",
+    "passo": "hist-oriente-8"
+   },
+   {
+    "q": "Em 1953 um golpe apoiado por Washington e Londres derrubou Mossadegh, que tinha nacionalizado o petróleo iraniano. Por que o episódio pesa na revolução de 1979?",
+    "opcoes": [
+     "Porque o xá foi derrubado em 1953 e voltou só em 1979 para cair de novo",
+     "Porque Khomeini apoiou o golpe de 1953 e depois se arrependeu",
+     "Porque a lembrança do golpe alimentou a ligação entre o xá e o domínio estrangeiro",
+     "Porque Mossadegh voltou do exílio e liderou a revolução de 1979"
+    ],
+    "certa": 2,
+    "explica": "O golpe consolidou o xá com apoio externo, e a oposição o viu como fantoche de potências estrangeiras. O xá foi restaurado em 1953, não derrubado.",
+    "passo": "hist-oriente-9"
+   },
+   {
+    "q": "Depois de Oslo, nos anos 1990, o número de colonos israelenses em território ocupado continuou crescendo, e houve atentados. O que isso ajuda a explicar?",
+    "opcoes": [
+     "O sucesso do processo de paz",
+     "A criação do Estado palestino em 1995",
+     "O fracasso do processo de paz",
+     "O fim da ocupação"
+    ],
+    "certa": 2,
+    "explica": "Colônias em expansão, ocupação e atentados minaram a confiança e o processo fracassou. Não houve criação de Estado palestino em 1995.",
+    "passo": "hist-oriente-10"
+   }
+  ]
+ },
+ "hist-eua": {
+  "cartas": [
+   {
+    "f": "Como a Virgínia e a Nova Inglaterra diferiam no início?",
+    "v": "A Virgínia plantou tabaco com servos e depois com africanos escravizados. A Nova Inglaterra formou cidades de famílias religiosas.",
+    "passo": "hist-eua-1"
+   },
+   {
+    "f": "O que as colônias inglesas tinham em comum?",
+    "v": "Cresceram sobre terras indígenas.",
+    "passo": "hist-eua-1"
+   },
+   {
+    "f": "O que levou súditos leais à ruptura com a Grã-Bretanha?",
+    "v": "Impostos, a questão da representação e o medo de uma conspiração contra suas liberdades.",
+    "passo": "hist-eua-2"
+   },
+   {
+    "f": "Quais duas linhas interpretam a Revolução Americana?",
+    "v": "Uma destaca as ideias. Outra destaca os conflitos internos entre colonos, escravizados e indígenas.",
+    "passo": "hist-eua-2"
+   },
+   {
+    "f": "Como a Constituição americana tratou a escravidão?",
+    "v": "Protegeu a escravidão sem usar a palavra.",
+    "passo": "hist-eua-3"
+   },
+   {
+    "f": "Por que Madison achava que uma república grande era melhor?",
+    "v": "Porque controlaria melhor as facções: com muitos interesses, nenhum dominaria sozinho.",
+    "passo": "hist-eua-3"
+   },
+   {
+    "f": "Por que o governo expulsou os Cherokee nos anos 1830?",
+    "v": "Para abrir terra ao algodão no Sudeste.",
+    "passo": "hist-eua-4"
+   },
+   {
+    "f": "Quantas pessoas eram escravizadas nos Estados Unidos em 1860?",
+    "v": "Quase quatro milhões. O algodão liderava as exportações.",
+    "passo": "hist-eua-5"
+   },
+   {
+    "f": "O que recolocava a escravidão no centro da política antes da guerra civil?",
+    "v": "A expansão para o oeste, a cada novo território.",
+    "passo": "hist-eua-6"
+   },
+   {
+    "f": "O que Du Bois chamou de greve geral?",
+    "v": "A fuga de centenas de milhares de escravizados das fazendas durante a guerra civil.",
+    "passo": "hist-eua-7"
+   },
+   {
+    "f": "Como terminou a Reconstrução?",
+    "v": "Com violência e um acordo político em 1877, depois de homens negros terem votado e sido eleitos.",
+    "passo": "hist-eua-7"
+   },
+   {
+    "f": "Que limite o New Deal não desafiou?",
+    "v": "A segregação do Sul.",
+    "passo": "hist-eua-9"
+   },
+   {
+    "f": "Qual a diferença entre a versão curta e a longa do movimento pelos direitos civis?",
+    "v": "A curta vai de 1954 a 1968. A longa começa nos anos 1930 e inclui sindicatos, o Norte e o Black Power.",
+    "passo": "hist-eua-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um historiador compara a Virgínia, que exportava tabaco, com a Nova Inglaterra, de pequenas fazendas e cidades. Qual diferença de trabalho ele encontrará no fim do século XVII?",
+    "opcoes": [
+     "As duas usavam só servos contratados da Inglaterra",
+     "A Virgínia passou a africanos escravizados; a Nova Inglaterra, a famílias",
+     "Nenhuma das duas usava terra indígena, comprada legalmente dos chefes locais",
+     "A Nova Inglaterra tinha mais escravizados que a Virgínia por causa dos portos"
+    ],
+    "certa": 1,
+    "explica": "A Virgínia passou de servos a africanos escravizados para o tabaco, enquanto a Nova Inglaterra se apoiava em famílias. As duas cresceram sobre terras indígenas.",
+    "passo": "hist-eua-1"
+   },
+   {
+    "q": "Um historiador lê panfletos coloniais e conclui que o medo de uma conspiração contra as liberdades explicava a revolução. Outro estuda motins de devedores e fugas de escravizados. Qual linha cada um representa?",
+    "opcoes": [
+     "Os dois representam a linha das ideias, com fontes de tipos diferentes",
+     "Os dois representam a linha dos conflitos internos entre grupos sociais",
+     "O primeiro, os conflitos internos; o segundo, as ideias dos colonos",
+     "O primeiro explica pelas ideias; o segundo, pelos conflitos internos"
+    ],
+    "certa": 3,
+    "explica": "Panfletos e medo de conspiração são o terreno de quem destaca as ideias; motins e fugas, de quem destaca os conflitos internos. A opção que põe o primeiro nos conflitos e o segundo nas ideias inverte as duas linhas.",
+    "passo": "hist-eua-2"
+   },
+   {
+    "q": "A Constituição de 1787 contava cada escravizado como três quintos de uma pessoa para a representação na Câmara. Quem ganhava com isso?",
+    "opcoes": [
+     "Os estados pequenos, que ganhavam mais senadores com a regra dos três quintos",
+     "Os estados do Norte, que ganhavam mais representantes por terem mais livres",
+     "Os escravizados, que passavam a ter direito a voto parcial nas eleições",
+     "Os estados escravistas, que ganhavam cadeiras e peso no colégio eleitoral"
+    ],
+    "certa": 3,
+    "explica": "Contar parte dos escravizados aumentava a bancada do Sul sem lhes dar nenhum direito. Os escravizados não votavam, então eles não ganhavam direito a voto.",
+    "passo": "hist-eua-3"
+   },
+   {
+    "q": "Madison, no Federalista n. 10, sustentou que uma república grande controlaria melhor as facções. Por quê?",
+    "opcoes": [
+     "Porque uma república grande daria poder total ao presidente sobre as facções",
+     "Porque uma república grande eliminaria as facções de vez",
+     "Porque uma república grande uniria todos os cidadãos num só partido nacional",
+     "Porque, com muitos interesses, nenhuma facção domina"
+    ],
+    "certa": 3,
+    "explica": "Madison não queria eliminar as facções, mas multiplicá-las para que se controlassem. Eliminar as facções, para ele, exigiria acabar com a liberdade.",
+    "passo": "hist-eua-3"
+   },
+   {
+    "q": "A Suprema Corte deu razão aos Cherokee num caso de 1832, mas a remoção aconteceu mesmo assim. O que explica isso?",
+    "opcoes": [
+     "Os Cherokee já tinham terras no Oeste e se mudaram por acordo com o governo",
+     "Os Cherokee pediram para sair depois de perder a guerra contra a Geórgia",
+     "O Executivo e o Sul queriam a terra e ignoraram a Corte",
+     "A decisão da Suprema Corte foi, na verdade, a favor da Geórgia"
+    ],
+    "certa": 2,
+    "explica": "A pressão pela terra do algodão venceu a decisão judicial, e o Executivo não a fez cumprir. A remoção foi forçada, não um pedido dos Cherokee.",
+    "passo": "hist-eua-4"
+   },
+   {
+    "q": "Em 1860 o algodão era a principal exportação americana, e bancos do Norte e fábricas inglesas dependiam dele. Que debate isso alimenta?",
+    "opcoes": [
+     "Quanto a riqueza do Norte e da Inglaterra dependeu do trabalho escravo",
+     "Se o algodão era plantado nos Estados Unidos",
+     "Se a escravidão existia no Sul",
+     "Se a Inglaterra tinha indústria têxtil"
+    ],
+    "certa": 0,
+    "explica": "O peso do algodão escravista nas economias do Norte e da Inglaterra é o ponto discutido. Que a escravidão existia no Sul não está em debate.",
+    "passo": "hist-eua-5"
+   },
+   {
+    "q": "Alguém afirma que a guerra civil foi só uma disputa sobre direitos dos estados, sem relação com a escravidão. Que fonte contesta isso mais diretamente?",
+    "opcoes": [
+     "Romances do século XX sobre a guerra e a vida no Sul",
+     "As declarações de secessão dos estados, que citavam a escravidão",
+     "As memórias de generais do Norte escritas décadas depois da guerra",
+     "Os discursos de Lincoln depois da guerra sobre a união e a emancipação"
+    ],
+    "certa": 1,
+    "explica": "Vários estados declararam na secessão que defendiam a escravidão, e isso contesta a versão dos direitos dos estados. Discursos posteriores de Lincoln são de outro lado e de outro momento.",
+    "passo": "hist-eua-6"
+   },
+   {
+    "q": "Por que Du Bois chamou de greve geral a fuga de escravizados durante a guerra civil?",
+    "opcoes": [
+     "Porque eles organizaram sindicatos clandestinos nas fazendas do Sul",
+     "Porque o governo da União passou a pagar salários a eles durante a guerra",
+     "Porque fizeram uma greve organizada nas plantações depois do fim da guerra",
+     "Porque, ao fugir, tiraram seu trabalho do Sul"
+    ],
+    "certa": 3,
+    "explica": "Retirar o trabalho é o que define uma greve, e a fuga em massa minou a economia confederada. Não houve sindicatos nem salários envolvidos.",
+    "passo": "hist-eua-7"
+   },
+   {
+    "q": "Entre 1880 e 1910 o país recebeu milhões de europeus, mas a lei de 1882 proibiu a entrada de trabalhadores chineses. O que isso mostra sobre a imigração?",
+    "opcoes": [
+     "Que a política imigratória era aberta a todos igualmente",
+     "Que a abertura à imigração tinha um recorte racial",
+     "Que os chineses não queriam emigrar",
+     "Que a lei só valia para europeus"
+    ],
+    "certa": 1,
+    "explica": "Receber europeus e excluir chineses mostra critério racial. Dizer que a política era igual para todos contradiz a própria lei de exclusão.",
+    "passo": "hist-eua-8"
+   },
+   {
+    "q": "O New Deal excluiu do seguro social os trabalhadores rurais e domésticos, a maioria negra no Sul. Por que Roosevelt aceitou isso?",
+    "opcoes": [
+     "Porque a Suprema Corte exigiu",
+     "Para aprovar as leis com o apoio de congressistas democratas do Sul, sem desafiar a segregação",
+     "Porque era contra o seguro social",
+     "Porque o Sul não tinha trabalhadores negros"
+    ],
+    "certa": 1,
+    "explica": "Roosevelt ampliou o Estado sem enfrentar a segregação, e dependia dos votos sulistas. Ele não era contra o seguro social: foi quem o criou.",
+    "passo": "hist-eua-9"
+   }
+  ]
+ },
+ "hist-ciencia": {
+  "cartas": [
+   {
+    "f": "O que Bagdá fez com Ptolomeu, Galeno e Euclides entre os séculos VIII e XI?",
+    "v": "Traduziu e corrigiu. Não foi só guardar os textos gregos.",
+    "passo": "hist-ciencia-1"
+   },
+   {
+    "f": "Por onde a ciência árabe chegou à Europa latina?",
+    "v": "Por traduções feitas em Toledo e na Sicília.",
+    "passo": "hist-ciencia-1"
+   },
+   {
+    "f": "O que Shapin diz sobre a revolução científica?",
+    "v": "Duvida de que tenha havido um evento único, mas reconhece mudanças profundas nas práticas.",
+    "passo": "hist-ciencia-2"
+   },
+   {
+    "f": "O que estava envolvido no conflito entre Galileu e a Igreja?",
+    "v": "Astronomia, interpretação da Bíblia, disputas de corte e o clima da Contrarreforma.",
+    "passo": "hist-ciencia-3"
+   },
+   {
+    "f": "Quando foi montada a versão de uma guerra simples entre ciência e religião?",
+    "v": "No século XIX.",
+    "passo": "hist-ciencia-3"
+   },
+   {
+    "f": "Por que a Royal Society publicava experimentos em detalhe?",
+    "v": "Para que leitores distantes confiassem no relato sem ter visto o experimento.",
+    "passo": "hist-ciencia-4"
+   },
+   {
+    "f": "Que problema o microscópio e a bomba de ar criaram?",
+    "v": "Produziam fatos que poucos podiam ver, e era preciso convencer quem não estava lá.",
+    "passo": "hist-ciencia-4"
+   },
+   {
+    "f": "Quem trocava conhecimento nos impérios coloniais?",
+    "v": "Médicos, curandeiros, jesuítas e pilotos, entre Ásia, África e América.",
+    "passo": "hist-ciencia-5"
+   },
+   {
+    "f": "Como Fritz Müller usou Darwin no Brasil?",
+    "v": "Testou a seleção natural com crustáceos. Outros usaram a teoria para hierarquizar raças.",
+    "passo": "hist-ciencia-6"
+   },
+   {
+    "f": "O que Pasteur e Koch mudaram?",
+    "v": "A explicação das doenças, que passaram a ser atribuídas a micróbios.",
+    "passo": "hist-ciencia-7"
+   },
+   {
+    "f": "Como os higienistas viam os cortiços, segundo Chalhoub?",
+    "v": "Como focos de doença, o que justificava demolições e intervenções sobre os pobres.",
+    "passo": "hist-ciencia-8"
+   },
+   {
+    "f": "Que versão da eugenia predominou na América Latina, segundo Stepan?",
+    "v": "Uma versão ligada ao saneamento, com grupos favoráveis a medidas mais duras.",
+    "passo": "hist-ciencia-9"
+   },
+   {
+    "f": "O que foi o estudo de Tuskegee?",
+    "v": "Deixou homens negros com sífilis sem tratamento de 1932 a 1972 e levou a novas regras de pesquisa.",
+    "passo": "hist-ciencia-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um manual diz que os árabes só guardaram os textos gregos até a Europa redescobri-los. O que o passo sobre Bagdá contesta?",
+    "opcoes": [
+     "Que Bagdá traduzia textos gregos para o árabe com apoio dos califas",
+     "Que Toledo foi um centro de tradução do árabe para o latim",
+     "Que os árabes só conservaram os textos gregos, sem corrigi-los",
+     "Que os textos gregos chegaram à Europa latina por traduções"
+    ],
+    "certa": 2,
+    "explica": "Bagdá traduziu e corrigiu os autores gregos, o que é mais do que guardar. Que os textos chegaram à Europa por traduções é parte do próprio passo.",
+    "passo": "hist-ciencia-1"
+   },
+   {
+    "q": "Shapin escreve um livro chamado A revolução científica e começa dizendo que talvez não tenha havido tal coisa. Qual é a posição dele?",
+    "opcoes": [
+     "Que nada mudou de importante nas ciências entre Copérnico e Newton",
+     "Que não houve evento único, mas houve mudanças profundas no saber",
+     "Que a revolução científica foi um evento único e bem delimitado",
+     "Que a ciência moderna começou só com Newton e não antes dele"
+    ],
+    "certa": 1,
+    "explica": "Shapin rejeita a ideia de evento único sem negar as mudanças. Dizer que nada mudou vai além do que ele sustenta.",
+    "passo": "hist-ciencia-2"
+   },
+   {
+    "q": "Galileu tinha a proteção do papa Urbano VIII e a perdeu depois de publicar o Diálogo, em que o personagem Simplício repetia argumentos do papa. O que esse fato sugere sobre o conflito?",
+    "opcoes": [
+     "Que disputas de corte e a perda do favor do papa também pesaram no caso",
+     "Que Galileu foi condenado só por ter usado o telescópio, e não pelo que escreveu",
+     "Que foi uma guerra simples entre ciência e religião, como se contou depois",
+     "Que a Igreja rejeitava toda a astronomia e proibia o estudo dos céus"
+    ],
+    "certa": 0,
+    "explica": "O episódio mostra que fatores de corte e pessoais entraram no caso. A guerra simples entre ciência e religião é a versão montada no século XIX que o passo critica.",
+    "passo": "hist-ciencia-3"
+   },
+   {
+    "q": "Boyle descrevia a bomba de ar com detalhes, desenhos e nomes de testemunhas. Por quê?",
+    "opcoes": [
+     "Porque queria vender a bomba de ar a outras sociedades e universidades",
+     "Porque a Igreja exigia descrições completas antes de autorizar a publicação",
+     "Para que leitores distantes confiassem no relato sem ver o experimento",
+     "Porque a bomba era fácil de construir em casa e os leitores podiam repetir tudo"
+    ],
+    "certa": 2,
+    "explica": "Com poucos aparelhos, o relato escrito e as testemunhas faziam os leitores aceitarem o fato. Se a bomba fosse fácil de construir, o relato detalhado não seria tão necessário.",
+    "passo": "hist-ciencia-4"
+   },
+   {
+    "q": "A quina, casca usada contra febres, foi levada da América para a Europa a partir de saberes indígenas e jesuítas. Que ideia esse caso enfraquece?",
+    "opcoes": [
+     "Que a ciência saiu pronta da Europa",
+     "Que houve trocas entre continentes",
+     "Que os jesuítas atuavam na América",
+     "Que havia febres na Europa"
+    ],
+    "certa": 0,
+    "explica": "O remédio dependeu de saberes indígenas e da circulação colonial, e não só da Europa. As trocas entre continentes são justamente o que o caso confirma.",
+    "passo": "hist-ciencia-5"
+   },
+   {
+    "q": "No Brasil, Fritz Müller testou a seleção natural com crustáceos, e outros autores usaram Darwin para dizer que certas raças eram inferiores. O que isso mostra sobre a recepção de Darwin?",
+    "opcoes": [
+     "Que Müller era contra a seleção natural e usou crustáceos para refutá-la",
+     "Que todos leram Darwin da mesma forma, como teoria sobre raças humanas",
+     "Que Darwin não chegou ao Brasil antes do século XX, por falta de traduções",
+     "Que a mesma teoria serviu tanto à pesquisa científica quanto à política"
+    ],
+    "certa": 3,
+    "explica": "A mesma teoria serviu a pesquisa naturalista e a hierarquias raciais. Müller apoiou a teoria e buscou testá-la, não a rejeitou.",
+    "passo": "hist-ciencia-6"
+   },
+   {
+    "q": "A mortalidade por tuberculose na Inglaterra caiu muito antes de existir antibiótico ou vacina eficaz. Que fator isso fortalece no debate?",
+    "opcoes": [
+     "O peso da eugenia",
+     "O peso da medicina tropical",
+     "O peso exclusivo da teoria dos germes",
+     "O peso do saneamento, da alimentação e da renda"
+    ],
+    "certa": 3,
+    "explica": "Se a queda veio antes dos tratamentos, renda e condições de vida pesaram muito. A ideia de que só a medicina explica a queda é o que esse dado põe em dúvida.",
+    "passo": "hist-ciencia-7"
+   },
+   {
+    "q": "No Rio do século XIX, higienistas defendiam demolir cortiços, e parte da população resistia à vacina contra a varíola. Como Chalhoub interpreta essa resistência?",
+    "opcoes": [
+     "Como invenção dos jornais da oposição para atacar o governo",
+     "Como apoio total aos higienistas, com críticas só aos métodos",
+     "Como simples ignorância de quem não entendia a medicina moderna",
+     "Como desconfiança com razões próprias"
+    ],
+    "certa": 3,
+    "explica": "Chalhoub mostra a desconfiança popular com raízes em experiências e crenças, e não só ignorância. A leitura da ignorância é a dos próprios higienistas.",
+    "passo": "hist-ciencia-8"
+   },
+   {
+    "q": "Na América Latina, eugenistas defendiam sobretudo exames pré-nupciais, higiene e combate ao alcoolismo. Que tipo de eugenia Stepan identifica aí?",
+    "opcoes": [
+     "Uma eugenia idêntica à alemã nazista, com esterilização obrigatória em massa",
+     "Uma eugenia sanitarista, com uma ala mais dura",
+     "A ausência total de eugenia, porque a região rejeitou a ideia de raça",
+     "Uma eugenia feita só por geneticistas, sem participação de médicos sanitaristas"
+    ],
+    "certa": 1,
+    "explica": "Stepan mostra que predominou uma versão ligada ao saneamento, embora houvesse quem defendesse medidas mais duras. A eugenia existiu na região, então falar em ausência de eugenia é falso.",
+    "passo": "hist-ciencia-9"
+   },
+   {
+    "q": "No estudo de Tuskegee, a penicilina já era tratamento padrão para sífilis nos anos 1940, mas os participantes continuaram sem tratamento. Que princípio de ética em pesquisa esse caso violou mais claramente?",
+    "opcoes": [
+     "A revisão por pares",
+     "O consentimento informado e o dever de tratar",
+     "A publicação dos resultados",
+     "O sigilo dos dados"
+    ],
+    "certa": 1,
+    "explica": "Os homens não foram informados e tiveram o tratamento negado, e por isso o caso levou a regras de consentimento. Os resultados chegaram a ser publicados, então a publicação não é o problema.",
+    "passo": "hist-ciencia-10"
+   }
+  ]
+ },
+ "hist-economica": {
+  "cartas": [
+   {
+    "f": "Como se estimam padrões de vida antes das contas nacionais?",
+    "v": "Com salários, preços e altura de esqueletos.",
+    "passo": "hist-economica-1"
+   },
+   {
+    "f": "O que acontecia com os ganhos de técnica no modelo malthusiano?",
+    "v": "Viravam população maior em vez de renda maior por pessoa.",
+    "passo": "hist-economica-1"
+   },
+   {
+    "f": "Para onde o comércio atlântico deslocou renda entre 1500 e 1800?",
+    "v": "Para o noroeste da Europa.",
+    "passo": "hist-economica-2"
+   },
+   {
+    "f": "Que instrumentos faziam parte do comércio dos Estados mercantis?",
+    "v": "Companhias com monopólio, tarifas e marinha de guerra.",
+    "passo": "hist-economica-2"
+   },
+   {
+    "f": "Qual a explicação de Allen para a Revolução Industrial britânica?",
+    "v": "Salários altos e carvão barato tornavam lucrativo trocar gente por máquina.",
+    "passo": "hist-economica-3"
+   },
+   {
+    "f": "Qual a crítica de Jane Humphries a Allen?",
+    "v": "Os dados de salário deixam de fora mulheres e crianças.",
+    "passo": "hist-economica-3"
+   },
+   {
+    "f": "O que Pomeranz sustenta sobre 1750?",
+    "v": "O delta do Yangzi e a Inglaterra tinham níveis de vida parecidos. Carvão e terras americanas teriam aberto a distância.",
+    "passo": "hist-economica-4"
+   },
+   {
+    "f": "Quais as duas teses de Williams, e como foram recebidas?",
+    "v": "Lucros do tráfico e do açúcar ajudaram a industrialização, e a abolição veio do declínio das colônias. A segunda foi muito contestada; a primeira voltou ao debate.",
+    "passo": "hist-economica-5"
+   },
+   {
+    "f": "O que veio depois do tráfico na economia africana?",
+    "v": "Culturas de exportação e infraestrutura voltada para os portos.",
+    "passo": "hist-economica-6"
+   },
+   {
+    "f": "Como Acemoglu, Johnson e Robinson explicam as diferenças entre as Américas?",
+    "v": "Por instituições. David Albouy criticou a qualidade dos dados de mortalidade que sustentam o teste.",
+    "passo": "hist-economica-7"
+   },
+   {
+    "f": "Como Furtado leu a história econômica brasileira?",
+    "v": "Como sucessão de economias exportadoras com pouca diversificação interna.",
+    "passo": "hist-economica-8"
+   },
+   {
+    "f": "Segundo Furtado, o que empurrou a indústria nos anos 1930?",
+    "v": "A compra de café pelo governo, que sustentou a renda interna.",
+    "passo": "hist-economica-9"
+   },
+   {
+    "f": "O que Bretton Woods criou?",
+    "v": "Regras para câmbio e crédito no pós-guerra.",
+    "passo": "hist-economica-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Numa sociedade malthusiana, uma nova técnica agrícola aumenta a produção de alimentos em 20%. O que o modelo prevê depois de algumas gerações?",
+    "opcoes": [
+     "A economia entra em crescimento contínuo da renda por pessoa",
+     "A população cresce e a renda volta ao nível antigo",
+     "A renda por pessoa sobe 20% e permanece nesse novo nível",
+     "A população cai, porque a nova técnica exige menos trabalhadores"
+    ],
+    "certa": 1,
+    "explica": "No modelo malthusiano, ganhos de técnica viram população maior, e a renda por pessoa volta a cair. Renda permanentemente maior é justamente o que o modelo diz não acontecer.",
+    "passo": "hist-economica-1"
+   },
+   {
+    "q": "A altura média de esqueletos adultos cai num período em que os salários nominais sobem. Que leitura é mais prudente?",
+    "opcoes": [
+     "Que os salários nominais em alta provam uma melhoria da vida",
+     "Que o salário real ou a nutrição pioraram, apesar do salário nominal",
+     "Que as pessoas ficaram mais altas, porque os salários subiram no período",
+     "Que a altura dos esqueletos não serve para medir padrão de vida"
+    ],
+    "certa": 1,
+    "explica": "Salário nominal sem preços não mede poder de compra, e a altura indica nutrição na infância. A queda da altura sugere que o salário real ou as condições de vida pioraram.",
+    "passo": "hist-economica-1"
+   },
+   {
+    "q": "A Companhia Holandesa das Índias Orientais tinha monopólio, exército próprio e apoio da marinha. O que isso mostra sobre o comércio entre 1500 e 1800?",
+    "opcoes": [
+     "Que comércio, monopólio e força militar andavam juntos",
+     "Que o comércio era livre e sem Estado",
+     "Que o comércio asiático não interessava aos europeus",
+     "Que o comércio atlântico empobreceu o noroeste da Europa"
+    ],
+    "certa": 0,
+    "explica": "Companhias com monopólio e força militar eram parte do comércio dos Estados mercantis. O comércio deslocou renda para o noroeste da Europa, não o empobreceu.",
+    "passo": "hist-economica-2"
+   },
+   {
+    "q": "Na Inglaterra do século XVIII o trabalho era caro e o carvão barato; na França, o trabalho era mais barato. Pelo argumento de Allen, onde uma máquina de fiar que poupa trabalho e gasta energia seria mais lucrativa?",
+    "opcoes": [
+     "Em nenhum dos dois",
+     "Na Inglaterra",
+     "Na França",
+     "Igualmente nos dois países"
+    ],
+    "certa": 1,
+    "explica": "Com trabalho caro e energia barata, trocar gente por máquina compensa mais. Na França, com trabalho barato, a economia de trabalho valia menos.",
+    "passo": "hist-economica-3"
+   },
+   {
+    "q": "Humphries mostra que mulheres e crianças trabalhavam por salários muito baixos nas primeiras fábricas. Por que isso afeta a tese de Allen?",
+    "opcoes": [
+     "Porque trabalho barato enfraquece o motor dos salários altos",
+     "Porque mostra que a Inglaterra não tinha fábricas antes de 1800",
+     "Porque mostra que o carvão inglês era caro e não barato",
+     "Porque prova que não houve Revolução Industrial na Inglaterra"
+    ],
+    "certa": 0,
+    "explica": "Os dados de Allen se baseiam sobretudo em salários de homens adultos, e o trabalho barato de mulheres e crianças questiona o incentivo à máquina. A Revolução Industrial em si não é contestada.",
+    "passo": "hist-economica-3"
+   },
+   {
+    "q": "Um historiador encontra salários reais no delta do Yangzi já bem abaixo dos ingleses no século XVII. Esse dado pesa contra qual tese?",
+    "opcoes": [
+     "A de Furtado sobre o café",
+     "A de Pomeranz, de níveis de vida parecidos por volta de 1750",
+     "A de Williams sobre o açúcar",
+     "A de Allen sobre carvão barato"
+    ],
+    "certa": 1,
+    "explica": "Pomeranz põe a divergência depois de 1750; uma diferença no século XVII a antecipa. Allen não é o alvo: ele trata de por que a indústria começou na Inglaterra.",
+    "passo": "hist-economica-4"
+   },
+   {
+    "q": "Historiadores mostraram que as colônias açucareiras britânicas ainda eram lucrativas quando o tráfico foi abolido em 1807. Que tese de Williams isso enfraquece?",
+    "opcoes": [
+     "A de que a abolição veio do declínio econômico das colônias",
+     "A de que o açúcar era produzido por escravizados",
+     "A de que lucros do tráfico ajudaram a indústria",
+     "A de que a escravidão existia no Caribe"
+    ],
+    "certa": 0,
+    "explica": "Colônias lucrativas na abolição contestam a ideia de que ela veio do declínio. A tese dos lucros para a indústria é outra, e voltou ao debate.",
+    "passo": "hist-economica-5"
+   },
+   {
+    "q": "Na África colonial, muitas ferrovias iam do interior direto ao porto, sem ligar as regiões entre si. Que efeito econômico isso teve?",
+    "opcoes": [
+     "Aumentou o comércio entre países vizinhos",
+     "Integrou os mercados africanos entre si",
+     "Reforçou economias voltadas para fora, com pouco mercado interno ligado",
+     "Acabou com as culturas de exportação"
+    ],
+    "certa": 2,
+    "explica": "Infraestrutura voltada para os portos servia à exportação e ligava pouco as regiões. Integração interna é o que esse traçado não produzia.",
+    "passo": "hist-economica-6"
+   },
+   {
+    "q": "Acemoglu, Johnson e Robinson usam a mortalidade dos colonos para explicar que tipo de instituição foi criada em cada colônia. Por que a crítica de Albouy é importante?",
+    "opcoes": [
+     "Porque dados fracos enfraquecem o teste",
+     "Porque Albouy defende que o clima explica tudo e as instituições nada",
+     "Porque prova que a mortalidade dos colonos era igual em todas as colônias",
+     "Porque a crítica prova que instituições não importam para o crescimento"
+    ],
+    "certa": 0,
+    "explica": "A crítica atinge a qualidade dos dados que sustentam o teste, não a ideia de que instituições importam. Provar que instituições não importam vai além do que a crítica faz.",
+    "passo": "hist-economica-7"
+   },
+   {
+    "q": "Furtado explica que, ao comprar e queimar café nos anos 1930, o governo sustentou a renda, e a demanda se voltou para produtos nacionais. Que evidência contestaria sua ênfase em 1930 como ponto de virada?",
+    "opcoes": [
+     "Que houve crescimento industrial relevante antes de 1930",
+     "Que o governo não comprou café",
+     "Que a queda das importações depois de 1929 protegeu a indústria nacional",
+     "Que a crise de 1929 não afetou o Brasil"
+    ],
+    "certa": 0,
+    "explica": "Crescimento industrial anterior a 1930 relativiza a virada que Furtado atribui à crise. A queda das importações depois de 1929 é parte do próprio argumento de Furtado, não uma objeção a ele.",
+    "passo": "hist-economica-9"
+   }
+  ]
+ }
+}

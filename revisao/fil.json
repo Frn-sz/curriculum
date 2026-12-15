@@ -1,0 +1,3706 @@
+{
+ "fil-intro": {
+  "cartas": [
+   {
+    "f": "Como o ceticismo sobre o mundo exterior surge, segundo Nagel?",
+    "v": "Tudo o que sei do mundo chega pela minha experiência. Como a experiência poderia ser a mesma sem mundo algum, ela não garante que exista algo além da minha mente.",
+    "passo": "fil-intro-1"
+   },
+   {
+    "f": "Solipsismo",
+    "v": "A tese de que só a própria mente existe. Nagel a trata como o caso extremo do ceticismo, que a experiência sozinha não refuta.",
+    "passo": "fil-intro-1"
+   },
+   {
+    "f": "Argumento por analogia sobre outras mentes",
+    "v": "Os outros têm corpo e comportamento como os meus, e em mim isso vem com experiências; logo, neles também. O limite é generalizar a partir de um único caso, o meu.",
+    "passo": "fil-intro-2"
+   },
+   {
+    "f": "Dualismo x fisicalismo",
+    "v": "O dualista diz que a mente é algo além do cérebro. O fisicalista diz que os estados mentais são estados ou aspectos físicos do cérebro.",
+    "passo": "fil-intro-3"
+   },
+   {
+    "f": "O problema do significado das palavras",
+    "v": "Uma palavra geral como 'gato' se aplica a infinitos casos, até aos que ninguém viu. Uma imagem na mente é sempre particular e não explica isso.",
+    "passo": "fil-intro-4"
+   },
+   {
+    "f": "Por que o determinismo ameaça o livre-arbítrio",
+    "v": "Se toda ação tem causas anteriores suficientes, parece que eu não poderia ter agido de outro modo. Então fica difícil dizer que sou responsável pelo que faço.",
+    "passo": "fil-intro-5"
+   },
+   {
+    "f": "O anel de Giges",
+    "v": "Um anel que torna invisível quem o usa. A pergunta é se haveria razão para agir com justiça se ninguém pudesse ver.",
+    "passo": "fil-intro-6"
+   },
+   {
+    "f": "Consequências x deveres",
+    "v": "Para o utilitarista, o certo é o que produz o melhor resultado. Para o deontologista, há deveres que valem mesmo quando violá-los daria resultado melhor.",
+    "passo": "fil-intro-6"
+   },
+   {
+    "f": "Igualdade de oportunidades x igualdade de resultados",
+    "v": "A primeira dá a todos as mesmas chances de partida. A segunda corrige também as diferenças no que cada um acaba tendo, inclusive as que vêm de vantagens imerecidas.",
+    "passo": "fil-intro-7"
+   },
+   {
+    "f": "Três critérios de identidade pessoal",
+    "v": "A alma, o corpo e a personalidade (memórias, crenças, caráter). Kagan pergunta também se a identidade é o que importa na sobrevivência.",
+    "passo": "fil-intro-8"
+   },
+   {
+    "f": "Argumento da privação",
+    "v": "A morte é ruim para quem morre porque tira os bens que a vida ainda traria. O mal não está numa experiência ruim, mas no que se perde.",
+    "passo": "fil-intro-9"
+   },
+   {
+    "f": "O problema do sentido da vida em Nagel",
+    "v": "Dentro da vida, as coisas importam umas para as outras. Vistas de um ponto de vista amplo o bastante, nada parece importar, e Nagel pergunta se isso deve nos desesperar.",
+    "passo": "fil-intro-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Nagel observa que tudo o que você sabe do mundo exterior chega pela sua experiência. Que premissa a mais transforma isso num argumento cético?",
+    "opcoes": [
+     "Os sentidos às vezes nos enganam, como no bastão que parece quebrado dentro da água.",
+     "Só conta como conhecimento o que se prova com certeza absoluta por argumento.",
+     "A mente é imaterial e o mundo é material, e o imaterial não conhece o material.",
+     "A experiência seria a mesma mesmo que não houvesse mundo exterior algum."
+    ],
+    "certa": 3,
+    "explica": "O cético precisa que a experiência seja compatível com a inexistência do mundo, como num sonho perfeito. Erros ocasionais dos sentidos só mostram que às vezes erramos, não que podemos estar sempre errados.",
+    "passo": "fil-intro-1"
+   },
+   {
+    "q": "Qual é a fraqueza que Nagel aponta no argumento por analogia sobre outras mentes?",
+    "opcoes": [
+     "Ele supõe que o comportamento dos outros é igual ao meu, e quase nunca é.",
+     "Ele generaliza de um único caso observado: a minha própria mente.",
+     "Ele toma a fala dos outros como prova, e a fala pode ser imitada sem mente.",
+     "Ele pressupõe o dualismo, e quem é fisicalista não tem por que aceitá-lo."
+    ],
+    "certa": 1,
+    "explica": "Só observo diretamente a ligação entre corpo e experiência em mim, e daí estendo a todos. O argumento não depende do dualismo: o fisicalista enfrenta o mesmo problema de acesso.",
+    "passo": "fil-intro-2"
+   },
+   {
+    "q": "\"A dor no meu pé me fez movê-lo.\" Por que essa frase cria dificuldade para o dualista?",
+    "opcoes": [
+     "Porque a frase reduz a dor a um movimento, o que o dualista não pode aceitar.",
+     "Porque algo não físico teria de causar um movimento físico, e falta explicar como.",
+     "Porque o dualista sustenta que dores são ilusões, e a frase trata a dor como real.",
+     "Porque a dor só existe no cérebro, e a frase a localiza erradamente no pé."
+    ],
+    "certa": 1,
+    "explica": "Se a mente é algo além do corpo, falta explicar como uma dor não física move uma perna física. O dualista não nega as dores; o problema é a interação causal.",
+    "passo": "fil-intro-3"
+   },
+   {
+    "q": "Por que Nagel acha insuficiente dizer que 'cachorro' significa algo por estar ligado a uma imagem mental de cachorro?",
+    "opcoes": [
+     "Porque não existem imagens na mente, só disposições de usar as palavras em certos contextos práticos.",
+     "Porque o significado é pura convenção social, e convenções não têm relação alguma com a mente.",
+     "Porque palavras só significam dentro de frases completas, e nunca isoladas como 'cachorro'.",
+     "Porque a imagem é de um cachorro particular, e a palavra se aplica a todos, até aos nunca vistos."
+    ],
+    "certa": 3,
+    "explica": "O problema é a generalidade: algo particular na mente não explica como a palavra alcança infinitos casos. Dizer que é convenção não resolve, porque falta explicar como a convenção fixa essa aplicação geral.",
+    "passo": "fil-intro-4"
+   },
+   {
+    "q": "Alguém diz: 'Sou livre sempre que faço o que quero, mesmo que meus desejos tenham causas.' Que posição ela adota?",
+    "opcoes": [
+     "Libertarismo incompatibilista.",
+     "Compatibilismo.",
+     "Determinismo rígido.",
+     "Fatalismo."
+    ],
+    "certa": 1,
+    "explica": "Ela aceita que tudo tem causas e mesmo assim chama de livre a ação que segue a vontade, o que é compatibilismo. O determinista rígido aceitaria as causas, mas negaria a liberdade.",
+    "passo": "fil-intro-5"
+   },
+   {
+    "q": "No problema do bonde, desviar o trem para matar um em vez de cinco parece aceitável; empurrar um homem da ponte para parar o trem, não. Por que o caso incomoda o utilitarista?",
+    "opcoes": [
+     "Porque o utilitarismo proíbe qualquer ação que cause diretamente a morte de alguém.",
+     "Porque o utilitarista se recusa a desviar o trem e fica sem resposta para o caso.",
+     "Porque o resultado é o mesmo nos dois casos, e ainda assim o juízo muda.",
+     "Porque no segundo caso morrem mais pessoas, e o utilitarista tem de proibir empurrar."
+    ],
+    "certa": 2,
+    "explica": "Para o utilitarista só o resultado conta, e o resultado é igual nos dois casos. A diferença nos juízos sugere que importa algo além das consequências, como usar alguém como meio.",
+    "passo": "fil-intro-6"
+   },
+   {
+    "q": "Alguém diz que a justiça só exige igualdade de oportunidades. Que objeção se pode tirar das vantagens de nascimento discutidas por Nagel?",
+    "opcoes": [
+     "Que a igualdade de oportunidades só se alcança abolindo a propriedade e a herança.",
+     "Que talento e família também são sorte imerecida, que oportunidades iguais não apagam.",
+     "Que o Estado nunca deve intervir na economia, porque toda vantagem de nascimento é legítima.",
+     "Que ninguém é responsável pelas próprias escolhas, então não há mérito em vantagem alguma."
+    ],
+    "certa": 1,
+    "explica": "Mesmo com as mesmas chances formais, quem nasce com mais talento ou melhor família chega mais longe sem ter merecido isso. A objeção não nega toda responsabilidade, só aponta que parte da desigualdade não vem de escolhas.",
+    "passo": "fil-intro-7"
+   },
+   {
+    "q": "Todas as células do seu corpo serão trocadas em dez anos, mas suas memórias e seu caráter continuarão. Pelo critério da personalidade, você sobrevive?",
+    "opcoes": [
+     "Não, porque a alma depende das células e se perde com elas.",
+     "Só se a troca for gradual; se fosse de uma vez, não sobreviveria.",
+     "Não, porque o corpo é outro, e a pessoa é o corpo que ela tem.",
+     "Sim, porque há continuidade psicológica."
+    ],
+    "certa": 3,
+    "explica": "O critério da personalidade olha para memórias, crenças e caráter, e eles continuam. Quem nega a sobrevivência está usando outro critério, o do corpo.",
+    "passo": "fil-intro-8"
+   },
+   {
+    "q": "Alguém diz que a morte não pode ser ruim para quem morre, porque quando ela chega a pessoa já não existe para sofrer. Como responde o argumento da privação?",
+    "opcoes": [
+     "É ruim porque a alma continua depois da morte e sofre ao se ver separada do corpo.",
+     "É ruim porque o morrer costuma vir com dor e medo, que são experiências ruins de quem morre.",
+     "Não é ruim, e a objeção está certa: o que ninguém experimenta não pode ser mau para ninguém.",
+     "É ruim por tirar os bens que a vida ainda traria, não por ser uma experiência ruim."
+    ],
+    "certa": 3,
+    "explica": "A privação não exige que alguém sinta a perda: um mal pode ser a falta de um bem. A dor do morrer é outra coisa e não explica por que a morte em si seria ruim.",
+    "passo": "fil-intro-9"
+   },
+   {
+    "q": "Qual é a estrutura do problema do sentido da vida em Nagel?",
+    "opcoes": [
+     "O sentido da vida é ser feliz, e quem é feliz não sente necessidade de perguntar por ele.",
+     "Sem um Deus que dê propósito ao todo, nada do que fazemos poderia ter sentido algum.",
+     "Dentro da vida as coisas importam, mas vistas de um ponto amplo o bastante, nada parece importar.",
+     "Toda vida tem um propósito dado pela natureza, e o problema é só descobrir qual é."
+    ],
+    "certa": 2,
+    "explica": "O problema nasce da troca de ponto de vista, não de uma tese sobre Deus. Nagel observa que nem um propósito divino resolveria, pois se poderia perguntar pelo sentido desse propósito.",
+    "passo": "fil-intro-10"
+   }
+  ]
+ },
+ "fil-logica": {
+  "cartas": [
+   {
+    "f": "Validade",
+    "v": "Um argumento é válido quando é impossível as premissas serem verdadeiras e a conclusão falsa. Depende da forma, não de as premissas serem de fato verdadeiras.",
+    "passo": "fil-logica-1"
+   },
+   {
+    "f": "Argumento sólido (sound)",
+    "v": "Um argumento válido cujas premissas são todas verdadeiras. Por isso a conclusão dele também é verdadeira.",
+    "passo": "fil-logica-1"
+   },
+   {
+    "f": "Os quatro tipos de enunciado da silogística",
+    "v": "A: todo S é P; E: nenhum S é P; I: algum S é P; O: algum S não é P.",
+    "passo": "fil-logica-2"
+   },
+   {
+    "f": "O limite da silogística",
+    "v": "Ela trata enunciados com um só quantificador ligando dois termos. Não analisa a quantificação múltipla, como 'todo mundo ama alguém'.",
+    "passo": "fil-logica-2"
+   },
+   {
+    "f": "Uso e menção",
+    "v": "Usar uma palavra é falar da coisa; mencioná-la é falar da palavra, e para isso a pomos entre aspas. 'Lisboa' tem seis letras; Lisboa não tem letras.",
+    "passo": "fil-logica-3"
+   },
+   {
+    "f": "Linguagem-objeto e metalinguagem",
+    "v": "A linguagem-objeto é a que estudamos, como a lógica verofuncional. A metalinguagem é a que usamos para falar dela, como o português com variáveis.",
+    "passo": "fil-logica-3"
+   },
+   {
+    "f": "'P a menos que Q'",
+    "v": "Simboliza-se como P ∨ Q. Se Q não acontece, P acontece.",
+    "passo": "fil-logica-3"
+   },
+   {
+    "f": "Teste de validade por tabela de verdade",
+    "v": "O argumento é válido se não há nenhuma linha em que todas as premissas são verdadeiras e a conclusão é falsa.",
+    "passo": "fil-logica-4"
+   },
+   {
+    "f": "O que a lógica verofuncional não captura",
+    "v": "Conectivos cujo valor não depende só do valor das partes, como 'porque' e o condicional contrafactual.",
+    "passo": "fil-logica-4"
+   },
+   {
+    "f": "Correção e completude",
+    "v": "Correção: tudo o que se prova é consequência válida. Completude: toda consequência válida pode ser provada.",
+    "passo": "fil-logica-5"
+   },
+   {
+    "f": "Ordem dos quantificadores",
+    "v": "∀x∃y Axy diz que cada um ama alguém. ∃y∀x Axy diz que há alguém que todos amam, o que é mais forte.",
+    "passo": "fil-logica-6"
+   },
+   {
+    "f": "Descrição definida em primeira ordem",
+    "v": "'O F é G' vira ∃x(Fx ∧ ∀y(Fy → y = x) ∧ Gx): há exatamente um F, e ele é G.",
+    "passo": "fil-logica-6"
+   },
+   {
+    "f": "Contramodelo",
+    "v": "Uma interpretação em que as premissas são verdadeiras e a conclusão é falsa. Achar uma mostra que o argumento de primeira ordem é inválido.",
+    "passo": "fil-logica-7"
+   },
+   {
+    "f": "A restrição da introdução do ∀",
+    "v": "Só se generaliza a partir de um nome que não aparece em nenhuma premissa nem suposição ainda aberta. Assim o nome é de fato arbitrário.",
+    "passo": "fil-logica-8"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "'Todo peixe voa. Tubarões são peixes. Logo, tubarões voam.' O que se pode dizer desse argumento?",
+    "opcoes": [
+     "É válido, mas não é sólido.",
+     "É válido e sólido.",
+     "É inválido e não é sólido.",
+     "É inválido, porque a primeira premissa é falsa."
+    ],
+    "certa": 0,
+    "explica": "Se as premissas fossem verdadeiras, a conclusão não poderia ser falsa, então é válido. Premissa falsa não tira a validade, só a solidez.",
+    "passo": "fil-logica-1"
+   },
+   {
+    "q": "Qual destes silogismos é válido?",
+    "opcoes": [
+     "Algum aluno é atleta; algum atleta é rico; logo, algum aluno é rico.",
+     "Todo cão é mamífero; todo gato é mamífero; logo, todo gato é cão.",
+     "Todo político é bom orador; nenhum padre é político; logo, nenhum padre é bom orador.",
+     "Nenhum réptil é mamífero; todo lagarto é réptil; logo, nenhum lagarto é mamífero."
+    ],
+    "certa": 3,
+    "explica": "Se nenhum réptil é mamífero e os lagartos estão entre os répteis, nenhum lagarto é mamífero. No último, os padres podem ser oradores sem serem políticos, então a conclusão não se segue.",
+    "passo": "fil-logica-2"
+   },
+   {
+    "q": "Com P = 'chove' e Q = 'levo guarda-chuva', como se simboliza 'Levo guarda-chuva só se chove'?",
+    "opcoes": [
+     "Q ∧ P",
+     "P → Q",
+     "Q → P",
+     "(P → Q) ∧ (Q → P)"
+    ],
+    "certa": 2,
+    "explica": "'A só se B' diz que B é condição necessária de A, ou seja, A → B. Aqui A é levar guarda-chuva, então fica Q → P; P → Q seria 'se chove, levo'.",
+    "passo": "fil-logica-3"
+   },
+   {
+    "q": "O argumento 'P → Q, Q, logo P' é testado por tabela de verdade. Que linha mostra que ele é inválido?",
+    "opcoes": [
+     "P verdadeira, Q falsa.",
+     "P verdadeira, Q verdadeira.",
+     "P falsa, Q verdadeira.",
+     "P falsa, Q falsa."
+    ],
+    "certa": 2,
+    "explica": "Com P falsa e Q verdadeira, P → Q e Q são verdadeiras e a conclusão P é falsa. Na última linha Q é falsa, então uma premissa falha e a linha não serve de contraexemplo.",
+    "passo": "fil-logica-4"
+   },
+   {
+    "q": "As sentenças P → Q e ¬Q ∨ P são equivalentes?",
+    "opcoes": [
+     "Sim, têm o mesmo valor em todas as linhas.",
+     "Não: diferem, por exemplo, com P falsa e Q verdadeira.",
+     "Não: diferem só quando P e Q são ambas falsas.",
+     "Sim, porque as duas se reduzem a disjunções com os mesmos átomos, P e Q."
+    ],
+    "certa": 1,
+    "explica": "Com P falsa e Q verdadeira, P → Q é verdadeira e ¬Q ∨ P é falsa. Com P e Q falsas, as duas são verdadeiras, então a terceira opção erra a linha.",
+    "passo": "fil-logica-4"
+   },
+   {
+    "q": "Numa prova por dedução natural você supõe A, deriva B e fecha a suposição. O que pode concluir, e por qual regra?",
+    "opcoes": [
+     "A, por reiteração.",
+     "B, por eliminação do →.",
+     "A ∧ B, por introdução da conjunção.",
+     "A → B, por introdução do →."
+    ],
+    "certa": 3,
+    "explica": "Derivar B sob a suposição A e fechá-la é exatamente a introdução do condicional. B sozinho não pode sair, porque dependia de uma suposição que foi fechada.",
+    "passo": "fil-logica-5"
+   },
+   {
+    "q": "Com Axy = 'x ama y', qual fórmula diz 'há alguém que todo mundo ama'?",
+    "opcoes": [
+     "∀x∃y Axy",
+     "∃x∀y Axy",
+     "∃y∀x Axy",
+     "∀y∃x Axy"
+    ],
+    "certa": 2,
+    "explica": "Primeiro há um y fixo, e depois todo x o ama. ∀x∃y Axy diz só que cada um ama alguém, talvez pessoas diferentes.",
+    "passo": "fil-logica-6"
+   },
+   {
+    "q": "Para mostrar que '∃x Fx, ∃x Gx, logo ∃x(Fx ∧ Gx)' é inválido, que interpretação basta?",
+    "opcoes": [
+     "Domínio vazio.",
+     "Domínio {1}; F e G verdadeiros de 1.",
+     "Domínio {1, 2}; F vale de 1 e de 2, e G vale de 1 e de 2.",
+     "Domínio {1, 2}; F vale só de 1 e G vale só de 2."
+    ],
+    "certa": 3,
+    "explica": "Nela há um F e há um G, mas nada é F e G ao mesmo tempo: premissas verdadeiras e conclusão falsa. Nas opções com F e G no mesmo objeto a conclusão é verdadeira, e o domínio não pode ser vazio.",
+    "passo": "fil-logica-7"
+   },
+   {
+    "q": "Por que é errado passar de Fa para ∀x Fx quando Fa é uma premissa?",
+    "opcoes": [
+     "Porque 'a' aparece numa premissa e por isso não é arbitrário.",
+     "Porque a regra do ∀ só vale para fórmulas com identidade.",
+     "Porque de um caso particular nunca se pode inferir nada universal, em nenhuma prova.",
+     "Porque Fa é uma sentença atômica."
+    ],
+    "certa": 0,
+    "explica": "A introdução do ∀ exige que o nome não apareça em premissas nem em suposições abertas. Inferir o universal de um caso é permitido quando o nome é arbitrário, então não é verdade que nunca se pode.",
+    "passo": "fil-logica-8"
+   },
+   {
+    "q": "Se a dedução natural para a lógica de primeira ordem é correta e completa, o que vale?",
+    "opcoes": [
+     "Toda sentença verdadeira sobre os números naturais pode ser provada sem premissas.",
+     "Só as tautologias proposicionais são demonstráveis.",
+     "Todo argumento válido pode ser decidido por tabela de verdade.",
+     "A ⊢ B exatamente quando A ⊨ B."
+    ],
+    "certa": 3,
+    "explica": "Correção dá que o provável é consequência, e completude dá a volta. Completude fala de consequência lógica, não de verdade numa interpretação particular como a dos números naturais.",
+    "passo": "fil-logica-8"
+   }
+  ]
+ },
+ "fil-platao": {
+  "cartas": [
+   {
+    "f": "A sabedoria de Sócrates na Apologia",
+    "v": "O oráculo diz que ninguém é mais sábio que Sócrates. Ele conclui que sua vantagem é saber que não sabe, enquanto os outros julgam saber o que não sabem.",
+    "passo": "fil-platao-1"
+   },
+   {
+    "f": "Por que Sócrates não foge no Críton",
+    "v": "As Leis dizem que, tendo vivido na cidade e aceitado suas leis, fugir seria destruí-las e romper um acordo. Não se deve responder a uma injustiça com outra.",
+    "passo": "fil-platao-1"
+   },
+   {
+    "f": "O método de refutação (elenchos)",
+    "v": "Sócrates pede uma definição, tira dela consequências com que o interlocutor concorda e mostra que contradizem a definição.",
+    "passo": "fil-platao-2"
+   },
+   {
+    "f": "O dilema do Eutífron",
+    "v": "O pio é pio porque os deuses o amam, ou os deuses o amam porque é pio? Eutífron aceita a segunda, e então 'amado pelos deuses' não define o pio.",
+    "passo": "fil-platao-2"
+   },
+   {
+    "f": "O que Sócrates exige de Mênon",
+    "v": "Não uma lista de virtudes, do homem, da mulher, da criança, mas a forma única que todas têm em comum e que faz de cada uma virtude.",
+    "passo": "fil-platao-3"
+   },
+   {
+    "f": "O paradoxo de Mênon",
+    "v": "Não se pode buscar o que não se sabe, pois não se reconheceria ao achar, nem o que já se sabe, pois não seria preciso. Logo, buscar seria impossível.",
+    "passo": "fil-platao-3"
+   },
+   {
+    "f": "Reminiscência",
+    "v": "Aprender é recordar o que a alma já sabia antes de nascer. O escravo, só respondendo a perguntas, chega a dobrar o quadrado pela diagonal.",
+    "passo": "fil-platao-4"
+   },
+   {
+    "f": "As estradas de Larissa",
+    "v": "A opinião verdadeira guia tão bem quanto o conhecimento, mas foge como as estátuas de Dédalo. O conhecimento é a opinião verdadeira amarrada por um raciocínio da causa.",
+    "passo": "fil-platao-5"
+   },
+   {
+    "f": "As Formas no Fédon",
+    "v": "Objetos do pensamento puro, como o igual em si e o belo em si: eternas, imutáveis, não sensíveis. As coisas sensíveis são iguais ou belas só de modo imperfeito.",
+    "passo": "fil-platao-6"
+   },
+   {
+    "f": "O desafio de Glauco",
+    "v": "Mostrar que a justiça é boa por si mesma, e não só pelas consequências. O anel de Giges sugere que todos seriam injustos se pudessem sem ser vistos.",
+    "passo": "fil-platao-7"
+   },
+   {
+    "f": "As três partes da alma",
+    "v": "Razão, ânimo (parte irascível) e apetite, como governantes, auxiliares e produtores na cidade. A justiça é cada parte fazer o que lhe cabe, sob o governo da razão.",
+    "passo": "fil-platao-8"
+   },
+   {
+    "f": "A caverna",
+    "v": "Prisioneiros veem só sombras e as tomam pelo real. Sair e ver o sol representa a educação que leva até a Forma do Bem.",
+    "passo": "fil-platao-9"
+   },
+   {
+    "f": "A decadência dos regimes",
+    "v": "Aristocracia, timocracia, oligarquia, democracia e tirania, cada uma nascendo dos defeitos da anterior. O tirano é o mais infeliz dos homens.",
+    "passo": "fil-platao-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Como Sócrates interpreta o oráculo que o declarou o mais sábio?",
+    "opcoes": [
+     "Como ordem para ensinar retórica aos jovens, como faziam os sofistas da cidade.",
+     "Como prova de que ele sabe mais que todos os atenienses sobre a virtude e a justiça.",
+     "Como um erro do deus, que ele se põe a refutar interrogando os sábios, e consegue.",
+     "Como sinal de que sua sabedoria é reconhecer que não sabe."
+    ],
+    "certa": 3,
+    "explica": "Interrogando os que pareciam sábios, ele vê que eles julgam saber e não sabem, e que só ele reconhece a própria ignorância. Ele de fato tenta refutar o oráculo, mas termina confirmando-o.",
+    "passo": "fil-platao-1"
+   },
+   {
+    "q": "Eutífron aceita que os deuses amam o pio porque ele é pio. Por que isso derruba sua definição de pio como 'o que os deuses amam'?",
+    "opcoes": [
+     "Porque Sócrates mostra que os deuses não existem, e então nada poderia ser amado por eles.",
+     "Porque ser amado pelos deuses vira consequência do pio, não o que o faz pio.",
+     "Porque o pio passaria a depender só da vontade dos deuses, que poderia ser arbitrária.",
+     "Porque os deuses discordam entre si, e o mesmo ato seria amado por uns e odiado por outros."
+    ],
+    "certa": 1,
+    "explica": "Se os deuses amam o pio por ele ser pio, ser amado é um efeito do pio, e não diz o que ele é. A discórdia entre os deuses é uma objeção anterior do diálogo, não a de 10a-11b.",
+    "passo": "fil-platao-2"
+   },
+   {
+    "q": "Mênon responde: 'a virtude do homem é administrar a cidade, a da mulher é cuidar da casa...'. Qual é a objeção de Sócrates?",
+    "opcoes": [
+     "Que a resposta é circular, porque define a virtude por uma de suas partes, a justiça.",
+     "Que ele deu exemplos de virtudes, não o que faz de todas elas virtude.",
+     "Que as mulheres não podem ter virtude, e por isso a lista mistura coisas diferentes.",
+     "Que a virtude não pode ser definida, e por isso toda tentativa de Mênon fracassa."
+    ],
+    "certa": 1,
+    "explica": "Sócrates quer a forma comum a todas as virtudes, e Mênon dá um enxame delas. A acusação de circularidade aparece depois, contra a definição 'governar com justiça'.",
+    "passo": "fil-platao-3"
+   },
+   {
+    "q": "O que, no episódio do escravo, Sócrates toma como sinal de recordação?",
+    "opcoes": [
+     "Sócrates expõe ao escravo a demonstração completa, e ele a repete sem errar depois.",
+     "Sem ter estudado geometria, o escravo chega à resposta só respondendo a perguntas.",
+     "O escravo se lembra de ter estudado geometria quando criança, na casa de Mênon.",
+     "O escravo acerta logo de primeira que, para dobrar a área, basta dobrar o lado do quadrado."
+    ],
+    "certa": 1,
+    "explica": "Como Sócrates só pergunta, a resposta teria de estar no escravo desde antes. O escravo erra de início ao dobrar o lado, e esse erro é parte da cena.",
+    "passo": "fil-platao-4"
+   },
+   {
+    "q": "Se o conhecimento e a opinião verdadeira guiam igualmente bem até Larissa, por que, no Mênon, o conhecimento vale mais?",
+    "opcoes": [
+     "Porque a opinião verdadeira, por não ter razões, acaba levando por um caminho errado.",
+     "Porque o conhecimento é inato e recordado, e a opinião vem só do que se ouve dizer.",
+     "Porque só o conhecimento pode ser ensinado, e os sofistas cobram para ensiná-lo.",
+     "Porque o conhecimento está amarrado por um raciocínio da causa, e a opinião foge."
+    ],
+    "certa": 3,
+    "explica": "A diferença não está no acerto, que é o mesmo, mas na estabilidade. A primeira opção contradiz o próprio exemplo, em que a opinião verdadeira chega a Larissa.",
+    "passo": "fil-platao-5"
+   },
+   {
+    "q": "No Fédon, que papel as Formas têm no argumento pela imortalidade?",
+    "opcoes": [
+     "A alma conhece as Formas e se parece com elas, invisíveis e imutáveis, e não se dissolve.",
+     "São percebidas pelos sentidos, e isso prova que a alma continuará a perceber depois da morte.",
+     "As Formas são as próprias almas dos mortos, que continuam a existir depois do corpo.",
+     "Mostram que o corpo também participa da Forma da vida e por isso não perece de todo."
+    ],
+    "certa": 0,
+    "explica": "A alma é aparentada ao que é invisível e imutável, e o corpo ao que é visível e muda, então a alma não seria dispersa na morte. As Formas são objetos do pensamento puro, não dos sentidos.",
+    "passo": "fil-platao-6"
+   },
+   {
+    "q": "Glauco conta a história do anel de Giges. O que ela pretende mostrar?",
+    "opcoes": [
+     "Que a justiça é a vantagem do mais forte, e o anel só mostra quem é mais forte.",
+     "Que o poder corrompe só os governantes, e o pastor vira tirano ao ganhar o anel.",
+     "Que a justiça vale por si mesma, já que Giges acaba punido pelo que faz.",
+     "Que só se é justo por medo das consequências, e invisível todos seriam injustos."
+    ],
+    "certa": 3,
+    "explica": "Glauco quer mostrar a opinião comum que Sócrates terá de vencer: a justiça é praticada contra a vontade. A tese da vantagem do mais forte é de Trasímaco, no livro I.",
+    "passo": "fil-platao-7"
+   },
+   {
+    "q": "Alguém sente sede, sabe que não deve beber e se recusa a beber. Que conclusão Sócrates tira de casos assim no livro IV?",
+    "opcoes": [
+     "Que a alma é simples e só hesita, oscilando entre desejar e recusar a mesma coisa.",
+     "Que a sede, quando contraria o saber, é uma doença da razão que precisa de cura.",
+     "Que o apetite sempre acaba vencendo a razão, mesmo quando a pessoa sabe o que é melhor.",
+     "Que a alma tem partes, pois a mesma coisa não deseja e recusa o mesmo ao mesmo tempo."
+    ],
+    "certa": 3,
+    "explica": "O princípio dos opostos diz que uma mesma coisa não sofre opostos ao mesmo tempo e no mesmo aspecto. Então o que deseja beber e o que recusa são partes distintas; e no exemplo a razão vence.",
+    "passo": "fil-platao-8"
+   },
+   {
+    "q": "Na analogia do sol, o que corresponde ao sol no mundo inteligível?",
+    "opcoes": [
+     "A opinião verdadeira, que guia sem precisar de razões.",
+     "A alma do filósofo, que ilumina as Formas ao contemplá-las.",
+     "A Forma do Bem, que torna as Formas cognoscíveis.",
+     "A cidade justa, que dá a cada classe a luz de que precisa."
+    ],
+    "certa": 2,
+    "explica": "Assim como o sol dá luz para ver e faz as coisas crescerem, o Bem dá às Formas serem conhecidas e serem. A alma do filósofo corresponde ao olho, não ao sol.",
+    "passo": "fil-platao-9"
+   },
+   {
+    "q": "Por que, no livro X, Platão afasta a poesia imitativa da cidade?",
+    "opcoes": [
+     "Porque a poesia da época era mal feita, e a cidade justa só aceita obras perfeitas.",
+     "Porque Platão recusa toda arte na cidade, inclusive os hinos aos deuses e os elogios aos bons.",
+     "Porque os poetas da época criticavam a democracia e incitavam o povo contra as leis.",
+     "Porque imita aparências, longe da verdade, e alimenta a parte irracional da alma."
+    ],
+    "certa": 3,
+    "explica": "São dois motivos: a imitação está longe da verdade e as paixões que ela rega escapam ao governo da razão. Platão admite hinos aos deuses e elogios aos bons, então não recusa toda arte.",
+    "passo": "fil-platao-10"
+   }
+  ]
+ },
+ "fil-aristoteles": {
+  "cartas": [
+   {
+    "f": "Eudaimonia",
+    "v": "O bem supremo, buscado por si e nunca em vista de outra coisa. Costuma-se traduzir por felicidade ou florescimento.",
+    "passo": "fil-aristoteles-1"
+   },
+   {
+    "f": "O argumento da função",
+    "v": "O bem de cada coisa está em cumprir bem sua função. A função própria do ser humano é a atividade da alma segundo a razão, então o bem humano é essa atividade conforme a virtude.",
+    "passo": "fil-aristoteles-1"
+   },
+   {
+    "f": "Meio-termo",
+    "v": "A virtude é a disposição de escolher o meio-termo relativo a nós, fixado pela razão do prudente. A coragem fica entre a covardia e a temeridade.",
+    "passo": "fil-aristoteles-2"
+   },
+   {
+    "f": "Como se adquire a virtude de caráter",
+    "v": "Pelo hábito: tornamo-nos justos praticando atos justos. A natureza não a dá, mas nos torna capazes de adquiri-la.",
+    "passo": "fil-aristoteles-2"
+   },
+   {
+    "f": "Ação involuntária",
+    "v": "A feita por força, quando o princípio está fora do agente, ou por ignorância das circunstâncias particulares. Ações mistas, como jogar a carga ao mar, são antes voluntárias.",
+    "passo": "fil-aristoteles-3"
+   },
+   {
+    "f": "Escolha deliberada (prohairesis)",
+    "v": "Desejo deliberado do que está ao nosso alcance. Deliberamos sobre os meios, não sobre os fins.",
+    "passo": "fil-aristoteles-3"
+   },
+   {
+    "f": "Justiça distributiva x corretiva",
+    "v": "A distributiva reparte bens em proporção ao mérito. A corretiva restabelece a igualdade aritmética entre ganho e perda, sem olhar quem são as partes.",
+    "passo": "fil-aristoteles-4"
+   },
+   {
+    "f": "Equidade (epieikeia)",
+    "v": "Corrige a lei onde ela falha por ser geral. O equitativo faz o que o legislador teria dito se estivesse presente.",
+    "passo": "fil-aristoteles-4"
+   },
+   {
+    "f": "Phronesis",
+    "v": "Prudência, ou sabedoria prática: a virtude intelectual de deliberar bem sobre o que é bom para a vida. Sem ela não há virtude de caráter plena.",
+    "passo": "fil-aristoteles-5"
+   },
+   {
+    "f": "Acrasia",
+    "v": "Fraqueza da vontade: saber o que é melhor e agir contra, levado pelo apetite. Sócrates negava que isso fosse possível.",
+    "passo": "fil-aristoteles-6"
+   },
+   {
+    "f": "O prazer nos livros VII e X",
+    "v": "No VII, o prazer é a atividade desimpedida de uma disposição natural. No X, é o que completa a atividade, como um acréscimo.",
+    "passo": "fil-aristoteles-7"
+   },
+   {
+    "f": "Os três tipos de amizade",
+    "v": "Por utilidade, por prazer e por virtude. Só a dos bons, que querem o bem do amigo por ele mesmo, é completa e duradoura.",
+    "passo": "fil-aristoteles-8"
+   },
+   {
+    "f": "Substância primeira nas Categorias",
+    "v": "O indivíduo, como este homem ou este cavalo, que não é dito de um sujeito nem está num sujeito. Espécies e gêneros são substâncias segundas.",
+    "passo": "fil-aristoteles-10"
+   },
+   {
+    "f": "As quatro causas",
+    "v": "Material (de que é feito), formal (o que é), eficiente (o que o produziu) e final (em vista de quê). Numa estátua: o bronze, a forma, o escultor e o fim a que se destina.",
+    "passo": "fil-aristoteles-11"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "No argumento da função, por que Aristóteles descarta a nutrição e a percepção como função própria do ser humano?",
+    "opcoes": [
+     "Porque não dão prazer, e a felicidade tem de incluir o prazer da atividade.",
+     "Porque plantas e animais também as têm, e a função buscada é a própria do ser humano.",
+     "Porque são atividades do corpo, e o bem humano tem de ser uma atividade só da alma.",
+     "Porque são involuntárias, e só o que é voluntário pode ser objeto de elogio e de censura."
+    ],
+    "certa": 1,
+    "explica": "Ele procura o que é próprio do ser humano, e só a atividade racional não é partilhada. Nutrição e percepção também são atividades da alma, então a oposição entre corpo e alma não é o critério.",
+    "passo": "fil-aristoteles-1"
+   },
+   {
+    "q": "O meio-termo da virtude é 'relativo a nós'. O que isso quer dizer?",
+    "opcoes": [
+     "Que depende da pessoa e da situação, e é fixado pela razão como o prudente o fixaria.",
+     "Que é sempre a média aritmética entre os dois extremos, igual para todas as pessoas.",
+     "Que a virtude é sempre sentir pouco, nunca com intensidade, para não cair num excesso.",
+     "Que cada pessoa decide por si o que é virtuoso, segundo o que sente em cada caso."
+    ],
+    "certa": 0,
+    "explica": "O exemplo é a comida: o que é muito para um iniciante pode ser pouco para um atleta como Mílon. Não é subjetivo, porque a medida é a razão do prudente, e às vezes o certo é sentir com força.",
+    "passo": "fil-aristoteles-2"
+   },
+   {
+    "q": "Um capitão joga a carga ao mar para salvar o navio numa tempestade. Como Aristóteles classifica o ato?",
+    "opcoes": [
+     "Involuntário, porque a tempestade o forçou e ninguém joga a carga fora por vontade.",
+     "Nem voluntário nem involuntário, porque numa emergência não há escolha deliberada.",
+     "Involuntário por ignorância, porque ele não sabia se o navio afundaria de fato.",
+     "Misto, mas antes voluntário: o princípio da ação está no capitão."
+    ],
+    "certa": 3,
+    "explica": "Em abstrato ninguém joga carga fora, mas naquele momento o capitão escolhe fazê-lo. Força, no sentido de Aristóteles, é quando o agente não contribui com nada, como ser levado pelo vento.",
+    "passo": "fil-aristoteles-3"
+   },
+   {
+    "q": "Um juiz decide uma ação por dano entre duas pessoas. Que justiça ele aplica, segundo o livro V?",
+    "opcoes": [
+     "A corretiva, que iguala ganho e perda sem olhar o mérito das partes.",
+     "A justiça geral, que é a virtude completa no que diz respeito ao outro.",
+     "A distributiva, que reparte em proporção ao mérito de cada uma das partes.",
+     "A equidade, que sempre passa por cima da lei escrita quando julga casos."
+    ],
+    "certa": 0,
+    "explica": "No dano importa só o que um ganhou e o outro perdeu, e o juiz iguala tirando de um e dando ao outro. O mérito pesa na distributiva, ao repartir bens comuns.",
+    "passo": "fil-aristoteles-4"
+   },
+   {
+    "q": "Por que a phronesis não é uma ciência (episteme) para Aristóteles?",
+    "opcoes": [
+     "Porque depende de sorte, e o que depende de sorte não pode ser objeto de saber.",
+     "Porque não usa a razão, só a experiência acumulada e o hábito bem formado.",
+     "Porque é só a habilidade técnica de produzir coisas, como a do construtor ou do médico.",
+     "Porque trata do particular, que pode ser de outro modo, e a ciência do necessário."
+    ],
+    "certa": 3,
+    "explica": "A prudência decide o que fazer no caso concreto, que pode variar, e a ciência demonstra o que não pode ser de outro modo. Também não é arte (techne), que visa produzir algo fora da ação.",
+    "passo": "fil-aristoteles-5"
+   },
+   {
+    "q": "Como Aristóteles explica o acrático sem negar, como Sócrates, que ele saiba?",
+    "opcoes": [
+     "Dizendo que o acrático sabe plenamente e com atenção, e mesmo assim age contra o que sabe.",
+     "Dizendo que ele tem o saber, mas o apetite o impede de usá-lo, como no bêbado.",
+     "Dizendo que o acrático não sabe nada, e que nisso Sócrates estava inteiramente certo.",
+     "Dizendo que o acrático é vicioso e escolhe o mal deliberadamente, sem arrependimento."
+    ],
+    "certa": 1,
+    "explica": "Aristóteles distingue ter o conhecimento e exercê-lo, e o apetite impede o exercício. Quem escolhe o mal com deliberação é o intemperante, não o acrático, que se arrepende.",
+    "passo": "fil-aristoteles-6"
+   },
+   {
+    "q": "No livro X, por que a contemplação é a felicidade mais perfeita?",
+    "opcoes": [
+     "Porque produz mais bens materiais e mais honras do que qualquer outra atividade.",
+     "Porque é a atividade do intelecto, a mais contínua, autossuficiente e buscada por si.",
+     "Porque é a atividade mais útil à cidade, já que os sábios ensinam os governantes.",
+     "Porque dispensa as virtudes de caráter, que Aristóteles abandona por completo no livro X."
+    ],
+    "certa": 1,
+    "explica": "A contemplação reúne os traços que o livro I exigia da felicidade no grau mais alto. Aristóteles não abandona as virtudes de caráter: a vida política conforme a elas é feliz em segundo grau.",
+    "passo": "fil-aristoteles-9"
+   },
+   {
+    "q": "Em Metafísica Z.3, por que a matéria parece ser substância se substância é o sujeito último, e por que Aristóteles recusa isso?",
+    "opcoes": [
+     "Porque a matéria seria a Forma platônica separada; ele recusa porque critica as Formas.",
+     "Porque a matéria é eterna e não é gerada; ele recusa porque só o primeiro motor é eterno de fato.",
+     "Porque a matéria é o que os sentidos percebem; ele recusa porque os sentidos enganam sobre o ser.",
+     "Tirando tudo o que se predica, sobra a matéria; mas substância tem de ser separável e um 'isto'."
+    ],
+    "certa": 3,
+    "explica": "Se a substância é só o que fica por baixo de tudo, despindo as propriedades sobra a matéria indeterminada. Os critérios de separabilidade e de ser um 'isto' afastam essa conclusão e apontam para a forma ou o composto.",
+    "passo": "fil-aristoteles-10"
+   },
+   {
+    "q": "Na Física II.8, alguém objeta que a chuva cai por necessidade, e não para fazer o trigo crescer. Como Aristóteles responde?",
+    "opcoes": [
+     "Dizendo que o que acontece sempre ou quase sempre não é acaso, e por isso há um fim.",
+     "Dizendo que as quatro causas se reduzem à material, e que a chuva tem só essa causa.",
+     "Dizendo que um deus faz chover para o trigo, como o artesão age para fazer a obra.",
+     "Admitindo que não há finalidade na natureza, só nas artes que imitam a natureza."
+    ],
+    "certa": 0,
+    "explica": "O acaso explica o raro, e os dentes crescem afiados na frente quase sempre, então a regularidade pede uma causa final. A finalidade natural de Aristóteles não exige um projetista que delibere.",
+    "passo": "fil-aristoteles-11"
+   },
+   {
+    "q": "Por que, definida como forma do corpo, a alma não é nem uma coisa separada nem um simples arranjo da matéria?",
+    "opcoes": [
+     "Porque é a harmonia ou proporção entre os elementos do corpo, como a afinação da lira.",
+     "Porque é o sopro quente que circula no sangue e dá ao corpo calor e movimento.",
+     "Porque é a primeira atualidade de um corpo vivo: não existe à parte, mas faz dele um ser vivo.",
+     "Porque é uma substância imaterial que se une ao corpo e o move pela glândula pineal."
+    ],
+    "certa": 2,
+    "explica": "A alma está para o corpo como a forma para a cera: não se separa dele, mas também não é só a matéria. A tese da harmonia, que Aristóteles critica no livro I, reduz a alma a uma proporção dos elementos.",
+    "passo": "fil-aristoteles-12"
+   }
+  ]
+ },
+ "fil-medieval": {
+  "cartas": [
+   {
+    "f": "O mal como privação",
+    "v": "O mal não é uma substância, mas a falta de um bem que deveria estar presente. Com isso Agostinho rompe com os maniqueus, para quem o mal era um princípio real.",
+    "passo": "fil-medieval-1"
+   },
+   {
+    "f": "O que Agostinho aprende com os livros dos platônicos",
+    "v": "A pensar Deus como imaterial, uma realidade que não ocupa lugar. Antes ele só conseguia imaginá-lo como uma espécie de corpo.",
+    "passo": "fil-medieval-1"
+   },
+   {
+    "f": "A memória nas Confissões",
+    "v": "Guarda imagens dos sentidos, noções que não vieram dos sentidos e até o esquecimento. Agostinho a examina para saber onde encontra Deus dentro de si.",
+    "passo": "fil-medieval-2"
+   },
+   {
+    "f": "O enigma do tempo",
+    "v": "O passado já não é, o futuro ainda não é, e o presente não tem extensão. Então como medimos o tempo?",
+    "passo": "fil-medieval-3"
+   },
+   {
+    "f": "Distensão da alma",
+    "v": "O tempo se mede na alma: na memória do passado, na atenção ao presente e na expectativa do futuro. O que se mede é a impressão que as coisas deixam nela.",
+    "passo": "fil-medieval-3"
+   },
+   {
+    "f": "Os bens da fortuna",
+    "v": "Riqueza, honra, poder e fama não são realmente nossos e podem ser tirados. Por isso não dão a felicidade verdadeira.",
+    "passo": "fil-medieval-4"
+   },
+   {
+    "f": "A felicidade em Boécio",
+    "v": "A verdadeira felicidade é o próprio bem supremo, e o bem supremo é Deus. Ser feliz é participar dele.",
+    "passo": "fil-medieval-4"
+   },
+   {
+    "f": "A eternidade em Boécio",
+    "v": "A posse total, simultânea e perfeita de uma vida sem fim. Deus não prevê: vê tudo como num presente.",
+    "passo": "fil-medieval-5"
+   },
+   {
+    "f": "As três respostas sobre os universais",
+    "v": "Gêneros e espécies existem nas coisas, só no intelecto, ou separados delas. A pergunta vem de Porfírio, e Boécio a comenta.",
+    "passo": "fil-medieval-6"
+   },
+   {
+    "f": "Abelardo sobre os universais",
+    "v": "Universais são palavras predicadas de muitos. O que justifica aplicá-las é um estado real das coisas, como ser homem, que não é ele mesmo uma coisa.",
+    "passo": "fil-medieval-6"
+   },
+   {
+    "f": "As cinco vias",
+    "v": "Movimento, causa eficiente, contingência, graus de perfeição e governo das coisas. Cada uma parte de um fato do mundo e conclui um primeiro princípio.",
+    "passo": "fil-medieval-7"
+   },
+   {
+    "f": "Ser e essência em Deus",
+    "v": "Nas criaturas a essência é distinta do ser, que elas recebem. Em Deus a essência é o próprio ser.",
+    "passo": "fil-medieval-7"
+   },
+   {
+    "f": "Intelecto agente e intelecto possível",
+    "v": "O agente abstrai das imagens sensíveis as espécies inteligíveis. O possível as recebe, e assim entende.",
+    "passo": "fil-medieval-8"
+   },
+   {
+    "f": "Conhecimento intuitivo em Ockham",
+    "v": "O conhecimento pelo qual se pode saber se uma coisa existe ou não. O abstrativo não permite saber isso.",
+    "passo": "fil-medieval-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Por que a tese do mal como privação liberta Agostinho do maniqueísmo?",
+    "opcoes": [
+     "Porque faz do mal uma substância de mesma força que o bem, em luta eterna com ele.",
+     "Porque atribui o mal ao corpo, que seria matéria má separada do espírito bom.",
+     "Porque prova que o mal não causa sofrimento real, só uma aparência de sofrimento.",
+     "Porque, se o mal é falta de bem, não precisa de um princípio próprio ao lado de Deus."
+    ],
+    "certa": 3,
+    "explica": "Os maniqueus explicavam o mal por um princípio próprio, em luta com o bem. Pôr o mal na matéria seria repetir o dualismo maniqueu que Agostinho abandona.",
+    "passo": "fil-medieval-1"
+   },
+   {
+    "q": "Agostinho nota que se lembra do esquecimento. Por que isso o intriga?",
+    "opcoes": [
+     "Porque prova que a alma existia antes do corpo e esqueceu o que viu nessa vida.",
+     "Porque prova que a memória é corporal, pois o corpo também esquece com a idade.",
+     "Porque mostra que ele esqueceu Deus para sempre e não poderá mais encontrá-lo.",
+     "Porque o esquecimento é falta de lembrança e, ainda assim, está presente na memória."
+    ],
+    "certa": 3,
+    "explica": "Para reconhecer o esquecimento é preciso lembrar dele, mas sua presença deveria fazer esquecer. O enigma mostra quanto a memória excede o que se entende dela, não que seja corporal.",
+    "passo": "fil-medieval-2"
+   },
+   {
+    "q": "Como Agostinho consegue medir um som que já terminou?",
+    "opcoes": [
+     "Mede a impressão que o som deixou na memória, que continua presente na alma.",
+     "Não consegue, e conclui que o tempo é uma ilusão sem nenhuma realidade.",
+     "Mede o próprio som passado, que continua existindo em algum lugar do tempo.",
+     "Mede o movimento dos astros que acompanhou o som, pois o tempo é esse movimento."
+    ],
+    "certa": 0,
+    "explica": "O passado não existe mais, mas a imagem dele está presente na memória, e é ela que se mede. Agostinho recusa que o tempo seja o movimento dos astros, pois o tempo mede também esse movimento.",
+    "passo": "fil-medieval-3"
+   },
+   {
+    "q": "Por que, na Consolação, perder riqueza e cargo não deveria abalar o prisioneiro?",
+    "opcoes": [
+     "Porque a riqueza e o poder são males em si mesmos, e perdê-los é um ganho.",
+     "Porque ele logo os recuperaria, quando o rei reconhecesse que foi condenado injustamente.",
+     "Porque esses bens nunca foram próprios dele, e é da natureza da Fortuna mudar.",
+     "Porque a Fortuna é justa e só tira os bens dos culpados, para puni-los."
+    ],
+    "certa": 2,
+    "explica": "A Filosofia mostra que a Fortuna só levou o que era dela, e quem a aceitou não pode se queixar de sua instabilidade. Esses bens não são maus em si, só não são capazes de dar a felicidade.",
+    "passo": "fil-medieval-4"
+   },
+   {
+    "q": "Como Boécio concilia a presciência divina com o livre-arbítrio?",
+    "opcoes": [
+     "Deus vê tudo num presente eterno, e ver o que acontece não obriga a acontecer.",
+     "Negando que Deus conheça o futuro, pois o que ainda não é não pode ser conhecido.",
+     "Afirmando que tudo é necessário, e que a liberdade humana é só uma ilusão nossa.",
+     "Dizendo que Deus sabe o futuro, mas pode errar quando as pessoas mudam de ideia."
+    ],
+    "certa": 0,
+    "explica": "Ver um homem andar não o força a andar, e o saber de Deus é como essa visão de um presente eterno. Boécio mantém a presciência, então negá-la não é a solução dele.",
+    "passo": "fil-medieval-5"
+   },
+   {
+    "q": "Em 'Sócrates é homem', a palavra 'homem' nomeia uma coisa real comum a Sócrates e a Platão? O que responde Abelardo?",
+    "opcoes": [
+     "Sim: uma Forma separada dos indivíduos, da qual Sócrates e Platão participam.",
+     "Não, e as palavras gerais não têm significado algum, são só sons vazios.",
+     "Sim: uma essência real única, presente inteira e ao mesmo tempo em cada homem.",
+     "Não: é palavra dita de muitos, aplicada pelo estado de ser homem, que não é coisa."
+    ],
+    "certa": 3,
+    "explica": "Abelardo recusa coisas universais, mas não esvazia as palavras: elas se fundam num estado real em que os indivíduos convêm. Dizer que não têm significado nenhum é a posição que ele quer evitar.",
+    "passo": "fil-medieval-6"
+   },
+   {
+    "q": "Qual é a estrutura da terceira via, a da contingência?",
+    "opcoes": [
+     "Há graus de bondade e de verdade nas coisas, e o grau supõe um máximo; logo há um ser máximo.",
+     "Coisas sem inteligência agem sempre para um fim, como a flecha; logo há quem as dirija.",
+     "Se tudo pudesse não ser, um dia nada teria sido, e nada seria agora; logo há algo necessário.",
+     "Tudo o que se move é movido por outro, e não se pode ir ao infinito; logo há um primeiro motor."
+    ],
+    "certa": 2,
+    "explica": "A terceira via parte de coisas que podem ser e não ser. As outras opções são a primeira, a quarta e a quinta vias.",
+    "passo": "fil-medieval-7"
+   },
+   {
+    "q": "Para Tomás, como o intelecto chega a conhecer a essência de uma pedra?",
+    "opcoes": [
+     "Recordando o que a alma viu antes de nascer, quando contemplava as essências.",
+     "Contemplando a Forma separada da pedra, que existe à parte das pedras sensíveis.",
+     "Por uma iluminação divina direta, que dispensa por completo o uso dos sentidos.",
+     "Pelos sentidos: o intelecto agente abstrai das imagens a espécie inteligível."
+    ],
+    "certa": 3,
+    "explica": "Todo conhecimento intelectual começa nos sentidos, e o intelecto agente tira deles o universal. Formas separadas e reminiscência são respostas platônicas que Tomás recusa.",
+    "passo": "fil-medieval-8"
+   },
+   {
+    "q": "Para Ockham, o que existe fora da mente que corresponda à palavra 'homem'?",
+    "opcoes": [
+     "Só homens singulares; o universal é só o signo que os significa.",
+     "Uma Forma separada dos indivíduos, da qual cada homem singular participa.",
+     "Uma natureza comum, real, presente em cada homem e distinta de cada um deles.",
+     "Nada, porque não há homens fora da mente, só ideias de homens dentro dela."
+    ],
+    "certa": 0,
+    "explica": "Para Ockham tudo o que existe fora da mente é singular, e a universalidade é só do signo. Ele não nega que existam homens, só que exista neles algo comum real.",
+    "passo": "fil-medieval-9"
+   },
+   {
+    "q": "Em Deus, para Tomás, essência e ser são idênticos. O que isso quer dizer?",
+    "opcoes": [
+     "Que Deus existe só no intelecto de quem o pensa, como uma essência.",
+     "Que podemos conhecer por inteiro a essência de Deus, já que ela é o ser.",
+     "Que Deus não recebe o ser de outro: ele é o próprio ser.",
+     "Que tudo o que existe é Deus, pois todo ser é o ser divino."
+    ],
+    "certa": 2,
+    "explica": "Nas criaturas o ser é recebido, e por isso precisam de causa; em Deus não há essa distinção. Daí não se segue panteísmo, pois as criaturas têm ser recebido, distinto do de Deus.",
+    "passo": "fil-medieval-7"
+   }
+  ]
+ },
+ "fil-descartes": {
+  "cartas": [
+   {
+    "f": "As quatro regras do método",
+    "v": "Só aceitar o que é evidente, dividir as dificuldades, ir do mais simples ao mais complexo e fazer revisões completas.",
+    "passo": "fil-descartes-1"
+   },
+   {
+    "f": "A moral provisória",
+    "v": "Regras para viver enquanto dura a dúvida: seguir as leis e costumes do país, ser firme nas decisões e mudar antes os próprios desejos que a ordem do mundo.",
+    "passo": "fil-descartes-1"
+   },
+   {
+    "f": "O argumento do sonho",
+    "v": "Não há sinais seguros que distingam vigília de sono. Então não posso ter certeza de que estou sentado junto ao fogo.",
+    "passo": "fil-descartes-2"
+   },
+   {
+    "f": "O gênio maligno",
+    "v": "Um enganador poderoso que poria em dúvida tudo o que percebo, até o mundo exterior. É o grau mais forte da dúvida da Meditação I.",
+    "passo": "fil-descartes-2"
+   },
+   {
+    "f": "O cogito",
+    "v": "Eu sou, eu existo, toda vez que penso. Nem o gênio maligno me engana nisso, pois para ser enganado é preciso existir.",
+    "passo": "fil-descartes-3"
+   },
+   {
+    "f": "O pedaço de cera",
+    "v": "Ao derreter, a cera muda todas as qualidades sensíveis e continua a mesma cera. Logo é conhecida pela inspeção do intelecto, não pelos sentidos.",
+    "passo": "fil-descartes-3"
+   },
+   {
+    "f": "A prova causal da Meditação III",
+    "v": "A causa de uma ideia tem de ter ao menos tanta realidade quanto o que a ideia representa. Só um ser infinito pode causar minha ideia de infinito.",
+    "passo": "fil-descartes-4"
+   },
+   {
+    "f": "O círculo cartesiano",
+    "v": "Descartes usa ideias claras e distintas para provar Deus, e Deus para garantir as ideias claras e distintas.",
+    "passo": "fil-descartes-4"
+   },
+   {
+    "f": "A origem do erro",
+    "v": "O intelecto é finito e a vontade é ilimitada. Erro quando a vontade julga além do que o intelecto percebe com clareza.",
+    "passo": "fil-descartes-5"
+   },
+   {
+    "f": "O argumento ontológico da Meditação V",
+    "v": "A existência pertence à essência de Deus como a soma dos ângulos igual a dois retos pertence à do triângulo. Pensar Deus sem existência é contraditório.",
+    "passo": "fil-descartes-6"
+   },
+   {
+    "f": "O argumento da distinção real",
+    "v": "Concebo com clareza a mente sem o corpo e o corpo sem a mente. O que Deus pode separar é realmente distinto.",
+    "passo": "fil-descartes-7"
+   },
+   {
+    "f": "A objeção de Elisabeth",
+    "v": "Se a mente não é extensa, como move o corpo, se mover parece exigir contato? Descartes responde que a união é uma noção primitiva.",
+    "passo": "fil-descartes-7"
+   },
+   {
+    "f": "Deus ou natureza",
+    "v": "Há uma só substância, Deus ou a natureza. Pensamento e extensão são atributos dela, e mente e corpo são a mesma coisa vista por atributos diferentes.",
+    "passo": "fil-descartes-8"
+   },
+   {
+    "f": "Princípio de razão suficiente",
+    "v": "Nada acontece sem uma razão pela qual é assim e não de outro modo.",
+    "passo": "fil-descartes-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Por que, na Meditação I, o argumento do sonho não basta para pôr em dúvida que 2 + 3 = 5?",
+    "opcoes": [
+     "Porque Descartes já provou que Deus existe e não permitiria esse engano.",
+     "Porque o sonho só afeta a memória, e somar não depende da memória.",
+     "Porque a aritmética vem dos sentidos, e o sonho só engana sobre o que não se vê.",
+     "Porque, dormindo ou acordado, 2 + 3 dá 5, e o sonho não muda isso."
+    ],
+    "certa": 3,
+    "explica": "O sonho atinge o que depende de coisas existirem, não verdades simples que valem dormindo ou acordado. A prova de Deus só vem na Meditação III.",
+    "passo": "fil-descartes-2"
+   },
+   {
+    "q": "Por que o cogito resiste ao gênio maligno?",
+    "opcoes": [
+     "Porque é a conclusão de um silogismo cuja premissa maior é evidente.",
+     "Porque, se sou enganado, existo para ser enganado.",
+     "Porque o gênio maligno não age sobre a mente.",
+     "Porque os sentidos confirmam que existo."
+    ],
+    "certa": 1,
+    "explica": "Quanto mais o enganador me engana, mais fica claro que existo enquanto penso. Descartes nega que o cogito dependa de uma premissa geral como 'tudo o que pensa existe', que o gênio poderia pôr em dúvida.",
+    "passo": "fil-descartes-3"
+   },
+   {
+    "q": "A cera muda de cheiro, cor, forma e consistência ao fogo, e ainda é cera. O que Descartes conclui?",
+    "opcoes": [
+     "Que a cera não existe, já que nenhuma de suas qualidades permanece.",
+     "Que a cera muda de substância ao derreter e vira outra coisa.",
+     "Que os sentidos sempre enganam e devem ser abandonados de vez.",
+     "Que a cera é conhecida pelo intelecto, não pelos sentidos."
+    ],
+    "certa": 3,
+    "explica": "Nenhuma qualidade sensível permanece, então o que reconheço como a mesma cera é captado pelo intelecto. A lição não é que os sentidos sempre enganam, e sim que não são eles que dão a natureza do corpo.",
+    "passo": "fil-descartes-3"
+   },
+   {
+    "q": "Por que, para Descartes, eu não poderia ser a causa da minha ideia de Deus?",
+    "opcoes": [
+     "Porque sou corpóreo, e um corpo não pode causar uma ideia imaterial.",
+     "Porque ninguém pode inventar ideias, e todas vêm de fora da mente.",
+     "Porque sou finito, e uma ideia do infinito exige uma causa infinita.",
+     "Porque a ideia de Deus vem dos sentidos, pela ordem do mundo visível."
+    ],
+    "certa": 2,
+    "explica": "A causa precisa ter tanta realidade quanto o conteúdo da ideia, e eu, finito, não tenho a do infinito. Descartes admite que inventamos muitas ideias, como a de sereia; só esta não.",
+    "passo": "fil-descartes-4"
+   },
+   {
+    "q": "Qual é o problema do círculo cartesiano?",
+    "opcoes": [
+     "Deus garante a clareza e distinção, mas sua prova já se apoia nelas.",
+     "A ideia de infinito é definida pela de finito, que por sua vez supõe o infinito.",
+     "O cogito pressupõe que o corpo existe, e o corpo só é provado depois.",
+     "Descartes prova Deus pela existência do mundo, e o mundo pela existência de Deus."
+    ],
+    "certa": 0,
+    "explica": "A circularidade está entre a regra da evidência e a prova de Deus. A prova do mundo exterior vem só na Meditação VI e não é o círculo de que se fala.",
+    "passo": "fil-descartes-4"
+   },
+   {
+    "q": "Se Deus não engana, de onde vem o erro?",
+    "opcoes": [
+     "De Deus, que permite que nos enganemos para pôr nossa fé à prova.",
+     "Do intelecto, que às vezes percebe de modo falso até as ideias claras.",
+     "Da vontade, que julga além do que o intelecto percebe com clareza.",
+     "Do corpo, que mistura suas paixões às ideias puras da mente."
+    ],
+    "certa": 2,
+    "explica": "O intelecto finito não erra por si: só deixa de perceber. O erro nasce quando a vontade julga onde não há clareza, e se o intelecto errasse no que é claro, Deus seria enganador.",
+    "passo": "fil-descartes-5"
+   },
+   {
+    "q": "Alguém objeta: posso pensar num leão com asas, e isso não faz existir um leão alado. Como Descartes distingue o caso de Deus?",
+    "opcoes": [
+     "Diz que a ideia de Deus é mais viva e mais forte que a de qualquer leão alado.",
+     "Diz que Deus pode ser imaginado com clareza, e o leão alado não pode.",
+     "Diz que a existência pertence à essência do ser perfeito, e não à do leão alado, que eu compus.",
+     "Diz que Deus é percebido pelos sentidos na ordem do mundo, e o leão alado não."
+    ],
+    "certa": 2,
+    "explica": "Posso separar o leão alado da existência porque o compus; não posso separar existência da ideia de um ser sumamente perfeito. Não se trata de vivacidade da ideia, mas do que ela contém.",
+    "passo": "fil-descartes-6"
+   },
+   {
+    "q": "Qual é a objeção mais comum ao argumento da distinção real?",
+    "opcoes": [
+     "Que conceber a mente sem o corpo não mostra que ela possa existir sem ele.",
+     "Que o corpo não é extenso, e assim a distinção entre os dois perde a base.",
+     "Que Descartes não sabe o que é pensar, e por isso não pode separá-lo do corpo.",
+     "Que nem Deus pode separar o que está unido, e por isso a premissa é falsa."
+    ],
+    "certa": 0,
+    "explica": "O argumento passa do que concebo para o que é possível, e a objeção nega esse passo: talvez eu apenas ignore a dependência. As outras opções atacam premissas que até os críticos aceitam.",
+    "passo": "fil-descartes-7"
+   },
+   {
+    "q": "O que acontece com o problema da interação entre mente e corpo em Espinosa?",
+    "opcoes": [
+     "Desaparece: mente e corpo são a mesma coisa sob dois atributos.",
+     "É resolvido dizendo que Deus intervém a cada ação para ligar mente e corpo.",
+     "Se agrava, porque cada mente e cada corpo viram substâncias independentes.",
+     "É resolvido pela glândula pineal, onde a mente age sobre os espíritos animais."
+    ],
+    "certa": 0,
+    "explica": "Sem duas substâncias, não há interação a explicar, só correspondência entre a ordem das ideias e a das coisas. A intervenção divina a cada caso é o ocasionalismo, outra resposta.",
+    "passo": "fil-descartes-8"
+   },
+   {
+    "q": "As mônadas não agem umas sobre as outras. Por que, então, minha mente e meu corpo parecem coordenados para Leibniz?",
+    "opcoes": [
+     "Porque Deus as criou sincronizadas desde o início, numa harmonia preestabelecida.",
+     "Porque Deus intervém a cada ocasião para produzir no corpo o que a mente quer.",
+     "Porque a mente empurra o corpo pela glândula pineal, como pensava Descartes.",
+     "Porque mente e corpo são a mesma substância vista por dois atributos diferentes."
+    ],
+    "certa": 0,
+    "explica": "Cada mônada desenvolve seus estados por si, e Deus as ajustou de antemão como relógios acertados. Intervir a cada ocasião seria o ocasionalismo, que Leibniz acha indigno de Deus.",
+    "passo": "fil-descartes-9"
+   }
+  ]
+ },
+ "fil-hume": {
+  "cartas": [
+   {
+    "f": "O ponto de partida de Locke",
+    "v": "A mente começa sem ideias inatas. Todo o material do pensamento vem da sensação e da reflexão.",
+    "passo": "fil-hume-1"
+   },
+   {
+    "f": "Qualidades primárias e secundárias",
+    "v": "Primárias, como forma, extensão e movimento, se parecem com as ideias que causam. Secundárias, como cor e sabor, são poderes de causar ideias que não se parecem com nada nos corpos.",
+    "passo": "fil-hume-1"
+   },
+   {
+    "f": "O argumento de Locke contra as ideias inatas",
+    "v": "Não há princípio com assentimento universal: crianças e muitos adultos não os conhecem. E, se houvesse, isso se explicaria de outro modo.",
+    "passo": "fil-hume-1"
+   },
+   {
+    "f": "Impressões e ideias",
+    "v": "Impressões são percepções vivas, como sensações e emoções. Ideias são cópias mais fracas delas.",
+    "passo": "fil-hume-2"
+   },
+   {
+    "f": "O princípio da cópia como teste",
+    "v": "Diante de um termo suspeito, pergunte de que impressão vem a ideia. Se não houver nenhuma, o termo não tem conteúdo.",
+    "passo": "fil-hume-2"
+   },
+   {
+    "f": "O matiz de azul ausente",
+    "v": "Exceção que Hume admite: alguém poderia imaginar um tom de azul que nunca viu. Ele a julga rara demais para mudar a regra.",
+    "passo": "fil-hume-2"
+   },
+   {
+    "f": "Relações de ideias x questões de fato",
+    "v": "As relações de ideias são certas e se conhecem só pelo pensamento, como na geometria. As questões de fato podem ser negadas sem contradição e dependem da experiência.",
+    "passo": "fil-hume-3"
+   },
+   {
+    "f": "O problema da indução",
+    "v": "Todo raciocínio sobre questões de fato supõe que o futuro será como o passado. Isso não se prova por demonstração, nem pela experiência sem andar em círculo.",
+    "passo": "fil-hume-3"
+   },
+   {
+    "f": "A solução cética",
+    "v": "Não é a razão que nos leva da causa ao efeito, é o costume ou hábito. A crença é uma ideia sentida com mais vivacidade.",
+    "passo": "fil-hume-4"
+   },
+   {
+    "f": "As duas definições de causa",
+    "v": "Um objeto seguido de outro, quando todos os semelhantes ao primeiro são seguidos de semelhantes ao segundo. Ou um objeto seguido de outro cuja aparição sempre leva o pensamento ao segundo.",
+    "passo": "fil-hume-5"
+   },
+   {
+    "f": "Liberdade segundo Hume",
+    "v": "O poder de agir ou não agir conforme a vontade. Não se opõe à necessidade, que é só regularidade e inferência.",
+    "passo": "fil-hume-6"
+   },
+   {
+    "f": "A máxima sobre milagres",
+    "v": "Nenhum testemunho basta para estabelecer um milagre, a menos que sua falsidade fosse mais milagrosa que o fato relatado.",
+    "passo": "fil-hume-7"
+   },
+   {
+    "f": "Ceticismo mitigado",
+    "v": "Limitar a investigação ao que a experiência alcança e julgar com modéstia. O ceticismo excessivo não resiste à vida comum.",
+    "passo": "fil-hume-8"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "A mesma água parece quente a uma mão e fria à outra. Como Locke usa esse caso?",
+    "opcoes": [
+     "Para mostrar que a temperatura é qualidade primária, medida igual por qualquer mão.",
+     "Para provar que as ideias de calor e de frio são inatas e não vêm da sensação.",
+     "Para mostrar que o calor sentido não se parece com nada na água.",
+     "Para mostrar que não há água fora da mente, só ideias de quente e de frio."
+    ],
+    "certa": 2,
+    "explica": "Se o calor estivesse na água como o sentimos, ela não poderia ser quente e fria ao mesmo tempo. Locke não nega que a água exista: o que não se parece com nada nela é a ideia de calor.",
+    "passo": "fil-hume-1"
+   },
+   {
+    "q": "Como Hume usaria o princípio da cópia contra a ideia de uma substância por trás de todas as qualidades?",
+    "opcoes": [
+     "Diria que o termo é verdadeiro, mas que a substância é desconhecida para nós.",
+     "Diria que essa ideia é inata, como a de Deus, e por isso é certa sem experiência.",
+     "Perguntaria de que impressão vem a ideia e, sem achar nenhuma, a declararia vazia.",
+     "Diria que é uma relação de ideias, conhecida pelo pensamento sem a experiência."
+    ],
+    "certa": 2,
+    "explica": "O teste manda procurar a impressão de origem, e só temos impressões de qualidades. Hume não aceita ideias inatas, que é justamente o que o princípio da cópia exclui.",
+    "passo": "fil-hume-2"
+   },
+   {
+    "q": "'O sol não nascerá amanhã.' Por que isso mostra que a previsão do nascer do sol não é uma relação de ideias?",
+    "opcoes": [
+     "Porque ninguém viu o sol de amanhã, e só se sabe o que se viu.",
+     "Porque o sol pode deixar de existir antes de amanhã por alguma causa.",
+     "Porque a negação é concebível sem contradição.",
+     "Porque a frase é falsa, e uma relação de ideias nunca é falsa."
+    ],
+    "certa": 2,
+    "explica": "Relações de ideias têm negação contraditória, e esta frase é perfeitamente concebível. Não ter visto o amanhã vale para toda previsão e não é o critério que Hume usa para separar os dois tipos.",
+    "passo": "fil-hume-3"
+   },
+   {
+    "q": "Justificar a indução dizendo 'a indução funcionou no passado, logo funcionará' falha por quê?",
+    "opcoes": [
+     "Porque esse tipo de prova só vale na matemática, não para questões de fato.",
+     "Porque a indução nunca funcionou, e o passado não mostra regularidade alguma.",
+     "Porque confunde questões de fato com relações de ideias, que são de outro tipo.",
+     "Porque usa a própria indução e assim pressupõe o que devia provar."
+    ],
+    "certa": 3,
+    "explica": "Passar do sucesso passado ao futuro é uma inferência indutiva, então o argumento é circular. Ninguém nega que a indução funcionou; o problema é justificá-la.",
+    "passo": "fil-hume-3"
+   },
+   {
+    "q": "Depois de ver muitas vezes fogo e calor juntos, você espera calor ao ver fogo. O que produz essa expectativa, segundo Hume?",
+    "opcoes": [
+     "Uma ideia inata de causa, anterior a toda experiência.",
+     "O costume ou hábito, que não é um raciocínio.",
+     "A percepção direta do poder que o fogo tem de aquecer.",
+     "Um raciocínio demonstrativo a partir da natureza do fogo."
+    ],
+    "certa": 1,
+    "explica": "A repetição cria uma disposição de passar de um ao outro, sem nenhum argumento. Também não é a percepção de um poder no fogo, pois Hume nega que percebamos poderes nos objetos.",
+    "passo": "fil-hume-4"
+   },
+   {
+    "q": "De onde vem, para Hume, a ideia de conexão necessária?",
+    "opcoes": [
+     "Das relações de ideias, pois o efeito já está contido na ideia da causa.",
+     "Da consciência do poder que a vontade tem de mover o corpo quando quer.",
+     "Da observação de uma força ou energia nos próprios objetos que se seguem.",
+     "Da impressão interna da transição habitual da mente de um objeto ao outro."
+    ],
+    "certa": 3,
+    "explica": "Nada nos objetos muda depois de muitas repetições; o que muda é a mente, que passa a sentir a transição, e daí vem a ideia. Hume examina o poder da vontade e conclui que também não o percebemos.",
+    "passo": "fil-hume-5"
+   },
+   {
+    "q": "Por que Hume diz que a disputa entre liberdade e necessidade é verbal?",
+    "opcoes": [
+     "Porque não há ações humanas propriamente, só movimentos do corpo causados por paixões.",
+     "Porque o livre-arbítrio é uma ilusão, e só a necessidade vale para as ações.",
+     "Porque, bem definidas, liberdade e necessidade valem juntas para as ações humanas.",
+     "Porque as ações humanas são aleatórias, e nenhuma das duas se aplica a elas."
+    ],
+    "certa": 2,
+    "explica": "Todos de fato aceitam as duas coisas nesses sentidos, e a briga vem das palavras. Hume não diz que a liberdade é ilusão: diz que ela, bem entendida, convive com a necessidade.",
+    "passo": "fil-hume-6"
+   },
+   {
+    "q": "Um amigo confiável jura ter visto um morto ressuscitar. Que pergunta Hume manda fazer?",
+    "opcoes": [
+     "É mais provável que ele se engane ou engane, ou que a lei natural tenha falhado?",
+     "Existe mesmo alguma lei da natureza que proíba um morto de voltar à vida?",
+     "O fato pode ser provado por relação de ideias, como um teorema de geometria?",
+     "O amigo é religioso, e por isso inclinado a crer no que confirma sua fé?"
+    ],
+    "certa": 0,
+    "explica": "A experiência uniforme sustenta a lei da natureza, e o testemunho tem de vencê-la. A religião do amigo não é o critério; o que se pesa são as probabilidades.",
+    "passo": "fil-hume-7"
+   },
+   {
+    "q": "Qual é o critério de Hume, no fim da Investigação, para 'lançar ao fogo' um livro?",
+    "opcoes": [
+     "Se o autor é cético e nega que possamos conhecer qualquer coisa.",
+     "Se não tem nenhuma utilidade para a vida prática e para o comércio.",
+     "Se não tem raciocínio sobre quantidade nem raciocínio experimental sobre fatos.",
+     "Se trata de religião ou de teologia, que Hume considera sempre perigosas."
+    ],
+    "certa": 2,
+    "explica": "Só esses dois tipos de raciocínio dão conhecimento, e o resto é sofisma e ilusão. Livros de teologia caem pelo critério, mas o critério não é o tema.",
+    "passo": "fil-hume-8"
+   },
+   {
+    "q": "Por que Hume rejeita o ceticismo excessivo, ou pirrônico?",
+    "opcoes": [
+     "Porque a razão consegue provar que o mundo exterior existe de fato.",
+     "Porque Descartes já o refutou com o cogito e a prova da existência de Deus.",
+     "Porque é logicamente contraditório duvidar de tudo, até da dúvida.",
+     "Porque a vida comum o desfaz: ninguém vive suspendendo todo juízo."
+    ],
+    "certa": 3,
+    "explica": "Hume admite que os argumentos céticos não têm resposta pela razão, mas eles não produzem convicção duradoura. Ele não acha que a razão prove o mundo exterior.",
+    "passo": "fil-hume-8"
+   }
+  ]
+ },
+ "fil-kant": {
+  "cartas": [
+   {
+    "f": "O sono dogmático",
+    "v": "Kant diz que Hume o despertou dele. Hume mostrou que a razão não deriva a priori a conexão entre causa e efeito.",
+    "passo": "fil-kant-1"
+   },
+   {
+    "f": "Analítico x sintético",
+    "v": "No analítico, o predicado já está contido no conceito do sujeito. No sintético, o predicado acrescenta algo ao sujeito.",
+    "passo": "fil-kant-2"
+   },
+   {
+    "f": "A priori x a posteriori",
+    "v": "A priori é o conhecimento independente da experiência, necessário e universal. A posteriori é o que depende da experiência.",
+    "passo": "fil-kant-2"
+   },
+   {
+    "f": "A pergunta geral dos Prolegômenos",
+    "v": "Como são possíveis juízos sintéticos a priori? Daí: como são possíveis a matemática pura, a ciência pura da natureza e a metafísica.",
+    "passo": "fil-kant-2"
+   },
+   {
+    "f": "7 + 5 = 12",
+    "v": "É sintético a priori: o conceito da soma de 7 e 5 não contém o 12, e é preciso recorrer à intuição para chegar a ele.",
+    "passo": "fil-kant-2"
+   },
+   {
+    "f": "Espaço e tempo",
+    "v": "São formas puras da nossa intuição sensível, não propriedades das coisas em si. Por isso a matemática vale a priori para todo objeto da experiência.",
+    "passo": "fil-kant-3"
+   },
+   {
+    "f": "Juízo de percepção x juízo de experiência",
+    "v": "O de percepção vale só para mim, como 'o quarto me parece quente'. O de experiência é objetivo, porque subsume a percepção a uma categoria.",
+    "passo": "fil-kant-4"
+   },
+   {
+    "f": "Categorias",
+    "v": "Conceitos puros do entendimento, como substância e causa. Tornam a experiência objetiva.",
+    "passo": "fil-kant-4"
+   },
+   {
+    "f": "O entendimento prescreve leis à natureza",
+    "v": "A natureza como objeto de experiência possível segue as leis que o entendimento lhe impõe. Por isso a causalidade vale a priori, mas só para a experiência.",
+    "passo": "fil-kant-5"
+   },
+   {
+    "f": "As ideias da razão",
+    "v": "Alma, mundo e Deus. A razão busca o incondicionado, e nenhuma experiência pode dar um objeto que corresponda a elas.",
+    "passo": "fil-kant-6"
+   },
+   {
+    "f": "Paralogismo",
+    "v": "Raciocínio falso que conclui, da unidade do 'eu penso', que a alma é uma substância simples e permanente.",
+    "passo": "fil-kant-7"
+   },
+   {
+    "f": "Antinomia",
+    "v": "Duas teses contrárias sobre o mundo, cada uma com prova aparente, como 'o mundo tem começo no tempo' e 'não tem'. Nasce de tomar o mundo dos fenômenos como coisa em si.",
+    "passo": "fil-kant-7"
+   },
+   {
+    "f": "A revolução copernicana",
+    "v": "Em vez de o conhecimento se regular pelos objetos, os objetos da experiência se regulam pelas formas do nosso conhecimento.",
+    "passo": "fil-kant-8"
+   },
+   {
+    "f": "Fenômeno e coisa em si",
+    "v": "Conhecemos as coisas como nos aparecem, não como são em si mesmas. A coisa em si pode ser pensada, mas não conhecida.",
+    "passo": "fil-kant-8"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Que problema de Hume Kant toma como ponto de partida e generaliza?",
+    "opcoes": [
+     "Que nenhum testemunho prova milagres; Kant estende isso a toda prova da religião revelada.",
+     "Que a matemática é empírica; Kant tenta mostrar que ela é a priori.",
+     "Que a razão não deriva a priori a conexão causal; Kant estende isso a toda a metafísica.",
+     "Que não sabemos se o mundo exterior existe; Kant tenta provar que ele existe."
+    ],
+    "certa": 2,
+    "explica": "Kant vê que o problema de Hume sobre a causa atinge todos os conceitos que ligam coisas a priori. Hume não tomava a matemática por empírica, e sim por relação de ideias.",
+    "passo": "fil-kant-1"
+   },
+   {
+    "q": "Classifique 'todo corpo é extenso' e 'todo corpo é pesado' segundo Kant.",
+    "opcoes": [
+     "Ambos sintéticos a priori.",
+     "O primeiro analítico, o segundo sintético.",
+     "O primeiro é sintético, e o segundo é analítico.",
+     "Ambos analíticos."
+    ],
+    "certa": 1,
+    "explica": "A extensão já está pensada no conceito de corpo, mas o peso não, e só a experiência o acrescenta. Por isso o segundo é sintético, e a posteriori.",
+    "passo": "fil-kant-2"
+   },
+   {
+    "q": "Por que um juízo analítico não amplia o conhecimento?",
+    "opcoes": [
+     "Porque é falso, já que o predicado repete o sujeito sem dizer nada novo.",
+     "Porque é sempre a posteriori, e a experiência só confirma o que já sabíamos antes.",
+     "Porque o predicado já está no conceito do sujeito, e o juízo só o explicita.",
+     "Porque depende da intuição, e a intuição não acrescenta conceito nenhum."
+    ],
+    "certa": 2,
+    "explica": "O juízo analítico só desdobra o que o conceito já continha. Ele é a priori, e não a posteriori, e não precisa da intuição.",
+    "passo": "fil-kant-2"
+   },
+   {
+    "q": "Por que, para Kant, a geometria vale com certeza para os objetos da experiência?",
+    "opcoes": [
+     "Porque o espaço é a forma da nossa intuição, e tudo nos aparece nela.",
+     "Porque foi confirmada em todas as medições já feitas, sem nenhuma exceção.",
+     "Porque é analítica, e seus teoremas saem só da análise dos conceitos.",
+     "Porque Deus garante que nossas ideias claras correspondem às coisas."
+    ],
+    "certa": 0,
+    "explica": "Os objetos só podem aparecer no espaço que nossa sensibilidade fornece, por isso a geometria vale para eles a priori. Confirmação empírica daria só generalidade, nunca necessidade.",
+    "passo": "fil-kant-3"
+   },
+   {
+    "q": "'Quando o sol ilumina a pedra, ela esquenta' vira 'o sol esquenta a pedra'. O que muda, para Kant?",
+    "opcoes": [
+     "Passa de juízo analítico a juízo sintético, porque o predicado deixa o sujeito.",
+     "Vira juízo de experiência pela categoria de causa, e passa a valer para todos.",
+     "Nada muda: os dois são juízos de percepção, que só valem para quem os faz.",
+     "Passa de juízo a priori a juízo a posteriori, porque agora depende da observação."
+    ],
+    "certa": 1,
+    "explica": "O primeiro só relata uma sequência nas minhas percepções; o segundo a liga pela causa e vale para todos. Os dois são sintéticos, então a mudança não é de analítico para sintético.",
+    "passo": "fil-kant-4"
+   },
+   {
+    "q": "Como Kant responde a Hume sobre a causalidade?",
+    "opcoes": [
+     "Concorda que a causalidade é só hábito, mas um hábito comum a todos os homens.",
+     "Mostra que a causalidade é observada nos objetos, contra o que Hume dizia.",
+     "Prova que a causalidade vale também para as coisas em si, fora da experiência.",
+     "A causa é conceito a priori do entendimento, mas só vale na experiência possível."
+    ],
+    "certa": 3,
+    "explica": "Kant concede a Hume que a causa não se tira da experiência, mas mostra que ela é condição da experiência. O preço é a restrição: fora da experiência possível, o conceito não dá conhecimento.",
+    "passo": "fil-kant-5"
+   },
+   {
+    "q": "Por que a ideia de Deus não pode ser conhecida como objeto, segundo Kant?",
+    "opcoes": [
+     "Porque Deus não existe, e uma ideia sem objeto não pode ser conhecida.",
+     "Porque é uma categoria do entendimento, e categorias não são objetos.",
+     "Porque é ideia do incondicionado, sem objeto numa experiência possível.",
+     "Porque é uma ideia contraditória, que junta atributos que se excluem."
+    ],
+    "certa": 2,
+    "explica": "Conhecer exige intuição, e não há intuição do incondicionado. Kant não prova que Deus não existe: diz só que não pode ser conhecido teoricamente.",
+    "passo": "fil-kant-6"
+   },
+   {
+    "q": "Na antinomia sobre a grandeza do mundo, 'o mundo é finito' e 'o mundo é infinito' podem ser ambas falsas. Por quê?",
+    "opcoes": [
+     "Porque o mundo é finito no tempo e infinito no espaço, e cada tese erra metade.",
+     "Porque as duas tomam o mundo dos fenômenos como um todo dado em si.",
+     "Porque a lógica não vale para o mundo, e nele contraditórias podem falhar juntas.",
+     "Porque o mundo não existe fora da mente, e nada se pode dizer dele."
+    ],
+    "certa": 1,
+    "explica": "As duas teses pressupõem o mesmo erro, um todo dado, e caem junto com ele. Kant não diz que a lógica falha, e sim que a pressuposição comum é falsa.",
+    "passo": "fil-kant-7"
+   },
+   {
+    "q": "Em que antinomia Kant diz que tese e antítese podem ser ambas verdadeiras?",
+    "opcoes": [
+     "Na do começo do mundo no tempo: há começo para os fenômenos e não para as coisas em si.",
+     "Na da liberdade: a necessidade vale para os fenômenos, a liberdade para a coisa em si.",
+     "Na da divisibilidade da matéria: é divisível no fenômeno e simples na coisa em si.",
+     "Em nenhuma: nas antinomias tese e antítese são sempre ambas falsas."
+    ],
+    "certa": 1,
+    "explica": "Nas antinomias dinâmicas, como a da liberdade, as teses se referem a planos diferentes e podem conviver. As do começo do mundo e da divisibilidade são matemáticas, e ali as duas são falsas.",
+    "passo": "fil-kant-7"
+   },
+   {
+    "q": "O que é a revolução copernicana de Kant?",
+    "opcoes": [
+     "O conhecimento deve se regular pelos objetos tais como são em si mesmos.",
+     "A metafísica deve imitar a astronomia e partir apenas de observações cuidadosas.",
+     "Os objetos da experiência se regulam por nosso conhecimento, e não o contrário.",
+     "A metafísica deve ser abandonada, pois não pode ser ciência de nenhum modo."
+    ],
+    "certa": 2,
+    "explica": "Kant inverte a relação: se os objetos se regulam por nós, o a priori deixa de ser mistério. Ele não abandona a metafísica, só a limita e pergunta como pode ser ciência.",
+    "passo": "fil-kant-8"
+   }
+  ]
+ },
+ "fil-etica": {
+  "cartas": [
+   {
+    "f": "O princípio de utilidade",
+    "v": "Ações são certas na medida em que tendem a promover a felicidade, e erradas na medida em que produzem o contrário. Felicidade é prazer e ausência de dor.",
+    "passo": "fil-etica-1"
+   },
+   {
+    "f": "Prazeres superiores e inferiores",
+    "v": "Um prazer é superior se quase todos os que conhecem os dois o preferem, mesmo com mais desconforto. Por isso Mill prefere um ser humano insatisfeito a um porco satisfeito.",
+    "passo": "fil-etica-1"
+   },
+   {
+    "f": "A prova do princípio",
+    "v": "A única prova de que algo é visível é que é visto, e de que é desejável é que é desejado. Cada um deseja a própria felicidade, então a felicidade geral é um bem para o conjunto.",
+    "passo": "fil-etica-2"
+   },
+   {
+    "f": "A objeção à prova",
+    "v": "'Desejável' quer dizer 'digno de desejo', não 'capaz de ser desejado' como 'visível'. E do bem de cada um não se segue que a soma seja um bem para cada um.",
+    "passo": "fil-etica-2"
+   },
+   {
+    "f": "A objeção da exigência",
+    "v": "Se o certo é sempre o melhor resultado, quase todo gasto consigo mesmo seria errado. A moral pareceria exigir tudo.",
+    "passo": "fil-etica-3"
+   },
+   {
+    "f": "Integridade (Williams)",
+    "v": "O utilitarismo trata os projetos pessoais do agente como mais um dado a somar. Assim o separa daquilo que dá sentido à sua vida.",
+    "passo": "fil-etica-3"
+   },
+   {
+    "f": "A justiça em Mill",
+    "v": "A justiça protege direitos ligados a interesses vitais, como a segurança. Mill a funda na utilidade, como sua parte mais importante.",
+    "passo": "fil-etica-4"
+   },
+   {
+    "f": "Utilitarismo de ato x de regra",
+    "v": "O de ato julga cada ação pelas suas consequências. O de regra julga a ação por uma regra cuja adoção geral traria as melhores consequências.",
+    "passo": "fil-etica-5"
+   },
+   {
+    "f": "A boa vontade",
+    "v": "A única coisa boa sem restrição. Seu valor não depende do que ela alcança.",
+    "passo": "fil-etica-6"
+   },
+   {
+    "f": "Por dever x conforme ao dever",
+    "v": "O comerciante honesto por interesse age conforme ao dever, mas não por dever. Só a ação por dever tem valor moral.",
+    "passo": "fil-etica-6"
+   },
+   {
+    "f": "Imperativo hipotético x categórico",
+    "v": "O hipotético manda um meio para um fim que se queira. O categórico manda sem condição, seja qual for o fim.",
+    "passo": "fil-etica-7"
+   },
+   {
+    "f": "A fórmula da humanidade",
+    "v": "Trate a humanidade, em você e nos outros, sempre como fim e nunca apenas como meio.",
+    "passo": "fil-etica-7"
+   },
+   {
+    "f": "Autonomia",
+    "v": "A vontade dá a si mesma a lei moral. A liberdade que isso pressupõe não pode ser conhecida, só pressuposta do ponto de vista prático.",
+    "passo": "fil-etica-8"
+   },
+   {
+    "f": "Ética das virtudes e metaética",
+    "v": "A ética das virtudes parte do caráter e pergunta como devo ser. A metaética pergunta se existem fatos morais ou só reações nossas.",
+    "passo": "fil-etica-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Quem conhece bem a poesia e um jogo de bar prefere a poesia, mesmo com mais esforço. O que Mill conclui de casos assim?",
+    "opcoes": [
+     "Que o jogo é imoral, porque desperdiça o tempo que poderia servir à sociedade.",
+     "Que só a quantidade de prazer importa, e a poesia dá mais prazer no longo prazo.",
+     "Que a poesia é prazer de qualidade superior, pelo juízo de quem conhece ambos.",
+     "Que a poesia dá mais prazer em quantidade, embora pareça dar menos no momento."
+    ],
+    "certa": 2,
+    "explica": "Mill julga a qualidade pela preferência de quem experimentou os dois, mesmo contra a quantidade. Dizer que só a quantidade importa é a posição de Bentham, que ele corrige.",
+    "passo": "fil-etica-1"
+   },
+   {
+    "q": "Qual é a crítica mais comum ao passo 'a única prova de que algo é desejável é que as pessoas o desejam'?",
+    "opcoes": [
+     "Que 'desejável' quer dizer 'digno de desejo', não 'que pode ser desejado'.",
+     "Que Mill confunde prazer com virtude ao dizer que a virtude é desejada por si.",
+     "Que ninguém deseja de fato a felicidade, e sim coisas particulares como dinheiro.",
+     "Que a felicidade não pode ser medida nem somada entre pessoas diferentes."
+    ],
+    "certa": 0,
+    "explica": "'Visível' é o que pode ser visto, mas 'desejável' é normativo, e do desejo de fato não se tira o que merece desejo. Mill trata da virtude no mesmo capítulo, mas não é ali que está a acusação principal.",
+    "passo": "fil-etica-2"
+   },
+   {
+    "q": "No caso de Jim, ele pode matar um índio para que outros dezenove sejam poupados. O que Williams quer mostrar?",
+    "opcoes": [
+     "Que, mesmo se a resposta utilitarista estiver certa, o utilitarismo ignora o que é para Jim matar.",
+     "Que Jim deve recusar a oferta, porque matar um inocente é sempre e em todo caso errado.",
+     "Que as consequências não importam, e só a intenção de Jim conta para julgar o que faz.",
+     "Que o utilitarismo dá a resposta errada, porque manda Jim matar quando não deveria."
+    ],
+    "certa": 0,
+    "explica": "Williams admite que a resposta utilitarista talvez esteja certa no caso de Jim. O que ele ataca é o modo de chegar a ela, que trata Jim só como um canal de resultados.",
+    "passo": "fil-etica-3"
+   },
+   {
+    "q": "Um xerife pode acalmar uma multidão enforcando um inocente. Como Mill tentaria evitar a conclusão de que deveria?",
+    "opcoes": [
+     "Dizendo que a justiça é um sentimento natural sem nenhuma relação com a utilidade.",
+     "Dizendo que, nesse caso extremo, a utilidade deixa de importar e vale outro princípio.",
+     "Dizendo que a justiça protege a segurança, e a utilidade geral pede regras firmes.",
+     "Admitindo que o xerife deve enforcar o inocente, porque isso salva mais vidas."
+    ],
+    "certa": 2,
+    "explica": "Mill mantém a utilidade como base, mas mostra que ela mesma pede direitos firmes. Separar a justiça da utilidade seria abandonar o utilitarismo, que é o que ele quer evitar.",
+    "passo": "fil-etica-4"
+   },
+   {
+    "q": "Quebrar uma promessa traria um pouco mais de bem-estar neste caso. O que diz um utilitarista de regra?",
+    "opcoes": [
+     "Que deve cumprir, se a regra de cumprir promessas tem as melhores consequências.",
+     "Que só o dever de cumprir importa, e as consequências não contam em nada.",
+     "Que deve quebrar, porque o que conta é o bem-estar que esta ação produz agora.",
+     "Que promessas não têm valor próprio, e por isso pode fazer o que quiser."
+    ],
+    "certa": 0,
+    "explica": "O de regra julga o ato pela regra, e a regra é julgada pelas consequências. Quebrar porque este ato rende mais é a resposta do utilitarista de ato.",
+    "passo": "fil-etica-5"
+   },
+   {
+    "q": "Um comerciante dá o troco certo a uma criança só porque isso protege sua reputação. Como Kant avalia o ato?",
+    "opcoes": [
+     "É conforme ao dever, mas não por dever, e por isso não tem valor moral.",
+     "Tem valor moral, porque o ato está certo e a criança recebe o troco correto.",
+     "Tem valor moral, porque a intenção de manter os clientes também é boa.",
+     "É imoral, porque age por lucro e usa a criança como meio para ganhar clientes."
+    ],
+    "certa": 0,
+    "explica": "O ato está certo, mas o motivo é o interesse, não o dever. Kant não o chama de imoral: diz só que lhe falta valor moral.",
+    "passo": "fil-etica-6"
+   },
+   {
+    "q": "Por que a máxima 'farei uma promessa falsa quando precisar de dinheiro' falha no teste da lei universal?",
+    "opcoes": [
+     "Porque, universalizada, ninguém mais creria em promessas, e a máxima se anularia.",
+     "Porque eu não gostaria que mentissem para mim numa situação igual.",
+     "Porque traria más consequências para mim, que perderia a confiança dos outros.",
+     "Porque Deus proíbe mentir, e a lei moral é o mandamento de Deus."
+    ],
+    "certa": 0,
+    "explica": "A máxima universalizada destrói a prática de prometer de que ela depende, uma contradição na concepção. Não é a regra de ouro: Kant não pergunta o que eu gostaria, mas se a máxima pode ser lei.",
+    "passo": "fil-etica-7"
+   },
+   {
+    "q": "Por que a moralidade pressupõe a liberdade da vontade, para Kant?",
+    "opcoes": [
+     "Porque somos livres quando seguimos nossos desejos sem impedimento externo.",
+     "Porque a ciência natural prova que a vontade escapa às leis da natureza.",
+     "Porque a experiência interna nos mostra que somos livres ao decidir.",
+     "Porque só uma vontade livre pode dar a si a lei moral e agir por ela."
+    ],
+    "certa": 3,
+    "explica": "A lei moral manda agir por ela mesma, o que só faz sentido para uma vontade que não é só efeito da natureza. A experiência mostra apenas causas naturais, então a liberdade não se prova por ela.",
+    "passo": "fil-etica-8"
+   },
+   {
+    "q": "Qual é a diferença central entre a ética das virtudes e as teorias de Mill e Kant?",
+    "opcoes": [
+     "Ela nega que haja certo e errado, e só fala de traços de personalidade.",
+     "Ela só avalia consequências, como Mill, mas as do caráter, e não as dos atos.",
+     "Ela só avalia intenções, como Kant, mas sem exigir que sejam universalizáveis.",
+     "Ela parte do caráter, de que pessoa ser, e não de um princípio para julgar atos."
+    ],
+    "certa": 3,
+    "explica": "Mill e Kant buscam um critério do ato certo; a ética das virtudes põe o caráter em primeiro lugar. Ela não nega o certo e o errado: deriva-os do que faria uma pessoa virtuosa.",
+    "passo": "fil-etica-9"
+   },
+   {
+    "q": "O argumento da estranheza contra fatos morais diz que...",
+    "opcoes": [
+     "fatos morais seriam entidades únicas, que motivariam por si e seriam difíceis de conhecer.",
+     "fatos morais existem, mas ninguém tem acesso a eles, e por isso não importam.",
+     "fatos morais seriam fatos naturais, como o peso, e a ética seria uma ciência natural.",
+     "fatos morais variam de uma cultura para outra, e por isso não podem existir de fato."
+    ],
+    "certa": 0,
+    "explica": "A estranheza está no tipo de entidade e no modo de conhecê-la. A variação entre culturas é outro argumento, o da relatividade.",
+    "passo": "fil-etica-9"
+   }
+  ]
+ },
+ "fil-politica": {
+  "cartas": [
+   {
+    "f": "O estado de natureza em Hobbes",
+    "v": "Sem um poder comum, há guerra de todos contra todos. Não há indústria, cultura nem segurança, e a vida é breve e miserável.",
+    "passo": "fil-politica-1"
+   },
+   {
+    "f": "As três causas da discórdia",
+    "v": "Competição, desconfiança e glória. Como os homens são quase iguais em força, qualquer um pode matar qualquer um.",
+    "passo": "fil-politica-1"
+   },
+   {
+    "f": "Leis de natureza",
+    "v": "Preceitos da razão que mostram o caminho da paz: buscar a paz quando possível, abrir mão de direitos se os outros também o fizerem, cumprir os pactos.",
+    "passo": "fil-politica-1"
+   },
+   {
+    "f": "O soberano de Hobbes",
+    "v": "Nasce de um pacto de cada um com cada um, representa a todos e não é parte do pacto. Por isso não pode ser acusado de rompê-lo.",
+    "passo": "fil-politica-2"
+   },
+   {
+    "f": "A liberdade dos súditos",
+    "v": "Está no silêncio da lei e no direito de defender a própria vida, que não se pode transferir.",
+    "passo": "fil-politica-2"
+   },
+   {
+    "f": "A propriedade em Locke",
+    "v": "Quem mistura seu trabalho com algo comum o torna seu, desde que deixe o bastante e tão bom para os outros e nada se estrague.",
+    "passo": "fil-politica-3"
+   },
+   {
+    "f": "O governo limitado",
+    "v": "Nasce do consentimento para proteger vida, liberdade e bens. Se viola essa confiança, o povo pode resistir.",
+    "passo": "fil-politica-3"
+   },
+   {
+    "f": "Vontade geral",
+    "v": "A vontade do corpo político voltada ao bem comum. Difere da vontade de todos, que é a soma dos interesses particulares.",
+    "passo": "fil-politica-4"
+   },
+   {
+    "f": "Soberania inalienável",
+    "v": "A vontade geral não pode ser representada. Deputados são só comissários, e a lei que o povo não ratificou não é lei.",
+    "passo": "fil-politica-4"
+   },
+   {
+    "f": "O princípio do dano",
+    "v": "O único fim que justifica interferir na liberdade de alguém contra a vontade dele é evitar dano a outros. O próprio bem dele não basta.",
+    "passo": "fil-politica-5"
+   },
+   {
+    "f": "Por que não calar opiniões",
+    "v": "A opinião calada pode ser verdadeira ou ter parte da verdade. Mesmo falsa, obriga a verdade a ser defendida e entendida.",
+    "passo": "fil-politica-6"
+   },
+   {
+    "f": "Conduta que só diz respeito a si",
+    "v": "A que afeta diretamente só o agente, ou outros que consentem. Nessa esfera a sociedade pode aconselhar e evitar a pessoa, mas não punir.",
+    "passo": "fil-politica-7"
+   },
+   {
+    "f": "A 'natureza' das mulheres em Mill",
+    "v": "Não se pode conhecê-la enquanto as mulheres vivem em condições artificiais de sujeição. O costume não prova nada, porque a alternativa nunca foi testada.",
+    "passo": "fil-politica-8"
+   },
+   {
+    "f": "O véu de ignorância",
+    "v": "Na posição original, as partes escolhem princípios sem saber sua classe, talentos ou concepção de bem. Isso garante a imparcialidade.",
+    "passo": "fil-politica-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Por que, para Hobbes, a igualdade natural entre os homens leva à guerra e não à paz?",
+    "opcoes": [
+     "Porque a igualdade elimina a propriedade, e sem propriedade todos disputam tudo.",
+     "Porque, quase iguais, todos esperam o mesmo e qualquer um ameaça qualquer um.",
+     "Porque a igualdade gera o orgulho e o pecado, que levam o homem à violência.",
+     "Porque homens iguais se odeiam por natureza e buscam sempre ferir uns aos outros."
+    ],
+    "certa": 1,
+    "explica": "Da igualdade de capacidade nasce a igualdade de esperança, e dois que querem a mesma coisa viram inimigos. Hobbes não supõe um ódio natural: a guerra vem de razões prudenciais.",
+    "passo": "fil-politica-1"
+   },
+   {
+    "q": "Por que o soberano hobbesiano não pode ser acusado de violar o pacto?",
+    "opcoes": [
+     "Porque em Hobbes não há pacto, só a conquista do mais forte sobre os outros.",
+     "Porque o próprio pacto prevê que ele possa violá-lo quando achar necessário.",
+     "Porque o pacto é entre os súditos, e o soberano não é parte dele.",
+     "Porque é escolhido por Deus e só responde a Deus pelo que faz com os súditos."
+    ],
+    "certa": 2,
+    "explica": "Quem não pactuou não pode quebrar o pacto, e assim o soberano fica sem obrigação contratual. Hobbes admite a soberania por aquisição, mas também ela repousa num pacto dos súditos.",
+    "passo": "fil-politica-2"
+   },
+   {
+    "q": "Em que o estado de natureza de Locke difere do de Hobbes?",
+    "opcoes": [
+     "Em Locke já vale a lei natural, que proíbe ferir a vida, a liberdade e os bens alheios.",
+     "Em Locke ainda não há pessoas, só famílias isoladas sem nenhum contato entre si.",
+     "Em Locke já existe um governo, embora fraco, que julga os conflitos entre vizinhos.",
+     "Em Locke os homens são maus por natureza, e por isso a guerra é ainda pior."
+    ],
+    "certa": 0,
+    "explica": "Para Locke o estado de natureza é de liberdade, não de licença, e cada um pode punir quem viola a lei natural. Não há governo, e é por isso que falta um juiz comum.",
+    "passo": "fil-politica-3"
+   },
+   {
+    "q": "Um colono cerca e cultiva uma terra comum, mas deixa apodrecer metade da colheita. O que Locke diria?",
+    "opcoes": [
+     "Que tudo é dele, pois misturou seu trabalho à terra e a tudo o que ela produz.",
+     "Que violou um limite natural: não se pode tomar mais do que se usa sem estragar.",
+     "Que a propriedade nasce da lei civil, e no estado de natureza nada é de ninguém.",
+     "Que a terra segue comum, pois a propriedade só nasce do consentimento de todos."
+    ],
+    "certa": 1,
+    "explica": "O trabalho dá a propriedade, mas dentro dos limites de não estragar e de deixar o bastante para os outros. O consentimento de todos não é exigido para a apropriação, que é justamente o ponto de Locke.",
+    "passo": "fil-politica-3"
+   },
+   {
+    "q": "Por que Rousseau recusa que a soberania seja representada?",
+    "opcoes": [
+     "Porque o soberano é o rei, e só ele pode representar a nação.",
+     "Porque a vontade não se representa: ou é a mesma, ou é outra.",
+     "Porque o povo não sabe votar e escolheria maus representantes.",
+     "Porque a vontade geral é a soma de todas as vontades particulares."
+    ],
+    "certa": 1,
+    "explica": "Transferir a vontade a um representante é deixar de querer por si. A soma das vontades particulares é a vontade de todos, que Rousseau distingue da geral.",
+    "passo": "fil-politica-4"
+   },
+   {
+    "q": "Alguém quer proibir por lei um adulto de praticar um esporte perigoso, para o bem dele. Como Mill responde?",
+    "opcoes": [
+     "Que a lei é justa, porque proteger a vida está acima de qualquer liberdade.",
+     "Que o bem do próprio adulto não basta para coagi-lo, só para aconselhá-lo.",
+     "Que a lei só seria injusta se o esporte fosse popular e tradicional.",
+     "Que o princípio do dano exige proibir tudo o que traga algum risco de dano."
+    ],
+    "certa": 1,
+    "explica": "O princípio do dano só autoriza coerção para evitar dano a outros, e aqui o risco é do próprio adulto. Proteger a pessoa contra si mesma é o paternalismo que Mill recusa.",
+    "passo": "fil-politica-5"
+   },
+   {
+    "q": "Num padrão de distribuição justo, um milhão de torcedores paga por vontade própria para ver Wilt Chamberlain jogar, e ele fica rico. Qual é o ponto de Nozick?",
+    "opcoes": [
+     "Que manter um padrão exige interferir sempre nas trocas livres.",
+     "Que a desigualdade resultante é injusta e deve ser corrigida por impostos.",
+     "Que o véu de ignorância favorece os talentosos como Chamberlain.",
+     "Que o esporte deveria ser estatal para que a renda fosse dividida entre todos."
+    ],
+    "certa": 0,
+    "explica": "Se o ponto de partida era justo e cada troca foi livre, o resultado não parece injusto, e só a intervenção contínua restauraria o padrão. É a conclusão de que a desigualdade deve ser corrigida que Nozick quer atacar.",
+    "passo": "fil-politica-9"
+   },
+   {
+    "q": "Segundo Mill, por que calar uma opinião falsa também faz mal?",
+    "opcoes": [
+     "Porque a opinião falsa pode virar verdadeira com o tempo e a mudança dos fatos.",
+     "Porque o Estado não deve julgar nada, nem mesmo o que é evidentemente falso.",
+     "Porque toda opinião é igualmente verdadeira, e ninguém pode julgar as outras.",
+     "Porque a verdade nunca contestada vira dogma morto, sem razões."
+    ],
+    "certa": 3,
+    "explica": "Sem o confronto, quem tem a opinião verdadeira não sabe defendê-la e a perde de vista. Mill não diz que todas as opiniões são igualmente verdadeiras; ele supõe aqui que uma é falsa.",
+    "passo": "fil-politica-6"
+   },
+   {
+    "q": "Dizia-se que a sujeição das mulheres era natural, porque sempre e em toda parte existiu. Qual é a resposta de Mill?",
+    "opcoes": [
+     "Que as mulheres são superiores aos homens, e a sujeição inverte a ordem natural.",
+     "Que ela vem da força e do costume, e toda dominação parece natural a quem domina.",
+     "Que ela só existiu na Inglaterra, e em outros povos as mulheres sempre mandaram.",
+     "Que a natureza feminina já é bem conhecida e mostra que as mulheres são iguais."
+    ],
+    "certa": 1,
+    "explica": "A duração de uma prática não mostra que ela seja justa nem natural, só que foi imposta e mantida. Mill nega justamente que a natureza das mulheres seja conhecida.",
+    "passo": "fil-politica-8"
+   },
+   {
+    "q": "Por que, sob o véu de ignorância, as partes aceitariam desigualdades só se beneficiarem os menos favorecidos?",
+    "opcoes": [
+     "Porque querem maximizar a utilidade média, que cresce quando os de baixo ganham.",
+     "Porque sabem que serão ricas e querem que os pobres não se revoltem contra elas.",
+     "Porque toda desigualdade é injusta, e só essa regra chega perto de eliminá-la.",
+     "Sem saber seu lugar, protegem-se contra a pior posição, que pode ser a delas."
+    ],
+    "certa": 3,
+    "explica": "O princípio da diferença garante que a pior posição seja a melhor possível. Rawls admite desigualdades, desde que elas melhorem a situação de quem está em baixo.",
+    "passo": "fil-politica-9"
+   }
+  ]
+ },
+ "fil-epistemologia": {
+  "cartas": [
+   {
+    "f": "O argumento cético do cérebro na cuba",
+    "v": "Não sei que não sou um cérebro numa cuba. Se não sei isso, não sei que tenho mãos.",
+    "passo": "fil-epistemologia-1"
+   },
+   {
+    "f": "A resposta de Moore",
+    "v": "Sei que tenho mãos; logo, não sou um cérebro numa cuba. Inverte o argumento do cético, e a crítica é que pressupõe o que está em questão.",
+    "passo": "fil-epistemologia-1"
+   },
+   {
+    "f": "Racionalismo x empirismo",
+    "v": "O racionalista diz que algum conhecimento substancial vem só da razão. O empirista diz que todo conhecimento sobre o mundo vem da experiência.",
+    "passo": "fil-epistemologia-2"
+   },
+   {
+    "f": "A análise tradicional do conhecimento",
+    "v": "S sabe que p se p é verdadeira, S crê que p e S está justificado em crer que p.",
+    "passo": "fil-epistemologia-3"
+   },
+   {
+    "f": "Um caso de Gettier",
+    "v": "Uma crença verdadeira e justificada que é verdadeira por sorte. Smith acerta que quem será contratado tem dez moedas no bolso, mas por acaso.",
+    "passo": "fil-epistemologia-3"
+   },
+   {
+    "f": "O reparo 'sem premissa falsa'",
+    "v": "O conhecimento não pode se apoiar numa crença falsa. Casos como o dos celeiros falsos mostram que isso não basta.",
+    "passo": "fil-epistemologia-3"
+   },
+   {
+    "f": "Internalismo",
+    "v": "A justificação depende do que o sujeito pode acessar pela reflexão, como suas razões.",
+    "passo": "fil-epistemologia-4"
+   },
+   {
+    "f": "Confiabilismo",
+    "v": "Uma forma de externalismo: a crença está justificada se foi formada por um processo confiável, mesmo que o sujeito não saiba disso.",
+    "passo": "fil-epistemologia-4"
+   },
+   {
+    "f": "Reducionismo e antirreducionismo sobre testemunho",
+    "v": "O reducionista exige que a confiança no testemunho se justifique por outras fontes, como percepção e memória. O antirreducionista diz que podemos confiar, salvo razões contrárias.",
+    "passo": "fil-epistemologia-5"
+   },
+   {
+    "f": "Contextualismo",
+    "v": "O padrão para 'saber' muda com o contexto da conversa. No dia a dia é verdade que sei que tenho mãos; no contexto do cético, os padrões sobem e não é.",
+    "passo": "fil-epistemologia-6"
+   },
+   {
+    "f": "Critérios de identidade pessoal",
+    "v": "Continuidade psicológica (memória, caráter), o corpo ou o cérebro, e o animalismo, para o qual somos organismos humanos.",
+    "passo": "fil-epistemologia-7"
+   },
+   {
+    "f": "Fatalismo lógico",
+    "v": "Se já é verdade hoje que farei X amanhã, parece que não posso deixar de fazer X. A resposta usual: essa verdade depende do que farei, e não o contrário.",
+    "passo": "fil-epistemologia-8"
+   },
+   {
+    "f": "Teoria A x teoria B do tempo",
+    "v": "Na A, o tempo passa e o presente é privilegiado. Na B, passado, presente e futuro são igualmente reais, e só há relações de antes e depois.",
+    "passo": "fil-epistemologia-8"
+   },
+   {
+    "f": "Realismo x nominalismo sobre universais",
+    "v": "O realista diz que há propriedades, como a vermelhidão, que muitas coisas compartilham. O nominalista diz que só há coisas particulares.",
+    "passo": "fil-epistemologia-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Qual é a forma do argumento cético do cérebro na cuba?",
+    "opcoes": [
+     "Todo conhecimento vem da razão pura; logo, nada do que os sentidos mostram, como as mãos, é saber.",
+     "Ninguém sabe nada sobre o futuro; logo, ninguém sabe nada, nem sobre o presente nem sobre o passado.",
+     "Se sei que tenho mãos, sei que não estou numa cuba; não sei isso; logo, não sei que tenho mãos.",
+     "Os sentidos às vezes nos enganam, como nas ilusões de ótica; logo, podem nos enganar sempre."
+    ],
+    "certa": 2,
+    "explica": "O argumento usa o fechamento: quem sabe p sabe o que p implica, e não sabemos que não estamos na cuba. Não depende de os sentidos terem errado alguma vez.",
+    "passo": "fil-epistemologia-1"
+   },
+   {
+    "q": "Um filósofo diz que podemos saber a priori que todo solteiro é não casado, mas não que todo evento tem causa. Que posição ele defende?",
+    "opcoes": [
+     "Que todo conhecimento é a priori, inclusive o que vem da experiência.",
+     "Ceticismo global, que nega que possamos saber qualquer coisa.",
+     "Racionalismo forte, que admite verdades substanciais conhecidas a priori.",
+     "Um empirismo que admite o a priori só para verdades analíticas."
+    ],
+    "certa": 3,
+    "explica": "Ele aceita o a priori para o que é verdadeiro pelo significado e o nega para uma tese substancial sobre o mundo. O racionalista diria que 'todo evento tem causa' também pode ser conhecido a priori.",
+    "passo": "fil-epistemologia-2"
+   },
+   {
+    "q": "Smith tem forte evidência de que Jones será contratado e de que Jones tem dez moedas no bolso, e conclui: 'quem será contratado tem dez moedas no bolso'. Quem é contratado é Smith, que, sem saber, também tem dez moedas. Por que isso desafia a análise tradicional?",
+    "opcoes": [
+     "A crença de Smith é falsa, porque ele pensava em Jones e não em si mesmo.",
+     "Smith não tem crença justificada, pois a evidência sobre Jones era fraca demais.",
+     "Smith sabe, e o caso só confirma que crença verdadeira justificada é conhecimento.",
+     "Smith tem crença verdadeira e justificada, mas acerta por sorte e não sabe."
+    ],
+    "certa": 3,
+    "explica": "As três condições valem e mesmo assim não há conhecimento, então elas não bastam. A evidência era forte, por isso o caso não se resolve negando a justificação.",
+    "passo": "fil-epistemologia-3"
+   },
+   {
+    "q": "Henry vê um celeiro de verdade numa região cheia de fachadas falsas de celeiro, que ele não distinguiria. Por que o caso é difícil para quem exige 'sem premissa falsa'?",
+    "opcoes": [
+     "Porque Henry não tem justificação perceptiva, já que não chega perto do celeiro.",
+     "Porque a crença de Henry é falsa, já que a maioria dos celeiros ali é falsa.",
+     "Porque Henry não crê de fato que vê um celeiro, só supõe isso por hábito.",
+     "Porque Henry não usa premissa falsa e, mesmo assim, acerta por sorte."
+    ],
+    "certa": 3,
+    "explica": "Henry olha e acerta sem inferir nada de falso, mas poderia facilmente ter errado. O reparo exigia ausência de premissa falsa, e aqui não há nenhuma, então ele não resolve o caso.",
+    "passo": "fil-epistemologia-3"
+   },
+   {
+    "q": "O clarividente Norman é perfeitamente confiável, mas não tem razão para crer que é. Ele crê que o presidente está em Nova York e acerta. O que dizem internalista e confiabilista?",
+    "opcoes": [
+     "O internalista diz que sim, pela certeza que Norman sente; o confiabilista, que não.",
+     "O confiabilista tende a dizer que sim; o internalista, que não, sem razões acessíveis.",
+     "Ambos dizem que sim, porque a crença dele é verdadeira e nasce de uma faculdade confiável.",
+     "Ambos dizem que ele nem chega a ter crença, só um palpite sem convicção."
+    ],
+    "certa": 1,
+    "explica": "Para o confiabilista basta a origem confiável, e Norman a tem. O internalista usa o caso justamente como objeção, porque Norman não tem acesso a nenhuma razão.",
+    "passo": "fil-epistemologia-4"
+   },
+   {
+    "q": "Uma criança aprende com o professor que a Terra gira em torno do Sol, sem conferir. Por que o reducionista sobre testemunho tem dificuldade com o caso?",
+    "opcoes": [
+     "Porque a afirmação é falsa, e o reducionista só trata de testemunhos verdadeiros.",
+     "Porque ela não tem como checar o professor por conta própria e, mesmo assim, parece saber.",
+     "Porque ela confia sem razão contrária, e é só isso que o reducionismo exige para confiar.",
+     "Porque o testemunho nunca dá conhecimento, e o reducionista teria de negar tudo isso."
+    ],
+    "certa": 1,
+    "explica": "O reducionista exige razões independentes para confiar, e a criança não as tem. Confiar salvo razão contrária é a tese do antirreducionista.",
+    "passo": "fil-epistemologia-5"
+   },
+   {
+    "q": "Como o contextualista explica que o cético pareça ter razão?",
+    "opcoes": [
+     "A palavra 'mão' muda de sentido na conversa do cético, e por isso ele parece ter razão.",
+     "O cético eleva o padrão de 'saber', e nesse contexto 'não sei' é verdade.",
+     "O cético erra, e sabemos que temos mãos em qualquer contexto, até no do cético.",
+     "O cético tem razão, e nunca sabemos nada, em contexto algum, nem no dia a dia."
+    ],
+    "certa": 1,
+    "explica": "O que varia é o padrão associado a 'saber', não o sentido de 'mão'. Assim o contextualista dá parte de razão a cada lado, sem dizer que o cético acerta sempre.",
+    "passo": "fil-epistemologia-6"
+   },
+   {
+    "q": "Um paciente perde por completo as memórias e o caráter, mas o organismo continua vivo. Quem diria que a mesma pessoa continua?",
+    "opcoes": [
+     "O animalista, para quem somos organismos humanos.",
+     "O teórico da continuidade psicológica, que olha para memória e caráter.",
+     "Quem define a identidade pessoal pela memória, como Locke.",
+     "Ninguém; todas as teorias dizem que a pessoa deixou de existir."
+    ],
+    "certa": 0,
+    "explica": "Para o animalista, persistir é o organismo continuar vivo, com ou sem psicologia. O critério psicológico e o da memória diriam que a pessoa deixou de existir.",
+    "passo": "fil-epistemologia-7"
+   },
+   {
+    "q": "Por que, para muitos, o acaso nos neurônios não ajudaria a liberdade?",
+    "opcoes": [
+     "Porque o acaso não existe na natureza, e a física é inteiramente determinista.",
+     "Porque o que acontece por acaso também não está sob o controle do agente.",
+     "Porque o próprio acaso é determinado por causas que ainda não conhecemos.",
+     "Porque a liberdade é compatível com o determinismo, e por isso o acaso não importa."
+    ],
+    "certa": 1,
+    "explica": "Tirar o determinismo e pôr o acaso troca uma ameaça por outra: o que é aleatório não é feito por mim. A quarta opção é uma tese compatibilista, não uma razão contra o acaso.",
+    "passo": "fil-epistemologia-9"
+   },
+   {
+    "q": "'Eu poderia ter nascido em outro país' é verdadeiro. Na análise por mundos possíveis, o que torna isso verdadeiro?",
+    "opcoes": [
+     "Que todos os mundos possíveis são iguais a este, em que nasci aqui.",
+     "Que a palavra 'país' não contém nenhuma contradição interna.",
+     "Que há ao menos um mundo possível em que eu nasci em outro país.",
+     "Que eu de fato nasci em outro país, embora não me lembre disso."
+    ],
+    "certa": 2,
+    "explica": "Possível é o que vale em algum mundo possível, e necessário o que vale em todos. Se todos os mundos fossem iguais ao atual, nada seria contingente.",
+    "passo": "fil-epistemologia-10"
+   }
+  ]
+ },
+ "fil-ciencia": {
+  "cartas": [
+   {
+    "f": "Indutivismo ingênuo",
+    "v": "A ciência começa pela observação sem preconceitos, generaliza em leis por indução e deduz delas previsões e explicações.",
+    "passo": "fil-ciencia-1"
+   },
+   {
+    "f": "Quando o indutivista aceita generalizar",
+    "v": "Com muitas observações, feitas em condições variadas, e nenhuma que contradiga a lei.",
+    "passo": "fil-ciencia-1"
+   },
+   {
+    "f": "O problema da indução",
+    "v": "Nenhum número finito de casos garante uma lei universal. Justificar a indução pelo seu sucesso passado é usar indução, em círculo.",
+    "passo": "fil-ciencia-2"
+   },
+   {
+    "f": "Carga teórica da observação",
+    "v": "O que se observa e como se descreve já depende de teorias e conhecimentos prévios. Dois observadores com formações diferentes podem ver coisas diferentes.",
+    "passo": "fil-ciencia-2"
+   },
+   {
+    "f": "Falseabilidade",
+    "v": "Uma teoria é científica se alguma observação possível pode refutá-la. Quanto mais ela proíbe, melhor.",
+    "passo": "fil-ciencia-3"
+   },
+   {
+    "f": "A assimetria de Popper",
+    "v": "Nenhum número de cisnes brancos prova que todos os cisnes são brancos, mas um cisne negro refuta a lei.",
+    "passo": "fil-ciencia-3"
+   },
+   {
+    "f": "O problema das hipóteses auxiliares",
+    "v": "Uma previsão sai da teoria junto com hipóteses auxiliares e condições iniciais. Se ela falha, a lógica não diz qual peça culpar.",
+    "passo": "fil-ciencia-4"
+   },
+   {
+    "f": "Núcleo duro e cinturão protetor",
+    "v": "O núcleo duro fica intocado por decisão metodológica. O cinturão de hipóteses auxiliares é ajustado para absorver as anomalias.",
+    "passo": "fil-ciencia-5"
+   },
+   {
+    "f": "Programa progressivo x degenerativo",
+    "v": "Progressivo quando prevê fatos novos que depois se confirmam. Degenerativo quando só se ajusta aos fatos depois que eles aparecem.",
+    "passo": "fil-ciencia-5"
+   },
+   {
+    "f": "Ciência normal",
+    "v": "Trabalho dentro de um paradigma aceito, resolvendo quebra-cabeças que ele define. O fracasso é atribuído ao cientista, não ao paradigma.",
+    "passo": "fil-ciencia-6"
+   },
+   {
+    "f": "Crise e revolução",
+    "v": "Anomalias que resistem levam à crise e à proliferação de alternativas. A troca de paradigma lembra uma conversão e não se decide só por lógica e experimento.",
+    "passo": "fil-ciencia-7"
+   },
+   {
+    "f": "Incomensurabilidade",
+    "v": "Paradigmas rivais diferem nos problemas, nos padrões e no sentido dos termos. Não há medida neutra que os compare ponto a ponto.",
+    "passo": "fil-ciencia-8"
+   },
+   {
+    "f": "O anarquismo de Feyerabend",
+    "v": "Nenhuma regra de método valeu sempre na história da ciência. O único princípio que não inibe o progresso é 'tudo vale'.",
+    "passo": "fil-ciencia-9"
+   },
+   {
+    "f": "Realismo x instrumentalismo",
+    "v": "O realista diz que as teorias pretendem descrever o mundo, inclusive o inobservável. O instrumentalista as vê como ferramentas para prever observações.",
+    "passo": "fil-ciencia-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Segundo o indutivista ingênuo, qual é a ordem do trabalho científico?",
+    "opcoes": [
+     "Observação, generalização por indução, dedução de previsões.",
+     "Dedução a partir de axiomas evidentes, depois teste por observação.",
+     "Paradigma aceito, resolução de quebra-cabeças, acúmulo de anomalias.",
+     "Hipótese ousada, tentativa de refutação, eliminação da que falhar."
+    ],
+    "certa": 0,
+    "explica": "Para o indutivista, tudo começa nos fatos observados e as leis vêm depois. A sequência de hipótese e refutação é a de Popper, que critica exatamente isso.",
+    "passo": "fil-ciencia-1"
+   },
+   {
+    "q": "Um leigo e um médico olham a mesma radiografia. O médico vê um tumor; o leigo, manchas. O que o caso ilustra?",
+    "opcoes": [
+     "Que o médico tem olhos melhores, e o leigo vê a imagem com menos nitidez.",
+     "Que a indução é válida, pois o médico generalizou a partir de muitos casos.",
+     "Que o que se observa depende de conhecimento e teoria anteriores.",
+     "Que a observação é sempre enganosa e não serve de base para a ciência."
+    ],
+    "certa": 2,
+    "explica": "Os dois recebem a mesma imagem na retina, mas só um tem o saber que permite ver o tumor. Não se segue que a observação engane sempre, só que ela não é neutra.",
+    "passo": "fil-ciencia-2"
+   },
+   {
+    "q": "Por que, para Popper, 'amanhã vai chover ou não vai chover aqui' é ruim como hipótese científica?",
+    "opcoes": [
+     "Porque usa termos vagos, como 'chover', sem definir quanta água.",
+     "Porque é falsa, já que o tempo de amanhã ainda não está decidido.",
+     "Porque nenhuma observação possível a refuta: ela não diz nada.",
+     "Porque não pode ser confirmada por nenhuma observação feita hoje."
+    ],
+    "certa": 2,
+    "explica": "Uma hipótese informa na medida em que proíbe algo, e esta não proíbe nada. Ela é confirmada por qualquer tempo que faça, então o problema não é falta de confirmação.",
+    "passo": "fil-ciencia-3"
+   },
+   {
+    "q": "Uma previsão de uma teoria falha num experimento. Por que não se pode concluir de imediato que a teoria é falsa?",
+    "opcoes": [
+     "Porque a indução a partir dos acertos anteriores justifica a teoria acima do experimento.",
+     "Porque uma teoria bem confirmada não pode ser falsa, e um único caso não pesa contra ela.",
+     "Porque experimentos nunca falham de verdade, e o erro está sempre na leitura do aparelho.",
+     "Porque a previsão também dependia de hipóteses auxiliares, e qualquer uma pode ter falhado."
+    ],
+    "certa": 3,
+    "explica": "O que se testa é um conjunto de premissas, e a falha atinge o conjunto. A lógica não indica qual peça abandonar, e por isso a refutação nunca é conclusiva.",
+    "passo": "fil-ciencia-4"
+   },
+   {
+    "q": "Pela teoria copernicana, Vênus deveria mudar muito de tamanho aparente, e a olho nu isso não se via. O que o caso mostra contra o falsificacionismo ingênuo?",
+    "opcoes": [
+     "Que a observação a olho nu é confiável, e a teoria deveria ter sido abandonada.",
+     "Que Copérnico usou indução a partir de muitas observações, e não hipóteses ousadas.",
+     "Que boa ciência resistiu a uma refutação aparente, desfeita depois pelo telescópio.",
+     "Que a teoria copernicana era infalseável, e por isso nenhuma observação a ameaçava."
+    ],
+    "certa": 2,
+    "explica": "Se tivessem seguido a regra de abandonar a teoria refutada, teriam descartado Copérnico. A teoria era falseável, tanto que parecia refutada.",
+    "passo": "fil-ciencia-4"
+   },
+   {
+    "q": "Quando um programa de pesquisa é degenerativo, para Lakatos?",
+    "opcoes": [
+     "Quando o núcleo duro é refutado por um experimento crucial e decisivo.",
+     "Quando só se ajusta a fatos já conhecidos e não prevê fatos novos.",
+     "Quando altera seu cinturão protetor para acomodar uma anomalia qualquer.",
+     "Quando aparece qualquer anomalia que ele ainda não consegue explicar."
+    ],
+    "certa": 1,
+    "explica": "Ajustar o cinturão é normal; o que conta é se os ajustes levam a previsões novas confirmadas. Todo programa vive cercado de anomalias, então ter anomalias não basta.",
+    "passo": "fil-ciencia-5"
+   },
+   {
+    "q": "Na ciência normal, um cientista não consegue resolver um quebra-cabeça. Para Kuhn, quem leva a culpa?",
+    "opcoes": [
+     "O paradigma, que fica refutado pelo fracasso.",
+     "O cientista, não o paradigma.",
+     "A comunidade inteira, que escolheu mal o problema.",
+     "O instrumento de medida, que deve ser trocado."
+    ],
+    "certa": 1,
+    "explica": "Na ciência normal o paradigma não está em teste; quem é testado é a habilidade do cientista. Só anomalias persistentes, numa crise, põem o paradigma em questão.",
+    "passo": "fil-ciencia-6"
+   },
+   {
+    "q": "O que Kuhn quer dizer com 'depois de uma revolução, os cientistas trabalham em outro mundo'?",
+    "opcoes": [
+     "Que a nova teoria fica incompreensível para todos os que aprenderam a antiga.",
+     "Que a realidade física muda junto com a teoria, e os objetos passam a ser outros.",
+     "Que mudam o que se vê, os problemas e o sentido dos termos, sem medida neutra.",
+     "Que eles passam a trabalhar em outras instituições, com outros colegas e laboratórios."
+    ],
+    "certa": 2,
+    "explica": "A mudança está no modo de ver e de classificar, não nos objetos físicos em si. Os cientistas podem aprender o novo paradigma, então ele não é incompreensível.",
+    "passo": "fil-ciencia-8"
+   },
+   {
+    "q": "Como Chalmers apresenta a posição de Feyerabend?",
+    "opcoes": [
+     "Nenhuma regra de método valeu sempre, e qualquer uma teria barrado algum avanço.",
+     "A ciência é a única forma racional de conhecimento, e seu método deve ser seguido.",
+     "O falsificacionismo é o método correto, desde que aplicado com mais tolerância.",
+     "A ciência progride por acumulação de fatos, e as revoluções são só aparentes."
+    ],
+    "certa": 0,
+    "explica": "Feyerabend mostra episódios em que grandes avanços violaram as regras propostas pelos metodólogos. Ele nega justamente que a ciência tenha um privilégio garantido sobre outras formas de saber.",
+    "passo": "fil-ciencia-9"
+   },
+   {
+    "q": "Um físico diz: 'Elétrons talvez não existam; a teoria vale porque prevê bem o que os aparelhos mostram.' Que posição ele adota?",
+    "opcoes": [
+     "Falsificacionismo.",
+     "Realismo científico.",
+     "Instrumentalismo.",
+     "Indutivismo ingênuo."
+    ],
+    "certa": 2,
+    "explica": "Ele avalia a teoria só pelo sucesso nas previsões e não se compromete com o inobservável. O realista diria que o sucesso é razão para crer que os elétrons existem.",
+    "passo": "fil-ciencia-10"
+   }
+  ]
+ },
+ "fil-analitica": {
+  "cartas": [
+   {
+    "f": "Função e argumento",
+    "v": "Frege analisa 'César conquistou a Gália' como uma função, '( ) conquistou a Gália', aplicada a um argumento, César. Isso substitui a análise em sujeito e predicado.",
+    "passo": "fil-analitica-1"
+   },
+   {
+    "f": "Conceito para Frege",
+    "v": "Uma função cujo valor é sempre um valor de verdade. 'x é planeta' dá o Verdadeiro para Marte e o Falso para a Lua.",
+    "passo": "fil-analitica-1"
+   },
+   {
+    "f": "Conceito e objeto",
+    "v": "Objetos saturam as funções; conceitos são insaturados. Por isso 'o conceito cavalo', como expressão saturada, designa um objeto, não um conceito.",
+    "passo": "fil-analitica-1"
+   },
+   {
+    "f": "Sentido e referência",
+    "v": "A referência é o objeto designado; o sentido é o modo como ele é apresentado. 'Estrela da manhã' e 'estrela da tarde' têm a mesma referência e sentidos diferentes.",
+    "passo": "fil-analitica-2"
+   },
+   {
+    "f": "Sentido e referência de uma sentença",
+    "v": "A referência de uma sentença é seu valor de verdade. O sentido é o pensamento que ela exprime.",
+    "passo": "fil-analitica-2"
+   },
+   {
+    "f": "'O atual rei da França é calvo' em Russell",
+    "v": "Existe um, e só um, rei da França, e ele é calvo. Como não existe, a sentença é falsa.",
+    "passo": "fil-analitica-3"
+   },
+   {
+    "f": "Escopo da negação",
+    "v": "'O rei da França não é calvo' tem duas leituras: há um único rei e ele não é calvo (falsa), ou não é o caso que haja um único rei calvo (verdadeira).",
+    "passo": "fil-analitica-3"
+   },
+   {
+    "f": "Familiaridade x descrição",
+    "v": "Conhecemos por familiaridade os dados dos sentidos e os universais. Pessoas e coisas físicas, só por descrição.",
+    "passo": "fil-analitica-4"
+   },
+   {
+    "f": "Uso referencial x atributivo",
+    "v": "Atributivo: 'o assassino de Smith é louco', seja quem for. Referencial: uso a descrição para falar de alguém que tenho em vista, mesmo que ela não se aplique a ele.",
+    "passo": "fil-analitica-5"
+   },
+   {
+    "f": "Descrição incompleta",
+    "v": "'A mesa está coberta de livros' não implica que só existe uma mesa no universo. É um problema para a cláusula de unicidade de Russell.",
+    "passo": "fil-analitica-5"
+   },
+   {
+    "f": "O mundo no Tractatus",
+    "v": "O mundo é a totalidade dos fatos, não das coisas. Fatos atômicos são combinações de objetos simples.",
+    "passo": "fil-analitica-6"
+   },
+   {
+    "f": "Teoria pictórica",
+    "v": "A proposição figura um fato possível por compartilhar com ele uma forma lógica. Essa forma pode ser mostrada, mas não dita.",
+    "passo": "fil-analitica-7"
+   },
+   {
+    "f": "Tautologia no Tractatus",
+    "v": "É verdadeira para quaisquer valores das proposições elementares e por isso não diz nada sobre o mundo. Ela mostra a forma lógica.",
+    "passo": "fil-analitica-8"
+   },
+   {
+    "f": "A escada",
+    "v": "Quem entende o Tractatus reconhece suas proposições como contrassensos e as abandona, como uma escada depois de subir.",
+    "passo": "fil-analitica-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Por que 'a estrela da manhã é a estrela da tarde' é informativa, e 'a estrela da manhã é a estrela da manhã' não?",
+    "opcoes": [
+     "Porque os dois nomes têm referências diferentes, que um astrônomo identificou.",
+     "Porque a primeira é falsa, e só uma sentença falsa pode nos surpreender.",
+     "Porque a primeira fala dos nomes e a segunda, do astro que eles designam.",
+     "Porque os nomes têm a mesma referência e sentidos diferentes."
+    ],
+    "certa": 3,
+    "explica": "As duas falam de Vênus, mas por modos de apresentação diferentes. Tratar a identidade como relação entre palavras foi a solução que Frege abandonou, porque a identidade informativa é sobre o astro.",
+    "passo": "fil-analitica-2"
+   },
+   {
+    "q": "Em 'todo homem é mortal', o que muda com a análise de Frege em relação à de sujeito e predicado?",
+    "opcoes": [
+     "Nada muda, e Frege mantém a análise aristotélica de sujeito e predicado.",
+     "'Todo homem' passa a ser um nome próprio de uma classe de objetos.",
+     "A frase passa a ser analítica, porque 'mortal' está contido em 'homem'.",
+     "Não há sujeito 'todo homem': é um quantificador ligando dois conceitos."
+    ],
+    "certa": 3,
+    "explica": "Na análise por funções, 'todo' liga uma variável e a frase fala de dois conceitos. Tratar 'todo homem' como nome seria repetir a forma gramatical que Frege recusa.",
+    "passo": "fil-analitica-1"
+   },
+   {
+    "q": "Sally crê que Mark Twain é um grande escritor, mas não crê que Samuel Clemens seja. Como Frege explica isso?",
+    "opcoes": [
+     "A crença de Sally é sobre as palavras, e não sobre a pessoa que elas nomeiam.",
+     "Em contextos de crença os nomes referem seus sentidos, que aqui diferem.",
+     "Os dois nomes têm referências diferentes, um para o escritor, outro para o homem.",
+     "Sally tem crenças contraditórias sobre a mesma pessoa e é irracional."
+    ],
+    "certa": 1,
+    "explica": "Em discurso indireto a referência passa a ser o sentido, e por isso trocar nomes de mesma referência pode mudar o valor de verdade. Os nomes referem a mesma pessoa no uso comum, e Sally não se contradiz, pois ignora a identidade.",
+    "passo": "fil-analitica-2"
+   },
+   {
+    "q": "Na teoria de Russell, qual é o valor de verdade de 'o atual rei da França é calvo'?",
+    "opcoes": [
+     "Sem sentido, porque uma frase sobre o que não existe não diz nada.",
+     "Verdadeira, porque nada do que se sabe sobre a França a refuta.",
+     "Nem verdadeira nem falsa, porque a descrição não tem referente.",
+     "Falsa, porque afirma que há um único rei da França."
+    ],
+    "certa": 3,
+    "explica": "A sentença contém uma afirmação de existência, que é falsa. Dizer que não é verdadeira nem falsa é a resposta associada a Frege e a Strawson, que Russell recusa.",
+    "passo": "fil-analitica-3"
+   },
+   {
+    "q": "Para Russell, quando digo 'Bismarck foi astuto', com o que tenho familiaridade?",
+    "opcoes": [
+     "Com a proposição inteira sobre Bismarck, que é um objeto do pensamento.",
+     "Com Bismarck em pessoa, de quem a frase fala diretamente.",
+     "Com os dados dos sentidos e universais da descrição, não com Bismarck.",
+     "Com nada, e por isso a frase sobre Bismarck não tem sentido para mim."
+    ],
+    "certa": 2,
+    "explica": "Toda proposição que entendo tem de ser composta de elementos com que tenho familiaridade. Bismarck não é um deles para mim, então entra só pela descrição.",
+    "passo": "fil-analitica-4"
+   },
+   {
+    "q": "Numa festa, alguém diz 'o homem bebendo martíni é filósofo', mas o homem bebe água. Ainda assim parece ter dito algo verdadeiro dele. O que o caso mostra?",
+    "opcoes": [
+     "Que há um uso referencial, em que se fala de alguém mesmo se a descrição falha.",
+     "Que descrições definidas são nomes próprios disfarçados, como 'Aristóteles'.",
+     "Que a frase não é verdadeira nem falsa, porque ninguém ali bebe martíni.",
+     "Que a teoria de Russell acerta todos os usos, já que a frase é mesmo falsa."
+    ],
+    "certa": 0,
+    "explica": "Pela análise de Russell a frase seria falsa, mas o falante conseguiu falar daquele homem. A descrição funcionou como meio de apontar, não como condição a satisfazer.",
+    "passo": "fil-analitica-5"
+   },
+   {
+    "q": "Por que o mundo, no Tractatus, é a totalidade dos fatos e não das coisas?",
+    "opcoes": [
+     "Porque as coisas não existem, e só os fatos são reais no Tractatus.",
+     "Porque o mundo é a totalidade das proposições verdadeiras sobre ele.",
+     "Porque os fatos são coisas complexas, feitas de coisas mais simples.",
+     "Porque uma lista de coisas não diz como elas estão combinadas."
+    ],
+    "certa": 3,
+    "explica": "As mesmas coisas podem estar combinadas de vários modos, e o mundo é um desses modos. Fatos não são coisas maiores: são combinações de objetos.",
+    "passo": "fil-analitica-6"
+   },
+   {
+    "q": "Por que, no Tractatus, a forma lógica não pode ser dita?",
+    "opcoes": [
+     "Porque é empírica, e varia conforme os fatos que se queira descrever.",
+     "Porque só a ética poderia dizê-la, e a ética não se pode dizer.",
+     "Porque é desconhecida, e só uma lógica mais avançada poderia descobri-la.",
+     "Porque toda figuração já a pressupõe, e não se pode figurá-la de fora."
+    ],
+    "certa": 3,
+    "explica": "Para dizer a forma lógica seria preciso sair da lógica, o que é impossível; ela se mostra nas proposições. Não é desconhecida: é vista, mas não enunciada.",
+    "passo": "fil-analitica-7"
+   },
+   {
+    "q": "'Chove ou não chove.' O que o Tractatus diz dessa proposição?",
+    "opcoes": [
+     "Que é um contrassenso, como as frases da ética e da estética.",
+     "Que é a proposição elementar mais simples de todas as do Tractatus.",
+     "Que é tautologia: verdadeira em todas as possibilidades, sem dizer nada.",
+     "Que é uma verdade empírica muito geral, confirmada em todo lugar e em todo tempo."
+    ],
+    "certa": 2,
+    "explica": "A tautologia é vazia de sentido, mas não é contrassenso: faz parte do simbolismo e mostra a lógica. Contrassenso são as tentativas de dizer o que só se mostra, como na ética.",
+    "passo": "fil-analitica-8"
+   },
+   {
+    "q": "Se as próprias proposições do Tractatus são contrassensos, como podem ter servido?",
+    "opcoes": [
+     "Como verdades da ciência natural sobre a linguagem.",
+     "Não serviram, e o livro deve ser esquecido por inteiro.",
+     "Como uma escada, que se abandona depois de subir.",
+     "Como tautologias, que mostram a lógica sem dizer nada."
+    ],
+    "certa": 2,
+    "explica": "O livro elucida ao levar o leitor a reconhecer seus próprios contrassensos. A escada é abandonada depois de usada, não antes, então o livro não foi inútil.",
+    "passo": "fil-analitica-9"
+   }
+  ]
+ },
+ "fil-continental": {
+  "cartas": [
+   {
+    "f": "Reconhecimento em Hegel",
+    "v": "A consciência de si só se confirma sendo reconhecida por outra consciência de si. Daí a luta de vida e morte.",
+    "passo": "fil-continental-1"
+   },
+   {
+    "f": "Senhor e escravo",
+    "v": "O senhor vence, mas depende do reconhecimento de quem não reconhece como igual. O escravo, pelo medo e pelo trabalho, chega a uma consciência de si mais independente.",
+    "passo": "fil-continental-1"
+   },
+   {
+    "f": "Bom e ruim",
+    "v": "A valoração nobre: 'bom' é primeiro a afirmação de si. 'Ruim' vem depois, para os de baixo, quase sem ódio.",
+    "passo": "fil-continental-2"
+   },
+   {
+    "f": "Bom e mau",
+    "v": "A valoração escrava, nascida do ressentimento: 'mau' é o conceito primeiro, aplicado ao nobre, e 'bom' é só o seu contrário.",
+    "passo": "fil-continental-2"
+   },
+   {
+    "f": "A revolta escrava na moral",
+    "v": "Começa quando o ressentimento se torna criador e gera valores. Seu ato primeiro é dizer não ao que é de fora.",
+    "passo": "fil-continental-2"
+   },
+   {
+    "f": "A origem da culpa",
+    "v": "Nietzsche liga a culpa à dívida: na relação entre credor e devedor, a dor do devedor paga a dívida.",
+    "passo": "fil-continental-3"
+   },
+   {
+    "f": "Má consciência",
+    "v": "A interiorização dos instintos: impedidos pela sociedade de se descarregar fora, eles se voltam contra o próprio homem.",
+    "passo": "fil-continental-3"
+   },
+   {
+    "f": "O ideal ascético",
+    "v": "Dá um sentido ao sofrimento, e o homem prefere querer o nada a nada querer. Quem o administra é o sacerdote.",
+    "passo": "fil-continental-4"
+   },
+   {
+    "f": "Intencionalidade",
+    "v": "Toda consciência é consciência de algo. Os atos mentais se dirigem a objetos.",
+    "passo": "fil-continental-5"
+   },
+   {
+    "f": "Epoché",
+    "v": "Suspender a crença na existência do mundo, sem negá-la, para descrever como as coisas aparecem à consciência.",
+    "passo": "fil-continental-5"
+   },
+   {
+    "f": "O utensílio à mão",
+    "v": "O martelo é primeiro usado, não observado. Só quando quebra ele aparece como coisa simplesmente dada.",
+    "passo": "fil-continental-6"
+   },
+   {
+    "f": "A gente",
+    "v": "O modo impessoal de existir: faço o que 'se' faz. É o modo como o Dasein está quase sempre no cotidiano.",
+    "passo": "fil-continental-6"
+   },
+   {
+    "f": "A existência precede a essência",
+    "v": "Não há natureza humana dada antes. O ser humano primeiro existe e depois se define pelo que faz.",
+    "passo": "fil-continental-8"
+   },
+   {
+    "f": "Má-fé",
+    "v": "Mentir para si mesmo sobre a própria liberdade, tratando-se como coisa ou fingindo não poder escolher.",
+    "passo": "fil-continental-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Por que, em Hegel, a vitória do senhor é vazia?",
+    "opcoes": [
+     "Porque o escravo passa a reconhecê-lo como igual, e ele perde o domínio.",
+     "Porque é reconhecido por quem ele não reconhece como igual.",
+     "Porque ele morre na luta, e um morto não pode ser reconhecido.",
+     "Porque ele trabalha mais que o escravo para manter sua posição."
+    ],
+    "certa": 1,
+    "explica": "O reconhecimento só vale se vier de alguém reconhecido como consciência livre, e o escravo foi reduzido a coisa. Se o escravo o reconhecesse como igual, a relação de dominação já não existiria.",
+    "passo": "fil-continental-1"
+   },
+   {
+    "q": "Qual é a diferença entre 'ruim' na moral nobre e 'mau' na moral escrava?",
+    "opcoes": [
+     "São sinônimos, e só mudou a língua em que os povos falavam de valores.",
+     "'Ruim' deriva do 'bom' que o nobre afirma de si; 'mau' vem primeiro, do ressentimento.",
+     "'Ruim' é a palavra de quem sofre a dominação; 'mau', a de quem domina os outros.",
+     "Nos dois casos o conceito negativo vem primeiro, e o positivo é só derivado dele, depois."
+    ],
+    "certa": 1,
+    "explica": "Na moral nobre o positivo vem primeiro e o negativo é um reflexo pálido; na escrava é o contrário. A terceira opção inverte quem usa cada palavra.",
+    "passo": "fil-continental-2"
+   },
+   {
+    "q": "Como Nietzsche explica a origem da culpa na segunda dissertação?",
+    "opcoes": [
+     "Como medo da punição do Estado, que se interioriza com o tempo.",
+     "Como um sentimento inato, posto por Deus em todo ser humano.",
+     "Pela dívida: entre credor e devedor, a dor paga o que se deve.",
+     "Como obra da razão, que reconhece o dever e se acusa por violá-lo."
+    ],
+    "certa": 2,
+    "explica": "A genealogia procura uma origem histórica e material, não um dado moral eterno. O castigo, diz Nietzsche, não produz o sentimento de culpa; ele vem da relação de dívida.",
+    "passo": "fil-continental-3"
+   },
+   {
+    "q": "Por que o ideal ascético teve tanto poder, segundo a terceira dissertação?",
+    "opcoes": [
+     "Porque deu sentido ao sofrimento: melhor querer o nada que nada querer.",
+     "Porque trouxe prazer aos fiéis, que gostavam da renúncia que praticavam.",
+     "Porque foi imposto pela força dos nobres aos fracos, para mantê-los dóceis.",
+     "Porque é verdadeiro, e os homens reconheceram nele o que de fato vale."
+    ],
+    "certa": 0,
+    "explica": "O que o homem não suporta é o sofrimento sem sentido, e o ideal ascético lhe dá uma interpretação. Ele é obra do sacerdote, não dos nobres.",
+    "passo": "fil-continental-4"
+   },
+   {
+    "q": "O que a epoché de Husserl faz com a crença na existência do mundo?",
+    "opcoes": [
+     "Nega que o mundo exista, como faz a dúvida radical de Descartes.",
+     "Troca o mundo vivido pelo mundo descrito pela ciência natural.",
+     "Prova que o mundo existe, a partir da evidência da consciência.",
+     "Suspende a crença, sem negá-la, para descrever o que aparece."
+    ],
+    "certa": 3,
+    "explica": "A epoché não é dúvida cartesiana nem negação: só deixa de usar a tese da existência. A ciência natural também fica entre parênteses, então não ocupa o lugar do mundo.",
+    "passo": "fil-continental-5"
+   },
+   {
+    "q": "Ao martelar, o carpinteiro não presta atenção ao martelo; quando o martelo quebra, passa a vê-lo como objeto. O que Heidegger tira disso?",
+    "opcoes": [
+     "Que lidamos com as coisas primeiro usando-as, não observando-as como objetos.",
+     "Que os objetos só passam a existir quando quebram e chamam nossa atenção.",
+     "Que o martelo é, no fundo, só uma ideia na mente de quem o usa.",
+     "Que o carpinteiro é um sujeito separado do mundo, que só depois o conhece."
+    ],
+    "certa": 0,
+    "explica": "O modo à mão vem antes do modo simplesmente dado, que aparece quando o uso falha. A quebra revela o objeto, mas não o cria.",
+    "passo": "fil-continental-6"
+   },
+   {
+    "q": "Por que a morte é, para Heidegger, a possibilidade mais própria do Dasein?",
+    "opcoes": [
+     "Porque é o fim biológico do organismo, que a ciência pode descrever.",
+     "Porque 'a gente' fala dela todos os dias e assim a torna familiar a todos.",
+     "Porque ninguém pode morrer por mim, e encará-la me tira da 'gente'.",
+     "Porque a morte dos outros nos ensina por inteiro o que é morrer."
+    ],
+    "certa": 2,
+    "explica": "A morte é intransferível e me individualiza. A morte dos outros é vivida de fora e não me dá a minha; e 'a gente' fala da morte justamente para fugir dela.",
+    "passo": "fil-continental-7"
+   },
+   {
+    "q": "Um jovem pede a Sartre um conselho: ficar com a mãe ou lutar na Resistência. O que o exemplo mostra?",
+    "opcoes": [
+     "Que a moral cristã resolve o caso, pois manda amar o próximo e honrar a mãe.",
+     "Que ele deve seguir o sentimento mais forte, que mostra o que de fato quer.",
+     "Que a escolha é indiferente, porque nenhuma das duas tem valor em si.",
+     "Que nenhuma moral pronta decide por ele, e ele responde pela escolha."
+    ],
+    "certa": 3,
+    "explica": "As morais disponíveis dão razões para os dois lados, e é ele quem tem de decidir. O sentimento não resolve, porque para Sartre ele mesmo se constitui pelos atos que fazemos.",
+    "passo": "fil-continental-8"
+   },
+   {
+    "q": "O garçom que exagera os gestos de garçom é exemplo de má-fé. Por quê?",
+    "opcoes": [
+     "Porque odeia o trabalho e finge gostar dele para não ser demitido.",
+     "Porque mente aos clientes sobre o que pensa deles enquanto os serve.",
+     "Porque se representa como se fosse uma coisa, negando que é livre.",
+     "Porque trabalha mal, e exagera os gestos para esconder a falta de habilidade."
+    ],
+    "certa": 2,
+    "explica": "Ele tenta ser garçom como o tinteiro é tinteiro, fugindo da liberdade. A mentira da má-fé é para si mesmo, não para os clientes.",
+    "passo": "fil-continental-9"
+   },
+   {
+    "q": "O que é a atenção, central na ética de Simone Weil?",
+    "opcoes": [
+     "O cálculo cuidadoso das consequências de uma ação para os outros.",
+     "A observação científica e paciente do mundo natural e do trabalho.",
+     "A concentração da vontade para vencer na competição do trabalho.",
+     "Suspender o próprio pensamento para acolher a realidade de quem sofre."
+    ],
+    "certa": 3,
+    "explica": "A atenção esvazia o eu para deixar o outro aparecer como ele é. Não é esforço voltado a um resultado, e por isso não se confunde com cálculo de consequências.",
+    "passo": "fil-continental-10"
+   }
+  ]
+ },
+ "fil-estetica": {
+  "cartas": [
+   {
+    "f": "A imitação no livro X da República",
+    "v": "O pintor imita a cama do marceneiro, que imita a Forma da cama. A arte imitativa fica a três graus da verdade.",
+    "passo": "fil-estetica-1"
+   },
+   {
+    "f": "Por que a poesia corrompe, para Platão",
+    "v": "Ela alimenta as paixões, a parte irracional da alma, em vez de submetê-las à razão.",
+    "passo": "fil-estetica-1"
+   },
+   {
+    "f": "A imitação em Aristóteles",
+    "v": "Imitar é natural ao ser humano desde a infância. Aprendemos com as imitações e temos prazer nelas, mesmo de coisas feias.",
+    "passo": "fil-estetica-2"
+   },
+   {
+    "f": "Definição de tragédia",
+    "v": "Imitação de uma ação séria e completa, em linguagem ornamentada, encenada e não narrada, que pela piedade e pelo medo realiza a catarse dessas emoções.",
+    "passo": "fil-estetica-2"
+   },
+   {
+    "f": "Poesia x história",
+    "v": "A história diz o que aconteceu; a poesia, o que poderia acontecer. Por isso a poesia é mais filosófica: trata do universal.",
+    "passo": "fil-estetica-2"
+   },
+   {
+    "f": "O verdadeiro juiz em Hume",
+    "v": "Tem delicadeza de sentimento, prática, comparação, ausência de preconceito e bom senso. O veredito conjunto desses juízes é o padrão do gosto.",
+    "passo": "fil-estetica-3"
+   },
+   {
+    "f": "Desinteresse",
+    "v": "O belo agrada sem que nos importe a existência do objeto. O agradável e o bom, ao contrário, envolvem interesse.",
+    "passo": "fil-estetica-4"
+   },
+   {
+    "f": "Universalidade sem conceito",
+    "v": "O juízo de gosto exige o acordo de todos, mas não se apoia em conceito. Vem do livre jogo da imaginação e do entendimento, que todos têm.",
+    "passo": "fil-estetica-4"
+   },
+   {
+    "f": "Sublime matemático x dinâmico",
+    "v": "O matemático surge diante do que é grande demais para a imaginação abarcar; o dinâmico, diante do poder da natureza visto em segurança. Nos dois, a razão se descobre superior.",
+    "passo": "fil-estetica-5"
+   },
+   {
+    "f": "Gênio",
+    "v": "O talento natural que dá a regra à arte. Suas obras são originais e exemplares, e ele não sabe explicar como as fez.",
+    "passo": "fil-estetica-5"
+   },
+   {
+    "f": "O fim da arte em Hegel",
+    "v": "A arte, em sua destinação mais alta, é coisa do passado. Já não é o modo supremo de o espírito apreender a verdade, papel que passa à filosofia.",
+    "passo": "fil-estetica-6"
+   },
+   {
+    "f": "Aura",
+    "v": "O aqui e agora único da obra, sua autenticidade. A reprodução técnica a destrói.",
+    "passo": "fil-estetica-7"
+   },
+   {
+    "f": "A dialética do esclarecimento",
+    "v": "O esclarecimento quis libertar do mito pela razão, mas, como dominação da natureza, recai em mito. E o mito já era esclarecimento.",
+    "passo": "fil-estetica-8"
+   },
+   {
+    "f": "Indústria cultural",
+    "v": "Cinema, rádio e música produzidos em série, como mercadoria. Padroniza o gosto e integra o consumidor ao sistema.",
+    "passo": "fil-estetica-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Por que, no livro X, o pintor de uma cama está mais longe da verdade que o marceneiro?",
+    "opcoes": [
+     "Porque pintar é mais difícil, e o pintor erra mais que o marceneiro.",
+     "Porque o marceneiro olha a Forma, e o pintor imita só a aparência da cama.",
+     "Porque o marceneiro conhece a Forma da cama melhor até do que o filósofo.",
+     "Porque o pintor não sabe desenhar bem, e a cama pintada sai deformada."
+    ],
+    "certa": 1,
+    "explica": "A Forma é a cama verdadeira, a do marceneiro é uma cópia, e a pintura é cópia da cópia. A falta de habilidade não é o ponto: até o melhor pintor só imita aparências.",
+    "passo": "fil-estetica-1"
+   },
+   {
+    "q": "Por que Aristóteles diz que a poesia é mais filosófica que a história?",
+    "opcoes": [
+     "Porque conta só fatos reais, e a história mistura fatos com lendas.",
+     "Porque usa versos, e o verso eleva o que se diz acima do relato comum.",
+     "Porque diz o que poderia acontecer, o universal; a história, o particular.",
+     "Porque é escrita por filósofos, que entendem as causas dos fatos."
+    ],
+    "certa": 2,
+    "explica": "O que distingue as duas não é o verso, já que se poderia pôr Heródoto em versos. A poesia mostra o que tal tipo de pessoa faria, segundo o provável ou o necessário.",
+    "passo": "fil-estetica-2"
+   },
+   {
+    "q": "Sentimos prazer ao ver a imagem bem feita de um cadáver, que ao vivo nos repugnaria. Como Aristóteles explica?",
+    "opcoes": [
+     "O prazer vem só da cor e da técnica, nunca do que é representado.",
+     "Aprender é prazeroso, e na imitação reconhecemos 'isto é aquilo'.",
+     "O cadáver imitado fica bonito, porque a arte embeleza o que imita.",
+     "A imitação nos engana, e por um momento pensamos que é real."
+    ],
+    "certa": 1,
+    "explica": "O prazer está em aprender reconhecendo o que a imagem representa. Aristóteles admite o prazer da técnica, mas só quando não conhecemos o original, então não é a explicação geral.",
+    "passo": "fil-estetica-2"
+   },
+   {
+    "q": "Se a beleza não está nas coisas, como Hume pode dizer que um juízo de gosto é melhor que outro?",
+    "opcoes": [
+     "Porque há um padrão: o veredito dos verdadeiros juízes.",
+     "Porque o gosto da maioria das pessoas sempre acaba vencendo.",
+     "Porque todo gosto é igualmente válido, e o melhor é o mais sincero.",
+     "Porque a beleza é uma propriedade objetiva, medida por regras fixas."
+    ],
+    "certa": 0,
+    "explica": "O padrão não está no objeto nem na maioria, mas no acordo dos críticos qualificados. Hume rejeita que todos os gostos se equivalham: quem iguala um autor medíocre a Milton erra.",
+    "passo": "fil-estetica-3"
+   },
+   {
+    "q": "Digo 'esta rosa é bela' e exijo que todos concordem, mas não posso provar por conceitos. O que, segundo Kant, funda essa exigência?",
+    "opcoes": [
+     "Uma regra objetiva da beleza das rosas, que vale para todas elas.",
+     "A utilidade da rosa, que serve a todos como enfeite e perfume.",
+     "O livre jogo da imaginação e do entendimento, comuns a todos.",
+     "O prazer sensorial, que é o mesmo em todos os que veem a rosa."
+    ],
+    "certa": 2,
+    "explica": "Como o prazer vem de faculdades comuns a todos, posso esperar o acordo sem conceito. O prazer sensorial é o do agradável, que é privado e não pede acordo.",
+    "passo": "fil-estetica-4"
+   },
+   {
+    "q": "Uma pessoa gosta de vinho doce, outra de vinho seco. Por que, para Kant, isso não é um juízo de gosto sobre o belo?",
+    "opcoes": [
+     "Porque as duas pessoas usam conceitos para julgar o vinho que bebem.",
+     "Porque se trata de um juízo moral sobre o que é bom beber ou não.",
+     "Porque bebidas não podem ser belas, só formas que se veem ou se ouvem.",
+     "Porque é juízo do agradável, privado, que não exige o acordo dos outros."
+    ],
+    "certa": 3,
+    "explica": "No agradável cada um tem seu gosto, e ninguém exige que os outros concordem. A diferença não está no objeto, e sim no tipo de prazer e na pretensão de validade.",
+    "passo": "fil-estetica-4"
+   },
+   {
+    "q": "Por que uma tempestade vista de um lugar seguro pode ser sublime para Kant?",
+    "opcoes": [
+     "Porque nos ameaça de fato, e o medo real é o que sentimos como sublime.",
+     "Porque é bela pela forma, como uma flor ou uma melodia bem composta.",
+     "Porque descobrimos em nós uma razão superior ao poder da natureza.",
+     "Porque é útil à agricultura, e reconhecemos nela um fim da natureza."
+    ],
+    "certa": 2,
+    "explica": "O sublime dinâmico exige estar em segurança: quem tem medo real não julga. O que se eleva é a nossa destinação racional, não a forma do objeto, que até pode ser informe.",
+    "passo": "fil-estetica-5"
+   },
+   {
+    "q": "O que Hegel quer dizer com 'a arte é coisa do passado'?",
+    "opcoes": [
+     "Que a arte agora só interessa aos historiadores e aos museus.",
+     "Que não se fará mais arte, pois os artistas já disseram tudo o que havia.",
+     "Que a arte moderna é pior que a antiga, que nunca será superada.",
+     "Que já não é a forma mais alta de apreender a verdade, papel da filosofia."
+    ],
+    "certa": 3,
+    "explica": "A tese é sobre a destinação mais alta da arte, não sobre sua produção. Hegel espera que a arte continue e se aperfeiçoe, só que já não é a necessidade suprema do espírito.",
+    "passo": "fil-estetica-6"
+   },
+   {
+    "q": "Para Benjamin, o que muda quando uma obra passa a ser reproduzida tecnicamente em massa?",
+    "opcoes": [
+     "Ela se torna objeto de culto das massas, como as estrelas do cinema.",
+     "Ela ganha mais aura, porque chega a muito mais pessoas que antes.",
+     "Ela perde a aura e passa do valor de culto ao de exposição.",
+     "Ela perde qualquer valor político e vira simples entretenimento."
+    ],
+    "certa": 2,
+    "explica": "A cópia tira a obra do seu aqui e agora e da tradição ritual. Para Benjamin a arte ganha justamente uma função política, então não a perde.",
+    "passo": "fil-estetica-7"
+   },
+   {
+    "q": "Como Benjamin e Adorno e Horkheimer divergem sobre o cinema?",
+    "opcoes": [
+     "Benjamin o condena como fim da aura; Adorno e Horkheimer o elogiam como arte popular.",
+     "Benjamin vê nele potencial emancipador; Adorno e Horkheimer, indústria cultural.",
+     "Os dois o veem como arte aurática, ligada ao culto da estrela de cinema.",
+     "Os dois o veem como meio de libertação das massas, que aprendem a criticar."
+    ],
+    "certa": 1,
+    "explica": "Benjamin aposta na recepção coletiva e crítica que o cinema permite; Adorno e Horkheimer veem nele mercadoria que molda o consumidor. A primeira opção inverte as posições.",
+    "passo": "fil-estetica-9"
+   }
+  ]
+ },
+ "fil-mente": {
+  "cartas": [
+   {
+    "f": "Dualismo de substância x de propriedade",
+    "v": "O de substância diz que a mente é uma coisa não física. O de propriedade diz que só há o cérebro, mas ele tem propriedades mentais não físicas.",
+    "passo": "fil-mente-1"
+   },
+   {
+    "f": "O problema da interação",
+    "v": "Se a mente não é física, como causa movimentos do corpo, e como o corpo causa sensações nela?",
+    "passo": "fil-mente-1"
+   },
+   {
+    "f": "Epifenomenalismo",
+    "v": "Estados mentais são causados pelo cérebro, mas não causam nada. A dor não faria ninguém tirar a mão do fogo.",
+    "passo": "fil-mente-1"
+   },
+   {
+    "f": "Behaviorismo filosófico",
+    "v": "Falar de estados mentais é falar de disposições para se comportar. Ter sede é estar disposto a beber se houver água.",
+    "passo": "fil-mente-2"
+   },
+   {
+    "f": "Por que o behaviorismo não sobreviveu",
+    "v": "A disposição depende de outros estados mentais, então a análise nunca elimina o mental. E deixa de fora o que se sente.",
+    "passo": "fil-mente-2"
+   },
+   {
+    "f": "Teoria da identidade",
+    "v": "Estados mentais são estados do cérebro, assim como o relâmpago é uma descarga elétrica. A identidade é descoberta pela ciência.",
+    "passo": "fil-mente-3"
+   },
+   {
+    "f": "Funcionalismo",
+    "v": "Um estado mental se define pelo papel causal: suas entradas, saídas e relações com outros estados.",
+    "passo": "fil-mente-4"
+   },
+   {
+    "f": "Múltipla realização",
+    "v": "O mesmo estado mental pode ser realizado em materiais diferentes: neurônios humanos, outro sistema nervoso, silício.",
+    "passo": "fil-mente-4"
+   },
+   {
+    "f": "Materialismo eliminativo",
+    "v": "A psicologia popular de crenças e desejos é uma teoria, e falsa. Deve ser substituída pela neurociência, como o calórico foi.",
+    "passo": "fil-mente-5"
+   },
+   {
+    "f": "Introspecção segundo Churchland",
+    "v": "Não é acesso infalível, mas uma forma de percepção de estados internos, que pode errar e pode ser treinada.",
+    "passo": "fil-mente-6"
+   },
+   {
+    "f": "O argumento do conhecimento",
+    "v": "Mary sabe toda a física da cor, mas vive num quarto preto e branco. Ao ver vermelho aprende algo novo, então nem tudo seria físico.",
+    "passo": "fil-mente-7"
+   },
+   {
+    "f": "Lacuna explicativa",
+    "v": "Mesmo sabendo tudo sobre o cérebro, não se vê por que esses processos produzem esta experiência, e não outra ou nenhuma.",
+    "passo": "fil-mente-7"
+   },
+   {
+    "f": "O quarto chinês",
+    "v": "Searle segue regras para manipular símbolos chineses e dá respostas perfeitas sem entender chinês. Logo, rodar um programa não bastaria para entender.",
+    "passo": "fil-mente-8"
+   },
+   {
+    "f": "Redes neurais e representação",
+    "v": "Representar é ter um padrão de ativação num grande conjunto de neurônios, processado em paralelo. Churchland vê aí apoio às teorias materialistas.",
+    "passo": "fil-mente-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Que problema o epifenomenalismo cria para o próprio dualista?",
+    "opcoes": [
+     "Ele torna a mente física, já que ela passa a ser causada pelo cérebro.",
+     "Se a dor não causa nada, nem minha queixa de dor vem dela.",
+     "Ele identifica mente e cérebro, e assim abandona o próprio dualismo.",
+     "Ele nega que existam estados mentais, que o dualista quer preservar."
+    ],
+    "certa": 1,
+    "explica": "Se a dor não causa nada, nem minha queixa de dor vem dela, o que parece absurdo. O epifenomenalista não nega os estados mentais; nega que tenham efeitos.",
+    "passo": "fil-mente-1"
+   },
+   {
+    "q": "Por que é difícil analisar 'crê que vai chover' só por comportamento?",
+    "opcoes": [
+     "Porque o comportamento depende de outros estados, como querer não se molhar.",
+     "Porque chuva não é comportamento, e a crença é sobre a chuva.",
+     "Porque crenças não causam comportamento nenhum, só os desejos causam.",
+     "Porque o behaviorismo só admite reflexos, e pegar o guarda-chuva não é reflexo."
+    ],
+    "certa": 0,
+    "explica": "Cada disposição só se define junto de outros estados mentais, e a análise nunca chega a eliminá-los. Que crenças causem comportamento é algo que o behaviorista tenta explicar, não negar.",
+    "passo": "fil-mente-2"
+   },
+   {
+    "q": "Por que a dor de um marciano feito de silício é um problema para a teoria da identidade?",
+    "opcoes": [
+     "Porque o silício não tem estados físicos que possam ser medidos.",
+     "Porque o marciano seria dualista, e a teoria só vale para fisicalistas.",
+     "Porque o marciano não sente dor, e a teoria precisa explicar por quê.",
+     "Porque, se dor é um estado do cérebro humano, sem esse cérebro não há dor."
+    ],
+    "certa": 3,
+    "explica": "A identidade de tipos amarra a dor a um tipo de estado físico, e o marciano não o tem. O problema é justamente que parece possível ele ter dor.",
+    "passo": "fil-mente-3"
+   },
+   {
+    "q": "O louco imaginado por Lewis sente dor, mas ela o faz cruzar as pernas e estalar os dedos, não gemer. Por que isso é problema para o funcionalista?",
+    "opcoes": [
+     "Porque ele não sente nada, e só finge ter dor com gestos estranhos.",
+     "Porque a dor dele não tem o papel causal típico, que a define para o funcionalista.",
+     "Porque ele não tem cérebro, e o funcionalismo exige um cérebro humano.",
+     "Porque a dor dele é realizada em silício, como a do marciano imaginado por Lewis."
+    ],
+    "certa": 1,
+    "explica": "Se dor é o que ocupa o papel típico, quem tem dor sem esse papel parece impossível. O caso do silício é o do marciano, que ameaça a teoria da identidade, não o funcionalismo.",
+    "passo": "fil-mente-4"
+   },
+   {
+    "q": "Que analogia o eliminativista usa para a psicologia popular?",
+    "opcoes": [
+     "A do calórico, teoria falsa cujos termos não se referiam a nada.",
+     "A da matemática, que é a priori e não depende da observação.",
+     "A da ótica, que foi reduzida à teoria eletromagnética da luz.",
+     "A da teoria da evolução, que explica a mente pela seleção."
+    ],
+    "certa": 0,
+    "explica": "O eliminativista espera que crenças e desejos sumam, como o calórico, e não que se reduzam. A ótica é o modelo da redução, que é a aposta do teórico da identidade.",
+    "passo": "fil-mente-5"
+   },
+   {
+    "q": "Para Churchland, a introspecção é...",
+    "opcoes": [
+     "uma percepção dos estados internos, falível e treinável.",
+     "um acesso infalível e direto à mente, que não depende de conceitos.",
+     "o mesmo que observar o próprio comportamento de fora.",
+     "impossível, porque a mente não pode observar a si mesma."
+    ],
+    "certa": 0,
+    "explica": "Churchland trata a introspecção como mais um sentido, sujeito a erros e a aprendizado conceitual. A tese do acesso infalível é a que ele critica.",
+    "passo": "fil-mente-6"
+   },
+   {
+    "q": "Mary sabe toda a física da cor e vê vermelho pela primeira vez. Que resposta diz que ela ganha uma habilidade, e não um fato novo?",
+    "opcoes": [
+     "A de que Mary já tinha visto vermelho em sonhos antes de sair.",
+     "A de que a física de Mary era incompleta e faltava um fato a ela.",
+     "A hipótese da habilidade: ela ganha um saber-como, não um saber-que.",
+     "A resposta dualista, para a qual Mary aprende um fato não físico."
+    ],
+    "certa": 2,
+    "explica": "Se o que Mary aprende é só uma capacidade, não há fato não físico que lhe faltasse. Dizer que a física é incompleta é aceitar a conclusão de Jackson, não responder a ela.",
+    "passo": "fil-mente-7"
+   },
+   {
+    "q": "O que é a 'resposta do sistema' ao quarto chinês?",
+    "opcoes": [
+     "Que o computador precisa de um corpo robótico ligado ao mundo.",
+     "Que quem entende é o sistema inteiro, não o homem sozinho.",
+     "Que Searle entende chinês sem saber, como quem fala dormindo.",
+     "Que o programa precisa ser mais rápido para gerar entendimento."
+    ],
+    "certa": 1,
+    "explica": "O homem é só uma peça, como a CPU, e o entendimento seria do todo. Dar ao programa um corpo é a resposta do robô, outra objeção.",
+    "passo": "fil-mente-8"
+   },
+   {
+    "q": "Lesões em áreas específicas do cérebro afetam capacidades mentais específicas, como a fala. O que isso pesa no debate?",
+    "opcoes": [
+     "Mostra que a mente não depende do cérebro, só de algumas de suas partes.",
+     "Pesa contra o dualismo de substância, pela dependência fina do mental.",
+     "Favorece o dualismo de substância, pois a mente usa o cérebro como instrumento.",
+     "Prova o behaviorismo, pois a lesão muda o comportamento observável."
+    ],
+    "certa": 1,
+    "explica": "Se cada capacidade some com uma lesão localizada, fica difícil ver o que sobra para uma mente não física fazer. Os dados não decidem entre as teorias materialistas, mas pesam contra o dualismo.",
+    "passo": "fil-mente-9"
+   },
+   {
+    "q": "Por que o funcionalismo acomoda melhor a dor do marciano que a teoria da identidade?",
+    "opcoes": [
+     "Porque identifica a dor com um estado neural humano específico.",
+     "Porque define a dor pelo papel causal, que o silício pode ocupar.",
+     "Porque é dualista e põe a dor numa substância não física.",
+     "Porque nega que o marciano tenha dor de verdade e assim evita o problema."
+    ],
+    "certa": 1,
+    "explica": "Se o silício do marciano ocupa o mesmo papel, ele tem dor. Ligar a dor a um estado neural humano é a teoria da identidade, que exclui o marciano.",
+    "passo": "fil-mente-4"
+   }
+  ]
+ },
+ "fil-religiao": {
+  "cartas": [
+   {
+    "f": "Os atributos do Deus do teísmo clássico",
+    "v": "Pessoal, onipotente, onisciente, eterno e perfeitamente bom. Antes de perguntar se existe, é preciso ver se são coerentes.",
+    "passo": "fil-religiao-1"
+   },
+   {
+    "f": "O paradoxo da pedra",
+    "v": "Deus pode criar uma pedra que não consiga erguer? A resposta usual: onipotência é poder fazer tudo o que é logicamente possível.",
+    "passo": "fil-religiao-1"
+   },
+   {
+    "f": "O dilema do Eutífron aplicado a Deus",
+    "v": "O bem é bom porque Deus o quer, ou Deus o quer porque é bom? No primeiro caso o bem fica arbitrário; no segundo, parece independente de Deus.",
+    "passo": "fil-religiao-2"
+   },
+   {
+    "f": "O argumento de Anselmo",
+    "v": "Deus é aquilo do qual nada maior pode ser pensado. Se existisse só no intelecto, poderia ser pensado algo maior, que existisse também na realidade; logo, Deus existe.",
+    "passo": "fil-religiao-3"
+   },
+   {
+    "f": "A ilha de Gaunilo",
+    "v": "O mesmo raciocínio provaria a existência da ilha mais perfeita que se possa pensar. Se prova demais, algo nele falha.",
+    "passo": "fil-religiao-3"
+   },
+   {
+    "f": "A objeção de Kant",
+    "v": "Existência não é um predicado real: não acrescenta nada ao conceito de uma coisa. Cem táleres reais não contêm um táler a mais que cem possíveis.",
+    "passo": "fil-religiao-3"
+   },
+   {
+    "f": "O argumento kalam",
+    "v": "Tudo o que começa a existir tem causa; o universo começou a existir; logo, o universo tem causa.",
+    "passo": "fil-religiao-4"
+   },
+   {
+    "f": "A objeção de Hume ao argumento cosmológico",
+    "v": "Se a causa de cada parte de uma série está explicada, não é preciso uma causa à parte para o todo.",
+    "passo": "fil-religiao-4"
+   },
+   {
+    "f": "O relógio de Paley",
+    "v": "Quem acha um relógio infere um relojoeiro pela adaptação das partes a um fim. Os órgãos dos seres vivos mostrariam o mesmo.",
+    "passo": "fil-religiao-5"
+   },
+   {
+    "f": "Ajuste fino",
+    "v": "As constantes físicas parecem estar numa faixa estreita que permite a vida. O defensor vê nisso sinal de um projetista.",
+    "passo": "fil-religiao-5"
+   },
+   {
+    "f": "Versão lógica x evidencial do problema do mal",
+    "v": "A lógica diz que Deus e o mal são incompatíveis. A evidencial diz que o mal que vemos torna Deus improvável.",
+    "passo": "fil-religiao-7"
+   },
+   {
+    "f": "Defesa x teodiceia",
+    "v": "A defesa só mostra que Deus e o mal podem coexistir, sem dizer por quê. A teodiceia tenta dar a razão real de Deus permitir o mal.",
+    "passo": "fil-religiao-8"
+   },
+   {
+    "f": "A regra de Clifford",
+    "v": "É sempre errado, para qualquer um, crer em algo sem evidência suficiente.",
+    "passo": "fil-religiao-9"
+   },
+   {
+    "f": "Modelos da relação entre religião e ciência",
+    "v": "Conflito, independência, diálogo e integração. Diferem sobre se as duas disputam o mesmo terreno.",
+    "passo": "fil-religiao-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Por que a pergunta 'Deus pode criar uma pedra que não consiga erguer?' não refuta a onipotência, segundo a resposta usual?",
+    "opcoes": [
+     "Porque Deus escolhe não criá-la, e não fazer algo não é falta de poder.",
+     "Porque Deus não cria pedras diretamente, e a pergunta não se aplica a ele.",
+     "Porque onipotência é poder o logicamente possível, e a tarefa é contraditória.",
+     "Porque Deus pode criá-la e também erguê-la, sem limite algum ao seu poder."
+    ],
+    "certa": 2,
+    "explica": "Uma pedra que um ser onipotente não ergue é uma descrição contraditória, não uma tarefa. Dizer que Deus a cria e a ergue ao mesmo tempo aceita a contradição em vez de dissolvê-la.",
+    "passo": "fil-religiao-1"
+   },
+   {
+    "q": "Se o bem é bom só porque Deus o quer, que problema surge?",
+    "opcoes": [
+     "O bem fica arbitrário: se Deus quisesse a crueldade, ela seria boa.",
+     "Deus deixa de ser eterno, já que sua vontade muda no tempo.",
+     "Deus deixa de ser onipotente, pois fica preso ao que já quis.",
+     "O bem passa a existir independente de Deus, antes de sua própria vontade."
+    ],
+    "certa": 0,
+    "explica": "Se a vontade de Deus cria o bem, nada impede que outra vontade criasse outro bem. A independência do bem é o problema do outro lado do dilema.",
+    "passo": "fil-religiao-2"
+   },
+   {
+    "q": "Qual é a força da objeção de Gaunilo?",
+    "opcoes": [
+     "Mostra que ilhas perfeitas não existem, e por isso Deus também não.",
+     "Mostra que Deus não existe, pois o conceito de Deus é como o de uma ilha.",
+     "Mostra que a existência não é um predicado, como Kant diria depois.",
+     "Mostra que a mesma forma provaria uma ilha perfeita, e por isso falha."
+    ],
+    "certa": 3,
+    "explica": "É uma paródia: mesma forma, conclusão absurda, logo a forma não é válida. Ela não diz onde está o erro, e a tese de que existência não é predicado é a resposta de Kant.",
+    "passo": "fil-religiao-3"
+   },
+   {
+    "q": "Por que Kant diz que 'existe' não é um predicado real?",
+    "opcoes": [
+     "Porque só Deus existe necessariamente, e o resto é contingente.",
+     "Porque nada existe de fato fora do pensamento de quem o concebe.",
+     "Porque dizer que algo existe não acrescenta nada ao seu conceito.",
+     "Porque 'existe' é um verbo, e predicados têm de ser adjetivos."
+    ],
+    "certa": 2,
+    "explica": "Dizer que algo existe põe o objeto do conceito, sem mudar o conceito. Assim não se pode tirar a existência do conceito de Deus, como Anselmo tenta.",
+    "passo": "fil-religiao-3"
+   },
+   {
+    "q": "Um defensor do argumento cosmológico diz que cada coisa contingente tem causa, logo o todo precisa de causa. Qual é a objeção de Hume?",
+    "opcoes": [
+     "Que, explicada cada parte, não sobra causa a pedir para o todo.",
+     "Que o universo é necessário por definição, e por isso dispensa causa.",
+     "Que nada tem causa, e a ideia de causa é só um costume da mente.",
+     "Que o argumento kalam é inválido, porque o universo não começou."
+    ],
+    "certa": 0,
+    "explica": "Pedir uma causa para o todo, além das causas das partes, é tratar uma coleção como mais uma coisa. Hume não nega a causalidade nas partes.",
+    "passo": "fil-religiao-4"
+   },
+   {
+    "q": "Como a teoria de Darwin afeta o argumento de Paley?",
+    "opcoes": [
+     "Confirma que o olho foi projetado, pois a seleção é o método de Deus.",
+     "Dá outra explicação para a adaptação, a seleção natural, sem projetista.",
+     "Prova que Deus não existe, pois a evolução explica tudo o que há.",
+     "Não tem relação com ele, porque Paley fala de relógios e não de seres vivos."
+    ],
+    "certa": 1,
+    "explica": "Paley inferia o projetista como a melhor explicação da adaptação, e a seleção natural é uma explicação rival. Isso enfraquece a inferência, mas não prova que Deus não existe.",
+    "passo": "fil-religiao-5"
+   },
+   {
+    "q": "Por que, segundo Hume, os relatos de milagres de religiões rivais se enfraquecem uns aos outros?",
+    "opcoes": [
+     "Porque todas as religiões são falsas por definição, e seus milagres também.",
+     "Porque cada milagre que confirma uma religião conta contra as rivais.",
+     "Porque testemunho humano nunca tem valor, seja qual for o assunto.",
+     "Porque milagres só ocorrem numa religião, e os outros relatos são fraude."
+    ],
+    "certa": 1,
+    "explica": "Se os milagres servem para estabelecer religiões incompatíveis, cada um é evidência contra os outros. Hume não diz que testemunho nunca vale; ele o pesa contra a experiência.",
+    "passo": "fil-religiao-6"
+   },
+   {
+    "q": "Plantinga responde à versão lógica do problema do mal. O que basta para ele?",
+    "opcoes": [
+     "Mostrar que é possível Deus e o mal coexistirem, como pelo livre-arbítrio.",
+     "Provar que o mal não existe de fato, sendo só falta de bem aparente.",
+     "Mostrar que cada mal tem uma razão que conhecemos e podemos dizer.",
+     "Mostrar que Deus não é onipotente, e por isso não pode impedir o mal."
+    ],
+    "certa": 0,
+    "explica": "Contra uma acusação de contradição basta mostrar uma possibilidade coerente. Dar as razões reais seria uma teodiceia, que é mais do que a defesa pretende.",
+    "passo": "fil-religiao-8"
+   },
+   {
+    "q": "Qual é a ideia da teodiceia da formação da alma, de Hick?",
+    "opcoes": [
+     "Sofrimento e dificuldade são necessários para formar virtudes como a coragem.",
+     "O mal é punição justa por pecados passados, desde o primeiro homem.",
+     "Deus não sabe do mal, porque não conhece os detalhes do mundo.",
+     "O mal é uma ilusão dos sentidos, que some quando vemos o todo."
+    ],
+    "certa": 0,
+    "explica": "O mundo seria um lugar de formação moral, e não um paraíso pronto. A punição por pecados é a linha agostiniana tradicional, que Hick contrapõe à sua.",
+    "passo": "fil-religiao-8"
+   },
+   {
+    "q": "A aposta de Pascal compara ganhos e perdas: se Deus existe e você crê, ganha uma vida infinita. O que essa estrutura mostra, no máximo?",
+    "opcoes": [
+     "Que é errado crer sem evidência, e por isso a aposta é imoral.",
+     "Que a evidência favorece Deus, pois o ganho infinito pesa na balança.",
+     "Que Deus existe, pois a aposta compara só o caso em que ele existe.",
+     "Que é prudente buscar crer, mesmo sem prova de que Deus existe."
+    ],
+    "certa": 3,
+    "explica": "A aposta é um argumento de prudência, não de evidência: não muda a probabilidade de Deus existir. A tese de que é errado crer sem evidência é de Clifford, oposta à de Pascal.",
+    "passo": "fil-religiao-9"
+   }
+  ]
+ },
+ "fil-matematica": {
+  "cartas": [
+   {
+    "f": "Kant sobre a matemática",
+    "v": "Seus juízos são sintéticos a priori: ampliam o conhecimento e são necessários. A intuição pura de espaço e tempo os torna possíveis.",
+    "passo": "fil-matematica-1"
+   },
+   {
+    "f": "Mill sobre a matemática",
+    "v": "Verdades aritméticas são generalizações empíricas muito amplas, confirmadas em toda a experiência.",
+    "passo": "fil-matematica-1"
+   },
+   {
+    "f": "Princípio de Hume",
+    "v": "O número de Fs é igual ao número de Gs se, e só se, os Fs e os Gs estão em correspondência um a um.",
+    "passo": "fil-matematica-2"
+   },
+   {
+    "f": "Problema de Júlio César",
+    "v": "O princípio de Hume diz quando dois números são iguais, mas não decide se Júlio César é um número. Por isso Frege recorre às extensões.",
+    "passo": "fil-matematica-2"
+   },
+   {
+    "f": "Paradoxo de Russell",
+    "v": "O conjunto dos conjuntos que não pertencem a si mesmos pertence a si mesmo se, e só se, não pertence. A Lei Básica V de Frege permite formá-lo.",
+    "passo": "fil-matematica-3"
+   },
+   {
+    "f": "Teoria dos tipos",
+    "v": "Organiza os objetos em níveis, e uma classe só tem como membros coisas do nível abaixo. Assim 'x ∈ x' deixa de ser bem formado.",
+    "passo": "fil-matematica-3"
+   },
+   {
+    "f": "Formalismo de jogo",
+    "v": "A matemática é manipulação de símbolos segundo regras, como o xadrez. Frege objeta que isso não explica por que ela se aplica ao mundo.",
+    "passo": "fil-matematica-4"
+   },
+   {
+    "f": "Programa de Hilbert",
+    "v": "Formalizar a matemática ideal e provar sua consistência por métodos finitários, seguros e indiscutíveis.",
+    "passo": "fil-matematica-4"
+   },
+   {
+    "f": "Intuicionismo e terceiro excluído",
+    "v": "Um enunciado só é verdadeiro se houver prova dele. Por isso 'A ou não A' não vale em geral, enquanto não houver prova de A nem de não A.",
+    "passo": "fil-matematica-5"
+   },
+   {
+    "f": "Primeiro teorema de Gödel",
+    "v": "Todo sistema formal consistente, com axiomas que se podem listar mecanicamente e que contenha a aritmética, tem sentenças que ele não prova nem refuta.",
+    "passo": "fil-matematica-6"
+   },
+   {
+    "f": "Segundo teorema de Gödel",
+    "v": "Esse mesmo sistema não prova a própria consistência. Isso atinge o programa de Hilbert.",
+    "passo": "fil-matematica-6"
+   },
+   {
+    "f": "O problema do acesso (Benacerraf)",
+    "v": "A melhor semântica pede objetos matemáticos abstratos, mas a melhor teoria do conhecimento pede contato causal com o que se conhece.",
+    "passo": "fil-matematica-7"
+   },
+   {
+    "f": "Argumento da indispensabilidade",
+    "v": "Devemos crer nas entidades indispensáveis às nossas melhores teorias científicas. Números são indispensáveis, logo devemos crer neles.",
+    "passo": "fil-matematica-8"
+   },
+   {
+    "f": "Estruturalismo",
+    "v": "A matemática estuda estruturas. Um número é uma posição numa estrutura, sem natureza além das relações com as outras posições.",
+    "passo": "fil-matematica-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Qual é a objeção mais forte à tese de Mill de que 2 + 2 = 4 é uma generalização empírica?",
+    "opcoes": [
+     "Que ela parece necessária, e não só muito confirmada pela experiência.",
+     "Que generalizações empíricas são sempre falsas, e a aritmética não é.",
+     "Que a aritmética não se aplica a objetos físicos, só a números abstratos.",
+     "Que ninguém nunca contou objetos com cuidado suficiente para confirmá-la."
+    ],
+    "certa": 0,
+    "explica": "Uma generalização empírica poderia ser derrubada amanhã, e 2 + 2 = 4 não parece estar nessa situação. A objeção não nega que a aritmética se aplique ao mundo; nega que sua certeza venha dessa aplicação.",
+    "passo": "fil-matematica-1"
+   },
+   {
+    "q": "Por que o princípio de Hume, sozinho, não basta a Frege para definir os números?",
+    "opcoes": [
+     "Porque não define quando dois números são iguais entre si.",
+     "Porque leva ao paradoxo de Russell, como a Lei Básica V levaria depois.",
+     "Porque usa conceitos psicológicos, como a ideia de contar.",
+     "Porque não decide se um objeto qualquer, como Júlio César, é número."
+    ],
+    "certa": 3,
+    "explica": "O princípio só dá identidades entre números dados como 'o número de F', e não diz o que um número é. O paradoxo vem da Lei Básica V, não do princípio de Hume.",
+    "passo": "fil-matematica-2"
+   },
+   {
+    "q": "Por que o axioma do infinito e o da redutibilidade são um problema para o logicismo de Russell?",
+    "opcoes": [
+     "Porque Gödel os refutou ao provar que a aritmética é incompleta.",
+     "Porque são analíticos, e o logicismo precisava de verdades sintéticas.",
+     "Porque não parecem verdades da lógica, de onde a aritmética deveria sair.",
+     "Porque são contraditórios entre si e reintroduzem o paradoxo de Russell."
+    ],
+    "certa": 2,
+    "explica": "Que existam infinitos objetos é uma tese sobre o mundo, não uma lei do pensamento. Ninguém mostrou que esses axiomas são contraditórios; o problema é o estatuto deles.",
+    "passo": "fil-matematica-3"
+   },
+   {
+    "q": "Se os enunciados da matemática ideal não significam nada, por que Hilbert ainda os aceita?",
+    "opcoes": [
+     "Porque descrevem objetos infinitos que existem fora do espaço e do tempo.",
+     "Porque são verdadeiros por convenção, como as regras de um jogo bem feito.",
+     "Porque servem para derivar resultados finitários, se forem consistentes.",
+     "Porque são confirmados pela experiência, como mostram as aplicações à física."
+    ],
+    "certa": 2,
+    "explica": "A parte ideal funciona como ferramenta, e a prova de consistência a tornaria segura. Hilbert não apela à confirmação empírica: a garantia buscada é uma prova finitária.",
+    "passo": "fil-matematica-4"
+   },
+   {
+    "q": "Um matemático prova que existem irracionais a e b com aᵇ racional usando só que √2 elevado a √2 ou é racional ou não é, sem dizer qual caso vale. Como o intuicionista avalia a prova?",
+    "opcoes": [
+     "Aceita, porque a prova é válida na lógica clássica que todos usam.",
+     "Rejeita, porque números irracionais como √2 não existem para ele.",
+     "Rejeita, porque usa o terceiro excluído sem construir o exemplo.",
+     "Aceita, porque a conclusão é verdadeira e pode ser provada de outro modo."
+    ],
+    "certa": 2,
+    "explica": "Para o intuicionista, provar que algo existe é dar um exemplo, e a prova não diz qual par serve. Ser válida na lógica clássica não conta, pois é essa lógica que ele recusa.",
+    "passo": "fil-matematica-5"
+   },
+   {
+    "q": "Por que o segundo teorema de Gödel é visto como golpe no programa de Hilbert?",
+    "opcoes": [
+     "Porque mostra que toda verdade aritmética é demonstrável por meios finitários.",
+     "Porque mostra que a aritmética é inconsistente, e com ela toda a matemática ideal de Hilbert.",
+     "Porque refuta o intuicionismo, em que Hilbert apoiava seu ponto de vista finitário.",
+     "Porque nem a aritmética prova a própria consistência, e métodos finitários são mais fracos."
+    ],
+    "certa": 3,
+    "explica": "Hilbert queria provar a consistência da matemática ideal por meios finitários, que cabem dentro da aritmética. O teorema não mostra inconsistência alguma, só que a prova pedida não sai de dentro.",
+    "passo": "fil-matematica-6"
+   },
+   {
+    "q": "Alguém argumenta: 'Vejo que a sentença de Gödel da máquina é verdadeira e a máquina não a prova; logo, minha mente não é uma máquina.' Qual é a objeção padrão?",
+    "opcoes": [
+     "Que o teorema só vale para sistemas inconsistentes, e a mente não é um.",
+     "Que a sentença de Gödel é falsa, e por isso não vemos que é verdadeira.",
+     "Que máquinas provam sua própria sentença de Gödel, se tiverem tempo.",
+     "Que só vejo a verdade da sentença se souber que o sistema é consistente."
+    ],
+    "certa": 3,
+    "explica": "A verdade da sentença de Gödel depende da consistência do sistema. Se minha mente fosse uma máquina, eu não conseguiria provar a consistência dela, então o argumento supõe o que devia mostrar.",
+    "passo": "fil-matematica-6"
+   },
+   {
+    "q": "Qual é o dilema de Benacerraf sobre o conhecimento matemático?",
+    "opcoes": [
+     "Ou a lógica da matemática é clássica, ou é intuicionista, nunca as duas.",
+     "Ou a matemática é inconsistente, ou é incompleta, como Gödel mostrou.",
+     "Ou os números são os conjuntos de von Neumann, ou os de Zermelo.",
+     "Semântica pede objetos abstratos; conhecer pede contato causal com eles."
+    ],
+    "certa": 3,
+    "explica": "Tratar '3 é primo' como 'a Terra é redonda' exige objetos, e objetos abstratos não causam nada em nós. A escolha entre reduções a conjuntos é outro argumento de Benacerraf, o que leva ao estruturalismo.",
+    "passo": "fil-matematica-7"
+   },
+   {
+    "q": "O que Field tenta fazer para responder ao argumento da indispensabilidade?",
+    "opcoes": [
+     "Mostrar que a matemática é inconsistente e não pode ser indispensável.",
+     "Mostrar que a física é falsa, e por isso não obriga a crer em nada.",
+     "Provar que números são objetos físicos, como marcas e quantidades.",
+     "Reescrever a física sem quantificar sobre números, para dispensá-los."
+    ],
+    "certa": 3,
+    "explica": "Se a física pode ser feita sem números, a premissa da indispensabilidade cai. Field não diz que a física é falsa: diz que a matemática nela é uma ficção útil.",
+    "passo": "fil-matematica-8"
+   },
+   {
+    "q": "O que é o teorema de Frege, base do neologicismo?",
+    "opcoes": [
+     "Que toda verdade matemática é verdade da lógica de primeira ordem.",
+     "Que a aritmética se deriva do princípio de Hume em segunda ordem.",
+     "Que a Lei Básica V é consistente quando se usa a lógica de segunda ordem.",
+     "Que a aritmética é incompleta, mas a parte demonstrável basta."
+    ],
+    "certa": 1,
+    "explica": "Wright e Hale trocam a Lei Básica V pelo princípio de Hume, que é consistente com a lógica de segunda ordem. A Lei Básica V é inconsistente, por isso foi abandonada.",
+    "passo": "fil-matematica-10"
+   }
+  ]
+ },
+ "fil-politicacont": {
+  "cartas": [
+   {
+    "f": "Os dois princípios de Rawls",
+    "v": "Primeiro: liberdades básicas iguais para todos. Segundo: desigualdades só com igualdade equitativa de oportunidades e em benefício dos menos favorecidos.",
+    "passo": "fil-politicacont-1"
+   },
+   {
+    "f": "A distinção entre as pessoas",
+    "v": "O utilitarismo soma o bem-estar como se a sociedade fosse uma só pessoa. Rawls objeta que isso permite sacrificar uns pelo ganho de outros.",
+    "passo": "fil-politicacont-1"
+   },
+   {
+    "f": "Maximin",
+    "v": "Regra de escolha: preferir a alternativa cujo pior resultado é o melhor. Rawls a julga racional na posição original.",
+    "passo": "fil-politicacont-1"
+   },
+   {
+    "f": "Restrições laterais",
+    "v": "Para Nozick, direitos não são metas a maximizar, mas limites ao que se pode fazer a alguém. Ninguém pode ser usado só como meio para o bem dos outros.",
+    "passo": "fil-politicacont-2"
+   },
+   {
+    "f": "Teoria da titularidade",
+    "v": "Uma distribuição é justa se veio de aquisições justas e transferências justas, com retificação das injustiças passadas.",
+    "passo": "fil-politicacont-2"
+   },
+   {
+    "f": "Igualitarismo da sorte",
+    "v": "Desigualdades que vêm de escolhas são aceitáveis; as que vêm de circunstâncias, não. Distingue sorte de opção e sorte bruta.",
+    "passo": "fil-politicacont-3"
+   },
+   {
+    "f": "Igualitarismo relacional",
+    "v": "A igualdade é um modo de as pessoas se relacionarem como iguais, sem dominação nem hierarquia de status, e não um padrão de distribuição.",
+    "passo": "fil-politicacont-3"
+   },
+   {
+    "f": "Consenso sobreposto",
+    "v": "Cidadãos com doutrinas abrangentes diferentes aceitam a mesma concepção política de justiça, cada um por suas próprias razões.",
+    "passo": "fil-politicacont-4"
+   },
+   {
+    "f": "Razão pública",
+    "v": "O poder coercitivo deve ser justificado com razões que todos os cidadãos razoáveis podem aceitar, não com uma doutrina religiosa ou moral particular.",
+    "passo": "fil-politicacont-4"
+   },
+   {
+    "f": "O eu desimpedido",
+    "v": "O liberalismo imaginaria um eu anterior a seus fins e vínculos. Os comunitaristas respondem que nos constituímos em comunidades.",
+    "passo": "fil-politicacont-5"
+   },
+   {
+    "f": "Liberdade como não dominação",
+    "v": "Ser livre é não estar sujeito ao poder arbitrário de outro, mesmo que ele não interfira. O escravo de um senhor bondoso não é livre.",
+    "passo": "fil-politicacont-6"
+   },
+   {
+    "f": "Princípio do discurso",
+    "v": "Para Habermas, uma norma é válida se todos os afetados puderem concordar com ela como participantes de um discurso racional.",
+    "passo": "fil-politicacont-7"
+   },
+   {
+    "f": "Democracia deliberativa",
+    "v": "Decisões legítimas são as que resultariam de uma troca pública de razões entre iguais, e não da simples soma de preferências.",
+    "passo": "fil-politicacont-8"
+   },
+   {
+    "f": "As três esferas de reconhecimento",
+    "v": "Amor, direito e solidariedade. Dão autoconfiança, autorrespeito e autoestima, e sua violação é vivida como desrespeito.",
+    "passo": "fil-politicacont-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Por que, segundo Rawls, as partes na posição original rejeitariam a utilidade média?",
+    "opcoes": [
+     "Porque a utilidade média sempre dá resultado pior para todos do que os princípios.",
+     "Porque sabem que serão ricas e não querem dividir o que têm com os outros.",
+     "Porque são altruístas e se importam com os outros tanto quanto consigo mesmas.",
+     "Porque, sem saber seu lugar, não arriscariam ser os sacrificados pela média."
+    ],
+    "certa": 3,
+    "explica": "A utilidade média aceita perdas graves de alguns se a média subir, e ninguém sabe se será um deles. Rawls não supõe partes altruístas: elas são racionais e cuidam dos próprios interesses.",
+    "passo": "fil-politicacont-1"
+   },
+   {
+    "q": "Nozick diz que tributar a renda do trabalho é como impor trabalho forçado. Qual é o raciocínio?",
+    "opcoes": [
+     "Que todo Estado é ilegítimo, pois só existe cobrando tributos de quem trabalha.",
+     "Que tomar os ganhos de n horas de alguém é fazê-lo trabalhar n horas para outros.",
+     "Que o trabalho forçado é aceitável quando serve para ajudar os mais pobres.",
+     "Que os impostos são altos demais e desestimulam as pessoas de trabalhar."
+    ],
+    "certa": 1,
+    "explica": "A tributação para redistribuir daria a outros um direito parcial sobre a pessoa e seu trabalho. Nozick defende um Estado mínimo, então não diz que todo Estado é ilegítimo.",
+    "passo": "fil-politicacont-2"
+   },
+   {
+    "q": "Ana perde dinheiro numa aposta que escolheu fazer; Beto fica cego num acidente que não podia evitar. O que diz o igualitarista da sorte?",
+    "opcoes": [
+     "Os dois devem ser compensados por igual, porque ambos perderam algo sem querer.",
+     "Nenhum deve ser compensado, porque a sorte não é problema de justiça.",
+     "Beto deve ser compensado pela sorte bruta; Ana, pela sorte de opção, não.",
+     "Ana deve ser compensada, porque arriscou, e Beto não, porque nada fez."
+    ],
+    "certa": 2,
+    "explica": "A linha que importa é entre o que vem da escolha e o que vem das circunstâncias. Compensar os dois por igual apagaria essa distinção, que é o centro da teoria.",
+    "passo": "fil-politicacont-3"
+   },
+   {
+    "q": "Qual é a crítica relacional ao igualitarismo da sorte?",
+    "opcoes": [
+     "Que a igualdade é viver como iguais, não um padrão, e ele abandona quem escolheu mal.",
+     "Que ele é igualitário demais e acaba punindo quem trabalha e se esforça.",
+     "Que ele não mede o bem-estar e por isso não sabe quem está pior.",
+     "Que ele ignora as escolhas e compensa qualquer desvantagem, mesmo as merecidas."
+    ],
+    "certa": 0,
+    "explica": "Para o relacional, a injustiça é dominação e hierarquia, e negar ajuda a quem escolheu mal é humilhante. O igualitarismo da sorte dá peso demais às escolhas, não de menos.",
+    "passo": "fil-politicacont-3"
+   },
+   {
+    "q": "Um legislador justifica uma lei apenas citando o texto sagrado de sua religião. O que diz o liberalismo político de Rawls?",
+    "opcoes": [
+     "Que a lei é válida se a maioria a aprovar, seja qual for a razão citada.",
+     "Que ele viola a razão pública, usando razões que outros não podem aceitar.",
+     "Que ele deveria citar Kant em vez do texto, pois Kant é razão pública.",
+     "Que religiosos não podem ter cargos públicos num Estado laico e liberal."
+    ],
+    "certa": 1,
+    "explica": "O poder coercitivo exige razões acessíveis a todos os cidadãos razoáveis. Citar Kant também seria apelar a uma doutrina abrangente particular.",
+    "passo": "fil-politicacont-4"
+   },
+   {
+    "q": "Por que Sandel diz que o liberalismo não consegue ser neutro diante das concepções de bem?",
+    "opcoes": [
+     "Porque os liberais querem impor a todos a sua própria ideia de felicidade.",
+     "Porque a neutralidade é difícil de aplicar na prática, por falta de dados.",
+     "Porque o liberalismo é no fundo uma religião, com seus próprios dogmas.",
+     "Porque o eu desimpedido já é uma visão do que somos, e a justiça pede julgar o bem."
+    ],
+    "certa": 3,
+    "explica": "A crítica é de princípio: a neutralidade pressupõe uma visão da pessoa e falha em casos que exigem julgar o bem. Não se trata só de dificuldade prática.",
+    "passo": "fil-politicacont-5"
+   },
+   {
+    "q": "Um patrão poderia demitir a empregada por capricho, mas é gentil e nunca interfere. Para o republicano, ela é livre?",
+    "opcoes": [
+     "Sim, porque não há interferência nenhuma do patrão na vida dela.",
+     "Sim, porque o patrão é bom e ela confia que ele não abusará do poder.",
+     "Não, porque todo emprego assalariado é uma forma disfarçada de escravidão.",
+     "Não, porque está sujeita ao poder arbitrário dele, mesmo sem uso."
+    ],
+    "certa": 3,
+    "explica": "Liberdade como não dominação olha para o poder de interferir, não para o seu uso. A resposta 'sim' segue a liberdade como não interferência, que o republicano critica.",
+    "passo": "fil-politicacont-6"
+   },
+   {
+    "q": "Em 'Três modelos normativos de democracia', o que a política deliberativa de Habermas toma do modelo liberal e do republicano?",
+    "opcoes": [
+     "Do liberal, a vontade geral do povo; do republicano, os direitos individuais.",
+     "Não toma nada de nenhum dos dois, e propõe um modelo inteiramente novo.",
+     "Do liberal, os direitos e o Estado de direito; do republicano, o debate público.",
+     "Do liberal, a soma dos interesses; do republicano, a nação homogênea."
+    ],
+    "certa": 2,
+    "explica": "Habermas fica entre os dois: direitos como no liberalismo, deliberação pública como no republicanismo, mas apoiada em procedimentos. A primeira opção troca os modelos de lugar.",
+    "passo": "fil-politicacont-7"
+   },
+   {
+    "q": "Qual é a objeção de Iris Marion Young a certas versões do ideal deliberativo?",
+    "opcoes": [
+     "Que deliberar custa caro demais e atrasa decisões urgentes do governo.",
+     "Que basta votar, pois a soma das preferências já é justa e legítima.",
+     "Que só especialistas bem informados deveriam decidir questões públicas.",
+     "Que a argumentação tida como neutra favorece o modo de falar dos favorecidos."
+    ],
+    "certa": 3,
+    "explica": "Young não rejeita a deliberação, mas quer incluir quem não fala a língua da argumentação dominante. Ela não defende voltar à simples soma de votos.",
+    "passo": "fil-politicacont-8"
+   },
+   {
+    "q": "Como Fraser e Honneth divergem em Redistribuição ou reconhecimento?",
+    "opcoes": [
+     "Fraser reduz todas as injustiças a reconhecimento; Honneth, todas à economia.",
+     "Os dois concordam que só a redistribuição importa, e o resto é secundário.",
+     "Fraser separa economia e status sob a paridade; Honneth põe o reconhecimento na base.",
+     "Honneth defende só a paridade de participação, e Fraser só a solidariedade."
+    ],
+    "certa": 2,
+    "explica": "Fraser quer um quadro com duas dimensões; Honneth, um monismo do reconhecimento. A primeira opção inverte e deforma as duas posições.",
+    "passo": "fil-politicacont-10"
+   }
+  ]
+ }
+}

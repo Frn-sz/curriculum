@@ -1,0 +1,511 @@
+[
+ {
+  "id": "mit-24241-2009-final",
+  "univ": "MIT",
+  "codigo": "24.241",
+  "disciplina": "Lógica I",
+  "titulo": "prova final, outono de 2009",
+  "original": "https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/f3e50d3b110f1e40f64bed5f19c3955f_MIT24_241F09_final.pdf",
+  "solucoes": "",
+  "curso": "https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Ephraim Glick, 24.241 Logic I, outono de 2009. MIT OpenCourseWare. Questões traduzidas e adaptadas para múltipla escolha; o curso não publicou soluções.",
+  "topicos": [
+   "fil-logica"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "q": "Verdadeiro ou falso: para todo argumento, se as premissas e a conclusão são todas verdadeiras, então o argumento é dedutivamente correto (válido e com premissas verdadeiras).",
+    "opcoes": [
+     "Verdadeiro: se tudo é verdadeiro, não há como as premissas serem verdadeiras e a conclusão falsa.",
+     "Verdadeiro, desde que o argumento tenha pelo menos uma premissa.",
+     "Falso: um argumento correto precisa ter uma conclusão logicamente verdadeira.",
+     "Falso: correção exige validade, e um argumento inválido pode ter premissas e conclusão verdadeiras."
+    ],
+    "certa": 3,
+    "explica": "Validade é sobre o que é possível, não sobre o que acontece: um argumento é válido se é impossível as premissas serem verdadeiras e a conclusão falsa. 'Paris fica na França; logo, a neve é branca' tem tudo verdadeiro e é inválido, então não é correto. A conclusão de um argumento correto é verdadeira, mas não precisa ser logicamente verdadeira.",
+    "origem": "3"
+   },
+   {
+    "q": "Verdadeiro ou falso: se a conclusão de um argumento é logicamente equivalente a uma das premissas, o argumento é dedutivamente válido.",
+    "opcoes": [
+     "Falso: se a conclusão repete uma premissa, o argumento comete petição de princípio e por isso é inválido.",
+     "Falso: as outras premissas podem ser falsas, e então a conclusão não está garantida.",
+     "Verdadeiro: se todas as premissas são verdadeiras, aquela também é, e a conclusão equivalente também.",
+     "Verdadeiro apenas se o argumento tiver uma única premissa."
+    ],
+    "certa": 2,
+    "explica": "Equivalência lógica significa ter o mesmo valor de verdade em toda situação possível. Em qualquer situação em que todas as premissas são verdadeiras, a premissa equivalente é verdadeira, logo a conclusão também é. Premissas falsas não tornam um argumento inválido, e a circularidade é um defeito de persuasão, não de validade.",
+    "origem": "5"
+   },
+   {
+    "q": "O argumento é válido? 'Os gatos não latem. Se os gatos latem, então assustam os pombos. Logo, os gatos não assustam os pombos.'",
+    "opcoes": [
+     "Inválido: com 'os gatos latem' falsa e 'assustam os pombos' verdadeira, as premissas valem e a conclusão não.",
+     "Válido: a primeira premissa torna a condicional verdadeira, e de uma condicional verdadeira com antecedente falso segue a negação do consequente.",
+     "Válido: é um modus tollens, que nega uma parte da condicional e conclui a negação da outra parte dela.",
+     "Inválido, porque as duas premissas são inconsistentes entre si."
+    ],
+    "certa": 0,
+    "explica": "A forma é ¬P, P → Q, logo ¬Q: a falácia da negação do antecedente. Com P falsa e Q verdadeira, ¬P é verdadeira, P → Q é verdadeira e ¬Q é falsa. Modus tollens seria ¬Q, P → Q, logo ¬P. As premissas são consistentes: a linha P falsa, Q falsa satisfaz as duas.",
+    "origem": "6"
+   },
+   {
+    "q": "O argumento é válido? 'Todo mundo admira quem admira alguém. Ana admira Bruno. Logo, todo mundo admira todo mundo.'",
+    "opcoes": [
+     "Inválido: das premissas só se segue algo sobre Ana e Bruno, e a conclusão fala de todas as pessoas do domínio.",
+     "Válido apenas se o domínio tiver exatamente duas pessoas.",
+     "Inválido: das premissas só se conclui que todos admiram Ana, mas nada se diz sobre quem as outras pessoas admiram.",
+     "Válido: Ana admira alguém, então todos admiram Ana; logo cada um admira alguém e todos admiram cada um."
+    ],
+    "certa": 3,
+    "explica": "A primeira premissa é ∀x∀y(∃z Ayz → Axy). Como Ana admira Bruno, Ana admira alguém, logo todo x admira Ana. Então todo y admira alguém (Ana), e aplicando de novo a primeira premissa, todo x admira todo y. Parar depois de concluir que todos admiram Ana é o erro mais comum; o raciocínio vale em qualquer domínio.",
+    "origem": "8"
+   },
+   {
+    "q": "O argumento é válido? '2 + 2 = 5. Logo, algumas aves voam.'",
+    "opcoes": [
+     "Válido: a premissa é necessariamente falsa, então não há caso com premissa verdadeira e conclusão falsa.",
+     "Inválido: premissa e conclusão precisam tratar do mesmo assunto.",
+     "Válido: a conclusão é verdadeira.",
+     "Inválido: a premissa é falsa."
+    ],
+    "certa": 0,
+    "explica": "Pela definição clássica, um argumento é válido quando não há situação possível com premissas verdadeiras e conclusão falsa. Uma premissa impossível nunca é verdadeira, então o argumento é válido, ainda que inútil. A falsidade efetiva da premissa ou a verdade efetiva da conclusão não decidem nada: 'algumas aves voam' não é verdade lógica.",
+    "origem": "9"
+   },
+   {
+    "q": "Com J = 'o jogo será adiado' e C = 'chove', qual fórmula simboliza 'Só se chover o jogo será adiado'?",
+    "opcoes": [
+     "C ↔ J",
+     "¬C → J",
+     "C → J",
+     "J → C"
+    ],
+    "certa": 3,
+    "explica": "'Só se C, J' diz que C é condição necessária de J: se o jogo for adiado, choveu. Isso é J → C. Ler 'só se' como 'se' dá C → J, o erro mais comum; o bicondicional afirma também que a chuva basta para adiar, o que a frase não diz.",
+    "origem": "10(c)"
+   },
+   {
+    "q": "Com Q = 'o calor vai parar a obra' e F = 'o frio vai parar a obra', qual fórmula simboliza 'Nem o calor nem o frio vão parar a obra'?",
+    "opcoes": [
+     "¬Q ∧ ¬F",
+     "¬(Q ∧ F)",
+     "¬(¬Q ∧ ¬F)",
+     "¬Q ∨ ¬F"
+    ],
+    "certa": 0,
+    "explica": "'Nem A nem B' nega os dois: ¬Q ∧ ¬F, que por De Morgan equivale a ¬(Q ∨ F). As fórmulas ¬Q ∨ ¬F e ¬(Q ∧ F), equivalentes entre si, dizem só que não vão parar os dois juntos. ¬(¬Q ∧ ¬F) equivale a Q ∨ F, o contrário do que a frase diz.",
+    "origem": "10(e)"
+   },
+   {
+    "q": "Em quantas das 8 linhas da tabela de verdade (A, B, C) a fórmula ¬((A → B) ∨ ¬(A ∧ ¬B)) → (C ∧ ¬C) é verdadeira?",
+    "opcoes": [
+     "6 linhas",
+     "nenhuma linha",
+     "2 linhas",
+     "8 linhas (todas)"
+    ],
+    "certa": 0,
+    "explica": "¬(A ∧ ¬B) equivale a A → B, então a disjunção é só A → B e o antecedente é ¬(A → B), verdadeiro apenas com A verdadeira e B falsa. O consequente C ∧ ¬C é sempre falso. Uma condicional com consequente falso vale o contrário do antecedente: a fórmula é falsa nas 2 linhas com A verdadeira e B falsa e verdadeira nas outras 6.",
+    "origem": "11"
+   },
+   {
+    "q": "Qual destas afirmações, quando é verdadeira, pode ser demonstrada por uma derivação no sistema de dedução natural da lógica proposicional?",
+    "opcoes": [
+     "Que um certo argumento é inválido, isto é, que a conclusão não se segue.",
+     "Que uma certa frase não é uma tautologia.",
+     "Que um certo conjunto de frases é inconsistente.",
+     "Que um certo conjunto de frases é consistente."
+    ],
+    "certa": 2,
+    "explica": "Uma derivação mostra que algo se segue: inconsistência (derivando uma contradição), consequência, tautologia, equivalência e validade. Consistência, não tautologia e invalidade são afirmações de que algo não se segue, e se mostram exibindo uma linha da tabela (uma interpretação), não uma derivação.",
+    "origem": "13"
+   },
+   {
+    "q": "Qual é o menor número de conectivos (não necessariamente os usuais) que forma um conjunto verofuncionalmente completo?",
+    "opcoes": [
+     "1 conectivo",
+     "3 conectivos",
+     "2 conectivos",
+     "5 conectivos"
+    ],
+    "certa": 0,
+    "explica": "A barra de Sheffer (não-e) sozinha basta: ¬P é P|P e P ∧ Q é (P|Q)|(P|Q), e com ¬ e ∧ se exprime qualquer função de verdade. O mesmo vale para o não-ou. Pares como {¬, ∨} também são completos, mas não são o mínimo.",
+    "origem": "16"
+   },
+   {
+    "q": "Por que ∀x Fx ⊢ ∃x Fx é derivável na lógica de primeira ordem usual?",
+    "opcoes": [
+     "Porque ∃x Fx implica ∀x Fx, e a implicação vale nos dois sentidos.",
+     "Porque todo domínio é não vazio: por ∀E se obtém Fa e, por ∃I, ∃x Fx.",
+     "Só é derivável com a premissa adicional Fa.",
+     "Não é derivável: de um universal nunca se tira um existencial."
+    ],
+    "certa": 1,
+    "explica": "As regras ∀E e ∃I dão a derivação em duas linhas: de ∀x Fx, Fa; de Fa, ∃x Fx. A correção dessa derivação depende de a semântica exigir domínio não vazio. A recusa de passar do universal ao existencial vale para 'Todo A é B' em leitura moderna com predicado vazio, não aqui. ∃x Fx não implica ∀x Fx.",
+    "origem": "28(a)"
+   },
+   {
+    "q": "Qual frase é verdadeira em alguma interpretação, mas só em interpretações com domínio infinito?",
+    "opcoes": [
+     "∀x∃y Rxy",
+     "∃x∀y Rxy ∧ ∀x ¬Rxx",
+     "∀x∃y Rxy ∧ ∀x ¬Rxx ∧ ∀x∀y∀z((Rxy ∧ Ryz) → Rxz)",
+     "∀x∃y Rxy ∧ ∀x ¬Rxx ∧ ∀x∀y∀z((Rxy ∧ Ryz) → ¬Rzx)"
+    ],
+    "certa": 2,
+    "explica": "A frase com transitividade diz que R é irreflexiva, transitiva e que todo elemento tem um sucessor; num domínio finito, seguir sucessores repete algum elemento, e a transitividade daria Raa, contra a irreflexividade. Os números naturais com 'menor que' a satisfazem. A frase com ¬Rzx vale num domínio de dois elementos com Rab e Rba (nela z volta a ser x, e Rxx é falsa). ∀x∃y Rxy vale num domínio de um elemento com Raa. ∃x∀y Rxy ∧ ∀x ¬Rxx é insatisfazível, porque o x que se relaciona com todos teria Rxx.",
+    "origem": "29"
+   }
+  ]
+ },
+ {
+  "id": "mit-2409-2011-final",
+  "univ": "MIT",
+  "codigo": "24.09",
+  "disciplina": "Mentes e máquinas",
+  "titulo": "questões dissertativas da prova final, outono de 2011",
+  "original": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/exams/",
+  "solucoes": "",
+  "curso": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Alex Byrne, 24.09 Minds and Machines, outono de 2011. MIT OpenCourseWare. Questões traduzidas e adaptadas; roteiros escritos para o Curriculum.",
+  "topicos": [
+   "fil-mente",
+   "fil-intro",
+   "fil-epistemologia",
+   "fil-hume"
+  ],
+  "tipo": "dissertativa",
+  "questoes": [
+   {
+    "q": "(a) Explique brevemente cinco posições: dualismo de substância, dualismo de propriedade, behaviorismo, teoria da identidade e funcionalismo. Dê duas objeções ao dualismo e duas ao behaviorismo. Uma objeção à teoria da identidade para a dor (dor = disparo das fibras C) parte da premissa de que é concebível haver dor sem fibras C, e vice-versa. Essa objeção funciona igualmente bem contra o funcionalismo? (b) Escolha a posição que lhe parece mais promissora e defenda-a.",
+    "roteiro": [
+     "Define cada posição com precisão: mente como substância não física; uma só substância com propriedades mentais irredutíveis; estados mentais como disposições de comportamento; tipos mentais idênticos a tipos cerebrais; estados mentais definidos pelo papel causal entre estímulos, respostas e outros estados.",
+     "Contra o dualismo: o problema da interação causal com um mundo físico causalmente fechado e a dependência do mental em relação ao cérebro (lesões, drogas). Contra o behaviorismo: a circularidade (uma disposição de comportamento depende de outras crenças e desejos) e casos de dor sem comportamento, como o ator que finge ou o 'superespartano' que nunca demonstra dor.",
+     "Reconstrói o argumento da concebibilidade: identidades verdadeiras são necessárias; se é possível dor sem fibras C, a identidade é falsa.",
+     "Avalia o funcionalismo: ele identifica a dor com um papel, não com o tecido, e acolhe a realização múltipla; mas um argumento parecido volta com zumbis ou qualia invertidos, papel sem a experiência.",
+     "Na parte (b), defende uma posição respondendo a pelo menos uma objeção acima, com os argumentos de Churchland ou de outra fonte do tópico."
+    ],
+    "origem": "1"
+   },
+   {
+    "q": "O que é fisicalismo? Explique com cuidado o argumento do conhecimento de Frank Jackson (o caso de Mary, a cientista que só viu preto e branco) contra o fisicalismo. Ele mostra que o fisicalismo é falso? Se não, por quê? Compare-o com o argumento de Thomas Nagel em 'Como é ser um morcego?'.",
+    "roteiro": [
+     "Define fisicalismo como a tese de que tudo o que existe é físico ou é fixado pelos fatos físicos (superveniência).",
+     "Põe o argumento em premissas: Mary sabe todos os fatos físicos sobre a visão de cores; ao sair do quarto aprende algo novo, como é ver vermelho; logo há fatos que não são físicos.",
+     "Apresenta respostas: a hipótese da habilidade (ela ganha capacidades, não fatos), a de familiaridade, e a dos conceitos fenomênicos (um fato antigo sob um conceito novo). Menciona que o próprio Jackson depois abandonou o argumento.",
+     "Explica Nagel: o caráter subjetivo da experiência só é acessível de um ponto de vista, e a ciência descreve de modo objetivo; Nagel conclui que não entendemos como o fisicalismo poderia ser verdadeiro, não que é falso.",
+     "Compara: Jackson fala de fatos e conhecimento, Nagel de conceitos e pontos de vista; os dois alimentam a lacuna explicativa estudada no passo sobre consciência e qualia."
+    ],
+    "origem": "2"
+   },
+   {
+    "q": "Segundo John Searle, filósofos como Descartes, Locke, Berkeley, Hume e Kant acreditavam que não vemos o mundo real: percebemos apenas dados dos sentidos, não objetos materiais. Explique essa tese sem usar os termos 'objetos materiais' e 'dados dos sentidos'. O argumento da ilusão pretende provar que só percebemos dados dos sentidos. Ponha-o em premissas e conclusão e diga se, assim formulado, é válido. O que há de errado com ele, se há algo?",
+    "roteiro": [
+     "Reformula a tese: aquilo de que temos consciência direta na percepção são itens mentais (ideias, impressões, aparências), e as coisas fora de nós só chegam por inferência, como nas ideias de Locke e nas impressões de Hume.",
+     "Monta o argumento: na ilusão (o remo que parece torto na água) temos consciência de algo torto; o remo não é torto; logo temos consciência de algo que não é o remo; ilusão e percepção correta podem ser indistinguíveis; logo também na percepção correta só temos consciência desses itens.",
+     "Avalia a validade: até a terceira linha vale pela lei de Leibniz; a generalização final precisa de uma premissa a mais, a de que experiências indistinguíveis têm o mesmo tipo de objeto.",
+     "Critica: nega o princípio de que, se algo parece F, há algo que é F (teorias adverbiais e intencionalistas), ou nega a generalização (disjuntivismo).",
+     "Liga a tese ao ceticismo: se só percebemos aparências, surge o 'véu' entre nós e o mundo, o problema de Nagel no primeiro passo do tópico introdutório e da epistemologia."
+    ],
+    "origem": "3"
+   }
+  ]
+ },
+ {
+  "id": "mit-2408j-2009-final",
+  "univ": "MIT",
+  "codigo": "24.08J",
+  "disciplina": "Questões filosóficas nas ciências do cérebro",
+  "titulo": "prova final, primavera de 2009",
+  "original": "https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/pages/exams/",
+  "solucoes": "",
+  "curso": "https://ocw.mit.edu/courses/24-08j-philosophical-issues-in-brain-science-spring-2009/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Alex Byrne e Pawan Sinha, 24.08J Philosophical Issues in Brain Science, primavera de 2009. MIT OpenCourseWare. Questões traduzidas e adaptadas; roteiros escritos para o Curriculum.",
+  "topicos": [
+   "fil-mente",
+   "fil-epistemologia",
+   "fil-hume",
+   "fil-descartes"
+  ],
+  "tipo": "dissertativa",
+  "questoes": [
+   {
+    "q": "Fiona Cowie afirma que, mesmo aceitando a imagem de aprendizado e competência que o 'problema lógico da aquisição da linguagem' pressupõe, o argumento não sustenta o inatismo linguístico. O que é esse problema lógico? Como ele vira um argumento a favor do inatismo? O empirista consegue responder? Qual posição é mais plausível? A linguagem é o melhor caso para o inatista, ou há exemplos melhores?",
+    "roteiro": [
+     "Explica o problema: a criança chega a uma gramática a partir de dados finitos, com ruído e quase sem evidência negativa, e infinitas gramáticas são compatíveis com esses dados.",
+     "Reconstrói o argumento inatista: para convergir na gramática certa, o aprendiz precisa de restrições inatas e específicas da linguagem (uma gramática universal).",
+     "Apresenta respostas empiristas: aprendizado estatístico de domínio geral, evidência negativa indireta, estímulo mais rico do que se supunha; e a tese de Cowie de que o argumento prova só que há algum viés inato, não que ele é linguístico.",
+     "Situa o debate na tradição: as ideias inatas de Descartes e Leibniz contra a crítica de Locke, e a reminiscência do Mênon.",
+     "Compara com outros candidatos, como o conhecimento precoce de objetos e números em bebês, e conclui com uma posição justificada."
+    ],
+    "origem": "1"
+   },
+   {
+    "q": "O filósofo David Hilbert defendeu uma teoria fisicalista das cores (C. L. Hardin a chama de 'objetivismo'). Que teoria é essa e qual é o argumento a favor dela? O argumento funciona? Há teorias fisicalistas análogas para o gosto, o movimento, a forma. Elas se sustentam ou caem juntas, ou algumas podem ser verdadeiras e outras falsas?",
+    "roteiro": [
+     "Expõe a teoria: as cores são propriedades físicas das superfícies, como tipos de refletância espectral, que existem independentemente de quem vê.",
+     "Expõe o argumento: a percepção apresenta as cores como estando nos objetos; a constância de cor sob luzes diferentes acompanha a refletância; identificar cor e refletância evita concluir que toda percepção de cor é ilusória.",
+     "Apresenta as objeções de Hardin: metâmeros (refletâncias diferentes que parecem iguais), a estrutura do espaço de cores (tons únicos e binários, como o laranja avermelhado-amarelado) que vem do sistema visual, e a variação entre observadores normais.",
+     "Usa a distinção de Locke entre qualidades primárias e secundárias para mostrar que forma e movimento são mais facilmente físicos que cor e gosto, logo as teorias não precisam ter o mesmo destino.",
+     "Conclui com uma avaliação justificada do fisicalismo sobre cores."
+    ],
+    "origem": "2"
+   },
+   {
+    "q": "Em 'Consciousness and its Place in Nature', David Chalmers distingue materialismo dos tipos A, B e C, dualismo dos tipos D e E e monismo do tipo F. Escolha um que você considera falso, explique-o e diga por que é falso. Depois escolha o que considera verdadeiro, ou o menos implausível, explique-o e defenda-o contra pelo menos uma objeção.",
+    "roteiro": [
+     "Apresenta o mapa: tipo A nega a lacuna epistêmica entre físico e fenomenal; tipo B aceita a lacuna mas defende identidades a posteriori; tipo C espera que a lacuna seja fechada no futuro; tipo D é o dualismo interacionista; tipo E, o epifenomenismo; tipo F, o monismo russelliano.",
+     "Mostra o papel do argumento dos zumbis e do argumento do conhecimento na classificação: cada tipo nega uma premissa diferente.",
+     "Rejeita uma posição com argumento específico, por exemplo o fechamento causal da física contra o tipo D, ou a dificuldade de saber dos próprios qualia se eles não causam nada contra o tipo E.",
+     "Defende a posição escolhida e responde a uma objeção concreta, usando os passos sobre consciência, qualia e teoria da identidade."
+    ],
+    "origem": "4"
+   }
+  ]
+ },
+ {
+  "id": "mit-sts002-2003-meio",
+  "univ": "MIT",
+  "codigo": "STS.002",
+  "disciplina": "Rumo à revolução científica",
+  "titulo": "questões de revisão para a prova intermediária, outono de 2003",
+  "original": "https://ocw.mit.edu/courses/sts-002-toward-the-scientific-revolution-fall-2003/pages/exams/",
+  "solucoes": "",
+  "curso": "https://ocw.mit.edu/courses/sts-002-toward-the-scientific-revolution-fall-2003/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "David Kaiser, STS.002 Toward the Scientific Revolution, outono de 2003. MIT OpenCourseWare. Questões traduzidas e adaptadas; roteiros escritos para o Curriculum.",
+  "topicos": [
+   "fil-platao",
+   "fil-aristoteles",
+   "fil-medieval"
+  ],
+  "tipo": "dissertativa",
+  "questoes": [
+   {
+    "q": "Compare a física e a cosmologia de Platão e de Aristóteles. Dê atenção especial à noção de forma e ao papel da matemática, da razão e da observação empírica em cada um. Use exemplos das obras para sustentar o que afirmar.",
+    "roteiro": [
+     "Platão: as Formas existem separadas e o mundo sensível é imagem delas; a linha dividida e a caverna desvalorizam os sentidos; no Timeu, o cosmo é ordenado por figuras geométricas, e a matemática é a via para a natureza.",
+     "Aristóteles: as substâncias primeiras são indivíduos sensíveis compostos de matéria e forma; a forma está nas coisas, não separada.",
+     "Aristóteles explica pela natureza como princípio interno de movimento e pelas quatro causas, a final incluída; sua física é qualitativa e parte da observação.",
+     "Exemplos concretos: os elementos e lugares naturais, o éter celeste e o primeiro motor em Aristóteles contra os sólidos regulares do Timeu.",
+     "Conclui avaliando o que cada um ganha e perde: rigor matemático contra explicação causal próxima da experiência."
+    ],
+    "origem": "2"
+   },
+   {
+    "q": "Avalie a afirmação: 'Aristóteles foi antes de tudo um biólogo. Só entendendo seu trabalho biológico podemos dar sentido aos seus outros escritos de filosofia natural.'",
+    "roteiro": [
+     "Mostra a força da tese: a teleologia e a causa final se modelam nos seres vivos, que são os casos exemplares de substância.",
+     "Usa o tratado Sobre a alma: a alma como forma de um corpo natural que tem vida em potência, e a percepção explicada nesse quadro.",
+     "Lembra a prática de observação e classificação de animais e sua importância na obra.",
+     "Aponta limites: lógica, metafísica, cosmologia e o primeiro motor não se reduzem à biologia.",
+     "Termina com uma posição matizada e justificada."
+    ],
+    "origem": "3"
+   },
+   {
+    "q": "Discuta algumas das maneiras pelas quais a Igreja interagiu com o aristotelismo na Idade Média.",
+    "roteiro": [
+     "Descreve a chegada das obras de Aristóteles ao Ocidente latino pelas traduções do grego e do árabe, com os comentários de Averróis, e o ensino nas universidades do século XIII.",
+     "Mostra a síntese de Tomás de Aquino: a alma como forma do corpo, o conhecimento que parte dos sentidos e as cinco vias apoiadas na física do movimento e das causas.",
+     "Aponta os pontos de conflito, como a eternidade do mundo e a unidade do intelecto, e as condenações de Paris em 1277.",
+     "Menciona a crítica de Ockham e o nominalismo como reação interna à escolástica aristotélica.",
+     "Conclui sobre a relação: nem rejeição simples nem aceitação passiva, mas apropriação com limites."
+    ],
+    "origem": "6"
+   },
+   {
+    "q": "Avalie a afirmação: 'A Idade Média, do século VIII ao XIII, foi um período de declínio científico e técnico, e com razão foi chamada de Idade das Trevas.'",
+    "roteiro": [
+     "Lembra que o rótulo foi criado pelos humanistas para se separar do período anterior.",
+     "Cita a ciência em árabe: tradução e correção de Ptolomeu, Galeno e Euclides em Bagdá.",
+     "Cita as traduções latinas de Toledo e da Sicília e a fundação das universidades.",
+     "Cita inovações técnicas do período, como moinhos e o arado pesado, e a filosofia natural escolástica.",
+     "Conclui avaliando continuidade e ruptura, sem trocar a imagem de trevas por outra romântica."
+    ],
+    "origem": "7"
+   }
+  ]
+ },
+ {
+  "id": "cam-pht0-1-2021",
+  "univ": "Cambridge",
+  "codigo": "PHT0/1",
+  "disciplina": "Metafísica (Philosophy Tripos, Part IA, Paper 1)",
+  "titulo": "prova de junho de 2021",
+  "original": "https://www.phil.cam.ac.uk/files/exam_paper_pht0_1_2021.pdf",
+  "solucoes": "",
+  "curso": "https://www.phil.cam.ac.uk/files/gtc_2025-26_-_final_2025_07.pdf",
+  "licenca": "não declarada",
+  "licenca_url": "",
+  "credito": "Faculty of Philosophy, University of Cambridge. O PDF não declara licença aberta; entra só como link.",
+  "topicos": [
+   "fil-hume",
+   "fil-mente",
+   "fil-epistemologia",
+   "fil-intro"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "cam-pht0-2-2021",
+  "univ": "Cambridge",
+  "codigo": "PHT0/2",
+  "disciplina": "Ética e filosofia política (Philosophy Tripos, Part IA, Paper 2)",
+  "titulo": "prova de junho de 2021",
+  "original": "https://www.phil.cam.ac.uk/files/exam_paper_pht0_2_2021.pdf",
+  "solucoes": "",
+  "curso": "https://www.phil.cam.ac.uk/files/gtc_2025-26_-_final_2025_07.pdf",
+  "licenca": "não declarada",
+  "licenca_url": "",
+  "credito": "Faculty of Philosophy, University of Cambridge. O PDF não declara licença aberta; entra só como link.",
+  "topicos": [
+   "fil-etica",
+   "fil-politica"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "cam-pht0-3-2021",
+  "univ": "Cambridge",
+  "codigo": "PHT0/3",
+  "disciplina": "Significado (Philosophy Tripos, Part IA, Paper 3)",
+  "titulo": "prova de junho de 2021",
+  "original": "https://www.phil.cam.ac.uk/files/exam_paper_pht0_3_2021.pdf",
+  "solucoes": "",
+  "curso": "https://www.phil.cam.ac.uk/files/gtc_2025-26_-_final_2025_07.pdf",
+  "licenca": "não declarada",
+  "licenca_url": "",
+  "credito": "Faculty of Philosophy, University of Cambridge. O PDF não declara licença aberta; entra só como link.",
+  "topicos": [
+   "fil-analitica"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "cam-pht0-4-2021",
+  "univ": "Cambridge",
+  "codigo": "PHT0/4",
+  "disciplina": "Textos clássicos: Platão, Descartes e Mill (Philosophy Tripos, Part IA, Paper 4)",
+  "titulo": "prova de junho de 2021",
+  "original": "https://www.phil.cam.ac.uk/files/exam_paper_pht0_4_2021.pdf",
+  "solucoes": "",
+  "curso": "https://www.phil.cam.ac.uk/files/gtc_2025-26_-_final_2025_07.pdf",
+  "licenca": "não declarada",
+  "licenca_url": "",
+  "credito": "Faculty of Philosophy, University of Cambridge. O PDF não declara licença aberta; entra só como link.",
+  "topicos": [
+   "fil-platao",
+   "fil-descartes",
+   "fil-etica"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "cam-pht1-1-2021",
+  "univ": "Cambridge",
+  "codigo": "PHT1/1",
+  "disciplina": "Conhecimento, linguagem e mundo (Philosophy Tripos, Part IB, Paper 1)",
+  "titulo": "prova de junho de 2021",
+  "original": "https://www.phil.cam.ac.uk/files/exam_paper_pht1_1_ib_paper_1_2021_.pdf",
+  "solucoes": "",
+  "curso": "https://www.phil.cam.ac.uk/files/gtc_2025-26_-_final_2025_07.pdf",
+  "licenca": "não declarada",
+  "licenca_url": "",
+  "credito": "Faculty of Philosophy, University of Cambridge. O PDF não declara licença aberta; entra só como link.",
+  "topicos": [
+   "fil-epistemologia",
+   "fil-analitica"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "cam-pht1-2-2023",
+  "univ": "Cambridge",
+  "codigo": "PHT1/2",
+  "disciplina": "História da filosofia analítica (Philosophy Tripos, Part IB, Paper 2)",
+  "titulo": "prova de maio de 2023",
+  "original": "https://www.phil.cam.ac.uk/sites/default/files/pht1_paper_2_history_of_analytical_philosophy_final_1.pdf",
+  "solucoes": "",
+  "curso": "https://www.phil.cam.ac.uk/files/gtc_2025-26_-_final_2025_07.pdf",
+  "licenca": "não declarada",
+  "licenca_url": "",
+  "credito": "Faculty of Philosophy, University of Cambridge. O PDF não declara licença aberta; entra só como link.",
+  "topicos": [
+   "fil-analitica"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "cam-pht0-1-2012",
+  "univ": "Cambridge",
+  "codigo": "PHT0/1",
+  "disciplina": "Metafísica e filosofia da mente (Philosophy Tripos, Part IA, Paper 1)",
+  "titulo": "prova de maio de 2012",
+  "original": "https://www.phil.cam.ac.uk/system/files/documents/1a-paper-01-2012.pdf",
+  "solucoes": "",
+  "curso": "https://www.phil.cam.ac.uk/files/gtc_2025-26_-_final_2025_07.pdf",
+  "licenca": "não declarada",
+  "licenca_url": "",
+  "credito": "Faculty of Philosophy, University of Cambridge. O PDF não declara licença aberta; entra só como link.",
+  "topicos": [
+   "fil-religiao",
+   "fil-mente"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "cam-pht1-7-2017",
+  "univ": "Cambridge",
+  "codigo": "PHT1/7",
+  "disciplina": "Filosofia política (Philosophy Tripos, Part IB, Paper 7)",
+  "titulo": "prova de maio de 2017",
+  "original": "https://www.phil.cam.ac.uk/sites/default/files/part-ib-paper-7-political-philosophy-final-2017.pdf",
+  "solucoes": "",
+  "curso": "https://www.phil.cam.ac.uk/files/gtc_2025-26_-_final_2025_07.pdf",
+  "licenca": "não declarada",
+  "licenca_url": "",
+  "credito": "Faculty of Philosophy, University of Cambridge. O PDF não declara licença aberta; entra só como link.",
+  "topicos": [
+   "fil-politicacont",
+   "fil-politica"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "cam-pht2-8-2018",
+  "univ": "Cambridge",
+  "codigo": "PHT2/8",
+  "disciplina": "Lógica filosófica (Philosophy Tripos, Part II, Paper 8)",
+  "titulo": "prova de maio de 2018",
+  "original": "https://www.phil.cam.ac.uk/sites/default/files/part-ii-paper-8-final-2018.pdf",
+  "solucoes": "",
+  "curso": "https://www.phil.cam.ac.uk/files/gtc_2025-26_-_final_2025_07.pdf",
+  "licenca": "não declarada",
+  "licenca_url": "",
+  "credito": "Faculty of Philosophy, University of Cambridge. O PDF não declara licença aberta; entra só como link.",
+  "topicos": [
+   "fil-matematica",
+   "fil-logica"
+  ],
+  "tipo": "link",
+  "questoes": []
+ }
+]

@@ -1,0 +1,3249 @@
+{
+ "let-linguistica": {
+  "cartas": [
+   {
+    "f": "A linguística é descritiva ou prescritiva?",
+    "v": "Descritiva: descreve como as línguas funcionam, em vez de ensinar a falar corretamente. Um juízo como 'isso não existe' é norma, não descrição.",
+    "passo": "let-linguistica-1"
+   },
+   {
+    "f": "Quais são as seis funções da linguagem de Jakobson?",
+    "v": "Emotiva (emissor), conativa (destinatário), referencial (contexto), fática (canal), metalinguística (código) e poética (mensagem).",
+    "passo": "let-linguistica-2"
+   },
+   {
+    "f": "O que o signo linguístico une, segundo Saussure?",
+    "v": "Um conceito (significado) e uma imagem acústica (significante). A ligação entre eles é arbitrária e fixada por convenção.",
+    "passo": "let-linguistica-3"
+   },
+   {
+    "f": "O que é o valor de um signo?",
+    "v": "É o que ele vale por oposição aos outros signos do sistema. Por isso os recortes de sentido mudam de uma língua para outra.",
+    "passo": "let-linguistica-3"
+   },
+   {
+    "f": "Língua e fala, em Saussure",
+    "v": "Língua é o sistema partilhado pelos falantes; fala é o uso individual. Saussure toma a língua como objeto da linguística.",
+    "passo": "let-linguistica-4"
+   },
+   {
+    "f": "Sincronia e diacronia",
+    "v": "Sincronia é o estudo da língua num momento dado; diacronia é o estudo da mudança ao longo do tempo.",
+    "passo": "let-linguistica-4"
+   },
+   {
+    "f": "Relações sintagmáticas e paradigmáticas",
+    "v": "Sintagmáticas ligam unidades presentes na mesma sequência (a linha). Paradigmáticas ligam uma unidade às que poderiam ocupar o seu lugar (a coluna).",
+    "passo": "let-linguistica-4"
+   },
+   {
+    "f": "Competência, para Chomsky",
+    "v": "O conhecimento que permite ao falante produzir e julgar frases que nunca ouviu. É o objeto da gramática gerativa.",
+    "passo": "let-linguistica-5"
+   },
+   {
+    "f": "Quais são os níveis de análise?",
+    "v": "Sons (fonética e fonologia), palavras (morfologia), frases (sintaxe) e sentidos (semântica e pragmática). Cada nível tem unidades e regras próprias.",
+    "passo": "let-linguistica-6"
+   },
+   {
+    "f": "Variação linguística",
+    "v": "Formas diferentes de dizer a mesma coisa na mesma comunidade, como 'nós' e 'a gente'. A escolha segue padrões de região, classe, idade e situação.",
+    "passo": "let-linguistica-7"
+   },
+   {
+    "f": "Por que a mudança permite reconstruir línguas antigas?",
+    "v": "Porque as mudanças de som são regulares e se repetem nas mesmas condições. Correspondências sistemáticas entre línguas aparentadas apontam para a forma de origem.",
+    "passo": "let-linguistica-8"
+   },
+   {
+    "f": "O que a pragmática estuda?",
+    "v": "O que o contexto acrescenta ao que a frase significa. 'Está frio aqui' pode ser um pedido para fechar a janela.",
+    "passo": "let-linguistica-9"
+   },
+   {
+    "f": "O debate sobre a aquisição",
+    "v": "Crianças dominam a gramática da língua ao redor em poucos anos. Discute-se quanto disso vem de uma faculdade inata e quanto vem do uso.",
+    "passo": "let-linguistica-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Um professor afirma: 'A gente vamos' não existe em português. Do ponto de vista da linguística, como tratar esse juízo?",
+    "opcoes": [
+     "Como prova de que a forma é rara demais para merecer estudo.",
+     "Como norma, que a linguística reformularia como hipótese testável com dados de fala.",
+     "Como dado de competência, pois o professor é falante nativo e pode julgar a frase sozinho.",
+     "Como descrição correta, pois a forma fere a concordância verbal que as gramáticas ensinam e registram."
+    ],
+    "certa": 1,
+    "explica": "Dizer que uma forma 'não existe' é prescrever, e a forma aparece na fala de muitos brasileiros. A regra de concordância da gramática normativa é recomendação, não descrição do que se fala.",
+    "passo": "let-linguistica-1"
+   },
+   {
+    "q": "Numa ligação ruim, alguém diz: 'Alô? Está me ouvindo?'. Qual função de Jakobson predomina?",
+    "opcoes": [
+     "Conativa, centrada no destinatário.",
+     "Metalinguística, centrada no código.",
+     "Referencial, centrada no contexto.",
+     "Fática, centrada no canal."
+    ],
+    "certa": 3,
+    "explica": "A frase só verifica se o contato funciona, e isso é a função fática. Parece conativa por se dirigir ao ouvinte, mas não busca mudar o que ele faz ou pensa.",
+    "passo": "let-linguistica-2"
+   },
+   {
+    "q": "O português tem uma palavra, 'rio'. O francês separa 'fleuve', o rio que deságua no mar, de 'rivière'. Que conceito saussuriano isso ilustra?",
+    "opcoes": [
+     "A motivação do signo: as palavras de cada língua imitam as coisas que nomeiam.",
+     "O valor: o sentido de cada signo depende dos outros signos do sistema.",
+     "A mudança do signo: o francês alterou o sentido latino de 'rio' com o tempo.",
+     "A linearidade do significante: os sons vêm um depois do outro."
+    ],
+    "certa": 1,
+    "explica": "Cada língua recorta o mesmo campo de modo próprio, e o que 'rivière' significa depende da existência de 'fleuve'. Isso é valor; não há imitação da coisa, o que excluiria a motivação.",
+    "passo": "let-linguistica-3"
+   },
+   {
+    "q": "Na frase 'O menino comprou dois livros', trocar 'comprou' por 'leu' ou 'vendeu' revela que tipo de relação?",
+    "opcoes": [
+     "De fala: as escolhas individuais que o sistema não prevê.",
+     "Diacrônica: as formas que o verbo teve ao longo da história da língua.",
+     "Sintagmática: as formas que se combinam umas com as outras na mesma sequência da frase.",
+     "Paradigmática: as formas que poderiam ocupar o mesmo lugar."
+    ],
+    "certa": 3,
+    "explica": "A coluna de substitutos possíveis para uma posição é o paradigma. A relação sintagmática é a da linha, entre 'o menino', 'comprou' e 'dois livros' presentes juntos.",
+    "passo": "let-linguistica-4"
+   },
+   {
+    "q": "Uma criança diz 'eu fazi', forma que nunca ouviu de adulto algum. Para a gramática gerativa, o que esse dado sugere?",
+    "opcoes": [
+     "Que a língua se aprende só pela correção dos pais.",
+     "Que ela aplica uma regra que construiu sozinha, e não apenas repete o que ouviu.",
+     "Que ela ainda não tem competência linguística alguma.",
+     "Que ela imita um adulto que fala errado perto dela."
+    ],
+    "certa": 1,
+    "explica": "'Fazi' generaliza a regra de 'comi, bebi' a um verbo irregular, e ninguém a ensinou. Isso mostra conhecimento de regras, e não imitação, que exigiria um modelo adulto dizendo 'fazi'.",
+    "passo": "let-linguistica-5"
+   },
+   {
+    "q": "Qual observação sobre 'Os desempregados voltaram cedo' pertence à sintaxe?",
+    "opcoes": [
+     "'Os desempregados' forma um bloco que funciona como sujeito de 'voltaram'.",
+     "O 's' de 'os' soa vozeado, como [z], antes do 'd' inicial de 'desempregados'.",
+     "'Desempregados' se divide em 'des-', 'empreg-', '-ad-' e '-os', cada um com valor.",
+     "A frase leva a supor que eles tinham saído antes."
+    ],
+    "certa": 0,
+    "explica": "A sintaxe trata de como as palavras se agrupam em constituintes e funções. A divisão em pedaços de palavra é morfologia, o som do 's' é fonologia, e a suposição de que saíram é sentido.",
+    "passo": "let-linguistica-6"
+   },
+   {
+    "q": "Numa entrevista, um falante usa 'a gente' na conversa descontraída e 'nós' quando explica um assunto técnico. O que isso mostra?",
+    "opcoes": [
+     "Que a mudança terminou e 'a gente' já substituiu 'nós'.",
+     "Que as duas formas se alternam ao acaso, sem padrão.",
+     "Variação por situação: a escolha entre variantes segue o tom e o assunto.",
+     "Que o falante ainda não domina o uso de 'nós'."
+    ],
+    "certa": 2,
+    "explica": "A troca acompanha a situação, e por isso tem padrão. Não indica falta de domínio, já que o falante usa 'nós' quando a situação pede.",
+    "passo": "let-linguistica-7"
+   },
+   {
+    "q": "Português 'noite, oito, leite'; espanhol 'noche, ocho, leche'; italiano 'notte, otto, latte'. O que a repetição sugere?",
+    "opcoes": [
+     "Que as semelhanças são coincidência, pois o som de cada língua muda ao acaso e sem regra.",
+     "Que o português tomou essas palavras emprestadas do espanhol.",
+     "Que um mesmo grupo de sons latino, '-ct-', mudou de modo regular em cada língua.",
+     "Que o italiano conservou o som latino sem mudança e as outras duas línguas o alteraram."
+    ],
+    "certa": 2,
+    "explica": "Latim 'nocte, octo, lacte' deu 'it' em português, 'ch' em espanhol e 'tt' em italiano, sempre do mesmo jeito. O italiano também mudou: 'ct' virou 'tt'.",
+    "passo": "let-linguistica-8"
+   },
+   {
+    "q": "Alguém pergunta 'Você sabe que horas são?' e ouve só 'Sei'. O que a resposta deixa de lado?",
+    "opcoes": [
+     "A pressuposição de que existe um relógio por perto.",
+     "O que o contexto acrescenta: a pergunta funciona como pedido para dizer as horas.",
+     "Uma ambiguidade sintática de 'que horas são'.",
+     "O significado literal da frase, que pergunta se a pessoa sabe."
+    ],
+    "certa": 1,
+    "explica": "A resposta responde ao sentido literal e ignora o pedido, que vem do contexto. É exatamente o que a pragmática estuda; o sentido literal foi respondido, não ignorado.",
+    "passo": "let-linguistica-9"
+   },
+   {
+    "q": "Que dado costuma ser usado a favor de uma faculdade inata da linguagem?",
+    "opcoes": [
+     "A frequência com que a criança ouve uma palavra prevê bem a idade em que ela a aprende.",
+     "A grande diversidade de ordens de palavras entre as línguas do mundo.",
+     "Crianças dominam regras complexas em poucos anos, com pouca correção.",
+     "A criança aprende a língua da comunidade em que cresce, e não a dos avós."
+    ],
+    "certa": 2,
+    "explica": "A rapidez com pouca instrução é o argumento clássico do lado inatista. A diversidade das línguas e o peso da frequência costumam ser usados pelo lado oposto.",
+    "passo": "let-linguistica-10"
+   }
+  ]
+ },
+ "let-analise": {
+  "cartas": [
+   {
+    "f": "Existe uma definição única de literatura?",
+    "v": "Não. Pesam a forma, a ficção, o uso e as instituições, e nenhum critério sozinho separa literatura de outros textos.",
+    "passo": "let-analise-1"
+   },
+   {
+    "f": "Como se contam as sílabas de um verso em português?",
+    "v": "Conta-se até a última sílaba tônica, e o que vem depois fica fora. Vogais em contato entre palavras costumam se juntar numa só sílaba.",
+    "passo": "let-analise-2"
+   },
+   {
+    "f": "Redondilha maior",
+    "v": "Verso de sete sílabas poéticas, como 'Minha terra tem palmeiras'.",
+    "passo": "let-analise-2"
+   },
+   {
+    "f": "Decassílabo heroico",
+    "v": "Verso de dez sílabas poéticas com acento interno na sexta.",
+    "passo": "let-analise-2"
+   },
+   {
+    "f": "Aliteração",
+    "v": "Repetição de um som consonantal em palavras próximas. A análise descreve o recurso antes de dizer o que o poema significa.",
+    "passo": "let-analise-3"
+   },
+   {
+    "f": "Enjambement",
+    "v": "A frase passa de um verso ao seguinte sem pausa. O corte do verso cria expectativa ou destaca a palavra que fica na ponta.",
+    "passo": "let-analise-3"
+   },
+   {
+    "f": "O método de Candido em Na sala de aula",
+    "v": "Parte da descrição dos detalhes formais para chegar a uma leitura do conjunto. A interpretação se apoia na descrição, e o método muda conforme o poema.",
+    "passo": "let-analise-4"
+   },
+   {
+    "f": "O que é uma personagem?",
+    "v": "Uma construção verbal feita de poucos traços que o leitor completa. Daí a ilusão de pessoa.",
+    "passo": "let-analise-5"
+   },
+   {
+    "f": "Narrador que participa da história",
+    "v": "Só sabe o que viveu ou ouviu e pode enganar, errar ou se gabar, como Castelo em 'O homem que sabia javanês'.",
+    "passo": "let-analise-6"
+   },
+   {
+    "f": "Por que o conto serve para treinar leitura?",
+    "v": "Porque concentra: cada detalhe tende a trabalhar para o efeito final.",
+    "passo": "let-analise-7"
+   },
+   {
+    "f": "Formalismo russo",
+    "v": "Estuda os procedimentos que tornam a linguagem literária diferente da comum, como o estranhamento.",
+    "passo": "let-analise-8"
+   },
+   {
+    "f": "New Criticism",
+    "v": "Lê o poema como unidade, atento a tensões, ironia e ambiguidade, sem recorrer à biografia do autor.",
+    "passo": "let-analise-8"
+   },
+   {
+    "f": "O social na obra, segundo Candido",
+    "v": "Importa quando vira forma: modo de narrar, ritmo, relação entre personagens. Procurar só o tema social deixa a obra de fora.",
+    "passo": "let-analise-9"
+   },
+   {
+    "f": "Leitor, identidade e valor",
+    "v": "Teorias do leitor, do feminismo, da crítica negra e do pós-colonialismo perguntam quem lê, quem escreve e quem decide o que vale. Parte da crítica responde que o valor estético não se reduz a essas posições.",
+    "passo": "let-analise-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Uma notícia curta copiada em versos, com as linhas quebradas, passa a ser lida com outra atenção. Que ideia isso apoia?",
+    "opcoes": [
+     "Que a quebra de linha não muda nada no texto.",
+     "Que basta o texto ser de um autor consagrado.",
+     "Que a forma e o modo de ler pesam quando chamamos um texto de literatura.",
+     "Que literatura se define só por ser ficção."
+    ],
+    "certa": 2,
+    "explica": "A notícia não virou ficção nem ganhou autor famoso, e mesmo assim a leitura mudou. Isso mostra o peso da forma e do uso; a ficção sozinha não explica o efeito.",
+    "passo": "let-analise-1"
+   },
+   {
+    "q": "Quantas sílabas poéticas tem o verso 'Onde canta o sabiá'?",
+    "opcoes": [
+     "Oito.",
+     "Sete.",
+     "Seis.",
+     "Nove."
+    ],
+    "certa": 1,
+    "explica": "On-de-can-ta o-sa-bi-á: 'ta' e 'o' se juntam numa sílaba e a contagem para na tônica 'á', somando sete. Chega-se a oito quando se separa 'ta' de 'o'.",
+    "passo": "let-analise-2"
+   },
+   {
+    "q": "Um aluno escreve: 'O poema é triste porque fala de morte.' Segundo o passo sobre som, ritmo e imagem, o que falta na análise?",
+    "opcoes": [
+     "Resumir o conteúdo do poema em prosa, estrofe por estrofe.",
+     "Pesquisar a biografia do poeta para confirmar a tristeza.",
+     "Dizer qual lição de vida o poema ensina.",
+     "Descrever antes os recursos de som, corte de verso e imagem que produzem esse sentido."
+    ],
+    "certa": 3,
+    "explica": "A análise descreve os recursos antes de dizer o que o poema significa. A biografia não mostra como o texto produz a tristeza.",
+    "passo": "let-analise-3"
+   },
+   {
+    "q": "Ao refazer o caminho de Candido com um soneto, que frase deve ser riscada da interpretação?",
+    "opcoes": [
+     "Uma frase que adapta o método ao que esse poema pede.",
+     "Uma afirmação sobre o sentido que nenhum dado da descrição sustenta.",
+     "Uma frase que explica o efeito de uma rima sobre o sentido.",
+     "Uma frase que liga o ritmo de um verso a uma imagem do mesmo poema."
+    ],
+    "certa": 1,
+    "explica": "No método de Candido, a interpretação nasce dos detalhes formais. Ligar ritmo e imagem é justamente apoiar a leitura na descrição.",
+    "passo": "let-analise-4"
+   },
+   {
+    "q": "Um conto diz só que a personagem 'andava devagar e nunca olhava ninguém nos olhos'. O leitor a imagina tímida e solitária. O que isso mostra?",
+    "opcoes": [
+     "Que a personagem copia uma pessoa real conhecida do autor.",
+     "Que o leitor errou, pois só vale o que o texto afirma.",
+     "Que a personagem é feita de poucos traços verbais que o leitor completa.",
+     "Que o autor descreveu a personagem por inteiro."
+    ],
+    "certa": 2,
+    "explica": "Personagem é construção verbal, e a ilusão de pessoa vem do que o leitor supõe a partir de poucos traços. Completar não é erro: é como a personagem funciona.",
+    "passo": "let-analise-5"
+   },
+   {
+    "q": "Em 'O homem que sabia javanês', Castelo conta como enganou todos fingindo saber javanês. Por que o leitor deve desconfiar dele?",
+    "opcoes": [
+     "Porque é narrador onisciente que sabe tudo e esconde o que sabe do leitor.",
+     "Porque o conto não tem narrador, só diálogos.",
+     "Porque narra em terceira pessoa, longe dos fatos.",
+     "Porque narra a própria história e já mostrou que mente e se gaba."
+    ],
+    "certa": 3,
+    "explica": "Castelo narra em primeira pessoa o próprio golpe, e um narrador assim pode enganar, errar ou se gabar. Ele não é onisciente: só sabe o que viveu.",
+    "passo": "let-analise-6"
+   },
+   {
+    "q": "'Pai contra mãe' abre descrevendo instrumentos de ferro usados contra escravizados. Que função essa abertura tem no conto?",
+    "opcoes": [
+     "É uma digressão histórica sem ligação com o enredo.",
+     "Prepara o desfecho: a violência dada como passada volta na captura de Arminda.",
+     "Apresenta Cândido Neves como dono de escravizados.",
+     "Serve só para datar a ação, situando o conto no tempo em que ainda havia escravidão."
+    ],
+    "certa": 1,
+    "explica": "No conto, cada detalhe tende a trabalhar para o efeito final, e a abertura dá a medida da violência do desfecho. Cândido Neves não é dono de escravizados: caça fugitivos por dinheiro.",
+    "passo": "let-analise-7"
+   },
+   {
+    "q": "Diante de um poema, quem perguntaria: 'que procedimentos tornam esta linguagem estranha em relação à fala comum?'",
+    "opcoes": [
+     "Um new critic.",
+     "Um formalista russo.",
+     "Um crítico biográfico.",
+     "Um crítico estruturalista."
+    ],
+    "certa": 1,
+    "explica": "Procedimento e estranhamento são conceitos do formalismo russo. O new critic perguntaria sobre tensões, ironia e ambiguidade na unidade do poema.",
+    "passo": "let-analise-8"
+   },
+   {
+    "q": "Qual leitura segue o método de Candido em 'Dialética da malandragem'?",
+    "opcoes": [
+     "Analisar a forma e o conteúdo social separadamente.",
+     "Listar os costumes do Rio de Janeiro que o romance retrata com fidelidade de documento.",
+     "Mostrar que a oscilação entre ordem e desordem organiza a forma do romance.",
+     "Usar o romance como documento histórico sobre a polícia do Rio no tempo do rei."
+    ],
+    "certa": 2,
+    "explica": "Para Candido, o social entra na obra quando vira forma. Dizer que o livro 'retrata' o Rio fica no tema e deixa a construção do romance de fora.",
+    "passo": "let-analise-9"
+   },
+   {
+    "q": "Uma crítica feminista pergunta por que poucas autoras entram na lista de leituras escolares. O que responde parte da crítica, segundo o passo?",
+    "opcoes": [
+     "Que o valor estético não se reduz à posição social de quem escreve ou lê.",
+     "Que só o leitor decide o sentido, e o autor não conta.",
+     "Que valor estético e identidade são a mesma coisa.",
+     "Que a pergunta é ilegítima porque o cânone é fixo."
+    ],
+    "certa": 0,
+    "explica": "O passo opõe as teorias da identidade a quem defende que o valor estético não se reduz a essas posições. A ideia de que só o leitor decide o sentido é tese das teorias do leitor, não essa resposta.",
+    "passo": "let-analise-10"
+   }
+  ]
+ },
+ "let-fonologia": {
+  "cartas": [
+   {
+    "f": "O que se diz ao descrever um som da fala?",
+    "v": "O que fazem a laringe, a língua, os lábios e o palato mole com o ar que vem dos pulmões.",
+    "passo": "let-fonologia-1"
+   },
+   {
+    "f": "Vozeamento",
+    "v": "Vibração das pregas vocais na laringe. Separa pares como 's' e 'z', 'f' e 'v', 'p' e 'b'.",
+    "passo": "let-fonologia-1"
+   },
+   {
+    "f": "Três parâmetros das consoantes",
+    "v": "Modo de articulação, lugar de articulação e vozeamento. Bastam para distinguir as consoantes do português.",
+    "passo": "let-fonologia-2"
+   },
+   {
+    "f": "Qual consoante mais varia entre regiões do Brasil?",
+    "v": "O 'r', em palavras como 'porta', 'carro' e 'mar'.",
+    "passo": "let-fonologia-2"
+   },
+   {
+    "f": "Traços das vogais",
+    "v": "Altura, anterioridade, arredondamento e nasalidade.",
+    "passo": "let-fonologia-3"
+   },
+   {
+    "f": "Vogais do português brasileiro por posição",
+    "v": "Sete vogais orais tônicas, cinco antes do acento e três no fim da palavra (i, a, u), na maior parte do Brasil.",
+    "passo": "let-fonologia-3"
+   },
+   {
+    "f": "Para que serve o alfabeto fonético internacional?",
+    "v": "Dá um símbolo a cada som e libera a análise da ortografia. Transcrever obriga a ouvir o que se diz, e não o que se escreve.",
+    "passo": "let-fonologia-4"
+   },
+   {
+    "f": "Fonema e alofone",
+    "v": "Fonema é a unidade que distingue palavras. Alofones são variantes de um fonema que não mudam a palavra.",
+    "passo": "let-fonologia-5"
+   },
+   {
+    "f": "Par mínimo e distribuição complementar",
+    "v": "Par mínimo: duas palavras que diferem num só som, como 'pato' e 'bato'. Distribuição complementar: dois sons que nunca ocupam o mesmo contexto, como [t] e [tʃ] num falar do Sudeste.",
+    "passo": "let-fonologia-5"
+   },
+   {
+    "f": "Neutralização",
+    "v": "Perda de uma oposição numa posição. Em fim de sílaba, 's' e 'z' não distinguem palavras.",
+    "passo": "let-fonologia-6"
+   },
+   {
+    "f": "Partes da sílaba",
+    "v": "Ataque, núcleo e coda. O português aceita poucos sons na coda e insere ou apaga vogais para resolver os casos difíceis.",
+    "passo": "let-fonologia-7"
+   },
+   {
+    "f": "Onde cai o acento em português?",
+    "v": "Numa das três últimas sílabas. A posição pode distinguir palavras, como 'sábia', 'sabia' e 'sabiá'.",
+    "passo": "let-fonologia-8"
+   },
+   {
+    "f": "Processos fonológicos",
+    "v": "Assimilação, apagamento, inserção e harmonia vocálica. São regulares e podem ser escritos como regras.",
+    "passo": "let-fonologia-9"
+   },
+   {
+    "f": "Português europeu e brasileiro",
+    "v": "O europeu reduz muito ou apaga vogais átonas que o brasileiro pronuncia. A entoação, a melodia da frase, também distingue pergunta de afirmação.",
+    "passo": "let-fonologia-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Com a mão na garganta, você alterna 'f' e 'v' e sente vibração só no 'v'. Que parte do aparelho fonador faz a diferença?",
+    "opcoes": [
+     "O palato mole, que se abaixa e deixa o ar sair pelo nariz no 'v'.",
+     "Os lábios, que se fecham mais e com mais força no 'v'.",
+     "A língua, que toca os dentes no 'v'.",
+     "A laringe, com a vibração das pregas vocais."
+    ],
+    "certa": 3,
+    "explica": "'F' e 'v' têm o mesmo lugar e o mesmo modo; só o 'v' é vozeado, e o vozeamento vem da laringe. O palato mole abaixado daria um som nasal, o que não é o caso.",
+    "passo": "let-fonologia-1"
+   },
+   {
+    "q": "Que consoante é oclusiva, bilabial e vozeada?",
+    "opcoes": [
+     "[v]",
+     "[p]",
+     "[m]",
+     "[b]"
+    ],
+    "certa": 3,
+    "explica": "[b] fecha os dois lábios, solta o ar de uma vez e vibra as pregas vocais. [p] tem o mesmo lugar e modo, mas é desvozeado.",
+    "passo": "let-fonologia-2"
+   },
+   {
+    "q": "Pela regra do passo, como soam na maior parte do Brasil as vogais finais átonas de 'sete' e 'bolo'?",
+    "opcoes": [
+     "Como [e] e [o] fechados, iguais à escrita.",
+     "Somem sempre, como no português europeu.",
+     "Como [i] e [u], pois no fim da palavra só restam três vogais.",
+     "Como vogais abertas, [ɛ] e [ɔ]."
+    ],
+    "certa": 2,
+    "explica": "Em posição átona final o sistema se reduz a i, a, u, e por isso se ouve 'seti' e 'bolu'. Seguir a escrita é o erro que a transcrição fonética quer evitar.",
+    "passo": "let-fonologia-3"
+   },
+   {
+    "q": "Por que transcrever 'leite quente' em símbolos fonéticos, e não só com a ortografia?",
+    "opcoes": [
+     "Para mostrar a origem latina das palavras.",
+     "Para registrar o [tʃ] e o [i] que muitos dizem onde se escreve 't' e 'e'.",
+     "Para separar as palavras em morfemas.",
+     "Para corrigir a pronúncia dos falantes segundo a forma escrita das palavras."
+    ],
+    "certa": 1,
+    "explica": "O alfabeto fonético registra o que se diz, e não o que se escreve. Ele descreve a pronúncia, não a corrige.",
+    "passo": "let-fonologia-4"
+   },
+   {
+    "q": "Num falar do Sudeste, 'tatu' tem [t] e 'tia' tem [tʃ]. Por que [t] e [tʃ] contam como um mesmo fonema?",
+    "opcoes": [
+     "Porque formam um par mínimo.",
+     "Porque os dois são desvozeados.",
+     "Porque os dois sons são escritos com a mesma letra 't' na ortografia.",
+     "Porque [tʃ] só aparece antes de [i], e a troca nunca muda a palavra."
+    ],
+    "certa": 3,
+    "explica": "Sons em distribuição complementar, cuja troca não cria palavra nova, são alofones de um fonema. A letra não decide nada: a fonologia trata de sons, não da escrita.",
+    "passo": "let-fonologia-5"
+   },
+   {
+    "q": "Em 'mês bonito' o 's' final soa [z]; em 'mês passado', [s]. Qual regra, com um traço, explica isso?",
+    "opcoes": [
+     "A sibilante final é sempre vozeada.",
+     "Antes de consoante bilabial, a sibilante vira [z].",
+     "A sibilante assume o lugar de articulação da consoante seguinte.",
+     "Em fim de sílaba, a sibilante assume o vozeamento da consoante seguinte."
+    ],
+    "certa": 3,
+    "explica": "'B' é vozeado e 'p' não, e a sibilante acompanha esse traço. A regra das bilabiais falha porque 'p' também é bilabial e ali sai [s].",
+    "passo": "let-fonologia-6"
+   },
+   {
+    "q": "Por que muitos brasileiros dizem 'adevogado' ou 'adivogado'?",
+    "opcoes": [
+     "Porque a vogal tônica 'a' se espalha para trás por harmonia vocálica.",
+     "Porque 'd' não cabe na coda, e a fala insere uma vogal depois dele.",
+     "Porque o 'd' é apagado e a vogal que sobra se repete na sílaba seguinte.",
+     "Porque o acento recua para o primeiro 'a'."
+    ],
+    "certa": 1,
+    "explica": "O português aceita poucos sons em fim de sílaba e resolve os casos difíceis inserindo vogais. O 'd' não some: ganha uma vogal e vira início de sílaba.",
+    "passo": "let-fonologia-7"
+   },
+   {
+    "q": "'Sábia', 'sabia' e 'sabiá'. O que diferencia as três palavras?",
+    "opcoes": [
+     "O número de sílabas.",
+     "A posição do acento, que muda a sílaba tônica.",
+     "As vogais, que são diferentes nas três.",
+     "Nada na fala; só a escrita as distingue."
+    ],
+    "certa": 1,
+    "explica": "As três têm as mesmas sílabas, sa-bi-a, e o acento cai em cada uma das três últimas. Isso mostra que a posição do acento pode distinguir palavras.",
+    "passo": "let-fonologia-8"
+   },
+   {
+    "q": "'Minino' por 'menino' resulta de qual processo?",
+    "opcoes": [
+     "Assimilação: a vogal 'e' se fecha em 'i' por causa da consoante nasal seguinte.",
+     "Harmonia vocálica: o 'e' pretônico sobe para 'i' por causa do 'i' tônico.",
+     "Inserção de uma vogal entre consoantes.",
+     "Apagamento de uma vogal átona."
+    ],
+    "certa": 1,
+    "explica": "A vogal pretônica copia a altura da tônica 'i', e isso é harmonia. Nada é apagado nem inserido: o número de sílabas continua o mesmo.",
+    "passo": "let-fonologia-9"
+   },
+   {
+    "q": "Comparando a transcrição brasileira e a europeia da mesma fábula, que diferença salta aos olhos?",
+    "opcoes": [
+     "O português europeu reduz ou apaga muitas vogais átonas que o brasileiro pronuncia.",
+     "O brasileiro apaga vogais tônicas que o europeu mantém.",
+     "A pronúncia é a mesma; muda só a ortografia.",
+     "O europeu tem bem menos consoantes que o brasileiro."
+    ],
+    "certa": 0,
+    "explica": "A redução das átonas é a marca mais visível do português europeu. São as átonas, e não as tônicas, que se reduzem.",
+    "passo": "let-fonologia-10"
+   }
+  ]
+ },
+ "let-gramatica": {
+  "cartas": [
+   {
+    "f": "Três sentidos de 'gramática'",
+    "v": "O que o falante sabe, a descrição desse saber e o conjunto de regras recomendadas. Confundi-los alimenta muita briga sobre língua.",
+    "passo": "let-gramatica-1"
+   },
+   {
+    "f": "Morfema",
+    "v": "A menor unidade com significado ou função. Pode ter mais de uma forma.",
+    "passo": "let-gramatica-2"
+   },
+   {
+    "f": "Alomorfe",
+    "v": "Cada forma de um mesmo morfema, como 'in-' em 'infeliz' e 'im-' em 'impossível'.",
+    "passo": "let-gramatica-2"
+   },
+   {
+    "f": "Como provar um corte de palavra?",
+    "v": "Comparando séries: outra palavra em que o mesmo pedaço aparece com o mesmo valor prova que ele existe.",
+    "passo": "let-gramatica-2"
+   },
+   {
+    "f": "Flexão de número",
+    "v": "O '-s' do plural é regular. O singular não tem marca visível, um morfema zero.",
+    "passo": "let-gramatica-3"
+   },
+   {
+    "f": "Gênero gramatical",
+    "v": "Mistura desinência ('menino/menina'), palavras diferentes ('homem/mulher') e pura convenção ('o sofá', 'a tribo').",
+    "passo": "let-gramatica-3"
+   },
+   {
+    "f": "Molde do verbo regular",
+    "v": "Radical, vogal temática, marca de tempo e modo e marca de pessoa e número, como em 'cant-á-va-mos'.",
+    "passo": "let-gramatica-4"
+   },
+   {
+    "f": "Verbo irregular",
+    "v": "Um desvio localizado do molde regular, como 'fiz' diante de 'fazemos'.",
+    "passo": "let-gramatica-4"
+   },
+   {
+    "f": "Derivação e composição",
+    "v": "Derivação junta afixos a uma base, como em 'deletável'. Composição junta bases, como em 'guarda-chuva'.",
+    "passo": "let-gramatica-5"
+   },
+   {
+    "f": "O problema das dez classes escolares",
+    "v": "Misturam critérios de forma, função e sentido. Separar os critérios, como propõem Mattoso Câmara e os descritivistas, muda o mapa.",
+    "passo": "let-gramatica-6"
+   },
+   {
+    "f": "Sintagma",
+    "v": "Bloco de palavras que se move e se substitui junto. Testes de troca por pronome e de deslocamento o revelam.",
+    "passo": "let-gramatica-7"
+   },
+   {
+    "f": "Função e papel",
+    "v": "Sujeito e objeto são funções da estrutura; agente e paciente são papéis de sentido. Em 'O vaso quebrou', o sujeito é paciente.",
+    "passo": "let-gramatica-8"
+   },
+   {
+    "f": "Relativa padrão e relativa da fala",
+    "v": "'O livro de que falei' leva a preposição antes do relativo. 'O livro que eu falei', comum na fala, a deixa de fora.",
+    "passo": "let-gramatica-9"
+   },
+   {
+    "f": "Normativas e descritivas",
+    "v": "Bechara e Cunha e Cintra tomam a língua literária como referência; Perini, Castilho e Bagno partem do uso brasileiro. A escolha do corpus decide a regra.",
+    "passo": "let-gramatica-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Em qual frase 'gramática' significa o saber do falante?",
+    "opcoes": [
+     "A gramática de Perini registra 'vi ele' no uso brasileiro de hoje.",
+     "Toda criança de cinco anos já tem a gramática do português.",
+     "A gramática de Bechara condena 'vi ele' como construção a evitar.",
+     "Quem diz 'nós vai' não tem gramática nenhuma."
+    ],
+    "certa": 1,
+    "explica": "A criança sabe usar a língua sem ter lido livro algum, e esse saber é a gramática no primeiro sentido. A última frase confunde esse saber com as regras recomendadas: quem diz 'nós vai' segue uma regra.",
+    "passo": "let-gramatica-1"
+   },
+   {
+    "q": "Qual série prova que '-mente' é um morfema em 'infelizmente'?",
+    "opcoes": [
+     "felizmente, rapidamente, calmamente",
+     "infeliz, incapaz, inútil",
+     "mente, demente, semente",
+     "feliz, felicidade, felizardo, infelicidade"
+    ],
+    "certa": 0,
+    "explica": "Na primeira série, '-mente' aparece com o mesmo valor, formando advérbios a partir de adjetivos. Em 'demente' e 'semente' a sequência é igual, mas não tem o mesmo significado.",
+    "passo": "let-gramatica-2"
+   },
+   {
+    "q": "Em qual caso o gênero é marcado só pelo artigo?",
+    "opcoes": [
+     "o estudante / a estudante",
+     "o menino / a menina",
+     "a vítima, para homem ou mulher",
+     "o boi / a vaca"
+    ],
+    "certa": 0,
+    "explica": "'Estudante' não muda de forma, e só o artigo indica o gênero. 'A vítima' tem um único gênero gramatical para os dois sexos, então nem o artigo varia.",
+    "passo": "let-gramatica-3"
+   },
+   {
+    "q": "No presente de 'falar', usando 'você' e 'a gente' no lugar de 'tu' e 'nós', quantas terminações diferentes sobram em eu, você, ele, a gente, vocês e eles?",
+    "opcoes": [
+     "Seis, uma para cada pessoa do verbo.",
+     "Três: 'falo', 'fala' e 'falam'.",
+     "Quatro: 'falo', 'fala', 'falamos' e 'falam'.",
+     "Duas: 'fala' e 'falam'."
+    ],
+    "certa": 1,
+    "explica": "'Você', 'ele' e 'a gente' levam 'fala'; 'vocês' e 'eles' levam 'falam'; só 'eu' tem 'falo'. 'Falamos' some porque 'a gente' pede a forma de terceira pessoa.",
+    "passo": "let-gramatica-4"
+   },
+   {
+    "q": "Por que 'deletável' soa aceitável a quase todo falante, mesmo sendo palavra nova?",
+    "opcoes": [
+     "Porque já está nos dicionários há décadas.",
+     "Porque qualquer sufixo se junta a qualquer base.",
+     "Porque '-vel' se junta a verbos transitivos, e 'deletar' é um deles.",
+     "Porque é composição de duas palavras independentes."
+    ],
+    "certa": 2,
+    "explica": "A formação segue uma restrição produtiva: 'lavável', 'bebível', 'deletável'. É derivação, não composição, e a restrição existe, tanto que outras combinações ninguém aceita.",
+    "passo": "let-gramatica-5"
+   },
+   {
+    "q": "A gramática escolar define advérbio como a palavra que modifica verbo, adjetivo ou outro advérbio. Em qual uso a definição falha?",
+    "opcoes": [
+     "'Felizmente', em 'Felizmente ele chegou', que comenta a frase inteira.",
+     "'Aqui', em 'mora aqui', que modifica o verbo.",
+     "'Rapidamente', em 'correu rapidamente', que modifica o verbo.",
+     "'Muito', em 'muito bonito', que modifica um adjetivo."
+    ],
+    "certa": 0,
+    "explica": "'Felizmente' não modifica nenhuma palavra: avalia o fato todo do ponto de vista de quem fala. Os outros três casos cabem na definição escolar.",
+    "passo": "let-gramatica-6"
+   },
+   {
+    "q": "'O policial viu o ladrão com o binóculo.' Trocando 'o ladrão' por pronome, temos 'O policial o viu com o binóculo'. Que leitura sobra?",
+    "opcoes": [
+     "Só a de que o ladrão estava com o binóculo na mão.",
+     "As duas leituras continuam possíveis.",
+     "Só a de que o policial usou o binóculo para ver.",
+     "Nenhuma, pois a frase fica agramatical sem o nome."
+    ],
+    "certa": 2,
+    "explica": "Se 'com o binóculo' fizesse parte do bloco do ladrão, o pronome teria de substituir 'o ladrão com o binóculo' inteiro. Como o trecho ficou de fora, ele se liga ao verbo, e isso elimina a outra leitura.",
+    "passo": "let-gramatica-7"
+   },
+   {
+    "q": "Em 'O vaso foi quebrado pelo menino', qual é a função e o papel de 'o vaso'?",
+    "opcoes": [
+     "Sujeito, com papel de agente.",
+     "Sujeito, com papel de paciente.",
+     "Agente da passiva, com papel de paciente.",
+     "Objeto direto, com papel de paciente."
+    ],
+    "certa": 1,
+    "explica": "Na passiva, o vaso ocupa a função de sujeito, mas continua sendo o que sofre a ação. Confundir função com papel leva a chamá-lo de objeto, por ser paciente.",
+    "passo": "let-gramatica-8"
+   },
+   {
+    "q": "Qual frase segue a regra padrão da oração relativa com o verbo 'gostar de'?",
+    "opcoes": [
+     "Este é o filme de que mais gostei.",
+     "Este é o filme que mais gostei dele.",
+     "Este é o filme que mais gostei.",
+     "Este é o filme cujo mais gostei."
+    ],
+    "certa": 0,
+    "explica": "A norma padrão põe a preposição pedida pelo verbo antes do relativo. 'O filme que mais gostei' é a forma comum na fala, sem a preposição.",
+    "passo": "let-gramatica-9"
+   },
+   {
+    "q": "Diante de 'Me dá um copo d'água', por que Bechara e Perini chegam a regras diferentes?",
+    "opcoes": [
+     "Porque Perini defende que a escola ensine só a fala e abandone a norma.",
+     "Porque um parte da língua literária e o outro do uso brasileiro.",
+     "Porque a construção surgiu depois da publicação da gramática de Bechara.",
+     "Porque um dos dois desconhece a construção."
+    ],
+    "certa": 1,
+    "explica": "As gramáticas normativas descrevem a língua exemplar e literária, e as descritivas partem do uso; por isso a mesma forma recebe veredictos diferentes. Quem defende que a escola aceite boa parte do uso é Bagno, não Perini.",
+    "passo": "let-gramatica-10"
+   }
+  ]
+ },
+ "let-semantica": {
+  "cartas": [
+   {
+    "f": "Três modos de tratar o significado",
+    "v": "Como conceito na mente, como relação com o mundo ou como uso. Cada teoria parte de uma dessas escolhas.",
+    "passo": "let-semantica-1"
+   },
+   {
+    "f": "Definição clássica de categoria",
+    "v": "Uma lista de condições necessárias e suficientes: tudo o que as cumpre pertence à categoria, e nada mais.",
+    "passo": "let-semantica-2"
+   },
+   {
+    "f": "Teoria dos protótipos",
+    "v": "Há membros mais típicos que outros, e as bordas da categoria são imprecisas. Maçã é fruta mais típica que tomate.",
+    "passo": "let-semantica-2"
+   },
+   {
+    "f": "Acarretamento",
+    "v": "Se A é verdadeira, B tem de ser. Se se nega A, B deixa de estar garantida.",
+    "passo": "let-semantica-3"
+   },
+   {
+    "f": "Pressuposição",
+    "v": "Informação tomada como certa pela frase. Sobrevive à negação: 'João não parou de fumar' ainda pressupõe que ele fumava.",
+    "passo": "let-semantica-3"
+   },
+   {
+    "f": "Sentido e referência",
+    "v": "Referência é o objeto apontado; sentido é o modo de apresentá-lo. 'A estrela da manhã' e 'a estrela da tarde' têm a mesma referência e sentidos diferentes.",
+    "passo": "let-semantica-4"
+   },
+   {
+    "f": "Composicionalidade",
+    "v": "O sentido da frase depende do sentido das palavras e do modo como se combinam.",
+    "passo": "let-semantica-5"
+   },
+   {
+    "f": "Ambiguidade de escopo",
+    "v": "'Todo aluno leu um livro' pode querer dizer que cada um leu algum livro ou que há um livro que todos leram.",
+    "passo": "let-semantica-5"
+   },
+   {
+    "f": "Polissemia e homonímia",
+    "v": "Polissemia: sentidos ligados numa mesma forma, como 'boca'. Homonímia: sentidos sem relação, como 'manga' fruta e 'manga' da camisa.",
+    "passo": "let-semantica-6"
+   },
+   {
+    "f": "Dêixis",
+    "v": "Expressões como 'eu', 'aqui', 'hoje' e 'esse' só se interpretam sabendo quem fala, onde e quando.",
+    "passo": "let-semantica-7"
+   },
+   {
+    "f": "Os três atos de Austin",
+    "v": "Locucionário, o dizer; ilocucionário, o que se faz ao dizer; perlocucionário, o efeito provocado.",
+    "passo": "let-semantica-8"
+   },
+   {
+    "f": "Ato de fala indireto",
+    "v": "A forma da frase não coincide com o ato: 'Você pode fechar a porta?' é pergunta na forma e pedido no ato.",
+    "passo": "let-semantica-8"
+   },
+   {
+    "f": "Princípio de cooperação",
+    "v": "Grice supõe que os falantes cooperam e seguem máximas de quantidade, qualidade, relação e modo. Violá-las de propósito gera implicaturas.",
+    "passo": "let-semantica-9"
+   },
+   {
+    "f": "Implicatura conversacional",
+    "v": "O que se comunica além do que se diz, inferido a partir da cooperação. Pode ser cancelada sem contradição.",
+    "passo": "let-semantica-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Para quem trata o significado como relação com o mundo, entender a palavra 'cadeira' é sobretudo...",
+    "opcoes": [
+     "conhecer a origem histórica da palavra 'cadeira'.",
+     "ter na mente a imagem de uma cadeira típica, com encosto.",
+     "saber em que situações a palavra é usada e para quê.",
+     "saber a que objetos do mundo a palavra se aplica."
+    ],
+    "certa": 3,
+    "explica": "A visão referencial liga a palavra às coisas do mundo a que ela se aplica. A imagem mental é a resposta da visão do conceito, e as situações de uso, a da visão do uso.",
+    "passo": "let-semantica-1"
+   },
+   {
+    "q": "Quando se pedem exemplos de fruta, as pessoas citam logo maçã e banana e hesitam diante de tomate. Que teoria o resultado apoia?",
+    "opcoes": [
+     "A teoria de que 'fruta' é palavra homônima.",
+     "A teoria de que o significado é só a referência.",
+     "A teoria dos protótipos.",
+     "A definição clássica por condições necessárias e suficientes."
+    ],
+    "certa": 2,
+    "explica": "A definição clássica prevê que todo membro pertence à categoria por igual, sem graus. A hesitação e a ordem de lembrança mostram membros mais e menos típicos, como dizem os protótipos.",
+    "passo": "let-semantica-2"
+   },
+   {
+    "q": "'Maria lamenta ter saído.' Na negação, 'Maria não lamenta ter saído'. O que continua valendo?",
+    "opcoes": [
+     "Que Maria lamenta algo, pois é acarretamento.",
+     "Que Maria não saiu.",
+     "Nada: a negação cancela tudo o que a frase dizia.",
+     "Que Maria saiu, pois é pressuposição."
+    ],
+    "certa": 3,
+    "explica": "A pressuposição sobrevive à negação, e as duas frases tomam como certo que Maria saiu. Acarretamentos, ao contrário, deixam de estar garantidos quando a frase é negada.",
+    "passo": "let-semantica-3"
+   },
+   {
+    "q": "Qual é a relação entre 'Pedro comprou um gato' e 'Pedro comprou um animal'?",
+    "opcoes": [
+     "A primeira acarreta a segunda, e negar a primeira não garante a segunda.",
+     "As duas são sinônimas.",
+     "A primeira pressupõe a segunda.",
+     "A segunda acarreta a primeira."
+    ],
+    "certa": 0,
+    "explica": "Se Pedro comprou um gato, comprou um animal, e isso é acarretamento. Não é pressuposição porque 'Pedro não comprou um gato' não garante que ele tenha comprado um animal.",
+    "passo": "let-semantica-3"
+   },
+   {
+    "q": "Por que 'Ela não sabe que a estrela da manhã é a estrela da tarde' informa algo, se as duas expressões apontam para o mesmo planeta?",
+    "opcoes": [
+     "Porque as duas expressões têm a mesma referência e sentidos diferentes.",
+     "Porque 'estrela' é palavra polissêmica.",
+     "Porque as duas expressões têm referências diferentes, embora pareçam ter a mesma.",
+     "Porque a frase depende de quem fala e quando."
+    ],
+    "certa": 0,
+    "explica": "A referência é a mesma; o que muda é o modo de apresentar o objeto, o sentido. Se as referências fossem diferentes, a frase 'X é Y' seria falsa.",
+    "passo": "let-semantica-4"
+   },
+   {
+    "q": "Ana leu 'Iracema', Beto leu 'Dom Casmurro' e Caio leu 'Vidas secas'. O que acontece com 'Todo aluno leu um livro'?",
+    "opcoes": [
+     "É verdadeira nas duas leituras, pois cada aluno leu um livro.",
+     "Só é verdadeira na leitura 'cada aluno leu algum livro'.",
+     "É verdadeira só na leitura 'há um livro que todos leram'.",
+     "É falsa nas duas leituras."
+    ],
+    "certa": 1,
+    "explica": "Cada aluno leu um livro, então a primeira leitura vale. Não há um mesmo livro lido pelos três, então a segunda é falsa.",
+    "passo": "let-semantica-5"
+   },
+   {
+    "q": "Um dicionário dá duas entradas a 'manga' e uma só a 'boca', com vários sentidos. Que critério parece usar?",
+    "opcoes": [
+     "Palavras usadas como gíria ganham entrada própria.",
+     "Palavras com mais de dois sentidos ganham entradas separadas no dicionário.",
+     "Sentidos sem relação ganham entradas separadas; sentidos ligados, uma só.",
+     "Polissemia ganha entradas separadas, e homonímia fica reunida numa entrada só."
+    ],
+    "certa": 2,
+    "explica": "'Manga' fruta e 'manga' da camisa não têm relação de sentido: homonímia. Os sentidos de 'boca' se ligam entre si: polissemia, tratada numa entrada.",
+    "passo": "let-semantica-6"
+   },
+   {
+    "q": "Um bilhete sem data nem assinatura diz: 'Volto aqui amanhã.' Por que não se sabe quando nem onde a pessoa volta?",
+    "opcoes": [
+     "Porque 'volto' pressupõe que a pessoa nunca esteve lá.",
+     "Porque a frase é ambígua entre duas leituras de escopo.",
+     "Porque 'aqui' e 'amanhã' dependem do lugar e do momento da escrita.",
+     "Porque falta um sujeito explícito, e sem ele não se sabe quem volta nem de onde."
+    ],
+    "certa": 2,
+    "explica": "Os dêiticos só se interpretam sabendo quem fala, onde e quando. A falta de sujeito escrito não é o problema: a desinência de 'volto' já indica a primeira pessoa.",
+    "passo": "let-semantica-7"
+   },
+   {
+    "q": "Alguém diz 'Tem um cachorro bravo no quintal' para avisar uma visita, que desiste de entrar. Qual é o ato perlocucionário?",
+    "opcoes": [
+     "Avisar a visita.",
+     "Descrever o quintal.",
+     "A visita desistir de entrar.",
+     "Dizer a frase com o seu sentido."
+    ],
+    "certa": 2,
+    "explica": "O perlocucionário é o efeito provocado no ouvinte. Avisar é o que se faz ao dizer, o ato ilocucionário.",
+    "passo": "let-semantica-8"
+   },
+   {
+    "q": "À pergunta 'Gostou do meu livro?', o amigo responde 'A capa é linda'. Que máxima ele explora de propósito?",
+    "opcoes": [
+     "Qualidade: diz algo que sabe ser falso para não magoar o amigo.",
+     "Nenhuma: a resposta apenas descreve a capa do livro.",
+     "Relação: fala de outra coisa e deixa o amigo inferir o resto.",
+     "Modo: fala de forma obscura e ambígua."
+    ],
+    "certa": 2,
+    "explica": "A resposta é verdadeira e clara, mas foge do que foi perguntado, e esse desvio gera a implicatura de que o livro não agradou. Ela não viola a qualidade, porque a capa pode mesmo ser linda.",
+    "passo": "let-semantica-9"
+   }
+  ]
+ },
+ "let-sociolinguistica": {
+  "cartas": [
+   {
+    "f": "O ponto de partida da sociolinguística",
+    "v": "Recusa a ideia de comunidade homogênea. A variação tem estrutura e pode ser medida.",
+    "passo": "let-sociolinguistica-1"
+   },
+   {
+    "f": "Variável e variantes",
+    "v": "Variável é um ponto da língua com mais de uma forma para o mesmo valor; variantes são essas formas, como 'nós' e 'a gente'.",
+    "passo": "let-sociolinguistica-2"
+   },
+   {
+    "f": "O método de Labov",
+    "v": "Definir o contexto da variável, contar as formas e cruzar o resultado com fatores linguísticos e sociais.",
+    "passo": "let-sociolinguistica-2"
+   },
+   {
+    "f": "Isoglossa",
+    "v": "Linha num mapa que separa áreas com formas diferentes para um traço. Cada traço tem seu próprio mapa, por isso o falar muda sem fronteiras nítidas.",
+    "passo": "let-sociolinguistica-3"
+   },
+   {
+    "f": "Variação social e de estilo",
+    "v": "Classe, escolaridade, idade e gênero influenciam a frequência das formas, e a mesma pessoa muda conforme a situação.",
+    "passo": "let-sociolinguistica-4"
+   },
+   {
+    "f": "As lojas de Nova York",
+    "v": "Labov comparou vendedores de lojas de prestígio diferente. O 'r' depois de vogal aparecia mais na loja mais cara e na fala mais cuidadosa.",
+    "passo": "let-sociolinguistica-4"
+   },
+   {
+    "f": "O que favorece a falta de concordância?",
+    "v": "Sujeito depois do verbo e pouca diferença de som entre singular e plural, como em 'come' e 'comem'.",
+    "passo": "let-sociolinguistica-5"
+   },
+   {
+    "f": "Transmissão linguística irregular",
+    "v": "Hipótese de Lucchesi e Baxter: o contato e a aquisição do português por africanos escravizados explicam traços do português popular. Outros autores a contestam.",
+    "passo": "let-sociolinguistica-6"
+   },
+   {
+    "f": "Norma culta e norma-padrão",
+    "v": "Norma culta é o que falantes escolarizados de fato usam em situação monitorada. Norma-padrão é o modelo codificado em gramáticas, e as duas não coincidem.",
+    "passo": "let-sociolinguistica-7"
+   },
+   {
+    "f": "O padrão brasileiro, segundo Faraco",
+    "v": "Foi fixado no século XIX sobre o uso literário português e continua mal resolvido.",
+    "passo": "let-sociolinguistica-8"
+   },
+   {
+    "f": "Preconceito linguístico",
+    "v": "Juízo sobre a fala que é, no fundo, juízo sobre quem fala. Os críticos de Bagno aceitam o diagnóstico e discutem o que a escola deve fazer com ele.",
+    "passo": "let-sociolinguistica-9"
+   },
+   {
+    "f": "Norma na sala de aula",
+    "v": "Ensinar a norma de prestígio e respeitar a fala do aluno são metas compatíveis para a maior parte dos linguistas. Segue aberto como fazer isso.",
+    "passo": "let-sociolinguistica-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Num estudo sobre 'cantar' e 'cantá', qual é a variável e quais são as variantes?",
+    "opcoes": [
+     "Variável: a classe social do falante; variantes: classes alta, média e baixa.",
+     "Variável: o verbo 'cantar'; variantes: os tempos verbais.",
+     "Variável: a posição antes de vogal ou de consoante; variantes: 'cantar' e 'cantá'.",
+     "Variável: o 'r' final do infinitivo; variantes: presença e ausência do 'r'."
+    ],
+    "certa": 3,
+    "explica": "A variável é o ponto da língua com mais de uma forma para o mesmo valor, e as variantes são essas formas. Classe social e contexto seguinte são fatores com que se cruza a contagem, não a variável.",
+    "passo": "let-sociolinguistica-2"
+   },
+   {
+    "q": "O limite entre 'mandioca' e 'aipim' no mapa não coincide com o limite entre pronúncias do 'r'. O que isso ilustra?",
+    "opcoes": [
+     "Que o vocabulário não varia por região.",
+     "Que cada traço tem a sua isoglossa, e os falares não têm fronteiras nítidas.",
+     "Que um dos dois levantamentos está errado.",
+     "Que a variação regional segue os limites dos estados."
+    ],
+    "certa": 1,
+    "explica": "Cada traço se distribui no espaço do seu jeito. Esperar que os limites coincidam é supor fronteiras nítidas entre falares, o que o passo nega.",
+    "passo": "let-sociolinguistica-3"
+   },
+   {
+    "q": "Labov perguntava por algo no 'fourth floor', fingia não ouvir e pedia que o vendedor repetisse. Para que servia a repetição?",
+    "opcoes": [
+     "Para contar quantos vendedores entendiam inglês.",
+     "Para comparar a fala casual com a fala mais cuidadosa da mesma pessoa.",
+     "Para medir a velocidade de fala de cada vendedor.",
+     "Para conferir se o vendedor sabia o andar certo."
+    ],
+    "certa": 1,
+    "explica": "Na repetição o falante presta mais atenção à fala, e o 'r' aparecia mais. Assim o estudo mede a variação de estilo além da variação entre lojas.",
+    "passo": "let-sociolinguistica-4"
+   },
+   {
+    "q": "Entre 'Os meninos chegou' e 'Chegou os meninos', qual tende a aparecer mais sem marca de plural no verbo?",
+    "opcoes": [
+     "As duas aparecem com a mesma frequência, porque a posição do sujeito não importa.",
+     "'Os meninos chegou', porque o verbo fica longe do sujeito.",
+     "'Chegou os meninos', porque o sujeito depois do verbo desfavorece a marca.",
+     "'Os meninos chegou', porque o sujeito antes do verbo já marca o plural sozinho."
+    ],
+    "certa": 2,
+    "explica": "Os estudos mostram que a marca cai mais quando o sujeito vem depois do verbo. A ideia de que o sujeito anteposto dispensa a marca não se confirma nos dados.",
+    "passo": "let-sociolinguistica-5"
+   },
+   {
+    "q": "Entre 'eles come' e 'eles é', qual falta de concordância é mais comum?",
+    "opcoes": [
+     "As duas igualmente, porque o sujeito é o mesmo.",
+     "'Eles come', porque 'come' e 'comem' soam parecidos.",
+     "'Eles é', porque o verbo 'ser' é irregular e perde a marca.",
+     "'Eles é', porque verbos curtos perdem mais a marca de plural."
+    ],
+    "certa": 1,
+    "explica": "A marca cai mais quando singular e plural soam parecidos. 'É' e 'são' são muito diferentes, e essa diferença favorece a forma marcada.",
+    "passo": "let-sociolinguistica-5"
+   },
+   {
+    "q": "O que propõe a hipótese da transmissão linguística irregular?",
+    "opcoes": [
+     "Que o português afro-brasileiro é hoje uma língua crioula falada em todo o interior do país.",
+     "Que traços do português popular vêm da aquisição do português por africanos escravizados.",
+     "Que traços do português popular são tendências internas da língua, só aceleradas pelo contato.",
+     "Que o português popular conserva sem mudança o português do século XVI."
+    ],
+    "certa": 1,
+    "explica": "É a tese de Lucchesi e Baxter, construída sobre comunidades rurais negras. A explicação por tendências internas aceleradas pelo contato é a dos seus críticos, como Naro e Scherre.",
+    "passo": "let-sociolinguistica-6"
+   },
+   {
+    "q": "Editoriais de grandes jornais escrevem 'assistiu o jogo', contra a regra do manual de redação do próprio jornal. O que isso mostra?",
+    "opcoes": [
+     "Que a norma-padrão é, por definição, o que os grandes jornais do país usam.",
+     "Que o manual de redação descreve com exatidão a norma culta dos jornalistas.",
+     "Que a norma culta, usada de fato, não coincide com a norma-padrão.",
+     "Que os jornais não seguem norma alguma."
+    ],
+    "certa": 2,
+    "explica": "A norma culta é o uso real de falantes escolarizados em situação monitorada, e o padrão é o modelo das gramáticas. O exemplo mostra a distância entre os dois.",
+    "passo": "let-sociolinguistica-7"
+   },
+   {
+    "q": "Para Faraco, por que a norma-padrão brasileira é um problema mal resolvido?",
+    "opcoes": [
+     "Porque foi fixada no século XIX sobre a fala popular brasileira da época.",
+     "Porque nunca houve gramáticas publicadas no Brasil.",
+     "Porque o Acordo Ortográfico a revogou.",
+     "Porque foi fixada no século XIX sobre o uso literário português."
+    ],
+    "certa": 3,
+    "explica": "O padrão foi copiado de um modelo literário português, e o uso culto brasileiro se afastou dele. Ter partido da fala popular é o contrário do que Faraco descreve.",
+    "passo": "let-sociolinguistica-8"
+   },
+   {
+    "q": "Por que se diz que juízos sobre a fala costumam ser juízos sobre quem fala?",
+    "opcoes": [
+     "Porque as formas estigmatizadas são ilógicas e por isso marcam quem as usa.",
+     "Porque o estigma acompanha o prestígio do grupo que usa a forma.",
+     "Porque a fala popular não segue regra nenhuma.",
+     "Porque só pessoas sem escola fogem da norma."
+    ],
+    "certa": 1,
+    "explica": "Formas como 'nós vai' seguem regras, e o estigma acompanha o grupo social de quem as usa. A ideia de que são ilógicas é justamente um dos mitos que o preconceito sustenta.",
+    "passo": "let-sociolinguistica-9"
+   },
+   {
+    "q": "Um aluno pergunta se falar 'nós vai' está errado. Que resposta segue a posição da maior parte dos linguistas?",
+    "opcoes": [
+     "Está errado e deve ser eliminado da fala do aluno.",
+     "Está certo, e por isso a escola não deve ensinar a concordância padrão a quem fala assim.",
+     "Depende apenas da região onde o aluno mora.",
+     "Segue uma regra e cabe em certas situações; a escola ensina também a de prestígio."
+    ],
+    "certa": 3,
+    "explica": "Respeitar a fala do aluno e ensinar a norma de prestígio são metas compatíveis. A segunda opção abandona o ensino da norma, o que essa posição não defende.",
+    "passo": "let-sociolinguistica-10"
+   }
+  ]
+ },
+ "let-latim": {
+  "cartas": [
+   {
+    "f": "A regra do acento latino",
+    "v": "Em palavras de três sílabas ou mais, a penúltima leva o acento se for longa. Se for breve, o acento recua para a antepenúltima.",
+    "passo": "let-latim-1"
+   },
+   {
+    "f": "Caso",
+    "v": "Terminação do nome que indica sua função na frase. Em latim, quem age e quem sofre a ação se reconhecem pelo caso, e não pela ordem.",
+    "passo": "let-latim-2"
+   },
+   {
+    "f": "Nominativo e acusativo",
+    "v": "O nominativo marca o sujeito; o acusativo, o objeto direto. As cinco declinações são os modelos dessas terminações.",
+    "passo": "let-latim-2"
+   },
+   {
+    "f": "Desinências verbais herdadas",
+    "v": "'Amo, amas, amat' deu 'amo, amas, ama': a desinência marca pessoa e número nas duas línguas.",
+    "passo": "let-latim-3"
+   },
+   {
+    "f": "Concordância do adjetivo latino",
+    "v": "O adjetivo concorda com o nome em gênero, número e caso.",
+    "passo": "let-latim-3"
+   },
+   {
+    "f": "Ablativo",
+    "v": "Caso que junta vários sentidos: de onde, com quê, onde, quando. Muitas vezes vem com preposição, e foi por aí que o português o substituiu.",
+    "passo": "let-latim-4"
+   },
+   {
+    "f": "Do perfeito latino ao português",
+    "v": "'Amāvī' deu o pretérito perfeito 'amei'.",
+    "passo": "let-latim-4"
+   },
+   {
+    "f": "O que houve com o neutro?",
+    "v": "Sumiu do português: quase todos os nomes neutros passaram ao masculino, e alguns plurais em '-a' viraram femininos, como 'folia', que deu 'folha'.",
+    "passo": "let-latim-5"
+   },
+   {
+    "f": "Dativo",
+    "v": "Indica a quem se dá ou para quem se faz algo. O português o trocou por 'a' e 'para' e guardou um resto no pronome 'lhe'.",
+    "passo": "let-latim-6"
+   },
+   {
+    "f": "Passiva de uma palavra",
+    "v": "'Amātur' expressa a passiva numa forma só. O português diz 'é amado' ou 'ama-se'.",
+    "passo": "let-latim-6"
+   },
+   {
+    "f": "Genitivo",
+    "v": "Indica de quem é ou de que se trata: 'liber Mārcī', o livro de Marco. Em português ficou a preposição 'de'.",
+    "passo": "let-latim-7"
+   },
+   {
+    "f": "Acusativo com infinitivo",
+    "v": "Com verbos de dizer e de pensar, o latim põe o sujeito da oração dependente no acusativo e o verbo no infinitivo.",
+    "passo": "let-latim-7"
+   },
+   {
+    "f": "Relativos e demonstrativos",
+    "v": "'Quī, quae, quod' liga orações como o 'que' português. 'Iste' deu 'este', 'ipse' deu 'esse', e 'ille' deu 'ele' e o artigo 'o'.",
+    "passo": "let-latim-8"
+   },
+   {
+    "f": "Appendix Probi",
+    "v": "Lista antiga que condena formas faladas como 'oclus' e 'veclus'. São essas formas que explicam 'olho' e 'velho'.",
+    "passo": "let-latim-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "'Fēmina' tem 'ē' longo na primeira sílaba e 'i' breve na penúltima. Onde cai o acento?",
+    "opcoes": [
+     "Na penúltima sílaba: fe-MI-na.",
+     "Na antepenúltima: FĒ-mi-na.",
+     "Não dá para saber sem conhecer a palavra portuguesa.",
+     "Na última: fe-mi-NA."
+    ],
+    "certa": 1,
+    "explica": "A palavra tem três sílabas e a penúltima é breve, então o acento recua para a antepenúltima. Pôr o acento na penúltima seria tratá-la como longa.",
+    "passo": "let-latim-1"
+   },
+   {
+    "q": "'Puella rosam amat' e 'Rosam puella amat'. O que muda no sentido?",
+    "opcoes": [
+     "A segunda frase fica ambígua entre as duas leituras.",
+     "Na segunda, é a rosa que ama a menina.",
+     "Nada: 'puella' é nominativo e 'rosam' é acusativo em qualquer ordem.",
+     "A segunda frase é agramatical em latim."
+    ],
+    "certa": 2,
+    "explica": "Em latim a terminação diz a função, e a menina continua sujeito. Ler a primeira palavra como sujeito é aplicar ao latim a regra de ordem do português.",
+    "passo": "let-latim-2"
+   },
+   {
+    "q": "Em 'amat' > 'ama', o que se perdeu na terceira pessoa do singular?",
+    "opcoes": [
+     "Nada: 'ama' conserva todas as marcas latinas.",
+     "A vogal temática '-a-'.",
+     "O '-t' final, desinência de terceira pessoa.",
+     "O radical 'am-'."
+    ],
+    "certa": 2,
+    "explica": "O radical e a vogal temática seguem em 'ama'; caiu o '-t'. 'Amo' e 'amas' mostram que as outras desinências sobreviveram.",
+    "passo": "let-latim-3"
+   },
+   {
+    "q": "'Gladiō pugnat' se traduz por 'luta com a espada'. Que mudança da língua isso ilustra?",
+    "opcoes": [
+     "O ablativo virou o sujeito da frase portuguesa.",
+     "O português trocou o ablativo pela ordem fixa das palavras na frase.",
+     "O português conservou o ablativo latino como a terminação '-o' de 'gládio'.",
+     "O português substituiu o caso ablativo por uma preposição, 'com'."
+    ],
+    "certa": 3,
+    "explica": "O ablativo de instrumento, 'com quê', virou em português uma preposição diante do nome. O '-o' final de palavras portuguesas não é ablativo: o português guardou quase só a forma do acusativo.",
+    "passo": "let-latim-4"
+   },
+   {
+    "q": "'Folium', neutro, tem plural 'folia'. Por que 'folha' é feminina em português?",
+    "opcoes": [
+     "Porque veio do plural neutro em '-a', entendido depois como feminino singular.",
+     "Porque o português escolheu o gênero pelo sentido da palavra.",
+     "Porque veio do singular 'folium', que no latim falado já era um nome feminino.",
+     "Porque todos os neutros latinos viraram femininos."
+    ],
+    "certa": 0,
+    "explica": "O '-a' do plural neutro se confundiu com o '-a' do feminino. Não vale para todos: a maioria dos neutros passou ao masculino.",
+    "passo": "let-latim-5"
+   },
+   {
+    "q": "'Liber Mārcō datur' quer dizer 'o livro é dado a Marco'. Quais dois recursos latinos o português perdeu nessa frase?",
+    "opcoes": [
+     "O nominativo 'liber', hoje sem marca, e o acusativo 'Mārcō', hoje 'a Marco'.",
+     "O ablativo 'Mārcō' e o futuro 'datur'.",
+     "O genitivo 'Mārcō' e o perfeito 'datur'.",
+     "O dativo 'Mārcō', hoje 'a Marco', e a passiva 'datur', hoje 'é dado'."
+    ],
+    "certa": 3,
+    "explica": "'Mārcō' indica a quem se dá, função do dativo, e 'datur' é passiva sintética. O genitivo diria de quem é o livro, 'liber Mārcī'.",
+    "passo": "let-latim-6"
+   },
+   {
+    "q": "'Dīcit puerum venīre' se traduz por 'diz que o menino vem'. O que a construção latina faz?",
+    "opcoes": [
+     "Usa o relativo 'quī' para ligar as orações.",
+     "Põe o verbo dependente no perfeito.",
+     "Põe o sujeito dependente no acusativo e o verbo no infinitivo.",
+     "Põe o sujeito da oração dependente no genitivo, como em 'liber Mārcī'."
+    ],
+    "certa": 2,
+    "explica": "Com verbos de dizer, o latim usa acusativo com infinitivo, e o português precisa da conjunção 'que'. O genitivo indica posse ou assunto, não o sujeito.",
+    "passo": "let-latim-7"
+   },
+   {
+    "q": "O demonstrativo latino 'ille' deu duas formas ao português. Quais?",
+    "opcoes": [
+     "O artigo 'o' e o relativo 'que'.",
+     "O pronome 'ele' e o artigo 'o'.",
+     "Os demonstrativos 'este' e 'aquele'.",
+     "Os demonstrativos 'esse' e 'isso'."
+    ],
+    "certa": 1,
+    "explica": "De 'ille' vieram 'ele' e o artigo definido. 'Este' veio de 'iste' e 'esse' de 'ipse'.",
+    "passo": "let-latim-8"
+   },
+   {
+    "q": "A Appendix Probi condena 'oclus' em vez de 'oculus'. Por que a forma condenada explica 'olho'?",
+    "opcoes": [
+     "Porque 'oclus' é uma forma grega emprestada ao latim.",
+     "Porque o português troca 'c' por 'lh' em qualquer posição.",
+     "Porque 'olho' vem de 'oculus' do latim culto, sem mudança.",
+     "Porque o latim falado perdeu a vogal breve, e o grupo 'cl' que se formou deu 'lh'."
+    ],
+    "certa": 3,
+    "explica": "A lista registra o latim falado, e é dele que vem o português; 'veclus' > 'velho' mostra o mesmo caminho. A troca não ocorre em qualquer posição: é o grupo 'cl' que dá 'lh'.",
+    "passo": "let-latim-9"
+   },
+   {
+    "q": "O dístico 'Odi et amo', de Catulo, tem oito verbos e nenhum adjetivo. O que isso exige de quem traduz palavra por palavra?",
+    "opcoes": [
+     "Dominar a métrica antes de entender qualquer palavra.",
+     "Saber declinar os adjetivos que concordam com os nomes.",
+     "Identificar pessoa, tempo e voz de cada verbo.",
+     "Achar o sujeito de cada frase pela ordem das palavras."
+    ],
+    "certa": 2,
+    "explica": "Sem adjetivos, o poema se apoia nos verbos, e é a desinência que diz quem faz e quando. A ordem das palavras não basta em latim para achar o sujeito.",
+    "passo": "let-latim-10"
+   }
+  ]
+ },
+ "let-historia": {
+  "cartas": [
+   {
+    "f": "De onde vem o português?",
+    "v": "Do latim falado no noroeste da Península Ibérica. Comparar as línguas românicas mostra o que mudou em todas e o que só mudou aqui.",
+    "passo": "let-historia-1"
+   },
+   {
+    "f": "Mudanças partilhadas com o galego",
+    "v": "Queda de 'l' e 'n' entre vogais, como em 'luna' > 'lua', e 'pl', 'cl' iniciais em 'ch', como em 'plenus' > 'cheio' e 'clavis' > 'chave'.",
+    "passo": "let-historia-1"
+   },
+   {
+    "f": "Uma língua sem nome",
+    "v": "Por séculos o romance falado na Galiza e no norte de Portugal não teve nome nem fronteira. Faraco conta essa história junto com a do reino que o adotou na escrita oficial.",
+    "passo": "let-historia-2"
+   },
+   {
+    "f": "Galego-português",
+    "v": "Língua literária comum da Galiza e de Portugal nos séculos XIII e XIV. As cantigas servem de dado para o linguista.",
+    "passo": "let-historia-3"
+   },
+   {
+    "f": "Sibilantes medievais",
+    "v": "Eram quatro: as de 'ç' e 'z' diferentes das de 'ss' e 's'. Reduziram-se a duas, salvo em falares do norte de Portugal.",
+    "passo": "let-historia-4"
+   },
+   {
+    "f": "Sintaxe do português antigo",
+    "v": "A colocação dos pronomes, o uso de 'haver' e 'ter' e a ordem das palavras mudaram muito desde os primeiros textos.",
+    "passo": "let-historia-5"
+   },
+   {
+    "f": "Primeiras gramáticas",
+    "v": "Fernão de Oliveira e João de Barros escrevem no tempo da expansão marítima. Aí começa a fixação de uma norma escrita.",
+    "passo": "let-historia-6"
+   },
+   {
+    "f": "Ecologia multilíngue",
+    "v": "No Brasil colonial o português conviveu com línguas indígenas, com a língua geral de base tupi e com línguas africanas.",
+    "passo": "let-historia-7"
+   },
+   {
+    "f": "Naro e Scherre",
+    "v": "Os traços do português popular vêm de tendências já presentes na língua, ativadas pelo contato.",
+    "passo": "let-historia-8"
+   },
+   {
+    "f": "Lucchesi e Baxter",
+    "v": "Os traços do português popular vêm da aquisição do português por africanos e indígenas em situação de escravidão.",
+    "passo": "let-historia-8"
+   },
+   {
+    "f": "Mudanças em curso no português brasileiro",
+    "v": "Quase não se usa o pronome átono 'o', o sujeito é mais preenchido e o pronome vem antes do verbo. Corpora históricos permitem datar essas mudanças.",
+    "passo": "let-historia-9"
+   },
+   {
+    "f": "Uma língua, vários centros",
+    "v": "O português é oficial em nove países e tem duas normas escritas consolidadas. Faraco discute o que a lusofonia promete e o que deixa de fora.",
+    "passo": "let-historia-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "'Plenus' deu 'cheio' em português e 'lleno' em espanhol. Que mudanças do português a comparação revela?",
+    "opcoes": [
+     "O 'pl-' inicial virou 'll' e o 'n' entre vogais se manteve.",
+     "O 'pl-' inicial virou 'ch' e o 'n' entre vogais caiu.",
+     "Só a vogal final mudou.",
+     "O 'e' tônico virou ditongo, como aconteceu no espanhol."
+    ],
+    "certa": 1,
+    "explica": "'Cheio' mostra 'pl' > 'ch' e a perda do 'n' de 'plenu', duas mudanças que o português partilha com o galego. 'Pl' > 'll' com 'n' mantido é o caminho do espanhol.",
+    "passo": "let-historia-1"
+   },
+   {
+    "q": "Por que Faraco conta a história da língua junto com a do reino?",
+    "opcoes": [
+     "Porque os documentos reais são a única fonte do latim falado.",
+     "Porque a língua já era separada do galego antes de o reino existir como Estado.",
+     "Porque o romance só ganhou nome e fronteira ao ser adotado na escrita do reino.",
+     "Porque o rei criou a língua portuguesa por decreto."
+    ],
+    "certa": 2,
+    "explica": "Durante séculos não houve nome nem fronteira para esse romance, e o uso na chancelaria deu a ele estatuto de língua do reino. O reino não criou a língua: adotou na escrita uma fala que já existia.",
+    "passo": "let-historia-2"
+   },
+   {
+    "q": "Por que as cantigas galego-portuguesas interessam ao linguista?",
+    "opcoes": [
+     "Porque mostram o português já separado do galego.",
+     "Porque estão escritas em latim e mostram a passagem do latim ao português.",
+     "Porque registram a língua literária comum da Galiza e de Portugal.",
+     "Porque transcrevem a fala espontânea dos camponeses, sem convenção literária."
+    ],
+    "certa": 2,
+    "explica": "As cantigas são testemunho escrito da língua daquele período. São poesia de corte, com convenções próprias, e por isso não transcrevem a fala espontânea.",
+    "passo": "let-historia-3"
+   },
+   {
+    "q": "Por que 'paço' e 'passo' soavam diferentes para um falante do século XIV?",
+    "opcoes": [
+     "Porque o 'ss' era pronunciado como um 's' longo e duplo.",
+     "Porque 'ç' e 'ss' representavam sibilantes distintas, que depois se fundiram.",
+     "Porque a diferença era só gráfica, como hoje.",
+     "Porque uma era oxítona e a outra paroxítona."
+    ],
+    "certa": 1,
+    "explica": "As quatro sibilantes medievais se reduziram a duas, e a oposição entre 'ç' e 'ss' desapareceu, salvo no norte de Portugal. Hoje a diferença é só gráfica; antes não era.",
+    "passo": "let-historia-4"
+   },
+   {
+    "q": "Qual destes é exemplo de mudança sintática no português desde os primeiros textos?",
+    "opcoes": [
+     "A redução das sibilantes do português de quatro para duas.",
+     "A troca de 'haver' por 'ter' para indicar posse.",
+     "A troca da grafia 'ph' por 'f'.",
+     "A queda do 'n' entre vogais."
+    ],
+    "certa": 1,
+    "explica": "O uso de 'haver' e 'ter' envolve a construção da frase, e é um dos pontos de sintaxe do passo. As sibilantes e a queda do 'n' são mudanças de som, não de sintaxe.",
+    "passo": "let-historia-5"
+   },
+   {
+    "q": "Que relação o passo vê entre as primeiras gramáticas do português e a expansão marítima?",
+    "opcoes": [
+     "Proibiram o uso do galego em Portugal.",
+     "Foram escritas para ensinar latim aos navegadores e aos missionários.",
+     "Descreveram o português falado no Brasil colonial.",
+     "Começam a fixar uma norma escrita para uma língua que se espalhava."
+    ],
+    "certa": 3,
+    "explica": "Oliveira e Barros escrevem sobre o português no momento em que ele se torna língua de um império. As gramáticas descrevem e regulam o português, não o latim.",
+    "passo": "let-historia-6"
+   },
+   {
+    "q": "Um livro afirma que o Brasil colonial 'falava português'. Que correção a historiografia recente faria?",
+    "opcoes": [
+     "O português foi a única língua falada desde 1500, imposta desde cedo pela Coroa.",
+     "O português convivia com línguas indígenas, a língua geral e línguas africanas.",
+     "Falava-se só tupi até o século XIX.",
+     "Falava-se latim nas cidades e português no campo."
+    ],
+    "certa": 1,
+    "explica": "A noção de ecologia multilíngue descreve o convívio de várias línguas. Dizer que só se falava tupi troca um exagero por outro.",
+    "passo": "let-historia-7"
+   },
+   {
+    "q": "Como Naro e Scherre explicam a concordância variável do português popular, ao contrário de Lucchesi e Baxter?",
+    "opcoes": [
+     "Como efeito da aquisição do português por africanos e indígenas escravizados.",
+     "Como tendência já presente no português, ativada e acelerada pelo contato.",
+     "Como empréstimo direto da gramática do tupi.",
+     "Como erro recente, espalhado pela escola de massa."
+    ],
+    "certa": 1,
+    "explica": "Para Naro e Scherre, o contato ativou uma deriva que a língua já tinha. A aquisição em situação de escravidão é a explicação de Lucchesi e Baxter, a partir dos mesmos dados.",
+    "passo": "let-historia-8"
+   },
+   {
+    "q": "Num corpus, cartas portuguesas começam frases com 'Disse-lhe', e cartas brasileiras do século XIX, com 'Lhe disse'. Que mudança isso documenta?",
+    "opcoes": [
+     "A colocação do pronome antes do verbo, típica do português brasileiro.",
+     "A troca de 'haver' por 'ter'.",
+     "O preenchimento do sujeito.",
+     "A perda do pronome 'lhe'."
+    ],
+    "certa": 0,
+    "explica": "O pronome muda de posição em relação ao verbo, e não some. Corpora como o Tycho Brahe permitem datar essa mudança.",
+    "passo": "let-historia-9"
+   },
+   {
+    "q": "O que quer dizer 'uma língua, vários centros'?",
+    "opcoes": [
+     "Que o Acordo de 1990 unificou vocabulário e pronúncia.",
+     "Que o português tem mais de uma norma de referência.",
+     "Que todos os países lusófonos seguem a norma de Lisboa.",
+     "Que cada país lusófono fala uma língua diferente."
+    ],
+    "certa": 1,
+    "explica": "O português tem duas normas escritas consolidadas e é oficial em nove países. O Acordo de 1990 tratou da grafia e não unificou vocabulário nem pronúncia.",
+    "passo": "let-historia-10"
+   }
+  ]
+ },
+ "let-texto": {
+  "cartas": [
+   {
+    "f": "O que faz um texto?",
+    "v": "Coesão, coerência, intenção, situação e relação com outros textos. Esses critérios valem para ler e para escrever.",
+    "passo": "let-texto-1"
+   },
+   {
+    "f": "Coesão",
+    "v": "Pronomes, sinônimos, elipses e conectivos amarram as partes do texto. Repetir demais cansa, e retomar de menos confunde.",
+    "passo": "let-texto-2"
+   },
+   {
+    "f": "Referenciação",
+    "v": "Os referentes são construídos e transformados na leitura. Chamar alguém de 'o acusado' ou de 'o pai de família' muda a orientação do texto.",
+    "passo": "let-texto-3"
+   },
+   {
+    "f": "Coerência",
+    "v": "Sentido construído pelo leitor a partir do texto e do que ele sabe. Não depende da presença de conectivos.",
+    "passo": "let-texto-4"
+   },
+   {
+    "f": "Gêneros do discurso",
+    "v": "Para Bakhtin, tipos relativamente estáveis de enunciados, ligados a esferas da vida social. Ninguém fala fora de um gênero.",
+    "passo": "let-texto-5"
+   },
+   {
+    "f": "Enunciação",
+    "v": "Pessoa, tempo e espaço do enunciado remetem a quem fala, quando e onde. Mostram a posição de quem escreve mesmo num texto que se diz neutro.",
+    "passo": "let-texto-6"
+   },
+   {
+    "f": "Forma básica do texto argumentativo",
+    "v": "Tese, argumentos, refutação e conclusão. A escolha das premissas pesa tanto quanto a lógica.",
+    "passo": "let-texto-7"
+   },
+   {
+    "f": "Fato e opinião, em Garcia",
+    "v": "Fato se verifica; opinião se sustenta com razões. Generalizar a partir de poucos casos é uma falácia comum.",
+    "passo": "let-texto-7"
+   },
+   {
+    "f": "Parágrafo-padrão",
+    "v": "Uma ideia-núcleo, no tópico frasal, desenvolvida por exemplos, comparação, causa ou definição.",
+    "passo": "let-texto-8"
+   },
+   {
+    "f": "Resumo e resenha",
+    "v": "Resumir é reduzir sem trair. Resenhar é descrever e avaliar.",
+    "passo": "let-texto-9"
+   },
+   {
+    "f": "Seções do artigo acadêmico",
+    "v": "Introdução, revisão, método, resultados e conclusão respondem cada uma a uma pergunta do leitor.",
+    "passo": "let-texto-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Uma placa com a palavra 'Silêncio' na porta de uma enfermaria é um texto?",
+    "opcoes": [
+     "Não, porque um texto exige pelo menos duas frases ligadas por coesão.",
+     "Sim: a situação e a intenção fazem dela uma unidade de sentido.",
+     "Não, porque não tem conectivos.",
+     "Sim, mas só porque segue a norma-padrão."
+    ],
+    "certa": 1,
+    "explica": "Intenção e situação estão entre os critérios do que faz um texto, e a placa os cumpre. Tamanho e conectivos não definem texto.",
+    "passo": "let-texto-1"
+   },
+   {
+    "q": "Uma notícia repete 'o motorista' em todas as frases. Qual é o custo?",
+    "opcoes": [
+     "O texto deixa de ter coesão referencial.",
+     "O texto perde coerência, pois repetir o mesmo nome é proibido.",
+     "O texto cansa; pronomes, sinônimos ou elipses pesariam menos.",
+     "O leitor confunde o motorista com outra pessoa citada na notícia."
+    ],
+    "certa": 2,
+    "explica": "Repetir também é retomar, e o custo é o cansaço. Confundir o leitor é o risco do problema oposto, retomar de menos.",
+    "passo": "let-texto-2"
+   },
+   {
+    "q": "Um jornal chama o mesmo homem de 'o suspeito' e depois 'o criminoso'; outro, de 'o morador' e depois 'o pai de dois filhos'. O que a diferença mostra?",
+    "opcoes": [
+     "Que um dos jornais errou na coesão.",
+     "Que as expressões são sinônimos perfeitos e não mudam nada.",
+     "Que a referenciação constrói o referente e sugere posições diferentes sobre o caso.",
+     "Que só o primeiro jornal usa coesão referencial."
+    ],
+    "certa": 2,
+    "explica": "As duas cadeias retomam a mesma pessoa, mas a constroem de modos opostos. Por isso não são sinônimos neutros: cada escolha orienta o leitor.",
+    "passo": "let-texto-3"
+   },
+   {
+    "q": "'Choveu a noite toda. A rua alagou. Ninguém saiu.' Não há conectivos. O trecho é coerente?",
+    "opcoes": [
+     "Sim, porque a ordem das frases já funciona como coesão sequencial explícita.",
+     "Não: sem conectivos não há coerência.",
+     "Não: frases curtas impedem a coerência.",
+     "Sim: o leitor infere a causa pelo que sabe de chuva e ruas."
+    ],
+    "certa": 3,
+    "explica": "A coerência é construída pelo leitor com o texto e o que ele sabe. A ausência de conectivos não a impede, e por isso não há coesão sequencial explícita aqui.",
+    "passo": "let-texto-4"
+   },
+   {
+    "q": "Alguém escreve sobre a falta de água no bairro numa mensagem ao síndico e num ofício à prefeitura. Para Bakhtin, o que muda?",
+    "opcoes": [
+     "O gênero, ligado a uma esfera social, com forma relativamente estável.",
+     "Só a correção: o ofício segue a norma e a mensagem ao síndico é errada.",
+     "Nada, porque gênero é só classificação literária.",
+     "Só o assunto, porque o gênero é uma escolha individual e livre de quem escreve."
+    ],
+    "certa": 0,
+    "explica": "Ninguém fala fora de um gênero, e cada um se liga a uma esfera da vida social. O assunto é o mesmo nos dois textos; o que muda é o gênero.",
+    "passo": "let-texto-5"
+   },
+   {
+    "q": "Um relatório oficial diz: 'Constatou-se a lamentável omissão da gestão anterior.' Onde aparece a posição de quem escreve?",
+    "opcoes": [
+     "Em 'lamentável' e na escolha de 'omissão', apesar da forma impessoal.",
+     "Só na data e na assinatura do relatório.",
+     "Em lugar nenhum, porque não há primeira pessoa.",
+     "Em 'constatou-se', que torna o texto neutro."
+    ],
+    "certa": 0,
+    "explica": "Adjetivos e escolhas de palavra são marcas de quem fala mesmo sem 'eu'. 'Constatou-se' esconde o sujeito, mas não apaga a avaliação.",
+    "passo": "let-texto-6"
+   },
+   {
+    "q": "Um artigo afirma: 'Os jovens de hoje não leem: meu sobrinho nunca abriu um livro.' Que problema Garcia ensina a ver?",
+    "opcoes": [
+     "O uso de um fato sobre o sobrinho onde caberia uma opinião fundamentada.",
+     "Uma generalização feita a partir de um único caso, sem dados.",
+     "A falta de uma tese.",
+     "Um erro de coesão sequencial."
+    ],
+    "certa": 1,
+    "explica": "O caso do sobrinho pode até ser fato, mas não sustenta a conclusão sobre todos os jovens. A tese existe; o defeito está na premissa.",
+    "passo": "let-texto-7"
+   },
+   {
+    "q": "'Morar perto do trabalho mudou minha rotina. Como gasto vinte minutos a menos no trânsito, durmo mais e chego menos cansado.' Como o tópico frasal foi desenvolvido?",
+    "opcoes": [
+     "Por contraste.",
+     "Por definição do que é rotina.",
+     "Por causa e consequência.",
+     "Por exemplo."
+    ],
+    "certa": 2,
+    "explica": "O desenvolvimento explica o efeito da mudança: menos trânsito, mais sono, menos cansaço. Não define nada nem opõe duas coisas.",
+    "passo": "let-texto-8"
+   },
+   {
+    "q": "Qual trecho pertence a uma resenha e não a um resumo?",
+    "opcoes": [
+     "'O livro trata da variação do português no Sul.'",
+     "'A autora divide o livro em cinco capítulos.'",
+     "'O argumento do capítulo 3 é frágil, pois ignora dados de outras regiões.'",
+     "'O capítulo 3 apresenta dados de três regiões.'"
+    ],
+    "certa": 2,
+    "explica": "Resenhar é descrever e avaliar, e só o primeiro trecho avalia. Os outros descrevem, o que cabe num resumo.",
+    "passo": "let-texto-9"
+   },
+   {
+    "q": "Em que seção de um artigo se responde à pergunta 'como você chegou a esses dados?'?",
+    "opcoes": [
+     "Resultados.",
+     "Conclusão.",
+     "Método.",
+     "Introdução."
+    ],
+    "certa": 2,
+    "explica": "O método diz como os dados foram obtidos e analisados. Os resultados dizem o que se encontrou, não como.",
+    "passo": "let-texto-10"
+   }
+  ]
+ },
+ "let-classicos": {
+  "cartas": [
+   {
+    "f": "A tese de Parry e Lord",
+    "v": "A Ilíada e a Odisseia nasceram de uma tradição de canto oral, com fórmulas repetidas.",
+    "passo": "let-classicos-1"
+   },
+   {
+    "f": "Epíteto",
+    "v": "Expressão fixa que acompanha um nome, como 'Aquiles de pés velozes'. Ajudava o cantor que compunha diante do público.",
+    "passo": "let-classicos-1"
+   },
+   {
+    "f": "Como os poemas viraram texto?",
+    "v": "Janko pensa num poema ditado no século VIII a.C.; West data a Ilíada de perto de 630 a.C.; Nagy vê uma fixação lenta, ao longo de séculos de recitação.",
+    "passo": "let-classicos-1"
+   },
+   {
+    "f": "A moldura da Ilíada",
+    "v": "Abre com um resgate recusado, o de Crises, e fecha com um resgate aceito, o do corpo de Heitor.",
+    "passo": "let-classicos-2"
+   },
+   {
+    "f": "Quem narra as aventuras da Odisseia?",
+    "v": "O próprio Odisseu, aos feácios, nos cantos 9 a 12. É um herói que mente com facilidade em outros cantos.",
+    "passo": "let-classicos-3"
+   },
+   {
+    "f": "Reconhecimentos na Odisseia",
+    "v": "A cicatriz, no canto 19, e o leito, no canto 23, com que Penélope põe Odisseu à prova.",
+    "passo": "let-classicos-3"
+   },
+   {
+    "f": "As Musas de Hesíodo",
+    "v": "Dizem saber contar mentiras parecidas com verdades e, quando querem, dizer verdades. A Teogonia termina com Zeus no poder.",
+    "passo": "let-classicos-4"
+   },
+   {
+    "f": "Mélica",
+    "v": "Poesia cantada à lira, por uma voz ou por um coro. Com o iambo e a elegia, forma o que hoje chamamos de lírica grega.",
+    "passo": "let-classicos-5"
+   },
+   {
+    "f": "A tragédia em Atenas",
+    "v": "Encenada nos festivais de Dioniso, com coro e atores mascarados.",
+    "passo": "let-classicos-6"
+   },
+   {
+    "f": "Peripécia",
+    "v": "Virada da ação para o contrário do esperado. Em Édipo Rei, o mensageiro que vem alegrar Édipo revela quem ele é.",
+    "passo": "let-classicos-6"
+   },
+   {
+    "f": "As rãs",
+    "v": "Aristófanes põe Ésquilo e Eurípides a disputar no Hades o título de melhor trágico. A comédia vira crítica literária encenada.",
+    "passo": "let-classicos-7"
+   },
+   {
+    "f": "A tragédia segundo a Poética",
+    "v": "Imitação de uma ação, em que o enredo vale mais que os caracteres. Horácio, depois, aconselha unidade, estilo adequado ao gênero e mistura do útil com o agradável.",
+    "passo": "let-classicos-8"
+   },
+   {
+    "f": "A estrutura da Eneida",
+    "v": "Os seis primeiros cantos seguem a Odisseia, com as viagens; os seis últimos seguem a Ilíada, com a guerra.",
+    "passo": "let-classicos-9"
+   },
+   {
+    "f": "Camões e os antigos",
+    "v": "Abre Os Lusíadas mandando calar os poetas antigos e, assim, faz deles a medida do próprio poema.",
+    "passo": "let-classicos-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Janko, West e Nagy aceitam a tese de Parry e Lord. O que eles disputam?",
+    "opcoes": [
+     "Se os poemas vêm mesmo de uma tradição oral.",
+     "Como e quando os poemas orais viraram texto.",
+     "Se a Ilíada foi composta antes ou depois da Odisseia.",
+     "Se as fórmulas repetidas são acréscimos de copistas."
+    ],
+    "certa": 1,
+    "explica": "A origem oral é o ponto de acordo; a divergência é sobre a fixação, do ditado de Janko à fixação lenta de Nagy. Duvidar da origem oral seria rejeitar a tese que os três aceitam.",
+    "passo": "let-classicos-1"
+   },
+   {
+    "q": "Que simetria une o começo e o fim da Ilíada?",
+    "opcoes": [
+     "Abre com a ira de Heitor e fecha com o funeral de Pátroclo.",
+     "Abre com o rapto de Helena por Páris e fecha com a queda de Troia.",
+     "Abre com um resgate recusado e fecha com um resgate aceito.",
+     "Abre com a partida de Aquiles para Troia e fecha com a morte dele."
+    ],
+    "certa": 2,
+    "explica": "O poema cobre só algumas semanas do décimo ano da guerra, presas à ira de Aquiles. A queda de Troia e a morte de Aquiles ficam fora da Ilíada.",
+    "passo": "let-classicos-2"
+   },
+   {
+    "q": "Por que o leitor da Odisseia pode desconfiar das histórias do Ciclope e das sereias?",
+    "opcoes": [
+     "Porque foram acrescentadas ao poema por copistas tardios, como mostram os manuscritos.",
+     "Porque quem as conta é Odisseu, que mente com facilidade em outros cantos.",
+     "Porque as Musas avisam que são mentiras.",
+     "Porque o narrador principal as declara falsas."
+    ],
+    "certa": 1,
+    "explica": "As aventuras dos cantos 9 a 12 só chegam ao leitor pela boca de Odisseu, diante dos feácios. O narrador principal não as desmente: a dúvida vem de quem narra.",
+    "passo": "let-classicos-3"
+   },
+   {
+    "q": "O que as Musas dizem a Hesíodo no início da Teogonia?",
+    "opcoes": [
+     "Que só dizem verdades, e por isso o poeta inspirado por elas nunca pode errar.",
+     "Que a verdade está nos deuses e a mentira, só nos heróis cantados por Homero.",
+     "Que o poeta deve inventar sozinho, sem recorrer a elas.",
+     "Que sabem dizer mentiras parecidas com verdades e, quando querem, verdades."
+    ],
+    "certa": 3,
+    "explica": "A fala das Musas tira do poeta a garantia de verdade e a põe na vontade delas. Dizer que só falam verdades contradiz o que elas mesmas declaram.",
+    "passo": "let-classicos-4"
+   },
+   {
+    "q": "Na 'Canção sobre a velhice', de Safo, o mito de Titono serve a que argumento?",
+    "opcoes": [
+     "Os deuses punem quem envelhece sem lutar.",
+     "A velhice é inevitável: nem Titono, amado por uma deusa, escapou dela.",
+     "O amor de uma deusa pode devolver a juventude ao mortal que ela escolhe amar.",
+     "A imortalidade livra o mortal da velhice."
+    ],
+    "certa": 1,
+    "explica": "Titono ganhou a vida eterna mas não a juventude eterna, e envelheceu para sempre. Por isso o mito prova o contrário da ideia de que imortalidade livra da velhice.",
+    "passo": "let-classicos-5"
+   },
+   {
+    "q": "Por que Aristóteles cita a cena do mensageiro de Corinto, em Édipo Rei, como peripécia?",
+    "opcoes": [
+     "Porque ele confessa ter matado Laio.",
+     "Porque é o primeiro personagem a acusar Édipo, diante de todos, de ter matado Laio.",
+     "Porque traz a notícia da morte de Jocasta.",
+     "Porque vem alegrar Édipo e, ao revelar quem ele é, produz o contrário."
+    ],
+    "certa": 3,
+    "explica": "Peripécia é a virada da ação para o contrário do que se esperava. A primeira acusação vem de Tirésias, não do mensageiro.",
+    "passo": "let-classicos-6"
+   },
+   {
+    "q": "Segundo o capítulo 13 da Poética, que herói produz o melhor efeito trágico?",
+    "opcoes": [
+     "Um homem perverso que recebe o castigo merecido.",
+     "Um homem perfeito e justo que cai na desgraça sem ter culpa alguma.",
+     "Alguém nem totalmente virtuoso nem perverso, que cai por um erro.",
+     "Um homem comum que passa da desgraça à felicidade."
+    ],
+    "certa": 2,
+    "explica": "Aristóteles recusa o virtuoso que cai sem culpa, porque causa repulsa, e o perverso punido, porque não desperta piedade nem temor. O herói trágico fica entre os dois e cai por erro.",
+    "passo": "let-classicos-8"
+   },
+   {
+    "q": "Horácio aconselha começar no meio dos acontecimentos. Qual poema de Homero começa perto do fim da história e conta os anos anteriores em retrospecto?",
+    "opcoes": [
+     "Nenhum dos dois, porque ambos seguem a ordem cronológica.",
+     "A Ilíada, que conta a guerra de Troia inteira, do rapto de Helena ao fim.",
+     "Os dois por igual, pois ambos começam pela origem da guerra de Troia.",
+     "A Odisseia, que começa perto do fim e recupera o passado depois."
+    ],
+    "certa": 3,
+    "explica": "A Odisseia salta para o fim da história e recupera os anos anteriores nos cantos 9 a 12. A Ilíada não conta a guerra inteira: cobre só algumas semanas do décimo ano.",
+    "passo": "let-classicos-8"
+   },
+   {
+    "q": "Que divisão da crítica sobre a Eneida o ensaio de Adam Parry sobre as 'duas vozes' tornou central?",
+    "opcoes": [
+     "Entre quem lê o poema como canto oral e quem o lê como obra escrita por Virgílio.",
+     "Entre quem data o poema antes e quem o data depois de Augusto.",
+     "Entre quem lê nela a celebração de Augusto e quem ouve o luto pela conquista.",
+     "Entre quem acha que Virgílio imitou só a Ilíada e quem acha que imitou só a Odisseia."
+    ],
+    "certa": 2,
+    "explica": "As 'duas vozes' são a do louvor ao império e a do luto pelo que ele custa. Que a Eneida segue os dois poemas de Homero, um em cada metade, não está em disputa.",
+    "passo": "let-classicos-9"
+   },
+   {
+    "q": "Na ode I.11 de Horácio, o que aconselha o 'carpe diem', lido na ode inteira?",
+    "opcoes": [
+     "Consultar os astros e os adivinhos para escolher o melhor dia de agir.",
+     "Planejar o futuro com cuidado para viver melhor.",
+     "Aproveitar o dia presente em vez de tentar saber o futuro.",
+     "Buscar prazer sem limite, porque depois da morte não existe nada."
+    ],
+    "certa": 2,
+    "explica": "A ode desaconselha investigar o futuro e pede que se confie o mínimo no amanhã. Consultar os astros é justamente o que o poema diz para não fazer.",
+    "passo": "let-classicos-10"
+   }
+  ]
+ },
+ "let-lp1": {
+  "cartas": [
+   {
+    "f": "Cantiga de amigo",
+    "v": "Escrita por homens na voz de uma moça que fala do amado ausente. Usa paralelismo e refrão e é o gênero mais próximo da tradição oral.",
+    "passo": "let-lp1-1"
+   },
+   {
+    "f": "Paralelismo",
+    "v": "Repetição de versos de uma estrofe para outra com pequena variação, como em 'Ondas do mar de Vigo'.",
+    "passo": "let-lp1-1"
+   },
+   {
+    "f": "Cantiga de amor",
+    "v": "Imita a poesia provençal: o trovador louva uma senhora inalcançável.",
+    "passo": "let-lp1-2"
+   },
+   {
+    "f": "Cantiga de escárnio e maldizer",
+    "v": "Ataca pessoas reais, às vezes com obscenidade, e mostra outra face da corte.",
+    "passo": "let-lp1-2"
+   },
+   {
+    "f": "Fernão Lopes",
+    "v": "Cronista do reino no século XV. Suas crônicas, com multidões, cenas e diálogo, começam a prosa narrativa portuguesa.",
+    "passo": "let-lp1-3"
+   },
+   {
+    "f": "O teatro de Gil Vicente",
+    "v": "Mistura auto religioso e farsa, e põe em cena padres, fidalgos, judeus e camponeses falando cada um à sua maneira.",
+    "passo": "let-lp1-4"
+   },
+   {
+    "f": "Farsa de Inês Pereira",
+    "v": "Inês troca um marido que fala bem e a domina por um simples que a obedece. O enredo prova um provérbio: melhor o asno que leva que o cavalo que derruba.",
+    "passo": "let-lp1-4"
+   },
+   {
+    "f": "A lírica de Camões",
+    "v": "Soneto, redondilha e canção. Transforma o petrarquismo numa reflexão sobre desconcerto e mudança.",
+    "passo": "let-lp1-5"
+   },
+   {
+    "f": "Autoria em Camões",
+    "v": "Muitos poemas atribuídos a Camões são de autoria duvidosa.",
+    "passo": "let-lp1-5"
+   },
+   {
+    "f": "Velho do Restelo e Ilha dos Amores",
+    "v": "O Velho condena a ambição da viagem; a Ilha dos Amores premia os navegantes. Os dois episódios puxam leituras opostas de Os Lusíadas.",
+    "passo": "let-lp1-6"
+   },
+   {
+    "f": "Menina e moça",
+    "v": "Novela de Bernardim Ribeiro que mistura cavalaria, pastoral e confissão feminina, num tom de saudade que marcou a prosa portuguesa.",
+    "passo": "let-lp1-7"
+   },
+   {
+    "f": "Vieira",
+    "v": "Faz do sermão arma política e teológica, entre Lisboa, Bahia e Maranhão.",
+    "passo": "let-lp1-8"
+   },
+   {
+    "f": "'Barroco' em debate",
+    "v": "Parte da crítica, como Hansen, discute se a categoria ajuda a ler textos que seguiam uma retórica própria do século XVII.",
+    "passo": "let-lp1-8"
+   },
+   {
+    "f": "Arcádia e Bocage",
+    "v": "As arcádias pregam a imitação clássica contra os excessos seiscentistas. Bocage cumpre a regra e a rompe.",
+    "passo": "let-lp1-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Num poema, uma moça pergunta às ondas pelo amado ausente, e cada estrofe repete a anterior trocando uma palavra, com refrão. Que gênero é esse?",
+    "opcoes": [
+     "Cantiga de escárnio.",
+     "Cantiga de amor.",
+     "Auto vicentino.",
+     "Cantiga de amigo."
+    ],
+    "certa": 3,
+    "explica": "Voz feminina, amado ausente, paralelismo e refrão são as marcas da cantiga de amigo. Na cantiga de amor quem fala é o trovador, louvando a senhora.",
+    "passo": "let-lp1-1"
+   },
+   {
+    "q": "Quem compunha as cantigas de amigo?",
+    "opcoes": [
+     "Mulheres camponesas, que cantavam a própria vida.",
+     "Damas da corte, em resposta às cantigas de amor.",
+     "Homens, que davam voz a uma personagem feminina.",
+     "Monges, para uso nas missas."
+    ],
+    "certa": 2,
+    "explica": "A voz é de mulher, mas os autores eram trovadores e jograis. Confundir a voz do poema com a autora real é o erro mais comum diante do gênero.",
+    "passo": "let-lp1-1"
+   },
+   {
+    "q": "Uma cantiga repete as fórmulas de louvor da cantiga de amor para descrever uma dama feia. O que ela faz?",
+    "opcoes": [
+     "Imita a poesia provençal sem mudança.",
+     "Passa a ser uma cantiga de amigo.",
+     "Cumpre a cantiga de amor com mais rigor.",
+     "Parodia o gênero, usando as fórmulas do amor cortês para zombar."
+    ],
+    "certa": 3,
+    "explica": "Virar as fórmulas do avesso contra uma pessoa é o terreno do escárnio. Não há moça falando do amado ausente, então não é cantiga de amigo.",
+    "passo": "let-lp1-2"
+   },
+   {
+    "q": "Por que Fernão Lopes é visto como o começo da prosa narrativa portuguesa?",
+    "opcoes": [
+     "Porque criou a crônica de jornal como gênero.",
+     "Porque escreveu o primeiro romance de cavalaria em prosa portuguesa.",
+     "Porque suas crônicas narram com multidões, cenas e diálogo.",
+     "Porque foi o primeiro a escrever a história de Portugal em latim."
+    ],
+    "certa": 2,
+    "explica": "O que o passo destaca é o modo de narrar, com cenas e vozes. Ele escreveu crônicas do reino em português, não romance de cavalaria.",
+    "passo": "let-lp1-3"
+   },
+   {
+    "q": "Que ideia organiza o enredo da Farsa de Inês Pereira?",
+    "opcoes": [
+     "Melhor um marido simples que a sirva do que um brilhante que a domine.",
+     "Quem ama a virtude acaba recompensado no céu.",
+     "A mulher deve obedecer ao marido em tudo.",
+     "O casamento por dinheiro sempre acaba em desgraça."
+    ],
+    "certa": 0,
+    "explica": "Inês primeiro escolhe o escudeiro que fala bem e sofre com ele, depois casa com o simples Pero Marques. O provérbio do asno e do cavalo resume essa troca.",
+    "passo": "let-lp1-4"
+   },
+   {
+    "q": "Que transformação Camões faz no petrarquismo?",
+    "opcoes": [
+     "Imita Petrarca sem mudar temas nem formas, como os outros poetas do tempo.",
+     "Troca o tema amoroso pela sátira de pessoas reais.",
+     "Usa as antíteses petrarquistas para refletir sobre desconcerto e mudança.",
+     "Abandona o soneto e escreve só em redondilha."
+    ],
+    "certa": 2,
+    "explica": "Camões mantém o soneto e as antíteses, mas os leva a uma reflexão sobre desconcerto e mudança. Ele cultiva o soneto, a redondilha e a canção.",
+    "passo": "let-lp1-5"
+   },
+   {
+    "q": "Como o episódio do Velho do Restelo complica uma leitura de Os Lusíadas como puro louvor da expansão?",
+    "opcoes": [
+     "Mostra que Vasco da Gama desiste da viagem.",
+     "Celebra a glória dos navegantes sem ressalva.",
+     "Revela que o poema inteiro é uma sátira.",
+     "Dá voz, dentro do poema, a uma condenação da ambição e dos custos da viagem."
+    ],
+    "certa": 3,
+    "explica": "O poema exalta a viagem e também a examina, e o Velho é a voz da crítica. Vasco da Gama parte mesmo assim, e a Ilha dos Amores puxa a leitura no sentido oposto.",
+    "passo": "let-lp1-6"
+   },
+   {
+    "q": "No Sermão da Sexagésima, Vieira pergunta por que a palavra de Deus dá tão pouco fruto. Onde ele põe a culpa?",
+    "opcoes": [
+     "Nos pregadores e no modo como pregam.",
+     "Nos ouvintes, que não querem ouvir a palavra.",
+     "Na própria palavra de Deus.",
+     "Na falta de igrejas e de padres no Maranhão."
+    ],
+    "certa": 0,
+    "explica": "Vieira examina várias causas e conclui que a falha está nos pregadores. Os ouvintes são considerados e descartados como causa principal.",
+    "passo": "let-lp1-8"
+   },
+   {
+    "q": "Que objeção parte da crítica, como Hansen, faz ao rótulo 'barroco' para Vieira?",
+    "opcoes": [
+     "Que Vieira escrevia sem regra retórica alguma.",
+     "Que o rótulo ajuda pouco a ler textos que seguiam uma retórica do século XVII.",
+     "Que Vieira deveria ser lido como poeta árcade.",
+     "Que o barroco só existiu na pintura e na arquitetura, e não nos sermões e na poesia."
+    ],
+    "certa": 1,
+    "explica": "A objeção é que o rótulo, posterior aos textos, esconde as regras retóricas que eles seguiam. Dizer que Vieira escrevia sem regra é o contrário do argumento.",
+    "passo": "let-lp1-8"
+   },
+   {
+    "q": "Por que se diz que Bocage cumpre e rompe a regra árcade?",
+    "opcoes": [
+     "Escreveu só em prosa, contra a Arcádia.",
+     "Recusou o soneto e inventou o verso livre.",
+     "Defendeu os excessos seiscentistas contra a Arcádia, embora usasse o soneto clássico.",
+     "Usa o soneto clássico, mas com um 'eu' confessional e com sátiras fora da regra."
+    ],
+    "certa": 3,
+    "explica": "A forma segue a imitação clássica, mas o 'eu' e a sátira escapam dela. Bocage não abandonou o soneto, que é justamente onde cumpre a regra.",
+    "passo": "let-lp1-9"
+   }
+  ]
+ },
+ "let-lp2": {
+  "cartas": [
+   {
+    "f": "Viagens na minha terra",
+    "v": "Mistura crônica de viagem, digressão e novela sentimental. Discute o Portugal liberal enquanto brinca com a forma do romance.",
+    "passo": "let-lp2-1"
+   },
+   {
+    "f": "Amor de perdição",
+    "v": "Um amor proibido em ritmo de melodrama, com um narrador que diz ter documentos de família.",
+    "passo": "let-lp2-2"
+   },
+   {
+    "f": "Geração de 70",
+    "v": "Antero e Eça querem trazer Portugal à Europa das ideias, contra o Romantismo tardio.",
+    "passo": "let-lp2-3"
+   },
+   {
+    "f": "Eça de Queirós",
+    "v": "Transforma o projeto da Geração de 70 em romances de observação, em que a ironia do narrador faz a crítica.",
+    "passo": "let-lp2-3"
+   },
+   {
+    "f": "Cesário Verde",
+    "v": "Põe Lisboa, comércio e trabalho na poesia, como em 'O sentimento dum ocidental'.",
+    "passo": "let-lp2-4"
+   },
+   {
+    "f": "Camilo Pessanha",
+    "v": "Simbolista: em Clepsydra, faz do verso música e fragmento.",
+    "passo": "let-lp2-4"
+   },
+   {
+    "f": "Orpheu: Sá-Carneiro e Florbela",
+    "v": "A geração leva ao extremo a crise do sujeito. Sá-Carneiro escreve o duplo; Florbela faz do soneto um lugar de desejo feminino.",
+    "passo": "let-lp2-5"
+   },
+   {
+    "f": "Pessoa e os heterônimos",
+    "v": "Pessoa escreveu como Caeiro, Reis, Campos, Bernardo Soares e ele mesmo, cada um com estilo e visão de mundo próprios.",
+    "passo": "let-lp2-6"
+   },
+   {
+    "f": "Livro do desassossego",
+    "v": "Nunca teve forma final, e cada edição monta uma versão diferente dos fragmentos.",
+    "passo": "let-lp2-6"
+   },
+   {
+    "f": "Sophia de Mello Breyner Andresen",
+    "v": "Poesia de mar e de luz, e também poemas de intervenção sobre a ditadura e o 25 de Abril.",
+    "passo": "let-lp2-7"
+   },
+   {
+    "f": "Novas cartas portuguesas",
+    "v": "Livro coletivo de três escritoras, de 1972, que retoma as Cartas portuguesas para questionar a opressão das mulheres. Foi apreendido, e as autoras, processadas.",
+    "passo": "let-lp2-8"
+   },
+   {
+    "f": "Memorial do convento",
+    "v": "A construção de Mafra contada pelo lado dos trabalhadores, com pontuação que imita a fala e um narrador que toma o partido deles.",
+    "passo": "let-lp2-9"
+   },
+   {
+    "f": "Os cus de Judas",
+    "v": "Lobo Antunes narra a guerra em Angola como trauma, num monólogo para uma mulher num bar.",
+    "passo": "let-lp2-10"
+   },
+   {
+    "f": "Caderno de memórias coloniais",
+    "v": "Isabela Figueiredo conta o fim do império em Moçambique pela memória da família, sem desculpar o pai colono.",
+    "passo": "let-lp2-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "O narrador de Viagens na minha terra interrompe a viagem para conversar com o leitor. Com que narrador brasileiro isso o aproxima?",
+    "opcoes": [
+     "O de Os sertões.",
+     "O de O cortiço.",
+     "O de Vidas secas, que narra a viagem de uma família.",
+     "O de Memórias póstumas de Brás Cubas."
+    ],
+    "certa": 3,
+    "explica": "Os dois narradores fazem digressões e falam diretamente com o leitor. O narrador de O cortiço observa de fora, sem esse jogo com quem lê.",
+    "passo": "let-lp2-1"
+   },
+   {
+    "q": "Que efeito tem o narrador de Amor de perdição alegar documentos e cartas reais?",
+    "opcoes": [
+     "Faz do livro uma crônica histórica sem enredo amoroso.",
+     "Transforma o livro num romance realista de observação.",
+     "Afasta o leitor da paixão dos amantes.",
+     "Dá ar de verdade a uma paixão excessiva, sem tirar dela o tom de melodrama."
+    ],
+    "certa": 3,
+    "explica": "Os documentos reforçam a verdade da história contada, e o ritmo continua de melodrama. O romance de observação é o projeto da geração seguinte, a de Eça.",
+    "passo": "let-lp2-2"
+   },
+   {
+    "q": "Em que diferem o ataque de Antero a Castilho e a crítica de Eça nos romances?",
+    "opcoes": [
+     "Antero ataca em panfleto; Eça critica pela ironia do narrador.",
+     "Eça defendia Castilho contra Antero.",
+     "Antero defendia o Romantismo tardio de Castilho, e Eça o atacava.",
+     "Os dois só escreveram poesia satírica."
+    ],
+    "certa": 0,
+    "explica": "Os dois partilham o projeto da Geração de 70 e mudam o meio: panfleto num caso, romance no outro. Antero é quem ataca o Romantismo tardio de Castilho.",
+    "passo": "let-lp2-3"
+   },
+   {
+    "q": "O que separa 'O sentimento dum ocidental' de um poema de Clepsydra?",
+    "opcoes": [
+     "Cesário segue um percurso pela cidade; Pessanha faz do verso música e fragmento.",
+     "Cesário é o simbolista do verso musical, e Pessanha descreve a cidade e o seu trabalho.",
+     "Os dois descrevem a mesma Lisboa do comércio.",
+     "Pessanha escreve em prosa, e Cesário em verso."
+    ],
+    "certa": 0,
+    "explica": "Cesário põe Lisboa e o trabalho na poesia, e Pessanha, simbolista, dispensa o percurso. A primeira opção inverte os dois poetas.",
+    "passo": "let-lp2-4"
+   },
+   {
+    "q": "Em A confissão de Lúcio, o duplo e o desdobramento mostram o que sobre a geração de Orpheu?",
+    "opcoes": [
+     "O interesse pela guerra colonial.",
+     "A confiança no sujeito racional do Realismo.",
+     "A crise do sujeito levada ao extremo.",
+     "A defesa da poesia de intervenção política."
+    ],
+    "certa": 2,
+    "explica": "Orpheu leva ao extremo a crise do sujeito, e o duplo é a forma que Sá-Carneiro dá a ela. A confiança no sujeito racional é o que essa geração desfaz.",
+    "passo": "let-lp2-5"
+   },
+   {
+    "q": "Por que cada edição do Livro do desassossego é diferente?",
+    "opcoes": [
+     "Porque o livro nunca teve forma final, e cada editor ordena os fragmentos.",
+     "Porque a censura cortou trechos diferentes em cada edição.",
+     "Porque Pessoa o revisou várias vezes em vida e publicou cada uma das versões.",
+     "Porque cada heterônimo escreveu uma versão."
+    ],
+    "certa": 0,
+    "explica": "Os fragmentos ficaram sem ordem definitiva, e o Arquivo LdoD permite comparar como editores os montaram. Pessoa não publicou o livro em vida.",
+    "passo": "let-lp2-6"
+   },
+   {
+    "q": "Por que um heterônimo de Pessoa não é um simples pseudônimo?",
+    "opcoes": [
+     "Porque Pessoa usava cada heterônimo para um gênero diferente, sem mudar de estilo nem de ideias.",
+     "Porque os heterônimos eram pessoas reais que escreviam com Pessoa.",
+     "Porque cada heterônimo tem estilo e visão de mundo próprios, e não só outro nome.",
+     "Porque os heterônimos só aparecem no Livro do desassossego."
+    ],
+    "certa": 2,
+    "explica": "Caeiro, Reis e Campos escrevem de maneiras distintas e veem o mundo de modos diferentes. Um pseudônimo troca o nome e mantém o autor; o heterônimo é outra voz.",
+    "passo": "let-lp2-6"
+   },
+   {
+    "q": "Por que as três autoras de Novas cartas portuguesas não assinaram cada texto?",
+    "opcoes": [
+     "Porque os textos eram traduções das cartas de Mariana Alcoforado.",
+     "Porque o editor perdeu a indicação de autoria dos originais.",
+     "Porque a autoria comum faz parte do gesto coletivo do livro.",
+     "Para que a censura do regime não soubesse quem eram as três autoras."
+    ],
+    "certa": 2,
+    "explica": "A escrita a três mãos é parte do projeto do livro. Esconder-se da censura não explica a escolha: o livro saiu com o nome das três, que foram processadas.",
+    "passo": "let-lp2-8"
+   },
+   {
+    "q": "Que efeito tem a pontuação de Saramago, sem travessões nem aspas nos diálogos?",
+    "opcoes": [
+     "Tira o narrador do romance.",
+     "Reproduz a ortografia do século XVIII.",
+     "Torna os diálogos mais fáceis de separar.",
+     "Aproxima o texto da fala e deixa as vozes se misturarem com a do narrador."
+    ],
+    "certa": 3,
+    "explica": "Sem marcas gráficas, as falas correm junto com a narração, e isso imita a fala. O narrador continua presente e comenta a história.",
+    "passo": "let-lp2-9"
+   },
+   {
+    "q": "O que aproxima e o que separa Os cus de Judas e Caderno de memórias coloniais?",
+    "opcoes": [
+     "Os dois tratam do fim do império: um pela guerra em Angola, outro pela família colona.",
+     "Os dois foram escritos por autores africanos.",
+     "Os dois defendem o colonialismo português.",
+     "Os dois são narrados por soldados portugueses que voltaram da guerra em Angola e Moçambique."
+    ],
+    "certa": 0,
+    "explica": "A guerra colonial é vista como trauma por um, e a memória familiar sem desculpas, pela outra. Figueiredo não é soldado: é filha de um colono.",
+    "passo": "let-lp2-10"
+   }
+  ]
+ },
+ "let-lb1": {
+  "cartas": [
+   {
+    "f": "Sistema literário, para Candido",
+    "v": "Autores, obras e público ligados entre si. No Brasil, o sistema se completa no Romantismo.",
+    "passo": "let-lb1-1"
+   },
+   {
+    "f": "A objeção de Haroldo de Campos",
+    "v": "Gregório de Matos e Vieira já fazem uma literatura plena, e o critério de Candido deixou o barroco de fora.",
+    "passo": "let-lb1-1"
+   },
+   {
+    "f": "A carta de Caminha",
+    "v": "Relato de viagem e documento de Estado, chamado de 'certidão de nascimento' do Brasil. Lê-la como literatura exige perguntar para quem e para que foi escrita.",
+    "passo": "let-lb1-2"
+   },
+   {
+    "f": "Jesuítas",
+    "v": "Nóbrega e Anchieta escreveram cartas, diálogos, autos e poemas para converter e para relatar a conversão.",
+    "passo": "let-lb1-3"
+   },
+   {
+    "f": "Anchieta, segundo Bosi",
+    "v": "Um escritor dividido entre duas culturas.",
+    "passo": "let-lb1-3"
+   },
+   {
+    "f": "Gregório de Matos",
+    "v": "Sátira contra governadores, clérigos e mestiços da Bahia, e lírica religiosa e amorosa que joga com o conceito. Muito do corpus tem autoria incerta e circulou em códices copiados à mão.",
+    "passo": "let-lb1-4"
+   },
+   {
+    "f": "Arcadismo mineiro",
+    "v": "Pastorais e epopeias à maneira árcade. O Uraguai narra a guerra contra as missões guaranis; Marília de Dirceu é a lírica mais lida do período.",
+    "passo": "let-lb1-5"
+   },
+   {
+    "f": "Indianismo",
+    "v": "Gonçalves Dias e Alencar fazem do indígena herói nacional, mas o herói morre ou se submete.",
+    "passo": "let-lb1-6"
+   },
+   {
+    "f": "Iracema, segundo Bosi",
+    "v": "Um mito sacrificial que celebra a união com o colonizador.",
+    "passo": "let-lb1-6"
+   },
+   {
+    "f": "Lira dos vinte anos",
+    "v": "Uma parte de devaneio sentimental e outra irônica e prosaica. Álvares de Azevedo virou mito da geração ultrarromântica.",
+    "passo": "let-lb1-7"
+   },
+   {
+    "f": "Memórias de um sargento de milícias",
+    "v": "O Rio do tempo do rei visto por pequenos funcionários e agregados. Candido o leu como romance da malandragem, entre ordem e desordem.",
+    "passo": "let-lb1-8"
+   },
+   {
+    "f": "Úrsula",
+    "v": "Romance de Maria Firmina dos Reis, de 1859, que dá voz a personagens escravizados. Ficou mais de um século fora das histórias literárias.",
+    "passo": "let-lb1-9"
+   },
+   {
+    "f": "Castro Alves e Luiz Gama",
+    "v": "Castro Alves fala da escravidão em nome dos escravizados, na poesia condoreira. Luiz Gama, que foi escravizado, escreve sátira em primeira pessoa e atua como advogado de libertação.",
+    "passo": "let-lb1-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Por que Candido e Haroldo de Campos poriam Gregório de Matos em lugares diferentes da história literária?",
+    "opcoes": [
+     "Haroldo nega que os poemas sejam de Gregório, e Candido os aceita sem dúvida como dele.",
+     "Os dois concordam sobre o lugar e só divergem sobre as datas.",
+     "Para Candido faltava um sistema literário; para Haroldo, já há literatura plena.",
+     "Candido o vê como precursor do Romantismo, e Haroldo como o primeiro poeta árcade do Brasil."
+    ],
+    "certa": 2,
+    "explica": "Candido fala de manifestações literárias antes do sistema, que só se completa no Romantismo. Haroldo responde que esse critério 'sequestrou' o barroco da formação.",
+    "passo": "let-lb1-1"
+   },
+   {
+    "q": "Caminha descreve a nudez dos indígenas, sua aparente inocência e a chance de achar metais. Que leitor esse texto visa?",
+    "opcoes": [
+     "Os próprios indígenas descritos na carta.",
+     "Um público de leitores de aventuras de viagem.",
+     "O rei D. Manuel, a quem interessam a conversão e as riquezas da terra.",
+     "Os jesuítas que chegariam meio século depois."
+    ],
+    "certa": 2,
+    "explica": "A carta é documento de Estado, e o que ela escolhe descrever responde aos interesses da Coroa. Lê-la como relato de aventura para o público esquece para quem e para que foi escrita.",
+    "passo": "let-lb1-2"
+   },
+   {
+    "q": "Por que Bosi lê Anchieta como escritor dividido entre duas culturas?",
+    "opcoes": [
+     "Porque era ele mesmo indígena, convertido ao cristianismo pelos jesuítas.",
+     "Porque escreve para converter usando a língua e a cultura indígena.",
+     "Porque escrevia ao mesmo tempo para os leitores de Portugal e da Espanha.",
+     "Porque se recusou a escrever em tupi."
+    ],
+    "certa": 1,
+    "explica": "A catequese obriga Anchieta a entrar na cultura do outro para mudá-la. Ele escreveu em tupi, entre outras línguas, então a última opção inverte o fato.",
+    "passo": "let-lb1-3"
+   },
+   {
+    "q": "Por que estudar Gregório de Matos exige cuidado com a autoria?",
+    "opcoes": [
+     "Porque publicou os seus livros impressos sem nome, por medo da Inquisição baiana.",
+     "Porque muito do corpus só lhe é atribuído e circulou em cópias manuscritas.",
+     "Porque ele assinava com vários heterônimos.",
+     "Porque a Inquisição queimou todos os originais."
+    ],
+    "certa": 1,
+    "explica": "Os poemas chegaram em cópias manuscritas, e a autoria de muitos é incerta. Não houve livros impressos em vida que ele tenha publicado sem nome.",
+    "passo": "let-lb1-4"
+   },
+   {
+    "q": "Ao comparar as falas de portugueses e indígenas em O Uraguai, que dificuldade aparece?",
+    "opcoes": [
+     "O poema toma o lado indígena sem ambiguidade.",
+     "Os indígenas não têm fala alguma no poema.",
+     "O poema é lírico e não narra guerra nenhuma.",
+     "O poema toma o lado português, mas dá aos indígenas falas que complicam essa posição."
+    ],
+    "certa": 3,
+    "explica": "O Uraguai narra a guerra contra as missões a favor da política portuguesa. Mesmo assim, as falas indígenas têm força própria, e por isso a resposta sobre o lado do poema não é simples.",
+    "passo": "let-lb1-5"
+   },
+   {
+    "q": "Que tese de Bosi sobre Iracema contraria a ideia do indígena como herói vitorioso?",
+    "opcoes": [
+     "Iracema recusa a união com o colonizador.",
+     "Iracema vence o colonizador e funda com os seus uma nação indígena.",
+     "Iracema é uma denúncia aberta da violência da colonização portuguesa.",
+     "Iracema é mito sacrificial que celebra a união com o colonizador."
+    ],
+    "certa": 3,
+    "explica": "No indianismo, o herói morre ou se submete, e Bosi lê Iracema nessa chave. Ler o livro como denúncia aberta ignora que ele celebra a união.",
+    "passo": "let-lb1-6"
+   },
+   {
+    "q": "O que distingue as duas partes da Lira dos vinte anos?",
+    "opcoes": [
+     "Uma é em prosa; a outra, em verso.",
+     "Uma é indianista; a outra, condoreira.",
+     "Uma é de devaneio sentimental; a outra, irônica e prosaica.",
+     "Uma é religiosa; a outra satiriza pessoas reais."
+    ],
+    "certa": 2,
+    "explica": "A segunda parte troca o devaneio pela ironia e pelo prosaico, e pode ser lida como zombaria da primeira. A poesia condoreira é a de Castro Alves, não a de Álvares de Azevedo.",
+    "passo": "let-lb1-7"
+   },
+   {
+    "q": "Na leitura de Candido, o que caracteriza Memórias de um sargento de milícias?",
+    "opcoes": [
+     "As personagens oscilam entre ordem e desordem, sem condenação.",
+     "O romance tem a escravidão como tema central.",
+     "O romance retrata a aristocracia rural do café.",
+     "As personagens se dividem em bons e maus, e os maus são castigados no fim."
+    ],
+    "certa": 0,
+    "explica": "A dialética da malandragem é esse vaivém entre a ordem e a desordem. A divisão moral em bons e maus é o que o romance evita.",
+    "passo": "let-lb1-8"
+   },
+   {
+    "q": "O que muda em Úrsula quando a preta Susana conta sua vida, no capítulo IX?",
+    "opcoes": [
+     "O romance vira relato de viagem à África.",
+     "Uma personagem escravizada passa a contar a própria experiência.",
+     "A narradora revela que ela mesma é Susana.",
+     "Susana defende a escravidão como destino, em nome da fé cristã da senhora."
+    ],
+    "certa": 1,
+    "explica": "Úrsula dá voz a personagens escravizados, e a fala de Susana muda o ponto de vista do romance. Isso o separa de romances em que essas personagens só são descritas.",
+    "passo": "let-lb1-9"
+   },
+   {
+    "q": "Qual é a diferença de posição entre 'O navio negreiro' e as Primeiras trovas burlescas?",
+    "opcoes": [
+     "Os dois falam em primeira pessoa como ex-escravizados.",
+     "Castro Alves é o satírico em primeira pessoa; Luiz Gama, o poeta condoreiro.",
+     "Castro Alves fala em nome dos escravizados; Luiz Gama, em primeira pessoa.",
+     "Luiz Gama escreve contra a abolição."
+    ],
+    "certa": 2,
+    "explica": "A diferença está em quem fala e de onde fala. A terceira opção inverte os dois: o condoreirismo é de Castro Alves, a sátira é de Gama.",
+    "passo": "let-lb1-10"
+   }
+  ]
+ },
+ "let-lb2": {
+  "cartas": [
+   {
+    "f": "Instinto de nacionalidade",
+    "v": "Em 1873, Machado pede que o escritor seja do seu tempo e do seu país mesmo tratando de assuntos remotos. Responde ao nacionalismo de cor local do Romantismo.",
+    "passo": "let-lb2-1"
+   },
+   {
+    "f": "Memórias póstumas de Brás Cubas",
+    "v": "Um defunto narra a própria vida com ironia, digressões e capítulos minúsculos.",
+    "passo": "let-lb2-2"
+   },
+   {
+    "f": "Volubilidade, segundo Schwarz",
+    "v": "O vaivém do narrador é a forma da classe dominante brasileira, que mistura ideias liberais e escravidão.",
+    "passo": "let-lb2-2"
+   },
+   {
+    "f": "Os contos de Machado",
+    "v": "Vão da anedota filosófica ao estudo de crueldade. Os contos sobre escravidão alimentam o debate sobre a posição política do autor.",
+    "passo": "let-lb2-3"
+   },
+   {
+    "f": "Caldwell e Dom Casmurro",
+    "v": "Em 1960, Helen Caldwell propôs que quem precisa ser julgado é o narrador Bento, e não Capitu.",
+    "passo": "let-lb2-4"
+   },
+   {
+    "f": "O cortiço",
+    "v": "O cortiço é um organismo, e as personagens são movidas por meio, raça e instinto. O romance também mostra a acumulação de capital de João Romão.",
+    "passo": "let-lb2-5"
+   },
+   {
+    "f": "Júlia Lopes de Almeida",
+    "v": "Uma das escritoras mais publicadas do seu tempo, deixada por décadas fora das histórias da literatura. A falência acompanha a ruína de um comerciante do café e as mulheres da casa.",
+    "passo": "let-lb2-6"
+   },
+   {
+    "f": "Cruz e Sousa",
+    "v": "Fez do vocabulário simbolista, de música, sugestão e branco, uma poesia de angústia e exclusão. Em 'Emparedado' fala do racismo que enfrentou.",
+    "passo": "let-lb2-7"
+   },
+   {
+    "f": "Augusto dos Anjos",
+    "v": "Eu, de 1912, seu único livro: vocabulário científico, decomposição e sonetos de rima rica.",
+    "passo": "let-lb2-8"
+   },
+   {
+    "f": "Os sertões",
+    "v": "A guerra de Canudos em três partes: a terra, o homem e a luta. Junta a ciência racial da época e uma denúncia do massacre.",
+    "passo": "let-lb2-9"
+   },
+   {
+    "f": "Lima Barreto",
+    "v": "Escreveu sobre subúrbio, racismo, burocracia e nacionalismo no Rio da Primeira República. A crítica do seu tempo o tratou como desleixado.",
+    "passo": "let-lb2-10"
+   },
+   {
+    "f": "Policarpo Quaresma",
+    "v": "Leva o patriotismo ao absurdo em três projetos, o linguístico, o agrícola e o político, e todos fracassam.",
+    "passo": "let-lb2-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Segundo 'Instinto de nacionalidade', um romance passado na Grécia antiga pode ser literatura brasileira?",
+    "opcoes": [
+     "Não: só a cor local brasileira, com paisagem e costumes, faz literatura nacional.",
+     "Sim, desde que tenha um indígena ou um sertanejo entre as personagens.",
+     "Não, porque Machado exige temas contemporâneos.",
+     "Sim, se o escritor tiver o sentimento do seu tempo e do seu país."
+    ],
+    "certa": 3,
+    "explica": "Machado diz que o escritor pode ser do seu país mesmo tratando de assuntos remotos. A exigência de cor local é a posição romântica que o ensaio contesta.",
+    "passo": "let-lb2-1"
+   },
+   {
+    "q": "Como Schwarz explica a volubilidade de Brás Cubas?",
+    "opcoes": [
+     "Como forma da classe dominante, que alterna ideias liberais e escravidão.",
+     "Como imitação de modelos estrangeiros, sem relação com a sociedade brasileira.",
+     "Como traço da psicologia pessoal de Machado.",
+     "Como defeito de composição do romance."
+    ],
+    "certa": 0,
+    "explica": "Para Schwarz, o vaivém do narrador dá forma a uma contradição da sociedade brasileira. Ler a volubilidade como simples imitação estrangeira apaga justamente essa ligação.",
+    "passo": "let-lb2-2"
+   },
+   {
+    "q": "Em 'Teoria do medalhão', um pai aconselha o filho sobre como vencer na vida. O que o conto satiriza?",
+    "opcoes": [
+     "A ascensão social pela mediocridade e por opiniões sem ideia própria.",
+     "A ciência psiquiátrica e o poder do médico sobre a cidade.",
+     "O casamento arranjado por interesse.",
+     "A escravidão doméstica no Rio de Janeiro."
+    ],
+    "certa": 0,
+    "explica": "O pai ensina o filho a evitar ideias próprias para ser respeitado. A sátira da psiquiatria e do poder do médico é a de 'O alienista'.",
+    "passo": "let-lb2-3"
+   },
+   {
+    "q": "O que a leitura de Helen Caldwell mudou em Dom Casmurro?",
+    "opcoes": [
+     "Mostrou que o romance é narrado por Capitu.",
+     "Leu o romance como obra naturalista.",
+     "Provou, pela semelhança de Ezequiel com Escobar, que Capitu traiu Bento.",
+     "Passou a desconfiar de Bento, único a ver e interpretar as provas."
+    ],
+    "certa": 3,
+    "explica": "Caldwell pôs Bento no banco dos réus. Ela não provou nem negou o adultério: mostrou que o que se sabe passa pelo olhar dele.",
+    "passo": "let-lb2-4"
+   },
+   {
+    "q": "Na abertura do capítulo III de O cortiço, os moradores são comparados a animais e plantas. O que isso indica?",
+    "opcoes": [
+     "A busca simbolista da música e da sugestão.",
+     "Ironia do narrador contra as teorias deterministas de meio e raça da época.",
+     "A visão naturalista: os moradores como partes de um organismo.",
+     "Simpatia romântica pela natureza brasileira."
+    ],
+    "certa": 2,
+    "explica": "O Naturalismo de Aluísio segue as teorias da época, que explicavam as pessoas por meio, raça e instinto. O narrador adota essas teorias, não as ironiza.",
+    "passo": "let-lb2-5"
+   },
+   {
+    "q": "O caso de Júlia Lopes de Almeida mostra o quê sobre a história literária?",
+    "opcoes": [
+     "Que mulheres quase não publicavam livros no Brasil do fim do século XIX, salvo exceções.",
+     "Que uma autora muito publicada pode sumir por décadas das histórias literárias.",
+     "Que romances sobre o comércio do café não tinham leitores.",
+     "Que só autores pouco lidos em vida entram no cânone."
+    ],
+    "certa": 1,
+    "explica": "Ela foi uma das escritoras mais publicadas do seu tempo, e mesmo assim saiu das histórias literárias. A ideia de que mulheres não publicavam é o equívoco que o caso desmente.",
+    "passo": "let-lb2-6"
+   },
+   {
+    "q": "Em 'Emparedado', o que fazem as imagens de cerco e de parede?",
+    "opcoes": [
+     "Descrevem a arquitetura do Rio de Janeiro.",
+     "Ligam o vocabulário simbolista à exclusão racial que o autor enfrentou.",
+     "Imitam o vocabulário científico de Augusto dos Anjos.",
+     "Decoram o texto, sem relação com a vida do autor."
+    ],
+    "certa": 1,
+    "explica": "Cruz e Sousa faz da linguagem simbolista uma poesia de angústia e exclusão, e no texto fala do racismo que sofreu. As imagens de cerco são parte desse argumento.",
+    "passo": "let-lb2-7"
+   },
+   {
+    "q": "Que efeito tem o vocabulário científico nos sonetos de Eu?",
+    "opcoes": [
+     "Serve para explicar ao leitor comum as teorias científicas da época, em verso.",
+     "Aproxima o livro do verso livre modernista.",
+     "Deixa o tom leve e popular.",
+     "Choca, ao pôr decomposição e termos técnicos no soneto de rima rica."
+    ],
+    "certa": 3,
+    "explica": "O contraste entre a forma tradicional e a matéria científica e mórbida dá ao livro seu tom. Augusto dos Anjos mantém o soneto, sem verso livre.",
+    "passo": "let-lb2-8"
+   },
+   {
+    "q": "Como convivem, em Os sertões, a ciência racial e a denúncia?",
+    "opcoes": [
+     "Usa a ciência racial da época e, ao mesmo tempo, acusa o Exército pelo massacre.",
+     "O livro rejeita desde a nota preliminar a ciência racial da época e as suas teses.",
+     "O livro é ficção pura, sem pretensão científica.",
+     "O livro celebra a vitória do Exército em Canudos."
+    ],
+    "certa": 0,
+    "explica": "Ciência, história e literatura convivem no livro, com tensão entre elas. A denúncia do massacre é parte central, o que exclui a leitura de celebração.",
+    "passo": "let-lb2-9"
+   },
+   {
+    "q": "Como terminam os projetos de Policarpo Quaresma?",
+    "opcoes": [
+     "O projeto agrícola dá certo e o sítio o salva das desilusões no fim.",
+     "Ele abandona o patriotismo e enriquece no comércio do Rio.",
+     "Todos fracassam: o do tupi, o do sítio e o político.",
+     "O tupi é adotado como língua oficial."
+    ],
+    "certa": 2,
+    "explica": "O romance leva o patriotismo ao absurdo, e cada projeto se desfaz. Nenhum deles tem êxito, nem o agrícola.",
+    "passo": "let-lb2-10"
+   }
+  ]
+ },
+ "let-lb3": {
+  "cartas": [
+   {
+    "f": "A Semana de 1922",
+    "v": "Reuniu em São Paulo músicos, pintores e poetas contra o academicismo, no centenário da Independência. Sua centralidade é discutida, pois havia renovação antes e em outras cidades.",
+    "passo": "let-lb3-1"
+   },
+   {
+    "f": "Prefácio interessantíssimo",
+    "v": "Abre Pauliceia desvairada. Mário defende o verso livre e o lirismo sem freio, e escreve São Paulo em versos simultâneos.",
+    "passo": "let-lb3-2"
+   },
+   {
+    "f": "Macunaíma",
+    "v": "Rapsódia de Mário de Andrade que junta mitos indígenas, lendas e falas de várias regiões num herói sem nenhum caráter.",
+    "passo": "let-lb3-3"
+   },
+   {
+    "f": "Carta pras Icamiabas",
+    "v": "Capítulo de Macunaíma que parodia a língua lusitana e erudita dos bacharéis.",
+    "passo": "let-lb3-3"
+   },
+   {
+    "f": "Pau-Brasil",
+    "v": "Poesia de exportação de Oswald, curta e irônica, que relê a história do Brasil recortando cronistas coloniais.",
+    "passo": "let-lb3-4"
+   },
+   {
+    "f": "Antropofagia",
+    "v": "Programa do Manifesto de 1928: devorar o estrangeiro e digeri-lo.",
+    "passo": "let-lb3-4"
+   },
+   {
+    "f": "Manuel Bandeira",
+    "v": "Passa do Simbolismo ao verso livre e faz do cotidiano e da memória matéria de poesia. Libertinagem saiu em 1930.",
+    "passo": "let-lb3-5"
+   },
+   {
+    "f": "Parque industrial",
+    "v": "Romance de Pagu, de 1933, publicado sob pseudônimo, que narra operárias de São Paulo em quadros curtos.",
+    "passo": "let-lb3-6"
+   },
+   {
+    "f": "O romance de 30",
+    "v": "A seca, o cangaço, a decadência dos engenhos e a cidade entram no romance. Luís Bueno mostra fases: a polarização política de 1933 e o desgaste do romance social a partir de 1937.",
+    "passo": "let-lb3-7"
+   },
+   {
+    "f": "Vidas secas",
+    "v": "Capítulos que podem ser lidos separados e um narrador que entra na cabeça de quem quase não fala.",
+    "passo": "let-lb3-8"
+   },
+   {
+    "f": "Sentimento do mundo",
+    "v": "Drummond, em 1940, traz para a poesia a guerra, a cidade e a solidariedade, e volta a Itabira.",
+    "passo": "let-lb3-9"
+   },
+   {
+    "f": "Projeto estético e projeto ideológico",
+    "v": "Para Lafetá, a renovação da linguagem e a consciência nacional e de classe. Nos anos 20 prevalece o primeiro, nos 30 o segundo, sem que um apague o outro.",
+    "passo": "let-lb3-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Por que a centralidade da Semana de 1922 é discutida?",
+    "opcoes": [
+     "Porque havia renovação artística antes de 1922 e em outras cidades.",
+     "Porque aconteceu depois do romance de 30.",
+     "Porque defendeu o academicismo que dizia atacar.",
+     "Porque a Semana não contou com poetas."
+    ],
+    "certa": 0,
+    "explica": "A Semana reuniu artistas contra o academicismo, mas não inventou sozinha a renovação. A discussão é sobre seu lugar central na história, não sobre seu programa.",
+    "passo": "let-lb3-1"
+   },
+   {
+    "q": "Que princípios o 'Prefácio interessantíssimo' defende?",
+    "opcoes": [
+     "A volta ao soneto parnasiano.",
+     "A métrica rigorosa e a rima rica dos parnasianos.",
+     "A poesia de engajamento político e de classe.",
+     "O verso livre e o lirismo sem freio."
+    ],
+    "certa": 3,
+    "explica": "Mário abre Pauliceia desvairada defendendo o verso livre e a liberdade do lirismo. Métrica rigorosa e rima rica são o que o Modernismo recusava.",
+    "passo": "let-lb3-2"
+   },
+   {
+    "q": "O que a 'Carta pras Icamiabas' parodia?",
+    "opcoes": [
+     "A língua lusitana e erudita dos bacharéis.",
+     "Os cronistas coloniais recortados em verso.",
+     "O estilo dos manifestos de vanguarda europeus.",
+     "A fala sertaneja do Nordeste."
+    ],
+    "certa": 0,
+    "explica": "Macunaíma escreve às icamiabas num português pomposo que imita o dos bacharéis. Recortar cronistas coloniais em verso é o procedimento de Oswald em Pau-Brasil.",
+    "passo": "let-lb3-3"
+   },
+   {
+    "q": "O que o Manifesto Antropófago propõe diante da cultura estrangeira?",
+    "opcoes": [
+     "Copiá-la fielmente para alcançar a Europa.",
+     "Ignorá-la e voltar ao indianismo romântico de Alencar.",
+     "Devorá-la e digeri-la, tornando-a algo próprio.",
+     "Recusá-la para preservar uma cultura nacional pura."
+    ],
+    "certa": 2,
+    "explica": "O canibalismo vira programa: absorver o estrangeiro e transformá-lo. Recusar o estrangeiro em nome da pureza é o contrário da devoração.",
+    "passo": "let-lb3-4"
+   },
+   {
+    "q": "Que mudança marca a poesia de Bandeira em Libertinagem?",
+    "opcoes": [
+     "A poesia épica sobre a história nacional.",
+     "O verso livre e o cotidiano e a memória como matéria de poesia.",
+     "A poesia de exportação, feita de fragmentos recortados de cronistas.",
+     "A volta ao soneto simbolista que marcou o início da sua carreira."
+    ],
+    "certa": 1,
+    "explica": "Bandeira passa do Simbolismo ao verso livre, e poemas como 'Evocação do Recife' tomam a memória e o cotidiano. O Simbolismo é o ponto de partida, não o de chegada.",
+    "passo": "let-lb3-5"
+   },
+   {
+    "q": "Por que se diz que Parque industrial marca classe e gênero ao mesmo tempo?",
+    "opcoes": [
+     "Porque narra operárias, exploradas como trabalhadoras e como mulheres.",
+     "Porque narra retirantes da seca nordestina.",
+     "Porque acompanha uma única heroína burguesa.",
+     "Porque narra a aristocracia paulista do café."
+    ],
+    "certa": 0,
+    "explica": "O romance de Pagu se passa entre operárias de São Paulo, e a exploração atinge as duas condições. Não há uma heroína burguesa no centro: são quadros curtos de várias operárias.",
+    "passo": "let-lb3-6"
+   },
+   {
+    "q": "O que Luís Bueno mostra sobre o romance de 30?",
+    "opcoes": [
+     "Que foi um bloco homogêneo de romances regionalistas.",
+     "Que tratou só da seca nordestina.",
+     "Que o período teve fases, marcadas por 1933 e 1937.",
+     "Que começou com a Semana de 1922."
+    ],
+    "certa": 2,
+    "explica": "Bueno recusa a imagem de um período uniforme. A cidade, a decadência dos engenhos e o cangaço também entram no romance, não só a seca.",
+    "passo": "let-lb3-7"
+   },
+   {
+    "q": "No capítulo 'Baleia', como o narrador dá o ponto de vista da cachorra sem fazê-la falar?",
+    "opcoes": [
+     "Narra em terceira pessoa de dentro da consciência dela.",
+     "Passa a narração para Fabiano, que fala em primeira pessoa.",
+     "Descreve só o que um observador externo veria no comportamento dela.",
+     "Dá a Baleia falas entre aspas."
+    ],
+    "certa": 0,
+    "explica": "O narrador de Vidas secas entra na cabeça de quem quase não fala, e faz o mesmo com Baleia. Um observador só de fora não daria o ponto de vista dela.",
+    "passo": "let-lb3-8"
+   },
+   {
+    "q": "Que movimento marca Sentimento do mundo?",
+    "opcoes": [
+     "A abertura para a guerra, a cidade e a solidariedade, sem largar Itabira.",
+     "A recusa de temas sociais e da história em nome de uma poesia pura e intemporal.",
+     "A adesão à poesia de exportação de Oswald.",
+     "A volta ao soneto parnasiano."
+    ],
+    "certa": 0,
+    "explica": "O livro de 1940 traz o mundo para o poema e volta à cidade natal. Recusar temas sociais é o oposto do que o título anuncia.",
+    "passo": "let-lb3-9"
+   },
+   {
+    "q": "Para Lafetá, o que muda do Modernismo dos anos 20 para o dos anos 30?",
+    "opcoes": [
+     "Nada muda: os dois projetos se equilibram em partes iguais durante as duas décadas.",
+     "Os anos 20 são ideológicos e os 30, estéticos.",
+     "O projeto estético desaparece nos anos 30.",
+     "Prevalece o estético e depois o ideológico, sem que um apague o outro."
+    ],
+    "certa": 3,
+    "explica": "Lafetá fala de predomínio, não de troca completa. Por isso a ideia de que o projeto estético some nos anos 30 contradiz a tese.",
+    "passo": "let-lb3-10"
+   }
+  ]
+ },
+ "let-lb4": {
+  "cartas": [
+   {
+    "f": "Morte e vida severina",
+    "v": "Auto de Natal em que um retirante desce do sertão ao Recife e só encontra morte no caminho.",
+    "passo": "let-lb4-1"
+   },
+   {
+    "f": "O verso de Morte e vida severina",
+    "v": "A redondilha maior, de sete sílabas, da tradição popular, usada com a contenção que Cabral pregava.",
+    "passo": "let-lb4-1"
+   },
+   {
+    "f": "A língua de Grande sertão: veredas",
+    "v": "Rosa inventa palavras, recupera arcaísmos e imita a fala sertaneja numa prosa que não é dialeto de ninguém.",
+    "passo": "let-lb4-2"
+   },
+   {
+    "f": "Riobaldo e o ouvinte",
+    "v": "Riobaldo conta sua vida a um ouvinte que nunca fala e volta sempre à pergunta sobre se fez ou não o pacto com o diabo.",
+    "passo": "let-lb4-3"
+   },
+   {
+    "f": "Diadorim",
+    "v": "A revelação sobre Diadorim no fim do livro obriga a reler tudo o que veio antes.",
+    "passo": "let-lb4-3"
+   },
+   {
+    "f": "Laços de família",
+    "v": "Mulheres de classe média em que um incidente banal abre uma crise. A narração acompanha de perto a consciência da personagem.",
+    "passo": "let-lb4-4"
+   },
+   {
+    "f": "Quarto de despejo",
+    "v": "Diário de Carolina Maria de Jesus, lido em 1960 como documento. A crítica recente vê nele uma autora com projeto literário.",
+    "passo": "let-lb4-5"
+   },
+   {
+    "f": "Escrevivência",
+    "v": "Termo de Conceição Evaristo para a escrita feita a partir da experiência de mulheres negras.",
+    "passo": "let-lb4-6"
+   },
+   {
+    "f": "Torto arado",
+    "v": "Duas irmãs contam a vida de trabalhadores sem salário e sem terra depois da abolição. Retoma o regionalismo de 30 e acrescenta a religião do jarê.",
+    "passo": "let-lb4-7"
+   },
+   {
+    "f": "A pesquisa de Dalcastagnè",
+    "v": "258 romances de três grandes editoras, de 1990 a 2004. A maioria das personagens é branca, masculina e de classe média, e os outros grupos aparecem em estereótipos.",
+    "passo": "let-lb4-8"
+   },
+   {
+    "f": "Critérios de cânone",
+    "v": "Valor estético, representatividade, circulação escolar e prêmios. Os critérios mudam com o tempo.",
+    "passo": "let-lb4-9"
+   },
+   {
+    "f": "O debate sobre a inclusão",
+    "v": "A entrada de autores negros e mulheres nas listas é defendida como correção e criticada como troca de critério estético por critério social.",
+    "passo": "let-lb4-9"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Escandido, o verso 'Venho do sertão sem nada' tem quantas sílabas poéticas, e que metro é esse?",
+    "opcoes": [
+     "Sete: redondilha maior, o metro de Morte e vida severina.",
+     "Oito: octossílabo, contando até a última sílaba de 'nada'.",
+     "Dez: decassílabo.",
+     "Cinco: redondilha menor."
+    ],
+    "certa": 0,
+    "explica": "Ve-nho-do-ser-tão-sem-na: a contagem para na tônica 'na', e somam sete. Contar oito é incluir o 'da' final, que fica fora.",
+    "passo": "let-lb4-1"
+   },
+   {
+    "q": "Por que se diz que a prosa de Grande sertão: veredas 'não é dialeto de ninguém'?",
+    "opcoes": [
+     "Porque usa só palavras do português de Portugal, sem regionalismos.",
+     "Porque transcreve fielmente o falar dos vaqueiros do norte de Minas.",
+     "Porque segue a norma-padrão sem desvios.",
+     "Porque recria a fala sertaneja com invenções e arcaísmos."
+    ],
+    "certa": 3,
+    "explica": "Rosa imita a fala sertaneja, mas a recria com palavras inventadas e arcaísmos. Ler o livro como transcrição de um falar real ignora a invenção.",
+    "passo": "let-lb4-2"
+   },
+   {
+    "q": "Que efeito tem Riobaldo afirmar e negar tantas vezes a existência do diabo?",
+    "opcoes": [
+     "Prova que o pacto de fato aconteceu na encruzilhada.",
+     "Abala a confiança do leitor no narrador.",
+     "Mostra que o narrador é onisciente.",
+     "Indica que o ouvinte responde e corrige Riobaldo."
+    ],
+    "certa": 1,
+    "explica": "A oscilação deixa a pergunta do pacto sem resposta firme e torna o narrador instável. O ouvinte nunca fala no livro.",
+    "passo": "let-lb4-3"
+   },
+   {
+    "q": "Por que a revelação sobre Diadorim no fim obriga a reler Grande sertão: veredas?",
+    "opcoes": [
+     "Porque mostra que Riobaldo inventou toda a história para o ouvinte.",
+     "Porque revela que o pacto com o diabo foi feito.",
+     "Porque revela quem era o ouvinte silencioso.",
+     "Porque muda o sentido do amor de Riobaldo e das cenas anteriores."
+    ],
+    "certa": 3,
+    "explica": "O que o leitor tinha entendido sobre Diadorim e sobre o que Riobaldo sentia passa a ter outro sentido. A dúvida sobre o pacto continua aberta.",
+    "passo": "let-lb4-3"
+   },
+   {
+    "q": "Em 'Amor', o que o encontro de Ana com o cego desencadeia?",
+    "opcoes": [
+     "Uma crise na ordem doméstica, seguida de perto pela consciência dela.",
+     "Uma aventura amorosa com o cego, que Ana segue até o Jardim Botânico.",
+     "Uma denúncia social narrada de fora, sem acesso ao que Ana pensa.",
+     "O fim do casamento de Ana."
+    ],
+    "certa": 0,
+    "explica": "Um incidente banal abre a crise, e a narração segue a consciência da personagem. No fim, Ana volta à rotina da casa: o casamento não acaba.",
+    "passo": "let-lb4-4"
+   },
+   {
+    "q": "Por que a crítica recente recusa ler Quarto de despejo só como documento?",
+    "opcoes": [
+     "Porque o diário foi escrito por um jornalista, e não pela própria catadora.",
+     "Porque o diário foi escrito em verso.",
+     "Porque o livro não trata da vida na favela.",
+     "Porque Carolina usa recursos literários e tinha projeto de escritora."
+    ],
+    "certa": 3,
+    "explica": "A leitura como documento vem dos mediadores de 1960, que não reconheceram a escritora. O diário fala da favela; o ponto é que também é literatura.",
+    "passo": "let-lb4-5"
+   },
+   {
+    "q": "O que Conceição Evaristo chama de escrevivência?",
+    "opcoes": [
+     "A escrita feita a partir da experiência de mulheres negras.",
+     "A transcrição de relatos orais de outras mulheres da comunidade.",
+     "A autobiografia estritamente factual, sem ficção.",
+     "A escrita automática, sem controle consciente."
+    ],
+    "certa": 0,
+    "explica": "O termo liga a escrita à experiência vivida de mulheres negras, e os contos de Olhos d'água são ficção. Por isso escrevivência não é o mesmo que autobiografia factual.",
+    "passo": "let-lb4-6"
+   },
+   {
+    "q": "O que Torto arado acrescenta ao regionalismo de 30, comparado a Vidas secas?",
+    "opcoes": [
+     "O jarê e a vida de trabalhadores sem terra depois da abolição.",
+     "Um narrador que só entra na cabeça do dono da fazenda e da família dele.",
+     "A mudança da ação para a cidade industrial.",
+     "A seca como único tema do romance."
+    ],
+    "certa": 0,
+    "explica": "O romance retoma o mundo rural de 30 e acrescenta o jarê e a herança da escravidão. As narradoras são as irmãs, filhas de trabalhadores, e não o dono da terra.",
+    "passo": "let-lb4-7"
+   },
+   {
+    "q": "Que conclusão a pesquisa de Regina Dalcastagnè sustenta?",
+    "opcoes": [
+     "A maioria dos protagonistas são mulheres pobres.",
+     "A representação é proporcional à composição da população brasileira.",
+     "A maioria das personagens é branca, masculina e de classe média.",
+     "As personagens negras são maioria nos romances urbanos analisados."
+    ],
+    "certa": 2,
+    "explica": "O levantamento de 258 romances mostra a concentração num grupo social. Isso contradiz a ideia de representação proporcional.",
+    "passo": "let-lb4-8"
+   },
+   {
+    "q": "Qual é a crítica feita à inclusão de autores negros e mulheres nas listas recentes, segundo o passo?",
+    "opcoes": [
+     "Que o cânone nunca mudou de critério.",
+     "Que os prêmios literários e as escolas já favorecem demais esses autores.",
+     "Que ela troca o critério estético por um critério social.",
+     "Que esses autores não publicaram livros suficientes para entrar."
+    ],
+    "certa": 2,
+    "explica": "O passo opõe quem defende a inclusão como correção a quem a vê como troca de critério estético por social. Dizer que o cânone nunca mudou contradiz o próprio passo, que lista critérios em mudança.",
+    "passo": "let-lb4-9"
+   }
+  ]
+ },
+ "let-africa": {
+  "cartas": [
+   {
+    "f": "Como estudar essas literaturas",
+    "v": "Nascem sob o colonialismo e se afirmam na luta pela independência. Pedem conhecer a história e as línguas africanas ao redor.",
+    "passo": "let-africa-1"
+   },
+   {
+    "f": "Nga Mutúri",
+    "v": "Narrativa de Alfredo Troni publicada em folhetim em 1881 e 1882. Só virou livro quase cem anos depois.",
+    "passo": "let-africa-2"
+   },
+   {
+    "f": "Claridade",
+    "v": "Revista de 1936 que deu nova direção à literatura cabo-verdiana, com a terra, a seca e a emigração.",
+    "passo": "let-africa-3"
+   },
+   {
+    "f": "A crítica de Onésimo Silveira",
+    "v": "Em 1963, acusou os claridosos de evasionismo, o 'drama da evasão'. A questão da negritude no arquipélago segue discutida.",
+    "passo": "let-africa-3"
+   },
+   {
+    "f": "Casa dos Estudantes do Império",
+    "v": "Em Lisboa, estudantes das colônias editaram antologias e livros entre 1951 e 1963, e formaram uma geração de escritores e dirigentes políticos.",
+    "passo": "let-africa-4"
+   },
+   {
+    "f": "Poesia angolana dos anos 50",
+    "v": "Viriato da Cruz e Agostinho Neto escrevem Luanda e os musseques, misturando o português com o quimbundo.",
+    "passo": "let-africa-5"
+   },
+   {
+    "f": "Craveirinha",
+    "v": "Escreveu o trabalho forçado e o corpo negro, com ritmo de batuque e palavras das línguas do sul de Moçambique.",
+    "passo": "let-africa-6"
+   },
+   {
+    "f": "Luandino Vieira",
+    "v": "Põe na página o português dos musseques de Luanda. Luuanda foi premiado em 1965, e o regime respondeu com campanha na imprensa e censura.",
+    "passo": "let-africa-7"
+   },
+   {
+    "f": "Honwana",
+    "v": "Os contos de Nós matamos o cão-tinhoso mostram o colonialismo em Moçambique, muitas vezes pelos olhos de crianças, nas relações miúdas do dia a dia.",
+    "passo": "let-africa-8"
+   },
+   {
+    "f": "Mayombe",
+    "v": "Pepetela acompanha guerrilheiros do MPLA na floresta e expõe as tensões dentro do movimento.",
+    "passo": "let-africa-9"
+   },
+   {
+    "f": "Terra sonâmbula",
+    "v": "Mia Couto narra a guerra civil moçambicana com cadernos encontrados na estrada e uma língua cheia de invenções.",
+    "passo": "let-africa-10"
+   },
+   {
+    "f": "Niketche",
+    "v": "Paulina Chiziane discute a poligamia a partir de uma narradora mulher e da oralidade.",
+    "passo": "let-africa-10"
+   }
+  ],
+  "perguntas": [
+   {
+    "q": "Por que estudar as literaturas africanas de língua portuguesa pede conhecer a história e as línguas ao redor?",
+    "opcoes": [
+     "Porque nascem sob o colonialismo e convivem com línguas africanas.",
+     "Porque seguem os mesmos períodos e escolas da literatura portuguesa.",
+     "Porque surgiram todas depois das independências.",
+     "Porque são, na maioria, traduções de obras escritas em línguas africanas."
+    ],
+    "certa": 0,
+    "explica": "A relação com a colonização, a luta e as línguas locais marca essas obras. Várias são anteriores às independências, como as da Casa dos Estudantes do Império.",
+    "passo": "let-africa-1"
+   },
+   {
+    "q": "O que o caso de Nga Mutúri mostra sobre a ficção no fim do século XIX?",
+    "opcoes": [
+     "Que só autores nascidos em Angola publicavam nos jornais de Luanda.",
+     "Que não havia imprensa em Luanda.",
+     "Que circulava em folhetins de jornal antes de virar livro.",
+     "Que os romances saíam primeiro em livro e depois em jornal."
+    ],
+    "certa": 2,
+    "explica": "A obra de Troni saiu em folhetim em 1881 e 1882 e só foi editada em livro quase cem anos depois. A ordem era a inversa: primeiro o jornal.",
+    "passo": "let-africa-2"
+   },
+   {
+    "q": "De que Onésimo Silveira acusou os escritores da Claridade em 1963?",
+    "opcoes": [
+     "De imitar a poesia de combate angolana.",
+     "De evasionismo: fazer do desejo de partir o centro da obra.",
+     "De escrever só em crioulo.",
+     "De ignorar a seca e a emigração, temas centrais do arquipélago."
+    ],
+    "certa": 1,
+    "explica": "A crítica ao 'drama da evasão' mira o tema do querer partir. A seca e a emigração estavam, ao contrário, entre os temas da Claridade.",
+    "passo": "let-africa-3"
+   },
+   {
+    "q": "Por que a Casa dos Estudantes do Império importa para essas literaturas?",
+    "opcoes": [
+     "Porque foi a primeira editora de livros africanos instalada em Luanda, nos anos 50.",
+     "Porque ali estudantes das colônias editaram antologias e formaram escritores.",
+     "Porque publicava folhetins no século XIX.",
+     "Porque censurava autores africanos em nome do regime."
+    ],
+    "certa": 1,
+    "explica": "Entre 1951 e 1963 a Casa editou livros e antologias e ligou literatura e consciência política. Os folhetins do século XIX são o caso de Nga Mutúri, bem anterior.",
+    "passo": "let-africa-4"
+   },
+   {
+    "q": "O que faz a mistura de português e quimbundo na poesia angolana dos anos 50?",
+    "opcoes": [
+     "Põe a Luanda dos musseques e a sua língua dentro do poema em português.",
+     "Cumpre uma exigência da censura colonial.",
+     "Imita a poesia simbolista portuguesa.",
+     "Mostra que os poetas não dominavam o português."
+    ],
+    "certa": 0,
+    "explica": "Viriato da Cruz e Agostinho Neto escrevem Luanda e seus musseques com as palavras de quem vive lá. É escolha poética e política, não falta de domínio da língua.",
+    "passo": "let-africa-5"
+   },
+   {
+    "q": "O que Ana Mafalda Leite mostra sobre a escrita de Craveirinha?",
+    "opcoes": [
+     "Que publicava só em línguas africanas.",
+     "Que ele evitava qualquer marca da oralidade.",
+     "Que a oralidade do sul de Moçambique marca seu ritmo e também sua prosa.",
+     "Que escrevia sonetos de métrica regular."
+    ],
+    "certa": 2,
+    "explica": "Craveirinha escreve com ritmo de batuque e palavras das línguas do sul de Moçambique. A métrica regular do soneto é o contraste que o 'fazer' propõe, não a prática dele.",
+    "passo": "let-africa-6"
+   },
+   {
+    "q": "O que distingue a escrita de Luandino Vieira em Luuanda?",
+    "opcoes": [
+     "Seguir o português padrão europeu nos diálogos e na narração.",
+     "Pôr na página o português falado nos musseques de Luanda.",
+     "Escrever todo o livro em quimbundo.",
+     "Narrar a vida dos colonos em Lisboa."
+    ],
+    "certa": 1,
+    "explica": "Luandino trabalha a fala dos musseques na sintaxe e no vocabulário dos contos. Escreve em português, com marcas do quimbundo, e não inteiramente em quimbundo.",
+    "passo": "let-africa-7"
+   },
+   {
+    "q": "Onde aparece a violência colonial nos contos de Honwana?",
+    "opcoes": [
+     "Nas relações miúdas do dia a dia, muitas vezes vistas por crianças.",
+     "Em batalhas da guerra de libertação.",
+     "Em descrições da vida na metrópole.",
+     "Em discursos de dirigentes políticos."
+    ],
+    "certa": 0,
+    "explica": "Honwana mostra o colonialismo em hierarquias pequenas, como as do conto que dá título ao livro. Não há cenas de batalha: a violência está no cotidiano.",
+    "passo": "let-africa-8"
+   },
+   {
+    "q": "O que a alternância de narradores permite em Mayombe?",
+    "opcoes": [
+     "Contar a vida dos estudantes em Lisboa.",
+     "Expor as tensões internas do movimento.",
+     "Narrar a guerra pelo lado do exército colonial.",
+     "Mostrar o movimento como bloco unido, sem conflitos."
+    ],
+    "certa": 1,
+    "explica": "Cada narrador fala de um lugar e desconfia de algo, e assim aparecem as tensões dentro do MPLA. Um bloco sem conflito é o contrário do que o romance expõe.",
+    "passo": "let-africa-9"
+   },
+   {
+    "q": "Que traço aproxima Terra sonâmbula de Grande sertão: veredas?",
+    "opcoes": [
+     "A guerra de Canudos como pano de fundo.",
+     "A invenção de palavras numa língua literária própria.",
+     "A narração por cadernos achados na estrada, lidos por um menino.",
+     "O tema da poligamia."
+    ],
+    "certa": 1,
+    "explica": "Mia Couto, como Rosa, cria neologismos. Os cadernos achados na estrada são próprios de Terra sonâmbula, e a poligamia é tema de Niketche.",
+    "passo": "let-africa-10"
+   }
+  ]
+ }
+}

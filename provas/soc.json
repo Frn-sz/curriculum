@@ -1,0 +1,481 @@
+[
+ {
+  "id": "mit-1401-2023-final",
+  "univ": "MIT",
+  "codigo": "14.01",
+  "disciplina": "Princípios de microeconomia",
+  "titulo": "prova final, outono de 2023",
+  "original": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/mit14_01_f23_final.pdf",
+  "solucoes": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/mit14_01_f23_final.pdf",
+  "curso": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Jonathan Gruber e equipe, 14.01 Principles of Microeconomics, outono de 2023. MIT OpenCourseWare. Questões traduzidas e adaptadas para múltipla escolha, com nomes e histórias trocados; explicações baseadas nas soluções oficiais, que vêm no mesmo PDF.",
+  "topicos": [
+   "soc-economia"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "q": "Uma fábrica de bicicletas elétricas produz com F(L, K) = √(LK). O salário é w = 2 e o aluguel do capital é r = 2; no longo prazo ela escolhe L e K livremente e não tem custo fixo. Qual é a função de custo mínimo C(q)?",
+    "opcoes": [
+     "C(q) = 2q",
+     "C(q) = 4√q",
+     "C(q) = 4q²",
+     "C(q) = 4q"
+    ],
+    "certa": 3,
+    "explica": "Minimizar 2L + 2K com √(LK) = q: a taxa técnica de substituição K/L deve igualar w/r = 1, então K = L. Daí √(L²) = q, ou L = K = q, e C(q) = 2q + 2q = 4q. Quem esquece um dos insumos chega a 2q; quem lê √(LK) = q como LK = q chega a 4√q.",
+    "origem": "LQ2.2"
+   },
+   {
+    "q": "Continue com o custo C(q) = 4q para cada firma e infinitas firmas idênticas que podem entrar. A demanda de mercado é Q = 10 − p. Qual é o equilíbrio em concorrência perfeita?",
+    "opcoes": [
+     "p = 0, Q = 10",
+     "p = 5 e Q = 5",
+     "p = 7 e Q = 3",
+     "p = 4 e Q = 6"
+    ],
+    "certa": 3,
+    "explica": "Com custo médio e marginal constantes iguais a 4, a oferta de longo prazo é horizontal em p = 4: abaixo ninguém produz, acima a entrada é ilimitada. Na demanda, Q = 10 − 4 = 6. A entrada livre zera o lucro, não o preço; p = 7 é o preço de monopólio.",
+    "origem": "LQ2.3"
+   },
+   {
+    "q": "Agora o governo permite que só uma firma venda as bicicletas (sem discriminação de preço), com o mesmo custo 4q e a demanda Q = 10 − p. Que quantidade e que preço ela escolhe?",
+    "opcoes": [
+     "Q = 5 e p = 5",
+     "Q = 6 e p = 4",
+     "Q = 3 e p = 4",
+     "Q = 3 e p = 7"
+    ],
+    "certa": 3,
+    "explica": "O lucro é (10 − Q)Q − 4Q. A condição de primeira ordem é receita marginal = custo marginal: 10 − 2Q = 4, logo Q = 3, e o preço sai da demanda: p = 10 − 3 = 7. Receita marginal zero maximiza a receita, não o lucro; e o monopolista cobra o que a demanda aceita, não o custo marginal.",
+    "origem": "LQ2.4(a)"
+   },
+   {
+    "q": "O governo cobra T pela licença de monopólio e avalia a política com UG = −2,5 · PPM + R, em que PPM é a perda de peso morto e R a receita (sob concorrência, UG = 0). Com a demanda Q = 10 − p, custo 4q e o monopólio do item anterior, o que acontece?",
+    "opcoes": [
+     "T = 9, PPM = 9, UG = −13,5: o governo mantém a concorrência",
+     "T = 9, PPM = 4,5, UG = −2,25: mantém a concorrência",
+     "T = 21, PPM = 4,5, UG = 9,75: vende a licença ao monopolista",
+     "T = 9, PPM = 4,5, UG = 4,5: o governo vende a licença"
+    ],
+    "certa": 1,
+    "explica": "O lucro do monopolista é (7 − 4) · 3 = 9, o máximo que ele aceita pagar. A perda de peso morto é o triângulo entre Q = 3 e Q = 6, com altura 7 − 4: (3 · 3)/2 = 4,5. Então UG = −2,5 · 4,5 + 9 = −2,25 < 0, e a concorrência é melhor. A receita total não é o que a firma pode pagar, e esquecer a divisão por 2 dá PPM = 9.",
+    "origem": "LQ2.4(b,c)"
+   },
+   {
+    "q": "Em vez disso, o governo vende duas licenças a t cada, e as duas firmas competem à Cournot (cada uma escolhe sua quantidade), com custo 4q e demanda p = 10 − Q. Com a mesma UG = −2,5 · PPM + R, qual é o resultado?",
+    "opcoes": [
+     "Q = 6, p = 4, receita 0, UG = 0: tanto faz",
+     "Q = 4, p = 6, receita 8, UG = −2: prefere a concorrência",
+     "Q = 4, p = 6, receita 8, UG = 3: prefere o duopólio",
+     "Q = 3, p = 7, receita 9, UG = −2,25: prefere a concorrência"
+    ],
+    "certa": 2,
+    "explica": "Cada firma maximiza (10 − qi − qj − 4)qi: 6 − 2qi − qj = 0. Na simetria, q = 2, Q = 4 e p = 6. Cada uma lucra (6 − 4) · 2 = 4, então t = 4 e R = 8. A perda é (6 − 4)(6 − 4)/2 = 2, e UG = −5 + 8 = 3 > 0. Preço igual ao custo marginal com duas firmas seria o modelo de Bertrand, não o de Cournot.",
+    "origem": "LQ2.5"
+   },
+   {
+    "q": "Lia vive dois períodos, ganha renda só no primeiro (y₂ = 0) e pode poupar à taxa r. O governo passa a tributar os juros. O que acontece com a poupança dela no primeiro período?",
+    "opcoes": [
+     "Não muda: o imposto só incide no segundo período",
+     "Cai sempre: cada real poupado rende menos",
+     "Depende: o efeito substituição reduz a poupança e o efeito renda a aumenta",
+     "Sobe sempre: ela fica mais pobre no segundo período"
+    ],
+    "certa": 2,
+    "explica": "O imposto equivale a uma queda da taxa de juros líquida. Pelo efeito substituição, consumir hoje fica relativamente mais barato e ela poupa menos. Pelo efeito renda, ela fica mais pobre e corta o consumo nos dois períodos, inclusive hoje, o que aumenta a poupança. O efeito total depende de qual domina.",
+    "origem": "LQ3.3"
+   },
+   {
+    "q": "Lia vai investir R$ 100. Opção 1: ações a R$ 1 cada, que no período seguinte valem R$ 4 com probabilidade 10%, R$ 2,25 com 50% e R$ 0 com 40%. Opção 2: poupança que rende 44% com probabilidade 50% e 0% com 50% (o principal está garantido). Qual o valor esperado de cada uma e o que escolhe alguém neutro ao risco?",
+    "opcoes": [
+     "Ações: 208,33; poupança: 122; escolhe as ações",
+     "Ações: 112,5; poupança: 122; escolhe a poupança",
+     "Ações: 152,5; poupança: 122; escolhe as ações",
+     "Ações: 152,5; poupança: 72; ela escolhe as ações"
+    ],
+    "certa": 2,
+    "explica": "Com 100 ações: 0,1 · 400 + 0,5 · 225 + 0,4 · 0 = 40 + 112,5 = 152,5. Na poupança: 0,5 · 144 + 0,5 · 100 = 122. Quem é neutro ao risco compara valores esperados e fica com as ações. A média simples dos três valores (208,33) ignora as probabilidades; 72 esquece o cenário em que só volta o principal; 112,5 conta só o cenário mais provável.",
+    "origem": "LQ3.5-6"
+   },
+   {
+    "q": "Agora Lia tem utilidade u(c₁, c₂) = √c₁ + √c₂ e continua consumindo R$ 100 hoje e investindo R$ 100. Comparando as duas opções do item anterior pela utilidade esperada do segundo período, o que ela deve escolher?",
+    "opcoes": [
+     "12,35 contra 11,05: ações",
+     "9,5 contra 11: poupança, por aversão ao risco",
+     "15 contra 12: ações, pelo resultado mais provável",
+     "9,5 contra 11: ações, pelo valor esperado maior"
+    ],
+    "certa": 1,
+    "explica": "Utilidade esperada das ações: 0,1 · √400 + 0,5 · √225 + 0,4 · √0 = 2 + 7,5 = 9,5. Da poupança: 0,5 · √144 + 0,5 · √100 = 6 + 5 = 11. Como a raiz é côncava, Lia é avessa ao risco e prefere a poupança, ao contrário do item anterior. Comparar √152,5 ≈ 12,35 com √122 ≈ 11,05 é tirar a raiz do valor esperado, o erro de ignorar a concavidade.",
+    "origem": "LQ3.7"
+   },
+   {
+    "q": "Verdadeiro ou falso: no curto prazo, firmas em concorrência perfeita com custo fixo maior precisam cobrar um preço maior, tudo o mais constante.",
+    "opcoes": [
+     "Verdadeiro: o preço precisa cobrir o custo médio total",
+     "Verdadeiro: um custo fixo maior eleva o custo marginal da firma",
+     "Falso: no curto prazo nenhuma firma cobre seus custos",
+     "Falso: elas tomam o preço do mercado, e o custo fixo não muda o custo marginal"
+    ],
+    "certa": 3,
+    "explica": "Em concorrência perfeita a firma é tomadora de preço: não escolhe quanto cobrar. No curto prazo o custo fixo já foi incorrido e não entra no custo marginal, então também não muda a quantidade ótima nem a decisão de continuar produzindo, que compara preço e custo variável médio.",
+    "origem": "V/F 1"
+   }
+  ]
+ },
+ {
+  "id": "mit-1430-2006-p3",
+  "univ": "MIT",
+  "codigo": "14.30",
+  "disciplina": "Introdução aos métodos estatísticos em economia",
+  "titulo": "prova 3, primavera de 2006",
+  "original": "https://ocw.mit.edu/courses/14-30-introduction-to-statistical-method-in-economics-spring-2006/31d066bfa470d12bf26ebcfa66ea72c4_ex3.pdf",
+  "solucoes": "https://ocw.mit.edu/courses/14-30-introduction-to-statistical-method-in-economics-spring-2006/f9dbae0e36e1f8d8c82f67034da7b7dd_ex3sol.pdf",
+  "curso": "https://ocw.mit.edu/courses/14-30-introduction-to-statistical-method-in-economics-spring-2006/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Herman Bennett, 14.30 Introduction to Statistical Method in Economics, primavera de 2006. MIT OpenCourseWare. Questões traduzidas e adaptadas, com a história trocada. As soluções são de Tonja Bowen Bishop, publicadas 'com permissão'; as explicações daqui foram escritas de novo.",
+  "topicos": [
+   "soc-quanti"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "q": "Uma ONG diz que seu programa de reforço eleva a nota dos alunos em mais de 10 pontos em cinco meses. Numa amostra aleatória de 25 alunos, o ganho médio foi 4 pontos e a variância amostral 9. Suponha ganhos normais, com média e variância desconhecidas. Dados: t com 24 graus de liberdade e 2,5% na cauda = 2,064; z com 2,5% na cauda = 1,96. Qual é o intervalo de confiança simétrico de 95% para o ganho médio μ?",
+    "opcoes": [
+     "(0,28; 7,72)",
+     "(2,82; 5,18)",
+     "(−2,19; 10,19)",
+     "(2,76; 5,24)"
+    ],
+    "certa": 3,
+    "explica": "Com variância desconhecida usa-se a t de Student: X̄ ± t · s/√n = 4 ± 2,064 · 3/5 = 4 ± 1,238, ou (2,76; 5,24). O desvio padrão é √9 = 3. Usar z = 1,96 dá (2,82; 5,18) e ignora a incerteza sobre a variância; tomar 9 como desvio dá (0,28; 7,72); omitir √n dá (−2,19; 10,19), confundindo o desvio de um aluno com o erro padrão da média.",
+    "origem": "3(i)"
+   },
+   {
+    "q": "Teste a alegação da ONG com H₀: μ ≤ 10 contra H₁: μ > 10, rejeitando quando X̄ > k, com k escolhido para que a probabilidade de erro tipo I seja 5% se μ = 9,7. Dado: t₂₄ com 5% na cauda = 1,711. Qual é a regra e a conclusão (X̄ = 4, s = 3, n = 25)?",
+    "opcoes": [
+     "Rejeitar se X̄ > 10,73; não se rejeita H₀",
+     "Rejeitar se X̄ > 14,83; H₀ não é rejeitada",
+     "Rejeitar se X̄ < 8,67; rejeita-se H₀",
+     "Rejeitar se X̄ > 10,73; rejeita-se H₀"
+    ],
+    "certa": 0,
+    "explica": "k = 9,7 + 1,711 · 3/5 = 9,7 + 1,027 ≈ 10,73. A média observada, 4, está bem abaixo de k, então não se rejeita H₀: os dados não apoiam um ganho maior que 10. Estar longe do limite do lado errado não é motivo para rejeitar. O limite 14,83 usa o desvio de um aluno (3) em vez do erro padrão (0,6), e 8,67 olha a cauda de baixo num teste unilateral à direita.",
+    "origem": "3(ii)"
+   },
+   {
+    "q": "O tamanho de um teste é a maior probabilidade de erro tipo I sob H₀ (aqui, para qualquer μ ≤ 10). Para a regra 'rejeitar se X̄ > 10,73', com erro padrão 0,6, o tamanho é: (dado: t₂₄ com 10% na cauda = 1,318)",
+    "opcoes": [
+     "mais de 10%",
+     "exatamente 5%",
+     "menor que 5%",
+     "entre 5% e 10%"
+    ],
+    "certa": 0,
+    "explica": "O erro tipo I cresce com μ dentro de H₀, então o máximo ocorre em μ = 10: P(X̄ > 10,73 | μ = 10) = P(t₂₄ > 0,73/0,6) = P(t₂₄ > 1,21). Como 1,21 < 1,318, essa probabilidade passa de 10%. Os 5% valiam só para μ = 9,7.",
+    "origem": "3(iii)"
+   },
+   {
+    "q": "Agora teste se o programa tem algum efeito: H₀: μ = 0 contra H₁: μ ≠ 0, com tamanho 1%. Dado: t₂₄ com 0,5% na cauda = 2,797. Com X̄ = 4, s = 3 e n = 25, qual é a conclusão?",
+    "opcoes": [
+     "Rejeita-se H₀; valor p menor que 1%",
+     "Não se rejeita H₀: 4 está dentro de ±8,39",
+     "Rejeita-se H₀; valor p entre 1% e 5%",
+     "Não dá para testar sem conhecer σ²"
+    ],
+    "certa": 0,
+    "explica": "A região de não rejeição é 0 ± 2,797 · 3/5 = ±1,678. Como 4 está fora, rejeita-se H₀ a 1%; se rejeita a 1%, o valor p é menor que 1% (a estatística t é 4/0,6 ≈ 6,7). Esquecer o √n infla o limite para ±8,39, e a t de Student existe justamente para variância desconhecida.",
+    "origem": "3(iv)"
+   },
+   {
+    "q": "Outra ONG aplica um programa concorrente a 50 alunos e obtém ganho médio de 5 pontos. Suponha populações normais, amostras independentes e variância populacional conhecida, igual a 9, nos dois casos. Teste H₀: μ₁ = μ₂ contra H₁: μ₁ ≠ μ₂ a 5% (z crítico = 1,96). Qual é a estatística e a conclusão?",
+    "opcoes": [
+     "z ≈ 1,36; não se rejeita a igualdade",
+     "z ≈ 1,85; não se rejeita a igualdade a 5%",
+     "z ≈ 0,98; a igualdade não pode ser rejeitada",
+     "z ≈ 2,36; rejeita-se a igualdade a 5%"
+    ],
+    "certa": 0,
+    "explica": "A variância da diferença de médias é 9/25 + 9/50 = 0,36 + 0,18 = 0,54, e o erro padrão é √0,54 ≈ 0,735. Então z = (5 − 4)/0,735 ≈ 1,36 < 1,96, e não se rejeita a igualdade. O valor 2,36 usa só o erro padrão da segunda amostra (3/√50); 1,85 divide por 0,54 sem tirar a raiz; 0,98 soma os erros padrão (0,6 + 0,42), quando o certo é somar as variâncias.",
+    "origem": "3(v)"
+   },
+   {
+    "q": "No item anterior, quanto maior deveria ter sido o ganho médio da segunda ONG (hoje 5 pontos) para rejeitar a igualdade a 5%?",
+    "opcoes": [
+     "Cerca de 1,44 ponto a mais",
+     "Cerca de 0,18 ponto a mais",
+     "Cerca de 0,44 ponto",
+     "Uns 0,96 ponto"
+    ],
+    "certa": 2,
+    "explica": "Rejeita-se quando |X̄₂ − X̄₁| > 1,96 · 0,735 ≈ 1,44. Com X̄₁ = 4, a segunda média teria de passar de 5,44, ou seja, cerca de 0,44 ponto acima dos 5 observados. A diferença mínima entre médias é 1,44, não o acréscimo sobre 5; 0,18 usa só o erro padrão da primeira amostra (1,96 · 0,6 = 1,18) e 0,96 toma 1 como erro padrão.",
+    "origem": "3(vi)"
+   },
+   {
+    "q": "Verdadeiro ou falso: um intervalo de confiança de 95% dá a probabilidade de o parâmetro estar dentro daquela faixa.",
+    "opcoes": [
+     "Verdadeiro, desde que a amostra venha de uma população com distribuição normal",
+     "Falso: o intervalo dá a probabilidade de a média amostral, e não μ, estar na faixa",
+     "Falso: o aleatório é o intervalo; 95% dos intervalos feitos assim contêm o parâmetro",
+     "Verdadeiro: depois de calculado, há 95% de chance de μ estar entre os dois limites obtidos"
+    ],
+    "certa": 2,
+    "explica": "Na estatística clássica o parâmetro é fixo e o intervalo é que varia de amostra para amostra. O nível de 95% descreve o procedimento: em repetidas amostras, 95% dos intervalos construídos assim cobrem μ. Um intervalo já calculado contém ou não contém μ. A normalidade não muda essa interpretação.",
+    "origem": "1(v)"
+   },
+   {
+    "q": "Verdadeiro ou falso: 'variância amostral' é outro nome para a variância da média amostral.",
+    "opcoes": [
+     "Verdadeiro: para n grande as duas expressões coincidem e por isso os nomes se confundem",
+     "Falso: S² estima a variância σ² de cada observação, e a de X̄ é σ²/n",
+     "Falso: a variância da média amostral é σ², e S² é a variância dividida por n",
+     "Verdadeiro: as duas medem quanto a média de uma amostra varia em torno de μ"
+    ],
+    "certa": 1,
+    "explica": "A variância amostral S² = Σ(Xᵢ − X̄)²/(n − 1) é uma estatística calculada dos dados que estima a dispersão σ² de cada observação. A variância da média amostral é um parâmetro, V(X̄) = σ²/n, que encolhe com n. Para n grande elas se afastam, não se aproximam.",
+    "origem": "1(vi)"
+   },
+   {
+    "q": "Verdadeiro ou falso: a esperança da média amostral é igual à média da população só se a amostra vier de uma distribuição normal.",
+    "opcoes": [
+     "Verdadeiro: é o teorema central do limite que garante E(X̄) = μ, e ele exige normalidade",
+     "Falso: E(X̄) = μ só vale quando a amostra é grande, por volta de n ≥ 30",
+     "Verdadeiro: sem normalidade a média amostral é viesada e precisa de correção",
+     "Falso: E(X̄) = μ em qualquer amostra aleatória de população com média finita"
+    ],
+    "certa": 3,
+    "explica": "Pela linearidade da esperança, E(X̄) = (1/n) Σ E(Xᵢ) = μ, sem nenhuma hipótese sobre a forma da distribuição nem sobre o tamanho da amostra. A normalidade importa para a distribuição de X̄ em amostras pequenas, não para a sua esperança; o teorema central do limite trata da forma da distribuição, não da média.",
+    "origem": "1(iii)"
+   }
+  ]
+ },
+ {
+  "id": "mit-1472-2013-meio",
+  "univ": "MIT",
+  "codigo": "14.72",
+  "disciplina": "O capitalismo e seus críticos",
+  "titulo": "prova intermediária (para fazer em casa), outono de 2013",
+  "original": "https://ocw.mit.edu/courses/14-72-capitalism-and-its-critics-fall-2013/pages/exams/",
+  "solucoes": "",
+  "curso": "https://ocw.mit.edu/courses/14-72-capitalism-and-its-critics-fall-2013/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Michael Piore, 14.72 Capitalism and Its Critics, outono de 2013. MIT OpenCourseWare. Questões traduzidas e adaptadas; roteiros escritos para o Curriculum.",
+  "topicos": [
+   "soc-marx",
+   "soc-economica",
+   "soc-economia"
+  ],
+  "tipo": "dissertativa",
+  "questoes": [
+   {
+    "q": "Identifique brevemente e explique a importância de: individualismo metodológico; alienação; altruísmo contra egoísmo; revolução científica; conflito de classes.",
+    "roteiro": [
+     "Individualismo metodológico: explicar fenômenos sociais a partir de escolhas de indivíduos, base da economia neoclássica e, em outro sentido, da sociologia compreensiva de Weber.",
+     "Alienação: nos Manuscritos de 1844, o trabalhador perde o controle do produto, da atividade e da relação com os outros.",
+     "Altruísmo contra egoísmo: a hipótese de interesse próprio dos modelos de mercado contra motivações sociais e normas, como na sociologia econômica de Granovetter.",
+     "Revolução científica: no sentido de Kuhn, a troca de paradigma, usada para comparar escolas de economia que não partilham as mesmas perguntas.",
+     "Conflito de classes: no Manifesto, a burguesia contra o proletariado como motor da história, e as críticas que o tópico registra."
+    ],
+    "origem": "Parte I"
+   },
+   {
+    "q": "A propriedade privada aumenta ou diminui a liberdade? Milton Friedman e Karl Marx chegam a respostas opostas. Explique como essa divergência acontece. Ela vem de definições diferentes de propriedade, de liberdade ou da natureza do próprio capitalismo?",
+    "roteiro": [
+     "Friedman (Capitalismo e liberdade, 1962): troca voluntária no mercado, dispersão do poder econômico e liberdade econômica como condição da liberdade política.",
+     "Marx: a propriedade dos meios de produção obriga quem não tem nada a vender a força de trabalho; o trabalhador é 'livre' nos dois sentidos, para vender e livre dos meios.",
+     "Propriedade: bens de uso pessoal contra meios de produção, e a acumulação primitiva como origem violenta da propriedade capitalista.",
+     "Liberdade: ausência de coerção legal (negativa) contra capacidade efetiva de escolher a própria vida.",
+     "Conclui apontando qual das três diferenças explica mais a divergência."
+    ],
+    "origem": "Parte II, 1"
+   },
+   {
+    "q": "O que significa 'capitalismo' nas obras de Milton Friedman e de Karl Marx, e em outros autores? O significado varia de modo sistemático entre paradigmas, ou a variação entre autores é idiossincrática? Como o papel dado à propriedade privada e ao mercado se liga a cada definição?",
+    "roteiro": [
+     "Friedman: capitalismo competitivo como economia de mercado com empresa privada e troca voluntária.",
+     "Marx: modo de produção definido pela relação entre capital e trabalho assalariado e pela produção de mais-valor.",
+     "Outros: Weber e o capitalismo racional ligado a uma ética e à empresa contábil; Polanyi e o mercado autorregulado como construção política do século XIX.",
+     "Mostra que o mercado é central para uns e a relação de propriedade e trabalho para outros, e julga se isso segue o paradigma de cada autor."
+    ],
+    "origem": "Parte II, 2"
+   },
+   {
+    "q": "Pode haver capitalismo em todos os tempos e lugares? Compare as respostas dos marxistas e dos economistas liberais neoclássicos. A resposta varia dentro de um mesmo paradigma? Milton Friedman e Gary Becker concordariam?",
+    "roteiro": [
+     "Resposta marxista: o capitalismo é historicamente específico e depende de trabalho livre assalariado e da expropriação dos produtores.",
+     "Resposta neoclássica: a escolha racional sob escassez seria universal, e o mercado aparece onde há troca.",
+     "Becker estende a abordagem econômica a família, educação e discriminação, enquanto Friedman enfatiza instituições e liberdades políticas; aponta onde concordariam e onde não.",
+     "Usa casos históricos (economias camponesas, sociedades sem Estado, mercados antigos) e conclui."
+    ],
+    "origem": "Parte II, 3"
+   }
+  ]
+ },
+ {
+  "id": "mit-21a245j-2005-meio",
+  "univ": "MIT",
+  "codigo": "21A.245J",
+  "disciplina": "Poder: dimensões interpessoais, organizacionais e globais",
+  "titulo": "prova intermediária, outono de 2005",
+  "original": "https://ocw.mit.edu/courses/21a-245j-power-interpersonal-organizational-and-global-dimensions-fall-2005/pages/exams/",
+  "solucoes": "",
+  "curso": "https://ocw.mit.edu/courses/21a-245j-power-interpersonal-organizational-and-global-dimensions-fall-2005/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Susan S. Silbey, 21A.245J Power: Interpersonal, Organizational and Global Dimensions, outono de 2005. MIT OpenCourseWare. Questões traduzidas e adaptadas; roteiros escritos para o Curriculum.",
+  "topicos": [
+   "soc-weber",
+   "soc-marx",
+   "soc-contemp",
+   "soc-politica"
+  ],
+  "tipo": "dissertativa",
+  "questoes": [
+   {
+    "q": "Na teoria social há duas visões dominantes e conflitantes sobre o caráter da natureza humana. Classifique Maquiavel, Marx, Tocqueville, Weber, Pareto, Michels, Simmel e Hobbes segundo a visão de natureza humana de cada um, e explique o que dizem sobre as fontes do poder social, sua distribuição e a possibilidade de mudá-la.",
+    "roteiro": [
+     "Nomeia as duas visões: natureza humana fixa, autointeressada e agressiva, contra natureza formada pela vida social e pela história.",
+     "Do primeiro lado, Hobbes (estado de natureza e Leviatã), Maquiavel, Pareto (circulação das elites) e Michels (lei de ferro da oligarquia), com pouca esperança de reduzir desigualdades de poder.",
+     "Do segundo lado, Marx (relações de produção como fonte do poder e sua superação possível) e Tocqueville (associações e costumes democráticos).",
+     "Weber e Simmel em posição intermediária: tipos de dominação legítima e burocracia em Weber; dominação como relação recíproca em Simmel.",
+     "Justifica cada classificação com um texto ou conceito do autor."
+    ],
+    "origem": "Parte III, 1"
+   },
+   {
+    "q": "Marx foi um dos poucos teóricos sociais otimistas quanto à possibilidade de reduzir as diferenças de poder que parecem existir na maioria das sociedades. Segundo ele, de onde vêm essas diferenças, que formas tomaram na história e como poderiam ser eliminadas?",
+    "roteiro": [
+     "Fonte: o controle dos meios de produção e a divisão em classes que dele resulta.",
+     "Formas históricas: senhores e escravos, senhores e servos, burguesia e proletariado, e o Estado como instrumento de classe.",
+     "Remédio: abolição da propriedade privada dos meios de produção por ação política dos trabalhadores, como no Manifesto.",
+     "Críticas: Weber e Michels sobre a burocracia e a oligarquia que sobreviveriam à mudança de propriedade, e a experiência dos regimes que se disseram marxistas."
+    ],
+    "origem": "Parte III, 2"
+   },
+   {
+    "q": "Alguns críticos dizem que a teoria weberiana da liderança carismática é pouco sociológica: um tipo de poder que não se explica em termos sociais, de interação, e exige explicações psicológicas ou individuais, como a de um grande homem que surge e muda a história. Discuta, criticando ou defendendo essa posição.",
+    "roteiro": [
+     "Define carisma em Weber: devoção pessoal a qualidades extraordinárias do líder, um dos três tipos de dominação legítima.",
+     "Mostra o lado social: o carisma existe pelo reconhecimento dos seguidores e costuma surgir em situações de crise.",
+     "Explica a rotinização do carisma em dominação tradicional ou burocrática, um processo social.",
+     "Considera alternativas, como a efervescência coletiva de Durkheim, e conclui com exemplo concreto."
+    ],
+    "origem": "Parte III, 3"
+   },
+   {
+    "q": "As interações entre professores e estudantes mobilizam e criam recursos de status, saber, habilidade, personalidade e recompensas econômicas e culturais. Numa turma pequena da sua universidade, com as regras e a cultura dela, como a correção 'às cegas' (sem o professor saber quem escreveu cada trabalho) mudaria as relações de poder entre professor e estudantes? Compare a distribuição de poder na correção convencional e na correção às cegas.",
+    "roteiro": [
+     "Recursos de poder do professor (nota, saber, cartas de recomendação) e dos estudantes (avaliação do curso, reclamações, prestígio).",
+     "O que a correção às cegas retira: favoritismo, vieses de gênero, cor e classe ligados ao nome, impressões anteriores; a impessoalidade burocrática de Weber.",
+     "O que ela não retira: a prova como técnica disciplinar de exame e normalização em Foucault, e o capital cultural visível no estilo de escrita em Bourdieu.",
+     "Custos: perda de acompanhamento personalizado e de reconhecimento do progresso individual.",
+     "Conclusão sobre quem ganha e quem perde poder."
+    ],
+    "origem": "Parte IV"
+   }
+  ]
+ },
+ {
+  "id": "mit-1720-2020-final",
+  "univ": "MIT",
+  "codigo": "17.20",
+  "disciplina": "Introdução ao processo político americano",
+  "titulo": "prova final, outono de 2020",
+  "original": "https://ocw.mit.edu/courses/17-20-introduction-to-the-american-political-process-fall-2020/pages/final-exam/",
+  "solucoes": "",
+  "curso": "https://ocw.mit.edu/courses/17-20-introduction-to-the-american-political-process-fall-2020/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Asya Magazinnik, 17.20 Introduction to the American Political Process, outono de 2020. MIT OpenCourseWare. Questões traduzidas e adaptadas para o contexto brasileiro; roteiros escritos para o Curriculum.",
+  "topicos": [
+   "soc-politica",
+   "soc-raca"
+  ],
+  "tipo": "dissertativa",
+  "questoes": [
+   {
+    "q": "Um presidente recém-eleito quer aprovar uma agenda ambiciosa contra a mudança do clima, mas tem maioria apertada no Congresso. Que estratégias você recomendaria? Como ele deveria lidar com o Congresso, com a burocracia e com a população? Se seguir suas recomendações, quão otimista você está? (No original, o conselho era ao governo Biden em 2021, com o Senado dividido 50 a 50.)",
+    "roteiro": [
+     "Identifica os poderes de agenda do presidente (medidas provisórias, decretos, iniciativa legislativa, orçamento) e os limites constitucionais.",
+     "Monta a coalizão: ministérios, emendas e negociação com partidos, usando o presidencialismo de coalizão de Figueiredo e Limongi.",
+     "Trata da implementação pela burocracia e das agências reguladoras, onde muita política se decide.",
+     "Mobiliza opinião pública e governos estaduais, que executam parte da política.",
+     "Avalia riscos (pontos de veto, judicialização, oposição de setores afetados) e justifica o grau de otimismo."
+    ],
+    "origem": "1"
+   },
+   {
+    "q": "O que o estudo da raça acrescenta à compreensão do comportamento político? O que uma lente racial ilumina que teorias de voto retrospectivo, partidarismo, interesse próprio e outros fatores deixam escapar?",
+    "roteiro": [
+     "Raça como categoria social que organiza identidades e interesses de grupo, não só de indivíduos.",
+     "Atitudes raciais moldando preferências sobre políticas, como assistência social e segurança pública.",
+     "Representação descritiva e barreiras à participação.",
+     "No Brasil: autodeclaração de cor, desigualdades persistentes e as pesquisas sobre discriminação presente.",
+     "Mostra um caso em que a explicação por interesse ou partido falha e a racial funciona, e os limites da lente racial."
+    ],
+    "origem": "2"
+   },
+   {
+    "q": "O federalismo é bom para a democracia? Discuta prós e contras quanto à representação, em comparação com um regime centralizado em que o governo nacional toma todas as decisões. Em que circunstâncias dar mais autoridade a estados e municípios melhora os resultados democráticos, e quando os piora?",
+    "roteiro": [
+     "Prós: proximidade do eleitor, experimentação de políticas, proteção de minorias regionais e mais pontos de controle do poder central.",
+     "Contras: desigualdade entre regiões, competição predatória, captura por elites locais e responsabilização confusa.",
+     "Caso brasileiro: a União define regras e financia boa parte do que estados e municípios executam, como no SUS.",
+     "Indica condições em que a descentralização funciona (capacidade, transparência, competição política local) e conclui."
+    ],
+    "origem": "3"
+   },
+   {
+    "q": "E se todas as pessoas com mais de 18 anos pudessem votar, inclusive as condenadas e presas? Discuta as consequências de um regime de sufrágio universal desse tipo. (No Brasil, a Constituição suspende os direitos políticos dos condenados por sentença definitiva enquanto durarem os efeitos da condenação.)",
+    "roteiro": [
+     "Liga a questão à dimensão de inclusão de Dahl na definição de poliarquia.",
+     "Mostra quem é excluído hoje e o peso desigual por raça e classe dessa exclusão.",
+     "Apresenta os argumentos: reintegração e cidadania contra a ideia de perda de direitos por violar o pacto social.",
+     "Discute efeitos esperados sobre comparecimento, resultados eleitorais e atenção dos políticos às prisões, com evidência quando houver."
+    ],
+    "origem": "4"
+   }
+  ]
+ },
+ {
+  "id": "mit-21a00-2013-guias",
+  "univ": "MIT",
+  "codigo": "21A.00",
+  "disciplina": "Introdução à antropologia",
+  "titulo": "guias de estudo das provas, primavera de 2013 (as provas não foram publicadas)",
+  "original": "https://ocw.mit.edu/courses/21a-00-introduction-to-anthropology-spring-2013/pages/exams/",
+  "solucoes": "",
+  "curso": "https://ocw.mit.edu/courses/21a-00-introduction-to-anthropology-spring-2013/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Graham Jones, MIT OpenCourseWare. Entra como link: o curso publicou só listas de conceitos para estudo.",
+  "topicos": [
+   "soc-antropologia"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "mit-17269-2017-formato",
+  "univ": "MIT",
+  "codigo": "17.269",
+  "disciplina": "Raça, etnia e política americana",
+  "titulo": "como é a prova final, primavera de 2017 (a prova não foi publicada)",
+  "original": "https://ocw.mit.edu/courses/17-269-race-ethnicity-and-american-politics-spring-2017/pages/exams/",
+  "solucoes": "",
+  "curso": "https://ocw.mit.edu/courses/17-269-race-ethnicity-and-american-politics-spring-2017/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "MIT OpenCourseWare. Entra como link: descreve o formato e o que a prova avalia, sem as questões.",
+  "topicos": [
+   "soc-raca"
+  ],
+  "tipo": "link",
+  "questoes": []
+ }
+]

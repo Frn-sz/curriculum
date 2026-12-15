@@ -1,19 +1,22 @@
 // Trilhas do Curriculum. Levantamento de 2026-12-09; passos tirados dos programas das disciplinas e dos sumários dos livros.
 // Ids de tópico e de passo são as chaves do progresso salvo no navegador: não renomeie nem reordene ids existentes.
 // Trilha: id, nome, curto? (rótulo da navegação), resumo, consultados, topicos.
-// Tópico: id, titulo, resumo, optativo?, passos [{id, t, d, onde, fazer?, comp? [{tipo, t, a?, ano?, url, nota?}]}], base [programas e sumários consultados], fontes [{t, a, tipo, isbn?, pt?, url?, livre?, nota?}].
+// Tópico: id, titulo, resumo, optativo?, requer? e recomenda? [ids de tópicos de qualquer trilha], passos [{id, t, d, onde, fazer?, comp? [{tipo, t, a?, ano?, url, nota?}]}], base [programas e sumários consultados], fontes [{t, a, tipo, isbn?, pt?, url?, livre?, nota?}].
 window.TRILHAS = [
   {
     "id": "cc",
     "nome": "Ciência da computação",
     "curto": "Computação",
-    "resumo": "O núcleo que quase toda universidade exige, mais redes, compiladores, bancos de dados, distribuídos, segurança e IA.",
+    "resumo": "O núcleo que quase toda universidade exige, com engenharia de software e ética, mais redes, compiladores, bancos de dados, distribuídos, segurança e IA. O hardware de baixa latência e o aprendizado de máquina e profundo estão no núcleo por escolha, e a matemática fica na trilha Matemática.",
     "consultados": "Diretriz curricular CS2023 (ACM/IEEE-CS/AAAI), MIT, Stanford, Berkeley, CMU, USP (IME) e Unicamp. OSSU e facul.dev só para comparar.",
     "topicos": [
       {
         "id": "cc-discreta",
         "titulo": "Matemática discreta e provas",
         "resumo": "Lógica, indução, conjuntos, grafos, contagem. Pré-requisito de algoritmos e de teoria da computação.",
+        "recomenda": [
+          "mat-calc1"
+        ],
         "fontes": [
           {
             "t": "Mathematics for Computer Science",
@@ -494,6 +497,208 @@ window.TRILHAS = [
         ]
       },
       {
+        "id": "cc-engsoftware",
+        "titulo": "Engenharia e arquitetura de software",
+        "resumo": "Como escrever software seguro contra bugs, fácil de entender e pronto para mudar: testes, especificações, tipos abstratos de dados, concorrência, refatoração, padrões de projeto, arquitetura e gestão de projetos. Combina as leituras do MIT 6.1020 com livros clássicos da área.",
+        "passos": [
+          {
+            "id": "cc-engsoftware-1",
+            "t": "Verificação estática e testes",
+            "d": "Tipos estáticos como primeira barreira contra bugs, partição do espaço de entrada, testes de caixa-preta e de caixa-branca e cobertura.",
+            "onde": "MIT 6.1020, leituras 01–02 (Static Checking, Testing); McConnell, Code Complete, 2ª ed., cap. 22 (Developer Testing)",
+            "fazer": "Problem Set 0: Turtle Graphics do 6.1020",
+            "comp": [
+              {
+                "tipo": "post",
+                "t": "Just Say No to More End-to-End Tests",
+                "a": "Mike Wacker",
+                "ano": 2015,
+                "url": "https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html",
+                "nota": "Argumenta a favor de muitos testes de unidade e poucos testes de ponta a ponta."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsoftware-2",
+            "t": "Revisão de código e código legível",
+            "d": "O que procurar numa revisão: duplicação, nomes, comentários, números mágicos e falhar cedo. Princípios como DRY e ortogonalidade.",
+            "onde": "MIT 6.1020, leitura 03 (Code Review); The Pragmatic Programmer, cap. A Pragmatic Approach; Code Complete, cap. 21 (Collaborative Construction), 31 (Layout and Style) e 32 (Self-Documenting Code)",
+            "fazer": "Etapa de code review dos problem sets do 6.1020",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "A Philosophy of Software Design",
+                "a": "John Ousterhout",
+                "url": "https://www.youtube.com/watch?v=bmSAYlu0NcY",
+                "nota": "Resume a ideia de módulos profundos e de reduzir a complexidade que cada interface expõe."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsoftware-3",
+            "t": "Especificações",
+            "d": "Pré e pós-condições, especificações determinísticas ou não, fortes ou fracas, e como escolher uma boa especificação. Projeto por contrato e programação defensiva.",
+            "onde": "MIT 6.1020, leituras 04–05 (Specifications, Designing Specifications); The Pragmatic Programmer, cap. Pragmatic Paranoia; Code Complete, cap. 8 (Defensive Programming)",
+            "fazer": "Problem Set 1: Specific Graphics do 6.1020"
+          },
+          {
+            "id": "cc-engsoftware-4",
+            "t": "Tipos abstratos de dados",
+            "d": "Separar operações de representação, a função de abstração, o invariante de representação e como evitar exposição da representação.",
+            "onde": "MIT 6.1020, leituras 06–07 (Abstract Data Types, Abstraction Functions & Rep Invariants); Code Complete, cap. 6 (Working Classes)",
+            "fazer": "Problem Set 2: Multi-Startup Set do 6.1020",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "On the Criteria To Be Used in Decomposing Systems into Modules",
+                "a": "David Parnas",
+                "ano": 1972,
+                "url": "https://wstomv.win.tue.nl/edu/2ip30/references/criteria_for_modularization.pdf",
+                "nota": "Compara duas decomposições do mesmo programa e defende esconder decisões de projeto atrás de módulos."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsoftware-5",
+            "t": "Interfaces, subtipos, igualdade e padrões de projeto",
+            "d": "Interfaces e o princípio de substituição, igualdade de referência e de valor, e o catálogo clássico de padrões de criação, estrutura e comportamento.",
+            "onde": "MIT 6.1020, leituras 08–09 (Interfaces & Subtyping, Equality); Gamma et al., Design Patterns, cap. 1–2 e o catálogo dos cap. 3–5",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Data Abstraction and Hierarchy",
+                "a": "Barbara Liskov",
+                "ano": 1987,
+                "url": "https://www.cs.tufts.edu/~nr/cs257/archive/barbara-liskov/data-abstraction-and-hierarchy.pdf",
+                "nota": "O texto em que aparece a ideia hoje chamada de princípio de substituição de Liskov."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsoftware-6",
+            "t": "Programação funcional, tipos recursivos e pequenas linguagens",
+            "d": "Funções de ordem superior, tipos de dados recursivos imutáveis, gramáticas e parsers, e a construção de linguagens pequenas dentro de um programa.",
+            "onde": "MIT 6.1020, leituras 10–12 e 19 (Functional Programming, Recursive Data Types, Grammars & Parsing, Little Languages)",
+            "fazer": "Problem Set 3: Memely do 6.1020",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Simple Made Easy",
+                "a": "Rich Hickey",
+                "ano": 2011,
+                "url": "https://www.youtube.com/watch?v=SxdOUGdseq4",
+                "nota": "Distingue simples de fácil e mostra como estado e entrelaçamento geram complexidade."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsoftware-7",
+            "t": "Depuração e concorrência",
+            "d": "Reproduzir, localizar e corrigir bugs de forma sistemática. Depois, concorrência com promises, exclusão mútua, callbacks, interfaces gráficas e troca de mensagens em rede.",
+            "onde": "MIT 6.1020, leituras 13–18 (Debugging, Concurrency, Promises, Mutual Exclusion, Callbacks & Graphical User Interfaces, Message-Passing & Networking); Code Complete, cap. 23 (Debugging); The Pragmatic Programmer, cap. Concurrency",
+            "fazer": "Problem Set 4: Memory Scramble do 6.1020"
+          },
+          {
+            "id": "cc-engsoftware-8",
+            "t": "Refatoração",
+            "d": "Mudar a estrutura sem mudar o comportamento, em passos pequenos e protegidos por testes. Reconhecer cheiros de código e aplicar o catálogo de refatorações.",
+            "onde": "Fowler, Refactoring, cap. 1–4 e o catálogo de refatorações; Code Complete, cap. 24 (Refactoring); The Pragmatic Programmer, cap. Bend, or Break",
+            "fazer": "Refazer o exemplo do cap. 1 de Fowler a partir do código inicial e conferir cada passo com os testes",
+            "comp": [
+              {
+                "tipo": "post",
+                "t": "Things You Should Never Do, Part I",
+                "a": "Joel Spolsky",
+                "ano": 2000,
+                "url": "https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/",
+                "nota": "Caso contra reescrever do zero um sistema que funciona, em vez de melhorá-lo aos poucos."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsoftware-9",
+            "t": "Arquitetura e projeto orientado ao domínio",
+            "d": "Características arquiteturais, componentes e estilos de arquitetura com seus trade-offs. Linguagem ubíqua, entidades, objetos de valor, agregados e contextos delimitados.",
+            "onde": "Richards e Ford, Fundamentals of Software Architecture (características arquiteturais, componentes e o catálogo de estilos); Evans, Domain-Driven Design, partes I, II e IV (cap. 1–7 e 14–16)",
+            "fazer": "Architecture Katas de Richards e Ford, em grupo",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Tackling Complexity in the Heart of Software",
+                "a": "Eric Evans",
+                "url": "https://www.youtube.com/watch?v=dnUFEg68ESM",
+                "nota": "O autor de Domain-Driven Design revisita as ideias centrais do livro."
+              }
+            ]
+          },
+          {
+            "id": "cc-engsoftware-10",
+            "t": "Projetos e equipes",
+            "d": "Por que adicionar pessoas a um projeto atrasado o atrasa mais, integridade conceitual, estimativas e a diferença entre complexidade essencial e acidental.",
+            "onde": "Brooks, The Mythical Man-Month, ed. de aniversário, cap. 1–5 e 16 (No Silver Bullet); The Pragmatic Programmer, cap. Before the Project e Pragmatic Projects",
+            "fazer": "Projeto Star Battle do 6.1020, com contrato de equipe e iterações",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "No Silver Bullet: Essence and Accidents of Software Engineering",
+                "a": "Frederick Brooks",
+                "ano": 1986,
+                "url": "https://www.cs.unc.edu/techreports/86-020.pdf",
+                "nota": "Separa a dificuldade essencial do software da acidental e duvida de ganhos de produtividade de uma ordem de grandeza."
+              }
+            ]
+          }
+        ],
+        "fontes": [
+          {
+            "t": "6.1020 Software Construction",
+            "a": "MIT",
+            "livre": true,
+            "url": "https://web.mit.edu/6.102/www/sp26/",
+            "nota": "Primavera de 2026, em TypeScript. 19 leituras com exercícios, cinco problem sets e um projeto em equipe.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "The Pragmatic Programmer",
+            "a": "David Thomas e Andrew Hunt",
+            "url": "https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/",
+            "nota": "2ª ed. (20 anos). Organizado em tópicos curtos com exercícios.",
+            "tipo": "site"
+          },
+          {
+            "t": "Refactoring: Improving the Design of Existing Code",
+            "a": "Martin Fowler",
+            "isbn": "9780134757599",
+            "nota": "2ª ed., com exemplos em JavaScript.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Design Patterns: Elements of Reusable Object-Oriented Software",
+            "a": "Gamma, Helm, Johnson e Vlissides",
+            "isbn": "9780201633610",
+            "tipo": "livro"
+          },
+          {
+            "t": "Fundamentals of Software Architecture",
+            "a": "Mark Richards e Neal Ford",
+            "isbn": "9781492043454",
+            "tipo": "livro"
+          }
+        ],
+        "base": [
+          "https://web.mit.edu/6.102/www/sp26/",
+          "https://web.mit.edu/6.102/www/sp26/psets/ps0/",
+          "https://web.mit.edu/6.102/www/sp26/psets/ps4/",
+          "https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/",
+          "https://martinfowler.com/books/refactoring.html",
+          "https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610",
+          "https://www.informit.com/store/domain-driven-design-tackling-complexity-in-the-heart-9780321125217",
+          "https://www.informit.com/store/mythical-man-month-essays-on-software-engineering-anniversary-9780201835953",
+          "https://openlibrary.org/isbn/9780735619678.json",
+          "https://fundamentalsofsoftwarearchitecture.com/"
+        ]
+      },
+      {
         "id": "cc-arquitetura",
         "titulo": "Lógica digital e arquitetura",
         "resumo": "De portas lógicas a uma CPU, conjunto de instruções, pipeline, memória. Cobre o que a computação exige de eletrônica.",
@@ -917,6 +1122,9 @@ window.TRILHAS = [
         "id": "cc-microarq",
         "titulo": "Microarquitetura de processadores",
         "resumo": "O que acontece com as instruções dentro de um núcleo moderno: pipelines complexos, execução fora de ordem, previsão de desvios, especulação e os ataques que ela permite, multithreading, SIMD e a leitura de contadores de desempenho. Continua do passo de pipeline de Lógica digital e arquitetura.",
+        "requer": [
+          "cc-arquitetura"
+        ],
         "fontes": [
           {
             "t": "Digital Design and Computer Architecture (Spring 2025)",
@@ -1261,180 +1469,12 @@ window.TRILHAS = [
         ]
       },
       {
-        "id": "cc-es",
-        "titulo": "Dispositivos, E/S e armazenamento",
-        "resumo": "Como a CPU conversa com dispositivos e como o SO os expõe: registradores mapeados em memória, interrupções, PCIe, DMA, placas de rede, memória flash, SSDs, NVMe e as interfaces de E/S do Linux. Aprofunda pelo lado do hardware o passo de E/S de Sistemas operacionais.",
-        "fontes": [
-          {
-            "t": "Linux Device Drivers",
-            "a": "Corbet, Rubini e Kroah-Hartman",
-            "isbn": "9780596005900",
-            "tipo": "livro",
-            "livre": true,
-            "url": "https://lwn.net/Kernel/LDD3/",
-            "nota": "3ª ed., 2005. As APIs do kernel mudaram desde então, mas os capítulos sobre portas, memória de E/S, interrupções, PCI e DMA continuam úteis."
-          },
-          {
-            "t": "Linux Kernel Teaching (SO2, Operating Systems 2)",
-            "a": "Universidade Politehnica de Bucareste",
-            "tipo": "aulas",
-            "livre": true,
-            "url": "https://linux-kernel-labs.github.io/refs/heads/master/",
-            "nota": "Aulas e labs de drivers do kernel, feitos numa máquina virtual com código inicial e exercícios."
-          },
-          {
-            "t": "The Linux Kernel documentation",
-            "a": "Comunidade do kernel Linux",
-            "tipo": "site",
-            "livre": true,
-            "url": "https://docs.kernel.org/",
-            "nota": "Os guias de PCI, DMA, NAPI, escalonamento de rede e blk-mq descrevem as interfaces atuais."
-          },
-          {
-            "t": "Computer Architecture (Fall 2024)",
-            "a": "ETH Zürich (Onur Mutlu)",
-            "tipo": "aulas",
-            "url": "https://safari.ethz.ch/architecture/fall2024/",
-            "livre": true,
-            "nota": "Aulas gravadas no YouTube. As aulas L15 e L16 tratam de memória flash e SSDs."
-          },
-          {
-            "t": "Operating Systems: Three Easy Pieces",
-            "a": "Remzi e Andrea Arpaci-Dusseau",
-            "isbn": "9781985086593",
-            "tipo": "livro",
-            "livre": true,
-            "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
-            "nota": "Aqui só o cap. 44 (Flash-based SSDs) e o simulador ssd.py dos exercícios."
-          }
-        ],
-        "passos": [
-          {
-            "id": "cc-es-1",
-            "t": "Registradores de dispositivo e E/S mapeada em memória",
-            "d": "Portas de E/S e memória de E/S, registradores de controle e de estado, efeitos colaterais de ler e escrever neles, e as barreiras e mapeamentos sem cache que esse acesso exige.",
-            "onde": "LDD3, cap. 9 (Communicating with Hardware); SO2, lab 4 (I/O access and Interrupts)",
-            "fazer": "Exercícios do lab 4 do SO2: um driver de teclado que reserva as portas de E/S do controlador e trata a interrupção dele"
-          },
-          {
-            "id": "cc-es-2",
-            "t": "Interrupções",
-            "d": "Controladores de interrupção e APIC, a tabela de descritores de interrupção do x86, contexto de interrupção e trabalho adiado com softirqs, tasklets e workqueues.",
-            "onde": "SO2, aula 4 (Interrupts); LDD3, cap. 10 (Interrupt Handling)",
-            "fazer": "Lab 5 do SO2 (Deferred work)"
-          },
-          {
-            "id": "cc-es-3",
-            "t": "Barramentos e PCIe",
-            "d": "Espaço de configuração, BARs, enumeração de dispositivos, interrupções por mensagem (MSI e MSI-X) e a latência e a largura de banda que o PCIe impõe a cada acesso.",
-            "onde": "LDD3, cap. 12 (PCI Drivers); documentação do kernel, How To Write Linux PCI Drivers",
-            "comp": [
-              {
-                "tipo": "artigo",
-                "t": "Understanding PCIe performance for end host networking",
-                "a": "Neugebauer, Antichi, Zazo, Audzevich, López-Buedo e Moore",
-                "ano": 2018,
-                "url": "https://www.cl.cam.ac.uk/research/srg/netos/projects/pcie-bench/neugebauer2018understanding.pdf",
-                "nota": "Modela e mede o custo das transações PCIe e mostra quando ele limita placas de rede rápidas."
-              }
-            ]
-          },
-          {
-            "id": "cc-es-4",
-            "t": "DMA e IOMMU",
-            "d": "Como o dispositivo lê e escreve a memória sem passar pela CPU, endereços de barramento, mapeamentos coerentes e de streaming, a IOMMU e a escrita direta na cache.",
-            "onde": "LDD3, cap. 15 (Memory Mapping and DMA); documentação do kernel, Dynamic DMA mapping Guide; Drepper, seção 6.3.5 (Direct Cache Access)"
-          },
-          {
-            "id": "cc-es-5",
-            "t": "Placas de rede",
-            "d": "Anéis de descritores, recepção por interrupção e por polling (NAPI), várias filas com RSS, offloads e onde a CPU gasta tempo em cada pacote.",
-            "onde": "LDD3, cap. 17 (Network Drivers); documentação do kernel, NAPI e Scaling in the Linux Networking Stack; SO2, aula 10 (Networking)",
-            "comp": [
-              {
-                "tipo": "artigo",
-                "t": "Understanding Host Network Stack Overheads",
-                "a": "Cai, Chaudhary, Vuppalapati, Hwang e Agarwal",
-                "ano": 2021,
-                "url": "https://www.cs.cornell.edu/~ragarwal/pubs/network-stack.pdf",
-                "nota": "Mede onde vai o tempo de CPU da pilha de rede do Linux a 100 Gbps e o efeito de cada otimização."
-              }
-            ]
-          },
-          {
-            "id": "cc-es-6",
-            "t": "Memória flash",
-            "d": "Células, páginas e blocos, por que a flash não se reescreve no lugar, apagamento por bloco, desgaste e erros, e o que isso faz com a latência.",
-            "onde": "OSTEP, seções 44.1–44.4; ETH Computer Architecture, aula L15 (Flash Memory and Solid-State Drives)"
-          },
-          {
-            "id": "cc-es-7",
-            "t": "SSDs: FTL, coleta de lixo e amplificação de escrita",
-            "d": "A camada de tradução que esconde a flash, o FTL estruturado como log, coleta de lixo, nivelamento de desgaste e o paralelismo interno do SSD.",
-            "onde": "OSTEP, seções 44.5–44.10; ETH Computer Architecture, aula L16 (Flash Memory and Solid-State Drives II)",
-            "fazer": "Exercícios do simulador ssd.py do cap. 44 do OSTEP",
-            "comp": [
-              {
-                "tipo": "artigo",
-                "t": "The Unwritten Contract of Solid State Drives",
-                "a": "He, Kannan, Arpaci-Dusseau e Arpaci-Dusseau",
-                "ano": 2017,
-                "url": "https://pages.cs.wisc.edu/~jhe/eurosys17-he.pdf",
-                "nota": "Cinco regras que o software precisa seguir para um SSD render bem, e quanto aplicações e sistemas de arquivos reais as violam."
-              }
-            ]
-          },
-          {
-            "id": "cc-es-8",
-            "t": "NVMe e a camada de blocos com várias filas",
-            "d": "Filas de submissão e de conclusão por núcleo, profundidade de fila e a camada blk-mq do Linux, que leva esse paralelismo até o SO.",
-            "onde": "Documentação do kernel, Multi-Queue Block IO Queueing Mechanism (blk-mq); SO2, lab 7 (Block Device Drivers)",
-            "fazer": "Lab 7 do SO2: um disco em RAM registrado na camada de blocos com várias filas",
-            "comp": [
-              {
-                "tipo": "artigo",
-                "t": "Linux Block IO: Introducing Multi-queue SSD Access on Multi-core Systems",
-                "a": "Bjørling, Axboe, Nellans e Bonnet",
-                "ano": 2013,
-                "url": "https://kernel.dk/blk-mq.pdf",
-                "nota": "O projeto da camada de blocos com várias filas, criada porque a fila única do Linux não acompanhava os SSDs."
-              }
-            ]
-          },
-          {
-            "id": "cc-es-9",
-            "t": "Interfaces de E/S do Linux e desvio do kernel",
-            "d": "E/S síncrona, libaio, io_uring e SPDK, quando o custo do kernel por operação passa a importar e o que é preciso para saturar SSDs modernos.",
-            "onde": "Axboe, Efficient IO with io_uring; Haas e Leis, seções 2.1–2.4",
-            "fazer": "Repetir com fio, no próprio SSD, a medição da seção 2 de Haas e Leis: vazão de leituras aleatórias de 4 KB conforme o número de E/S pendentes, comparando os motores psync, libaio e io_uring",
-            "comp": [
-              {
-                "tipo": "artigo",
-                "t": "What Modern NVMe Storage Can Do, And How To Exploit It: High-Performance I/O for High-Performance Storage Engines",
-                "a": "Gabriel Haas e Viktor Leis",
-                "ano": 2023,
-                "url": "https://www.vldb.org/pvldb/vol16/p2090-haas.pdf",
-                "nota": "Mede quantas operações por segundo vários SSDs NVMe entregam juntos e o que um sistema precisa para alcançá-las."
-              }
-            ]
-          }
-        ],
-        "base": [
-          "https://linux-kernel-labs.github.io/refs/heads/master/",
-          "https://lwn.net/Kernel/LDD3/",
-          "https://docs.kernel.org/PCI/pci.html",
-          "https://docs.kernel.org/core-api/dma-api-howto.html",
-          "https://docs.kernel.org/networking/napi.html",
-          "https://docs.kernel.org/networking/scaling.html",
-          "https://docs.kernel.org/block/blk-mq.html",
-          "https://safari.ethz.ch/architecture/fall2024/doku.php?id=schedule",
-          "https://pages.cs.wisc.edu/~remzi/OSTEP/file-ssd.pdf"
-        ]
-      },
-      {
         "id": "cc-so",
         "titulo": "Sistemas operacionais",
         "resumo": "Processos, escalonamento, concorrência, memória virtual, sistemas de arquivos.",
+        "requer": [
+          "cc-sistemas"
+        ],
         "fontes": [
           {
             "t": "Operating Systems: Three Easy Pieces",
@@ -1607,6 +1647,9 @@ window.TRILHAS = [
         "id": "cc-redes",
         "titulo": "Redes de computadores",
         "resumo": "Como a Internet funciona, camada por camada: aplicação, transporte, rede, enlace e redes sem fio, mais programação com sockets e segurança. Segue o Kurose e Ross, adotado pela USP (MAC0352) e pela Unicamp (MC832), com os laboratórios do Stanford CS144.",
+        "recomenda": [
+          "cc-sistemas"
+        ],
         "fontes": [
           {
             "t": "Computer Networking: A Top-Down Approach",
@@ -1802,9 +1845,189 @@ window.TRILHAS = [
         ]
       },
       {
+        "id": "cc-es",
+        "titulo": "Dispositivos, E/S e armazenamento",
+        "resumo": "Como a CPU conversa com dispositivos e como o SO os expõe: registradores mapeados em memória, interrupções, PCIe, DMA, placas de rede, memória flash, SSDs, NVMe e as interfaces de E/S do Linux. Aprofunda pelo lado do hardware o passo de E/S de Sistemas operacionais.",
+        "requer": [
+          "cc-so"
+        ],
+        "recomenda": [
+          "cc-redes"
+        ],
+        "fontes": [
+          {
+            "t": "Linux Device Drivers",
+            "a": "Corbet, Rubini e Kroah-Hartman",
+            "isbn": "9780596005900",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://lwn.net/Kernel/LDD3/",
+            "nota": "3ª ed., 2005. As APIs do kernel mudaram desde então, mas os capítulos sobre portas, memória de E/S, interrupções, PCI e DMA continuam úteis."
+          },
+          {
+            "t": "Linux Kernel Teaching (SO2, Operating Systems 2)",
+            "a": "Universidade Politehnica de Bucareste",
+            "tipo": "aulas",
+            "livre": true,
+            "url": "https://linux-kernel-labs.github.io/refs/heads/master/",
+            "nota": "Aulas e labs de drivers do kernel, feitos numa máquina virtual com código inicial e exercícios."
+          },
+          {
+            "t": "The Linux Kernel documentation",
+            "a": "Comunidade do kernel Linux",
+            "tipo": "site",
+            "livre": true,
+            "url": "https://docs.kernel.org/",
+            "nota": "Os guias de PCI, DMA, NAPI, escalonamento de rede e blk-mq descrevem as interfaces atuais."
+          },
+          {
+            "t": "Computer Architecture (Fall 2024)",
+            "a": "ETH Zürich (Onur Mutlu)",
+            "tipo": "aulas",
+            "url": "https://safari.ethz.ch/architecture/fall2024/",
+            "livre": true,
+            "nota": "Aulas gravadas no YouTube. As aulas L15 e L16 tratam de memória flash e SSDs."
+          },
+          {
+            "t": "Operating Systems: Three Easy Pieces",
+            "a": "Remzi e Andrea Arpaci-Dusseau",
+            "isbn": "9781985086593",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+            "nota": "Aqui só o cap. 44 (Flash-based SSDs) e o simulador ssd.py dos exercícios."
+          }
+        ],
+        "passos": [
+          {
+            "id": "cc-es-1",
+            "t": "Registradores de dispositivo e E/S mapeada em memória",
+            "d": "Portas de E/S e memória de E/S, registradores de controle e de estado, efeitos colaterais de ler e escrever neles, e as barreiras e mapeamentos sem cache que esse acesso exige.",
+            "onde": "LDD3, cap. 9 (Communicating with Hardware); SO2, lab 4 (I/O access and Interrupts)",
+            "fazer": "Exercícios do lab 4 do SO2: um driver de teclado que reserva as portas de E/S do controlador e trata a interrupção dele"
+          },
+          {
+            "id": "cc-es-2",
+            "t": "Interrupções",
+            "d": "Controladores de interrupção e APIC, a tabela de descritores de interrupção do x86, contexto de interrupção e trabalho adiado com softirqs, tasklets e workqueues.",
+            "onde": "SO2, aula 4 (Interrupts); LDD3, cap. 10 (Interrupt Handling)",
+            "fazer": "Lab 5 do SO2 (Deferred work)"
+          },
+          {
+            "id": "cc-es-3",
+            "t": "Barramentos e PCIe",
+            "d": "Espaço de configuração, BARs, enumeração de dispositivos, interrupções por mensagem (MSI e MSI-X) e a latência e a largura de banda que o PCIe impõe a cada acesso.",
+            "onde": "LDD3, cap. 12 (PCI Drivers); documentação do kernel, How To Write Linux PCI Drivers",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Understanding PCIe performance for end host networking",
+                "a": "Neugebauer, Antichi, Zazo, Audzevich, López-Buedo e Moore",
+                "ano": 2018,
+                "url": "https://www.cl.cam.ac.uk/research/srg/netos/projects/pcie-bench/neugebauer2018understanding.pdf",
+                "nota": "Modela e mede o custo das transações PCIe e mostra quando ele limita placas de rede rápidas."
+              }
+            ]
+          },
+          {
+            "id": "cc-es-4",
+            "t": "DMA e IOMMU",
+            "d": "Como o dispositivo lê e escreve a memória sem passar pela CPU, endereços de barramento, mapeamentos coerentes e de streaming, a IOMMU e a escrita direta na cache.",
+            "onde": "LDD3, cap. 15 (Memory Mapping and DMA); documentação do kernel, Dynamic DMA mapping Guide; Drepper, seção 6.3.5 (Direct Cache Access)"
+          },
+          {
+            "id": "cc-es-5",
+            "t": "Placas de rede",
+            "d": "Anéis de descritores, recepção por interrupção e por polling (NAPI), várias filas com RSS, offloads e onde a CPU gasta tempo em cada pacote.",
+            "onde": "LDD3, cap. 17 (Network Drivers); documentação do kernel, NAPI e Scaling in the Linux Networking Stack; SO2, aula 10 (Networking)",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Understanding Host Network Stack Overheads",
+                "a": "Cai, Chaudhary, Vuppalapati, Hwang e Agarwal",
+                "ano": 2021,
+                "url": "https://www.cs.cornell.edu/~ragarwal/pubs/network-stack.pdf",
+                "nota": "Mede onde vai o tempo de CPU da pilha de rede do Linux a 100 Gbps e o efeito de cada otimização."
+              }
+            ]
+          },
+          {
+            "id": "cc-es-6",
+            "t": "Memória flash",
+            "d": "Células, páginas e blocos, por que a flash não se reescreve no lugar, apagamento por bloco, desgaste e erros, e o que isso faz com a latência.",
+            "onde": "OSTEP, seções 44.1–44.4; ETH Computer Architecture, aula L15 (Flash Memory and Solid-State Drives)"
+          },
+          {
+            "id": "cc-es-7",
+            "t": "SSDs: FTL, coleta de lixo e amplificação de escrita",
+            "d": "A camada de tradução que esconde a flash, o FTL estruturado como log, coleta de lixo, nivelamento de desgaste e o paralelismo interno do SSD.",
+            "onde": "OSTEP, seções 44.5–44.10; ETH Computer Architecture, aula L16 (Flash Memory and Solid-State Drives II)",
+            "fazer": "Exercícios do simulador ssd.py do cap. 44 do OSTEP",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Unwritten Contract of Solid State Drives",
+                "a": "He, Kannan, Arpaci-Dusseau e Arpaci-Dusseau",
+                "ano": 2017,
+                "url": "https://pages.cs.wisc.edu/~jhe/eurosys17-he.pdf",
+                "nota": "Cinco regras que o software precisa seguir para um SSD render bem, e quanto aplicações e sistemas de arquivos reais as violam."
+              }
+            ]
+          },
+          {
+            "id": "cc-es-8",
+            "t": "NVMe e a camada de blocos com várias filas",
+            "d": "Filas de submissão e de conclusão por núcleo, profundidade de fila e a camada blk-mq do Linux, que leva esse paralelismo até o SO.",
+            "onde": "Documentação do kernel, Multi-Queue Block IO Queueing Mechanism (blk-mq); SO2, lab 7 (Block Device Drivers)",
+            "fazer": "Lab 7 do SO2: um disco em RAM registrado na camada de blocos com várias filas",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Linux Block IO: Introducing Multi-queue SSD Access on Multi-core Systems",
+                "a": "Bjørling, Axboe, Nellans e Bonnet",
+                "ano": 2013,
+                "url": "https://kernel.dk/blk-mq.pdf",
+                "nota": "O projeto da camada de blocos com várias filas, criada porque a fila única do Linux não acompanhava os SSDs."
+              }
+            ]
+          },
+          {
+            "id": "cc-es-9",
+            "t": "Interfaces de E/S do Linux e desvio do kernel",
+            "d": "E/S síncrona, libaio, io_uring e SPDK, quando o custo do kernel por operação passa a importar e o que é preciso para saturar SSDs modernos.",
+            "onde": "Axboe, Efficient IO with io_uring; Haas e Leis, seções 2.1–2.4",
+            "fazer": "Repetir com fio, no próprio SSD, a medição da seção 2 de Haas e Leis: vazão de leituras aleatórias de 4 KB conforme o número de E/S pendentes, comparando os motores psync, libaio e io_uring",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "What Modern NVMe Storage Can Do, And How To Exploit It: High-Performance I/O for High-Performance Storage Engines",
+                "a": "Gabriel Haas e Viktor Leis",
+                "ano": 2023,
+                "url": "https://www.vldb.org/pvldb/vol16/p2090-haas.pdf",
+                "nota": "Mede quantas operações por segundo vários SSDs NVMe entregam juntos e o que um sistema precisa para alcançá-las."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://linux-kernel-labs.github.io/refs/heads/master/",
+          "https://lwn.net/Kernel/LDD3/",
+          "https://docs.kernel.org/PCI/pci.html",
+          "https://docs.kernel.org/core-api/dma-api-howto.html",
+          "https://docs.kernel.org/networking/napi.html",
+          "https://docs.kernel.org/networking/scaling.html",
+          "https://docs.kernel.org/block/blk-mq.html",
+          "https://safari.ethz.ch/architecture/fall2024/doku.php?id=schedule",
+          "https://pages.cs.wisc.edu/~remzi/OSTEP/file-ssd.pdf"
+        ]
+      },
+      {
         "id": "cc-teoria",
         "titulo": "Teoria da computação",
         "resumo": "Autômatos, linguagens formais, computabilidade, complexidade e P vs NP.",
+        "requer": [
+          "cc-discreta"
+        ],
         "fontes": [
           {
             "t": "Introduction to the Theory of Computation",
@@ -1932,6 +2155,10 @@ window.TRILHAS = [
         "id": "cc-compiladores",
         "titulo": "Linguagens e compiladores",
         "resumo": "Análise léxica e sintática, interpretadores, representação intermediária, geração de código.",
+        "recomenda": [
+          "cc-paradigmas",
+          "cc-sistemas"
+        ],
         "fontes": [
           {
             "t": "Crafting Interpreters",
@@ -2049,6 +2276,10 @@ window.TRILHAS = [
         "id": "cc-bd",
         "titulo": "Bancos de dados",
         "resumo": "Modelo relacional, SQL, armazenamento e índices, transações, controle de concorrência.",
+        "recomenda": [
+          "cc-algoritmos",
+          "cc-sistemas"
+        ],
         "fontes": [
           {
             "t": "Database System Concepts",
@@ -2221,6 +2452,10 @@ window.TRILHAS = [
         "id": "cc-distribuidos",
         "titulo": "Sistemas distribuídos",
         "resumo": "Replicação, consenso, consistência, tolerância a falhas.",
+        "recomenda": [
+          "cc-so",
+          "cc-redes"
+        ],
         "fontes": [
           {
             "t": "Distributed Systems",
@@ -2404,7 +2639,16 @@ window.TRILHAS = [
       {
         "id": "cc-seguranca",
         "titulo": "Segurança",
-        "resumo": "Modelos de ameaça, isolamento, memória insegura, criptografia aplicada, segurança de redes. Depende de SO e redes.",
+        "resumo": "Modelos de ameaça, isolamento, memória insegura, criptografia aplicada, segurança de redes.",
+        "requer": [
+          "cc-so",
+          "cc-redes"
+        ],
+        "recomenda": [
+          "cc-sistemas",
+          "cc-microarq",
+          "cc-discreta"
+        ],
         "fontes": [
           {
             "t": "MIT 6.858 Computer Systems Security",
@@ -2569,7 +2813,7 @@ window.TRILHAS = [
           {
             "id": "cc-seguranca-8",
             "t": "Autenticação, canais laterais e privacidade",
-            "d": "Senhas e outros fatores, ataques por canal lateral, navegação privada e comunicação anônima.",
+            "d": "Senhas e outros fatores, ataques por canal lateral, navegação privada e comunicação anônima. A lei de proteção de dados e a divulgação de falhas estão em 'Ética, sociedade e profissão', nesta trilha.",
             "onde": "MIT 6.858, aulas 16–19; Anderson, cap. 3 e 19"
           }
         ],
@@ -2581,8 +2825,16 @@ window.TRILHAS = [
       },
       {
         "id": "cc-ia",
-        "titulo": "IA e aprendizado de máquina",
-        "resumo": "Busca, raciocínio sob incerteza, aprendizado supervisionado, avaliação de modelos. Inclui data science. Pressupõe Probabilidade e Álgebra linear da trilha de Matemática.",
+        "titulo": "Inteligência artificial",
+        "resumo": "Busca, raciocínio sob incerteza, aprendizado supervisionado, avaliação de modelos. Inclui data science. 'Aprendizado de máquina' e 'Aprendizado profundo', logo depois nesta trilha, aprofundam a parte de aprendizado.",
+        "requer": [
+          "mat-prob"
+        ],
+        "recomenda": [
+          "mat-alglin1",
+          "mat-estat",
+          "cc-algoritmos"
+        ],
         "fontes": [
           {
             "t": "Artificial Intelligence: A Modern Approach",
@@ -2755,10 +3007,1168 @@ window.TRILHAS = [
         ]
       },
       {
+        "id": "cc-ml",
+        "titulo": "Aprendizado de máquina",
+        "resumo": "O curso completo, no nível do Stanford CS229 e do MIT 6.3900: modelos lineares e otimização por gradiente, modelos generativos, kernels e SVM, viés e variância, regularização, agrupamento, misturas e EM, PCA e um projeto em Python. Continua os passos 6 a 8 de 'Inteligência artificial', nesta trilha, e pressupõe 'Vetores e álgebra linear computacional', 'Cálculo de várias variáveis', 'Probabilidade' e 'Estatística', na trilha de Matemática.",
+        "requer": [
+          "mat-alglin1",
+          "mat-calc2",
+          "mat-prob",
+          "mat-estat"
+        ],
+        "recomenda": [
+          "mat-numericos"
+        ],
+        "fontes": [
+          {
+            "t": "CS229 Lecture Notes",
+            "a": "Tengyu Ma e Andrew Ng",
+            "tipo": "texto",
+            "livre": true,
+            "url": "https://cs229.stanford.edu/main_notes.pdf",
+            "nota": "Notas oficiais do curso de Stanford, versão de agosto de 2026. A numeração dos capítulos muda entre versões; os passos seguem esta."
+          },
+          {
+            "t": "CS229 Machine Learning, outono de 2018",
+            "a": "Andrew Ng (Stanford)",
+            "tipo": "aulas",
+            "livre": true,
+            "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU",
+            "nota": "Aulas gravadas. Os passos citam a numeração dos títulos dos vídeos, que difere um pouco do calendário daquele ano."
+          },
+          {
+            "t": "Introduction to Machine Learning: notas de aula",
+            "a": "Equipe do MIT 6.390",
+            "tipo": "texto",
+            "livre": true,
+            "url": "https://introml.mit.edu/notes/",
+            "nota": "Notas abertas do curso introdutório do MIT (antigo 6.036), mais curtas e diretas que as do CS229."
+          },
+          {
+            "t": "Probabilistic Machine Learning: An Introduction",
+            "a": "Kevin P. Murphy",
+            "isbn": "9780262046824",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://probml.github.io/pml-book/book1.html",
+            "nota": "MIT Press, 2022. O autor mantém o PDF aberto. Livro de referência para quem quer a versão probabilística de cada método."
+          },
+          {
+            "t": "Aprendizado de máquina: uma abordagem estatística",
+            "a": "Rafael Izbicki e Tiago Mendonça dos Santos",
+            "isbn": "9786500024104",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://rafaelizbicki.com/AME.pdf",
+            "nota": "Em português, publicado pelos autores em São Carlos em 2020. Os exemplos são em R.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Mãos à obra: aprendizado de máquina com Scikit-Learn, Keras & TensorFlow",
+            "a": "Aurélien Géron",
+            "isbn": "9788550815480",
+            "tipo": "livro",
+            "nota": "2ª ed. brasileira (Alta Books, 2021), tradução de Cibelle Ravaglia. Os notebooks do autor estão abertos no GitHub (ver passo 10).",
+            "lingua": "pt"
+          }
+        ],
+        "passos": [
+          {
+            "id": "cc-ml-1",
+            "t": "Regressão linear e descida de gradiente",
+            "d": "A regressão linear do passo 6 de 'Inteligência artificial' vira um problema de otimização: descida de gradiente em lote e estocástica, equações normais por derivadas matriciais e a leitura probabilística, em que mínimos quadrados é máxima verossimilhança com ruído gaussiano. Usa o gradiente de 'Cálculo de várias variáveis' e os mínimos quadrados de 'Vetores e álgebra linear computacional', na trilha de Matemática.",
+            "onde": "Notas do CS229, cap. 1; CS229 (2018), aula 2 (Linear Regression and Gradient Descent); notas do MIT 6.390, cap. 2 e 3; Murphy, seções 8.2, 8.4 e 11.2",
+            "fazer": "Em NumPy, implemente descida de gradiente em lote, estocástica e em minilote para a regressão linear no California Housing do scikit-learn; compare com a solução das equações normais e com LinearRegression, e plote o custo por iteração com três taxas de aprendizado.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Stochastic Approximation Method",
+                "a": "Herbert Robbins e Sutton Monro",
+                "ano": 1951,
+                "url": "https://doi.org/10.1214/aoms/1177729586",
+                "nota": "A origem matemática da descida de gradiente estocástica: condições para que passos ruidosos convirjam."
+              }
+            ]
+          },
+          {
+            "id": "cc-ml-2",
+            "t": "Regressão logística, método de Newton e modelos lineares generalizados",
+            "d": "Deriva o gradiente da verossimilhança logística, compara com a regra do perceptron e usa o método de Newton para convergir em poucas iterações. A família exponencial mostra que regressão linear, logística e softmax saem do mesmo molde, o modelo linear generalizado.",
+            "onde": "Notas do CS229, cap. 2 e 3; CS229 (2018), aulas 3 (Locally Weighted & Logistic Regression) e 4 (Perceptron & Generalized Linear Model); notas do MIT 6.390, cap. 4; Murphy, seções 8.3 e 10.2–10.3 e cap. 12",
+            "fazer": "Implemente regressão logística por descida de gradiente e pelo método de Newton em NumPy no load_breast_cancer do scikit-learn, conte as iterações de cada um até a mesma perda e estenda o código para softmax com as três classes do load_iris.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Generalized Linear Models",
+                "a": "John Nelder e Robert Wedderburn",
+                "ano": 1972,
+                "url": "https://doi.org/10.2307/2344614",
+                "nota": "O artigo que unificou regressão linear, logística e de Poisson sob a família exponencial."
+              }
+            ]
+          },
+          {
+            "id": "cc-ml-3",
+            "t": "Modelos generativos: análise discriminante gaussiana e naive Bayes",
+            "d": "Em vez de modelar p(y|x) diretamente, modela-se p(x|y) e p(y) e aplica-se a regra de Bayes. Análise discriminante gaussiana com a normal multivariada, naive Bayes com suavização de Laplace e modelos de eventos para texto, e quando o modelo generativo vence ou perde do discriminativo.",
+            "onde": "Notas do CS229, cap. 4; CS229 (2018), aula 5 (GDA & Naive Bayes); Murphy, seções 9.2–9.4",
+            "fazer": "Escreva do zero um naive Bayes multinomial com suavização de Laplace para a SMS Spam Collection do repositório UCI e compare sua curva de aprendizado com a da regressão logística do passo anterior, treinando com 1%, 10% e 100% dos dados.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "On Discriminative vs. Generative Classifiers: A comparison of logistic regression and naive Bayes",
+                "a": "Andrew Ng e Michael Jordan",
+                "ano": 2001,
+                "url": "https://papers.nips.cc/paper/2001/hash/7b7a53e239400a13bd6be6c91c4f6c4e-Abstract.html",
+                "nota": "Mostra que o naive Bayes chega mais rápido ao seu erro assintótico, embora a regressão logística termine com erro menor."
+              },
+              {
+                "tipo": "prática",
+                "t": "SMS Spam Collection",
+                "a": "Tiago Almeida e José María Gómez Hidalgo",
+                "url": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+                "nota": "Conjunto aberto de 5.574 mensagens SMS rotuladas como spam ou legítimas."
+              }
+            ]
+          },
+          {
+            "id": "cc-ml-4",
+            "t": "Atributos e métodos de kernel",
+            "d": "Mapear as entradas para atributos não lineares e perceber que, quando o algoritmo só usa produtos internos, basta uma função kernel, sem nunca calcular os atributos. Quais funções são kernels válidos, pelo teorema de Mercer, e os kernels polinomial e gaussiano.",
+            "onde": "Notas do CS229, cap. 5; CS229 (2018), aula 7 (Kernels); notas do MIT 6.390, cap. 5; Murphy, seção 17.1",
+            "fazer": "Implemente a regressão ridge com kernel, na forma dual, em NumPy com kernels polinomial e gaussiano; ajuste a uma senoide com ruído e mostre como a largura do kernel gaussiano leva de subajuste a sobreajuste.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Kernel Methods in Machine Learning",
+                "a": "Thomas Hofmann, Bernhard Schölkopf e Alexander Smola",
+                "ano": 2008,
+                "url": "https://doi.org/10.1214/009053607000000677",
+                "nota": "Revisão no Annals of Statistics com a teoria de espaços de Hilbert por trás dos kernels."
+              }
+            ]
+          },
+          {
+            "id": "cc-ml-5",
+            "t": "Máquinas de vetores de suporte",
+            "d": "O SVM do passo 8 de 'Inteligência artificial' agora derivado: o classificador de margem máxima, a dualidade de Lagrange que leva à forma dual com kernels, a margem suave para dados não separáveis e o algoritmo SMO que resolve o problema. Usa os multiplicadores de Lagrange de 'Cálculo de várias variáveis' e a dualidade de 'Métodos numéricos e otimização', na trilha de Matemática.",
+            "onde": "Notas do CS229, cap. 6; CS229 (2018), aula 6 (Support Vector Machines); Murphy, seção 17.3",
+            "fazer": "Implemente o SMO simplificado da nota do CS229 indicada abaixo, treine um SVM com kernel gaussiano em make_moons e confira se os vetores de suporte e a fronteira batem com os de sklearn.svm.SVC.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Simplified SMO Algorithm",
+                "a": "Equipe do CS229 (Stanford)",
+                "ano": 2009,
+                "url": "https://cs229.stanford.edu/materials/smo.pdf",
+                "nota": "Cinco páginas com o pseudocódigo da versão simplificada do SMO usada no exercício."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Support-Vector Networks",
+                "a": "Corinna Cortes e Vladimir Vapnik",
+                "ano": 1995,
+                "url": "https://doi.org/10.1007/BF00994018",
+                "nota": "Introduz a margem suave que tornou o SVM usável com dados reais."
+              }
+            ]
+          },
+          {
+            "id": "cc-ml-6",
+            "t": "Viés, variância e generalização",
+            "d": "Por que o erro de teste difere do de treino: a decomposição em viés e variância e os limites de complexidade amostral para classes finitas e pela dimensão VC, que formalizam o aprendizado PAC citado em 'Inteligência artificial'. Modelos muito grandes nem sempre seguem a curva clássica em U, o que se chama dupla descida.",
+            "onde": "Notas do CS229, cap. 8; CS229 (2018), Discussion Section: Learning Theory; Murphy, seções 4.7.6 e 5.4.4",
+            "fazer": "Por simulação, ajuste polinômios de grau 1 a 15 a 200 conjuntos de 30 pontos de uma função conhecida com ruído, estime viés² e variância em cada grau e verifique que, somados à variância do ruído, dão o erro de teste.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Reconciling Modern Machine-Learning Practice and the Classical Bias–Variance Trade-off",
+                "a": "Mikhail Belkin, Daniel Hsu, Siyuan Ma e Soumik Mandal",
+                "ano": 2019,
+                "url": "https://doi.org/10.1073/pnas.1903070116",
+                "nota": "Descreve a dupla descida: passado o ponto em que o modelo interpola os dados, o erro de teste volta a cair."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Understanding Deep Learning Requires Rethinking Generalization",
+                "a": "Chiyuan Zhang, Samy Bengio, Moritz Hardt, Benjamin Recht e Oriol Vinyals",
+                "ano": 2016,
+                "url": "https://arxiv.org/abs/1611.03530",
+                "nota": "Redes profundas decoram até rótulos aleatórios, e mesmo assim generalizam com rótulos reais; os limites clássicos não explicam isso."
+              }
+            ]
+          },
+          {
+            "id": "cc-ml-7",
+            "t": "Regularização, seleção de modelos e diagnóstico",
+            "d": "Regularização L2 e L1 lidas como estimação MAP com priori gaussiana e de Laplace, a regularização implícita do próprio otimizador e a escolha de modelo por validação cruzada, que o passo 7 de 'Inteligência artificial' mostrou na prática. Termina com o diagnóstico por curvas de aprendizado: quando ajudam mais dados, mais atributos ou outro modelo.",
+            "onde": "Notas do CS229, cap. 9; CS229 (2018), aula 8 (Data Splits, Models & Cross-Validation); Murphy, seções 4.5, 11.3 e 11.4; Izbicki e Santos, seções 3.3–3.6; slides 'Advice for Applying Machine Learning', de Ng (complemento abaixo)",
+            "fazer": "No California Housing, trace o caminho de regularização de ridge e lasso (coeficientes contra λ), escolha λ por validação cruzada com 10 partes e desenhe curvas de aprendizado de treino e validação para decidir se mais dados ajudariam.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Regression Shrinkage and Selection via the Lasso",
+                "a": "Robert Tibshirani",
+                "ano": 1996,
+                "url": "https://doi.org/10.1111/j.2517-6161.1996.tb02080.x",
+                "nota": "O artigo do lasso, que zera coeficientes e faz a seleção de variáveis junto com o ajuste."
+              },
+              {
+                "tipo": "texto",
+                "t": "Advice for Applying Machine Learning",
+                "a": "Andrew Ng",
+                "url": "https://cs229.stanford.edu/materials/ML-advice.pdf",
+                "nota": "Slides do CS229 sobre como ler curvas de aprendizado e decidir o próximo passo de um projeto."
+              }
+            ]
+          },
+          {
+            "id": "cc-ml-8",
+            "t": "Agrupamento, misturas gaussianas e EM",
+            "d": "k-médias como minimização alternada, mistura de gaussianas com variáveis latentes e o algoritmo EM no caso geral, derivado da desigualdade de Jensen e do limite inferior da evidência (ELBO).",
+            "onde": "Notas do CS229, cap. 10 e 11; CS229 (2018), aulas 13 (Expectation-Maximization Algorithms) e 14 (EM Algorithm & Factor Analysis); Murphy, seções 8.7.2–8.7.3, 21.3 e 21.4; Izbicki e Santos, seção 11.1",
+            "fazer": "Implemente k-médias e EM para mistura de gaussianas em NumPy, rode os dois em dados sintéticos com aglomerados alongados, compare com sklearn.mixture.GaussianMixture e confira que a log-verossimilhança nunca diminui de uma iteração para a outra.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Maximum Likelihood from Incomplete Data via the EM Algorithm",
+                "a": "Arthur Dempster, Nan Laird e Donald Rubin",
+                "ano": 1977,
+                "url": "https://doi.org/10.1111/j.2517-6161.1977.tb01600.x",
+                "nota": "O artigo que deu nome e forma geral ao EM."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Least Squares Quantization in PCM",
+                "a": "Stuart Lloyd",
+                "ano": 1982,
+                "url": "https://doi.org/10.1109/TIT.1982.1056489",
+                "nota": "O algoritmo hoje chamado k-médias, escrito em 1957 para quantizar sinais e publicado só em 1982."
+              }
+            ]
+          },
+          {
+            "id": "cc-ml-9",
+            "t": "Redução de dimensionalidade: PCA e ICA",
+            "d": "PCA como a projeção que preserva a maior variância, calculada pela decomposição em valores singulares de 'Vetores e álgebra linear computacional', na trilha de Matemática. ICA separa fontes independentes misturadas, como vozes gravadas por vários microfones.",
+            "onde": "Notas do CS229, cap. 12 e 13; CS229 (2018), aulas 15 (PCA and ICA) e 16 (Independent Component Analysis & RL); Murphy, seção 20.1; Izbicki e Santos, seção 10.1",
+            "fazer": "Aplique PCA via SVD aos rostos Olivetti (fetch_olivetti_faces), mostre as primeiras autofaces e a variância explicada acumulada, e reconstrua um rosto com 10, 50 e 150 componentes.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "On Lines and Planes of Closest Fit to Systems of Points in Space",
+                "a": "Karl Pearson",
+                "ano": 1901,
+                "url": "https://doi.org/10.1080/14786440109462720",
+                "nota": "A primeira formulação do que hoje se chama PCA."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Eigenfaces for Recognition",
+                "a": "Matthew Turk e Alex Pentland",
+                "ano": 1991,
+                "url": "https://doi.org/10.1162/jocn.1991.3.1.71",
+                "nota": "PCA aplicado a rostos, a mesma ideia do exercício."
+              },
+              {
+                "tipo": "texto",
+                "t": "A Tutorial on Principal Component Analysis",
+                "a": "Jonathon Shlens",
+                "ano": 2014,
+                "url": "https://arxiv.org/abs/1404.1100",
+                "nota": "Deriva o PCA passo a passo e o liga à SVD."
+              }
+            ]
+          },
+          {
+            "id": "cc-ml-10",
+            "t": "Projeto de ponta a ponta em Python",
+            "d": "Juntar tudo num problema real: definir a métrica, separar o teste antes de olhar os dados, montar pré-processamento e modelo num pipeline do scikit-learn, comparar modelos e analisar onde o modelo erra, inclusive em subgrupos dos dados.",
+            "onde": "Géron, cap. 2; CS229 (2018), aula 12 (Debugging ML Models and Error Analysis)",
+            "fazer": "Faça o projeto do cap. 2 de Géron com o California Housing e depois repita o roteiro sozinho num conjunto do repositório UCI que você escolher, entregando um notebook com pipeline, validação cruzada, análise de erros e o resultado final no conjunto de teste.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Notebooks de Mãos à obra (2ª ed.)",
+                "a": "Aurélien Géron",
+                "url": "https://github.com/ageron/handson-ml2",
+                "nota": "O código de cada capítulo do livro, para rodar no Colab; o do cap. 2 é o projeto de ponta a ponta."
+              },
+              {
+                "tipo": "texto",
+                "t": "Common pitfalls and recommended practices",
+                "a": "Equipe do scikit-learn",
+                "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+                "nota": "Vazamento de dados e pré-processamento inconsistente, com exemplos de código."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A Few Useful Things to Know About Machine Learning",
+                "a": "Pedro Domingos",
+                "ano": 2012,
+                "url": "https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf",
+                "nota": "Doze lições práticas, da maldição da dimensionalidade ao valor de mais dados."
+              },
+              {
+                "tipo": "texto",
+                "t": "Fairness and Machine Learning: Limitations and Opportunities",
+                "a": "Solon Barocas, Moritz Hardt e Arvind Narayanan",
+                "ano": 2023,
+                "url": "https://fairmlbook.org/",
+                "nota": "Livro aberto sobre como medir e discutir vieses de modelos treinados com dados históricos."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://cs229.stanford.edu/main_notes.pdf",
+          "https://cs229.stanford.edu/syllabus-autumn2018.html",
+          "https://introml.mit.edu/notes/",
+          "https://introml.mit.edu/fall26/calendar",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAC0460",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/mc.html",
+          "https://edu.epfl.ch/coursebook/en/introduction-to-machine-learning-CS-233",
+          "https://www.cst.cam.ac.uk/teaching/2526/MLBayInfer",
+          "https://probml.github.io/pml-book/book1.html"
+        ]
+      },
+      {
+        "id": "cc-dl",
+        "titulo": "Aprendizado profundo",
+        "resumo": "Retropropagação e diferenciação automática, treino de redes (inicialização, otimizadores, normalização), redes convolucionais, modelos de sequência, atenção e transformers, e modelos de linguagem, terminando com um GPT pequeno escrito do zero. Segue Stanford CS231n e CS224n, o livro Dive into Deep Learning e as aulas de Andrej Karpathy. Pressupõe 'Aprendizado de máquina', nesta trilha.",
+        "requer": [
+          "mat-calc2",
+          "mat-alglin1"
+        ],
+        "fontes": [
+          {
+            "t": "CS231n: Deep Learning for Computer Vision, primavera de 2025",
+            "a": "Fei-Fei Li, Ehsan Adeli, Justin Johnson e Zane Durante (Stanford)",
+            "tipo": "aulas",
+            "livre": true,
+            "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16",
+            "nota": "Dezoito aulas gravadas. As tarefas citadas são as de 2026, publicadas no site de notas."
+          },
+          {
+            "t": "CS231n: notas e tarefas",
+            "a": "Andrej Karpathy, Justin Johnson e equipe do CS231n",
+            "tipo": "texto",
+            "livre": true,
+            "url": "https://cs231n.github.io/",
+            "nota": "Notas escritas do curso e as tarefas em notebooks, com código de apoio para baixar."
+          },
+          {
+            "t": "CS224N: Natural Language Processing with Deep Learning, primavera de 2024",
+            "a": "Christopher Manning e equipe (Stanford)",
+            "tipo": "aulas",
+            "livre": true,
+            "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/",
+            "nota": "Site arquivado com slides e tarefas. Os vídeos estão na lista do YouTube daquele ano, que mistura algumas aulas gravadas em 2023."
+          },
+          {
+            "t": "Dive into Deep Learning",
+            "a": "Alexander J. Smola (1ª ed. com Aston Zhang, Zachary Lipton e Mu Li)",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://pt.d2l.ai/",
+            "nota": "Livro aberto, cada seção um notebook com código em PyTorch. Versão online de dezembro de 2026, também em português; os números de seção dos passos seguem essa versão, que difere da edição impressa de 2023."
+          },
+          {
+            "t": "Neural Networks: Zero to Hero",
+            "a": "Andrej Karpathy",
+            "tipo": "aulas",
+            "livre": true,
+            "url": "https://karpathy.ai/zero-to-hero.html",
+            "nota": "Vídeos em que tudo é escrito em código ao vivo, do micrograd a um GPT."
+          },
+          {
+            "t": "Understanding Deep Learning",
+            "a": "Simon J. D. Prince",
+            "isbn": "9780262048644",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://udlbook.github.io/udlbook/",
+            "nota": "MIT Press, 2023. PDF aberto e notebooks em Python para quase todos os capítulos."
+          },
+          {
+            "t": "Deep Learning",
+            "a": "Ian Goodfellow, Yoshua Bengio e Aaron Courville",
+            "isbn": "9780262035613",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://www.deeplearningbook.org/",
+            "nota": "MIT Press, 2016, livre para leitura em HTML. Referência da Unicamp (MC867); mais teórico e anterior aos transformers."
+          }
+        ],
+        "passos": [
+          {
+            "id": "cc-dl-1",
+            "t": "Redes neurais e retropropagação",
+            "d": "Uma rede é uma composição de funções simples, e a retropropagação aplica a regra da cadeia de 'Cálculo de várias variáveis', na trilha de Matemática, de trás para frente no grafo de computação. Retoma o perceptron e a rede do passo 8 de 'Inteligência artificial', agora calculando cada gradiente.",
+            "onde": "CS231n (2025), aula 4 (Neural Networks and Backpropagation) e nota 'Backpropagation, Intuitions'; Karpathy, 'The spelled-out intro to neural networks and backpropagation: building micrograd'; Dive into Deep Learning, seções 4.1–4.3; Prince, seções 7.1–7.4",
+            "fazer": "Construa o micrograd acompanhando o vídeo, treine um MLP pequeno em make_moons e confira cada gradiente com diferenças finitas.",
+            "comp": [
+              {
+                "tipo": "post",
+                "t": "Calculus on Computational Graphs: Backpropagation",
+                "a": "Christopher Olah",
+                "ano": 2015,
+                "url": "https://colah.github.io/posts/2015-08-Backprop/",
+                "nota": "Explica por que a derivação de trás para frente custa tão pouco, com diagramas de grafos."
+              },
+              {
+                "tipo": "prática",
+                "t": "micrograd",
+                "a": "Andrej Karpathy",
+                "url": "https://github.com/karpathy/micrograd",
+                "nota": "O código final do vídeo, para comparar com o seu."
+              }
+            ]
+          },
+          {
+            "id": "cc-dl-2",
+            "t": "Diferenciação automática com tensores",
+            "d": "Do escalar ao tensor: o modo reverso da diferenciação automática, como o PyTorch registra o grafo e calcula o gradiente de um lote inteiro, e como derivar à mão o gradiente de uma camada linear, da softmax com entropia cruzada e de uma tabela de embeddings.",
+            "onde": "Karpathy, 'Building makemore Part 4: Becoming a Backprop Ninja'; CS224n (2024), aula 3 (Backpropagation, Neural Network); Dive into Deep Learning, seção 1.5",
+            "fazer": "Faça o exercício de 'Becoming a Backprop Ninja': retropropague à mão por todo o MLP com BatchNorm e compare cada tensor com o que o autograd do PyTorch devolve.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Automatic Differentiation in Machine Learning: a Survey",
+                "a": "Atılım Güneş Baydin, Barak Pearlmutter, Alexey Radul e Jeffrey Siskind",
+                "ano": 2018,
+                "url": "https://jmlr.org/papers/v18/17-468.html",
+                "nota": "Distingue diferenciação automática da simbólica e da numérica e explica os modos direto e reverso."
+              },
+              {
+                "tipo": "prática",
+                "t": "A Gentle Introduction to torch.autograd",
+                "a": "Documentação do PyTorch",
+                "url": "https://docs.pytorch.org/tutorials/beginner/blitz/autograd_tutorial.html",
+                "nota": "Tutorial curto de como o autograd monta o grafo e acumula gradientes."
+              }
+            ]
+          },
+          {
+            "id": "cc-dl-3",
+            "t": "Otimização e inicialização",
+            "d": "SGD com momento, RMSProp, Adam e AdamW, agendas de taxa de aprendizado e tamanho de lote. Uma inicialização ruim faz ativações e gradientes explodirem ou sumirem de camada em camada; as inicializações de Xavier e de He mantêm a escala.",
+            "onde": "CS231n (2025), aula 3 (Regularization and Optimization) e nota 'Neural Networks Part 3: Learning and Evaluation'; Dive into Deep Learning, seções 4.4 e 9.1–9.8; Prince, cap. 6 e seção 7.5",
+            "fazer": "Faça a questão 5 (Training a fully connected network) da tarefa 1 do CS231n (2026), que implementa SGD com momento, RMSProp e Adam, e compare as curvas de perda dos três na mesma rede.",
+            "comp": [
+              {
+                "tipo": "post",
+                "t": "Why Momentum Really Works",
+                "a": "Gabriel Goh",
+                "ano": 2017,
+                "url": "https://distill.pub/2017/momentum/",
+                "nota": "Artigo interativo da Distill que mostra o momento como amortecimento de oscilações."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Adam: A Method for Stochastic Optimization",
+                "a": "Diederik Kingma e Jimmy Ba",
+                "ano": 2014,
+                "url": "https://arxiv.org/abs/1412.6980",
+                "nota": "O otimizador mais usado na área, com médias móveis do gradiente e de seu quadrado e a correção de viés no início do treino."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Understanding the Difficulty of Training Deep Feedforward Neural Networks",
+                "a": "Xavier Glorot e Yoshua Bengio",
+                "ano": 2010,
+                "url": "https://proceedings.mlr.press/v9/glorot10a.html",
+                "nota": "Mede como ativações e gradientes se degradam com a profundidade e propõe a inicialização que leva o nome do autor."
+              }
+            ]
+          },
+          {
+            "id": "cc-dl-4",
+            "t": "Normalização, regularização e a receita de treino",
+            "d": "Normalização em lote e em camada, dropout, decaimento de pesos e aumento de dados. E o lado prático: olhar as estatísticas de ativações e gradientes, sobreajustar um lote pequeno antes de tudo e mudar uma coisa de cada vez.",
+            "onde": "Karpathy, 'Building makemore Part 3: Activations & Gradients, BatchNorm'; CS231n, nota 'Neural Networks Part 2: Setting up the Data and the Loss'; Dive into Deep Learning, seções 4.6 e 7.3; Prince, cap. 9 e seção 11.4",
+            "fazer": "Faça as questões 1 (Batch Normalization) e 2 (Dropout) da tarefa 2 do CS231n (2026).",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+                "a": "Sergey Ioffe e Christian Szegedy",
+                "ano": 2015,
+                "url": "https://arxiv.org/abs/1502.03167",
+                "nota": "Propõe a normalização em lote. A explicação do artigo, reduzir o deslocamento interno de covariáveis, foi contestada por Santurkar e outros (2018), para quem o efeito principal é deixar a superfície de perda mais suave."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Dropout: A Simple Way to Prevent Neural Networks from Overfitting",
+                "a": "Nitish Srivastava, Geoffrey Hinton, Alex Krizhevsky, Ilya Sutskever e Ruslan Salakhutdinov",
+                "ano": 2014,
+                "url": "https://jmlr.org/papers/v15/srivastava14a.html",
+                "nota": "Desligar neurônios ao acaso no treino como forma barata de treinar um conjunto de redes."
+              },
+              {
+                "tipo": "post",
+                "t": "A Recipe for Training Neural Networks",
+                "a": "Andrej Karpathy",
+                "ano": 2019,
+                "url": "https://karpathy.github.io/2019/04/25/recipe/",
+                "nota": "O roteiro de depuração que o passo descreve, em forma de lista."
+              }
+            ]
+          },
+          {
+            "id": "cc-dl-5",
+            "t": "Redes convolucionais",
+            "d": "Convolução, preenchimento, passo e pooling exploram que a imagem tem estrutura local e que o mesmo padrão pode aparecer em qualquer lugar. A LeNet junta as peças numa rede que lê dígitos manuscritos.",
+            "onde": "CS231n (2025), aula 5 (Image Classification with CNNs) e nota 'Convolutional Neural Networks: Architectures, Convolution / Pooling Layers'; Dive into Deep Learning, cap. 6; Prince, cap. 10; Goodfellow, Bengio e Courville, cap. 9",
+            "fazer": "Faça a questão 3 (Convolutional Neural Networks) da tarefa 2 do CS231n (2026), com as camadas de convolução e pooling escritas em NumPy.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Gradient-Based Learning Applied to Document Recognition",
+                "a": "Yann LeCun, Léon Bottou, Yoshua Bengio e Patrick Haffner",
+                "ano": 1998,
+                "url": "http://yann.lecun.com/exdb/publis/pdf/lecun-01a.pdf",
+                "nota": "A LeNet-5 e o leitor de cheques que ela tornou possível."
+              }
+            ]
+          },
+          {
+            "id": "cc-dl-6",
+            "t": "Arquiteturas convolucionais modernas e transferência",
+            "d": "AlexNet, VGG, GoogLeNet e ResNet, cujas conexões residuais permitem treinar redes de centenas de camadas. Com transferência de aprendizado, uma rede pré-treinada no ImageNet é ajustada a um problema novo com poucos dados.",
+            "onde": "CS231n (2025), aula 6 (CNN Architectures) e nota 'Transfer Learning and Fine-tuning Convolutional Neural Networks'; Dive into Deep Learning, seções 7.1–7.4; Prince, cap. 11",
+            "fazer": "Faça a questão 4 (PyTorch on CIFAR-10) da tarefa 2 do CS231n (2026) e depois ajuste uma ResNet-18 pré-treinada a um conjunto pequeno de imagens seguindo o tutorial de transferência do PyTorch.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "ImageNet Classification with Deep Convolutional Neural Networks",
+                "a": "Alex Krizhevsky, Ilya Sutskever e Geoffrey Hinton",
+                "ano": 2012,
+                "url": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+                "nota": "A AlexNet, que venceu o ImageNet de 2012 por larga margem e virou o campo para as redes profundas."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Deep Residual Learning for Image Recognition",
+                "a": "Kaiming He, Xiangyu Zhang, Shaoqing Ren e Jian Sun",
+                "ano": 2015,
+                "url": "https://arxiv.org/abs/1512.03385",
+                "nota": "As conexões residuais, hoje presentes também em todo transformer."
+              },
+              {
+                "tipo": "prática",
+                "t": "Transfer Learning for Computer Vision Tutorial",
+                "a": "Documentação do PyTorch",
+                "url": "https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html",
+                "nota": "O roteiro do exercício, com ajuste fino e com a rede usada como extrator fixo de atributos."
+              }
+            ]
+          },
+          {
+            "id": "cc-dl-7",
+            "t": "Representações de palavras e modelos de linguagem neurais",
+            "d": "Um modelo de linguagem dá a probabilidade do próximo símbolo. O passo vai do modelo de bigramas por contagem aos vetores de palavras aprendidos (word2vec) e ao modelo de Bengio, um MLP sobre embeddings que prevê o próximo símbolo.",
+            "onde": "CS224n (2024), aulas 1 (Intro and Word Vectors) e 2 (Word Vectors and Language Models); Karpathy, 'The spelled-out intro to language modeling: building makemore' e 'Building makemore Part 2: MLP'; Dive into Deep Learning, seções 8.1–8.3",
+            "fazer": "Faça a parte 1 da tarefa 2 do CS224n (primavera de 2024), com as derivadas do word2vec, e reproduza o MLP de caracteres do vídeo de Karpathy medindo a perda de validação para três tamanhos de embedding.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Neural Probabilistic Language Model",
+                "a": "Yoshua Bengio, Réjean Ducharme, Pascal Vincent e Christian Jauvin",
+                "ano": 2003,
+                "url": "https://jmlr.org/papers/v3/bengio03a.html",
+                "nota": "O modelo que o vídeo de Karpathy implementa: embeddings aprendidos junto com a previsão."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Efficient Estimation of Word Representations in Vector Space",
+                "a": "Tomas Mikolov, Kai Chen, Greg Corrado e Jeffrey Dean",
+                "ano": 2013,
+                "url": "https://arxiv.org/abs/1301.3781",
+                "nota": "O word2vec, com as analogias do tipo rei − homem + mulher ≈ rainha."
+              }
+            ]
+          },
+          {
+            "id": "cc-dl-8",
+            "t": "Redes recorrentes e sequência a sequência",
+            "d": "A rede recorrente reaproveita os mesmos pesos a cada passo e é treinada com retropropagação no tempo, em que os gradientes tendem a sumir. LSTM e GRU contornam isso com portas, e o modelo codificador-decodificador transforma uma sequência em outra, como na tradução.",
+            "onde": "CS231n (2025), aula 7 (Recurrent Neural Networks); CS224n (2024), aulas 5 (Recurrent Neural Networks) e 6 (Sequence to Sequence Models); Dive into Deep Learning, seções 8.4–8.6 e 12.1–12.2; Goodfellow, Bengio e Courville, cap. 10",
+            "fazer": "Faça a primeira seção da tarefa 3 do CS224n (primavera de 2024), a tradução automática neural com RNN.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Long Short-Term Memory",
+                "a": "Sepp Hochreiter e Jürgen Schmidhuber",
+                "ano": 1997,
+                "url": "https://doi.org/10.1162/neco.1997.9.8.1735",
+                "nota": "A LSTM original, desenhada contra o sumiço do gradiente."
+              },
+              {
+                "tipo": "post",
+                "t": "Understanding LSTM Networks",
+                "a": "Christopher Olah",
+                "ano": 2015,
+                "url": "https://colah.github.io/posts/2015-08-Understanding-LSTMs/",
+                "nota": "Os diagramas da LSTM que quase todo curso reproduz."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Sequence to Sequence Learning with Neural Networks",
+                "a": "Ilya Sutskever, Oriol Vinyals e Quoc Le",
+                "ano": 2014,
+                "url": "https://arxiv.org/abs/1409.3215",
+                "nota": "O codificador-decodificador com LSTM aplicado à tradução."
+              }
+            ]
+          },
+          {
+            "id": "cc-dl-9",
+            "t": "Atenção e transformers",
+            "d": "A atenção deixa cada posição consultar todas as outras por pares de consulta, chave e valor. O transformer empilha autoatenção com várias cabeças, informação de posição, conexões residuais e normalização em camada, e dispensa a recorrência.",
+            "onde": "CS231n (2025), aula 8 (Attention and Transformers); CS224n (2024), aulas 7 (Attention, Final Projects and LLM Intro) e 8 (Self-Attention and Transformers, gravada em 2023); Dive into Deep Learning, seções 10.1–10.4 e 11.1; Prince, seções 12.1–12.5",
+            "fazer": "Faça as questões 1 (Attention Exploration) e 2 (Position Embeddings Exploration) da tarefa 4 do CS224n (primavera de 2024), sobre o que a atenção com uma e com várias cabeças consegue calcular e por que a posição precisa ser informada.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Neural Machine Translation by Jointly Learning to Align and Translate",
+                "a": "Dzmitry Bahdanau, Kyunghyun Cho e Yoshua Bengio",
+                "ano": 2014,
+                "url": "https://arxiv.org/abs/1409.0473",
+                "nota": "A atenção nasceu aqui, como acréscimo a um tradutor com RNN."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Attention Is All You Need",
+                "a": "Ashish Vaswani e outros",
+                "ano": 2017,
+                "url": "https://arxiv.org/abs/1706.03762",
+                "nota": "O transformer: só atenção, sem recorrência."
+              },
+              {
+                "tipo": "post",
+                "t": "The Illustrated Transformer",
+                "a": "Jay Alammar",
+                "ano": 2018,
+                "url": "https://jalammar.github.io/illustrated-transformer/",
+                "nota": "O mesmo artigo explicado em figuras, tensor por tensor."
+              }
+            ]
+          },
+          {
+            "id": "cc-dl-10",
+            "t": "Modelos de linguagem e um GPT do zero",
+            "d": "Pré-treino por previsão do próximo token em muito texto, tokenização por pares de bytes e o que as leis de escala dizem sobre tamanho do modelo, dados e computação. O passo termina com um GPT pequeno escrito e treinado do zero.",
+            "onde": "Karpathy, 'Let's build GPT: from scratch, in code, spelled out.' e 'Let's build the GPT Tokenizer'; CS224n (2024), aula 9 (Pretraining, gravada em 2023); Dive into Deep Learning, seções 11.2 e 11.6; Prince, seção 12.7",
+            "fazer": "Escreva o GPT do vídeo de Karpathy, treine-o no Tiny Shakespeare e depois troque o tokenizador de caracteres por um BPE escrito por você, comparando a perda de validação e o texto gerado.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Language Models are Unsupervised Multitask Learners",
+                "a": "Alec Radford, Jeffrey Wu, Rewon Child, David Luan, Dario Amodei e Ilya Sutskever",
+                "ano": 2019,
+                "url": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
+                "nota": "O GPT-2, cuja arquitetura o exercício reproduz em miniatura."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Scaling Laws for Neural Language Models",
+                "a": "Jared Kaplan e outros",
+                "ano": 2020,
+                "url": "https://arxiv.org/abs/2001.08361",
+                "nota": "A perda cai como lei de potência no tamanho do modelo, nos dados e na computação."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data",
+                "a": "Emily Bender e Alexander Koller",
+                "ano": 2020,
+                "url": "https://aclanthology.org/2020.acl-main.463/",
+                "nota": "Sustenta que um modelo treinado só com a forma do texto não tem como aprender significado. Leia junto com o próximo."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Meaning without Reference in Large Language Models",
+                "a": "Steven Piantadosi e Felix Hill",
+                "ano": 2022,
+                "url": "https://arxiv.org/abs/2208.02957",
+                "nota": "Responde que o significado está em boa parte nas relações entre conceitos, que esses modelos podem captar sem referência ao mundo."
+              },
+              {
+                "tipo": "prática",
+                "t": "nanoGPT",
+                "a": "Andrej Karpathy",
+                "url": "https://github.com/karpathy/nanoGPT",
+                "nota": "Versão mais completa do mesmo código, capaz de reproduzir o GPT-2 pequeno."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://cs231n.stanford.edu/2025/",
+          "https://cs231n.stanford.edu/schedule.html",
+          "https://cs231n.github.io/",
+          "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/",
+          "https://d2l.ai/",
+          "https://karpathy.ai/zero-to-hero.html",
+          "https://udlbook.github.io/udlbook/",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAC0497",
+          "https://www.cst.cam.ac.uk/teaching/2526/DNN"
+        ]
+      },
+      {
+        "id": "cc-etica",
+        "titulo": "Ética, sociedade e profissão",
+        "resumo": "Código profissional, responsabilidade por falhas, privacidade e LGPD, propriedade intelectual e licenças, justiça algorítmica, plataformas, crime informático e trabalho. Pressupõe 'Aprendizado de máquina', nesta trilha.",
+        "recomenda": [
+          "fil-etica",
+          "fil-politica",
+          "soc-economica",
+          "cc-seguranca"
+        ],
+        "fontes": [
+          {
+            "t": "Ethics for the Information Age",
+            "a": "Michael J. Quinn",
+            "isbn": "9780138238537",
+            "tipo": "livro",
+            "nota": "9ª ed., Pearson, 2024. Livro-texto do assunto, indicado na optativa MAC0488 da USP; os dez capítulos cobrem quase todos os passos."
+          },
+          {
+            "t": "Code: Version 2.0",
+            "a": "Lawrence Lessig",
+            "isbn": "9780465039142",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://codev2.cc/",
+            "nota": "Basic Books, 2006, com licença Creative Commons. O código como forma de regulação, e capítulos sobre propriedade intelectual, privacidade e liberdade de expressão."
+          },
+          {
+            "t": "Fairness and Machine Learning: Limitations and Opportunities",
+            "a": "Solon Barocas, Moritz Hardt e Arvind Narayanan",
+            "isbn": "9780262048613",
+            "tipo": "livro",
+            "livre": true,
+            "url": "https://fairmlbook.org/",
+            "nota": "MIT Press, 2023. Texto completo no site dos autores."
+          },
+          {
+            "t": "CS 182: Ethics, Public Policy, and Technological Change",
+            "a": "Rob Reich e Mehran Sahami (Stanford)",
+            "tipo": "aulas",
+            "livre": true,
+            "url": "https://web.stanford.edu/class/cs182/",
+            "nota": "Slides e lista de leituras do inverno de 2026, abertos. A versão CS 182W cumpre o requisito Technology in Society do bacharelado de Stanford."
+          },
+          {
+            "t": "ACM Code of Ethics and Professional Conduct",
+            "a": "Association for Computing Machinery",
+            "tipo": "texto",
+            "livre": true,
+            "url": "https://www.acm.org/code-of-ethics",
+            "nota": "Versão de 2018, com casos comentados."
+          },
+          {
+            "t": "Lei Geral de Proteção de Dados Pessoais (Lei 13.709/2018)",
+            "a": "Presidência da República",
+            "tipo": "texto",
+            "livre": true,
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+            "nota": "Texto compilado, com as alterações posteriores.",
+            "lingua": "pt"
+          }
+        ],
+        "passos": [
+          {
+            "id": "cc-etica-1",
+            "t": "Ética, lei e técnica",
+            "d": "Ética não se confunde com lei: há leis injustas e deveres que nenhuma lei impõe. Lessig mostra que o código regula o comportamento ao lado da lei, do mercado e das normas sociais. Winner defende que artefatos podem ter política embutida, e Joerges contesta o exemplo mais famoso dele, as pontes baixas de Robert Moses.",
+            "onde": "Quinn, cap. 2; Lessig, cap. 7 (What Things Regulate); Stanford CS 182, aula 2. As teorias morais estão em 'Ética', na trilha Filosofia",
+            "fazer": "Escolha uma decisão de projeto de um aplicativo que você usa, como o limite de caracteres de uma rede social ou a ordem do feed. Descreva como ela regula o usuário em cada uma das quatro modalidades de Lessig e avalie-a uma vez como utilitarista e outra como kantiano.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Do Artifacts Have Politics?",
+                "a": "Langdon Winner",
+                "ano": 1980,
+                "url": "https://www.amacad.org/publication/daedalus/artifacts-politics",
+                "nota": "Texto integral aberto na Daedalus. Dois casos: o desenho de um artefato pode decidir uma questão política, e algumas tecnologias exigem ou favorecem certa organização política."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Do Politics Have Artefacts?",
+                "a": "Bernward Joerges",
+                "ano": 1999,
+                "url": "https://doi.org/10.1177/030631299029003004",
+                "nota": "Reexamina a história das pontes de Moses e conclui que ela é contrafactual. Acesso pago."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Against Predictive Optimization",
+                "a": "Angelina Wang, Sayash Kapoor, Solon Barocas e Arvind Narayanan",
+                "ano": 2023,
+                "url": "https://predictive-optimization.cs.princeton.edu/",
+                "nota": "Leitura da aula 2 do CS 182. Sistemas que decidem sobre pessoas a partir de previsões de aprendizado de máquina devem ser tidos como ilegítimos até que quem os desenvolve prove o contrário."
+              }
+            ]
+          },
+          {
+            "id": "cc-etica-2",
+            "t": "Profissão, código de ética e falhas",
+            "d": "O código da ACM de 2018 põe o bem público como preocupação central e cobra qualidade, avaliação de riscos e segurança. O Therac-25, máquina de radioterapia que entre 1985 e 1987 aplicou superdosagens maciças em seis acidentes, com mortos e feridos graves, mostra falhas de software somadas a falhas de organização. Nissenbaum chama de problema das muitas mãos a diluição da culpa quando muita gente contribui para um sistema.",
+            "onde": "Código de Ética da ACM, princípios 1 a 3; Quinn, caps. 8 e 9; Leveson e Turner (1993); Stanford CS 182, aula 2",
+            "fazer": "Leia as cinco partes do relatório de Leveson e Turner sobre o Therac-25 e monte uma tabela: cada falha encontrada, se ela é técnica ou de organização, quem poderia tê-la evitado e que princípio do código da ACM ela viola, como 2.1, 2.5 ou 2.9.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "An Investigation of the Therac-25 Accidents",
+                "a": "Nancy Leveson e Clark Turner",
+                "ano": 1993,
+                "url": "https://web.mit.edu/6.033/2004/wwwdocs/papers/Therac_1.html",
+                "nota": "Reprodução autorizada do artigo da IEEE Computer, dividida em cinco páginas, numa disciplina do MIT."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Accountability in a Computerized Society",
+                "a": "Helen Nissenbaum",
+                "ano": 1996,
+                "url": "https://doi.org/10.1007/BF02639315",
+                "nota": "Quatro barreiras à prestação de contas: as muitas mãos, os bugs, a culpa posta no computador e a propriedade do software sem responsabilidade por ele. Acesso pago."
+              },
+              {
+                "tipo": "prática",
+                "t": "Using the Code: Case Studies",
+                "a": "Association for Computing Machinery",
+                "url": "https://www.acm.org/code-of-ethics/case-studies",
+                "nota": "Sete casos curtos analisados princípio por princípio, entre eles padrões enganosos de interface e implantes médicos."
+              }
+            ]
+          },
+          {
+            "id": "cc-etica-3",
+            "t": "Privacidade e vigilância",
+            "d": "Posner, pela análise econômica, afirma que a privacidade muitas vezes serve para esconder informação e enganar os outros. Solove responde ao argumento de quem diz não ter nada a esconder, e Nissenbaum define privacidade como fluxos de informação adequados ao contexto em que ela foi dada. Dados ditos anônimos podem ser reidentificados por cruzamento com outras bases, como Narayanan e Shmatikov fizeram com notas de filmes da Netflix.",
+            "onde": "Quinn, caps. 5 e 6; Lessig, cap. 11 (Privacy); Enciclopédia de Filosofia de Stanford, 'Privacy', seções 2.2 e 3; Stanford CS 182, aulas 7 a 9",
+            "fazer": "Baixe o conjunto Adult do repositório UCI e use idade, sexo, raça e país de origem como quase-identificadores. Conte quantas pessoas ficam sozinhas no seu grupo, generalize idade em faixas e país em região até cada grupo ter pelo menos 5 pessoas e anote que informação se perdeu.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Privacy",
+                "a": "Beate Roessler e Judith DeCew (Stanford Encyclopedia of Philosophy)",
+                "ano": 2023,
+                "url": "https://plato.stanford.edu/entries/privacy/",
+                "nota": "Resume a crítica econômica de Posner, a crítica comunitarista e a feminista, e as definições de privacidade em disputa."
+              },
+              {
+                "tipo": "artigo",
+                "t": "\"I've Got Nothing to Hide\" and Other Misunderstandings of Privacy",
+                "a": "Daniel Solove",
+                "ano": 2007,
+                "url": "https://digital.sandiego.edu/sdlr/vol44/iss4/5/",
+                "nota": "Texto aberto na San Diego Law Review."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A Contextual Approach to Privacy Online",
+                "a": "Helen Nissenbaum",
+                "ano": 2011,
+                "url": "https://www.amacad.org/publication/daedalus/contextual-approach-privacy-online",
+                "nota": "A integridade contextual em poucas páginas: atores, tipos de informação e princípios de transmissão."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Robust De-anonymization of Large Sparse Datasets",
+                "a": "Arvind Narayanan e Vitaly Shmatikov",
+                "ano": 2008,
+                "url": "https://arxiv.org/abs/cs/0610105",
+                "nota": "Com pouco conhecimento prévio sobre um assinante, os autores o reencontram na base de notas da Netflix publicada como anônima."
+              }
+            ]
+          },
+          {
+            "id": "cc-etica-4",
+            "t": "LGPD e proteção de dados",
+            "d": "A LGPD exige finalidade e base legal para cada tratamento de dados pessoais, dá direitos ao titular, obriga a manter registro das operações e prevê multa de até 2% do faturamento, limitada a R$ 50 milhões por infração. Desde a Emenda Constitucional 115/2022, a proteção de dados é direito fundamental. O consentimento é só uma de dez bases legais, e estudos sobre o GDPR europeu, regra parecida, encontraram custo para empresas novas.",
+            "onde": "LGPD, arts. 5º a 12, 18, 37 a 41 e 46 a 52; Quinn, cap. 5; GDPR, art. 5º (leitura da aula 10 do CS 182)",
+            "fazer": "Para um app de entregas imaginário, preencha um registro das operações de tratamento com cinco operações, como cadastro, localização do entregador e marketing: dados, finalidade, base legal do art. 7º, prazo de retenção e medidas de segurança. Depois responda por escrito a um pedido de acesso feito com base no art. 18.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Guia para Elaboração do Registro das Operações de Tratamento",
+                "a": "Secretaria de Governo Digital",
+                "ano": 2026,
+                "url": "https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca/ppsi-2.0/arquivos/guia-para-elaboracao-do-registro-das-operacoes-de-tratamento-v1-0-01072026.pdf",
+                "nota": "Feito para órgãos federais, mas o cap. 4 lista campo por campo o que um registro deve conter."
+              },
+              {
+                "tipo": "texto",
+                "t": "Regulamento Geral sobre a Proteção de Dados (UE) 2016/679",
+                "a": "União Europeia",
+                "ano": 2016,
+                "url": "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32016R0679",
+                "nota": "O GDPR em português. Compare os princípios do art. 5º com os do art. 6º da LGPD."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Short-Run Effects of GDPR on Technology Venture Investment",
+                "a": "Jian Jia, Ginger Zhe Jin e Liad Wagman",
+                "ano": 2018,
+                "url": "https://www.nber.org/papers/w25248",
+                "nota": "Depois do GDPR, empresas de tecnologia da UE captaram menos dinheiro e fecharam menos rodadas de investimento que as dos EUA."
+              }
+            ]
+          },
+          {
+            "id": "cc-etica-5",
+            "t": "Propriedade intelectual e software",
+            "d": "No Brasil, o programa de computador é protegido como obra literária, por 50 anos e sem necessidade de registro, e a lei de patentes diz que programa de computador em si não é invenção. Landes e Posner justificam a proteção como incentivo a quem cria; Boyle e Lessig respondem que a proteção cada vez maior cerca o domínio público de que toda criação depende.",
+            "onde": "Quinn, cap. 4; Lessig, cap. 10 (Intellectual Property); Lei 9.609/1998, art. 2º; Lei 9.279/1996, art. 10",
+            "fazer": "Para um projeto seu, liste o que pode ser protegido e como: código-fonte, algoritmo, nome e logotipo, base de dados e conhecimento confidencial da equipe. Indique para cada item o artigo de lei brasileiro que se aplica, entre a Lei 9.609, a Lei 9.610 (art. 7º, XIII) e a Lei 9.279 (arts. 10, 122 e 195).",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Lei 9.609/1998 (Lei do Software)",
+                "a": "Presidência da República",
+                "ano": 1998,
+                "url": "https://www.planalto.gov.br/ccivil_03/leis/l9609.htm",
+                "nota": "O art. 2º define o regime de direito autoral, o prazo e a dispensa de registro."
+              },
+              {
+                "tipo": "artigo",
+                "t": "An Economic Analysis of Copyright Law",
+                "a": "William Landes e Richard Posner",
+                "ano": 1989,
+                "url": "https://chicagounbound.uchicago.edu/jls/vol18/iss2/5/",
+                "nota": "O direito autoral como equilíbrio entre acesso às obras e incentivo para criá-las."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Public Domain: Enclosing the Commons of the Mind",
+                "a": "James Boyle",
+                "ano": 2008,
+                "url": "https://www.thepublicdomain.org/enclosing-the-commons-of-the-mind/download/",
+                "nota": "Livro aberto da Yale. Os caps. 1 e 2 perguntam para que serve a propriedade intelectual e partem de uma carta de Jefferson sobre ideias."
+              }
+            ]
+          },
+          {
+            "id": "cc-etica-6",
+            "t": "Licenças livres e abertas",
+            "d": "Uma licença diz o que os outros podem fazer com o código. As permissivas, como MIT e Apache, deixam incorporar o código em software fechado; a GPL exige que obras derivadas distribuídas sigam com a mesma licença. Stallman defende o software livre como questão de liberdade do usuário, e Raymond e a Open Source Initiative defendem o código aberto pela qualidade e pela eficiência do desenvolvimento aberto.",
+            "onde": "Quinn, cap. 4; GNU, 'O que é o software livre?'; OSI, The Open Source Definition; Stallman, 'Why Open Source Misses the Point'",
+            "fazer": "Escolha um projeto de código aberto com pelo menos 20 dependências diretas e liste a licença de cada uma pelo arquivo LICENSE ou pelo identificador SPDX. Use a lista de licenças da FSF para decidir se o projeto poderia ser distribuído sob a GPLv3 e se poderia virar produto fechado.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Why Open Source Misses the Point of Free Software",
+                "a": "Richard Stallman",
+                "url": "https://www.gnu.org/philosophy/open-source-misses-the-point.html",
+                "nota": "Software livre como movimento por liberdade e justiça; código aberto como argumento só de vantagem prática."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Cathedral and the Bazaar",
+                "a": "Eric S. Raymond",
+                "ano": 1998,
+                "url": "https://doi.org/10.5210/fm.v3i2.578",
+                "nota": "Aberto na First Monday. O argumento prático pelo desenvolvimento aberto, a partir do Linux e do fetchmail: com olhos suficientes, todo bug é raso."
+              },
+              {
+                "tipo": "prática",
+                "t": "Various Licenses and Comments about Them",
+                "a": "Free Software Foundation",
+                "url": "https://www.gnu.org/licenses/license-list.html",
+                "nota": "Classifica as licenças conhecidas como livres ou não e diz quais são compatíveis com a GPL."
+              },
+              {
+                "tipo": "prática",
+                "t": "Choose a License",
+                "a": "GitHub",
+                "url": "https://choosealicense.com/",
+                "nota": "Compara permissões, condições e limitações das licenças mais usadas."
+              }
+            ]
+          },
+          {
+            "id": "cc-etica-7",
+            "t": "Justiça algorítmica",
+            "d": "Em 2016 a ProPublica mostrou que o COMPAS, escore de risco de reincidência usado em tribunais dos EUA, classificava como risco médio ou alto 44,9% dos réus negros que não reincidiram, contra 23,5% dos brancos. A fabricante respondeu que, nos dois grupos, os classificados com risco maior reincidem na mesma proporção. Kleinberg e Chouldechova provaram que, com taxas de reincidência diferentes, essas exigências não valem juntas fora de casos especiais, e escolher entre elas é decisão de valor.",
+            "onde": "Barocas, Hardt e Narayanan, caps. 2 e 3; Stanford CS 182, aulas 3 a 6. Pressupõe 'Aprendizado de máquina', nesta trilha",
+            "fazer": "Com o arquivo compas-scores-two-years.csv do repositório da ProPublica, calcule para réus negros e brancos a taxa de falsos positivos, a de falsos negativos e a fração de reincidentes entre os classificados como de risco maior, contando como risco maior o score_text Medium ou High, como fez a ProPublica. Verifique se essa fração é parecida nos dois grupos e as taxas de erro, ainda assim, diferentes.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Machine Bias",
+                "a": "Julia Angwin, Jeff Larson, Surya Mattu e Lauren Kirchner (ProPublica)",
+                "ano": 2016,
+                "url": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing",
+                "nota": "A reportagem; a metodologia e os dados estão no repositório propublica/compas-analysis do GitHub."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Inherent Trade-Offs in the Fair Determination of Risk Scores",
+                "a": "Jon Kleinberg, Sendhil Mullainathan e Manish Raghavan",
+                "ano": 2016,
+                "url": "https://arxiv.org/abs/1609.05807",
+                "nota": "Três condições de justiça que, salvo casos muito restritos, nenhum escore satisfaz ao mesmo tempo."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Measure and Mismeasure of Fairness",
+                "a": "Sam Corbett-Davies, Johann Gaebler, Hamed Nilforoshan, Ravi Shroff e Sharad Goel",
+                "ano": 2023,
+                "url": "https://arxiv.org/abs/1808.00023",
+                "nota": "Outra posição: impor as definições formais de justiça costuma levar a decisões que outra política melhoraria para todos os grupos ao mesmo tempo."
+              },
+              {
+                "tipo": "palestra",
+                "t": "21 fairness definitions and their politics",
+                "a": "Arvind Narayanan",
+                "ano": 2018,
+                "url": "https://www.youtube.com/watch?v=jIXIuYdnyyk",
+                "nota": "Tutorial da conferência FAT* sobre o que cada definição de justiça protege e quem ela favorece."
+              }
+            ]
+          },
+          {
+            "id": "cc-etica-8",
+            "t": "Plataformas, expressão e moderação",
+            "d": "Redes sociais decidem o que milhões de pessoas veem e podem dizer. O art. 19 do Marco Civil só responsabilizava a plataforma que descumprisse ordem judicial de remoção; em 2025 o STF declarou a regra parcialmente inconstitucional e passou a exigir, em vários casos, remoção após simples notificação, com três ministros vencidos que queriam manter a ordem judicial. Nos EUA, o mesmo debate gira em torno da Seção 230.",
+            "onde": "Marco Civil da Internet, arts. 18 a 21; Lessig, cap. 12 (Free Speech); Quinn, cap. 3; Stanford CS 182, aulas 11 a 14. O princípio do dano de Mill está em 'Filosofia política', na trilha Filosofia",
+            "fazer": "Escreva cinco postagens hipotéticas: ofensa à honra de uma pessoa, perfil falso, anúncio de golpe financeiro, incitação a golpe de Estado e uma crítica dura a um político. Para cada uma, diga o que a plataforma precisava fazer pela redação original do art. 19 e o que precisa fazer pela tese do STF de 2025.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "STF define parâmetros para responsabilização de plataformas por conteúdos de terceiros",
+                "a": "Supremo Tribunal Federal",
+                "ano": 2025,
+                "url": "https://noticias.stf.jus.br/postsnoticias/stf-define-parametros-para-responsabilizacao-de-plataformas-por-conteudos-de-terceiros/",
+                "nota": "Resumo oficial da tese dos Temas 987 e 533, com os votos vencidos e o link para a íntegra da tese."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Internet Will Not Break: Denying Bad Samaritans § 230 Immunity",
+                "a": "Danielle Keats Citron e Benjamin Wittes",
+                "ano": 2017,
+                "url": "https://ir.lawnet.fordham.edu/flr/vol86/iss2/3/",
+                "nota": "Defende limitar a imunidade das plataformas que se beneficiam de conteúdo ilícito."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Why Section 230 Is Better Than the First Amendment",
+                "a": "Eric Goldman",
+                "ano": 2019,
+                "url": "https://scholarship.law.nd.edu/ndlr_online/vol95/iss1/3/",
+                "nota": "A posição contrária: reduzir a imunidade põe em risco a expressão na internet, porque a Primeira Emenda não cobre o que ela protege."
+              }
+            ]
+          },
+          {
+            "id": "cc-etica-9",
+            "t": "Crime informático e divulgação de falhas",
+            "d": "Invadir dispositivo alheio é crime no Brasil desde a Lei 12.737/2012; a Lei 14.155/2021 aumentou a pena e deixou de exigir a violação de um mecanismo de segurança. Quem acha uma falha precisa decidir como divulgá-la: Schneier defende a divulgação completa como pressão sobre os fabricantes, e o guia do CERT descreve a divulgação coordenada, que dá ao fabricante um prazo para corrigir antes de publicar.",
+            "onde": "Quinn, cap. 7; Código Penal, art. 154-A, na redação da Lei 14.155/2021; CERT Guide to Coordinated Vulnerability Disclosure, caps. 2, 4 e 5; código da ACM, princípio 2.8. A parte técnica está em 'Segurança', nesta trilha",
+            "fazer": "Imagine que, ao usar o site de uma loja, você percebe que trocar um número na URL mostra o pedido de outro cliente. Escreva o relato ao fabricante seguindo o modelo do apêndice C do guia do CERT, com prazo de divulgação, e diga em um parágrafo que passo a mais transformaria sua descoberta no crime do art. 154-A.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The CERT Guide to Coordinated Vulnerability Disclosure",
+                "a": "Allen Householder, Garret Wassermann, Art Manion e Chris King (SEI/CMU)",
+                "ano": 2017,
+                "url": "https://www.sei.cmu.edu/library/the-cert-guide-to-coordinated-vulnerability-disclosure-2/",
+                "nota": "Princípios, papéis e fases da divulgação coordenada, com modelos de relato e de política nos apêndices."
+              },
+              {
+                "tipo": "texto",
+                "t": "Full Disclosure of Security Vulnerabilities a 'Damned Good Idea'",
+                "a": "Bruce Schneier",
+                "ano": 2007,
+                "url": "https://www.schneier.com/essays/archives/2007/01/schneier_full_disclo.html",
+                "nota": "Argumenta que só a ameaça de divulgação completa faz os fabricantes corrigirem as falhas."
+              },
+              {
+                "tipo": "texto",
+                "t": "Lei 14.155/2021",
+                "a": "Presidência da República",
+                "ano": 2021,
+                "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14155.htm",
+                "nota": "Dá a redação atual do art. 154-A do Código Penal; compare com a Lei 12.737/2012."
+              }
+            ]
+          },
+          {
+            "id": "cc-etica-10",
+            "t": "Trabalho, automação e custo ambiental",
+            "d": "Frey e Osborne estimaram em 2013 que 47% dos empregos dos EUA tinham alto risco de automação. Autor responde que a automação substitui parte do trabalho, mas também o complementa e aumenta a demanda por ele; no Brasil, Abílio descreve a uberização, o trabalho sob demanda e sem garantias gerido por plataformas. Strubell estimou um alto custo de carbono no treino de modelos de linguagem, e Patterson e coautores do Google respondem que essa estimativa exagerou muito.",
+            "onde": "Quinn, cap. 10; Stanford CS 182, aula 16; Frey e Osborne (2013); Autor (2015); Abílio (2020). A uberização tem passo próprio em 'Economia e trabalho', na trilha Sociologia",
+            "fazer": "Escolha uma ocupação que você conhece e ache sua probabilidade no apêndice de Frey e Osborne pelo código SOC. Liste as tarefas dela no O*NET, marque quais um sistema atual já faz e compare sua conclusão com o número do apêndice.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Future of Employment: How Susceptible Are Jobs to Computerisation?",
+                "a": "Carl Benedikt Frey e Michael Osborne",
+                "ano": 2013,
+                "url": "https://www.oxfordmartin.ox.ac.uk/publications/the-future-of-employment",
+                "nota": "Versão de trabalho da Oxford Martin School; o apêndice traz a probabilidade estimada para 702 ocupações."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Why Are There Still So Many Jobs? The History and Future of Workplace Automation",
+                "a": "David Autor",
+                "ano": 2015,
+                "url": "https://www.aeaweb.org/articles?id=10.1257/jep.29.3.3",
+                "nota": "Aberto no Journal of Economic Perspectives."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Uberização: a era do trabalhador just-in-time?",
+                "a": "Ludmila Costhek Abílio",
+                "ano": 2020,
+                "url": "https://doi.org/10.1590/s0103-4014.2020.3498.008",
+                "nota": "Aberto na Estudos Avançados, da USP."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Energy and Policy Considerations for Deep Learning in NLP",
+                "a": "Emma Strubell, Ananya Ganesh e Andrew McCallum",
+                "ano": 2019,
+                "url": "https://arxiv.org/abs/1906.02243",
+                "nota": "Estima o custo financeiro e o carbono de treinar modelos de linguagem."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Carbon Footprint of Machine Learning Training Will Plateau, Then Shrink",
+                "a": "David Patterson, Joseph Gonzalez, Urs Hölzle e outros",
+                "ano": 2022,
+                "url": "https://arxiv.org/abs/2204.05149",
+                "nota": "Diz que o estudo de Strubell superestimou as emissões e que boas práticas cortam em até 100 vezes a energia do treino."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf",
+          "https://bulletin.stanford.edu/programs/undergraduate/computer-science/bachelor-of-science",
+          "https://web.stanford.edu/class/cs182/handouts/01Syllabus.pdf",
+          "https://docs.google.com/document/d/e/2PACX-1vR36FMcjxQIj5eLoEFuSJBDpn93AHFW3jwOyk5mX38Ofh_30bz3jVjmzovvsdm4hNBW5i6OqItzo7ww/pub",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/mc.html",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/ce.html",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAC0488",
+          "https://www.cl.cam.ac.uk/teaching/2526/EconLaw/",
+          "https://www.pearson.com/en-us/subject-catalog/p/ethics-for-the-information-age/P200000011623/9780138238759",
+          "https://fairmlbook.org/"
+        ]
+      },
+      {
         "id": "cc-logica",
         "titulo": "Lógica e verificação formal",
         "optativo": true,
         "resumo": "Lógica aplicada e provadores de teoremas, com Lean. A USP exige Lógica e Verificação de Programas (MAC0239).",
+        "recomenda": [
+          "cc-discreta",
+          "cc-paradigmas",
+          "cc-engsoftware"
+        ],
         "fontes": [
           {
             "t": "Logic and Mechanized Reasoning",
@@ -2884,6 +4294,15 @@ window.TRILHAS = [
         "titulo": "Computação gráfica",
         "optativo": true,
         "resumo": "Rasterização, transformações, iluminação, ray tracing. É a área de CS por trás de game dev.",
+        "requer": [
+          "mat-alglin1"
+        ],
+        "recomenda": [
+          "cc-algoritmos",
+          "mat-calc2",
+          "mat-prob",
+          "fis-mecanica"
+        ],
         "fontes": [
           {
             "t": "CS184 Computer Graphics",
@@ -3015,7 +4434,10 @@ window.TRILHAS = [
         "id": "cc-fpga",
         "titulo": "Engenharia de computação: FPGAs",
         "optativo": true,
-        "resumo": "Projeto digital com VHDL ou Verilog e síntese em FPGA, depois de Arquitetura.",
+        "resumo": "Projeto digital com VHDL ou Verilog e síntese em FPGA.",
+        "recomenda": [
+          "cc-arquitetura"
+        ],
         "fontes": [
           {
             "t": "Fundamentals of Digital Logic with Verilog Design",
@@ -3125,6 +4547,15 @@ window.TRILHAS = [
         "id": "cc-desempenho",
         "titulo": "Engenharia de desempenho",
         "resumo": "Como tornar programas rápidos de forma sistemática: medir, ler o que o compilador gera, vetorizar, paralelizar com fork-join e usar bem caches e alocadores de memória. Segue o MIT 6.172, com seus homeworks e projetos em C.",
+        "requer": [
+          "cc-algoritmos",
+          "cc-sistemas"
+        ],
+        "recomenda": [
+          "cc-engsoftware",
+          "cc-microarq",
+          "cc-concorrhw"
+        ],
         "optativo": true,
         "passos": [
           {
@@ -3307,6 +4738,9 @@ window.TRILHAS = [
         "id": "cc-engsistemas",
         "titulo": "Engenharia de sistemas computacionais",
         "resumo": "Princípios de projeto de sistemas computacionais: modularidade e nomes, sistemas operacionais, redes, confiabilidade, transações, sistemas distribuídos e segurança. Segue o MIT 6.1800 (antigo 6.033), com um artigo clássico por semana e o livro de Saltzer e Kaashoek.",
+        "requer": [
+          "cc-arquitetura"
+        ],
         "optativo": true,
         "passos": [
           {
@@ -3472,6 +4906,13 @@ window.TRILHAS = [
         "id": "cc-algavancados",
         "titulo": "Algoritmos avançados",
         "resumo": "Técnicas de projeto e análise além do primeiro curso: divisão e conquista avançada, análise amortizada, aleatorização, programação dinâmica, fluxo em redes, programação linear, NP-completude, aproximação, algoritmos distribuídos e criptografia. Segue o MIT 6.046J, com o CLRS.",
+        "requer": [
+          "cc-algoritmos",
+          "cc-discreta"
+        ],
+        "recomenda": [
+          "mat-alglin1"
+        ],
         "optativo": true,
         "passos": [
           {
@@ -3634,216 +5075,13 @@ window.TRILHAS = [
           "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
           "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/assignments/"
         ]
-      },
-      {
-        "id": "cc-engsoftware",
-        "titulo": "Engenharia e arquitetura de software",
-        "resumo": "Como escrever software seguro contra bugs, fácil de entender e pronto para mudar: testes, especificações, tipos abstratos de dados, concorrência, refatoração, padrões de projeto, arquitetura e gestão de projetos. Combina as leituras do MIT 6.1020 com livros clássicos da área.",
-        "optativo": true,
-        "passos": [
-          {
-            "id": "cc-engsoftware-1",
-            "t": "Verificação estática e testes",
-            "d": "Tipos estáticos como primeira barreira contra bugs, partição do espaço de entrada, testes de caixa-preta e de caixa-branca e cobertura.",
-            "onde": "MIT 6.1020, leituras 01–02 (Static Checking, Testing); McConnell, Code Complete, 2ª ed., cap. 22 (Developer Testing)",
-            "fazer": "Problem Set 0: Turtle Graphics do 6.1020",
-            "comp": [
-              {
-                "tipo": "post",
-                "t": "Just Say No to More End-to-End Tests",
-                "a": "Mike Wacker",
-                "ano": 2015,
-                "url": "https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html",
-                "nota": "Argumenta a favor de muitos testes de unidade e poucos testes de ponta a ponta."
-              }
-            ]
-          },
-          {
-            "id": "cc-engsoftware-2",
-            "t": "Revisão de código e código legível",
-            "d": "O que procurar numa revisão: duplicação, nomes, comentários, números mágicos e falhar cedo. Princípios como DRY e ortogonalidade.",
-            "onde": "MIT 6.1020, leitura 03 (Code Review); The Pragmatic Programmer, cap. A Pragmatic Approach; Code Complete, cap. 21 (Collaborative Construction), 31 (Layout and Style) e 32 (Self-Documenting Code)",
-            "fazer": "Etapa de code review dos problem sets do 6.1020",
-            "comp": [
-              {
-                "tipo": "palestra",
-                "t": "A Philosophy of Software Design",
-                "a": "John Ousterhout",
-                "url": "https://www.youtube.com/watch?v=bmSAYlu0NcY",
-                "nota": "Resume a ideia de módulos profundos e de reduzir a complexidade que cada interface expõe."
-              }
-            ]
-          },
-          {
-            "id": "cc-engsoftware-3",
-            "t": "Especificações",
-            "d": "Pré e pós-condições, especificações determinísticas ou não, fortes ou fracas, e como escolher uma boa especificação. Projeto por contrato e programação defensiva.",
-            "onde": "MIT 6.1020, leituras 04–05 (Specifications, Designing Specifications); The Pragmatic Programmer, cap. Pragmatic Paranoia; Code Complete, cap. 8 (Defensive Programming)",
-            "fazer": "Problem Set 1: Specific Graphics do 6.1020"
-          },
-          {
-            "id": "cc-engsoftware-4",
-            "t": "Tipos abstratos de dados",
-            "d": "Separar operações de representação, a função de abstração, o invariante de representação e como evitar exposição da representação.",
-            "onde": "MIT 6.1020, leituras 06–07 (Abstract Data Types, Abstraction Functions & Rep Invariants); Code Complete, cap. 6 (Working Classes)",
-            "fazer": "Problem Set 2: Multi-Startup Set do 6.1020",
-            "comp": [
-              {
-                "tipo": "artigo",
-                "t": "On the Criteria To Be Used in Decomposing Systems into Modules",
-                "a": "David Parnas",
-                "ano": 1972,
-                "url": "https://wstomv.win.tue.nl/edu/2ip30/references/criteria_for_modularization.pdf",
-                "nota": "Compara duas decomposições do mesmo programa e defende esconder decisões de projeto atrás de módulos."
-              }
-            ]
-          },
-          {
-            "id": "cc-engsoftware-5",
-            "t": "Interfaces, subtipos, igualdade e padrões de projeto",
-            "d": "Interfaces e o princípio de substituição, igualdade de referência e de valor, e o catálogo clássico de padrões de criação, estrutura e comportamento.",
-            "onde": "MIT 6.1020, leituras 08–09 (Interfaces & Subtyping, Equality); Gamma et al., Design Patterns, cap. 1–2 e o catálogo dos cap. 3–5",
-            "comp": [
-              {
-                "tipo": "artigo",
-                "t": "Data Abstraction and Hierarchy",
-                "a": "Barbara Liskov",
-                "ano": 1987,
-                "url": "https://www.cs.tufts.edu/~nr/cs257/archive/barbara-liskov/data-abstraction-and-hierarchy.pdf",
-                "nota": "O texto em que aparece a ideia hoje chamada de princípio de substituição de Liskov."
-              }
-            ]
-          },
-          {
-            "id": "cc-engsoftware-6",
-            "t": "Programação funcional, tipos recursivos e pequenas linguagens",
-            "d": "Funções de ordem superior, tipos de dados recursivos imutáveis, gramáticas e parsers, e a construção de linguagens pequenas dentro de um programa.",
-            "onde": "MIT 6.1020, leituras 10–12 e 19 (Functional Programming, Recursive Data Types, Grammars & Parsing, Little Languages)",
-            "fazer": "Problem Set 3: Memely do 6.1020",
-            "comp": [
-              {
-                "tipo": "palestra",
-                "t": "Simple Made Easy",
-                "a": "Rich Hickey",
-                "ano": 2011,
-                "url": "https://www.youtube.com/watch?v=SxdOUGdseq4",
-                "nota": "Distingue simples de fácil e mostra como estado e entrelaçamento geram complexidade."
-              }
-            ]
-          },
-          {
-            "id": "cc-engsoftware-7",
-            "t": "Depuração e concorrência",
-            "d": "Reproduzir, localizar e corrigir bugs de forma sistemática. Depois, concorrência com promises, exclusão mútua, callbacks, interfaces gráficas e troca de mensagens em rede.",
-            "onde": "MIT 6.1020, leituras 13–18 (Debugging, Concurrency, Promises, Mutual Exclusion, Callbacks & Graphical User Interfaces, Message-Passing & Networking); Code Complete, cap. 23 (Debugging); The Pragmatic Programmer, cap. Concurrency",
-            "fazer": "Problem Set 4: Memory Scramble do 6.1020"
-          },
-          {
-            "id": "cc-engsoftware-8",
-            "t": "Refatoração",
-            "d": "Mudar a estrutura sem mudar o comportamento, em passos pequenos e protegidos por testes. Reconhecer cheiros de código e aplicar o catálogo de refatorações.",
-            "onde": "Fowler, Refactoring, cap. 1–4 e o catálogo de refatorações; Code Complete, cap. 24 (Refactoring); The Pragmatic Programmer, cap. Bend, or Break",
-            "fazer": "Refazer o exemplo do cap. 1 de Fowler a partir do código inicial e conferir cada passo com os testes",
-            "comp": [
-              {
-                "tipo": "post",
-                "t": "Things You Should Never Do, Part I",
-                "a": "Joel Spolsky",
-                "ano": 2000,
-                "url": "https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/",
-                "nota": "Caso contra reescrever do zero um sistema que funciona, em vez de melhorá-lo aos poucos."
-              }
-            ]
-          },
-          {
-            "id": "cc-engsoftware-9",
-            "t": "Arquitetura e projeto orientado ao domínio",
-            "d": "Características arquiteturais, componentes e estilos de arquitetura com seus trade-offs. Linguagem ubíqua, entidades, objetos de valor, agregados e contextos delimitados.",
-            "onde": "Richards e Ford, Fundamentals of Software Architecture (características arquiteturais, componentes e o catálogo de estilos); Evans, Domain-Driven Design, partes I, II e IV (cap. 1–7 e 14–16)",
-            "fazer": "Architecture Katas de Richards e Ford, em grupo",
-            "comp": [
-              {
-                "tipo": "palestra",
-                "t": "Tackling Complexity in the Heart of Software",
-                "a": "Eric Evans",
-                "url": "https://www.youtube.com/watch?v=dnUFEg68ESM",
-                "nota": "O autor de Domain-Driven Design revisita as ideias centrais do livro."
-              }
-            ]
-          },
-          {
-            "id": "cc-engsoftware-10",
-            "t": "Projetos e equipes",
-            "d": "Por que adicionar pessoas a um projeto atrasado o atrasa mais, integridade conceitual, estimativas e a diferença entre complexidade essencial e acidental.",
-            "onde": "Brooks, The Mythical Man-Month, ed. de aniversário, cap. 1–5 e 16 (No Silver Bullet); The Pragmatic Programmer, cap. Before the Project e Pragmatic Projects",
-            "fazer": "Projeto Star Battle do 6.1020, com contrato de equipe e iterações",
-            "comp": [
-              {
-                "tipo": "artigo",
-                "t": "No Silver Bullet: Essence and Accidents of Software Engineering",
-                "a": "Frederick Brooks",
-                "ano": 1986,
-                "url": "https://www.cs.unc.edu/techreports/86-020.pdf",
-                "nota": "Separa a dificuldade essencial do software da acidental e duvida de ganhos de produtividade de uma ordem de grandeza."
-              }
-            ]
-          }
-        ],
-        "fontes": [
-          {
-            "t": "6.1020 Software Construction",
-            "a": "MIT",
-            "livre": true,
-            "url": "https://web.mit.edu/6.102/www/sp26/",
-            "nota": "Primavera de 2026, em TypeScript. 19 leituras com exercícios, cinco problem sets e um projeto em equipe.",
-            "tipo": "aulas"
-          },
-          {
-            "t": "The Pragmatic Programmer",
-            "a": "David Thomas e Andrew Hunt",
-            "url": "https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/",
-            "nota": "2ª ed. (20 anos). Organizado em tópicos curtos com exercícios.",
-            "tipo": "site"
-          },
-          {
-            "t": "Refactoring: Improving the Design of Existing Code",
-            "a": "Martin Fowler",
-            "isbn": "9780134757599",
-            "nota": "2ª ed., com exemplos em JavaScript.",
-            "tipo": "livro"
-          },
-          {
-            "t": "Design Patterns: Elements of Reusable Object-Oriented Software",
-            "a": "Gamma, Helm, Johnson e Vlissides",
-            "isbn": "9780201633610",
-            "tipo": "livro"
-          },
-          {
-            "t": "Fundamentals of Software Architecture",
-            "a": "Mark Richards e Neal Ford",
-            "isbn": "9781492043454",
-            "tipo": "livro"
-          }
-        ],
-        "base": [
-          "https://web.mit.edu/6.102/www/sp26/",
-          "https://web.mit.edu/6.102/www/sp26/psets/ps0/",
-          "https://web.mit.edu/6.102/www/sp26/psets/ps4/",
-          "https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/",
-          "https://martinfowler.com/books/refactoring.html",
-          "https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610",
-          "https://www.informit.com/store/domain-driven-design-tackling-complexity-in-the-heart-9780321125217",
-          "https://www.informit.com/store/mythical-man-month-essays-on-software-engineering-anniversary-9780201835953",
-          "https://openlibrary.org/isbn/9780735619678.json",
-          "https://fundamentalsofsoftwarearchitecture.com/"
-        ]
       }
     ]
   },
   {
     "id": "mat",
     "nome": "Matemática",
-    "resumo": "Da base escolar à graduação, com probabilidade, estatística e processos estocásticos cedo, para chegar ao que finanças quantitativas usa.",
+    "resumo": "Da base escolar à graduação, com geometria pelos axiomas, EDP, análise no Rⁿ e teoria da medida, e com probabilidade, estatística e processos estocásticos cedo, para chegar ao que finanças quantitativas usa.",
     "consultados": "USP (IME), IMPA, MIT (Course 18 e OCW), Cambridge (Mathematical Tripos) e os pré-requisitos dos mestrados em finanças quantitativas de Berkeley, CMU e Baruch.",
     "topicos": [
       {
@@ -3855,7 +5093,8 @@ window.TRILHAS = [
             "t": "Fundamentos de Matemática Elementar",
             "a": "Gelson Iezzi e outros",
             "nota": "Volumes 1, 2, 3, 6 e 7. Bibliografia da USP (MAT0101).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Precalculus 2e",
@@ -3871,7 +5110,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://portaldaobmep.impa.br/index.php/site/index?a=3",
             "livre": true,
-            "nota": "Videoaulas em português por ano do ensino médio, com exercícios resolvidos em vídeo e cadernos de exercícios."
+            "nota": "Videoaulas em português por ano do ensino médio, com exercícios resolvidos em vídeo e cadernos de exercícios.",
+            "lingua": "pt"
           },
           {
             "t": "Functions and Graphs",
@@ -3892,7 +5132,8 @@ window.TRILHAS = [
             "a": "Universo Narrado",
             "tipo": "aulas",
             "url": "https://universonarrado.com.br/cursos/licoes-de-matematica",
-            "nota": "Curso pago em português, do zero ao nível dos vestibulares militares. Faça os exercícios do passo primeiro e veja só os módulos em que travar."
+            "nota": "Curso pago em português, do zero ao nível dos vestibulares militares. Faça os exercícios do passo primeiro e veja só os módulos em que travar.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -4135,16 +5376,218 @@ window.TRILHAS = [
         ]
       },
       {
+        "id": "mat-geometria",
+        "titulo": "Geometria euclidiana plana e espacial",
+        "resumo": "Geometria pelos axiomas, de Euclides a Hilbert: congruência, geometria neutra e a independência do quinto postulado, círculo, semelhança, áreas, construções com régua e compasso, e depois retas e planos no espaço, poliedros e volumes. Usa o que se aprende em Lógica, conjuntos e demonstrações.",
+        "passos": [
+          {
+            "id": "mat-geometria-1",
+            "t": "Os Elementos de Euclides e o método axiomático",
+            "d": "Euclides parte de definições, postulados e noções comuns e deduz tudo o mais. Ler as primeiras proposições mostra o método e também suas lacunas, que Hilbert preencheu no fim do século XIX.",
+            "onde": "Toscano, seção 1; Euclides, Livro I, definições, postulados e Proposição I.1; USP MAT0230",
+            "fazer": "Seguir a prova da Proposição I.1 de Euclides e apontar o passo que nenhum postulado justifica, a existência do ponto em que os dois círculos se cortam",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Euclid: The Game",
+                "a": "Kasper Peulen",
+                "url": "https://www.euclidthegame.com/",
+                "nota": "Construções de Euclides no navegador, em 25 níveis. O nível 1 é a Proposição I.1."
+              }
+            ]
+          },
+          {
+            "id": "mat-geometria-2",
+            "t": "Axiomas de incidência, ordem e congruência",
+            "d": "Os axiomas de Hilbert dizem o que se supõe sobre pontos, retas, estar entre e congruência. Modelos pequenos, como as geometrias finitas, mostram o que cada axioma garante e o que não garante.",
+            "onde": "Toscano, seções 2 a 6; USP MAT0230; PROFMAT MA13, itens 1 e 2",
+            "fazer": "Problemas 6, 10, 38 e 41 das notas de Toscano",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Foundations of Geometry",
+                "a": "David Hilbert",
+                "url": "https://www.gutenberg.org/ebooks/17384",
+                "nota": "Tradução de E. J. Townsend (Open Court, 1902), no Project Gutenberg. Hilbert organiza os axiomas em cinco grupos."
+              }
+            ]
+          },
+          {
+            "id": "mat-geometria-3",
+            "t": "Geometria neutra",
+            "d": "O que se prova sem o postulado das paralelas: teorema do ângulo externo, existência de perpendiculares, caso LAA, ponto médio e bissetriz. Legendre mostrou nesse quadro que a soma dos ângulos de um triângulo não passa de dois retos.",
+            "onde": "Toscano, seção 7; Euclides, Proposições I.16, I.27 e I.28; PROFMAT MA13, item 3",
+            "fazer": "Problemas 44, 46 e 47 das notas de Toscano"
+          },
+          {
+            "id": "mat-geometria-4",
+            "t": "O quinto postulado e sua independência",
+            "d": "Durante séculos tentou-se provar o postulado das paralelas a partir dos outros. O plano de Poincaré satisfaz os demais axiomas e tem infinitas paralelas por um ponto, então o postulado não decorre deles. As geometrias que nascem daí estão em Geometrias não euclidianas: esférica e hiperbólica.",
+            "onde": "Toscano, seção 8 e seção 3, Plano de Poincaré; Euclides, Postulado 5 e Proposição I.29; USP MAT0230",
+            "fazer": "Problemas 4 e 5 das notas de Toscano, no plano de Poincaré",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Euclid's Elements, Book I, Postulate 5",
+                "a": "D. E. Joyce (Clark University)",
+                "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/post5.html",
+                "nota": "O postulado com o comentário de Joyce sobre as tentativas de prova e sobre Bolyai, Lobachevsky e Gauss."
+              }
+            ]
+          },
+          {
+            "id": "mat-geometria-5",
+            "t": "Paralelas, quadriláteros, círculo e pontos notáveis",
+            "d": "Com o postulado das paralelas vêm a soma dos ângulos igual a dois retos, os paralelogramos e os ângulos no círculo. Lugares geométricos explicam por que as mediatrizes de um triângulo se encontram num ponto, e o mesmo vale para as bissetrizes.",
+            "onde": "PROFMAT MA13, itens 3 a 7; Cadar e Dutenhefner, Encontro 6; Euclides, Proposição III.22; PIC OBMEP, Geometria, aulas 38 a 48",
+            "fazer": "Provar a Proposição III.22 de Euclides e a recíproca: um quadrilátero convexo com ângulos opostos suplementares é inscritível",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "GeoGebra Geometria",
+                "a": "GeoGebra",
+                "url": "https://www.geogebra.org/geometry",
+                "nota": "Aplicativo gratuito de construção geométrica no navegador, bom para testar uma conjectura antes de prová-la."
+              }
+            ]
+          },
+          {
+            "id": "mat-geometria-6",
+            "t": "Semelhança, Tales, Ceva e Menelaus",
+            "d": "Retas paralelas cortam lados em partes proporcionais, e daí saem a semelhança de triângulos e a potência de ponto. Ceva e Menelaus decidem quando três cevianas concorrem e quando três pontos são colineares.",
+            "onde": "PROFMAT MA13, itens 8 a 11; Euclides, Proposição VI.2; PIC OBMEP, Geometria, aulas 58, 63 e 66",
+            "fazer": "Provar os teoremas de Ceva e Menelaus por áreas e comparar com as provas das aulas 63 e 66 do PIC OBMEP"
+          },
+          {
+            "id": "mat-geometria-7",
+            "t": "Áreas, Pitágoras e trigonometria",
+            "d": "Área como medida aditiva invariante por congruência, das figuras retilíneas ao círculo. O teorema de Pitágoras sai por áreas, como em Euclides, e as leis dos senos e dos cossenos o generalizam.",
+            "onde": "PROFMAT MA13, itens 12 a 14; Cadar e Dutenhefner, Encontro 7 e seção 8.2; Euclides, Proposição I.47; USP MAT0240",
+            "fazer": "Exercícios de revisão da seção 7.8 de Cadar e Dutenhefner"
+          },
+          {
+            "id": "mat-geometria-8",
+            "t": "Construções com régua e compasso",
+            "d": "Construir é provar que um objeto existe usando só régua sem marcas e compasso. Mediatriz, bissetriz, paralelas, tangentes e polígonos regulares, até o pentágono de Euclides.",
+            "onde": "Toscano, seção 9; Euclides, Proposição IV.11; USP MAT0230",
+            "fazer": "Níveis 1 a 25 de Euclid: The Game, até o pentágono regular"
+          },
+          {
+            "id": "mat-geometria-9",
+            "t": "Retas e planos no espaço",
+            "d": "Posições relativas de retas e planos, paralelismo e perpendicularismo, projeções, distâncias e ângulos diedros, usados depois para medir sólidos.",
+            "onde": "PROFMAT MA13, itens 15 a 17; Carvalho, Introdução à Geometria Espacial; USP MAT0240",
+            "fazer": "Provar que, se uma reta é perpendicular a duas retas concorrentes de um plano, ela é perpendicular a todas as retas desse plano"
+          },
+          {
+            "id": "mat-geometria-10",
+            "t": "Poliedros, a relação de Euler e volumes",
+            "d": "Prismas, pirâmides, cilindros, cones e esferas, e o volume pelo princípio de Cavalieri. A relação V − A + F = 2 limita os poliedros regulares a cinco.",
+            "onde": "PROFMAT MA13, itens 18 a 23; Euclides, Proposições XII.10 e XIII.18; USP MAT0240",
+            "fazer": "Conferir V − A + F = 2 nos cinco poliedros regulares e usar a relação para provar que não há um sexto",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Twenty-one Proofs of Euler's Formula",
+                "a": "David Eppstein",
+                "url": "https://www.ics.uci.edu/~eppstein/junkyard/euler/",
+                "nota": "Vinte e uma provas diferentes da relação de Euler, de várias áreas da matemática."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAT0230",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAT0240",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAT0310",
+          "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=45&codcur=45024&codhab=4&tipo=N",
+          "https://www.ffp.uerj.br/profmat/wp-content/uploads/2023/08/M13-Geometria.pdf",
+          "https://www.ime.usp.br/~toscano/disc/2025/geometria.pdf",
+          "https://www.obmep.org.br/docs/Geometria.pdf",
+          "https://www.youtube.com/playlist?list=PLrVGp617x0hBHejKI2bi6dgYjUa0gWduF",
+          "https://mathcs.clarku.edu/~djoyce/java/elements/elements.html"
+        ],
+        "fontes": [
+          {
+            "t": "Geometria Euclidiana Plana",
+            "a": "João Lucas Marques Barbosa",
+            "tipo": "livro",
+            "isbn": "9788583372639",
+            "url": "https://loja.sbm.org.br/geometria-euclidiana-plana.html",
+            "nota": "12ª ed. (SBM). Constrói a geometria plana por axiomas de incidência, ordem e medição de segmentos e ângulos.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Geometria",
+            "a": "Antonio Caminha Muniz Neto",
+            "tipo": "livro",
+            "isbn": "9788583371854",
+            "url": "https://loja.sbm.org.br/geometria.html",
+            "nota": "2ª ed. (SBM, Coleção PROFMAT). Plana e espacial; é o texto da disciplina MA13 do PROFMAT, cujos itens os passos citam.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Introdução à Geometria Espacial",
+            "a": "Paulo Cezar Pinto Carvalho",
+            "tipo": "livro",
+            "isbn": "9788583372653",
+            "url": "https://loja.sbm.org.br/introduc-o-a-geometria-espacial.html",
+            "nota": "5ª ed. (SBM). Paralelismo, perpendicularismo, projeções, distâncias e sólidos.",
+            "lingua": "pt"
+          },
+          {
+            "tipo": "texto",
+            "t": "Notas de aula de MAT0230",
+            "a": "Severino Toscano do Rego Melo (IME-USP)",
+            "livre": true,
+            "url": "https://www.ime.usp.br/~toscano/disc/2025/geometria.pdf",
+            "nota": "Notas de 2025 da disciplina da licenciatura da USP: axiomas de Hilbert, modelos, geometria neutra, quinto postulado e construções.",
+            "lingua": "pt"
+          },
+          {
+            "tipo": "site",
+            "t": "Euclid's Elements",
+            "a": "D. E. Joyce (Clark University)",
+            "livre": true,
+            "url": "https://mathcs.clarku.edu/~djoyce/java/elements/elements.html",
+            "nota": "Os treze livros em inglês, proposição por proposição, com figuras e comentários."
+          },
+          {
+            "tipo": "livro",
+            "t": "Encontros de Geometria – Parte 1",
+            "a": "Luciana Cadar e Francisco Dutenhefner",
+            "isbn": "9788524403965",
+            "livre": true,
+            "url": "https://www.obmep.org.br/docs/Geometria.pdf",
+            "nota": "Apostila da OBMEP (IMPA, 2015), gratuita no site da OBMEP.",
+            "lingua": "pt"
+          },
+          {
+            "tipo": "aulas",
+            "t": "Geometria",
+            "a": "Programa de Iniciação Científica da OBMEP",
+            "livre": true,
+            "url": "https://www.youtube.com/playlist?list=PLrVGp617x0hBHejKI2bi6dgYjUa0gWduF",
+            "nota": "70 aulas curtas, de segmentos e ângulos até Ceva, Menelaus e a reta de Simson.",
+            "lingua": "pt"
+          }
+        ]
+      },
+      {
         "id": "mat-calc1",
         "titulo": "Cálculo de uma variável",
         "resumo": "Limites, derivadas, integrais, séries.",
+        "requer": [
+          "mat-elementar"
+        ],
         "fontes": [
           {
             "t": "Um Curso de Cálculo, vol. 1",
             "a": "Hamilton Guidorizzi",
             "isbn": "9788521612599",
             "nota": "5ª ed. USP (MAT2453).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Calculus",
@@ -4190,7 +5633,8 @@ window.TRILHAS = [
             "a": "Felipe Guisoli e Prof. Engenheiro (Universo Narrado)",
             "tipo": "aulas",
             "url": "https://universonarrado.com.br/livros/licoes-de-calculo",
-            "nota": "Curso pago em português, com livro (2ª ed.) e resoluções em vídeo. Cobre limites, derivadas e integrais; para convergência de séries, use o MIT ou o Strang."
+            "nota": "Curso pago em português, com livro (2ª ed.) e resoluções em vídeo. Cobre limites, derivadas e integrais; para convergência de séries, use o MIT ou o Strang.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -4300,7 +5744,8 @@ window.TRILHAS = [
             "a": "Boldrini e outros",
             "isbn": "9788529402024",
             "nota": "3ª ed. USP (MAT3211).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Essence of linear algebra",
@@ -4429,7 +5874,8 @@ window.TRILHAS = [
             "t": "Um Curso de Cálculo, vols. 2 e 3",
             "a": "Hamilton Guidorizzi",
             "nota": "USP (MAT2454 e MAT0205).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "MIT 18.02SC",
@@ -4542,7 +5988,7 @@ window.TRILHAS = [
           {
             "id": "mat-calc2-9",
             "t": "Fluxo, divergência e teorema de Stokes",
-            "d": "Integrais de superfície, divergente e o teorema de Gauss, rotacional e o teorema de Stokes.",
+            "d": "Integrais de superfície, divergente e o teorema de Gauss, rotacional e o teorema de Stokes. As demonstrações e a versão geral com formas diferenciais estão em Análise no Rⁿ e em variedades.",
             "onde": "MIT 18.02SC, unidade 4, partes B e C; Strang, Calculus, seções 15.4 a 15.6; MAT2455, itens 4 a 7",
             "fazer": "Exam 4 e Final Exam do MIT 18.02SC",
             "comp": [
@@ -4698,9 +6144,216 @@ window.TRILHAS = [
         ]
       },
       {
+        "id": "mat-edp",
+        "titulo": "Equações diferenciais parciais",
+        "resumo": "Transporte, onda, calor e Laplace: características, separação de variáveis, séries e transformada de Fourier, funções de Green e a equação de Black-Scholes levada à do calor. Pressupõe Equações diferenciais ordinárias e Cálculo de várias variáveis.",
+        "recomenda": [
+          "mat-analise"
+        ],
+        "passos": [
+          {
+            "id": "mat-edp-1",
+            "t": "Equação de transporte e características",
+            "d": "Uma EDP linear de primeira ordem vira uma EDO ao longo de curvas, as características. Por ser o caso mais simples, mostra bem como o dado inicial determina a solução.",
+            "onde": "Strauss, seções 1.1 e 1.2; Iório, caps. 1 e 2; USP MAP0413, item 8",
+            "fazer": "Exercícios 3, 6, 7 e 9 da seção 1.2 de Strauss",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "But what is a partial differential equation?",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=ly4S0oi3Yz8",
+                "nota": "Apresenta a equação do calor e o que muda quando a função depende de espaço e tempo."
+              }
+            ]
+          },
+          {
+            "id": "mat-edp-2",
+            "t": "Modelos, condições de contorno e boa colocação",
+            "d": "De onde vêm as equações da corda, da difusão e do potencial, que condições iniciais e de contorno cada uma pede e quando um problema é bem posto. A classificação em hiperbólicas, parabólicas e elípticas organiza o resto do tópico.",
+            "onde": "Strauss, seções 1.3 a 1.6; Iório, cap. 4; USP MAP0413, itens 1 e 7",
+            "fazer": "Exercícios 2, 4 e 9 da seção 1.3, 1 e 2 da seção 1.5 e 2 e 4 da seção 1.6 de Strauss"
+          },
+          {
+            "id": "mat-edp-3",
+            "t": "Equação da onda: d'Alembert e energia",
+            "d": "Na reta, a solução da onda é a soma de duas ondas que viajam em sentidos opostos. Daí saem o domínio de dependência, a velocidade finita de propagação e a conservação da energia.",
+            "onde": "Strauss, seções 2.1 e 2.2; Iório, cap. 5; Figueiredo, cap. 5, seções 7 e 8; Lebl, seções 4.7 e 4.8; USP MAP0413, item 2",
+            "fazer": "Exercícios 2 e 4 da seção 2.1 de Strauss",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Onda em Corda",
+                "a": "PhET (Universidade do Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/wave-on-a-string",
+                "nota": "Simulação de uma corda com extremidade fixa, solta ou sem fim, em pulsos ou oscilação contínua."
+              }
+            ]
+          },
+          {
+            "id": "mat-edp-4",
+            "t": "Equação do calor: princípio do máximo e solução fundamental",
+            "d": "O calor espalha e suaviza: o máximo fica no dado inicial ou na fronteira, o que dá unicidade. Na reta inteira, a solução é a convolução do dado inicial com o núcleo gaussiano.",
+            "onde": "Strauss, seções 2.3 a 2.5; Iório, cap. 9; IMPA, Equações Diferenciais Parciais, aula 11",
+            "fazer": "Exercícios 1, 4 e 5 da seção 2.3 e 1, 3, 6 e 9 da seção 2.4 de Strauss",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Solving the heat equation",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=ToIXSwZ1pJU",
+                "nota": "Resolve a equação do calor numa barra somando ondas cosseno que decaem com o tempo."
+              }
+            ]
+          },
+          {
+            "id": "mat-edp-5",
+            "t": "Reflexões e fontes: o princípio de Duhamel",
+            "d": "Na semirreta, a extensão ímpar ou par do dado inicial resolve a condição de contorno. Com uma fonte externa, o princípio de Duhamel soma as respostas a impulsos ao longo do tempo.",
+            "onde": "Strauss, cap. 3; Figueiredo, cap. 4, seção 4, e cap. 6, seção 8",
+            "fazer": "Resolver o calor na semirreta x > 0 com u(0, t) = 0 pela extensão ímpar e conferir que a fórmula obtida zera em x = 0 para todo t"
+          },
+          {
+            "id": "mat-edp-6",
+            "t": "Separação de variáveis",
+            "d": "Em intervalo limitado, procurar soluções da forma X(x)T(t) leva a um problema de autovalores. Dirichlet, Neumann e Robin dão autofunções diferentes, e a solução geral é a série delas.",
+            "onde": "Strauss, seções 4.1 a 4.3; Iório, cap. 6; Figueiredo, cap. 4, seções 1 a 3; Lebl, seção 4.6; USP MAP0413, item 4",
+            "fazer": "Exercícios 1, 2, 3 e 6 da seção 4.1 e 1, 2 e 3 da seção 4.2 de Strauss"
+          },
+          {
+            "id": "mat-edp-7",
+            "t": "Séries de Fourier e sua convergência",
+            "d": "Quando a série de Fourier converge, e em que sentido: pontual, uniforme ou em média quadrática. O tópico Equações diferenciais ordinárias apresenta as séries; aqui entram ortogonalidade, completude e o fenômeno de Gibbs.",
+            "onde": "Strauss, seções 5.1 a 5.6; Iório, cap. 7; Figueiredo, caps. 2 e 3",
+            "fazer": "Exercícios 1, 3, 11 e 16 da seção 5.4 e 1, 2, 11 e 13 da seção 5.5 de Strauss",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Théorie analytique de la chaleur",
+                "a": "Joseph Fourier",
+                "ano": 1822,
+                "url": "https://archive.org/details/thorieanalytiq00four",
+                "nota": "Edição original (Paris, Didot), digitalizada pela Universidade de Toronto. Fourier usa séries trigonométricas para resolver a condução do calor."
+              }
+            ]
+          },
+          {
+            "id": "mat-edp-8",
+            "t": "Equação de Laplace, funções harmônicas e Green",
+            "d": "Funções harmônicas satisfazem a propriedade da média e o princípio do máximo. As identidades de Green dão unicidade e levam à função de Green, que resolve o problema de Dirichlet no semiplano e na bola.",
+            "onde": "Strauss, seções 6.1, 6.2 e 7.1 a 7.4; Iório, caps. 8, 11 e 12; Lebl, seções 4.9 e 4.10; IMPA, Equações Diferenciais Parciais, aulas 05, 06 e 08; USP MAP0413, item 3",
+            "fazer": "Exercícios 1, 2, 4 e 10 da seção 6.1 e 1 e 2 da seção 7.3 de Strauss",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 18: The Laplace Operator (Discrete Differential Geometry)",
+                "a": "Keenan Crane (Carnegie Mellon)",
+                "url": "https://www.youtube.com/watch?v=oEq9ROl9Umk",
+                "nota": "Aula sobre o laplaciano no curso de geometria diferencial discreta da Carnegie Mellon."
+              }
+            ]
+          },
+          {
+            "id": "mat-edp-9",
+            "t": "Transformada de Fourier",
+            "d": "Na reta inteira, a série dá lugar à transformada, que troca derivada por multiplicação. Com ela, as equações do calor e da onda viram EDOs para cada frequência.",
+            "onde": "Strauss, cap. 12; Iório, cap. 10; Figueiredo, cap. 6, seções 1 a 7; USP MAP0413, item 5",
+            "fazer": "Aplicar a transformada de Fourier em x a u_t = k u_xx na reta e chegar ao núcleo gaussiano da seção 2.4 de Strauss"
+          },
+          {
+            "id": "mat-edp-10",
+            "t": "Black-Scholes como equação do calor",
+            "d": "Uma troca de variáveis leva a EDP de Black-Scholes à equação do calor, e a fórmula da call sai da solução fundamental. Diferenças finitas resolvem os casos sem fórmula. Retoma Matemática financeira quantitativa e Cálculo estocástico pelo lado das EDPs.",
+            "onde": "Wilmott, Howison e Dewynne, caps. 3 e 4 e seções 5.2 a 5.4 e 8.2 a 8.7; Iório, apêndice A",
+            "fazer": "Programar os esquemas explícito e de Crank-Nicolson para a equação do calor e comparar o preço de uma call europeia com a fórmula fechada",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Pricing of Options and Corporate Liabilities",
+                "a": "Fischer Black e Myron Scholes",
+                "ano": 1973,
+                "url": "https://doi.org/10.1086/260062",
+                "nota": "O artigo original. A equação diferencial do preço da opção e a fórmula fechada estão nele."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAP0413",
+          "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=45&codcur=45031&codhab=0&tipo=N",
+          "https://www.maths.cam.ac.uk/undergrad/course/schedules.pdf",
+          "https://ocw.mit.edu/courses/18-303-linear-partial-differential-equations-analysis-and-numerics-fall-2014/",
+          "https://ocw.mit.edu/courses/18-152-introduction-to-partial-differential-equations-fall-2011/",
+          "https://math.berkeley.edu/~tim.laux/126spring19.html",
+          "https://sites.math.rutgers.edu/~yzhuang/rci/math/423-s-26-syllabus.html",
+          "https://www.math.utoronto.ca/almut/MAT351/MAT351-2017.html",
+          "https://impa.br/books/edp-um-curso-de-graduacao/",
+          "https://impa.br/books/analise-de-fourier-e-equacoes-diferenciais-parciais/",
+          "https://www.jirka.org/diffyqs/html/diffyqs.html",
+          "https://assets.cambridge.org/97805214/97893/toc/9780521497893_toc.pdf",
+          "https://mfe.haas.berkeley.edu/admissions/prerequisites",
+          "https://mfe.baruch.cuny.edu/mth-9821/"
+        ],
+        "fontes": [
+          {
+            "tipo": "livro",
+            "t": "Partial Differential Equations: An Introduction",
+            "a": "Walter A. Strauss",
+            "isbn": "9780470054567",
+            "nota": "2ª ed. (Wiley). Texto de Berkeley Math 126 em 2019; o mestrado em engenharia financeira de Berkeley cita Math 126 como exemplo de curso de EDP. Os exercícios dos passos são os da lista de Rutgers Math 423."
+          },
+          {
+            "tipo": "livro",
+            "t": "EDP: Um Curso de Graduação",
+            "a": "Valéria de Magalhães Iório",
+            "isbn": "9788524405525",
+            "url": "https://impa.br/books/edp-um-curso-de-graduacao/",
+            "nota": "5ª ed. (IMPA, 2026). Bibliografia da USP MAP0413; o apêndice traz diferenças finitas.",
+            "lingua": "pt"
+          },
+          {
+            "tipo": "livro",
+            "t": "Análise de Fourier e Equações Diferenciais Parciais",
+            "a": "Djairo Guedes de Figueiredo",
+            "isbn": "9788524404283",
+            "url": "https://impa.br/books/analise-de-fourier-e-equacoes-diferenciais-parciais/",
+            "nota": "5ª ed. (IMPA, 2018). Mais detalhado na convergência das séries de Fourier e na transformada.",
+            "lingua": "pt"
+          },
+          {
+            "tipo": "livro",
+            "t": "Notes on Diffy Qs: Differential Equations for Engineers",
+            "a": "Jiří Lebl",
+            "isbn": "9781706230236",
+            "livre": true,
+            "url": "https://www.jirka.org/diffyqs/",
+            "nota": "Livro aberto (OER). O cap. 4 cobre Fourier, separação de variáveis, onda, calor e Laplace no disco."
+          },
+          {
+            "tipo": "livro",
+            "t": "The Mathematics of Financial Derivatives: A Student Introduction",
+            "a": "Paul Wilmott, Sam Howison e Jeff Dewynne",
+            "isbn": "9780521497893",
+            "nota": "Cambridge University Press. Trata Black-Scholes como EDP, da redução à equação do calor aos métodos numéricos."
+          },
+          {
+            "tipo": "aulas",
+            "t": "Programa de Mestrado: Equações Diferenciais Parciais",
+            "a": "Emanuel Carneiro (IMPA)",
+            "livre": true,
+            "url": "https://www.youtube.com/playlist?list=PLo4jXE-LdDTQZiRS7tEx-5hALcQFLthCS",
+            "nota": "25 aulas do mestrado do IMPA. Nível acima deste tópico: pede análise no Rn e medida. Serve para ir além.",
+            "lingua": "pt"
+          }
+        ]
+      },
+      {
         "id": "mat-prob",
         "titulo": "Probabilidade",
-        "resumo": "Espaços de probabilidade, variáveis aleatórias, distribuições, esperança, leis dos grandes números, teorema central do limite.",
+        "resumo": "Espaços de probabilidade, variáveis aleatórias, distribuições, esperança, leis dos grandes números, teorema central do limite. A versão com teoria da medida está em Medida e integração.",
+        "requer": [
+          "mat-calc2"
+        ],
         "fontes": [
           {
             "t": "Introduction to Probability",
@@ -4854,6 +6507,9 @@ window.TRILHAS = [
         "id": "mat-estat",
         "titulo": "Estatística",
         "resumo": "Estimação, intervalos de confiança, testes de hipótese, regressão.",
+        "recomenda": [
+          "mat-alglin1"
+        ],
         "fontes": [
           {
             "t": "All of Statistics",
@@ -4866,7 +6522,8 @@ window.TRILHAS = [
             "a": "Bussab e Morettin",
             "isbn": "9788547220228",
             "nota": "USP (MAE0121).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "MIT 18.650",
@@ -4990,13 +6647,20 @@ window.TRILHAS = [
         "id": "mat-analise",
         "titulo": "Análise real",
         "resumo": "Números reais, sequências, continuidade, derivada e integral com rigor. A USP faz antes de probabilidade; aqui vem depois, como no roteiro de finanças do MIT.",
+        "requer": [
+          "mat-provas"
+        ],
+        "recomenda": [
+          "mat-calc1"
+        ],
         "fontes": [
           {
             "t": "Análise Real, vol. 1",
             "a": "Elon Lages Lima",
             "isbn": "9788524400483",
             "nota": "USP (MAT0206) e IMPA.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Basic Analysis I",
@@ -5096,7 +6760,7 @@ window.TRILHAS = [
           {
             "id": "mat-analise-5",
             "t": "Limites de funções e continuidade",
-            "d": "Limite de funções por épsilon e delta e por sequências, noções topológicas na reta e funções contínuas.",
+            "d": "Limite de funções por épsilon e delta e por sequências, noções topológicas na reta e funções contínuas. A generalização a espaços métricos e topológicos está em Topologia e espaços métricos.",
             "onde": "MIT 18.100A, aulas 13 a 15; Lebl, cap. 3; Lima, caps. 5, 6 e 7",
             "fazer": "Assignment 7 do MIT 18.100A"
           },
@@ -5139,9 +6803,422 @@ window.TRILHAS = [
         ]
       },
       {
+        "id": "mat-rn",
+        "titulo": "Análise no Rⁿ e em variedades",
+        "resumo": "Derivada como transformação linear, teoremas da função inversa e implícita, integral de Riemann no Rⁿ com mudança de variáveis, superfícies (variedades) dentro do Rⁿ, formas diferenciais e o teorema de Stokes. Refaz com rigor Cálculo de várias variáveis e pressupõe Análise real.",
+        "requer": [
+          "mat-alglin1"
+        ],
+        "recomenda": [
+          "mat-calc2"
+        ],
+        "passos": [
+          {
+            "id": "mat-rn-1",
+            "t": "O espaço euclidiano Rⁿ",
+            "d": "Normas, bolas, abertos, fechados, compactos e conexos no Rⁿ, e a norma de uma transformação linear. Todas as normas do Rⁿ são equivalentes, e por isso a escolha de uma delas não muda limites nem continuidade. A teoria geral fica em Topologia e espaços métricos.",
+            "onde": "Lima, Curso de Análise vol. 2, cap. 1; Munkres, §1 a 4; Lebl, seção 8.2; MIT 18.101, aulas 1 e 2; USP MAT0311, itens 1 a 3",
+            "fazer": "Exercícios 1 a 4 do §4 de Munkres e exercícios 3, 4 e 5 da seção 8.2 de Lebl"
+          },
+          {
+            "id": "mat-rn-2",
+            "t": "A derivada como transformação linear",
+            "d": "A derivada de uma aplicação do Rⁿ no Rᵐ num ponto é a transformação linear que melhor a aproxima perto dele, e a matriz jacobiana a representa. Derivadas parciais contínuas garantem diferenciabilidade, mas a simples existência delas não. A regra da cadeia passa a ser composição de transformações lineares.",
+            "onde": "Lima, Curso de Análise vol. 2, seções 3.1 a 3.5 e 5.1 a 5.3; Munkres, §5 a 7; Lebl, seções 8.3 e 8.4; MIT 18.101, aulas 3 a 5; USP MAT0311, item 4",
+            "fazer": "Exercícios 2, 3, 4, 5 e 7 do §5 de Munkres",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Local linearity for a multivariable function",
+                "a": "Khan Academy",
+                "url": "https://www.youtube.com/watch?v=Vnga_psnCAo",
+                "nota": "Animação de uma transformação do plano que, vista bem de perto, parece linear. É a ideia por trás da matriz jacobiana."
+              }
+            ]
+          },
+          {
+            "id": "mat-rn-3",
+            "t": "Valor médio, derivadas de ordem superior e Taylor",
+            "d": "Para aplicações com valores no Rᵐ, a igualdade do valor médio deixa de valer, mas a desigualdade continua e basta para as estimativas. Derivadas segundas contínuas comutam (teorema de Schwarz), a fórmula de Taylor de ordem dois traz a matriz hessiana, e a hessiana classifica os pontos críticos.",
+            "onde": "Lima, Curso de Análise vol. 2, seções 3.7, 3.8, 5.4 e 5.5; Lebl, seções 8.4 e 8.6; MIT 18.101, aula 5; USP MAT0311, item 6",
+            "fazer": "Exercícios 2, 5 e 6 da seção 8.6 de Lebl"
+          },
+          {
+            "id": "mat-rn-4",
+            "t": "Teorema da função inversa",
+            "d": "Se a derivada de uma aplicação de classe C¹ é invertível num ponto, a aplicação tem inversa C¹ numa vizinhança dele. A demonstração usual sai do princípio da contração. O resultado é só local: a aplicação (x, y) ↦ (eˣ cos y, eˣ sen y) tem derivada invertível em todo ponto e não é injetora.",
+            "onde": "Lima, Curso de Análise vol. 2, seções 5.7 a 5.9; Munkres, §8; Lebl, seção 8.5; MIT 18.101, aulas 6 e 7; Cambridge IB Analysis II",
+            "fazer": "Exercícios 1 a 5 do §8 de Munkres e exercício 3 da seção 8.5 de Lebl",
+            "comp": [
+              {
+                "tipo": "post",
+                "t": "The inverse function theorem for everywhere differentiable maps",
+                "a": "Terence Tao",
+                "ano": 2011,
+                "url": "https://terrytao.wordpress.com/2011/09/12/the-inverse-function-theorem-for-everywhere-differentiable-maps/",
+                "nota": "Resume a prova usual pelo princípio da contração e mostra que a hipótese C¹ pode ser enfraquecida para diferenciável em todo ponto."
+              }
+            ]
+          },
+          {
+            "id": "mat-rn-5",
+            "t": "Funções implícitas e o teorema do posto",
+            "d": "O teorema da função implícita diz quando um sistema F(x, y) = 0 define y como função diferenciável de x, e sai do teorema da função inversa. As formas locais das imersões e das submersões, e o teorema do posto, dizem que perto de um ponto uma aplicação de posto constante se comporta como a sua derivada.",
+            "onde": "Lima, Curso de Análise vol. 2, seções 3.9 e 5.10 a 5.12; Munkres, §9; Lebl, seção 8.5; MIT 18.101, aula 30; USP MAT0311, item 5",
+            "fazer": "Exercícios 1, 5 e 10 da seção 8.5 de Lebl"
+          },
+          {
+            "id": "mat-rn-6",
+            "t": "Superfícies no Rⁿ e multiplicadores de Lagrange",
+            "d": "Uma superfície de dimensão k no Rⁿ, ou subvariedade, é um conjunto que perto de cada ponto é gráfico de uma aplicação diferenciável, imagem de uma parametrização ou conjunto de nível de um valor regular. As três descrições coincidem por causa dos teoremas do passo anterior. O espaço tangente dá a justificativa rigorosa dos multiplicadores de Lagrange vistos em Cálculo de várias variáveis.",
+            "onde": "Lima, Curso de Análise vol. 2, seções 3.10 e 5.13 a 5.15; Munkres, §23 e 24; Sjamaar, cap. 6; MIT 18.101, aulas 30 a 32; USP MAT0311, item 7",
+            "fazer": "Exercícios 13, 17 e 18 do cap. 6 de Sjamaar"
+          },
+          {
+            "id": "mat-rn-7",
+            "t": "Integral de Riemann no Rⁿ e o teorema de Fubini",
+            "d": "A integral sobre um retângulo se define por somas superiores e inferiores, como na reta. Uma função limitada é integrável se e só se seus pontos de descontinuidade formam um conjunto de medida nula, o critério de Lebesgue. Conjuntos de medida nula voltam no tópico seguinte, Medida e integração. O teorema de Fubini para a integral de Riemann justifica as integrais iteradas de Cálculo de várias variáveis.",
+            "onde": "Lima, Curso de Análise vol. 2, seções 6.1 a 6.5; Munkres, §10 a 14; Lebl, seções 10.1 a 10.5; MIT 18.101, aulas 8 a 11; USP MAT0321, item 1",
+            "fazer": "Exercícios 1, 3, 4 e 5 do §10 de Munkres e exercício 5 da seção 10.4 de Lebl"
+          },
+          {
+            "id": "mat-rn-8",
+            "t": "Mudança de variáveis",
+            "d": "Um difeomorfismo troca a integral de f sobre a imagem pela integral de f composta com ele, multiplicada pelo módulo do determinante jacobiano. Esse determinante mede quanto o difeomorfismo dilata volumes. A demonstração rigorosa decompõe o difeomorfismo em pedaços simples com partições da unidade.",
+            "onde": "Lima, Curso de Análise vol. 2, seções 6.6 e 7.4; Munkres, §16 a 20; Lebl, seção 10.7; MIT 18.101, aulas 14, 15 e 23; USP MAT0321, item 1",
+            "fazer": "Exercícios 2, 5 e 6 da seção 10.7 de Lebl",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "The determinant | Chapter 6, Essence of linear algebra",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=Ip3X9LOh2dk",
+                "nota": "O determinante como fator pelo qual uma transformação linear multiplica áreas e volumes."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Change of Variables in Multiple Integrals",
+                "a": "Peter D. Lax",
+                "ano": 1999,
+                "url": "https://doi.org/10.1080/00029890.1999.12005078",
+                "nota": "American Mathematical Monthly 106. Prova a fórmula em qualquer dimensão a partir do teorema fundamental do cálculo, para aplicações que são a identidade fora de uma bola."
+              },
+              {
+                "tipo": "texto",
+                "t": "Math 18.101 Supplementary Notes",
+                "a": "Victor Guillemin (MIT OpenCourseWare)",
+                "url": "https://ocw.mit.edu/courses/18-101-analysis-ii-fall-2005/resources/suppnotes/",
+                "nota": "Refaz a prova de Lax em linguagem de formas diferenciais, chega ao grau de uma aplicação e deduz dele o teorema do ponto fixo de Brouwer."
+              }
+            ]
+          },
+          {
+            "id": "mat-rn-9",
+            "t": "Formas diferenciais e derivada exterior",
+            "d": "Uma k-forma associa a cada ponto uma forma k-linear alternada, escrita com o produto exterior, como f dx∧dy. A derivada exterior d reúne gradiente, rotacional e divergente, satisfaz d∘d = 0 e comuta com o pullback por aplicações diferenciáveis. Uma forma é fechada se dω = 0 e exata se ω = dη; pelo lema de Poincaré, num aberto estrelado toda forma fechada é exata.",
+            "onde": "Lima, Curso de Análise vol. 2, seções 4.1, 4.6 e 7.1 a 7.3; Munkres, §26 a 32 e 39; Sjamaar, caps. 2 e 3; MIT 18.101, aulas 16 a 22 e 24; USP MAT0321, itens 2 e 4",
+            "fazer": "Exercícios 1, 7, 10 e 11 do cap. 2 e exercício 15 do cap. 3 de Sjamaar",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Differential forms and integration",
+                "a": "Terence Tao",
+                "url": "https://www.math.ucla.edu/~tao/preprints/forms.pdf",
+                "nota": "Dez páginas que separam a integral com sinal, que vira integral de formas, da integral sem sinal, que vira a integral de Lebesgue."
+              },
+              {
+                "tipo": "aula",
+                "t": "Programa de Mestrado: Análise Vetorial",
+                "a": "Cesar Camacho (IMPA)",
+                "url": "https://www.youtube.com/playlist?list=PLo4jXE-LdDTRAGOQ7aev42uwgDk_X61EE",
+                "nota": "19 aulas de 2014: formas alternadas e diferenciais, integrais de superfície, Stokes, lema de Poincaré e cohomologia de de Rham."
+              }
+            ]
+          },
+          {
+            "id": "mat-rn-10",
+            "t": "Integrais de superfície e o teorema de Stokes",
+            "d": "A integral de uma k-forma sobre uma superfície orientada de dimensão k se define por parametrizações e partições da unidade. O teorema de Stokes iguala a integral de dω sobre uma superfície compacta e orientada com bordo à integral de ω sobre o bordo. O teorema fundamental do cálculo e os teoremas de Green, Gauss e Stokes de Cálculo de várias variáveis são casos particulares.",
+            "onde": "Lima, Curso de Análise vol. 2, seções 7.4 a 7.8; Munkres, §33 a 38; Sjamaar, cap. 9; MIT 18.101, aulas 33 a 38; USP MAT0321, item 3",
+            "fazer": "Exercícios 5, 6, 7 e 10 do cap. 9 de Sjamaar",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The History of Stokes' Theorem",
+                "a": "Victor J. Katz",
+                "ano": 1979,
+                "url": "https://doi.org/10.1080/0025570X.1979.11976770",
+                "nota": "Mathematics Magazine 52. Segue os teoremas de Green, Gauss e Stokes desde a origem até a forma geral; o de Stokes saiu impresso pela primeira vez numa prova do Smith's Prize de Cambridge, em 1854."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAT0311",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAT0321",
+          "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=45&codcur=45031&codhab=0&tipo=N",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/ma.html",
+          "https://impa.br/wp-content/uploads/2024/03/Regulamento-da-pos-graduacao_2024.pdf",
+          "https://www.youtube.com/playlist?list=PLo4jXE-LdDTTZybTbYScgV8b4uY-W2wt2",
+          "https://www.youtube.com/playlist?list=PLo4jXE-LdDTSsHJaTw9MHWLfq7kURUhJs",
+          "https://www.maths.cam.ac.uk/undergrad/course/schedules.pdf",
+          "https://ocw.mit.edu/courses/18-101-analysis-ii-fall-2005/pages/assignments/",
+          "http://student.mit.edu/catalog/m18a.html",
+          "https://impa.br/books/curso-de-analise-vol-2/"
+        ],
+        "fontes": [
+          {
+            "tipo": "livro",
+            "t": "Curso de Análise, vol. 2",
+            "a": "Elon Lages Lima",
+            "isbn": "9788524404948",
+            "url": "https://impa.br/books/curso-de-analise-vol-2/",
+            "nota": "12ª ed. (IMPA, Projeto Euclides). Vai da topologia do Rⁿ ao teorema de Stokes; está na bibliografia da USP MAT0321 e das disciplinas do mestrado do IMPA.",
+            "lingua": "pt"
+          },
+          {
+            "tipo": "livro",
+            "t": "Análise Real, vol. 2: Funções de n Variáveis",
+            "a": "Elon Lages Lima",
+            "isbn": "9788524405662",
+            "url": "https://impa.br/books/analise-real-vol-2-funcoes-de-n-variaveis/",
+            "nota": "7ª ed. (IMPA). Versão curta, para um semestre, com os 170 exercícios resolvidos; formas diferenciais e Stokes estão no vol. 3, Análise Vetorial.",
+            "lingua": "pt"
+          },
+          {
+            "tipo": "livro",
+            "t": "Analysis on Manifolds",
+            "a": "James R. Munkres",
+            "isbn": "9780201315967",
+            "nota": "Livro-texto do MIT 18.101 e primeira referência da Unicamp MA720. Trata as variedades dentro do Rⁿ, como este tópico."
+          },
+          {
+            "tipo": "livro",
+            "t": "Basic Analysis II",
+            "a": "Jiří Lebl",
+            "livre": true,
+            "url": "https://www.jirka.org/ra/",
+            "nota": "Caps. 8 e 10: derivada, funções inversa e implícita, integral de Riemann no Rⁿ e mudança de variáveis. Não chega a formas diferenciais."
+          },
+          {
+            "tipo": "livro",
+            "t": "Manifolds and Differential Forms",
+            "a": "Reyer Sjamaar",
+            "livre": true,
+            "url": "https://pi.math.cornell.edu/~sjamaar/manifolds/manifold.pdf",
+            "nota": "Notas de Cornell, edição revista de 2017. Formas diferenciais primeiro no Rⁿ e depois em variedades, até Stokes, com muitos exercícios."
+          },
+          {
+            "tipo": "aulas",
+            "t": "18.101 Analysis II",
+            "a": "Victor Guillemin (MIT OpenCourseWare)",
+            "livre": true,
+            "url": "https://ocw.mit.edu/courses/18-101-analysis-ii-fall-2005/",
+            "nota": "Notas das 38 aulas de 2005, com listas diárias de exercícios tiradas de Munkres."
+          },
+          {
+            "tipo": "aulas",
+            "t": "Programa de Mestrado: Análise no Rn",
+            "a": "Elon Lages Lima (IMPA)",
+            "livre": true,
+            "url": "https://www.youtube.com/playlist?list=PLo4jXE-LdDTSadrRNyVDB8CU44InqabE0",
+            "nota": "26 aulas gravadas em 2010 da disciplina obrigatória do primeiro ano do mestrado do IMPA, dadas pelo autor dos livros.",
+            "lingua": "pt"
+          }
+        ]
+      },
+      {
+        "id": "mat-medida",
+        "titulo": "Medida e integração",
+        "resumo": "Medida de Lebesgue, σ-álgebras, funções mensuráveis, integral de Lebesgue e os teoremas de convergência, Fubini, espaços Lp e a probabilidade escrita como medida. Pressupõe Análise real e Análise no Rⁿ e em variedades.",
+        "recomenda": [
+          "mat-prob"
+        ],
+        "passos": [
+          {
+            "id": "mat-medida-1",
+            "t": "Por que a integral de Riemann não basta",
+            "d": "Revisão da integral de Riemann e de onde ela falha: há funções simples demais para serem integráveis, e o limite das integrais nem sempre é a integral do limite.",
+            "onde": "Axler, seções 1A e 1B; USP MAT0234, item 3",
+            "fazer": "Exercícios 1 a 5 da seção 1B de Axler",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Intégrale, Longueur, Aire",
+                "a": "Henri Lebesgue",
+                "ano": 1902,
+                "url": "https://doi.org/10.1007/BF02420592",
+                "nota": "A tese de Lebesgue, publicada nos Annali di Matematica Pura ed Applicata."
+              }
+            ]
+          },
+          {
+            "id": "mat-medida-2",
+            "t": "Medida exterior na reta",
+            "d": "A medida exterior dá tamanho a qualquer subconjunto da reta cobrindo-o por intervalos. Ela estende o comprimento, mas não é aditiva em todos os conjuntos, e isso obriga a escolher quais conjuntos medir.",
+            "onde": "Axler, seção 2A",
+            "fazer": "Exercícios 1, 2, 6 e 7 da seção 2A de Axler",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "245A, Notes 1: Lebesgue measure",
+                "a": "Terence Tao",
+                "ano": 2010,
+                "url": "https://terrytao.wordpress.com/2010/09/09/245a-notes-1-lebesgue-measure/",
+                "nota": "Notas do curso de pós-graduação da UCLA. Constrói a medida de Lebesgue a partir de caixas e da medida de Jordan."
+              }
+            ]
+          },
+          {
+            "id": "mat-medida-3",
+            "t": "σ-álgebras e funções mensuráveis",
+            "d": "Uma σ-álgebra fixa quais conjuntos têm medida, e os borelianos são a menor que contém os abertos. Funções mensuráveis são as que respeitam essa estrutura, e quase tudo o que aparece na prática é mensurável.",
+            "onde": "Axler, seção 2B; Fernandez, caps. 1 e 3; USP MAT0234, item 2",
+            "fazer": "Exercícios 3, 7, 8 e 9 da seção 2B de Axler"
+          },
+          {
+            "id": "mat-medida-4",
+            "t": "Medidas e a medida de Lebesgue",
+            "d": "Medida é uma função aditiva em uniões enumeráveis disjuntas. A medida exterior restrita aos conjuntos mensuráveis vira a medida de Lebesgue; o conjunto e a função de Cantor são os primeiros exemplos de comportamento inesperado.",
+            "onde": "Axler, seções 2C e 2D; Fernandez, cap. 2; USP MAT0234, item 1",
+            "fazer": "Exercícios 5, 6, 7 e 8 da seção 2D de Axler"
+          },
+          {
+            "id": "mat-medida-5",
+            "t": "Convergência de funções mensuráveis",
+            "d": "Convergência pontual, uniforme e quase uniforme. O teorema de Egorov diz que, em medida finita, pontual vira quase uniforme; o de Lusin diz que uma função mensurável é quase contínua.",
+            "onde": "Axler, seção 2E; USP MAT0234, item 7",
+            "fazer": "Exercícios 2, 3 e 5 da seção 2E de Axler",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "245A, Notes 4: Modes of convergence",
+                "a": "Terence Tao",
+                "ano": 2010,
+                "url": "https://terrytao.wordpress.com/2010/10/02/245a-notes-4-modes-of-convergence/",
+                "nota": "Compara os vários modos de convergência e as implicações entre eles."
+              }
+            ]
+          },
+          {
+            "id": "mat-medida-6",
+            "t": "Integral de Lebesgue e convergência monótona",
+            "d": "A integral começa pelas funções simples e chega às não negativas por supremo. O teorema da convergência monótona é a primeira ferramenta para trocar limite e integral.",
+            "onde": "Axler, seção 3A; Fernandez, cap. 4; USP MAT0234, item 2",
+            "fazer": "Exercícios 3, 5 e 9 da seção 3A de Axler",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "245A, Notes 2: The Lebesgue integral",
+                "a": "Terence Tao",
+                "ano": 2010,
+                "url": "https://terrytao.wordpress.com/2010/09/19/245a-notes-2-the-lebesgue-integral/",
+                "nota": "A integral de Lebesgue construída por funções simples, com os teoremas de convergência."
+              }
+            ]
+          },
+          {
+            "id": "mat-medida-7",
+            "t": "Convergência dominada e a integral de Riemann",
+            "d": "O lema de Fatou e o teorema da convergência dominada dizem quando o limite das integrais é a integral do limite. Toda função Riemann integrável é Lebesgue integrável, com a mesma integral.",
+            "onde": "Axler, seção 3B; Fernandez, seção 4.1; USP MAT0234, itens 2 a 4",
+            "fazer": "Exercícios 1, 5 e 7 da seção 3B de Axler"
+          },
+          {
+            "id": "mat-medida-8",
+            "t": "Medida produto, Tonelli e Fubini",
+            "d": "A medida no plano sai da medida na reta pelo produto. Tonelli e Fubini dizem quando uma integral dupla pode ser calculada como integrais iteradas, em qualquer ordem.",
+            "onde": "Axler, seções 5A a 5C; Fernandez, cap. 5; USP MAT0234, item 5",
+            "fazer": "Exercícios 3 e 4 da seção 5B de Axler"
+          },
+          {
+            "id": "mat-medida-9",
+            "t": "Espaços Lp",
+            "d": "Funções com potência p integrável formam um espaço vetorial normado completo. As desigualdades de Hölder e de Minkowski são as ferramentas básicas, e L2 é o espaço onde vivem as séries de Fourier e a variância.",
+            "onde": "Axler, seções 7A e 7B; Fernandez, seção 4.2; USP MAT0234, item 6",
+            "fazer": "Exercícios 2, 4 e 7 da seção 7A de Axler"
+          },
+          {
+            "id": "mat-medida-10",
+            "t": "Probabilidade como medida e Radon-Nikodym",
+            "d": "Um espaço de probabilidade é um espaço de medida de massa um, e esperança é integral. O teorema de Radon-Nikodym dá a densidade de uma medida em relação a outra, a base da troca de medida usada em Cálculo estocástico.",
+            "onde": "Axler, cap. 12 e seção 9B; Fernandez, cap. 6",
+            "fazer": "Exercícios 1, 3 e 6 do cap. 12 de Axler",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Sources of Kolmogorov's Grundbegriffe",
+                "a": "Glenn Shafer e Vladimir Vovk",
+                "ano": 2006,
+                "url": "https://doi.org/10.1214/088342305000000467",
+                "nota": "Como a axiomatização de Kolmogorov, de 1933, juntou probabilidade e teoria da medida, e quem veio antes dele."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAT0234",
+          "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=45&codcur=45031&codhab=0&tipo=N",
+          "https://impa.br/wp-content/uploads/2024/03/Regulamento-da-pos-graduacao_2024.pdf",
+          "https://www.maths.cam.ac.uk/undergrad/course/schedules.pdf",
+          "https://mfe.baruch.cuny.edu/mth-9831/",
+          "https://measure.axler.net/MIRA.pdf",
+          "https://impa.br/books/medida-e-integracao/"
+        ],
+        "fontes": [
+          {
+            "tipo": "livro",
+            "t": "Measure, Integration & Real Analysis",
+            "a": "Sheldon Axler",
+            "isbn": "9783030331429",
+            "livre": true,
+            "url": "https://measure.axler.net/",
+            "nota": "Springer, Graduate Texts in Mathematics 282, em acesso aberto. O cap. 12 trata probabilidade como medida."
+          },
+          {
+            "tipo": "livro",
+            "t": "Medida e Integração",
+            "a": "Pedro Jesus Fernandez",
+            "isbn": "9788524401053",
+            "url": "https://impa.br/books/medida-e-integracao/",
+            "nota": "2ª ed. (IMPA). Escrito para o mestrado, com vista a aplicações em probabilidade; traz medidas com sinal e Radon-Nikodym.",
+            "lingua": "pt"
+          },
+          {
+            "tipo": "livro",
+            "t": "The Elements of Integration and Lebesgue Measure",
+            "a": "Robert G. Bartle",
+            "isbn": "9780471042228",
+            "nota": "Wiley Classics Library. Livro curto, na bibliografia da USP MAT0234."
+          },
+          {
+            "tipo": "aulas",
+            "t": "Programa de Mestrado: Medida e Integração",
+            "a": "Claudio Landim (IMPA)",
+            "livre": true,
+            "url": "https://www.youtube.com/playlist?list=PLo4jXE-LdDTQeqe5Nx8BsAop6A6vkqvNS",
+            "nota": "24 aulas da disciplina obrigatória do primeiro ano do mestrado do IMPA.",
+            "lingua": "pt"
+          },
+          {
+            "tipo": "livro",
+            "t": "Probability with Martingales",
+            "a": "David Williams",
+            "isbn": "9780521406055",
+            "nota": "Cambridge University Press. A parte A monta espaços de medida e de probabilidade; o resto chega a martingais, ponte para Processos estocásticos."
+          }
+        ]
+      },
+      {
         "id": "mat-alglin2",
         "titulo": "Álgebra linear abstrata",
         "resumo": "Espaços vetoriais e transformações lineares com prova, formas canônicas, espaços com produto interno.",
+        "requer": [
+          "mat-provas"
+        ],
+        "recomenda": [
+          "mat-alglin1"
+        ],
         "fontes": [
           {
             "t": "Linear Algebra Done Right",
@@ -5157,7 +7234,8 @@ window.TRILHAS = [
             "a": "Elon Lages Lima",
             "isbn": "9788524400896",
             "nota": "IMPA.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Linear Algebra Done Right videos",
@@ -5274,12 +7352,20 @@ window.TRILHAS = [
         "id": "mat-numericos",
         "titulo": "Métodos numéricos e otimização",
         "resumo": "Erro numérico, zeros de funções, sistemas lineares numéricos, otimização convexa.",
+        "requer": [
+          "mat-alglin1",
+          "mat-calc2"
+        ],
+        "recomenda": [
+          "mat-edo"
+        ],
         "fontes": [
           {
             "t": "Análise Numérica",
             "a": "Burden, Faires e Burden",
             "nota": "USP (MAP2220).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Convex Optimization",
@@ -5428,7 +7514,13 @@ window.TRILHAS = [
       {
         "id": "mat-estocasticos",
         "titulo": "Processos estocásticos",
-        "resumo": "Cadeias de Markov, processos de Poisson, martingais.",
+        "resumo": "Cadeias de Markov, processos de Poisson, martingais. A versão com teoria da medida está em Medida e integração.",
+        "requer": [
+          "mat-prob"
+        ],
+        "recomenda": [
+          "mat-alglin1"
+        ],
         "fontes": [
           {
             "t": "Essentials of Stochastic Processes",
@@ -5556,6 +7648,9 @@ window.TRILHAS = [
         "id": "mat-series",
         "titulo": "Séries temporais",
         "resumo": "Estacionariedade, ARMA e ARIMA, volatilidade, previsão.",
+        "requer": [
+          "mat-estat"
+        ],
         "fontes": [
           {
             "t": "Forecasting: Principles and Practice",
@@ -5571,7 +7666,8 @@ window.TRILHAS = [
             "a": "Morettin e Toloi",
             "isbn": "9788521213512",
             "nota": "USP (MAE0325).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Analysis of Financial Time Series",
@@ -5700,6 +7796,11 @@ window.TRILHAS = [
         "id": "mat-financas",
         "titulo": "Matemática financeira quantitativa",
         "resumo": "A ponte para finanças: juros, derivativos, modelos de apreçamento.",
+        "recomenda": [
+          "mat-prob",
+          "mat-numericos",
+          "mat-edp"
+        ],
         "fontes": [
           {
             "t": "A Primer for the Mathematics of Financial Engineering",
@@ -5794,7 +7895,7 @@ window.TRILHAS = [
           {
             "id": "mat-financas-7",
             "t": "Diferenças finitas e a EDP de Black-Scholes",
-            "d": "Aproximar derivadas por diferenças finitas, calcular gregas numericamente e chegar à EDP de Black-Scholes e à equação do calor.",
+            "d": "Aproximar derivadas por diferenças finitas, calcular gregas numericamente e chegar à EDP de Black-Scholes e à equação do calor. A teoria por trás do método está em Equações diferenciais parciais.",
             "onde": "Stefanica, cap. 7 e seção 8.8",
             "fazer": "Exercícios do cap. 7 de Stefanica"
           },
@@ -5828,6 +7929,14 @@ window.TRILHAS = [
         "id": "mat-calcest",
         "titulo": "Cálculo estocástico",
         "resumo": "Movimento browniano, integral de Itô, equações diferenciais estocásticas, Black-Scholes.",
+        "requer": [
+          "mat-prob"
+        ],
+        "recomenda": [
+          "mat-estocasticos",
+          "mat-medida",
+          "mat-edp"
+        ],
         "fontes": [
           {
             "t": "Stochastic Calculus for Finance I",
@@ -5889,7 +7998,7 @@ window.TRILHAS = [
           {
             "id": "mat-calcest-4",
             "t": "Probabilidade geral e condicionamento",
-            "d": "Espaços de probabilidade infinitos, esperança como integral, mudança de medida, sigma-álgebras como informação e esperança condicional geral.",
+            "d": "Espaços de probabilidade infinitos, esperança como integral, mudança de medida, sigma-álgebras como informação e esperança condicional geral. Usa a linguagem de Medida e integração.",
             "onde": "Shreve II, caps. 1 e 2"
           },
           {
@@ -5919,7 +8028,7 @@ window.TRILHAS = [
           {
             "id": "mat-calcest-7",
             "t": "Black-Scholes-Merton e apreçamento neutro ao risco",
-            "d": "A equação de Black-Scholes-Merton, o teorema de Girsanov, a medida neutra ao risco e os teoremas fundamentais do apreçamento.",
+            "d": "A equação de Black-Scholes-Merton, o teorema de Girsanov, a medida neutra ao risco e os teoremas fundamentais do apreçamento. A EDP de Black-Scholes e sua redução à equação do calor estão no passo 10 de Equações diferenciais parciais.",
             "onde": "Shreve II, seção 4.5 e cap. 5; MIT 18.S096, aula 19",
             "comp": [
               {
@@ -5952,6 +8061,13 @@ window.TRILHAS = [
         "id": "mat-algebra",
         "titulo": "Álgebra: grupos, anéis e corpos",
         "resumo": "Grupos, quocientes, ações e teoremas de Sylow; anéis, ideais e fatoração; extensões de corpos, construções com régua e compasso e teoria de Galois.",
+        "requer": [
+          "mat-provas",
+          "mat-alglin1"
+        ],
+        "recomenda": [
+          "mat-geometria"
+        ],
         "optativo": true,
         "passos": [
           {
@@ -6066,7 +8182,8 @@ window.TRILHAS = [
             "a": "Benedict Gross (Harvard)",
             "livre": true,
             "url": "https://cosmolearning.org/courses/abstract-algebra/",
-            "nota": "Gravação do curso Math 122 de Harvard. 38 aulas que seguem o Artin, de grupos e ações até anéis, fatoração e inteiros algébricos."
+            "nota": "Gravação do curso Math 122 de Harvard. 38 aulas que seguem o Artin, de grupos e ações até anéis, fatoração e inteiros algébricos.",
+            "lingua": "pt"
           },
           {
             "tipo": "site",
@@ -6080,7 +8197,8 @@ window.TRILHAS = [
             "tipo": "livro",
             "t": "Elementos de Álgebra",
             "a": "Arnaldo Garcia e Yves Lequain",
-            "nota": "IMPA, Projeto Euclides. Texto em português na bibliografia de MAT0264 (USP)."
+            "nota": "IMPA, Projeto Euclides. Texto em português na bibliografia de MAT0264 (USP).",
+            "lingua": "pt"
           }
         ],
         "base": [
@@ -6101,6 +8219,9 @@ window.TRILHAS = [
         "id": "mat-numeros",
         "titulo": "Teoria dos números",
         "resumo": "Divisibilidade, congruências, raízes primitivas, reciprocidade quadrática, funções aritméticas, distribuição dos primos, frações contínuas e equações diofantinas.",
+        "recomenda": [
+          "mat-provas"
+        ],
         "optativo": true,
         "passos": [
           {
@@ -6203,7 +8324,8 @@ window.TRILHAS = [
             "tipo": "livro",
             "t": "Introdução à Teoria dos Números",
             "a": "José Plínio de Oliveira Santos",
-            "nota": "IMPA. Texto em português na bibliografia de MAT0164 (USP)."
+            "nota": "IMPA. Texto em português na bibliografia de MAT0164 (USP).",
+            "lingua": "pt"
           },
           {
             "tipo": "texto",
@@ -6236,6 +8358,12 @@ window.TRILHAS = [
         "id": "mat-complexa",
         "titulo": "Análise complexa",
         "resumo": "Derivada complexa e equações de Cauchy-Riemann, integração de contorno, fórmula de Cauchy, séries de Laurent, resíduos, transformações conformes e princípio do argumento.",
+        "requer": [
+          "mat-calc2"
+        ],
+        "recomenda": [
+          "mat-analise"
+        ],
         "optativo": true,
         "passos": [
           {
@@ -6374,6 +8502,10 @@ window.TRILHAS = [
         "id": "mat-combinatoria",
         "titulo": "Combinatória e teoria dos grafos",
         "resumo": "Contagem, partições, permutações, inclusão e exclusão e funções geradoras; grafos, árvores, emparelhamentos, conectividade, coloração, planaridade e teoria de Ramsey.",
+        "recomenda": [
+          "mat-provas",
+          "mat-alglin1"
+        ],
         "optativo": true,
         "passos": [
           {
@@ -6480,7 +8612,8 @@ window.TRILHAS = [
             "a": "Feofiloff, Kohayakawa e Wakabayashi",
             "livre": true,
             "url": "https://www.ime.usp.br/~pf/teoriadosgrafos/",
-            "nota": "Escrito por professores do IME-USP e na bibliografia de MAC0320. PDF gratuito."
+            "nota": "Escrito por professores do IME-USP e na bibliografia de MAC0320. PDF gratuito.",
+            "lingua": "pt"
           },
           {
             "tipo": "aulas",
@@ -6509,26 +8642,578 @@ window.TRILHAS = [
           "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAC0320",
           "https://www.maths.cam.ac.uk/undergrad/course/schedules.pdf"
         ]
+      },
+      {
+        "id": "mat-topologia",
+        "titulo": "Topologia e espaços métricos",
+        "resumo": "Espaços métricos e topológicos, continuidade, subespaços, produtos e quocientes, conexidade, completude, compacidade, axiomas de separação e espaços de funções. Generaliza as noções topológicas de Análise real.",
+        "requer": [
+          "mat-analise"
+        ],
+        "optativo": true,
+        "passos": [
+          {
+            "id": "mat-topologia-1",
+            "t": "Espaços métricos",
+            "d": "Uma métrica abstrai a distância e vale para pontos, funções, sequências ou palavras. Bolas, limitação e isometrias já funcionam nesse nível.",
+            "onde": "Lima, Espaços Métricos, cap. 1; Topology Without Tears, seção 6.1; USP MAT0317, item 1; Su, aula 8",
+            "fazer": "Exercises 6.1 de Topology Without Tears",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Sur quelques points du calcul fonctionnel",
+                "a": "Maurice Fréchet",
+                "ano": 1906,
+                "url": "https://doi.org/10.1007/BF03018603",
+                "nota": "A tese de Fréchet, nos Rendiconti del Circolo Matematico di Palermo. Nela aparecem os espaços hoje chamados métricos."
+              }
+            ]
+          },
+          {
+            "id": "mat-topologia-2",
+            "t": "Continuidade e homeomorfismos",
+            "d": "Continuidade sem épsilon e delta: imagem inversa de aberto é aberto. Homeomorfismos dizem quando dois espaços são iguais do ponto de vista topológico, e métricas diferentes podem gerar a mesma topologia.",
+            "onde": "Lima, Espaços Métricos, cap. 2; Munkres, §18; Topology Without Tears, seção 4.2 e cap. 5; Su, aulas 20 e 21",
+            "fazer": "Exercícios 2, 3, 7 e 8 do §18 de Munkres, da lista semanal do MIT 18.901"
+          },
+          {
+            "id": "mat-topologia-3",
+            "t": "Abertos, fechados e espaços topológicos",
+            "d": "Um espaço topológico guarda só a coleção dos abertos e esquece a distância. Bases, fecho, interior, pontos de acumulação e a topologia de Hausdorff fazem a ponte entre o caso métrico e o geral.",
+            "onde": "Lima, Espaços Métricos, cap. 3; Munkres, §12 a 17; Topology Without Tears, caps. 1 a 3; Su, aulas 9 e 10",
+            "fazer": "Problem Set 1 do MIT 18.901",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Grundzüge der Mengenlehre",
+                "a": "Felix Hausdorff",
+                "ano": 1914,
+                "url": "https://archive.org/details/grundzgedermen00hausuoft",
+                "nota": "Edição original (Leipzig, Veit), digitalizada pela Universidade de Toronto. Define espaço topológico por vizinhanças."
+              }
+            ]
+          },
+          {
+            "id": "mat-topologia-4",
+            "t": "Subespaços, produtos e quocientes",
+            "d": "Três modos de fazer espaços novos a partir de outros. O quociente cola pontos e produz o cilindro, a faixa de Möbius, o toro e a garrafa de Klein a partir de um quadrado.",
+            "onde": "Munkres, §16, 19 e 22; Topology Without Tears, seções 4.1, 8.1 e cap. 11",
+            "fazer": "Exercícios 2, 3 e 6 do §22 de Munkres, da lista semanal do MIT 18.901",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "This open problem taught me what topology is",
+                "a": "3Blue1Brown",
+                "url": "https://www.youtube.com/watch?v=IQqtsm-bBRU",
+                "nota": "O problema do retângulo inscrito resolvido com pares de pontos, a faixa de Möbius e colagens."
+              }
+            ]
+          },
+          {
+            "id": "mat-topologia-5",
+            "t": "Conexidade",
+            "d": "Um espaço é conexo quando não se parte em dois abertos disjuntos. Daí saem o teorema do valor intermediário em forma geral, as componentes conexas e a conexidade por caminhos.",
+            "onde": "Lima, Espaços Métricos, cap. 4; Munkres, §23 a 25; Topology Without Tears, seções 3.3 e 5.2; Su, aula 14",
+            "fazer": "Exercícios 2, 3, 5, 7 e 8 do §23 de Munkres, da lista semanal do MIT 18.901"
+          },
+          {
+            "id": "mat-topologia-6",
+            "t": "Completude, Baire e contrações",
+            "d": "Em espaço completo, toda sequência de Cauchy converge. O teorema de Baire e o princípio da contração saem daí, e o segundo prova existência de soluções de EDOs e de equações integrais.",
+            "onde": "Lima, Espaços Métricos, cap. 7; Topology Without Tears, seções 6.3 a 6.5; Su, aulas 16 e 17",
+            "fazer": "Exercises 6.4 de Topology Without Tears",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Sur les opérations dans les ensembles abstraits et leur application aux équations intégrales",
+                "a": "Stefan Banach",
+                "ano": 1922,
+                "url": "https://doi.org/10.4064/fm-3-1-133-181",
+                "nota": "A tese de Banach, na Fundamenta Mathematicae. Traz o princípio da contração."
+              }
+            ]
+          },
+          {
+            "id": "mat-topologia-7",
+            "t": "Compacidade",
+            "d": "Compacto é o espaço em que toda cobertura por abertos tem subcobertura finita. Em espaço métrico, equivale a toda sequência ter subsequência convergente, e na reta e no Rn, a ser fechado e limitado.",
+            "onde": "Lima, Espaços Métricos, cap. 8; Munkres, §26 a 28; Topology Without Tears, cap. 7; Su, aulas 11 a 13",
+            "fazer": "Problem Set 3 do MIT 18.901"
+          },
+          {
+            "id": "mat-topologia-8",
+            "t": "Enumerabilidade, separação e o lema de Urysohn",
+            "d": "Axiomas que dizem quanto um espaço topológico se parece com um métrico. O lema de Urysohn e o teorema de extensão de Tietze levam ao teorema de metrização de Urysohn.",
+            "onde": "Munkres, §30 a 35; Topology Without Tears, seção 9.4; USP MAT0317, item 2",
+            "fazer": "Problem Set 4 do MIT 18.901"
+          },
+          {
+            "id": "mat-topologia-9",
+            "t": "Espaços de funções: Arzelà-Ascoli e Stone-Weierstrass",
+            "d": "Funções contínuas num compacto formam um espaço métrico com a distância do supremo. Arzelà-Ascoli diz quais famílias são compactas, e Stone-Weierstrass, quais subálgebras aproximam qualquer função contínua.",
+            "onde": "Lima, Espaços Métricos, seções 8.10 e 8.11; USP MAT0317, item 2",
+            "fazer": "Mostrar que a família sen(nx), n ≥ 1, em [0, π] é limitada mas não equicontínua, e que não tem subsequência uniformemente convergente",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Generalized Weierstrass Approximation Theorem",
+                "a": "Marshall H. Stone",
+                "ano": 1948,
+                "url": "https://doi.org/10.2307/3029750",
+                "nota": "Exposição do próprio Stone na Mathematics Magazine."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAT0317",
+          "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=45&codcur=45031&codhab=0&tipo=N",
+          "https://www.maths.cam.ac.uk/undergrad/course/schedules.pdf",
+          "https://math.mit.edu/academics/undergrad/major/old-degree-requirements.html",
+          "https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/readings/",
+          "https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/assignments/",
+          "https://impa.br/books/espacos-metricos/",
+          "http://www.topologywithouttears.net/topbook.pdf"
+        ],
+        "fontes": [
+          {
+            "tipo": "livro",
+            "t": "Espaços Métricos",
+            "a": "Elon Lages Lima",
+            "isbn": "9786599052873",
+            "url": "https://impa.br/books/espacos-metricos/",
+            "nota": "IMPA, edição de 2020. Bibliografia da USP MAT0317.",
+            "lingua": "pt"
+          },
+          {
+            "tipo": "livro",
+            "t": "Topology",
+            "a": "James R. Munkres",
+            "isbn": "9780131816299",
+            "nota": "2ª ed. (Prentice Hall). Texto do MIT 18.901 e da lista de livros de Cambridge para Topological Spaces."
+          },
+          {
+            "tipo": "livro",
+            "t": "Topology Without Tears",
+            "a": "Sidney A. Morris",
+            "livre": true,
+            "url": "https://www.topologywithouttears.net/",
+            "nota": "Livro gratuito do autor, atualizado aos poucos, com muitos exercícios por seção."
+          },
+          {
+            "tipo": "aulas",
+            "t": "18.901 Introduction to Topology",
+            "a": "James Munkres (MIT OpenCourseWare)",
+            "livre": true,
+            "url": "https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/",
+            "nota": "Curso de 2004 dado pelo próprio Munkres: leituras por aula, listas semanais e cinco problem sets."
+          },
+          {
+            "tipo": "aulas",
+            "t": "Real Analysis",
+            "a": "Francis Su (Harvey Mudd College)",
+            "livre": true,
+            "url": "https://www.youtube.com/playlist?list=PL0E754696F72137EC",
+            "nota": "26 aulas. As aulas 8 a 22 cobrem espaços métricos, compacidade, conexidade e completude."
+          }
+        ]
+      },
+      {
+        "id": "mat-geodif",
+        "titulo": "Geometria diferencial de curvas e superfícies",
+        "resumo": "Curvas no plano e no espaço, superfícies regulares, formas fundamentais, curvatura de Gauss e média, Teorema Egregium, geodésicas e o teorema de Gauss-Bonnet.",
+        "requer": [
+          "mat-calc2",
+          "mat-alglin1"
+        ],
+        "recomenda": [
+          "mat-rn"
+        ],
+        "optativo": true,
+        "passos": [
+          {
+            "id": "mat-geodif-1",
+            "t": "Curvas parametrizadas e comprimento de arco",
+            "d": "Uma curva é uma aplicação diferenciável de um intervalo no plano ou no espaço. Reparametrizar pelo comprimento de arco separa a forma da curva da velocidade com que é percorrida.",
+            "onde": "Shifrin, seção 1.1; do Carmo, seções 1-2 e 1-3; MIT 18.950, notas, cap. 1; USP MAT0354, item 1",
+            "fazer": "EXERCISES 1.1 de Shifrin",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 10: Smooth Curves (Discrete Differential Geometry)",
+                "a": "Keenan Crane (Carnegie Mellon)",
+                "url": "https://www.youtube.com/watch?v=seLcPBax3OI",
+                "nota": "Aula sobre curvas lisas; a aula 11 do mesmo curso faz a versão discreta."
+              }
+            ]
+          },
+          {
+            "id": "mat-geodif-2",
+            "t": "Curvatura, torção e o triedro de Frenet",
+            "d": "Curvatura mede quanto a curva se afasta da reta tangente, e torção, quanto sai do plano osculador. Pelo teorema fundamental, as duas funções determinam a curva a menos de movimento rígido.",
+            "onde": "Shifrin, seção 1.2; do Carmo, seções 1-4 a 1-6; USP MAT0354, item 1",
+            "fazer": "EXERCISES 1.2 de Shifrin"
+          },
+          {
+            "id": "mat-geodif-3",
+            "t": "Propriedades globais de curvas",
+            "d": "Resultados globais, sobre a curva inteira: índice de rotação, teorema dos quatro vértices, teorema de Fenchel e desigualdade isoperimétrica.",
+            "onde": "Shifrin, seção 1.3; MIT 18.950, notas, cap. 1",
+            "fazer": "EXERCISES 1.3 de Shifrin"
+          },
+          {
+            "id": "mat-geodif-4",
+            "t": "Superfícies regulares e primeira forma fundamental",
+            "d": "Superfície regular é um subconjunto do espaço coberto por parametrizações bem comportadas. A primeira forma fundamental mede comprimentos, ângulos e áreas sem sair da superfície.",
+            "onde": "Shifrin, seção 2.1; do Carmo, seções 2-2 a 2-5; MIT 18.950, notas, cap. 2; USP MAT0354, item 2",
+            "fazer": "EXERCISES 2.1 de Shifrin"
+          },
+          {
+            "id": "mat-geodif-5",
+            "t": "Aplicação de Gauss, segunda forma e curvaturas",
+            "d": "A aplicação de Gauss leva cada ponto ao seu vetor normal, e sua derivada dá a segunda forma fundamental. Dela saem as curvaturas principais, a curvatura de Gauss e a curvatura média.",
+            "onde": "Shifrin, seção 2.2; do Carmo, seções 3-2 e 3-3; USP MAT0354, item 2",
+            "fazer": "Calcular as curvaturas de Gauss e média do toro de revolução e indicar onde K é positiva, negativa e nula",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 15: Curvature of Surfaces (Discrete Differential Geometry)",
+                "a": "Keenan Crane (Carnegie Mellon)",
+                "url": "https://www.youtube.com/watch?v=e-erMrqBd1w",
+                "nota": "Aula sobre curvatura de superfícies lisas no curso de geometria diferencial discreta da Carnegie Mellon."
+              }
+            ]
+          },
+          {
+            "id": "mat-geodif-6",
+            "t": "Teorema Egregium",
+            "d": "As equações de Gauss e Codazzi ligam as duas formas fundamentais. Consequência: a curvatura de Gauss depende só da primeira forma, e por isso nenhum mapa plano da Terra preserva distâncias.",
+            "onde": "Shifrin, seção 2.3; do Carmo, seções 4-2 e 4-3; MIT 18.950, notas, cap. 2; USP MAT0354, item 5",
+            "fazer": "EXERCISES 2.3 de Shifrin",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "General Investigations of Curved Surfaces of 1827 and 1825",
+                "a": "Carl Friedrich Gauss",
+                "url": "https://www.gutenberg.org/ebooks/36856",
+                "nota": "Tradução inglesa no Project Gutenberg do trabalho em que Gauss prova o Teorema Egregium."
+              }
+            ]
+          },
+          {
+            "id": "mat-geodif-7",
+            "t": "Transporte paralelo e geodésicas",
+            "d": "A derivada covariante deriva campos tangentes sem sair da superfície. Geodésicas são as curvas sem aceleração tangencial e, localmente, as de menor comprimento.",
+            "onde": "Shifrin, seção 2.4; MIT 18.950, notas, cap. 4; USP MAT0354, itens 3 e 4",
+            "fazer": "Mostrar que todo meridiano de uma superfície de revolução é geodésica e achar quais paralelos também são",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 20: Geodesics (Discrete Differential Geometry)",
+                "a": "Keenan Crane (Carnegie Mellon)",
+                "url": "https://www.youtube.com/watch?v=uojNGbVtlsQ",
+                "nota": "Aula sobre geodésicas no mesmo curso da Carnegie Mellon."
+              }
+            ]
+          },
+          {
+            "id": "mat-geodif-8",
+            "t": "Holonomia e o teorema de Gauss-Bonnet",
+            "d": "Transportar um vetor em volta de uma região o gira de um ângulo igual à curvatura total dentro dela. Na superfície compacta inteira, a curvatura total é 2π vezes a característica de Euler, um invariante topológico.",
+            "onde": "Shifrin, seção 3.1; do Carmo, seção 4-5; MIT 18.950, notas, cap. 3; USP MAT0354, item 6",
+            "fazer": "EXERCISES 3.1 de Shifrin",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Simple Intrinsic Proof of the Gauss-Bonnet Formula for Closed Riemannian Manifolds",
+                "a": "Shiing-Shen Chern",
+                "ano": 1944,
+                "url": "https://doi.org/10.2307/1969302",
+                "nota": "Annals of Mathematics. Prova a fórmula em qualquer dimensão par, sem mergulhar a variedade no espaço."
+              }
+            ]
+          },
+          {
+            "id": "mat-geodif-9",
+            "t": "Formas diferenciais e equações de estrutura",
+            "d": "Referenciais móveis e formas diferenciais reescrevem as equações de Gauss e Codazzi como equações de estrutura, a linguagem usada depois em variedades. A teoria geral das formas e o teorema de Stokes estão em Análise no Rⁿ e em variedades.",
+            "onde": "Shifrin, seção 3.3; USP MAT0354, item 5",
+            "fazer": "EXERCISES 3.3 de Shifrin"
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAT0354",
+          "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=45&codcur=45031&codhab=0&tipo=N",
+          "https://www.maths.cam.ac.uk/undergrad/course/schedules.pdf",
+          "https://ocw.mit.edu/courses/18-950-differential-geometry-fall-2008/pages/lecture-notes/",
+          "https://math.mit.edu/academics/undergrad/major/course18/",
+          "https://math.stonybrook.edu/~tony/mat362-spr16/syllabus.html",
+          "https://bena-tshishiku.github.io/teaching/2023-fall",
+          "https://www.math.uga.edu/sites/default/files/inline-files/ShifrinDiffGeo.pdf",
+          "https://www.youtube.com/playlist?list=PLo4jXE-LdDTQb-cZsotkWZZldHXpCajl0"
+        ],
+        "fontes": [
+          {
+            "tipo": "livro",
+            "t": "Differential Geometry: A First Course in Curves and Surfaces",
+            "a": "Theodore Shifrin",
+            "livre": true,
+            "url": "https://www.math.uga.edu/sites/default/files/inline-files/ShifrinDiffGeo.pdf",
+            "nota": "Versão de abril de 2021, no site da Universidade da Geórgia. O autor permite cópias impressas a custo nominal para leitores e alunos."
+          },
+          {
+            "tipo": "livro",
+            "t": "Differential Geometry of Curves and Surfaces",
+            "a": "Manfredo P. do Carmo",
+            "isbn": "9780132125895",
+            "nota": "Prentice-Hall, 1976; a Dover reeditou em 2016. Bibliografia da USP MAT0354 e de Cambridge. As seções citadas seguem os programas de Brown (2023) e Stony Brook (2016)."
+          },
+          {
+            "tipo": "texto",
+            "t": "18.950 Differential Geometry, notas de aula",
+            "a": "Paul Seidel (MIT OpenCourseWare)",
+            "livre": true,
+            "url": "https://ocw.mit.edu/courses/18-950-differential-geometry-fall-2008/pages/lecture-notes/",
+            "nota": "Quatro capítulos: curvas planas, geometria local e global de hipersuperfícies, comprimentos e distâncias. Dez listas no OCW."
+          },
+          {
+            "tipo": "aulas",
+            "t": "Programa de Mestrado: Geometria Diferencial de Curvas e Superfícies (2023)",
+            "a": "Lucas Ambrozio (IMPA)",
+            "livre": true,
+            "url": "https://www.youtube.com/playlist?list=PLo4jXE-LdDTQb-cZsotkWZZldHXpCajl0",
+            "nota": "22 aulas gravadas entre janeiro e março de 2023 no IMPA.",
+            "lingua": "pt"
+          },
+          {
+            "tipo": "livro",
+            "t": "Elementary Differential Geometry",
+            "a": "Andrew Pressley",
+            "isbn": "9781848828902",
+            "nota": "2ª ed. (Springer). Na lista de livros de Cambridge para Differential Geometry e de MIT 18.950."
+          }
+        ]
+      },
+      {
+        "id": "mat-naoeuclid",
+        "titulo": "Geometrias não euclidianas: esférica e hiperbólica",
+        "resumo": "As duas geometrias que negam o postulado das paralelas: a esférica, com área dada pelo excesso angular, e a hiperbólica nos modelos de Poincaré e de Klein, com isometrias, triângulos e curvatura.",
+        "requer": [
+          "mat-geometria",
+          "mat-calc2"
+        ],
+        "recomenda": [
+          "mat-complexa",
+          "mat-geodif",
+          "mat-alglin1"
+        ],
+        "optativo": true,
+        "passos": [
+          {
+            "id": "mat-naoeuclid-1",
+            "t": "Do postulado das paralelas às novas geometrias",
+            "d": "Negar o quinto postulado pode dar nenhuma paralela por um ponto, como na esfera, ou infinitas, como no plano hiperbólico. Cada geometria derruba uma proposição diferente do Livro I de Euclides.",
+            "onde": "Euclides (Joyce), notas depois das Proposições I.16 e I.29; USP MAT0421, itens 1 a 3",
+            "fazer": "Explicar, com uma figura para cada caso, por que a Proposição I.16 falha na esfera e a I.29 falha no plano hiperbólico",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Hyperbolic geometry: The first 150 years",
+                "a": "John Milnor",
+                "ano": 1982,
+                "url": "https://doi.org/10.1090/S0273-0979-1982-14958-8",
+                "nota": "Panorama histórico no Bulletin of the American Mathematical Society."
+              }
+            ]
+          },
+          {
+            "id": "mat-naoeuclid-2",
+            "t": "Geometria esférica: grandes círculos e triângulos",
+            "d": "Na esfera, as retas são os grandes círculos, e dois deles sempre se cortam. Triângulos esféricos têm soma dos ângulos maior que dois retos.",
+            "onde": "Wilson, seções 2.1 a 2.3; Todhunter, caps. I a III; USP MAT0421, item 5",
+            "fazer": "Mostrar que o triângulo com um vértice no polo norte e dois no equador, a 90° de longitude um do outro, tem três ângulos retos"
+          },
+          {
+            "id": "mat-naoeuclid-3",
+            "t": "Área e excesso esférico",
+            "d": "A área de um triângulo esférico de raio R é R² vezes o excesso, a soma dos ângulos menos π. A fórmula sai da área dos fusos, se estende a polígonos e dá uma prova da relação de Euler.",
+            "onde": "Todhunter, cap. VIII, arts. 96 a 99, e cap. XIII, art. 150; Wilson, seção 2.5; USP MAT0421, item 5",
+            "fazer": "Provar a fórmula do excesso pela soma de três fusos e conferir que ela dá um oitavo da esfera para o triângulo do passo anterior",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Euler's Formula, Proof 9: Spherical Angles",
+                "a": "David Eppstein",
+                "url": "https://www.ics.uci.edu/~eppstein/junkyard/euler/sphere.html",
+                "nota": "Prova da relação de Euler pela área de triângulos esféricos, a mesma ideia de Todhunter no art. 150."
+              }
+            ]
+          },
+          {
+            "id": "mat-naoeuclid-4",
+            "t": "Isometrias da esfera",
+            "d": "As isometrias da esfera são as transformações ortogonais do espaço. Seus grupos finitos incluem as simetrias dos poliedros regulares.",
+            "onde": "Wilson, seções 1.3 e 2.4",
+            "fazer": "Descrever as 24 rotações que preservam um cubo, agrupadas pelo tipo de eixo"
+          },
+          {
+            "id": "mat-naoeuclid-5",
+            "t": "Métricas no plano: comprimento e área",
+            "d": "Trocar o elemento de comprimento euclidiano por outro, como |dz|/y, muda comprimentos, áreas e quais curvas são as mais curtas. Os modelos dos passos seguintes são todos construídos assim.",
+            "onde": "Wilson, seções 4.2 a 4.4; MIT 18.900, aula 35, seção 35a",
+            "fazer": "Calcular o comprimento hiperbólico do segmento horizontal de i a 1 + i e compará-lo com a distância hiperbólica entre esses pontos, arccosh(3/2) ≈ 0,96"
+          },
+          {
+            "id": "mat-naoeuclid-6",
+            "t": "O semiplano superior: geodésicas e paralelas",
+            "d": "No modelo do semiplano, as retas são semirretas verticais e semicírculos centrados no eixo real. Por um ponto fora de uma reta passam infinitas retas que não a cortam.",
+            "onde": "MIT 18.900, aula 34; Wilson, seção 5.2; USP MAT0421, item 6",
+            "fazer": "Comprehension Questions da aula 34 do MIT 18.900",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Euclid's Elements, Book I, Proposition 29",
+                "a": "D. E. Joyce (Clark University)",
+                "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI29.html",
+                "nota": "A nota depois da proposição diz que I.29 é a primeira do Livro I que falha na geometria hiperbólica."
+              }
+            ]
+          },
+          {
+            "id": "mat-naoeuclid-7",
+            "t": "Isometrias hiperbólicas",
+            "d": "Translações horizontais, homotetias de centro na origem e rotações hiperbólicas preservam distâncias no semiplano. Todas são transformações de Möbius com coeficientes reais e determinante positivo.",
+            "onde": "MIT 18.900, aula 36; Wilson, seções 5.2 e 5.4",
+            "fazer": "Comprehension Questions da aula 36 do MIT 18.900"
+          },
+          {
+            "id": "mat-naoeuclid-8",
+            "t": "Os modelos do disco: Poincaré e Klein",
+            "d": "Uma transformação de Möbius leva o semiplano ao disco de Poincaré, onde as retas são arcos ortogonais à borda. O modelo do hiperboloide e o de Klein, em que as retas são cordas, descrevem o mesmo plano de outros modos.",
+            "onde": "Wilson, seções 5.3 e 5.7; Andrade, Introdução à Geometria Hiperbólica; USP MAT0421, item 4",
+            "fazer": "Mostrar que z ↦ (z − i)/(z + i) leva o semiplano superior no disco unitário, o ponto i no centro e o eixo imaginário num diâmetro",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Ueber die sogenannte Nicht-Euklidische Geometrie",
+                "a": "Felix Klein",
+                "ano": 1871,
+                "url": "https://doi.org/10.1007/BF02100583",
+                "nota": "Mathematische Annalen. Klein descreve a geometria hiperbólica dentro da geometria projetiva."
+              }
+            ]
+          },
+          {
+            "id": "mat-naoeuclid-9",
+            "t": "Triângulos hiperbólicos: área e paralelas",
+            "d": "A área de um triângulo hiperbólico é π menos a soma dos ângulos, e nunca passa de π. Retas que não se cortam podem ser paralelas, quando se encontram na borda, ou ultraparalelas.",
+            "onde": "MIT 18.900, aula 35, seções 35b e 35c; Wilson, seções 5.5 e 5.6; USP MAT0421, item 6",
+            "fazer": "Comprehension Questions da aula 35 do MIT 18.900",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Non-Euclidean Symmetry of Escher's Picture 'Circle Limit III'",
+                "a": "H. S. M. Coxeter",
+                "ano": 1979,
+                "url": "https://doi.org/10.2307/1574078",
+                "nota": "Leonardo. Coxeter lê a xilogravura de Escher como um padrão no disco de Poincaré."
+              }
+            ]
+          },
+          {
+            "id": "mat-naoeuclid-10",
+            "t": "Curvatura: esfera, plano e plano hiperbólico",
+            "d": "As três geometrias têm curvatura constante: positiva na esfera, nula no plano e negativa no plano hiperbólico. O teorema de Gauss-Bonnet, de Geometria diferencial de curvas e superfícies, explica as duas fórmulas de área.",
+            "onde": "MIT 18.900, aula 39; Wilson, seção 6.4",
+            "fazer": "Comprehension Questions da aula 39 do MIT 18.900"
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAT0421",
+          "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=45&codcur=45031&codhab=0&tipo=N",
+          "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=45&codcur=45024&codhab=4&tipo=N",
+          "https://www.maths.cam.ac.uk/undergrad/course/schedules.pdf",
+          "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-viii-hyperbolic-geometry/",
+          "https://assets.cambridge.org/97805217/13900/toc/9780521713900_toc.pdf",
+          "https://www.gutenberg.org/ebooks/19770",
+          "https://loja.sbm.org.br/introduc-o-a-geometria-hiperbolica-o-modelo-de-poincare.html"
+        ],
+        "fontes": [
+          {
+            "tipo": "livro",
+            "t": "Curved Spaces: From Classical Geometries to Elementary Differential Geometry",
+            "a": "P. M. H. Wilson",
+            "isbn": "9780521713900",
+            "nota": "Cambridge University Press. Livro recomendado para Geometry, da Part IB de Cambridge: esfera, métricas, plano hiperbólico e curvatura."
+          },
+          {
+            "tipo": "texto",
+            "t": "18.900 Geometry and Topology in the Plane, notas de aula",
+            "a": "Paul Seidel (MIT OpenCourseWare)",
+            "livre": true,
+            "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/",
+            "nota": "Curso de 2023. As aulas 34 a 36 tratam do plano hiperbólico e a 39 de curvatura, cada uma com perguntas de compreensão."
+          },
+          {
+            "t": "Introdução à Geometria Hiperbólica: O Modelo de Poincaré",
+            "a": "Plácido Francisco de Andrade",
+            "tipo": "livro",
+            "isbn": "9788583370123",
+            "url": "https://loja.sbm.org.br/introduc-o-a-geometria-hiperbolica-o-modelo-de-poincare.html",
+            "nota": "SBM, 2013. Parte da história do quinto postulado, passa pela geometria neutra e chega ao disco de Poincaré e sua trigonometria.",
+            "lingua": "pt"
+          },
+          {
+            "tipo": "livro",
+            "t": "Spherical Trigonometry: For the Use of Colleges and Schools",
+            "a": "Isaac Todhunter",
+            "livre": true,
+            "url": "https://www.gutenberg.org/ebooks/19770",
+            "nota": "Texto do século XIX, no Project Gutenberg. Traz o excesso esférico e a prova da relação de Euler pela esfera."
+          },
+          {
+            "tipo": "livro",
+            "t": "Hyperbolic Geometry",
+            "a": "James W. Anderson",
+            "isbn": "9781852339340",
+            "nota": "2ª ed. (Springer, 2005). Cambridge lista a 1ª ed. entre os livros de Geometry, da Part IB."
+          },
+          {
+            "tipo": "site",
+            "t": "Euclid's Elements",
+            "a": "D. E. Joyce (Clark University)",
+            "livre": true,
+            "url": "https://mathcs.clarku.edu/~djoyce/java/elements/elements.html",
+            "nota": "As notas depois das Proposições I.16 e I.29 apresentam as geometrias elíptica e hiperbólica."
+          }
+        ]
       }
     ]
   },
   {
     "id": "fis",
     "nome": "Física",
-    "resumo": "Do primeiro curso de física da graduação ao núcleo do bacharelado: mecânica, ondas, eletromagnetismo, relatividade e quântica.",
+    "resumo": "Do primeiro curso de física da graduação ao núcleo do bacharelado: mecânica, ondas, eletromagnetismo, relatividade e quântica. Sem bancada: a parte experimental fica na análise de dados.",
     "consultados": "USP (IF, Bacharelado em Física), Unicamp (IFGW, curso 4), MIT (Course 8 e OCW), Cambridge (Natural Sciences Tripos, Physics) e Berkeley.",
     "topicos": [
       {
         "id": "fis-mecanica",
         "titulo": "Mecânica newtoniana",
         "resumo": "Cinemática, leis de Newton, energia, momento, colisões, gravitação e rotação. É o primeiro semestre de física em todos os programas consultados.",
+        "requer": [
+          "mat-calc1"
+        ],
+        "recomenda": [
+          "mat-calc2"
+        ],
         "fontes": [
           {
             "t": "Curso de Física Básica 1: Mecânica",
             "a": "H. Moysés Nussenzveig",
             "isbn": "9788521202981",
             "nota": "4ª ed. (Blucher). USP (4302111).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "MIT 8.01SC Classical Mechanics",
@@ -6566,7 +9251,8 @@ window.TRILHAS = [
             "a": "Universo Narrado",
             "tipo": "aulas",
             "url": "https://universonarrado.com.br/cursos/licoes-de-fisica",
-            "nota": "Curso pago em português, de nível médio. Serve de primeira passada, antes do livro ou das aulas universitárias."
+            "nota": "Curso pago em português, de nível médio. Serve de primeira passada, antes do livro ou das aulas universitárias.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -6693,13 +9379,20 @@ window.TRILHAS = [
         "id": "fis-ondas",
         "titulo": "Fluidos, oscilações e ondas",
         "resumo": "Hidrostática e hidrodinâmica, oscilador harmônico, oscilações amortecidas, forçadas e acopladas, e ondas mecânicas. Corresponde a Física II da USP, à F 228 da Unicamp e à primeira metade do MIT 8.03.",
+        "requer": [
+          "mat-edo"
+        ],
+        "recomenda": [
+          "mat-alglin1"
+        ],
         "fontes": [
           {
             "t": "Curso de Física Básica 2: Fluidos, Oscilações e Ondas, Calor",
             "a": "H. Moysés Nussenzveig",
             "isbn": "9788521202998",
             "nota": "4ª ed. (Blucher). USP (4302112).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "MIT 8.03SC Physics III: Vibrations and Waves",
@@ -6730,7 +9423,8 @@ window.TRILHAS = [
             "a": "Universo Narrado",
             "tipo": "aulas",
             "url": "https://universonarrado.com.br/cursos/licoes-de-fisica",
-            "nota": "Curso pago em português, de nível médio. Serve de primeira passada, antes do livro ou das aulas universitárias."
+            "nota": "Curso pago em português, de nível médio. Serve de primeira passada, antes do livro ou das aulas universitárias.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -6859,13 +9553,20 @@ window.TRILHAS = [
         "id": "fis-termo",
         "titulo": "Termodinâmica",
         "resumo": "Temperatura, calor, primeira e segunda leis, entropia, máquinas térmicas, potenciais termodinâmicos e transições de fase, com a teoria cinética dos gases.",
+        "requer": [
+          "mat-calc2"
+        ],
+        "recomenda": [
+          "mat-prob"
+        ],
         "fontes": [
           {
             "t": "Curso de Física Básica 2: Fluidos, Oscilações e Ondas, Calor",
             "a": "H. Moysés Nussenzveig",
             "isbn": "9788521202998",
             "nota": "4ª ed. (Blucher). USP (4302112).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "An Introduction to Thermal Physics",
@@ -6885,7 +9586,8 @@ window.TRILHAS = [
             "t": "Termodinâmica",
             "a": "Mário José de Oliveira",
             "nota": "Livraria da Física. USP (4302308).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "PHYS 200: Fundamentals of Physics I",
@@ -6900,7 +9602,8 @@ window.TRILHAS = [
             "a": "Universo Narrado",
             "tipo": "aulas",
             "url": "https://universonarrado.com.br/cursos/licoes-de-fisica",
-            "nota": "Curso pago em português, de nível médio. Serve de primeira passada, antes do livro ou das aulas universitárias."
+            "nota": "Curso pago em português, de nível médio. Serve de primeira passada, antes do livro ou das aulas universitárias.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -7011,13 +9714,21 @@ window.TRILHAS = [
         "id": "fis-eletromag",
         "titulo": "Eletricidade e magnetismo",
         "resumo": "Eletrostática, capacitores, corrente e circuitos, magnetostática, indução e as equações de Maxwell nas formas integral e diferencial. Corresponde a Física III da USP, à F 328 da Unicamp e ao MIT 8.02.",
+        "requer": [
+          "mat-calc2",
+          "fis-mecanica"
+        ],
+        "recomenda": [
+          "mat-edo"
+        ],
         "fontes": [
           {
             "t": "Curso de Física Básica 3: Eletromagnetismo",
             "a": "H. Moysés Nussenzveig",
             "isbn": "9788521201342",
             "nota": "1ª ed. (Blucher). USP (4302211).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Electricity and Magnetism",
@@ -7056,7 +9767,8 @@ window.TRILHAS = [
             "a": "Universo Narrado",
             "tipo": "aulas",
             "url": "https://universonarrado.com.br/cursos/licoes-de-fisica",
-            "nota": "Curso pago em português, de nível médio. Serve de primeira passada, antes do livro ou das aulas universitárias."
+            "nota": "Curso pago em português, de nível médio. Serve de primeira passada, antes do livro ou das aulas universitárias.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -7146,7 +9858,7 @@ window.TRILHAS = [
           {
             "id": "fis-eletromag-9",
             "t": "Circuitos RC, RL, LC e RLC",
-            "d": "Transientes, oscilações elétricas, circuitos de corrente alternada e ressonância. Usa Equações diferenciais ordinárias.",
+            "d": "Transientes, oscilações elétricas, circuitos de corrente alternada e ressonância. Usa Equações diferenciais ordinárias. Os filtros e a resposta em frequência voltam como ferramenta de medida em Eletrônica e instrumentação.",
             "onde": "Nussenzveig v. 3, cap. 10; Purcell, cap. 8; MIT 8.02, sessões 23 a 29; Yale PHYS 201, aulas 12 e 13",
             "fazer": "Problem solving das sessões 26 e 29 do MIT 8.02"
           },
@@ -7192,13 +9904,17 @@ window.TRILHAS = [
         "id": "fis-optica",
         "titulo": "Ondas eletromagnéticas e óptica",
         "resumo": "Ondas eletromagnéticas, dispersão, transformada de Fourier, reflexão e refração, óptica geométrica, polarização, interferência e difração. Corresponde a Física IV da USP, à F 428 da Unicamp e à segunda metade do MIT 8.03.",
+        "requer": [
+          "fis-ondas"
+        ],
         "fontes": [
           {
             "t": "Curso de Física Básica 4: Ótica, Relatividade, Física Quântica",
             "a": "H. Moysés Nussenzveig",
             "isbn": "9788521201632",
             "nota": "1ª ed. (Blucher). USP (4302212).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "MIT 8.03SC Physics III: Vibrations and Waves",
@@ -7237,7 +9953,8 @@ window.TRILHAS = [
             "a": "Universo Narrado",
             "tipo": "aulas",
             "url": "https://universonarrado.com.br/cursos/licoes-de-fisica",
-            "nota": "Curso pago em português, de nível médio. Serve de primeira passada, antes do livro ou das aulas universitárias."
+            "nota": "Curso pago em português, de nível médio. Serve de primeira passada, antes do livro ou das aulas universitárias.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -7340,6 +10057,9 @@ window.TRILHAS = [
         "id": "fis-relatividade",
         "titulo": "Relatividade especial",
         "resumo": "Postulados de Einstein, transformações de Lorentz, diagramas de espaço-tempo, quadrivetores, dinâmica relativística e a ligação com o eletromagnetismo. USP e Unicamp tratam no fim de Física IV; o MIT exige a 8.033.",
+        "recomenda": [
+          "fis-mecanica"
+        ],
         "fontes": [
           {
             "t": "Special Relativity",
@@ -7510,20 +10230,27 @@ window.TRILHAS = [
         "id": "fis-moderna",
         "titulo": "Física moderna: as origens da quântica",
         "resumo": "Radiação de corpo negro, fótons, ondas de matéria, modelo de Bohr, equação de Schrödinger em casos simples, átomo de hidrogênio e spin. É a ponte entre a física básica e a mecânica quântica formal.",
+        "recomenda": [
+          "mat-edo",
+          "mat-prob",
+          "fis-termo"
+        ],
         "fontes": [
           {
             "t": "Física Quântica: Átomos, Moléculas, Sólidos, Núcleos e Partículas",
             "a": "Robert Eisberg e Robert Resnick",
             "isbn": "9788570013095",
             "nota": "Campus. Tradução de Quantum Physics of Atoms, Molecules, Solids, Nuclei, and Particles. USP (4302311).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Curso de Física Básica 4: Ótica, Relatividade, Física Quântica",
             "a": "H. Moysés Nussenzveig",
             "isbn": "9788521201632",
             "nota": "1ª ed. (Blucher). USP (4302212).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Modern Physics for Scientists and Engineers",
@@ -7676,19 +10403,27 @@ window.TRILHAS = [
       {
         "id": "fis-experimental",
         "titulo": "Física experimental e análise de dados",
-        "resumo": "Medida, incerteza, propagação de erros, distribuições, ajuste de curvas e testes de qualidade, aplicados a experimentos clássicos da física moderna. A USP tem seis semestres de laboratório e o MIT exige o Junior Lab (8.13 e 8.14).",
+        "resumo": "Medida, incerteza, propagação de erros, distribuições, ajuste de curvas e testes de qualidade, aplicados a experimentos clássicos da física moderna. A USP exige cinco semestres de laboratório e o MIT exige o Junior Lab (8.13 e 8.14). A eletrônica de medida está no tópico Eletrônica e instrumentação.",
+        "recomenda": [
+          "mat-calc2",
+          "mat-estat",
+          "mat-prob",
+          "mat-alglin1"
+        ],
         "fontes": [
           {
             "t": "Fundamentos da Teoria de Erros",
             "a": "José Henrique Vuolo",
             "nota": "Blucher. USP (4302113).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Tratamento Estatístico de Dados em Física Experimental",
             "a": "Otaviano Helene e Vito Vanin",
             "nota": "Blucher. USP (4302113).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "An Introduction to Error Analysis",
@@ -7803,9 +10538,295 @@ window.TRILHAS = [
         ]
       },
       {
+        "id": "fis-eletronica",
+        "titulo": "Eletrônica e instrumentação",
+        "resumo": "Diodos, transistores, amplificadores operacionais, realimentação, ruído e conversão analógico-digital, do ponto de vista de quem mede. Obrigatória no bacharelado da Unicamp (F 540) e em Berkeley (Physics 111A); em Cambridge entra em Experimental Methods, na Part IB. Sem bancada, a prática usa simuladores de circuito e dados gerados em Python, o que não substitui montar e medir um circuito de verdade.",
+        "requer": [
+          "fis-eletromag"
+        ],
+        "recomenda": [
+          "cc-arquitetura"
+        ],
+        "fontes": [
+          {
+            "t": "The Art of Electronics",
+            "a": "Paul Horowitz e Winfield Hill",
+            "isbn": "9780521809269",
+            "pt": "A arte da eletrônica (Bookman, 2017)",
+            "nota": "3ª ed. (Cambridge). Na bibliografia de F 540 e F 840 (Unicamp). Referência de consulta, seção por seção.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Learning the Art of Electronics: A Hands-On Lab Course",
+            "a": "Thomas C. Hayes e Paul Horowitz",
+            "isbn": "9780521177238",
+            "nota": "Cambridge, 2016. O curso de laboratório de Harvard em dias, cada um com notas, roteiro e exemplos resolvidos. É o fio deste tópico.",
+            "tipo": "livro"
+          },
+          {
+            "t": "MIT 6.071J Introduction to Electronics, Signals, and Measurement",
+            "a": "David Cory, Ian Hutchinson e Manos Chaniotakis (MIT OpenCourseWare)",
+            "url": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/",
+            "nota": "Spring 2006. Notas de aula e roteiros de laboratório, de sinais e amostragem a diodos, transistores e amp-ops.",
+            "tipo": "texto",
+            "livre": true
+          },
+          {
+            "t": "Circuit Simulator",
+            "a": "Paul Falstad",
+            "url": "https://www.falstad.com/circuit/",
+            "nota": "Simulador no navegador, com dezenas de circuitos prontos. Mostra tensões e correntes animadas e traça as formas de onda como um osciloscópio.",
+            "tipo": "site",
+            "livre": true
+          },
+          {
+            "t": "ngspice",
+            "a": "Desenvolvedores do ngspice",
+            "url": "https://ngspice.sourceforge.io/",
+            "nota": "Simulador SPICE livre, de linha de comando. O tutorial do site cobre análise transitória, análise AC e um amplificador com transistor.",
+            "tipo": "site",
+            "livre": true
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-eletronica-1",
+            "t": "Instrumentos de medida e o efeito de carga",
+            "d": "Multímetro, osciloscópio e gerador de funções, e o que acontece quando um instrumento é ligado ao circuito. Com o equivalente de Thévenin e as impedâncias de entrada e de saída dá para prever quanto a medida perturba o que se mede. Parte das leis de Kirchhoff vistas em Eletricidade e magnetismo.",
+            "onde": "Hayes e Horowitz, dia 1 (seções 1N.3, 1N.4, 1L.6 e 1W.6); Horowitz e Hill, apêndices D (Thévenin) e O (osciloscópio); MIT 6.071J, aulas 7 e 8",
+            "fazer": "No Falstad, monte um divisor de 100 kΩ com 100 kΩ ligado a 10 V e meça a saída com um voltímetro representado por um resistor de 1 MΩ e depois de 10 MΩ. Compare o erro de cada caso com o previsto pelo equivalente de Thévenin e confira a regra de carga de 10 vezes."
+          },
+          {
+            "id": "fis-eletronica-2",
+            "t": "Resposta em frequência e filtros RC",
+            "d": "O circuito RC visto no domínio da frequência: impedância complexa, ganho em decibéis, frequência de corte e diagrama de Bode. Filtros passa-baixas e passa-altas, capacitores de acoplamento e de desacoplamento e a ponta de prova compensada do osciloscópio.",
+            "onde": "Hayes e Horowitz, dias 2 e 3 (seções 2N.3, 2N.4, 2W.1 e 3N.2); Horowitz e Hill, seções 1.4, 1.7 e 6.2; MIT 6.071J, aulas 16 e 17",
+            "fazer": "No ngspice, faça a análise AC (comando .ac) de um passa-baixas RC com R = 1,6 kΩ e C = 100 nF. Ache no gráfico a frequência de −3 dB e a inclinação de −20 dB por década e compare com 1/(2πRC).",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Tutorial: ngspice for beginners",
+                "a": "Desenvolvedores do ngspice",
+                "url": "https://ngspice.sourceforge.io/ngspice-tutorial.html",
+                "nota": "As seções 4 e 5 fazem a simulação transitória e a análise AC de uma rede RC, com o gráfico de ganho e fase."
+              },
+              {
+                "tipo": "prática",
+                "t": "Low-Pass Filter (RC)",
+                "a": "Paul Falstad",
+                "url": "https://www.falstad.com/circuit/e-filt-lopass.html",
+                "nota": "O filtro já montado no simulador; mude a frequência da fonte e compare entrada e saída na tela."
+              }
+            ]
+          },
+          {
+            "id": "fis-eletronica-3",
+            "t": "Diodos e fontes de alimentação",
+            "d": "A junção pn conduz num sentido só, com a curva exponencial de Shockley. Retificadores de meia onda e de onda completa, o capacitor de filtro e o ripple, o diodo zener como referência de tensão e o diodo de sinal como limitador.",
+            "onde": "Hayes e Horowitz, dia 3 (seções 3N.5 a 3N.7, 3L.2, 3L.3 e 3W.1); Horowitz e Hill, seção 1.6; MIT 6.071J, aulas 22 e 23",
+            "fazer": "Abra o retificador de onda completa com filtro no Falstad e meça o ripple para três valores do capacitor, comparando com ΔV ≈ I/(2fC). Depois dimensione o capacitor para um ripple de 1 V com carga de 100 mA na rede de 60 Hz.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Full-Wave Rectifier w/ Filter",
+                "a": "Paul Falstad",
+                "url": "https://www.falstad.com/circuit/e-fullrectf.html",
+                "nota": "A ponte de diodos com capacitor de filtro, pronta para trocar componentes e medir."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Theory of p-n Junctions in Semiconductors and p-n Junction Transistors",
+                "a": "William Shockley",
+                "ano": 1949,
+                "url": "https://doi.org/10.1002/j.1538-7305.1949.tb03645.x",
+                "nota": "O artigo em que Shockley deduz a curva corrente-tensão da junção pn e propõe o transistor de junção."
+              }
+            ]
+          },
+          {
+            "id": "fis-eletronica-4",
+            "t": "Transistor bipolar",
+            "d": "O transistor como amplificador de corrente e o modelo de Ebers-Moll. Seguidor de emissor, fonte de corrente, emissor comum com resistor de emissor, chave, espelho de corrente e amplificador diferencial: os blocos de que é feito um amplificador operacional.",
+            "onde": "Hayes e Horowitz, dias 4 e 5 (seções 4N, 4L, 5N.3, 5N.7 e 5S.2); Horowitz e Hill, seções 2.1 a 2.4; MIT 6.071J, aulas 24 a 26",
+            "fazer": "No ngspice, simule um amplificador emissor comum com RC = 10 kΩ e RE = 1 kΩ, polarizado para cerca de 0,5 mA. Meça o ganho com e sem capacitor em paralelo com RE e compare com −RC/RE e com −RC/re, onde re = 25 mV/IC.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Common-Emitter Amplifier",
+                "a": "Paul Falstad",
+                "url": "https://www.falstad.com/circuit/e-ceamp.html",
+                "nota": "O amplificador emissor comum animado, para ver a polarização e a inversão de fase antes de simular no ngspice."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Transistor, A Semi-Conductor Triode",
+                "a": "John Bardeen e Walter Brattain",
+                "ano": 1948,
+                "url": "https://doi.org/10.1103/PhysRev.74.230",
+                "nota": "A carta curta à Physical Review que anunciou o primeiro transistor, o de ponto de contato."
+              }
+            ]
+          },
+          {
+            "id": "fis-eletronica-5",
+            "t": "Transistores de efeito de campo",
+            "d": "JFET e MOSFET são controlados por tensão e têm entrada de impedância quase infinita. Seguidor de fonte e amplificador de fonte comum e, sobretudo, o MOSFET como chave de potência e como chave analógica, base do circuito de amostragem e retenção.",
+            "onde": "Horowitz e Hill, seções 3.1 a 3.4; Hayes e Horowitz, dia 12 (seções 12N.1, 12N.2, 12N.5 e 12N.7)",
+            "fazer": "Abra o amplificador de fonte comum no Falstad e meça o ganho de pequenos sinais. Troque o resistor de dreno por um com o dobro e com a metade do valor e verifique se o ganho acompanha −gm·RD.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Common-Source Amplifier",
+                "a": "Paul Falstad",
+                "url": "https://www.falstad.com/circuit/e-mosfetamp.html",
+                "nota": "O amplificador com MOSFET usado no exercício."
+              },
+              {
+                "tipo": "prática",
+                "t": "Sample-and-Hold",
+                "a": "Paul Falstad",
+                "url": "https://www.falstad.com/circuit/e-samplenhold.html",
+                "nota": "Uma chave analógica com capacitor que congela a tensão de entrada, o primeiro estágio de muitos conversores AD."
+              }
+            ]
+          },
+          {
+            "id": "fis-eletronica-6",
+            "t": "Amplificadores operacionais e realimentação negativa",
+            "d": "Com realimentação negativa, o amp-op segue duas regras de ouro e vira bloco de montar: amplificador inversor e não inversor, seguidor, somador, integrador e conversor de corrente em tensão, o circuito que lê um fotodiodo.",
+            "onde": "Hayes e Horowitz, dia 6 (seções 6N.1 a 6N.7 e 6L); Horowitz e Hill, seções 4.1 a 4.3; MIT 6.071J, aulas 28 e 29",
+            "fazer": "No Falstad, monte um conversor corrente-tensão com resistor de realimentação de 1 MΩ e alimente-o com uma fonte de corrente de 1 µA, no papel do fotodiodo. Confira a saída de −1 V e veja o que acontece ao trocar o resistor por 1 GΩ.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Current-to-Voltage Converter",
+                "a": "Paul Falstad",
+                "url": "https://www.falstad.com/circuit/e-itov.html",
+                "nota": "O conversor corrente-tensão pronto, ponto de partida do exercício."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Stabilized Feedback Amplifiers",
+                "a": "Harold S. Black",
+                "ano": 1934,
+                "url": "https://doi.org/10.1002/j.1538-7305.1934.tb00652.x",
+                "nota": "Black apresenta a realimentação negativa para reduzir a distorção dos amplificadores das linhas telefônicas."
+              }
+            ]
+          },
+          {
+            "id": "fis-eletronica-7",
+            "t": "Amp-op real, realimentação positiva e filtros ativos",
+            "d": "Tensão de offset, corrente de polarização, produto ganho-banda e taxa de subida limitam o amp-op real. Com realimentação positiva vêm o comparador com histerese (Schmitt trigger) e os osciladores de relaxação e de ponte de Wien; com redes RC na malha, os filtros ativos e o risco de oscilação parasita.",
+            "onde": "Hayes e Horowitz, dias 7 a 9 (seções 7N.2, 8N.1 a 8N.4 e 9N.2 a 9N.5); Horowitz e Hill, seções 4.4, 6.3 e 7.1; MIT 6.071J, aulas 30 e 33",
+            "fazer": "No Falstad, abra o oscilador de relaxação, meça o período e compare com T = 2RC·ln[(1 + β)/(1 − β)], onde β é a fração da saída que volta à entrada não inversora. Mude R e C e confira a fórmula de novo.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Relaxation Oscillator",
+                "a": "Paul Falstad",
+                "url": "https://www.falstad.com/circuit/e-relaxosc.html",
+                "nota": "O oscilador do exercício, com o capacitor carregando e o comparador virando na tela."
+              }
+            ]
+          },
+          {
+            "id": "fis-eletronica-8",
+            "t": "Controle por realimentação: PID",
+            "d": "Um laço de controle mede uma grandeza, compara com o valor desejado e corrige. Os termos proporcional, integral e derivativo, o ganho que o laço tolera antes de oscilar e por que o termo integral zera o erro estacionário. É assim que se estabiliza a temperatura de uma amostra ou a posição de um motor.",
+            "onde": "Hayes e Horowitz, dia 10 (seções 10N.2 a 10N.5 e 10L.4); Horowitz e Hill, seção 15.6 (controlador térmico)",
+            "fazer": "Em Python, simule um forno de primeira ordem com constante de tempo de 60 s e atraso de 5 s, controlado em P, PI e PID. Para cada caso, varie os ganhos e registre o sobressinal, o tempo de acomodação e o erro estacionário.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Feedback Systems: An Introduction for Scientists and Engineers, cap. 11: PID Control",
+                "a": "Karl J. Åström e Richard M. Murray",
+                "url": "https://fbswiki.org/wiki/index.php/Feedback_Systems:_An_Introduction_for_Scientists_and_Engineers",
+                "nota": "Livro gratuito no site dos autores. O capítulo 11 trata do ajuste dos ganhos, da saturação do integrador (windup) e da implementação."
+              }
+            ]
+          },
+          {
+            "id": "fis-eletronica-9",
+            "t": "Ruído e medida de sinais fracos",
+            "d": "Toda medida tem ruído: o térmico de Johnson, o de disparo e o 1/f. Relação sinal-ruído, largura de banda e por que estreitar a banda melhora a medida. O amplificador lock-in usa isso: multiplica o sinal por uma referência, filtra e recupera sinais milhares de vezes menores que o ruído.",
+            "onde": "Horowitz e Hill, seções 8.1, 8.2 e 8.11 a 8.14; Hayes e Horowitz, seção 9S.3",
+            "fazer": "Em Python, gere um seno de 1 kHz e amplitude 1 µV somado a ruído branco 1000 vezes maior, amostrado a 50 kHz. Faça a detecção síncrona (multiplique por seno e cosseno de referência e passe um filtro passa-baixas) e meça como a incerteza da amplitude cai com a constante de tempo.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "About Lock-In Amplifiers (Application Note #3)",
+                "a": "Stanford Research Systems",
+                "url": "https://www.thinksrs.com/downloads/pdfs/applicationnotes/AboutLIAs.pdf",
+                "nota": "Nota técnica do fabricante que explica a detecção sensível à fase e as fontes de ruído na medida."
+              },
+              {
+                "tipo": "texto",
+                "t": "Introduction to Noise",
+                "a": "Physics 111B Experimentation Lab (Berkeley)",
+                "url": "https://experimentationlab.berkeley.edu/appendices/IntroductiontoNoise/",
+                "nota": "Apêndice do laboratório de Berkeley com exercícios sobre ruído microfônico, de disparo e de Johnson."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Thermal Agitation of Electricity in Conductors",
+                "a": "John B. Johnson",
+                "ano": 1928,
+                "url": "https://doi.org/10.1103/PhysRev.32.97",
+                "nota": "A medida do ruído térmico em resistores. No mesmo volume da Physical Review, Nyquist publicou a explicação teórica."
+              }
+            ]
+          },
+          {
+            "id": "fis-eletronica-10",
+            "t": "Do analógico ao digital: amostragem e aquisição de dados",
+            "d": "Amostragem, teorema de Nyquist-Shannon e aliasing, quantização e resolução, conversores DA e AD (aproximações sucessivas, delta-sigma) e o microcontrolador que leva os dados ao computador. A lógica digital por trás está em Lógica digital e arquitetura, e a FFT dos dados em Física computacional.",
+            "onde": "Hayes e Horowitz, dia 18 (seções 18N.2 a 18N.5 e 18S) e dia 23 (seção 23N.4); Horowitz e Hill, seções 13.1, 13.2, 13.5, 13.7 e 13.9; MIT 6.071J, aula 4",
+            "fazer": "No Wokwi, ligue um potenciômetro à entrada A0 de um Arduino Uno, leia com analogRead e envie a tensão pela serial, anotando o menor degrau possível. Depois, em Python, amostre um seno de 900 Hz a 1 kHz e mostre que ele aparece como um seno de 100 Hz.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Wokwi",
+                "a": "Wokwi",
+                "url": "https://wokwi.com/",
+                "nota": "Simulador de Arduino e ESP32 no navegador, com potenciômetros, sensores e monitor serial. Grátis para uso básico."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Communication in the Presence of Noise",
+                "a": "Claude E. Shannon",
+                "ano": 1949,
+                "url": "https://doi.org/10.1109/JRPROC.1949.232969",
+                "nota": "O artigo que enuncia e prova o teorema da amostragem usado no passo."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/f_.html",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/4g/sugestao.html",
+          "https://physics.berkeley.edu/academics/undergraduate-degree/the-major-and-minor-program/4-year-planned-program",
+          "https://classes.berkeley.edu/search/class?search=physics%20111A",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4302213",
+          "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/pages/calendar/",
+          "https://artofelectronics.net/the-book/table-of-contents/",
+          "https://assets.cambridge.org/97805211/77238/frontmatter/9780521177238_frontmatter.pdf"
+        ]
+      },
+      {
         "id": "fis-metodos",
         "titulo": "Métodos matemáticos da física",
         "resumo": "Análise vetorial em coordenadas curvilíneas, Fourier, EDOs e funções de Green, cálculo variacional, tensores, funções especiais, equações diferenciais parciais e variável complexa. Corresponde a Física Matemática I e II da USP e a F 520 e F 620 da Unicamp.",
+        "requer": [
+          "mat-calc2",
+          "mat-edo"
+        ],
+        "recomenda": [
+          "mat-alglin1",
+          "mat-analise",
+          "mat-complexa"
+        ],
         "fontes": [
           {
             "t": "Mathematical Methods in the Physical Sciences",
@@ -7825,7 +10846,8 @@ window.TRILHAS = [
             "t": "Análise de Fourier e Equações Diferenciais Parciais",
             "a": "Djairo Guedes de Figueiredo",
             "nota": "IMPA (Projeto Euclides). USP (4302204).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -7935,9 +10957,136 @@ window.TRILHAS = [
         ]
       },
       {
+        "id": "fis-computacional",
+        "titulo": "Física computacional",
+        "resumo": "Derivadas e integrais numéricas, sistemas lineares, autovalores, FFT, EDOs e EDPs, Monte Carlo, aplicados a problemas de física em Python. Obrigatória na USP (4300218) e núcleo do segundo e terceiro anos em Cambridge.",
+        "recomenda": [
+          "mat-numericos",
+          "mat-prob",
+          "mat-alglin1",
+          "fis-moderna"
+        ],
+        "fontes": [
+          {
+            "t": "Computational Physics",
+            "a": "Mark Newman",
+            "isbn": "9781480145511",
+            "url": "https://websites.umich.edu/~mejn/cp/",
+            "nota": "1ª ed. Programas, dados e enunciados dos exercícios grátis no site do autor. Há 2ª ed.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Computational Physics",
+            "a": "Nicholas J. Giordano e Hisao Nakanishi",
+            "isbn": "9780131469907",
+            "nota": "2ª ed. (Pearson). USP (4300331).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Numerical Recipes: The Art of Scientific Computing",
+            "a": "William Press e outros",
+            "isbn": "9780521880688",
+            "url": "https://numerical.recipes/",
+            "nota": "3ª ed. (Cambridge). USP (4300331). Referência de algoritmos.",
+            "tipo": "livro"
+          }
+        ],
+        "passos": [
+          {
+            "id": "fis-computacional-1",
+            "t": "Python, gráficos e precisão numérica",
+            "d": "Programação científica em Python, visualização, erros de arredondamento e custo computacional. Usa Métodos numéricos e otimização.",
+            "onde": "Newman, caps. 2 a 4",
+            "fazer": "Exercícios do cap. 4 do Newman"
+          },
+          {
+            "id": "fis-computacional-2",
+            "t": "Integrais e derivadas",
+            "d": "Regras do trapézio e de Simpson, quadratura gaussiana, estimativa de erro e derivadas numéricas.",
+            "onde": "Newman, cap. 5",
+            "fazer": "Exercícios do cap. 5 do Newman"
+          },
+          {
+            "id": "fis-computacional-3",
+            "t": "Sistemas lineares, autovalores e equações não lineares",
+            "d": "Eliminação gaussiana e LU, autovalores, método de Newton e busca de mínimos.",
+            "onde": "Newman, cap. 6",
+            "fazer": "Exercícios do cap. 6 do Newman"
+          },
+          {
+            "id": "fis-computacional-4",
+            "t": "Transformada de Fourier",
+            "d": "Transformada discreta, FFT e filtragem de sinais.",
+            "onde": "Newman, cap. 7",
+            "fazer": "Exercícios do cap. 7 do Newman",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "An Algorithm for the Machine Calculation of Complex Fourier Series",
+                "a": "Cooley e Tukey",
+                "ano": 1965,
+                "url": "https://www.ece.ucdavis.edu/~bbaas/281/papers/CooleyTukey.1965.pdf",
+                "nota": "O artigo de cinco páginas que popularizou a FFT."
+              }
+            ]
+          },
+          {
+            "id": "fis-computacional-5",
+            "t": "Equações diferenciais ordinárias",
+            "d": "Euler, Runge-Kutta, passo adaptativo, leapfrog, Verlet e Bulirsch-Stoer, com órbitas e osciladores não lineares.",
+            "onde": "Newman, cap. 8, seções 8.1 a 8.5",
+            "fazer": "Exercícios do cap. 8 do Newman",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Studies of Nonlinear Problems",
+                "a": "Fermi, Pasta e Ulam",
+                "ano": 1955,
+                "url": "https://www.osti.gov/biblio/4376203",
+                "nota": "Um dos primeiros experimentos numéricos da física, que integra uma cadeia de osciladores não lineares."
+              }
+            ]
+          },
+          {
+            "id": "fis-computacional-6",
+            "t": "Problemas de contorno e autovalores",
+            "d": "Método do tiro e problemas de autovalor, como estados ligados da equação de Schrödinger.",
+            "onde": "Newman, seção 8.6",
+            "fazer": "Exercícios da seção 8.6 do Newman"
+          },
+          {
+            "id": "fis-computacional-7",
+            "t": "Equações diferenciais parciais",
+            "d": "Relaxação, Gauss-Seidel, método FTCS, Crank-Nicolson e métodos espectrais.",
+            "onde": "Newman, cap. 9",
+            "fazer": "Exercícios do cap. 9 do Newman"
+          },
+          {
+            "id": "fis-computacional-8",
+            "t": "Processos aleatórios e Monte Carlo",
+            "d": "Números aleatórios, integração por Monte Carlo, amostragem por importância, algoritmo de Metropolis e recozimento simulado. Usa Probabilidade.",
+            "onde": "Newman, cap. 10",
+            "fazer": "Exercícios do cap. 10 do Newman"
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4300218",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4300331",
+          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
+          "https://websites.umich.edu/~mejn/cp/"
+        ]
+      },
+      {
         "id": "fis-analitica",
         "titulo": "Mecânica analítica",
         "resumo": "Princípio de Hamilton, lagrangianas e hamiltonianas, simetrias e conservação, forças centrais, corpo rígido, pequenas oscilações, transformações canônicas e caos. Corresponde a Mecânica I e II da USP, a F 315 e F 415 da Unicamp e aos cursos 8.223 e 8.09 do MIT.",
+        "requer": [
+          "fis-mecanica"
+        ],
+        "recomenda": [
+          "mat-alglin1",
+          "fis-ondas"
+        ],
         "fontes": [
           {
             "t": "Classical Mechanics",
@@ -7951,7 +11100,8 @@ window.TRILHAS = [
             "a": "Nivaldo A. Lemos",
             "isbn": "9788588325241",
             "nota": "Livraria da Física, 1ª ed. USP (4302305), que indica a 2ª ed.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Classical Mechanics",
@@ -8076,6 +11226,14 @@ window.TRILHAS = [
         "id": "fis-quantica1",
         "titulo": "Mecânica quântica I",
         "resumo": "Função de onda, equação de Schrödinger em uma e três dimensões, formalismo de operadores, momento angular, átomo de hidrogênio, spin e partículas idênticas. Corresponde a Mecânica Quântica I da USP, à F 689 da Unicamp e ao MIT 8.04.",
+        "requer": [
+          "fis-metodos"
+        ],
+        "recomenda": [
+          "mat-prob",
+          "mat-alglin2",
+          "fis-moderna"
+        ],
         "fontes": [
           {
             "t": "Introduction to Quantum Mechanics",
@@ -8222,6 +11380,15 @@ window.TRILHAS = [
         "id": "fis-eletrodinamica",
         "titulo": "Eletromagnetismo intermediário",
         "resumo": "Eletrostática com condições de contorno, multipolos, campos em meios materiais, leis de conservação, ondas, potenciais, radiação e a forma relativística da eletrodinâmica. Corresponde a Eletromagnetismo I e II da USP, a F 502 e F 602 da Unicamp e ao MIT 8.07.",
+        "requer": [
+          "fis-eletromag",
+          "mat-calc2"
+        ],
+        "recomenda": [
+          "fis-metodos",
+          "fis-optica",
+          "fis-relatividade"
+        ],
         "fontes": [
           {
             "t": "Introduction to Electrodynamics",
@@ -8241,7 +11408,8 @@ window.TRILHAS = [
             "t": "Fundamentos da Teoria Eletromagnética",
             "a": "John R. Reitz, Frederick J. Milford e Robert W. Christy",
             "nota": "Campus. USP (4302303).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Lectures on Electromagnetism",
@@ -8367,13 +11535,22 @@ window.TRILHAS = [
         "id": "fis-estatistica",
         "titulo": "Mecânica estatística",
         "resumo": "Ensembles microcanônico, canônico e grande canônico, gases clássicos e quânticos, radiação de corpo negro, condensação de Bose-Einstein, transições de fase e o modelo de Ising. Corresponde a Mecânica Estatística da USP, à F 604 da Unicamp e ao MIT 8.044.",
+        "requer": [
+          "fis-termo"
+        ],
+        "recomenda": [
+          "mat-prob",
+          "mat-estocasticos",
+          "fis-analitica"
+        ],
         "fontes": [
           {
             "t": "Introdução à Física Estatística",
             "a": "Sílvio R. A. Salinas",
             "isbn": "9788531403866",
             "nota": "2ª ed. (EDUSP). USP (4302401).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "An Introduction to Thermal Physics",
@@ -8524,6 +11701,10 @@ window.TRILHAS = [
         "id": "fis-quantica2",
         "titulo": "Mecânica quântica II",
         "resumo": "Espaços de Hilbert, dinâmica quântica, sistemas de dois níveis, produto tensorial e emaranhamento, adição de momento angular, teoria de perturbação, WKB, aproximação adiabática e espalhamento. Corresponde a Mecânica Quântica II da USP, à F 789 da Unicamp e aos cursos 8.05 e 8.06 do MIT.",
+        "requer": [
+          "fis-quantica1",
+          "mat-alglin2"
+        ],
         "fontes": [
           {
             "t": "Introduction to Quantum Mechanics",
@@ -8664,125 +11845,18 @@ window.TRILHAS = [
         ]
       },
       {
-        "id": "fis-computacional",
-        "titulo": "Física computacional",
-        "optativo": true,
-        "resumo": "Derivadas e integrais numéricas, sistemas lineares, autovalores, FFT, EDOs e EDPs, Monte Carlo, aplicados a problemas de física em Python. Optativa na USP, núcleo do segundo e terceiro anos em Cambridge.",
-        "fontes": [
-          {
-            "t": "Computational Physics",
-            "a": "Mark Newman",
-            "isbn": "9781480145511",
-            "url": "https://websites.umich.edu/~mejn/cp/",
-            "nota": "1ª ed. Programas, dados e enunciados dos exercícios grátis no site do autor. Há 2ª ed.",
-            "tipo": "livro"
-          },
-          {
-            "t": "Computational Physics",
-            "a": "Nicholas J. Giordano e Hisao Nakanishi",
-            "isbn": "9780131469907",
-            "nota": "2ª ed. (Pearson). USP (4300331).",
-            "tipo": "livro"
-          },
-          {
-            "t": "Numerical Recipes: The Art of Scientific Computing",
-            "a": "William Press e outros",
-            "isbn": "9780521880688",
-            "url": "https://numerical.recipes/",
-            "nota": "3ª ed. (Cambridge). USP (4300331). Referência de algoritmos.",
-            "tipo": "livro"
-          }
-        ],
-        "passos": [
-          {
-            "id": "fis-computacional-1",
-            "t": "Python, gráficos e precisão numérica",
-            "d": "Programação científica em Python, visualização, erros de arredondamento e custo computacional. Usa Métodos numéricos e otimização.",
-            "onde": "Newman, caps. 2 a 4",
-            "fazer": "Exercícios do cap. 4 do Newman"
-          },
-          {
-            "id": "fis-computacional-2",
-            "t": "Integrais e derivadas",
-            "d": "Regras do trapézio e de Simpson, quadratura gaussiana, estimativa de erro e derivadas numéricas.",
-            "onde": "Newman, cap. 5",
-            "fazer": "Exercícios do cap. 5 do Newman"
-          },
-          {
-            "id": "fis-computacional-3",
-            "t": "Sistemas lineares, autovalores e equações não lineares",
-            "d": "Eliminação gaussiana e LU, autovalores, método de Newton e busca de mínimos.",
-            "onde": "Newman, cap. 6",
-            "fazer": "Exercícios do cap. 6 do Newman"
-          },
-          {
-            "id": "fis-computacional-4",
-            "t": "Transformada de Fourier",
-            "d": "Transformada discreta, FFT e filtragem de sinais.",
-            "onde": "Newman, cap. 7",
-            "fazer": "Exercícios do cap. 7 do Newman",
-            "comp": [
-              {
-                "tipo": "artigo",
-                "t": "An Algorithm for the Machine Calculation of Complex Fourier Series",
-                "a": "Cooley e Tukey",
-                "ano": 1965,
-                "url": "https://www.ece.ucdavis.edu/~bbaas/281/papers/CooleyTukey.1965.pdf",
-                "nota": "O artigo de cinco páginas que popularizou a FFT."
-              }
-            ]
-          },
-          {
-            "id": "fis-computacional-5",
-            "t": "Equações diferenciais ordinárias",
-            "d": "Euler, Runge-Kutta, passo adaptativo, leapfrog, Verlet e Bulirsch-Stoer, com órbitas e osciladores não lineares.",
-            "onde": "Newman, cap. 8, seções 8.1 a 8.5",
-            "fazer": "Exercícios do cap. 8 do Newman",
-            "comp": [
-              {
-                "tipo": "artigo",
-                "t": "Studies of Nonlinear Problems",
-                "a": "Fermi, Pasta e Ulam",
-                "ano": 1955,
-                "url": "https://www.osti.gov/biblio/4376203",
-                "nota": "Um dos primeiros experimentos numéricos da física, que integra uma cadeia de osciladores não lineares."
-              }
-            ]
-          },
-          {
-            "id": "fis-computacional-6",
-            "t": "Problemas de contorno e autovalores",
-            "d": "Método do tiro e problemas de autovalor, como estados ligados da equação de Schrödinger.",
-            "onde": "Newman, seção 8.6",
-            "fazer": "Exercícios da seção 8.6 do Newman"
-          },
-          {
-            "id": "fis-computacional-7",
-            "t": "Equações diferenciais parciais",
-            "d": "Relaxação, Gauss-Seidel, método FTCS, Crank-Nicolson e métodos espectrais.",
-            "onde": "Newman, cap. 9",
-            "fazer": "Exercícios do cap. 9 do Newman"
-          },
-          {
-            "id": "fis-computacional-8",
-            "t": "Processos aleatórios e Monte Carlo",
-            "d": "Números aleatórios, integração por Monte Carlo, amostragem por importância, algoritmo de Metropolis e recozimento simulado. Usa Probabilidade.",
-            "onde": "Newman, cap. 10",
-            "fazer": "Exercícios do cap. 10 do Newman"
-          }
-        ],
-        "base": [
-          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4300218",
-          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4300331",
-          "https://www.phy.cam.ac.uk/study/undergraduate/undergraduate-courses/",
-          "https://websites.umich.edu/~mejn/cp/"
-        ]
-      },
-      {
         "id": "fis-rg",
         "titulo": "Relatividade geral",
         "optativo": true,
         "resumo": "Princípio de equivalência, espaço-tempo curvo, geodésicas, solução de Schwarzschild, buracos negros, ondas gravitacionais e a equação de Einstein. Optativa na USP e no MIT, núcleo do terceiro ano em Cambridge.",
+        "requer": [
+          "fis-relatividade"
+        ],
+        "recomenda": [
+          "fis-metodos",
+          "fis-analitica",
+          "mat-geodif"
+        ],
         "fontes": [
           {
             "t": "Gravity: An Introduction to Einstein's General Relativity",
@@ -8929,6 +12003,10 @@ window.TRILHAS = [
         "titulo": "Cosmologia",
         "optativo": true,
         "resumo": "Expansão do universo, equações de Friedmann, modelos cosmológicos, matéria escura, radiação cósmica de fundo, nucleossíntese, inflação e formação de estruturas. Optativa na USP e no MIT.",
+        "recomenda": [
+          "fis-estatistica",
+          "mat-naoeuclid"
+        ],
         "fontes": [
           {
             "t": "Introduction to Cosmology",
@@ -9071,6 +12149,13 @@ window.TRILHAS = [
         "titulo": "Física do estado sólido",
         "optativo": true,
         "resumo": "Capacidade térmica de sólidos, modelos de elétrons livres, ligações, estrutura cristalina, difração, fônons, bandas de energia e semicondutores. Obrigatória na Unicamp (F 888), optativa na USP e no MIT.",
+        "requer": [
+          "fis-quantica1"
+        ],
+        "recomenda": [
+          "fis-estatistica",
+          "fis-optica"
+        ],
         "fontes": [
           {
             "t": "The Oxford Solid State Basics",
@@ -9208,7 +12293,14 @@ window.TRILHAS = [
         "id": "fis-particulas",
         "titulo": "Física nuclear e de partículas",
         "optativo": true,
-        "resumo": "Cinemática relativística, simetrias, diagramas de Feynman, eletrodinâmica e cromodinâmica quânticas, interação fraca, Higgs, neutrinos e física nuclear. Obrigatória na Unicamp (F 887), optativa na USP e no MIT.",
+        "resumo": "Cinemática relativística, simetrias, diagramas de Feynman, eletrodinâmica e cromodinâmica quânticas, interação fraca, Higgs, neutrinos e física nuclear. A Unicamp exige física nuclear (F 887); partículas é optativa lá (F 885), na USP e no MIT.",
+        "requer": [
+          "fis-relatividade",
+          "fis-quantica1"
+        ],
+        "recomenda": [
+          "fis-quantica2"
+        ],
         "fontes": [
           {
             "t": "Introduction to Elementary Particles",
@@ -9550,7 +12642,8 @@ window.TRILHAS = [
             "a": "Cezar Mortari",
             "isbn": "9788539306305",
             "nota": "2ª ed. Adotado por USP e Unicamp.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "The Logic Manual",
@@ -9865,7 +12958,7 @@ window.TRILHAS = [
       {
         "id": "fil-aristoteles",
         "titulo": "Aristóteles",
-        "resumo": "Virtude, felicidade e o meio-termo; a ética que ainda organiza o debate.",
+        "resumo": "Virtude, felicidade e o meio-termo, e depois substância, natureza e alma: a ética que ainda organiza o debate e a metafísica, a física e o De anima que a sustentam.",
         "fontes": [
           {
             "t": "Ética a Nicômaco",
@@ -9904,6 +12997,21 @@ window.TRILHAS = [
             "tipo": "livro",
             "isbn": "9780631156734",
             "nota": "Blackwell. Introdução curta e clara aos conceitos centrais."
+          },
+          {
+            "t": "The Complete Works of Aristotle: The Revised Oxford Translation",
+            "a": "Aristóteles (ed. Jonathan Barnes)",
+            "isbn": "9780691016504",
+            "pt": "Física I-II, trad. Lucas Angioni (Ed. Unicamp); De anima, trad. Maria Cecília Gomes dos Reis (Ed. 34); Metafísica, ed. Giovanni Reale, trad. Marcelo Perine (Loyola)",
+            "nota": "Princeton, 2 v. Categorias, Física e De anima no v. 1; Metafísica no v. 2 (ISBN 9780691016511). As três traduções brasileiras estão na bibliografia de FLF0228 (USP).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Aristotle: The Desire to Understand",
+            "a": "Jonathan Lear",
+            "isbn": "9780521347624",
+            "nota": "Cambridge University Press. Os caps. 2 a 4 tratam de natureza, mudança e alma.",
+            "tipo": "livro"
           }
         ],
         "passos": [
@@ -10008,6 +13116,96 @@ window.TRILHAS = [
                 "nota": "Trata do intelecto e do deus de Aristóteles, pano de fundo da vida contemplativa do livro X."
               }
             ]
+          },
+          {
+            "id": "fil-aristoteles-10",
+            "t": "Substância, matéria e forma",
+            "d": "Contra as Formas separadas de Platão, Aristóteles toma como substâncias primeiras os indivíduos sensíveis: este homem, este cavalo. Na Metafísica ele analisa essas substâncias em matéria e forma e pergunta qual das duas é mais propriamente substância. Esse hilemorfismo sustenta a física e a teoria da alma dos passos seguintes.",
+            "onde": "Categorias, caps. 1 a 5; Metafísica, livro A, cap. 9 (crítica às Formas), e livro Z, caps. 1 a 3, 13 e 17",
+            "fazer": "Questão de leitura: em Metafísica Z.3, por que tomar a substância como o sujeito último parece levar à conclusão de que a matéria é substância, e que critérios fazem Aristóteles recusar essa conclusão?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "38. Down to Earth: Aristotle on Substance",
+                "a": "Peter Adamson (History of Philosophy without any gaps)",
+                "url": "https://historyofphilosophy.net/podcast/classical-greek/aristotle/aristotle-substance",
+                "nota": "Por que Aristóteles recusa as Formas e o que muda quando a substância é dividida em matéria e forma."
+              },
+              {
+                "tipo": "texto",
+                "t": "Aristotle's Metaphysics",
+                "a": "S. Marc Cohen e C. D. C. Reeve (Stanford Encyclopedia of Philosophy)",
+                "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/",
+                "nota": "A seção 2 resume as Categorias; as seções 5 a 8 seguem o livro Z, da pergunta pela substância até os compostos de matéria e forma."
+              },
+              {
+                "tipo": "texto",
+                "t": "Metaphysics, livro VII (Z)",
+                "a": "Aristóteles, trad. W. D. Ross (Internet Classics Archive, MIT)",
+                "url": "https://classics.mit.edu/Aristotle/metaphysics.7.vii.html",
+                "nota": "Tradução inglesa antiga e gratuita, a mesma que a edição de Barnes revisou."
+              }
+            ]
+          },
+          {
+            "id": "fil-aristoteles-11",
+            "t": "Natureza, causas, movimento e primeiro motor",
+            "d": "Ter uma natureza é ter em si um princípio de movimento e de repouso, e explicar uma coisa natural é dar suas quatro causas, a final incluída. O movimento é a atualidade do que está em potência enquanto tal. Da eternidade do movimento Aristóteles conclui que há um primeiro motor imóvel, que move como objeto de desejo.",
+            "onde": "Física, livro II, livro III, caps. 1 a 3, e livro VIII, caps. 5, 6 e 10; Metafísica, livro Λ (XII), caps. 6 a 9; Lear, caps. 2 e 3",
+            "fazer": "Questão de leitura: em Física II.8, reconstrua a objeção de que a natureza age só por necessidade (a chuva não cai para fazer o trigo crescer) e a resposta de Aristóteles. A teoria da seleção natural responde à objeção melhor do que ele?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "39. Form and Function: Aristotle's Four Causes",
+                "a": "Peter Adamson (History of Philosophy without any gaps)",
+                "url": "https://historyofphilosophy.net/podcast/classical-greek/aristotle/aristotle-four-causes",
+                "nota": "Apresenta as quatro causas e discute se a teoria da evolução derruba as causas finais na natureza."
+              },
+              {
+                "tipo": "aula",
+                "t": "40. Let's Get Physical: Aristotle's Natural Philosophy",
+                "a": "Peter Adamson (History of Philosophy without any gaps)",
+                "url": "https://historyofphilosophy.net/podcast/classical-greek/aristotle/aristotle-physics",
+                "nota": "Mostra como atualidade e potencialidade explicam o movimento e o tempo na Física."
+              },
+              {
+                "tipo": "texto",
+                "t": "Aristotle's Natural Philosophy",
+                "a": "Istvan Bodnár (Stanford Encyclopedia of Philosophy)",
+                "url": "https://plato.stanford.edu/entries/aristotle-natphil/",
+                "nota": "As seções 1, 2 e 5 cobrem natureza e causas, a definição de movimento e os motores imóveis."
+              }
+            ]
+          },
+          {
+            "id": "fil-aristoteles-12",
+            "t": "A alma como forma do corpo: percepção e intelecto",
+            "d": "A alma é a forma de um corpo natural que tem vida em potência, sua primeira atualidade. Por isso não é uma coisa separada do corpo nem um simples arranjo da matéria. A percepção recebe a forma sensível sem a matéria, o intelecto recebe as formas inteligíveis, e o intelecto ativo de III.5, separado e imortal, é o trecho mais disputado do livro.",
+            "onde": "De anima, livro I, cap. 1; livro II, caps. 1 a 5 e 12; livro III, caps. 4 e 5; Lear, cap. 4",
+            "fazer": "Ensaio de uma página: quando você vê um tomate, seu olho fica vermelho? Compare a leitura literal de Sorabji com as não literais descritas no suplemento E de 'Aristotle's Psychology', apoiando-se em De anima II.5 e II.12.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "42. Soul Power: Aristotle's De Anima",
+                "a": "Peter Adamson (History of Philosophy without any gaps)",
+                "url": "https://historyofphilosophy.net/podcast/classical-greek/aristotle/aristotle-soul",
+                "nota": "Trata da definição da alma como forma do corpo e da teoria da sensação."
+              },
+              {
+                "tipo": "texto",
+                "t": "Aristotle's Psychology",
+                "a": "Christopher Shields (Stanford Encyclopedia of Philosophy)",
+                "url": "https://plato.stanford.edu/entries/aristotle-psychology/",
+                "nota": "As seções 2 e 3 explicam o hilemorfismo e as leituras materialista, dualista e sui generis; os suplementos E e G tratam das disputas sobre a percepção e o intelecto ativo."
+              },
+              {
+                "tipo": "texto",
+                "t": "On the Soul",
+                "a": "Aristóteles, trad. J. A. Smith (Internet Classics Archive, MIT)",
+                "url": "https://classics.mit.edu/Aristotle/soul.html",
+                "nota": "Tradução inglesa antiga e gratuita dos três livros."
+              }
+            ]
           }
         ],
         "base": [
@@ -10016,7 +13214,9 @@ window.TRILHAS = [
           "http://users.ox.ac.uk/~lady2916/readinglists/ethics.html",
           "https://plato.stanford.edu/entries/aristotle-ethics/",
           "https://oyc.yale.edu/philosophy/phil-181",
-          "https://www.phil.cam.ac.uk/files/exam_paper_pht0_2_2021.pdf"
+          "https://www.phil.cam.ac.uk/files/exam_paper_pht0_2_2021.pdf",
+          "https://muse.jhu.edu/book/64882",
+          "https://www.cambridge.org/core/books/aristotle/B629804B4A61974EBE47B3F91BDBF762"
         ]
       },
       {
@@ -10037,13 +13237,15 @@ window.TRILHAS = [
             "a": "Boécio",
             "livre": true,
             "url": "https://www.gutenberg.org/ebooks/14328",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "A Filosofia Medieval",
             "a": "Alain de Libera",
             "nota": "Loyola. Bibliografia básica da USP.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "History of Philosophy without any gaps: Medieval",
@@ -10072,7 +13274,8 @@ window.TRILHAS = [
             "t": "A filosofia na Idade Média",
             "a": "Étienne Gilson",
             "tipo": "livro",
-            "nota": "Martins Fontes. Panorama clássico dos Padres da Igreja ao século XIV."
+            "nota": "Martins Fontes. Panorama clássico dos Padres da Igreja ao século XIV.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -10574,7 +13777,8 @@ window.TRILHAS = [
             "t": "Kant e o fim da metafísica",
             "a": "Gérard Lebrun",
             "tipo": "livro",
-            "nota": "Martins Fontes, trad. Carlos Alberto Ribeiro de Moura. Lebrun lecionou na USP e o livro é leitura de referência no Brasil."
+            "nota": "Martins Fontes, trad. Carlos Alberto Ribeiro de Moura. Lebrun lecionou na USP e o livro é leitura de referência no Brasil.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -10695,6 +13899,9 @@ window.TRILHAS = [
         "id": "fil-etica",
         "titulo": "Ética",
         "resumo": "Utilitarismo e deontologia frente a frente, e o que a ética contemporânea discute.",
+        "recomenda": [
+          "fil-aristoteles"
+        ],
         "fontes": [
           {
             "t": "Utilitarismo",
@@ -10702,14 +13909,16 @@ window.TRILHAS = [
             "isbn": "9780872206052",
             "url": "https://www.gutenberg.org/ebooks/11224",
             "nota": "Hackett. Obrigatório em Oxford.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Fundamentação da metafísica dos costumes",
             "a": "Immanuel Kant",
             "isbn": "9789724414393",
             "nota": "Edições 70.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Ethics: A Very Short Introduction",
@@ -10893,14 +14102,16 @@ window.TRILHAS = [
             "isbn": "9788533624085",
             "nota": "Martins Fontes, 2008.",
             "url": "https://www.gutenberg.org/ebooks/3207",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Sobre a liberdade / A sujeição das mulheres",
             "a": "John Stuart Mill",
             "isbn": "9788582850466",
             "nota": "Penguin-Companhia. Textos obrigatórios em Cambridge.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "An Introduction to Political Philosophy",
@@ -11068,6 +14279,10 @@ window.TRILHAS = [
         "id": "fil-epistemologia",
         "titulo": "Epistemologia e metafísica contemporâneas",
         "resumo": "O que é conhecimento depois de Gettier, ceticismo, identidade, tempo, livre-arbítrio.",
+        "recomenda": [
+          "fil-descartes",
+          "fil-hume"
+        ],
         "fontes": [
           {
             "t": "Knowledge: A Very Short Introduction",
@@ -11244,9 +14459,175 @@ window.TRILHAS = [
         ]
       },
       {
+        "id": "fil-ciencia",
+        "titulo": "Filosofia da ciência",
+        "resumo": "Indução, falseabilidade, paradigmas e revoluções científicas. Obrigatória na USP (FLF0368).",
+        "recomenda": [
+          "fil-hume"
+        ],
+        "fontes": [
+          {
+            "t": "O que é ciência, afinal?",
+            "a": "Alan Chalmers",
+            "isbn": "9788511120615",
+            "nota": "Brasiliense.",
+            "tipo": "livro",
+            "lingua": "pt"
+          },
+          {
+            "t": "A Estrutura das Revoluções Científicas",
+            "a": "Thomas Kuhn",
+            "isbn": "9788527301114",
+            "nota": "Perspectiva.",
+            "tipo": "livro",
+            "lingua": "pt"
+          },
+          {
+            "t": "Empirismo e pragmatismo contemporâneos",
+            "a": "Caetano Ernesto Plastino (USP)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLAudUnJeNg4sv1hHlP6h7hk6ufhcSvXkg",
+            "livre": true,
+            "nota": "Doze aulas de 2012 no Canal USP sobre Carnap, Quine, Putnam e Rorty.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Philosophy of Science: A Very Short Introduction",
+            "a": "Samir Okasha",
+            "tipo": "livro",
+            "isbn": "9780198745587",
+            "nota": "2ª ed., Oxford. Indução, explicação, realismo e Kuhn em linguagem simples."
+          },
+          {
+            "t": "Theory and Reality",
+            "a": "Peter Godfrey-Smith",
+            "tipo": "livro",
+            "isbn": "9780226300634",
+            "nota": "Chicago. Introdução que vai do empirismo lógico a Kuhn, Lakatos e Feyerabend."
+          }
+        ],
+        "passos": [
+          {
+            "id": "fil-ciencia-1",
+            "t": "O indutivismo",
+            "d": "A visão de senso comum: a ciência parte de observações sem preconceito e generaliza delas leis.",
+            "onde": "Chalmers, O que é ciência, afinal?, cap. I"
+          },
+          {
+            "id": "fil-ciencia-2",
+            "t": "Indução e carga teórica da observação",
+            "d": "Nenhum número de casos prova uma lei, e a própria observação já depende de teorias.",
+            "onde": "Chalmers, caps. II e III; SEP, 'The Problem of Induction', seções 1 e 2",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "3.1 Hume's Argument Concerning Induction",
+                "a": "Peter Millican (Oxford)",
+                "url": "https://podcasts.ox.ac.uk/31-humes-argument-concerning-induction",
+                "nota": "O argumento de Hume que está na origem do problema discutido por Chalmers."
+              }
+            ]
+          },
+          {
+            "id": "fil-ciencia-3",
+            "t": "Falsificacionismo",
+            "d": "Popper: teorias não se confirmam, se arriscam. Ciência é o que pode ser refutado.",
+            "onde": "Chalmers, caps. IV e V; SEP, 'Karl Popper', seções 3 e 4"
+          },
+          {
+            "id": "fil-ciencia-4",
+            "t": "Limites do falsificacionismo",
+            "d": "Toda refutação depende de hipóteses auxiliares, e a história mostra teorias que sobreviveram a refutações.",
+            "onde": "Chalmers, cap. VI",
+            "fazer": "Questão de leitura: use o exemplo copernicano de Chalmers para mostrar por que o falsificacionismo ingênuo condenaria boa ciência.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Two Dogmas of Empiricism",
+                "a": "W. V. Quine",
+                "ano": 1951,
+                "url": "https://www.jstor.org/stable/2181906",
+                "nota": "A tese holista de que hipóteses enfrentam a experiência em conjunto, raiz do problema de Duhem e Quine."
+              },
+              {
+                "tipo": "aula",
+                "t": "O empirismo sem dogmas de Quine, parte 1",
+                "a": "Caetano Ernesto Plastino (USP)",
+                "url": "https://www.youtube.com/watch?v=AA1XgbSrQ-E",
+                "nota": "Aula em português sobre o holismo de Quine e suas consequências para a refutação."
+              }
+            ]
+          },
+          {
+            "id": "fil-ciencia-5",
+            "t": "Programas de pesquisa",
+            "d": "Lakatos: núcleo duro, cinturão protetor, e programas que progridem ou degeneram.",
+            "onde": "Chalmers, cap. VII; SEP, 'Imre Lakatos', seção 3.4"
+          },
+          {
+            "id": "fil-ciencia-6",
+            "t": "Kuhn: paradigma e ciência normal",
+            "d": "A ciência madura trabalha dentro de um paradigma, resolvendo quebra-cabeças que ele define.",
+            "onde": "Kuhn, A estrutura das revoluções científicas, caps. I a V; SEP, 'Thomas Kuhn', seções 2 e 3"
+          },
+          {
+            "id": "fil-ciencia-7",
+            "t": "Kuhn: anomalia, crise e revolução",
+            "d": "Anomalias acumuladas levam à crise, e a troca de paradigma não se decide só por lógica e experimento.",
+            "onde": "Kuhn, caps. VI a IX"
+          },
+          {
+            "id": "fil-ciencia-8",
+            "t": "Kuhn: incomensurabilidade e progresso",
+            "d": "Depois de uma revolução os cientistas trabalham em outro mundo, e é preciso repensar em que sentido a ciência progride.",
+            "onde": "Kuhn, caps. X a XIII e posfácio de 1969; Chalmers, cap. VIII; SEP, 'Thomas Kuhn', seção 4"
+          },
+          {
+            "id": "fil-ciencia-9",
+            "t": "Racionalismo, relativismo e anarquismo",
+            "d": "Há um critério universal de boa ciência, ou vale tudo, como queria Feyerabend.",
+            "onde": "Chalmers, caps. IX e XII"
+          },
+          {
+            "id": "fil-ciencia-10",
+            "t": "Realismo e instrumentalismo",
+            "d": "As teorias descrevem o mundo como ele é ou são só instrumentos para prever.",
+            "onde": "Chalmers, cap. XIII",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Scientific Realism",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/scientific-realism/",
+                "nota": "Apresenta o argumento do milagre e a indução pessimista."
+              },
+              {
+                "tipo": "aula",
+                "t": "Putnam e a objetividade do conhecimento, parte 1",
+                "a": "Caetano Ernesto Plastino (USP)",
+                "url": "https://www.youtube.com/watch?v=oAatnrRQaR4",
+                "nota": "Aula em português sobre Putnam e a questão da objetividade, ligada ao debate entre realismo e instrumentalismo."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLF0368",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLF0369",
+          "https://philosophy.site.ox.ac.uk/course-descriptions-finals",
+          "https://plato.stanford.edu/entries/thomas-kuhn/",
+          "https://plato.stanford.edu/entries/popper/",
+          "https://plato.stanford.edu/entries/induction-problem/",
+          "https://plato.stanford.edu/entries/lakatos/"
+        ]
+      },
+      {
         "id": "fil-analitica",
         "titulo": "Filosofia analítica e da linguagem",
         "resumo": "Sentido e referência, descrições definidas, o Tractatus.",
+        "requer": [
+          "fil-logica"
+        ],
         "fontes": [
           {
             "t": "Tractatus Logico-Philosophicus",
@@ -11283,7 +14664,8 @@ window.TRILHAS = [
             "t": "Lógica e filosofia da linguagem",
             "a": "Gottlob Frege",
             "tipo": "livro",
-            "nota": "Edusp, trad. Paulo Alcoforado. Reúne artigos de Frege sobre lógica e linguagem, entre eles Sobre o sentido e a referência."
+            "nota": "Edusp, trad. Paulo Alcoforado. Reúne artigos de Frege sobre lógica e linguagem, entre eles Sobre o sentido e a referência.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -11430,7 +14812,8 @@ window.TRILHAS = [
             "isbn": "9788535914566",
             "nota": "Tradução de Paulo César de Souza (Companhia de Bolso).",
             "url": "https://www.gutenberg.org/ebooks/52319",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Continental Philosophy since 1750",
@@ -11451,7 +14834,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLUQsH1L7-gAA",
             "livre": true,
-            "nota": "Curso de quatro aulas de 2013, dado por professor da USP, sobre O ser e o nada."
+            "nota": "Curso de quatro aulas de 2013, dado por professor da USP, sobre O ser e o nada.",
+            "lingua": "pt"
           },
           {
             "t": "Being-in-the-World",
@@ -11572,19 +14956,25 @@ window.TRILHAS = [
         "id": "fil-estetica",
         "titulo": "Estética e teoria crítica",
         "resumo": "Arte, gosto e indústria cultural. Obrigatória na USP e na Unicamp.",
+        "recomenda": [
+          "fil-platao",
+          "let-classicos"
+        ],
         "fontes": [
           {
             "t": "Dialética do Esclarecimento",
             "a": "Adorno e Horkheimer",
             "isbn": "9788571104143",
             "nota": "Zahar. Indicado por USP e Unicamp.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "A obra de arte na época de sua reprodutibilidade técnica",
             "a": "Walter Benjamin",
             "nota": "Indicado pela Unicamp.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Critical Theory",
@@ -11732,168 +15122,13 @@ window.TRILHAS = [
         ]
       },
       {
-        "id": "fil-ciencia",
-        "titulo": "Filosofia da ciência",
-        "optativo": true,
-        "resumo": "Indução, falseabilidade, paradigmas e revoluções científicas.",
-        "fontes": [
-          {
-            "t": "O que é ciência, afinal?",
-            "a": "Alan Chalmers",
-            "isbn": "9788511120615",
-            "nota": "Brasiliense.",
-            "tipo": "livro"
-          },
-          {
-            "t": "A Estrutura das Revoluções Científicas",
-            "a": "Thomas Kuhn",
-            "isbn": "9788527301114",
-            "nota": "Perspectiva.",
-            "tipo": "livro"
-          },
-          {
-            "t": "Empirismo e pragmatismo contemporâneos",
-            "a": "Caetano Ernesto Plastino (USP)",
-            "tipo": "aulas",
-            "url": "https://www.youtube.com/playlist?list=PLAudUnJeNg4sv1hHlP6h7hk6ufhcSvXkg",
-            "livre": true,
-            "nota": "Doze aulas de 2012 no Canal USP sobre Carnap, Quine, Putnam e Rorty."
-          },
-          {
-            "t": "Philosophy of Science: A Very Short Introduction",
-            "a": "Samir Okasha",
-            "tipo": "livro",
-            "isbn": "9780198745587",
-            "nota": "2ª ed., Oxford. Indução, explicação, realismo e Kuhn em linguagem simples."
-          },
-          {
-            "t": "Theory and Reality",
-            "a": "Peter Godfrey-Smith",
-            "tipo": "livro",
-            "isbn": "9780226300634",
-            "nota": "Chicago. Introdução que vai do empirismo lógico a Kuhn, Lakatos e Feyerabend."
-          }
-        ],
-        "passos": [
-          {
-            "id": "fil-ciencia-1",
-            "t": "O indutivismo",
-            "d": "A visão de senso comum: a ciência parte de observações sem preconceito e generaliza delas leis.",
-            "onde": "Chalmers, O que é ciência, afinal?, cap. I"
-          },
-          {
-            "id": "fil-ciencia-2",
-            "t": "Indução e carga teórica da observação",
-            "d": "Nenhum número de casos prova uma lei, e a própria observação já depende de teorias.",
-            "onde": "Chalmers, caps. II e III; SEP, 'The Problem of Induction', seções 1 e 2",
-            "comp": [
-              {
-                "tipo": "aula",
-                "t": "3.1 Hume's Argument Concerning Induction",
-                "a": "Peter Millican (Oxford)",
-                "url": "https://podcasts.ox.ac.uk/31-humes-argument-concerning-induction",
-                "nota": "O argumento de Hume que está na origem do problema discutido por Chalmers."
-              }
-            ]
-          },
-          {
-            "id": "fil-ciencia-3",
-            "t": "Falsificacionismo",
-            "d": "Popper: teorias não se confirmam, se arriscam. Ciência é o que pode ser refutado.",
-            "onde": "Chalmers, caps. IV e V; SEP, 'Karl Popper', seções 3 e 4"
-          },
-          {
-            "id": "fil-ciencia-4",
-            "t": "Limites do falsificacionismo",
-            "d": "Toda refutação depende de hipóteses auxiliares, e a história mostra teorias que sobreviveram a refutações.",
-            "onde": "Chalmers, cap. VI",
-            "fazer": "Questão de leitura: use o exemplo copernicano de Chalmers para mostrar por que o falsificacionismo ingênuo condenaria boa ciência.",
-            "comp": [
-              {
-                "tipo": "artigo",
-                "t": "Two Dogmas of Empiricism",
-                "a": "W. V. Quine",
-                "ano": 1951,
-                "url": "https://www.jstor.org/stable/2181906",
-                "nota": "A tese holista de que hipóteses enfrentam a experiência em conjunto, raiz do problema de Duhem e Quine."
-              },
-              {
-                "tipo": "aula",
-                "t": "O empirismo sem dogmas de Quine, parte 1",
-                "a": "Caetano Ernesto Plastino (USP)",
-                "url": "https://www.youtube.com/watch?v=AA1XgbSrQ-E",
-                "nota": "Aula em português sobre o holismo de Quine e suas consequências para a refutação."
-              }
-            ]
-          },
-          {
-            "id": "fil-ciencia-5",
-            "t": "Programas de pesquisa",
-            "d": "Lakatos: núcleo duro, cinturão protetor, e programas que progridem ou degeneram.",
-            "onde": "Chalmers, cap. VII; SEP, 'Imre Lakatos', seção 3.4"
-          },
-          {
-            "id": "fil-ciencia-6",
-            "t": "Kuhn: paradigma e ciência normal",
-            "d": "A ciência madura trabalha dentro de um paradigma, resolvendo quebra-cabeças que ele define.",
-            "onde": "Kuhn, A estrutura das revoluções científicas, caps. I a V; SEP, 'Thomas Kuhn', seções 2 e 3"
-          },
-          {
-            "id": "fil-ciencia-7",
-            "t": "Kuhn: anomalia, crise e revolução",
-            "d": "Anomalias acumuladas levam à crise, e a troca de paradigma não se decide só por lógica e experimento.",
-            "onde": "Kuhn, caps. VI a IX"
-          },
-          {
-            "id": "fil-ciencia-8",
-            "t": "Kuhn: incomensurabilidade e progresso",
-            "d": "Depois de uma revolução os cientistas trabalham em outro mundo, e é preciso repensar em que sentido a ciência progride.",
-            "onde": "Kuhn, caps. X a XIII e posfácio de 1969; Chalmers, cap. VIII; SEP, 'Thomas Kuhn', seção 4"
-          },
-          {
-            "id": "fil-ciencia-9",
-            "t": "Racionalismo, relativismo e anarquismo",
-            "d": "Há um critério universal de boa ciência, ou vale tudo, como queria Feyerabend.",
-            "onde": "Chalmers, caps. IX e XII"
-          },
-          {
-            "id": "fil-ciencia-10",
-            "t": "Realismo e instrumentalismo",
-            "d": "As teorias descrevem o mundo como ele é ou são só instrumentos para prever.",
-            "onde": "Chalmers, cap. XIII",
-            "comp": [
-              {
-                "tipo": "texto",
-                "t": "Scientific Realism",
-                "a": "Stanford Encyclopedia of Philosophy",
-                "url": "https://plato.stanford.edu/entries/scientific-realism/",
-                "nota": "Apresenta o argumento do milagre e a indução pessimista."
-              },
-              {
-                "tipo": "aula",
-                "t": "Putnam e a objetividade do conhecimento, parte 1",
-                "a": "Caetano Ernesto Plastino (USP)",
-                "url": "https://www.youtube.com/watch?v=oAatnrRQaR4",
-                "nota": "Aula em português sobre Putnam e a questão da objetividade, ligada ao debate entre realismo e instrumentalismo."
-              }
-            ]
-          }
-        ],
-        "base": [
-          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLF0368",
-          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLF0369",
-          "https://philosophy.site.ox.ac.uk/course-descriptions-finals",
-          "https://plato.stanford.edu/entries/thomas-kuhn/",
-          "https://plato.stanford.edu/entries/popper/",
-          "https://plato.stanford.edu/entries/induction-problem/",
-          "https://plato.stanford.edu/entries/lakatos/"
-        ]
-      },
-      {
         "id": "fil-mente",
         "titulo": "Filosofia da mente",
         "optativo": true,
         "resumo": "Dualismo, funcionalismo, consciência. Obrigatória no primeiro ano de Cambridge.",
+        "recomenda": [
+          "fil-descartes"
+        ],
         "fontes": [
           {
             "t": "Matter and Consciousness",
@@ -12069,6 +15304,12 @@ window.TRILHAS = [
         "id": "fil-religiao",
         "titulo": "Filosofia da religião",
         "resumo": "Os atributos de Deus, os argumentos a favor e contra a sua existência, o problema do mal e a relação entre fé, razão e ciência.",
+        "recomenda": [
+          "fil-descartes",
+          "fil-medieval",
+          "fil-hume",
+          "bio-evolucao"
+        ],
         "optativo": true,
         "passos": [
           {
@@ -12231,6 +15472,14 @@ window.TRILHAS = [
         "id": "fil-matematica",
         "titulo": "Filosofia da matemática e da lógica",
         "resumo": "O que são os números e como os conhecemos: logicismo, formalismo e intuicionismo, os teoremas de Gödel, platonismo e estruturalismo.",
+        "requer": [
+          "fil-logica"
+        ],
+        "recomenda": [
+          "fil-kant",
+          "fil-analitica",
+          "mat-provas"
+        ],
         "optativo": true,
         "passos": [
           {
@@ -12388,6 +15637,13 @@ window.TRILHAS = [
         "id": "fil-politicacont",
         "titulo": "Filosofia política contemporânea",
         "resumo": "O debate depois de Rawls: libertarismo, igualitarismo, liberalismo político, comunitarismo, republicanismo, Habermas, democracia deliberativa e reconhecimento.",
+        "requer": [
+          "fil-politica"
+        ],
+        "recomenda": [
+          "fil-etica",
+          "fil-continental"
+        ],
         "optativo": true,
         "passos": [
           {
@@ -12562,48 +15818,57 @@ window.TRILHAS = [
         "id": "hist-intro",
         "titulo": "Introdução ao estudo da história",
         "resumo": "O que o historiador faz, como se critica uma fonte e como se monta uma pesquisa pequena.",
+        "recomenda": [
+          "soc-quali"
+        ],
         "fontes": [
           {
             "t": "Apologia da história, ou O ofício de historiador",
             "a": "Marc Bloch",
             "tipo": "livro",
             "isbn": "9788571106093",
-            "nota": "Zahar, trad. André Telles. Leitura obrigatória da primeira aula na USP."
+            "nota": "Zahar, trad. André Telles. Leitura obrigatória da primeira aula na USP.",
+            "lingua": "pt"
           },
           {
             "t": "Doze lições sobre a história",
             "a": "Antoine Prost",
             "tipo": "livro",
             "isbn": "9788575263488",
-            "nota": "Autêntica. Curso da Sorbonne sobre fatos, perguntas, tempo, conceitos e causas."
+            "nota": "Autêntica. Curso da Sorbonne sobre fatos, perguntas, tempo, conceitos e causas.",
+            "lingua": "pt"
           },
           {
             "t": "História e memória",
             "a": "Jacques Le Goff",
             "tipo": "livro",
             "isbn": "9788526810082",
-            "nota": "Editora da Unicamp. Usado aqui o capítulo 'Documento/monumento'."
+            "nota": "Editora da Unicamp. Usado aqui o capítulo 'Documento/monumento'.",
+            "lingua": "pt"
           },
           {
             "t": "Mitos, emblemas, sinais",
             "a": "Carlo Ginzburg",
             "tipo": "livro",
             "isbn": "9788571640382",
-            "nota": "Companhia das Letras, trad. Federico Carotti. Contém o ensaio 'Sinais: raízes de um paradigma indiciário'."
+            "nota": "Companhia das Letras, trad. Federico Carotti. Contém o ensaio 'Sinais: raízes de um paradigma indiciário'.",
+            "lingua": "pt"
           },
           {
             "t": "Silenciando o passado",
             "a": "Michel-Rolph Trouillot",
             "tipo": "livro",
             "isbn": "9786556911472",
-            "nota": "Cobogó, trad. Sebastião Nascimento. O caso central é a Revolução Haitiana."
+            "nota": "Cobogó, trad. Sebastião Nascimento. O caso central é a Revolução Haitiana.",
+            "lingua": "pt"
           },
           {
             "t": "Fontes históricas",
             "a": "Carla Bassanezi Pinsky (org.)",
             "tipo": "livro",
             "isbn": "9788572442978",
-            "nota": "Contexto. Cada capítulo trata de um tipo de fonte: arquivos, imprensa, relatos orais, audiovisual."
+            "nota": "Contexto. Cada capítulo trata de um tipo de fonte: arquivos, imprensa, relatos orais, audiovisual.",
+            "lingua": "pt"
           },
           {
             "t": "Programming Historian em português",
@@ -12611,7 +15876,8 @@ window.TRILHAS = [
             "tipo": "texto",
             "url": "https://programminghistorian.org/pt/",
             "livre": true,
-            "nota": "Lições revisadas por pares sobre ferramentas digitais para pesquisa histórica."
+            "nota": "Lições revisadas por pares sobre ferramentas digitais para pesquisa histórica.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -12825,21 +16091,24 @@ window.TRILHAS = [
             "a": "Norberto Luiz Guarinello",
             "tipo": "livro",
             "isbn": "9788572447942",
-            "nota": "Contexto. O autor ensinou na USP e organiza a Antiguidade pelos processos de integração do Mediterrâneo."
+            "nota": "Contexto. O autor ensinou na USP e organiza a Antiguidade pelos processos de integração do Mediterrâneo.",
+            "lingua": "pt"
           },
           {
             "t": "Antigo Oriente: história, sociedade e economia",
             "a": "Mario Liverani",
             "tipo": "livro",
             "isbn": "9788531415685",
-            "nota": "Edusp, trad. Ivan Esperança Rocha. Manual de referência para Mesopotâmia, Síria, Anatólia e Levante."
+            "nota": "Edusp, trad. Ivan Esperança Rocha. Manual de referência para Mesopotâmia, Síria, Anatólia e Levante.",
+            "lingua": "pt"
           },
           {
             "t": "SPQR: uma história da Roma antiga",
             "a": "Mary Beard",
             "tipo": "livro",
             "isbn": "9786555352160",
-            "nota": "Crítica, 2ª edição. Doze capítulos, de Rômulo a Caracala."
+            "nota": "Crítica, 2ª edição. Doze capítulos, de Rômulo a Caracala.",
+            "lingua": "pt"
           },
           {
             "t": "World History, Volume 1: to 1500",
@@ -13041,7 +16310,8 @@ window.TRILHAS = [
             "a": "Marcelo Cândido da Silva",
             "tipo": "livro",
             "isbn": "9788552001386",
-            "nota": "Contexto. Síntese curta do professor da USP, com o debate historiográfico em cada capítulo."
+            "nota": "Contexto. Síntese curta do professor da USP, com o debate historiográfico em cada capítulo.",
+            "lingua": "pt"
           },
           {
             "t": "Medieval Europe",
@@ -13056,14 +16326,16 @@ window.TRILHAS = [
             "a": "Jérôme Baschet",
             "tipo": "livro",
             "isbn": "9788532665607",
-            "nota": "Vozes. Escrito no México, liga a sociedade medieval à conquista da América."
+            "nota": "Vozes. Escrito no México, liga a sociedade medieval à conquista da América.",
+            "lingua": "pt"
           },
           {
             "t": "A sociedade feudal",
             "a": "Marc Bloch",
             "tipo": "livro",
             "isbn": "9788572839570",
-            "nota": "Edipro. O clássico de 1939 e 1940, ponto de partida do debate sobre feudalismo."
+            "nota": "Edipro. O clássico de 1939 e 1940, ponto de partida do debate sobre feudalismo.",
+            "lingua": "pt"
           },
           {
             "t": "HIST 210: The Early Middle Ages, 284–1000",
@@ -13292,21 +16564,24 @@ window.TRILHAS = [
             "isbn": "9788576521235",
             "url": "https://unesdoc.unesco.org/ark:/48223/pf0000190249",
             "livre": true,
-            "nota": "Edição brasileira de 2010, com licença aberta. O link abre o volume I; os outros têm os números seguintes no mesmo repositório."
+            "nota": "Edição brasileira de 2010, com licença aberta. O link abre o volume I; os outros têm os números seguintes no mesmo repositório.",
+            "lingua": "pt"
           },
           {
             "t": "História da África",
             "a": "José Rivair Macedo",
             "tipo": "livro",
             "isbn": "9788572447997",
-            "nota": "Contexto. Manual curto de um professor da UFRGS."
+            "nota": "Contexto. Manual curto de um professor da UFRGS.",
+            "lingua": "pt"
           },
           {
             "t": "A escravidão na África: uma história de suas transformações",
             "a": "Paul Lovejoy",
             "tipo": "livro",
             "isbn": "9788520005897",
-            "nota": "Civilização Brasileira, 2002. Leitura da USP e peça central do debate sobre o tráfico."
+            "nota": "Civilização Brasileira, 2002. Leitura da USP e peça central do debate sobre o tráfico.",
+            "lingua": "pt"
           },
           {
             "t": "Africa and Africans in the Making of the Atlantic World, 1400–1800",
@@ -13329,7 +16604,8 @@ window.TRILHAS = [
             "a": "V. Y. Mudimbe",
             "tipo": "livro",
             "isbn": "9788532661760",
-            "nota": "Vozes. Como europeus e africanos construíram a ideia de África."
+            "nota": "Vozes. Como europeus e africanos construíram a ideia de África.",
+            "lingua": "pt"
           },
           {
             "t": "21H.165 Modern African History",
@@ -13510,49 +16786,56 @@ window.TRILHAS = [
             "a": "Maria Regina Celestino de Almeida",
             "tipo": "livro",
             "isbn": "9788522508945",
-            "nota": "FGV de Bolso, 2010. Síntese curta da historiografia que trata os indígenas como agentes."
+            "nota": "FGV de Bolso, 2010. Síntese curta da historiografia que trata os indígenas como agentes.",
+            "lingua": "pt"
           },
           {
             "t": "Sob os tempos do equinócio: oito mil anos de história na Amazônia central",
             "a": "Eduardo Góes Neves",
             "tipo": "livro",
             "isbn": "9788571260702",
-            "nota": "Ubu e Edusp, 2022. Arqueologia da Amazônia escrita para leitores de fora da área."
+            "nota": "Ubu e Edusp, 2022. Arqueologia da Amazônia escrita para leitores de fora da área.",
+            "lingua": "pt"
           },
           {
             "t": "Negros da terra: índios e bandeirantes nas origens de São Paulo",
             "a": "John Manuel Monteiro",
             "tipo": "livro",
             "isbn": "9788535933000",
-            "nota": "Companhia das Letras, nova edição. Mudou a leitura das bandeiras ao colocar o trabalho indígena no centro."
+            "nota": "Companhia das Letras, nova edição. Mudou a leitura das bandeiras ao colocar o trabalho indígena no centro.",
+            "lingua": "pt"
           },
           {
             "t": "Sete mitos da conquista espanhola",
             "a": "Matthew Restall",
             "tipo": "livro",
             "isbn": "9788520006887",
-            "nota": "Civilização Brasileira, 2006."
+            "nota": "Civilização Brasileira, 2006.",
+            "lingua": "pt"
           },
           {
             "t": "História da América Latina, vol. 1: América Latina colonial",
             "a": "Leslie Bethell (org.)",
             "tipo": "livro",
             "isbn": "9788531404122",
-            "nota": "Edusp. Os capítulos 1 a 5 tratam da América antes e durante a conquista."
+            "nota": "Edusp. Os capítulos 1 a 5 tratam da América antes e durante a conquista.",
+            "lingua": "pt"
           },
           {
             "t": "História dos índios no Brasil",
             "a": "Manuela Carneiro da Cunha (org.)",
             "tipo": "livro",
             "isbn": "9788571642607",
-            "nota": "Companhia das Letras e Fapesp, 1992. Procure em biblioteca universitária. Indicado pela USP."
+            "nota": "Companhia das Letras e Fapesp, 1992. Procure em biblioteca universitária. Indicado pela USP.",
+            "lingua": "pt"
           },
           {
             "t": "A queda do céu: palavras de um xamã yanomami",
             "a": "Davi Kopenawa e Bruce Albert",
             "tipo": "livro",
             "isbn": "9788535926200",
-            "nota": "Companhia das Letras, 2015. Testemunho, cosmologia e crítica do mundo dos brancos."
+            "nota": "Companhia das Letras, 2015. Testemunho, cosmologia e crítica do mundo dos brancos.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -13748,21 +17031,24 @@ window.TRILHAS = [
             "a": "André de Melo Araújo e outros (orgs.)",
             "tipo": "livro",
             "isbn": "9788532669940",
-            "nota": "Vozes, 2024. Manual de professores brasileiros, usado na USP."
+            "nota": "Vozes, 2024. Manual de professores brasileiros, usado na USP.",
+            "lingua": "pt"
           },
           {
             "t": "O queijo e os vermes",
             "a": "Carlo Ginzburg",
             "tipo": "livro",
             "isbn": "9788535908107",
-            "nota": "Companhia de Bolso. O processo de um moleiro friulano na Inquisição, modelo da micro-história."
+            "nota": "Companhia de Bolso. O processo de um moleiro friulano na Inquisição, modelo da micro-história.",
+            "lingua": "pt"
           },
           {
             "t": "Linhagens do Estado absolutista",
             "a": "Perry Anderson",
             "tipo": "livro",
             "isbn": "9788539306558",
-            "nota": "Unesp. Interpretação marxista clássica do absolutismo."
+            "nota": "Unesp. Interpretação marxista clássica do absolutismo.",
+            "lingua": "pt"
           },
           {
             "t": "World History, Volume 2: from 1400",
@@ -13995,14 +17281,16 @@ window.TRILHAS = [
             "a": "Leslie Bethell (org.)",
             "tipo": "livro",
             "isbn": "9788531404122",
-            "nota": "Edusp. Conquista, governo e Igreja."
+            "nota": "Edusp. Conquista, governo e Igreja.",
+            "lingua": "pt"
           },
           {
             "t": "História da América Latina, vol. 2: América Latina colonial",
             "a": "Leslie Bethell (org.)",
             "tipo": "livro",
             "isbn": "9788531404979",
-            "nota": "Edusp. População, minas, fazendas, cidades e vida intelectual."
+            "nota": "Edusp. População, minas, fazendas, cidades e vida intelectual.",
+            "lingua": "pt"
           },
           {
             "t": "Empires of the Atlantic World: Britain and Spain in America, 1492–1830",
@@ -14016,14 +17304,16 @@ window.TRILHAS = [
             "a": "Eric Williams",
             "tipo": "livro",
             "isbn": "9788535920505",
-            "nota": "Companhia das Letras, 2012. Tese de 1944 que ainda organiza o debate sobre escravidão e indústria."
+            "nota": "Companhia das Letras, 2012. Tese de 1944 que ainda organiza o debate sobre escravidão e indústria.",
+            "lingua": "pt"
           },
           {
             "t": "Brevíssima relação da destruição das Índias",
             "a": "Bartolomé de Las Casas",
             "tipo": "livro",
             "isbn": "9788532675675",
-            "nota": "Vozes. Denúncia escrita para convencer o rei; leia como prova e como propaganda."
+            "nota": "Vozes. Denúncia escrita para convencer o rei; leia como prova e como propaganda.",
+            "lingua": "pt"
           },
           {
             "t": "HIST 116: The American Revolution",
@@ -14223,41 +17513,50 @@ window.TRILHAS = [
         "id": "hist-brasilcol",
         "titulo": "Brasil colonial",
         "resumo": "De 1500 à crise do sistema colonial: engenho, tráfico, sertão, ouro e as interpretações que disputam o sentido da colonização.",
+        "recomenda": [
+          "hist-indigena",
+          "hist-africa"
+        ],
         "fontes": [
           {
             "t": "História do Brasil",
             "a": "Boris Fausto",
             "tipo": "livro",
             "isbn": "9788531413520",
-            "nota": "Edusp. Manual de referência; serve também para Império e República."
+            "nota": "Edusp. Manual de referência; serve também para Império e República.",
+            "lingua": "pt"
           },
           {
             "t": "Brasil: uma biografia",
             "a": "Lilia Moritz Schwarcz e Heloisa Starling",
             "tipo": "livro",
             "isbn": "9788535925661",
-            "nota": "Companhia das Letras. Os capítulos 1 a 7 vão até a chegada da corte."
+            "nota": "Companhia das Letras. Os capítulos 1 a 7 vão até a chegada da corte.",
+            "lingua": "pt"
           },
           {
             "t": "Segredos internos: engenhos e escravos na sociedade colonial",
             "a": "Stuart Schwartz",
             "tipo": "livro",
             "isbn": "9788535941616",
-            "nota": "Companhia das Letras, nova edição. O estudo mais completo do engenho baiano."
+            "nota": "Companhia das Letras, nova edição. O estudo mais completo do engenho baiano.",
+            "lingua": "pt"
           },
           {
             "t": "O trato dos viventes: formação do Brasil no Atlântico Sul",
             "a": "Luiz Felipe de Alencastro",
             "tipo": "livro",
             "isbn": "9788535900088",
-            "nota": "Companhia das Letras. Defende que o Brasil se formou fora do Brasil, junto com Angola."
+            "nota": "Companhia das Letras. Defende que o Brasil se formou fora do Brasil, junto com Angola.",
+            "lingua": "pt"
           },
           {
             "t": "O Antigo Regime nos trópicos: a dinâmica imperial portuguesa, séculos XVI a XVIII",
             "a": "João Fragoso, Maria Fernanda Bicalho e Maria de Fátima Gouvêa (orgs.)",
             "tipo": "livro",
             "isbn": "9788520005644",
-            "nota": "Civilização Brasileira, 2001. Marco da leitura que critica a ideia de antigo sistema colonial."
+            "nota": "Civilização Brasileira, 2001. Marco da leitura que critica a ideia de antigo sistema colonial.",
+            "lingua": "pt"
           },
           {
             "t": "Cultura e opulência do Brasil por suas drogas e minas",
@@ -14265,7 +17564,8 @@ window.TRILHAS = [
             "tipo": "texto",
             "url": "https://digital.bbm.usp.br/handle/bbm/7461",
             "livre": true,
-            "nota": "Publicado em 1711. Edição de 1837 digitalizada pela Biblioteca Brasiliana da USP."
+            "nota": "Publicado em 1711. Edição de 1837 digitalizada pela Biblioteca Brasiliana da USP.",
+            "lingua": "pt"
           },
           {
             "t": "História do Brasil Colonial I e II",
@@ -14273,7 +17573,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHcBEu81oZa84rTzUW-IqId4",
             "livre": true,
-            "nota": "Curso da graduação da USP gravado em aula. O link abre a primeira parte."
+            "nota": "Curso da graduação da USP gravado em aula. O link abre a primeira parte.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -14490,28 +17791,32 @@ window.TRILHAS = [
             "a": "Eric Hobsbawm",
             "tipo": "livro",
             "isbn": "9788577530991",
-            "nota": "Paz e Terra. Primeiro volume da trilogia sobre o longo século XIX."
+            "nota": "Paz e Terra. Primeiro volume da trilogia sobre o longo século XIX.",
+            "lingua": "pt"
           },
           {
             "t": "A era do capital: 1848-1875",
             "a": "Eric Hobsbawm",
             "tipo": "livro",
             "isbn": "9788577531004",
-            "nota": "Paz e Terra."
+            "nota": "Paz e Terra.",
+            "lingua": "pt"
           },
           {
             "t": "A era dos impérios: 1875-1914",
             "a": "Eric Hobsbawm",
             "tipo": "livro",
             "isbn": "9788577531011",
-            "nota": "Paz e Terra."
+            "nota": "Paz e Terra.",
+            "lingua": "pt"
           },
           {
             "t": "Os jacobinos negros: Toussaint L’Ouverture e a Revolução de São Domingos",
             "a": "C. L. R. James",
             "tipo": "livro",
             "isbn": "9788585934484",
-            "nota": "Boitempo. Escrito em 1938 por um historiador de Trinidad."
+            "nota": "Boitempo. Escrito em 1938 por um historiador de Trinidad.",
+            "lingua": "pt"
           },
           {
             "t": "The Transformation of the World: A Global History of the Nineteenth Century",
@@ -14525,7 +17830,8 @@ window.TRILHAS = [
             "a": "Daniel Gomes de Carvalho",
             "tipo": "livro",
             "isbn": "9786555411645",
-            "nota": "Contexto. Síntese recente de um professor da USP, com a historiografia."
+            "nota": "Contexto. Síntese recente de um professor da USP, com a historiografia.",
+            "lingua": "pt"
           },
           {
             "t": "HIST 202: European Civilization, 1648–1945",
@@ -14721,42 +18027,48 @@ window.TRILHAS = [
             "a": "Boris Fausto",
             "tipo": "livro",
             "isbn": "9788531413520",
-            "nota": "Edusp. Manual de referência; as seções 2.25 a 5.9 cobrem o Império."
+            "nota": "Edusp. Manual de referência; as seções 2.25 a 5.9 cobrem o Império.",
+            "lingua": "pt"
           },
           {
             "t": "A construção da ordem e Teatro de sombras",
             "a": "José Murilo de Carvalho",
             "tipo": "livro",
             "isbn": "9788520006184",
-            "nota": "Civilização Brasileira. Quem era a elite imperial e como governava."
+            "nota": "Civilização Brasileira. Quem era a elite imperial e como governava.",
+            "lingua": "pt"
           },
           {
             "t": "O pacto imperial: origens do federalismo no Brasil",
             "a": "Miriam Dolhnikoff",
             "tipo": "livro",
             "isbn": "9788525040398",
-            "nota": "Globo, 2005. Contesta a imagem de um Império centralizado."
+            "nota": "Globo, 2005. Contesta a imagem de um Império centralizado.",
+            "lingua": "pt"
           },
           {
             "t": "Rebelião escrava no Brasil: a história do levante dos malês em 1835",
             "a": "João José Reis",
             "tipo": "livro",
             "isbn": "9788535903942",
-            "nota": "Companhia das Letras, edição revista. Feito com os autos do processo."
+            "nota": "Companhia das Letras, edição revista. Feito com os autos do processo.",
+            "lingua": "pt"
           },
           {
             "t": "A força da escravidão: ilegalidade e costume no Brasil oitocentista",
             "a": "Sidney Chalhoub",
             "tipo": "livro",
             "isbn": "9788535921410",
-            "nota": "Companhia das Letras, 2012."
+            "nota": "Companhia das Letras, 2012.",
+            "lingua": "pt"
           },
           {
             "t": "Flores, votos e balas: o movimento abolicionista brasileiro",
             "a": "Angela Alonso",
             "tipo": "livro",
             "isbn": "9788535926613",
-            "nota": "Companhia das Letras, 2015."
+            "nota": "Companhia das Letras, 2015.",
+            "lingua": "pt"
           },
           {
             "t": "Curso Livre Univesp TV: História do Brasil, Independência",
@@ -14764,7 +18076,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=5pUDP2KUYCY",
             "livre": true,
-            "nota": "Aula em blocos de um professor da USP; o link abre o primeiro."
+            "nota": "Aula em blocos de um professor da USP; o link abre o primeiro.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -15001,42 +18314,48 @@ window.TRILHAS = [
             "a": "Maria Ligia Prado e Gabriela Pellegrino",
             "tipo": "livro",
             "isbn": "9788572448321",
-            "nota": "Contexto, 2014. Síntese das professoras da área na USP; boa primeira leitura."
+            "nota": "Contexto, 2014. Síntese das professoras da área na USP; boa primeira leitura.",
+            "lingua": "pt"
           },
           {
             "t": "História da América Latina, vol. 3: da Independência a 1870",
             "a": "Leslie Bethell (org.)",
             "tipo": "livro",
             "isbn": "9788531405877",
-            "nota": "Edusp."
+            "nota": "Edusp.",
+            "lingua": "pt"
           },
           {
             "t": "História da América Latina, vol. 5: de 1870 a 1930",
             "a": "Leslie Bethell (org.)",
             "tipo": "livro",
             "isbn": "9788531406515",
-            "nota": "Edusp. México, América Central, Andes e Prata, país por país."
+            "nota": "Edusp. México, América Central, Andes e Prata, país por país.",
+            "lingua": "pt"
           },
           {
             "t": "História da América Latina, vol. 7: a América Latina após 1930, Estado e política",
             "a": "Leslie Bethell (org.)",
             "tipo": "livro",
             "isbn": "9788531411427",
-            "nota": "Edusp."
+            "nota": "Edusp.",
+            "lingua": "pt"
           },
           {
             "t": "História da América Latina, vol. 9",
             "a": "Leslie Bethell (org.)",
             "tipo": "livro",
             "isbn": "9788531415012",
-            "nota": "Edusp. México, América Central, Cuba e países andinos depois de 1930."
+            "nota": "Edusp. México, América Central, Cuba e países andinos depois de 1930.",
+            "lingua": "pt"
           },
           {
             "t": "A Revolução Mexicana",
             "a": "Carlos Alberto Sampaio Barbosa",
             "tipo": "livro",
             "isbn": "9788539300426",
-            "nota": "Unesp. Livro curto, indicado pela USP."
+            "nota": "Unesp. Livro curto, indicado pela USP.",
+            "lingua": "pt"
           },
           {
             "t": "História da América Independente I e II",
@@ -15044,7 +18363,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLAudUnJeNg4sHFCZigrLB4DSqcgAIEMT2",
             "livre": true,
-            "nota": "Dois cursos da graduação gravados em aula. O link abre o primeiro."
+            "nota": "Dois cursos da graduação gravados em aula. O link abre o primeiro.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -15315,7 +18635,8 @@ window.TRILHAS = [
             "a": "Eric Hobsbawm",
             "tipo": "livro",
             "isbn": "9788571644687",
-            "nota": "Companhia das Letras. Fio do tópico. O autor era comunista e diz isso; leia com Snyder ao lado."
+            "nota": "Companhia das Letras. Fio do tópico. O autor era comunista e diz isso; leia com Snyder ao lado.",
+            "lingua": "pt"
           },
           {
             "t": "World History, Volume 2: from 1400",
@@ -15331,28 +18652,32 @@ window.TRILHAS = [
             "a": "Sheila Fitzpatrick",
             "tipo": "livro",
             "isbn": "9788593828140",
-            "nota": "Todavia, 2017. Síntese social e política, de fevereiro de 1917 aos expurgos."
+            "nota": "Todavia, 2017. Síntese social e política, de fevereiro de 1917 aos expurgos.",
+            "lingua": "pt"
           },
           {
             "t": "Anatomia do fascismo",
             "a": "Robert O. Paxton",
             "tipo": "livro",
             "isbn": "9786555480849",
-            "nota": "Paz e Terra, 2ª ed., 2023."
+            "nota": "Paz e Terra, 2ª ed., 2023.",
+            "lingua": "pt"
           },
           {
             "t": "Terras de sangue: a Europa entre Hitler e Stalin",
             "a": "Timothy Snyder",
             "tipo": "livro",
             "isbn": "9788501083890",
-            "nota": "Record, 2012. Mortes em massa na Polônia, na Ucrânia, na Bielorrússia e nos países bálticos."
+            "nota": "Record, 2012. Mortes em massa na Polônia, na Ucrânia, na Bielorrússia e nos países bálticos.",
+            "lingua": "pt"
           },
           {
             "t": "Homens comuns: o Batalhão de Polícia da Reserva 101 e a Solução Final na Polônia",
             "a": "Christopher R. Browning",
             "tipo": "livro",
             "isbn": "9788595071995",
-            "nota": "Estudo de caso sobre como policiais de meia-idade passaram a matar."
+            "nota": "Estudo de caso sobre como policiais de meia-idade passaram a matar.",
+            "lingua": "pt"
           },
           {
             "t": "HIST 202: European Civilization, 1648-1945",
@@ -15602,42 +18927,48 @@ window.TRILHAS = [
             "a": "Boris Fausto",
             "tipo": "livro",
             "isbn": "9788531413520",
-            "nota": "Edusp, 14ª ed. Caps. 6 e 7."
+            "nota": "Edusp, 14ª ed. Caps. 6 e 7.",
+            "lingua": "pt"
           },
           {
             "t": "Brasil: uma biografia",
             "a": "Lilia Moritz Schwarcz e Heloisa Starling",
             "tipo": "livro",
             "isbn": "9788535925661",
-            "nota": "Companhia das Letras. Caps. 13 e 14."
+            "nota": "Companhia das Letras. Caps. 13 e 14.",
+            "lingua": "pt"
           },
           {
             "t": "Os bestializados: o Rio de Janeiro e a República que não foi",
             "a": "José Murilo de Carvalho",
             "tipo": "livro",
             "isbn": "9788535930870",
-            "nota": "Companhia das Letras. Participação política na capital nos primeiros anos do regime."
+            "nota": "Companhia das Letras. Participação política na capital nos primeiros anos do regime.",
+            "lingua": "pt"
           },
           {
             "t": "Coronelismo, enxada e voto",
             "a": "Victor Nunes Leal",
             "tipo": "livro",
             "isbn": "9788535921304",
-            "nota": "Companhia das Letras, 7ª ed. Clássico de 1949."
+            "nota": "Companhia das Letras, 7ª ed. Clássico de 1949.",
+            "lingua": "pt"
           },
           {
             "t": "A Revolta da Vacina: mentes insanas em corpos rebeldes",
             "a": "Nicolau Sevcenko",
             "tipo": "livro",
             "isbn": "9788539307203",
-            "nota": "Unesp, 2018. Curto; a USP pede a leitura integral."
+            "nota": "Unesp, 2018. Curto; a USP pede a leitura integral.",
+            "lingua": "pt"
           },
           {
             "t": "A invenção do trabalhismo",
             "a": "Angela de Castro Gomes",
             "tipo": "livro",
             "isbn": "9788522509065",
-            "nota": "Editora FGV. O ISBN é do e-book; as páginas citadas são da 3ª ed. impressa, de 2005."
+            "nota": "Editora FGV. O ISBN é do e-book; as páginas citadas são da 3ª ed. impressa, de 2005.",
+            "lingua": "pt"
           },
           {
             "t": "História do Brasil Independente II",
@@ -15645,7 +18976,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=F82MJ4nXiic&list=PLAudUnJeNg4s-4VovmXIdTvgsFberfNEq",
             "livre": true,
-            "nota": "Curso da graduação, gravado em aula. Aulas 1 a 5 neste tópico."
+            "nota": "Curso da graduação, gravado em aula. Aulas 1 a 5 neste tópico.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -15863,41 +19195,50 @@ window.TRILHAS = [
         "id": "hist-brasilrep2",
         "titulo": "Brasil República II: de 1945 ao presente",
         "resumo": "A democracia de 1946, o golpe de 1964, a ditadura, a Constituição de 1988 e a Nova República, com os debates que seguem abertos.",
+        "recomenda": [
+          "hist-americacont",
+          "soc-quali"
+        ],
         "fontes": [
           {
             "t": "História do Brasil",
             "a": "Boris Fausto",
             "tipo": "livro",
             "isbn": "9788531413520",
-            "nota": "Edusp, 14ª ed. Caps. 8 a 12; o 12 é de Sérgio Fausto."
+            "nota": "Edusp, 14ª ed. Caps. 8 a 12; o 12 é de Sérgio Fausto.",
+            "lingua": "pt"
           },
           {
             "t": "Brasil: uma biografia",
             "a": "Lilia Moritz Schwarcz e Heloisa Starling",
             "tipo": "livro",
             "isbn": "9788535925661",
-            "nota": "Companhia das Letras. Caps. 15 a 18."
+            "nota": "Companhia das Letras. Caps. 15 a 18.",
+            "lingua": "pt"
           },
           {
             "t": "1964: história do regime militar brasileiro",
             "a": "Marcos Napolitano",
             "tipo": "livro",
             "isbn": "9788572448260",
-            "nota": "Contexto, 2014. Doze capítulos, em ordem quase cronológica."
+            "nota": "Contexto, 2014. Doze capítulos, em ordem quase cronológica.",
+            "lingua": "pt"
           },
           {
             "t": "Passados presentes: o golpe de 1964 e a ditadura militar",
             "a": "Rodrigo Patto Sá Motta",
             "tipo": "livro",
             "isbn": "9786559790326",
-            "nota": "Zahar, 2021. Cada capítulo responde a uma polêmica pública com pesquisa."
+            "nota": "Zahar, 2021. Cada capítulo responde a uma polêmica pública com pesquisa.",
+            "lingua": "pt"
           },
           {
             "t": "História do Brasil contemporâneo: da morte de Vargas aos dias atuais",
             "a": "Carlos Fico",
             "tipo": "livro",
             "isbn": "9788572449359",
-            "nota": "Contexto, 2015. Síntese curta."
+            "nota": "Contexto, 2015. Síntese curta.",
+            "lingua": "pt"
           },
           {
             "t": "Relatório da Comissão Nacional da Verdade",
@@ -15905,7 +19246,8 @@ window.TRILHAS = [
             "tipo": "texto",
             "url": "https://www.gov.br/memoriasreveladas/pt-br/assuntos/comissoes-da-verdade/cnv",
             "livre": true,
-            "nota": "Três volumes, de 2014. O volume 3 traz a ficha de cada morto ou desaparecido reconhecido."
+            "nota": "Três volumes, de 2014. O volume 3 traz a ficha de cada morto ou desaparecido reconhecido.",
+            "lingua": "pt"
           },
           {
             "t": "História do Brasil Independente II",
@@ -15913,7 +19255,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=qJnCQXEZyz8&list=PLAudUnJeNg4s-4VovmXIdTvgsFberfNEq",
             "livre": true,
-            "nota": "Aulas 6 a 11 neste tópico."
+            "nota": "Aulas 6 a 11 neste tópico.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -16161,48 +19504,57 @@ window.TRILHAS = [
         "id": "hist-teoria",
         "titulo": "Teoria e historiografia",
         "resumo": "Como os historiadores pensaram o próprio trabalho, de Ranke à história global: modelos de explicação, narrativa, gênero, crítica pós-colonial e tempo.",
+        "recomenda": [
+          "soc-marx"
+        ],
         "fontes": [
           {
             "t": "A Escola dos Annales (1929-1989): a revolução francesa da historiografia",
             "a": "Peter Burke",
             "tipo": "livro",
             "isbn": "9788539300761",
-            "nota": "Unesp, 2ª ed., 2010."
+            "nota": "Unesp, 2ª ed., 2010.",
+            "lingua": "pt"
           },
           {
             "t": "A escrita da história: novas perspectivas",
             "a": "Peter Burke (org.)",
             "tipo": "livro",
             "isbn": "9788571390270",
-            "nota": "Unesp, 1992. Um capítulo por abordagem, escrito por quem a praticava."
+            "nota": "Unesp, 1992. Um capítulo por abordagem, escrito por quem a praticava.",
+            "lingua": "pt"
           },
           {
             "t": "Costumes em comum: estudos sobre a cultura popular tradicional",
             "a": "E. P. Thompson",
             "tipo": "livro",
             "isbn": "9788571648203",
-            "nota": "Companhia das Letras."
+            "nota": "Companhia das Letras.",
+            "lingua": "pt"
           },
           {
             "t": "Futuro passado: contribuição à semântica dos tempos históricos",
             "a": "Reinhart Koselleck",
             "tipo": "livro",
             "isbn": "9788585910839",
-            "nota": "Contraponto/PUC-Rio. Denso; leia só os capítulos indicados."
+            "nota": "Contraponto/PUC-Rio. Denso; leia só os capítulos indicados.",
+            "lingua": "pt"
           },
           {
             "t": "Regimes de historicidade: presentismo e experiências do tempo",
             "a": "François Hartog",
             "tipo": "livro",
             "isbn": "9788565381468",
-            "nota": "Autêntica, 2013."
+            "nota": "Autêntica, 2013.",
+            "lingua": "pt"
           },
           {
             "t": "O que é a história global?",
             "a": "Sebastian Conrad",
             "tipo": "livro",
             "isbn": "9789724423050",
-            "nota": "Edições 70, 2020. Edição portuguesa; traz defesas e limites do campo."
+            "nota": "Edições 70, 2020. Edição portuguesa; traz defesas e limites do campo.",
+            "lingua": "pt"
           },
           {
             "t": "21H.390: Theories and Methods in the Study of History",
@@ -16423,21 +19775,24 @@ window.TRILHAS = [
             "a": "Jonathan D. Spence",
             "tipo": "livro",
             "isbn": "9788571645103",
-            "nota": "Companhia das Letras, 1996. Do fim da dinastia Ming aos anos 1980. Só em sebo ou biblioteca."
+            "nota": "Companhia das Letras, 1996. Do fim da dinastia Ming aos anos 1980. Só em sebo ou biblioteca.",
+            "lingua": "pt"
           },
           {
             "t": "História concisa do Japão",
             "a": "Brett L. Walker",
             "tipo": "livro",
             "isbn": "9788572839990",
-            "nota": "Edipro, 2017. Dá atenção ao meio ambiente."
+            "nota": "Edipro, 2017. Dá atenção ao meio ambiente.",
+            "lingua": "pt"
           },
           {
             "t": "História concisa da Índia moderna",
             "a": "Barbara D. Metcalf e Thomas R. Metcalf",
             "tipo": "livro",
             "isbn": "9788572838191",
-            "nota": "Edipro, 2013. Dos sultanatos ao século XXI."
+            "nota": "Edipro, 2013. Dos sultanatos ao século XXI.",
+            "lingua": "pt"
           },
           {
             "t": "World History, Volume 1: to 1500",
@@ -16686,35 +20041,40 @@ window.TRILHAS = [
             "a": "Albert Hourani",
             "tipo": "livro",
             "isbn": "9788535908671",
-            "nota": "Companhia de Bolso. Síntese clássica, dividida em cinco partes e 26 capítulos."
+            "nota": "Companhia de Bolso. Síntese clássica, dividida em cinco partes e 26 capítulos.",
+            "lingua": "pt"
           },
           {
             "t": "Os árabes: uma história",
             "a": "Eugene Rogan",
             "tipo": "livro",
             "isbn": "9786559790203",
-            "nota": "Zahar, 2021. Do século XVI à Primavera Árabe, com muitos relatos de época."
+            "nota": "Zahar, 2021. Do século XVI à Primavera Árabe, com muitos relatos de época.",
+            "lingua": "pt"
           },
           {
             "t": "O Império Otomano: das origens ao século XX",
             "a": "Donald Quataert",
             "tipo": "livro",
             "isbn": "9789724415239",
-            "nota": "Edições 70. Ajuda a desmontar a tese de um declínio contínuo."
+            "nota": "Edições 70. Ajuda a desmontar a tese de um declínio contínuo.",
+            "lingua": "pt"
           },
           {
             "t": "Orientalismo: o Oriente como invenção do Ocidente",
             "a": "Edward W. Said",
             "tipo": "livro",
             "isbn": "9788535910452",
-            "nota": "Companhia de Bolso."
+            "nota": "Companhia de Bolso.",
+            "lingua": "pt"
           },
           {
             "t": "O mundo muçulmano",
             "a": "Peter Demant",
             "tipo": "livro",
             "isbn": "9788572442558",
-            "nota": "Contexto. Introdução escrita por um professor da USP."
+            "nota": "Contexto. Introdução escrita por um professor da USP.",
+            "lingua": "pt"
           },
           {
             "t": "O conflito Israel-Palestina",
@@ -16722,7 +20082,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLAudUnJeNg4vGHU6TeAdWgu3Y_MlPJgD_",
             "livre": true,
-            "nota": "Curso de 2015 em quatorze aulas, cada uma em várias partes."
+            "nota": "Curso de 2015 em quatorze aulas, cada uma em várias partes.",
+            "lingua": "pt"
           },
           {
             "t": "21H.161: The Middle East in the 20th Century",
@@ -16935,13 +20296,17 @@ window.TRILHAS = [
         "titulo": "História dos Estados Unidos",
         "optativo": true,
         "resumo": "Colônias, independência, escravidão, guerra civil, indústria, império e direitos civis, com a questão racial como fio condutor.",
+        "recomenda": [
+          "hist-americacont"
+        ],
         "fontes": [
           {
             "t": "História dos Estados Unidos: das origens ao século XXI",
             "a": "Leandro Karnal, Sean Purdy, Luiz Estevam Fernandes e Marcus Vinícius de Morais",
             "tipo": "livro",
             "isbn": "9788572443616",
-            "nota": "Contexto. Síntese brasileira, da colonização ao começo do século XXI."
+            "nota": "Contexto. Síntese brasileira, da colonização ao começo do século XXI.",
+            "lingua": "pt"
           },
           {
             "t": "U.S. History",
@@ -16957,14 +20322,16 @@ window.TRILHAS = [
             "a": "W. E. B. Du Bois",
             "tipo": "livro",
             "isbn": "9786557175392",
-            "nota": "Boitempo e Editora da Unicamp, 2026. Publicado em 1935, mudou a história da Reconstrução."
+            "nota": "Boitempo e Editora da Unicamp, 2026. Publicado em 1935, mudou a história da Reconstrução.",
+            "lingua": "pt"
           },
           {
             "t": "Enterrem meu coração na curva do rio",
             "a": "Dee Brown",
             "tipo": "livro",
             "isbn": "9786556661414",
-            "nota": "L&PM. A conquista do Oeste contada pelos povos indígenas, com discursos e registros de tratados."
+            "nota": "L&PM. A conquista do Oeste contada pelos povos indígenas, com discursos e registros de tratados.",
+            "lingua": "pt"
           },
           {
             "t": "HIST 116: The American Revolution",
@@ -17182,6 +20549,9 @@ window.TRILHAS = [
         "titulo": "História das ciências e da saúde",
         "optativo": true,
         "resumo": "Como o conhecimento da natureza foi produzido em cada época: Bagdá, Galileu, o mundo colonial, micróbios, eugenia e bomba atômica. A filosofia da ciência fica na trilha de Filosofia.",
+        "recomenda": [
+          "bio-evolucao"
+        ],
         "fontes": [
           {
             "t": "The Scientific Revolution",
@@ -17195,21 +20565,24 @@ window.TRILHAS = [
             "a": "Sidney Chalhoub",
             "tipo": "livro",
             "isbn": "9788535930092",
-            "nota": "Companhia das Letras. Febre amarela, varíola e política no Rio do século XIX."
+            "nota": "Companhia das Letras. Febre amarela, varíola e política no Rio do século XIX.",
+            "lingua": "pt"
           },
           {
             "t": "Imperialismo ecológico",
             "a": "Alfred W. Crosby",
             "tipo": "livro",
             "isbn": "9788535918595",
-            "nota": "Companhia de Bolso. Plantas, animais e doenças na expansão europeia."
+            "nota": "Companhia de Bolso. Plantas, animais e doenças na expansão europeia.",
+            "lingua": "pt"
           },
           {
             "t": "A hora da eugenia: raça, gênero e nação na América Latina",
             "a": "Nancy Leys Stepan",
             "tipo": "livro",
             "isbn": "9788589697057",
-            "nota": "Editora Fiocruz, 2005. Compara Brasil, Argentina e México."
+            "nota": "Editora Fiocruz, 2005. Compara Brasil, Argentina e México.",
+            "lingua": "pt"
           },
           {
             "t": "A recepção do darwinismo no Brasil",
@@ -17218,7 +20591,8 @@ window.TRILHAS = [
             "isbn": "9788575414965",
             "url": "https://doi.org/10.7476/9788575414965",
             "livre": true,
-            "nota": "Editora Fiocruz, aberto na SciELO Livros."
+            "nota": "Editora Fiocruz, aberto na SciELO Livros.",
+            "lingua": "pt"
           },
           {
             "t": "HIST 234: Epidemics in Western Society since 1600",
@@ -17429,13 +20803,18 @@ window.TRILHAS = [
         "titulo": "História econômica",
         "optativo": true,
         "resumo": "Por que algumas regiões enriqueceram antes: população, comércio, escravidão, indústria, instituições e desenvolvimento, com o Brasil no conjunto.",
+        "recomenda": [
+          "hist-seculo19",
+          "soc-economia"
+        ],
         "fontes": [
           {
             "t": "História econômica global",
             "a": "Robert C. Allen",
             "tipo": "livro",
             "isbn": "9788525436740",
-            "nota": "L&PM, 2017. Nove capítulos curtos, bom ponto de partida."
+            "nota": "L&PM, 2017. Nove capítulos curtos, bom ponto de partida.",
+            "lingua": "pt"
           },
           {
             "t": "The British Industrial Revolution in Global Perspective",
@@ -17456,14 +20835,16 @@ window.TRILHAS = [
             "a": "Eric Williams",
             "tipo": "livro",
             "isbn": "9788535920505",
-            "nota": "Companhia das Letras, 2012. Publicado em 1944."
+            "nota": "Companhia das Letras, 2012. Publicado em 1944.",
+            "lingua": "pt"
           },
           {
             "t": "Formação econômica do Brasil",
             "a": "Celso Furtado",
             "tipo": "livro",
             "isbn": "9788535909524",
-            "nota": "Companhia das Letras. Publicado em 1959."
+            "nota": "Companhia das Letras. Publicado em 1959.",
+            "lingua": "pt"
           },
           {
             "t": "World Economic History before the Industrial Revolution",
@@ -17682,27 +21063,33 @@ window.TRILHAS = [
   {
     "id": "qui",
     "nome": "Química",
-    "resumo": "Da química geral ao núcleo do bacharelado: orgânica, analítica, físico-química, inorgânica, bioquímica e prática de laboratório.",
+    "resumo": "Da química geral ao núcleo do bacharelado: orgânica, analítica, físico-química, inorgânica e bioquímica. O laboratório vem por vídeo e simulação, sem bancada, e a física do curso está na trilha Física.",
     "consultados": "USP (IQ, Bacharelado em Química), Unicamp (IQ, curso 5), MIT (Course 5 e OCW), Cambridge (Natural Sciences Tripos, Chemistry), Oxford, Yale e Berkeley.",
     "topicos": [
       {
         "id": "qui-geral1",
         "titulo": "Química geral I: átomos, ligações e matéria",
         "resumo": "Medidas, mol, estequiometria, estrutura eletrônica, tabela periódica, ligações químicas, gases e fases condensadas.",
+        "recomenda": [
+          "fis-moderna",
+          "fis-termo"
+        ],
         "fontes": [
           {
             "t": "Princípios de química: questionando a vida moderna e o meio ambiente",
             "a": "Peter Atkins, Loretta Jones e Leroy Laverman",
             "isbn": "9788582604618",
             "nota": "7ª ed. (Bookman, 2018). Livro-texto de referência do primeiro ano, mais exigente que os manuais introdutórios.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Química: a ciência central",
             "a": "Theodore Brown, Eugene LeMay, Bruce Bursten e outros",
             "isbn": "9788543005652",
             "nota": "13ª ed. (Pearson, 2016). Muitos exercícios graduados, bom para quem retoma a química do ensino médio.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Chemistry 2e",
@@ -17727,7 +21114,8 @@ window.TRILHAS = [
             "url": "https://www.youtube.com/playlist?list=PLAudUnJeNg4vPBwTS8TXgo7mp-3cENkPs",
             "livre": true,
             "nota": "Curso do Instituto de Química da USP gravado em 2015, em português.",
-            "tipo": "aulas"
+            "tipo": "aulas",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -17952,20 +21340,25 @@ window.TRILHAS = [
         "id": "qui-geral2",
         "titulo": "Química geral II: energia, equilíbrio e velocidade",
         "resumo": "Termoquímica, soluções, equilíbrio, ácidos e bases, solubilidade, eletroquímica e cinética no nível do primeiro ano.",
+        "recomenda": [
+          "fis-termo"
+        ],
         "fontes": [
           {
             "t": "Princípios de química: questionando a vida moderna e o meio ambiente",
             "a": "Peter Atkins, Loretta Jones e Leroy Laverman",
             "isbn": "9788582604618",
             "nota": "7ª ed. (Bookman, 2018). Livro-texto de referência do primeiro ano, mais exigente que os manuais introdutórios.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Química: a ciência central",
             "a": "Theodore Brown, Eugene LeMay, Bruce Bursten e outros",
             "isbn": "9788543005652",
             "nota": "13ª ed. (Pearson, 2016). Muitos exercícios graduados, bom para quem retoma a química do ensino médio.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Chemistry 2e",
@@ -17990,7 +21383,8 @@ window.TRILHAS = [
             "url": "https://www.youtube.com/playlist?list=PLAudUnJeNg4vPBwTS8TXgo7mp-3cENkPs",
             "livre": true,
             "nota": "Curso do Instituto de Química da USP gravado em 2015, em português.",
-            "tipo": "aulas"
+            "tipo": "aulas",
+            "lingua": "pt"
           },
           {
             "t": "ChemCollective: Virtual Labs",
@@ -18177,6 +21571,10 @@ window.TRILHAS = [
         "id": "qui-laboratorio",
         "titulo": "Prática de laboratório, segurança e tratamento de dados",
         "resumo": "Segurança, vidraria, técnicas de separação, titulação, caderno e incerteza, estudados por demonstrações gravadas, bancada virtual e dados publicados.",
+        "recomenda": [
+          "fis-experimental",
+          "mat-estat"
+        ],
         "fontes": [
           {
             "t": "Prudent Practices in the Laboratory",
@@ -18191,7 +21589,8 @@ window.TRILHAS = [
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHfZckMCUDl7BFWS9JhEF6hX",
             "livre": true,
             "nota": "Sete aulas em português sobre segurança, rótulos, armazenamento e resíduos.",
-            "tipo": "aulas"
+            "tipo": "aulas",
+            "lingua": "pt"
           },
           {
             "t": "Organic Chemistry Lab Techniques",
@@ -18417,13 +21816,17 @@ window.TRILHAS = [
         "id": "qui-organica1",
         "titulo": "Química orgânica I: estrutura, estereoquímica e mecanismos",
         "resumo": "Estrutura e acidez, conformação, estereoquímica, mecanismos com setas curvas, alcenos, alcinos, haletos, álcoois e éteres.",
+        "requer": [
+          "qui-geral1"
+        ],
         "fontes": [
           {
             "t": "Química Orgânica, volume 1",
             "a": "T. W. Graham Solomons, Craig Fryhle e Scott Snyder",
             "isbn": "9788521635475",
             "nota": "12ª ed. (LTC, 2018). O livro de orgânica mais usado no Brasil, com muitos exercícios.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Organic Chemistry",
@@ -18463,7 +21866,8 @@ window.TRILHAS = [
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHf0GaPrTFHw3MF19Q53LIZI",
             "livre": true,
             "nota": "Curso curto em português, bom como primeira passada.",
-            "tipo": "aulas"
+            "tipo": "aulas",
+            "lingua": "pt"
           },
           {
             "t": "5.12 Organic Chemistry I",
@@ -18674,7 +22078,8 @@ window.TRILHAS = [
             "a": "T. W. Graham Solomons, Craig Fryhle e Scott Snyder",
             "isbn": "9788521635482",
             "nota": "12ª ed. (LTC, 2018).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Organic Chemistry",
@@ -18721,7 +22126,8 @@ window.TRILHAS = [
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHfpEUOKPfajMHmNc9lDgs1j",
             "livre": true,
             "nota": "Curso curto em português sobre carbonilas e haletos.",
-            "tipo": "aulas"
+            "tipo": "aulas",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -18902,27 +22308,37 @@ window.TRILHAS = [
         "id": "qui-analitica",
         "titulo": "Química analítica: equilíbrio, volumetria e calibração",
         "resumo": "Planejamento da análise, calibração, amostragem, equilíbrios em solução, gravimetria, volumetria e validação de métodos.",
+        "requer": [
+          "qui-geral2"
+        ],
+        "recomenda": [
+          "qui-laboratorio",
+          "mat-estat"
+        ],
         "fontes": [
           {
             "t": "Análise Química Quantitativa",
             "a": "Daniel C. Harris e Charles A. Lucy",
             "isbn": "9788521634386",
             "nota": "9ª ed. (LTC, 2017). Livro-texto padrão da área.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Fundamentos de Química Analítica",
             "a": "Douglas Skoog, Donald West, James Holler e Stanley Crouch",
             "isbn": "9788522116607",
             "nota": "9ª ed. (Cengage, 2014). Muito usado nos cursos brasileiros.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Química Analítica Quantitativa Elementar",
             "a": "Nivaldo Baccan e outros",
             "isbn": "9788521202967",
             "nota": "3ª ed. (Blucher, 2001). Livro brasileiro de gravimetria e volumetria, com procedimentos detalhados.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Analytical Chemistry 2.1",
@@ -18938,7 +22354,8 @@ window.TRILHAS = [
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHfb06rugyqC_znsk-wNTyQU",
             "livre": true,
             "nota": "Curso em português que segue a ordem clássica da analítica quantitativa.",
-            "tipo": "aulas"
+            "tipo": "aulas",
+            "lingua": "pt"
           },
           {
             "t": "Quantifying Uncertainty in Analytical Measurement",
@@ -19079,13 +22496,22 @@ window.TRILHAS = [
         "id": "qui-termodinamica",
         "titulo": "Termodinâmica química",
         "resumo": "Potencial químico, misturas, equilíbrio de fases, equilíbrio químico e células galvânicas, com a ponte para a termodinâmica estatística.",
+        "requer": [
+          "mat-calc2"
+        ],
+        "recomenda": [
+          "fis-termo",
+          "fis-estatistica",
+          "qui-geral2"
+        ],
         "fontes": [
           {
             "t": "Físico-Química, volume 1",
             "a": "Peter Atkins e Julio de Paula",
             "isbn": "9788521634621",
             "nota": "10ª ed. (LTC, 2017). Livro-texto mais adotado de físico-química.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Physical Chemistry: A Molecular Approach",
@@ -19132,7 +22558,8 @@ window.TRILHAS = [
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHdHkbSPYe4rHWJowtWadyEI",
             "livre": true,
             "nota": "28 aulas em português, de gases a equilíbrio químico.",
-            "tipo": "aulas"
+            "tipo": "aulas",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -19282,6 +22709,13 @@ window.TRILHAS = [
         "id": "qui-cinetica",
         "titulo": "Cinética química e catálise",
         "resumo": "Leis de velocidade, mecanismos, teoria do estado de transição, dinâmica molecular, catálise, superfícies e cinética de eletrodos.",
+        "requer": [
+          "mat-edo"
+        ],
+        "recomenda": [
+          "mat-numericos",
+          "qui-geral2"
+        ],
         "fontes": [
           {
             "t": "Chemical Kinetics and Reaction Dynamics",
@@ -19295,7 +22729,8 @@ window.TRILHAS = [
             "a": "Peter Atkins e Julio de Paula",
             "isbn": "9788521634638",
             "nota": "10ª ed. (LTC, 2017).",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Physical Chemistry",
@@ -19327,14 +22762,16 @@ window.TRILHAS = [
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHfwIOkO0vGy_LzUjHbcESIJ",
             "livre": true,
             "nota": "14 aulas em português sobre cinética e eletroquímica.",
-            "tipo": "aulas"
+            "tipo": "aulas",
+            "lingua": "pt"
           },
           {
             "t": "Eletroquímica: princípios e aplicações",
             "a": "Edson Ticianelli e Ernesto Gonzalez",
             "isbn": "9788531404245",
             "nota": "Edusp. Texto brasileiro sobre eletrodos, catálise e conversão de energia.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -19497,27 +22934,37 @@ window.TRILHAS = [
         "id": "qui-bioquimica",
         "titulo": "Bioquímica",
         "resumo": "Água, proteínas, enzimas, carboidratos, lipídios e ácidos nucleicos, e as vias centrais do metabolismo com a sua energética.",
+        "requer": [
+          "qui-organica1",
+          "qui-geral2"
+        ],
+        "recomenda": [
+          "qui-organica2"
+        ],
         "fontes": [
           {
             "t": "Princípios de Bioquímica de Lehninger",
             "a": "David L. Nelson, Michael M. Cox e Aaron A. Hoskins",
             "isbn": "9786558820697",
             "nota": "8ª ed. (Artmed, 2022). Referência mundial do curso.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Bioquímica Básica",
             "a": "Anita Marzzoco e Bayardo Baptista Torres",
             "isbn": "9788527727730",
             "nota": "Guanabara Koogan, 2015. Livro brasileiro, curto e claro sobre metabolismo.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Fundamentos de Bioquímica",
             "a": "Donald Voet, Judith Voet e Charlotte Pratt",
             "isbn": "9788582710654",
             "nota": "4ª ed. (Artmed, 2014). Dá mais peso à química das reações.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Fundamentals of Biochemistry",
@@ -19541,7 +22988,8 @@ window.TRILHAS = [
             "url": "https://www.youtube.com/playlist?list=PLAudUnJeNg4sJXpT-KXR_vVxG7ipT9e1Z",
             "livre": true,
             "nota": "Curso do Instituto de Química da USP gravado em 2013.",
-            "tipo": "aulas"
+            "tipo": "aulas",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -19729,6 +23177,13 @@ window.TRILHAS = [
         "id": "qui-quantica",
         "titulo": "Química quântica",
         "resumo": "Dos modelos exatos aos cálculos de estrutura eletrônica: átomos, moléculas diatômicas, método de Hückel, Hartree-Fock e teoria do funcional da densidade.",
+        "requer": [
+          "mat-alglin1"
+        ],
+        "recomenda": [
+          "fis-quantica1",
+          "mat-edo"
+        ],
         "fontes": [
           {
             "t": "Quantum Chemistry",
@@ -19781,7 +23236,8 @@ window.TRILHAS = [
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHdnfU6bq1Ow1mkjmDy3jY94",
             "livre": true,
             "nota": "Oito aulas curtas em português.",
-            "tipo": "aulas"
+            "tipo": "aulas",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -19955,27 +23411,34 @@ window.TRILHAS = [
         "id": "qui-inorganica1",
         "titulo": "Química inorgânica I: simetria, sólidos e elementos",
         "resumo": "Simetria molecular, orbitais moleculares, ácidos e bases de Lewis, diagramas de potencial, estrutura e ligação dos sólidos e química dos grupos principais.",
+        "recomenda": [
+          "mat-algebra",
+          "qui-geral2"
+        ],
         "fontes": [
           {
             "t": "Química Inorgânica",
             "a": "Mark Weller, Tina Overton, Jonathan Rourke e Fraser Armstrong",
             "isbn": "9788582604403",
             "nota": "6ª ed. (Bookman, 2017). Sucessor do Shriver & Atkins, referência do curso em muitas universidades.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Química Inorgânica, volume 1",
             "a": "Catherine Housecroft e Alan Sharpe",
             "isbn": "9788521623274",
             "nota": "LTC, 2013. Boa cobertura descritiva dos elementos.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Química inorgânica",
             "a": "Gary Miessler, Paul Fischer e Donald Tarr",
             "isbn": "9788543000299",
             "nota": "5ª ed. (Pearson, 2014). Segue a mesma ordem de capítulos do texto aberto do LibreTexts.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Inorganic Chemistry",
@@ -19999,7 +23462,8 @@ window.TRILHAS = [
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHfqcbATVGXhz5ipGj9VqWTN",
             "livre": true,
             "nota": "28 aulas em português: os grupos da tabela, metais de transição e complexos.",
-            "tipo": "aulas"
+            "tipo": "aulas",
+            "lingua": "pt"
           },
           {
             "t": "3.091 Introduction to Solid-State Chemistry",
@@ -20179,20 +23643,29 @@ window.TRILHAS = [
         "id": "qui-espectroscopia",
         "titulo": "Espectroscopia molecular e determinação de estruturas",
         "resumo": "Rotação, vibração, espectros eletrônicos e ressonância magnética nuclear, e o uso conjunto de infravermelho, massas e RMN para descobrir uma estrutura.",
+        "requer": [
+          "qui-organica1"
+        ],
+        "recomenda": [
+          "qui-organica2",
+          "fis-quantica2"
+        ],
         "fontes": [
           {
             "t": "Identificação espectrométrica de compostos orgânicos",
             "a": "Robert Silverstein, Francis Webster, David Kiemle e David Bryce",
             "isbn": "9788521636373",
             "nota": "8ª ed. (LTC, 2019). Referência de infravermelho, massas e RMN, com tabelas.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Introdução à espectroscopia",
             "a": "Donald Pavia, Gary Lampman, George Kriz e James Vyvyan",
             "isbn": "9788522107087",
             "nota": "Tradução da 4ª ed. (Cengage, 2010). Muitos problemas de elucidação.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Symmetry and Spectroscopy",
@@ -20410,20 +23883,26 @@ window.TRILHAS = [
         "id": "qui-inorganica2",
         "titulo": "Química inorgânica II: coordenação e organometálicos",
         "resumo": "Complexos de metais de transição, campo cristalino e campo ligante, espectros, magnetismo, mecanismos de reação, organometálicos e catálise.",
+        "recomenda": [
+          "qui-quantica",
+          "qui-cinetica"
+        ],
         "fontes": [
           {
             "t": "Química Inorgânica",
             "a": "Mark Weller, Tina Overton, Jonathan Rourke e Fraser Armstrong",
             "isbn": "9788582604403",
             "nota": "6ª ed. (Bookman, 2017). Sucessor do Shriver & Atkins, referência do curso em muitas universidades.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Química inorgânica",
             "a": "Gary Miessler, Paul Fischer e Donald Tarr",
             "isbn": "9788543000299",
             "nota": "5ª ed. (Pearson, 2014). Segue a mesma ordem de capítulos do texto aberto do LibreTexts.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Organotransition Metal Chemistry: From Bonding to Catalysis",
@@ -20634,27 +24113,37 @@ window.TRILHAS = [
         "id": "qui-instrumental",
         "titulo": "Análise instrumental e separações",
         "resumo": "Sinal e ruído, métodos ópticos, atômicos e eletroanalíticos, cromatografia, eletroforese, espectrometria de massas e calibração multivariada.",
+        "requer": [
+          "qui-analitica"
+        ],
+        "recomenda": [
+          "fis-eletronica",
+          "mat-estat"
+        ],
         "fontes": [
           {
             "t": "Princípios de Análise Instrumental",
             "a": "F. James Holler, Douglas Skoog e Stanley Crouch",
             "isbn": "9788577804603",
             "nota": "6ª ed. (Bookman, 2009). Funcionamento dos instrumentos em detalhe.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Análise Química Quantitativa",
             "a": "Daniel C. Harris e Charles A. Lucy",
             "isbn": "9788521634386",
             "nota": "9ª ed. (LTC, 2017). Boa ponte entre a analítica clássica e os instrumentos.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Fundamentos de cromatografia",
             "a": "Carol Collins, Gilberto Braga e Pierina Bonato",
             "isbn": "9788526807044",
             "nota": "Editora da Unicamp, 2006. O texto brasileiro de referência em cromatografia.",
-            "tipo": "livro"
+            "tipo": "livro",
+            "lingua": "pt"
           },
           {
             "t": "Analytical Chemistry 2.1",
@@ -20678,7 +24167,8 @@ window.TRILHAS = [
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHeZYW2y7n4ggS7auFDj8Jwk",
             "livre": true,
             "nota": "14 aulas em português, uma por técnica.",
-            "tipo": "aulas"
+            "tipo": "aulas",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -20842,8 +24332,8 @@ window.TRILHAS = [
   {
     "id": "soc",
     "nome": "Sociologia",
-    "resumo": "Dos clássicos aos métodos e às desigualdades brasileiras, com bases de antropologia e de ciência política.",
-    "consultados": "USP (FFLCH), Unicamp (IFCH), LSE e Berkeley. Open Yale Courses para as aulas de teoria clássica.",
+    "resumo": "Dos clássicos aos métodos e às desigualdades brasileiras, com bases de antropologia, de ciência política e de economia.",
+    "consultados": "USP (FFLCH), Unicamp (IFCH), LSE e Berkeley. Open Yale Courses para as aulas de teoria clássica. MIT OpenCourseWare 14.01 e 14.02 para as aulas de economia.",
     "topicos": [
       {
         "id": "soc-intro",
@@ -20855,7 +24345,8 @@ window.TRILHAS = [
             "a": "Anthony Giddens e Philip W. Sutton",
             "tipo": "livro",
             "isbn": "9786559760237",
-            "nota": "Penso, 2023. Manual amplo; use como referência durante a trilha toda."
+            "nota": "Penso, 2023. Manual amplo; use como referência durante a trilha toda.",
+            "lingua": "pt"
           },
           {
             "t": "Introduction to Sociology 3e",
@@ -20870,7 +24361,8 @@ window.TRILHAS = [
             "a": "Zygmunt Bauman e Tim May",
             "tipo": "livro",
             "isbn": "9788537801970",
-            "nota": "Zahar, 2010. Parte de situações comuns para chegar aos conceitos."
+            "nota": "Zahar, 2010. Parte de situações comuns para chegar aos conceitos.",
+            "lingua": "pt"
           },
           {
             "t": "Sociologia (curso em vídeo)",
@@ -20878,7 +24370,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=N3RLbnb_heI&list=PLxI8Can9yAHdEeECcx32SxoTcAYe26vD6",
             "livre": true,
-            "nota": "21 vídeos curtos em português."
+            "nota": "21 vídeos curtos em português.",
+            "lingua": "pt"
           },
           {
             "t": "Práticas de Leitura e Escrita Acadêmicas",
@@ -20886,7 +24379,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=IjfRa5t2W7Y&list=PLAudUnJeNg4vWJhEJ_da26C-QW5qiS7uZ",
             "livre": true,
-            "nota": "Gravado na FFLCH em 2017. Aulas 2, 8, 9 e 10 neste tópico."
+            "nota": "Gravado na FFLCH em 2017. Aulas 2, 8, 9 e 10 neste tópico.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -21036,34 +24530,42 @@ window.TRILHAS = [
         "id": "soc-marx",
         "titulo": "Karl Marx",
         "resumo": "Alienação, história, classes e capital, lidos nos textos e postos diante das críticas.",
+        "recomenda": [
+          "hist-seculo19",
+          "hist-economica"
+        ],
         "fontes": [
           {
             "t": "O capital: crítica da economia política, livro I",
             "a": "Karl Marx",
             "tipo": "livro",
             "isbn": "9788575593202",
-            "nota": "Boitempo, 2013, tradução de Rubens Enderle. Os números dos capítulos seguem a edição alemã."
+            "nota": "Boitempo, 2013, tradução de Rubens Enderle. Os números dos capítulos seguem a edição alemã.",
+            "lingua": "pt"
           },
           {
             "t": "Manuscritos econômico-filosóficos",
             "a": "Karl Marx",
             "tipo": "livro",
             "isbn": "9788575590027",
-            "nota": "Boitempo."
+            "nota": "Boitempo.",
+            "lingua": "pt"
           },
           {
             "t": "A ideologia alemã",
             "a": "Karl Marx e Friedrich Engels",
             "tipo": "livro",
             "isbn": "9788575590737",
-            "nota": "Boitempo."
+            "nota": "Boitempo.",
+            "lingua": "pt"
           },
           {
             "t": "Para entender O capital: livro I",
             "a": "David Harvey",
             "tipo": "livro",
             "isbn": "9788575593233",
-            "nota": "Boitempo, 2013. Guia de leitura na ordem do original, escrito por um marxista."
+            "nota": "Boitempo, 2013. Guia de leitura na ordem do original, escrito por um marxista.",
+            "lingua": "pt"
           },
           {
             "t": "Textos de Marx e Engels em português",
@@ -21071,7 +24573,8 @@ window.TRILHAS = [
             "tipo": "texto",
             "url": "https://www.marxists.org/portugues/marx/1848/ManifestoDoPartidoComunista/index.htm",
             "livre": true,
-            "nota": "Manifesto, 18 Brumário, Manuscritos, O capital e outros, em traduções variadas."
+            "nota": "Manifesto, 18 Brumário, Manuscritos, O capital e outros, em traduções variadas.",
+            "lingua": "pt"
           },
           {
             "t": "SOCY 151: Foundations of Modern Social Theory",
@@ -21086,7 +24589,8 @@ window.TRILHAS = [
             "a": "Anthony Giddens",
             "tipo": "livro",
             "isbn": "9789722317542",
-            "nota": "Presença, edição portuguesa. Compara Marx, Durkheim e Weber."
+            "nota": "Presença, edição portuguesa. Compara Marx, Durkheim e Weber.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -21253,35 +24757,40 @@ window.TRILHAS = [
             "a": "Émile Durkheim",
             "tipo": "livro",
             "isbn": "9788533604490",
-            "nota": "Martins Fontes, 1995."
+            "nota": "Martins Fontes, 1995.",
+            "lingua": "pt"
           },
           {
             "t": "Da divisão do trabalho social",
             "a": "Émile Durkheim",
             "tipo": "livro",
             "isbn": "9788533624368",
-            "nota": "Martins Fontes, 2008, tradução de Eduardo Brandão."
+            "nota": "Martins Fontes, 2008, tradução de Eduardo Brandão.",
+            "lingua": "pt"
           },
           {
             "t": "O suicídio: estudo de sociologia",
             "a": "Émile Durkheim",
             "tipo": "livro",
             "isbn": "9788533611054",
-            "nota": "Martins Fontes, 2004. Se o assunto pesar para você, o CVV atende de graça pelo 188."
+            "nota": "Martins Fontes, 2004. Se o assunto pesar para você, o CVV atende de graça pelo 188.",
+            "lingua": "pt"
           },
           {
             "t": "As formas elementares da vida religiosa",
             "a": "Émile Durkheim",
             "tipo": "livro",
             "isbn": "9788533605152",
-            "nota": "Martins Fontes, 1996, tradução de Paulo Neves."
+            "nota": "Martins Fontes, 1996, tradução de Paulo Neves.",
+            "lingua": "pt"
           },
           {
             "t": "Essencial sociologia",
             "a": "André Botelho (org.)",
             "tipo": "livro",
             "isbn": "9788563560780",
-            "nota": "Penguin-Companhia, 2013. Reúne textos de Marx, Durkheim, Simmel e Weber."
+            "nota": "Penguin-Companhia, 2013. Reúne textos de Marx, Durkheim, Simmel e Weber.",
+            "lingua": "pt"
           },
           {
             "t": "SOCY 151: Foundations of Modern Social Theory",
@@ -21470,41 +24979,49 @@ window.TRILHAS = [
         "id": "soc-weber",
         "titulo": "Max Weber e Georg Simmel",
         "resumo": "Sentido da ação, capitalismo, dominação e burocracia em Weber; dinheiro e metrópole em Simmel.",
+        "recomenda": [
+          "hist-moderna"
+        ],
         "fontes": [
           {
             "t": "A ética protestante e o \"espírito\" do capitalismo",
             "a": "Max Weber",
             "tipo": "livro",
             "isbn": "9788535904703",
-            "nota": "Companhia das Letras, 2004, edição de Antônio Flávio Pierucci."
+            "nota": "Companhia das Letras, 2004, edição de Antônio Flávio Pierucci.",
+            "lingua": "pt"
           },
           {
             "t": "Essencial sociologia",
             "a": "André Botelho (org.)",
             "tipo": "livro",
             "isbn": "9788563560780",
-            "nota": "Penguin-Companhia, 2013. Traz quatro textos de Weber e três de Simmel."
+            "nota": "Penguin-Companhia, 2013. Traz quatro textos de Weber e três de Simmel.",
+            "lingua": "pt"
           },
           {
             "t": "Ensaios de sociologia",
             "a": "Max Weber",
             "tipo": "livro",
             "isbn": "9788521613213",
-            "nota": "LTC. Coletânea com os textos sobre burocracia e sobre classe, estamento e partido."
+            "nota": "LTC. Coletânea com os textos sobre burocracia e sobre classe, estamento e partido.",
+            "lingua": "pt"
           },
           {
             "t": "Crítica e resignação: Max Weber e a teoria social",
             "a": "Gabriel Cohn",
             "tipo": "livro",
             "isbn": "9788533619074",
-            "nota": "Martins Fontes, 2003. Estudo brasileiro clássico sobre o método de Weber."
+            "nota": "Martins Fontes, 2003. Estudo brasileiro clássico sobre o método de Weber.",
+            "lingua": "pt"
           },
           {
             "t": "O desencantamento do mundo: todos os passos do conceito em Max Weber",
             "a": "Antônio Flávio Pierucci",
             "tipo": "livro",
             "isbn": "9788573262780",
-            "nota": "Editora 34."
+            "nota": "Editora 34.",
+            "lingua": "pt"
           },
           {
             "t": "SOCY 151: Foundations of Modern Social Theory",
@@ -21520,7 +25037,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=XeXtOpETjWs",
             "livre": true,
-            "nota": "Duas partes, em português."
+            "nota": "Duas partes, em português.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -21702,35 +25220,40 @@ window.TRILHAS = [
             "a": "Erving Goffman",
             "tipo": "livro",
             "isbn": "9788532608758",
-            "nota": "Vozes."
+            "nota": "Vozes.",
+            "lingua": "pt"
           },
           {
             "t": "Outsiders: estudos de sociologia do desvio",
             "a": "Howard S. Becker",
             "tipo": "livro",
             "isbn": "9788537801086",
-            "nota": "Zahar, 2008."
+            "nota": "Zahar, 2008.",
+            "lingua": "pt"
           },
           {
             "t": "A lógica da ação coletiva",
             "a": "Mancur Olson",
             "tipo": "livro",
             "isbn": "9788531405037",
-            "nota": "Edusp."
+            "nota": "Edusp.",
+            "lingua": "pt"
           },
           {
             "t": "A distinção: crítica social do julgamento",
             "a": "Pierre Bourdieu",
             "tipo": "livro",
             "isbn": "9788588840683",
-            "nota": "Edusp e Zouk."
+            "nota": "Edusp e Zouk.",
+            "lingua": "pt"
           },
           {
             "t": "Vigiar e punir: nascimento da prisão",
             "a": "Michel Foucault",
             "tipo": "livro",
             "isbn": "9788532605085",
-            "nota": "Vozes."
+            "nota": "Vozes.",
+            "lingua": "pt"
           },
           {
             "t": "Breve Introdução ao Pensamento de Pierre Bourdieu",
@@ -21738,7 +25261,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=R5J-zXXn2aI",
             "livre": true,
-            "nota": "Curso em quatro aulas."
+            "nota": "Curso em quatro aulas.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -21948,27 +25472,33 @@ window.TRILHAS = [
         "id": "soc-quanti",
         "titulo": "Métodos quantitativos",
         "resumo": "Da pergunta ao modelo: medir, amostrar, montar um questionário e ler uma regressão com dados públicos.",
+        "recomenda": [
+          "mat-estat"
+        ],
         "fontes": [
           {
             "t": "Métodos estatísticos para as ciências sociais",
             "a": "Alan Agresti e Barbara Finlay",
             "tipo": "livro",
             "isbn": "9788563899651",
-            "nota": "Penso, 4ª ed. A teoria de base está em 'Probabilidade' e 'Estatística', na trilha de Matemática."
+            "nota": "Penso, 4ª ed. A teoria de base está em 'Probabilidade' e 'Estatística', na trilha de Matemática.",
+            "lingua": "pt"
           },
           {
             "t": "Fundamentos da pesquisa em ciência política",
             "a": "Paul M. Kellstedt e Guy D. Whitten",
             "tipo": "livro",
             "isbn": "9788521209973",
-            "nota": "Blucher, 2015. Forte em desenho de pesquisa e causalidade."
+            "nota": "Blucher, 2015. Forte em desenho de pesquisa e causalidade.",
+            "lingua": "pt"
           },
           {
             "t": "Métodos de pesquisas de survey",
             "a": "Earl Babbie",
             "tipo": "livro",
             "isbn": "9788570411754",
-            "nota": "Editora UFMG. Referência para amostra e questionário; os exemplos são antigos."
+            "nota": "Editora UFMG. Referência para amostra e questionário; os exemplos são antigos.",
+            "lingua": "pt"
           },
           {
             "t": "Questionários: recomendações para formatação",
@@ -21976,7 +25506,8 @@ window.TRILHAS = [
             "tipo": "texto",
             "url": "http://www.ipea.gov.br/portal/images/stories/PDFs/TDs/td_1063.pdf",
             "livre": true,
-            "nota": "Texto para Discussão 1063, de 2005."
+            "nota": "Texto para Discussão 1063, de 2005.",
+            "lingua": "pt"
           },
           {
             "t": "The Effect",
@@ -22184,28 +25715,32 @@ window.TRILHAS = [
             "a": "Howard S. Becker",
             "tipo": "livro",
             "isbn": "9788537800461",
-            "nota": "Zahar, 2007. Sobre como pensar com os casos."
+            "nota": "Zahar, 2007. Sobre como pensar com os casos.",
+            "lingua": "pt"
           },
           {
             "t": "Guia para a pesquisa de campo",
             "a": "Stéphane Beaud e Florence Weber",
             "tipo": "livro",
             "isbn": "9788532635730",
-            "nota": "Vozes, 2007. Do primeiro contato à análise de entrevistas."
+            "nota": "Vozes, 2007. Do primeiro contato à análise de entrevistas.",
+            "lingua": "pt"
           },
           {
             "t": "Sociedade de esquina",
             "a": "William Foote Whyte",
             "tipo": "livro",
             "isbn": "9788571108608",
-            "nota": "Zahar, 2005. O anexo conta como a pesquisa foi feita."
+            "nota": "Zahar, 2005. O anexo conta como a pesquisa foi feita.",
+            "lingua": "pt"
           },
           {
             "t": "A pesquisa qualitativa: enfoques epistemológicos e metodológicos",
             "a": "Jean Poupart e outros",
             "tipo": "livro",
             "isbn": "9788532636812",
-            "nota": "Vozes. Um capítulo por técnica."
+            "nota": "Vozes. Um capítulo por técnica.",
+            "lingua": "pt"
           },
           {
             "t": "Museu da Pessoa",
@@ -22213,7 +25748,8 @@ window.TRILHAS = [
             "tipo": "site",
             "url": "https://museudapessoa.org/historia-de-vida/lavadeira-dos-outros/",
             "livre": true,
-            "nota": "Entrevistas de história de vida publicadas com transcrição."
+            "nota": "Entrevistas de história de vida publicadas com transcrição.",
+            "lingua": "pt"
           },
           {
             "t": "Etnografias urbanas",
@@ -22221,7 +25757,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=Yx93G4MJBwA&list=PLy0IdlptYwJYwaalB1hqFu9ulneIle6d6",
             "livre": true,
-            "nota": "Série em vídeo. A aula 6 trata de método."
+            "nota": "Série em vídeo. A aula 6 trata de método.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -22392,48 +25929,57 @@ window.TRILHAS = [
         "id": "soc-antropologia",
         "titulo": "Fundamentos de antropologia",
         "resumo": "Trabalho de campo, parentesco, troca, ritual e mito, e a crítica que a antropologia fez a si mesma.",
+        "recomenda": [
+          "let-linguistica"
+        ],
         "fontes": [
           {
             "t": "Antropologia cultural",
             "a": "Franz Boas",
             "tipo": "livro",
             "isbn": "9788537802885",
-            "nota": "Zahar. Cinco textos, organizados por Celso Castro."
+            "nota": "Zahar. Cinco textos, organizados por Celso Castro.",
+            "lingua": "pt"
           },
           {
             "t": "Argonautas do Pacífico Ocidental: introdução e capítulo 1",
             "a": "Bronislaw Malinowski",
             "tipo": "livro",
             "isbn": "9788592886950",
-            "nota": "Ubu. Traz só a introdução e o capítulo 1; o livro completo em inglês é gratuito no Gutenberg."
+            "nota": "Ubu. Traz só a introdução e o capítulo 1; o livro completo em inglês é gratuito no Gutenberg.",
+            "lingua": "pt"
           },
           {
             "t": "Sociologia e antropologia",
             "a": "Marcel Mauss",
             "tipo": "livro",
             "isbn": "9788575032299",
-            "nota": "Cosac Naify, 2003; a Ubu reeditou."
+            "nota": "Cosac Naify, 2003; a Ubu reeditou.",
+            "lingua": "pt"
           },
           {
             "t": "Bruxaria, oráculos e magia entre os Azande",
             "a": "E. E. Evans-Pritchard",
             "tipo": "livro",
             "isbn": "9788571108226",
-            "nota": "Zahar. Edição resumida pela antropóloga Eva Gillies."
+            "nota": "Zahar. Edição resumida pela antropóloga Eva Gillies.",
+            "lingua": "pt"
           },
           {
             "t": "Antropologia estrutural",
             "a": "Claude Lévi-Strauss",
             "tipo": "livro",
             "isbn": "9788540504165",
-            "nota": "Cosac Naify; a Ubu reeditou."
+            "nota": "Cosac Naify; a Ubu reeditou.",
+            "lingua": "pt"
           },
           {
             "t": "A interpretação das culturas",
             "a": "Clifford Geertz",
             "tipo": "livro",
             "isbn": "9788524500893",
-            "nota": "LTC."
+            "nota": "LTC.",
+            "lingua": "pt"
           },
           {
             "t": "Introduction to Anthropology",
@@ -22608,6 +26154,9 @@ window.TRILHAS = [
         "id": "soc-politica",
         "titulo": "Fundamentos de ciência política",
         "resumo": "Estado, regimes, eleições, partidos e o presidencialismo de coalizão, com dados para comparar países.",
+        "recomenda": [
+          "hist-moderna"
+        ],
         "fontes": [
           {
             "t": "Introduction to Political Science",
@@ -22622,21 +26171,24 @@ window.TRILHAS = [
             "a": "Charles Tilly",
             "tipo": "livro",
             "isbn": "9788531403521",
-            "nota": "Edusp, 1996."
+            "nota": "Edusp, 1996.",
+            "lingua": "pt"
           },
           {
             "t": "Poliarquia: participação e oposição",
             "a": "Robert A. Dahl",
             "tipo": "livro",
             "isbn": "9788531404092",
-            "nota": "Edusp, 1997."
+            "nota": "Edusp, 1997.",
+            "lingua": "pt"
           },
           {
             "t": "Modelos de democracia",
             "a": "Arend Lijphart",
             "tipo": "livro",
             "isbn": "9788520005705",
-            "nota": "Civilização Brasileira, 2003. Compara 36 democracias."
+            "nota": "Civilização Brasileira, 2003. Compara 36 democracias.",
+            "lingua": "pt"
           },
           {
             "t": "Ciência Política",
@@ -22644,7 +26196,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=6VKTCg1P3-s&list=PLAudUnJeNg4vx_JmejKagYjp9ZQ3UDJSE",
             "livre": true,
-            "nota": "Curso gravado em nove aulas."
+            "nota": "Curso gravado em nove aulas.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -22825,51 +26378,379 @@ window.TRILHAS = [
         ]
       },
       {
+        "id": "soc-economia",
+        "titulo": "Fundamentos de economia",
+        "resumo": "Micro e macroeconomia básicas e a economia brasileira desde 1945, com as escolas que discordam sobre preço, moeda e desenvolvimento.",
+        "recomenda": [
+          "hist-brasilrep2"
+        ],
+        "fontes": [
+          {
+            "t": "The Economy 2.0: Microeconomics e Macroeconomics",
+            "a": "The CORE Team",
+            "tipo": "texto",
+            "url": "https://books.core-econ.org/the-economy/",
+            "livre": true,
+            "nota": "Livro-texto gratuito em inglês, em dois volumes. Trata poder, conflito e desigualdade dentro dos modelos."
+          },
+          {
+            "t": "Introdução à economia",
+            "a": "N. Gregory Mankiw",
+            "tipo": "livro",
+            "isbn": "9788582606766",
+            "nota": "Bookman, 2025, 10ª ed. Primeiro manual da bibliografia da disciplina da USP, que cita a tradução da 2ª ed.",
+            "lingua": "pt"
+          },
+          {
+            "t": "O funcionamento da economia capitalista: uma introdução ao estudo da economia",
+            "a": "Jorge Miglioli, Luiz Gonzaga Belluzzo e Sérgio Silva",
+            "tipo": "livro",
+            "isbn": "9788586215964",
+            "url": "https://www.eco.unicamp.br/images/publicacoes/Livros/geral/O%20funcionamento%20da%20economia%20capitalista.pdf",
+            "livre": true,
+            "nota": "IE-Unicamp, 2017. Apostilas de 1976 cujos capítulos seguem a mesma ordem da ementa da disciplina da Unicamp. PDF gratuito.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Economia brasileira contemporânea: 1945-2015",
+            "a": "Fabio Giambiagi, Lavinia Barros de Castro, Jennifer Hermann e André Villela (orgs.)",
+            "tipo": "livro",
+            "isbn": "9788535267938",
+            "nota": "Elsevier, 2016, 3ª ed. Um capítulo por período de governo, com apêndice estatístico.",
+            "lingua": "pt"
+          },
+          {
+            "t": "14.01 Principles of Microeconomics",
+            "a": "Jonathan Gruber (MIT OpenCourseWare)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/video_galleries/video-lectures/",
+            "livre": true,
+            "nota": "26 aulas gravadas em 2023, em inglês."
+          },
+          {
+            "t": "14.02 Principles of Macroeconomics",
+            "a": "Ricardo Caballero (MIT OpenCourseWare)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/14-02-principles-of-macroeconomics-spring-2023/video_galleries/1402-lecture-videos/",
+            "livre": true,
+            "nota": "25 aulas gravadas em 2023, em inglês."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-economia-1",
+            "t": "Duas portas de entrada",
+            "d": "Os manuais mais usados começam pela escolha sob escassez: toda decisão tem um custo de oportunidade. A economia política de tradição clássica e marxista, base da disciplina da Unicamp, começa pela produção e pela divisão do produto entre salários, lucros e impostos.",
+            "onde": "CORE, Microeconomics, seções 2.2 e 3.2; Mankiw, capítulo de abertura, sobre os dez princípios; Miglioli, Belluzzo e Silva, introdução e 'Produção e preços' (p. 9-48)",
+            "fazer": "Calcule o custo de oportunidade de um ano de estudo em tempo integral para quem deixaria de ganhar um salário mínimo, somando mensalidade e renda perdida. Depois decomponha o preço de um pão em custos, lucro e impostos, como nos quadros de Miglioli, e diga que pergunta cada abordagem faz sobre ele.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lec 1: Introduction to Principles of Microeconomics and Supply & Demand",
+                "a": "Jonathan Gruber (MIT OpenCourseWare)",
+                "ano": 2023,
+                "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/resources/lec-1-introduction-to-principles-of-microeconomics-and-supply-demand/",
+                "nota": "Apresenta a economia como ciência da escolha sob escassez."
+              }
+            ]
+          },
+          {
+            "id": "soc-economia-2",
+            "t": "Oferta, demanda e elasticidade",
+            "d": "Num mercado com muitos compradores e vendedores, o preço tende ao ponto em que a quantidade oferecida iguala a procurada, e muda quando custos, renda ou gostos mudam. A elasticidade mede quanto a quantidade reage ao preço e decide quem arca com um imposto.",
+            "onde": "CORE, Microeconomics, seções 7.5, 8.2, 8.6 e 8.12; Mankiw, capítulos sobre oferta e demanda e sobre elasticidade; MIT 14.01, aula 9",
+            "fazer": "Invente uma tabela de demanda por passagens de ônibus com cinco tarifas. Calcule a elasticidade pelo método do ponto médio entre duas tarifas vizinhas e diga se a receita da empresa sobe ou cai com o aumento.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lec 9: Supply and Demand & Consumer/Producer Surplus",
+                "a": "Jonathan Gruber (MIT OpenCourseWare)",
+                "ano": 2023,
+                "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/resources/lec-9-supply-and-demand-consumerproducer-surplus/",
+                "nota": "Equilíbrio de mercado e excedentes."
+              },
+              {
+                "tipo": "texto",
+                "t": "8.13 Price controls",
+                "a": "The CORE Team",
+                "url": "https://books.core-econ.org/the-economy/microeconomics/08-supply-demand-13-price-controls.html",
+                "nota": "O que acontece quando o governo fixa o preço abaixo do equilíbrio."
+              }
+            ]
+          },
+          {
+            "id": "soc-economia-3",
+            "t": "Concorrência, monopólio e oligopólio",
+            "d": "O manual compara estruturas de mercado pelo número de empresas e pelo poder de fixar preço: na concorrência perfeita o preço iguala o custo marginal, no monopólio fica acima dele. Na tradição de Marx e de Schumpeter, a concorrência é um processo histórico de inovação que tende a concentrar os mercados.",
+            "onde": "CORE, Microeconomics, seções 7.6, 7.8, 7.10 e 7.12; Mankiw, capítulos sobre monopólio e oligopólio; Miglioli, Belluzzo e Silva, 'O mecanismo de mercado' (p. 170-176); MIT 14.01, aulas 11 e 13",
+            "fazer": "Calcule o índice HHI, a soma dos quadrados das participações, de dois mercados inventados: um com quatro empresas de 25% e outro com 55%, 25%, 15% e 5%. Depois escolha uma fase do capitalismo descrita por Proni e explique por que ali a concorrência concentrou o mercado em vez de baixar o preço até o custo.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "O império da concorrência: uma perspectiva histórica das origens e expansão do capitalismo",
+                "a": "Marcelo Weishaupt Proni",
+                "ano": 1997,
+                "url": "https://ipardes.emnuvens.com.br/revistaparanaense/article/view/293",
+                "nota": "Panorama histórico do capitalismo centrado no papel da concorrência. Leitura da disciplina da Unicamp."
+              }
+            ]
+          },
+          {
+            "id": "soc-economia-4",
+            "t": "Salário, lucro e repartição da renda",
+            "d": "Na teoria marginalista, cada fator de produção recebe o valor do que acrescenta ao produto. Na tradição clássica e marxista, o preço é custo mais uma margem de lucro, e a parte de salários e de lucros depende de poder de mercado e de barganha; o modelo de CORE, em que a empresa paga acima do salário de reserva para manter o empregado trabalhando, fica entre as duas. A teoria do mais-valor está em 'Karl Marx' e a desigualdade entre pessoas em 'Estratificação, desigualdade e mobilidade', nesta trilha.",
+            "onde": "Mankiw, capítulo sobre os mercados de fatores de produção; Miglioli, Belluzzo e Silva, 'Preço e lucro' (p. 163-204); CORE, Microeconomics, seções 6.9 a 6.13; MIT 14.01, aulas 15 e 16",
+            "fazer": "Na tabela 6614 do SIDRA, veja a fração do PIB paga como remuneração do trabalho de 2000 a 2021. Escreva como a teoria marginalista e a da margem de lucro explicariam a alta até 2016 e a queda em 2021, e diga que dado separaria as duas explicações.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Tabela 6614: fração das remunerações do trabalho no PIB",
+                "a": "IBGE, SIDRA",
+                "url": "https://sidra.ibge.gov.br/tabela/6614",
+                "nota": "Indicador anual dos Objetivos de Desenvolvimento Sustentável, de 2000 a 2021."
+              },
+              {
+                "tipo": "texto",
+                "t": "6.13 Application: The minimum wage",
+                "a": "The CORE Team",
+                "url": "https://books.core-econ.org/the-economy/microeconomics/06-firm-and-employees-13-minimum-wage.html",
+                "nota": "Mostra como, quando o empregador tem poder no mercado de trabalho, o salário mínimo pode elevar salário e emprego."
+              }
+            ]
+          },
+          {
+            "id": "soc-economia-5",
+            "t": "Medir a produção: PIB, renda e despesa",
+            "d": "O PIB mede a mesma produção de três jeitos, pela soma do valor adicionado, das rendas e das despesas finais, e as três contas precisam fechar. Ele deixa de fora o trabalho doméstico não pago e o dano ambiental, por isso não mede bem-estar; o trabalho de cuidado aparece em 'Gênero, família e sexualidade', nesta trilha.",
+            "onde": "Miglioli, Belluzzo e Silva, 'A produção' (p. 99-132); CORE, Macroeconomics, seções 3.2 a 3.4; Mankiw, capítulo sobre a medida da renda de uma nação; MIT 14.02, aula 2",
+            "fazer": "Na tabela 1846 do SIDRA, some consumo das famílias, consumo do governo, formação bruta de capital fixo, variação de estoque e exportações, e subtraia as importações, para os quatro trimestres do último ano. Confira se o total bate com o PIB e calcule a fatia de cada componente.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Tabela 1846: valores a preços correntes",
+                "a": "IBGE, SIDRA",
+                "url": "https://sidra.ibge.gov.br/tabela/1846",
+                "nota": "Contas nacionais trimestrais desde 1996, pela ótica da produção e da despesa."
+              },
+              {
+                "tipo": "aula",
+                "t": "Lecture 2: Basic Macroeconomic Concepts",
+                "a": "Ricardo Caballero (MIT OpenCourseWare)",
+                "ano": 2023,
+                "url": "https://ocw.mit.edu/courses/14-02-principles-of-macroeconomics-spring-2023/resources/1402-sp23-lecture-2-v2_mp4/",
+                "nota": "Medição da economia, que acompanha o cap. 2 do manual de Blanchard."
+              }
+            ]
+          },
+          {
+            "id": "soc-economia-6",
+            "t": "Desemprego, demanda e política fiscal",
+            "d": "Keynes atribuiu o desemprego persistente à falta de demanda, que o gasto público pode suprir com efeito multiplicado. Outros economistas dão mais peso ao lado da oferta e às contas públicas, e o debate sobre austeridade depois de 2010 opôs as duas leituras.",
+            "onde": "CORE, Macroeconomics, seções 1.5 a 1.8, 3.6 a 3.8 e 5.6 a 5.8; Mankiw, capítulos sobre desemprego e sobre a influência das políticas monetária e fiscal na demanda agregada; MIT 14.02, aulas 3 e 8",
+            "fazer": "Com a tabela 4099 do SIDRA, faça um gráfico da taxa de desocupação desde 2012. Leia os resumos de Blanchard e Leigh e de Alesina e Ardagna e escreva o que cada um faria prever para um corte de gastos em 2015.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Growth Forecast Errors and Fiscal Multipliers",
+                "a": "Olivier Blanchard e Daniel Leigh",
+                "ano": 2013,
+                "url": "https://doi.org/10.5089/9781475576443.001",
+                "nota": "Texto para discussão do FMI. Nos países ricos, ajustes fiscais maiores vieram com crescimento abaixo do previsto, sinal de multiplicadores maiores que os supostos."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Large Changes in Fiscal Policy: Taxes Versus Spending",
+                "a": "Alberto Alesina e Silvia Ardagna",
+                "ano": 2009,
+                "url": "https://doi.org/10.3386/w15438",
+                "nota": "Texto para discussão do NBER. Nos países da OCDE entre 1970 e 2007, ajustes por corte de gasto causaram menos recessões que ajustes por aumento de imposto."
+              },
+              {
+                "tipo": "prática",
+                "t": "Tabela 4099: taxas de desocupação e de subutilização",
+                "a": "IBGE, PNAD Contínua",
+                "url": "https://sidra.ibge.gov.br/tabela/4099",
+                "nota": "Série trimestral desde 2012."
+              }
+            ]
+          },
+          {
+            "id": "soc-economia-7",
+            "t": "Moeda, juros e inflação",
+            "d": "A maior parte do dinheiro é criada pelos bancos quando emprestam, e o banco central age pelo preço do dinheiro, a taxa de juros. Monetaristas ligam a inflação ao excesso de moeda; outras escolas dão mais peso a custos, câmbio e disputa entre salários e lucros. No Brasil, o Copom fixa a Selic para cumprir uma meta de inflação desde 1999.",
+            "onde": "CORE, Macroeconomics, seções 4.3, 4.4, 5.9, 5.10 e 6.5 a 6.8; Mankiw, capítulos sobre o sistema monetário e sobre crescimento da moeda e inflação; MIT 14.02, aulas 4 e 9",
+            "fazer": "Na página de histórico das metas do Banco Central, anote os anos em que a inflação ficou fora do intervalo de tolerância. Escolha um deles, leia a carta aberta do presidente do Banco Central e classifique cada causa citada como choque de oferta, de demanda ou de câmbio.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Money creation in the modern economy",
+                "a": "Michael McLeay, Amar Radia e Ryland Thomas (Bank of England)",
+                "ano": 2014,
+                "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+                "nota": "O banco central inglês explica que os bancos criam moeda ao emprestar."
+              },
+              {
+                "tipo": "prática",
+                "t": "Histórico: meta de inflação vs. inflação efetiva",
+                "a": "Banco Central do Brasil",
+                "url": "https://www.bcb.gov.br/controleinflacao/historicometas",
+                "nota": "Metas, inflação de cada ano e cartas abertas desde 1999."
+              }
+            ]
+          },
+          {
+            "id": "soc-economia-8",
+            "t": "Comércio, câmbio e restrição externa",
+            "d": "Ricardo mostrou que dois países ganham ao se especializar no que produzem com menor custo relativo, mesmo que um seja mais eficiente em tudo. Prebisch e a Cepal responderam que os preços dos produtos primários caem diante dos industriais e que, sem indústria, o crescimento da periferia esbarra na falta de divisas.",
+            "onde": "CORE, Microeconomics, seção 2.3; CORE, Macroeconomics, seções 5.14, 7.2 e 7.6; Mankiw, capítulo sobre comércio internacional; MIT 14.01, aula 18; MIT 14.02, aula 21",
+            "fazer": "Faça a conta da vantagem comparativa com dois países, dois bens e horas de trabalho inventadas. Depois, na série 23079 do Banco Central, anote o saldo em transações correntes de dezembro de 1998, 2002 e 2014 e diga o que aconteceu com o câmbio no ano seguinte a cada um.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Ricardo's Difficult Idea",
+                "a": "Paul Krugman",
+                "url": "https://web.mit.edu/krugman/www/ricardo.htm",
+                "nota": "Defesa da vantagem comparativa e das razões por que ela é mal entendida. Em inglês."
+              },
+              {
+                "tipo": "texto",
+                "t": "O desenvolvimento econômico da América Latina e seus principais problemas",
+                "a": "Raúl Prebisch",
+                "ano": 1949,
+                "url": "https://periodicos.fgv.br/rbe/article/view/2443",
+                "nota": "O manifesto da Cepal, na Revista Brasileira de Economia."
+              },
+              {
+                "tipo": "prática",
+                "t": "Transações correntes acumulado em 12 meses em relação ao PIB",
+                "a": "Banco Central do Brasil, dados abertos",
+                "url": "https://dadosabertos.bcb.gov.br/dataset/23079-transacoes-correntes-acumulado-em-12-meses-em-relacao-ao-pib---mensal",
+                "nota": "Série mensal desde 1995."
+              }
+            ]
+          },
+          {
+            "id": "soc-economia-9",
+            "t": "Industrialização e dívida, de 1945 a 1984",
+            "d": "O Plano de Metas, as reformas de 1964, o milagre e o II PND fizeram do Brasil uma economia industrial, com Estado forte e capital estrangeiro. O II PND, lançado depois do choque do petróleo, é lido por uns como resposta racional que completou a indústria e por outros como a origem da crise da dívida; a política do período está em 'Brasil República II: de 1945 ao presente', na trilha de História.",
+            "onde": "Giambiagi e outros, caps. 1 a 4; Fonseca e Monteiro, artigo indicado abaixo",
+            "fazer": "Monte uma linha do tempo de 1956 a 1984 com quatro planos ou choques e, para cada um, o objetivo declarado e o resultado em crescimento e inflação segundo Giambiagi e outros. Marque onde as interpretações resumidas por Fonseca e Monteiro discordam.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "O Estado e suas razões: o II PND",
+                "a": "Pedro Cezar Dutra Fonseca e Sergio Marley Modesto Monteiro",
+                "ano": 2008,
+                "url": "https://doi.org/10.1590/s0101-31572008000100002",
+                "nota": "Revê as explicações do plano e defende que razão política e razão econômica se completavam."
+              }
+            ]
+          },
+          {
+            "id": "soc-economia-10",
+            "t": "Da inflação alta ao Real e à recessão de 2014 a 2016",
+            "d": "Com contratos indexados, a inflação passada se repetia; essa inércia inspirou o congelamento do Cruzado em 1986 e, depois do fracasso dele e de outros planos, o desenho do Real, com a URV, em 1994. Depois vieram o tripé de metas de inflação, câmbio flutuante e superávit primário, o crescimento dos anos 2000 e a recessão de 2014 a 2016, cujas causas dividem os economistas.",
+            "onde": "Giambiagi e outros, caps. 5 a 9; Bresser-Pereira, 'A descoberta da inflação inercial'",
+            "fazer": "Na tabela 5932 do SIDRA, veja a taxa acumulada no ano da formação bruta de capital fixo e do consumo do governo em 2014, 2015 e 2016. Com esses números, escreva um parágrafo na linha de Barbosa Filho e outro na linha de Paula e Pires.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A descoberta da inflação inercial",
+                "a": "Luiz Carlos Bresser-Pereira",
+                "ano": 2010,
+                "url": "https://doi.org/10.1590/s1415-98482010000100008",
+                "nota": "A história da teoria contada por um dos autores, com o papel de Lopes, Arida e Lara Resende."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A crise econômica de 2014/2017",
+                "a": "Fernando de Holanda Barbosa Filho",
+                "ano": 2017,
+                "url": "https://doi.org/10.1590/s0103-40142017.31890006",
+                "nota": "Atribui a crise a choques de oferta e demanda vindos de erros da Nova Matriz Econômica."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Crise e perspectivas para a economia brasileira",
+                "a": "Luiz Fernando de Paula e Manoel Pires",
+                "ano": 2017,
+                "url": "https://doi.org/10.1590/s0103-40142017.31890013",
+                "nota": "Aponta falhas de coordenação da política macroeconômica, o ajuste de 2015 e choques externos."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=EAE0647",
+          "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=8&codcur=8040&codhab=103&tipo=N",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/ce.html#disc-ce131",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/ce.html#disc-ce730",
+          "https://www.lse.ac.uk/resources/calendar2026-2027/courseGuides/EC/2026_EC1A3.htm",
+          "https://www.lse.ac.uk/resources/calendar2026-2027/courseGuides/EC/2026_EC1B3.htm",
+          "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/pages/syllabus/",
+          "https://ocw.mit.edu/courses/14-02-principles-of-macroeconomics-spring-2023/pages/topics-and-readings/",
+          "https://books.core-econ.org/the-economy/microeconomics/0-3-contents.html",
+          "https://shop.elsevier.com/books/economia-brasileira-contemporanea/giambiagi/978-85-352-6793-8"
+        ]
+      },
+      {
         "id": "soc-brasil",
         "titulo": "Pensamento social brasileiro",
         "resumo": "As grandes interpretações do Brasil, lidas como argumentos que se respondem e que os dados podem corrigir.",
+        "recomenda": [
+          "soc-weber",
+          "hist-brasilcol",
+          "hist-brasilrep1",
+          "hist-economica"
+        ],
         "fontes": [
           {
             "t": "Um enigma chamado Brasil: 29 intérpretes e um país",
             "a": "André Botelho e Lilia Moritz Schwarcz (orgs.)",
             "tipo": "livro",
             "isbn": "9788535915495",
-            "nota": "Companhia das Letras, 2009. Um capítulo curto por autor."
+            "nota": "Companhia das Letras, 2009. Um capítulo curto por autor.",
+            "lingua": "pt"
           },
           {
             "t": "Casa-grande & senzala",
             "a": "Gilberto Freyre",
             "tipo": "livro",
             "isbn": "9788526008694",
-            "nota": "Global."
+            "nota": "Global.",
+            "lingua": "pt"
           },
           {
             "t": "Raízes do Brasil",
             "a": "Sérgio Buarque de Holanda",
             "tipo": "livro",
             "isbn": "9788535925487",
-            "nota": "Companhia das Letras. O autor mudou o texto entre as edições."
+            "nota": "Companhia das Letras. O autor mudou o texto entre as edições.",
+            "lingua": "pt"
           },
           {
             "t": "Formação do Brasil contemporâneo",
             "a": "Caio Prado Júnior",
             "tipo": "livro",
             "isbn": "9788535919622",
-            "nota": "Companhia das Letras, 2011."
+            "nota": "Companhia das Letras, 2011.",
+            "lingua": "pt"
           },
           {
             "t": "A integração do negro na sociedade de classes, vol. 1",
             "a": "Florestan Fernandes",
             "tipo": "livro",
             "isbn": "9788525045669",
-            "nota": "Globo. Há um segundo volume."
+            "nota": "Globo. Há um segundo volume.",
+            "lingua": "pt"
           },
           {
             "t": "Formação econômica do Brasil",
             "a": "Celso Furtado",
             "tipo": "livro",
             "isbn": "9788535909524",
-            "nota": "Companhia das Letras."
+            "nota": "Companhia das Letras.",
+            "lingua": "pt"
           },
           {
             "t": "Interpretações do Brasil",
@@ -22877,7 +26758,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=htQngEmOxfI&list=PLHK-p1PtwCjxQbLOIFsTaC9NDKt3NeqEi",
             "livre": true,
-            "nota": "Aulas sobre os principais autores deste tópico."
+            "nota": "Aulas sobre os principais autores deste tópico.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -22946,7 +26828,7 @@ window.TRILHAS = [
           {
             "id": "soc-brasil-7",
             "t": "Celso Furtado",
-            "d": "Furtado liga desigualdade, mercado interno e subdesenvolvimento, e conta como a crise de 1929 deslocou a economia para dentro. Economistas liberais contestam o peso que ele dá à industrialização dirigida.",
+            "d": "Furtado liga desigualdade, mercado interno e subdesenvolvimento, e conta como a crise de 1929 deslocou a economia para dentro. Economistas liberais contestam o peso que ele dá à industrialização dirigida. Os conceitos de renda, demanda e balanço de pagamentos estão em 'Fundamentos de economia', nesta trilha.",
             "onde": "Formação econômica do Brasil, caps. 30 a 33; IE-Unicamp, aula 7, 'Furtado'",
             "fazer": "Desenhe o circuito pelo qual a defesa do café sustentou a renda depois de 1929. Marque que número o autor apresenta em cada seta e onde ele apenas supõe.",
             "comp": [
@@ -23022,27 +26904,36 @@ window.TRILHAS = [
         "id": "soc-classes",
         "titulo": "Estratificação, desigualdade e mobilidade",
         "resumo": "Como se mede a desigualdade, que esquemas de classe existem e quanto a origem pesa no destino, com dados brasileiros.",
+        "recomenda": [
+          "soc-marx",
+          "soc-weber",
+          "soc-contemp",
+          "soc-quanti"
+        ],
         "fontes": [
           {
             "t": "Análise de classe: abordagens",
             "a": "Erik Olin Wright (org.)",
             "tipo": "livro",
             "isbn": "9788532658692",
-            "nota": "Vozes, 2015. Um capítulo por tradição, cada um escrito por um defensor."
+            "nota": "Vozes, 2015. Um capítulo por tradição, cada um escrito por um defensor.",
+            "lingua": "pt"
           },
           {
             "t": "Os ricos e os pobres: o Brasil e a desigualdade",
             "a": "Marcelo Medeiros",
             "tipo": "livro",
             "isbn": "9788535935646",
-            "nota": "Companhia das Letras, 2023. Capítulos curtos e com dados."
+            "nota": "Companhia das Letras, 2023. Capítulos curtos e com dados.",
+            "lingua": "pt"
           },
           {
             "t": "Uma história de desigualdade: a concentração de renda entre os ricos no Brasil, 1926-2013",
             "a": "Pedro H. G. Ferreira de Souza",
             "tipo": "livro",
             "isbn": "9788584041732",
-            "nota": "Hucitec e Anpocs, 2018."
+            "nota": "Hucitec e Anpocs, 2018.",
+            "lingua": "pt"
           },
           {
             "t": "Introduction to Sociology 3e",
@@ -23058,7 +26949,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=fKXv1Pa3FFI",
             "livre": true,
-            "nota": "Palestra de pouco mais de duas horas."
+            "nota": "Palestra de pouco mais de duas horas.",
+            "lingua": "pt"
           },
           {
             "t": "A distribuição de renda nos anos 2010: uma década perdida para desigualdade e pobreza",
@@ -23066,7 +26958,8 @@ window.TRILHAS = [
             "tipo": "texto",
             "url": "https://doi.org/10.38116/td2610",
             "livre": true,
-            "nota": "Texto para Discussão 2610, de 2020."
+            "nota": "Texto para Discussão 2610, de 2020.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -23272,41 +27165,49 @@ window.TRILHAS = [
         "id": "soc-raca",
         "titulo": "Raça e relações raciais",
         "resumo": "Raça como categoria social, as medidas da desigualdade racial no Brasil e as explicações que disputam esses números.",
+        "recomenda": [
+          "soc-quanti"
+        ],
         "fontes": [
           {
             "t": "Classes, raças e democracia",
             "a": "Antônio Sérgio Alfredo Guimarães",
             "tipo": "livro",
             "isbn": "9788573262322",
-            "nota": "Editora 34, 2002."
+            "nota": "Editora 34, 2002.",
+            "lingua": "pt"
           },
           {
             "t": "Preconceito de marca: as relações raciais em Itapetininga",
             "a": "Oracy Nogueira",
             "tipo": "livro",
             "isbn": "9788531404405",
-            "nota": "Edusp, 1998."
+            "nota": "Edusp, 1998.",
+            "lingua": "pt"
           },
           {
             "t": "Por um feminismo afro-latino-americano",
             "a": "Lélia Gonzalez",
             "tipo": "livro",
             "isbn": "9788537818893",
-            "nota": "Zahar, 2020. Ensaios e intervenções organizados por Flavia Rios e Márcia Lima."
+            "nota": "Zahar, 2020. Ensaios e intervenções organizados por Flavia Rios e Márcia Lima.",
+            "lingua": "pt"
           },
           {
             "t": "Racismo estrutural",
             "a": "Silvio Almeida",
             "tipo": "livro",
             "isbn": "9788598349749",
-            "nota": "Pólen, 2019, coleção Feminismos Plurais."
+            "nota": "Pólen, 2019, coleção Feminismos Plurais.",
+            "lingua": "pt"
           },
           {
             "t": "As almas do povo negro",
             "a": "W. E. B. Du Bois",
             "tipo": "livro",
             "isbn": "9786586691320",
-            "nota": "Veneta, 2021. O original em inglês é gratuito no Gutenberg."
+            "nota": "Veneta, 2021. O original em inglês é gratuito no Gutenberg.",
+            "lingua": "pt"
           },
           {
             "t": "Introduction to Sociology 3e",
@@ -23322,7 +27223,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=hLjqQuITEUo",
             "livre": true,
-            "nota": "Seguida de 'Perspectivas Teóricas: Raça e Etnia'."
+            "nota": "Seguida de 'Perspectivas Teóricas: Raça e Etnia'.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -23580,28 +27482,32 @@ window.TRILHAS = [
             "a": "Raewyn Connell e Rebecca Pearse",
             "tipo": "livro",
             "isbn": "9788584440634",
-            "nota": "nVersos, 2015. Oito capítulos, com pesquisas de vários continentes."
+            "nota": "nVersos, 2015. Oito capítulos, com pesquisas de vários continentes.",
+            "lingua": "pt"
           },
           {
             "t": "O segundo sexo",
             "a": "Simone de Beauvoir",
             "tipo": "livro",
             "isbn": "9788520922835",
-            "nota": "Nova Fronteira."
+            "nota": "Nova Fronteira.",
+            "lingua": "pt"
           },
           {
             "t": "Gênero e desigualdades: limites da democracia no Brasil",
             "a": "Flávia Biroli",
             "tipo": "livro",
             "isbn": "9788575596159",
-            "nota": "Boitempo, 2018."
+            "nota": "Boitempo, 2018.",
+            "lingua": "pt"
           },
           {
             "t": "Mulheres, raça e classe",
             "a": "Angela Davis",
             "tipo": "livro",
             "isbn": "9788575595039",
-            "nota": "Boitempo, 2016."
+            "nota": "Boitempo, 2016.",
+            "lingua": "pt"
           },
           {
             "t": "Career and Family: Women's Century-Long Journey toward Equity",
@@ -23616,7 +27522,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=EWM3X-BMbQg&list=PLHiE8QPap5vT0HvgaxKK2xfu1CXEup-sj",
             "livre": true,
-            "nota": "Curso em cinco aulas."
+            "nota": "Curso em cinco aulas.",
+            "lingua": "pt"
           },
           {
             "t": "Introduction to Sociology 3e",
@@ -23818,27 +27725,35 @@ window.TRILHAS = [
         "id": "soc-economica",
         "titulo": "Economia e trabalho",
         "resumo": "Mercados, dinheiro e trabalho estudados como relações sociais, do processo de trabalho à informalidade e às plataformas.",
+        "recomenda": [
+          "soc-marx",
+          "soc-contemp",
+          "soc-economia"
+        ],
         "fontes": [
           {
             "t": "A grande transformação: as origens de nossa época",
             "a": "Karl Polanyi",
             "tipo": "livro",
             "isbn": "9788535251739",
-            "nota": "Elsevier/Campus."
+            "nota": "Elsevier/Campus.",
+            "lingua": "pt"
           },
           {
             "t": "Trabalho e capital monopolista",
             "a": "Harry Braverman",
             "tipo": "livro",
             "isbn": "9788521611899",
-            "nota": "LTC."
+            "nota": "LTC.",
+            "lingua": "pt"
           },
           {
             "t": "A corrosão do caráter",
             "a": "Richard Sennett",
             "tipo": "livro",
             "isbn": "9788501054616",
-            "nota": "Record, 1999."
+            "nota": "Record, 1999.",
+            "lingua": "pt"
           },
           {
             "t": "Práticas de Leitura e Escrita Acadêmicas: A grande transformação",
@@ -23846,7 +27761,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=KZoaUuHdshQ&list=PLAudUnJeNg4vWJhEJ_da26C-QW5qiS7uZ",
             "livre": true,
-            "nota": "Aulas 5 e 6 tratam do livro de Polanyi."
+            "nota": "Aulas 5 e 6 tratam do livro de Polanyi.",
+            "lingua": "pt"
           },
           {
             "t": "Introduction to Sociology 3e",
@@ -23862,14 +27778,15 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=2zethp638bU",
             "livre": true,
-            "nota": "Vídeo curto de introdução."
+            "nota": "Vídeo curto de introdução.",
+            "lingua": "pt"
           }
         ],
         "passos": [
           {
             "id": "soc-economica-1",
             "t": "A economia como objeto da sociologia",
-            "d": "Economistas modelam escolhas; sociólogos perguntam pelas redes, normas e instituições que tornam as trocas possíveis. Os dois campos se aproximaram nas últimas décadas.",
+            "d": "Economistas modelam escolhas; sociólogos perguntam pelas redes, normas e instituições que tornam as trocas possíveis. Os dois campos se aproximaram nas últimas décadas. Os modelos de mercado dos economistas estão em 'Fundamentos de economia', nesta trilha.",
             "onde": "Introduction to Sociology, seção 18.1; UNIVESP, 'Economia e Sociologia Econômica'",
             "fazer": "Descreva a compra de um carro usado como faria um economista e como faria um sociólogo. Marque as informações que só a segunda descrição usa e diga se mudariam o preço.",
             "comp": [
@@ -24070,20 +27987,25 @@ window.TRILHAS = [
         "id": "soc-urbana",
         "titulo": "Cidade, crime e violência",
         "resumo": "Da Escola de Chicago às periferias brasileiras: segregação, sociabilidade, medição do crime e as explicações para a violência.",
+        "recomenda": [
+          "soc-contemp"
+        ],
         "fontes": [
           {
             "t": "Cidade de muros: crime, segregação e cidadania em São Paulo",
             "a": "Teresa Pires do Rio Caldeira",
             "tipo": "livro",
             "isbn": "9788573261882",
-            "nota": "Editora 34 e Edusp, 2000."
+            "nota": "Editora 34 e Edusp, 2000.",
+            "lingua": "pt"
           },
           {
             "t": "Morte e vida de grandes cidades",
             "a": "Jane Jacobs",
             "tipo": "livro",
             "isbn": "9788578274214",
-            "nota": "WMF Martins Fontes."
+            "nota": "WMF Martins Fontes.",
+            "lingua": "pt"
           },
           {
             "t": "Great American City: Chicago and the Enduring Neighborhood Effect",
@@ -24097,7 +28019,8 @@ window.TRILHAS = [
             "a": "Gabriel Feltran",
             "tipo": "livro",
             "isbn": "9788535931617",
-            "nota": "Companhia das Letras, 2018."
+            "nota": "Companhia das Letras, 2018.",
+            "lingua": "pt"
           },
           {
             "t": "Etnografias urbanas",
@@ -24105,7 +28028,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/watch?v=Yx93G4MJBwA&list=PLy0IdlptYwJYwaalB1hqFu9ulneIle6d6",
             "livre": true,
-            "nota": "Série em vídeo sobre antropologia urbana."
+            "nota": "Série em vídeo sobre antropologia urbana.",
+            "lingua": "pt"
           },
           {
             "t": "Introduction to Sociology 3e",
@@ -24121,7 +28045,8 @@ window.TRILHAS = [
             "tipo": "site",
             "url": "https://www.ipea.gov.br/atlasviolencia/",
             "livre": true,
-            "nota": "Dados e relatórios anuais."
+            "nota": "Dados e relatórios anuais.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -24364,13 +28289,17 @@ window.TRILHAS = [
         "id": "bio-celular",
         "titulo": "Biologia celular",
         "resumo": "Como se estuda a vida, e como a célula se organiza, gasta energia, se comunica e se divide.",
+        "recomenda": [
+          "qui-bioquimica"
+        ],
         "fontes": [
           {
             "t": "Fundamentos da biologia celular",
             "a": "Bruce Alberts e outros",
             "tipo": "livro",
             "isbn": "9788582714058",
-            "nota": "Artmed, 4ª ed., 2017. Versão curta do livro usado na maioria dos cursos de biologia celular."
+            "nota": "Artmed, 4ª ed., 2017. Versão curta do livro usado na maioria dos cursos de biologia celular.",
+            "lingua": "pt"
           },
           {
             "t": "Biology 2e",
@@ -24387,7 +28316,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHdXaX9jkObe3EvFGLYHcBpK",
             "livre": true,
-            "nota": "28 aulas em português: biologia celular na primeira metade, tecidos na segunda."
+            "nota": "28 aulas em português: biologia celular na primeira metade, tecidos na segunda.",
+            "lingua": "pt"
           },
           {
             "t": "7.016 Introductory Biology (MIT)",
@@ -24621,20 +28551,26 @@ window.TRILHAS = [
         "id": "bio-genetica",
         "titulo": "Genética",
         "resumo": "De Mendel aos caracteres complexos: como as diferenças passam de uma geração a outra.",
+        "recomenda": [
+          "mat-prob",
+          "bio-bioestatistica"
+        ],
         "fontes": [
           {
             "t": "Introdução à genética",
             "a": "Anthony Griffiths, John Doebley, Catherine Peichel e David Wassarman",
             "tipo": "livro",
             "isbn": "9788527738507",
-            "nota": "Guanabara Koogan, 12ª ed., 2022. Está na bibliografia de genética da USP."
+            "nota": "Guanabara Koogan, 12ª ed., 2022. Está na bibliografia de genética da USP.",
+            "lingua": "pt"
           },
           {
             "t": "Conceitos de genética",
             "a": "William Klug e outros",
             "tipo": "livro",
             "isbn": "9788536322148",
-            "nota": "Artmed, 9ª ed. (e-book)."
+            "nota": "Artmed, 9ª ed. (e-book).",
+            "lingua": "pt"
           },
           {
             "t": "Biology 2e",
@@ -24651,7 +28587,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHcMkgPplY4tRVkTWd11Kukj",
             "livre": true,
-            "nota": "14 aulas em português."
+            "nota": "14 aulas em português.",
+            "lingua": "pt"
           },
           {
             "t": "7.016 Introductory Biology (MIT)",
@@ -24863,27 +28800,33 @@ window.TRILHAS = [
         "id": "bio-molecular",
         "titulo": "Biologia molecular",
         "resumo": "O caminho da informação: do DNA à proteína, seu controle e as ferramentas para lê-la.",
+        "recomenda": [
+          "qui-bioquimica"
+        ],
         "fontes": [
           {
             "t": "Biologia molecular do gene",
             "a": "James Watson e outros",
             "tipo": "livro",
             "isbn": "9788582712085",
-            "nota": "Artmed, 7ª ed., 2015. Na bibliografia da USP."
+            "nota": "Artmed, 7ª ed., 2015. Na bibliografia da USP.",
+            "lingua": "pt"
           },
           {
             "t": "Fundamentos da biologia celular",
             "a": "Bruce Alberts e outros",
             "tipo": "livro",
             "isbn": "9788582714058",
-            "nota": "Artmed, 4ª ed., 2017. Versão curta do livro usado na maioria dos cursos de biologia celular."
+            "nota": "Artmed, 4ª ed., 2017. Versão curta do livro usado na maioria dos cursos de biologia celular.",
+            "lingua": "pt"
           },
           {
             "t": "Introdução à genética",
             "a": "Anthony Griffiths, John Doebley, Catherine Peichel e David Wassarman",
             "tipo": "livro",
             "isbn": "9788527738507",
-            "nota": "Guanabara Koogan, 12ª ed., 2022. Está na bibliografia de genética da USP."
+            "nota": "Guanabara Koogan, 12ª ed., 2022. Está na bibliografia de genética da USP.",
+            "lingua": "pt"
           },
           {
             "t": "Biology 2e",
@@ -24900,7 +28843,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHf3ju8GKwpkIOS5xW01pHCf",
             "livre": true,
-            "nota": "Sete aulas em português, do DNA à regulação gênica."
+            "nota": "Sete aulas em português, do DNA à regulação gênica.",
+            "lingua": "pt"
           },
           {
             "t": "7.016 Introductory Biology (MIT)",
@@ -25144,20 +29088,26 @@ window.TRILHAS = [
         "id": "bio-bioestatistica",
         "titulo": "Bioestatística e métodos quantitativos",
         "resumo": "Planejar, descrever e testar com dados biológicos. A teoria está em Matemática, tópicos Probabilidade e Estatística.",
+        "recomenda": [
+          "mat-prob",
+          "mat-estat"
+        ],
         "fontes": [
           {
             "t": "Bioestatística: princípios e aplicações",
             "a": "Sidia Callegari-Jacques",
             "tipo": "livro",
             "isbn": "9788536300924",
-            "nota": "Artmed. Exemplos de pesquisa feita no Brasil."
+            "nota": "Artmed. Exemplos de pesquisa feita no Brasil.",
+            "lingua": "pt"
           },
           {
             "t": "Princípios de estatística em ecologia",
             "a": "Nicholas Gotelli e Aaron Ellison",
             "tipo": "livro",
             "isbn": "9788536324326",
-            "nota": "Artmed, 2010. Forte em delineamento de estudos."
+            "nota": "Artmed, 2010. Forte em delineamento de estudos.",
+            "lingua": "pt"
           },
           {
             "t": "Análises ecológicas no R",
@@ -25166,7 +29116,8 @@ window.TRILHAS = [
             "isbn": "9788579175640",
             "url": "https://analises-ecologicas.com/",
             "livre": true,
-            "nota": "Nupeea e Canal 6, 2022. Em português, com código e dados."
+            "nota": "Nupeea e Canal 6, 2022. Em português, com código e dados.",
+            "lingua": "pt"
           },
           {
             "t": "Handbook of Biological Statistics",
@@ -25392,13 +29343,20 @@ window.TRILHAS = [
         "id": "bio-evolucao",
         "titulo": "Evolução",
         "resumo": "Os processos que mudam as populações e a história que eles produziram. Dá sentido a todo o resto da trilha.",
+        "requer": [
+          "bio-genetica"
+        ],
+        "recomenda": [
+          "mat-prob"
+        ],
         "fontes": [
           {
             "t": "Evolução",
             "a": "Mark Ridley",
             "tipo": "livro",
             "isbn": "9788536306353",
-            "nota": "Artmed, 3ª ed., 2006. Na bibliografia da USP."
+            "nota": "Artmed, 3ª ed., 2006. Na bibliografia da USP.",
+            "lingua": "pt"
           },
           {
             "t": "Principles of Evolution, Ecology and Behavior (Yale, EEB 122)",
@@ -25414,7 +29372,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHdQKHrp-VbA59zTKo6LKCmq",
             "livre": true,
-            "nota": "Seis aulas em português."
+            "nota": "Seis aulas em português.",
+            "lingua": "pt"
           },
           {
             "t": "Biology 2e",
@@ -25692,34 +29651,42 @@ window.TRILHAS = [
         "id": "bio-sistematica",
         "titulo": "Sistemática, filogenia e biogeografia",
         "resumo": "Como se nomeia, se agrupa e se reconstrói a história dos seres vivos no tempo e no espaço.",
+        "recomenda": [
+          "mat-estat",
+          "bio-molecular"
+        ],
         "fontes": [
           {
             "t": "Sistemática vegetal: um enfoque filogenético",
             "a": "Walter Judd e outros",
             "tipo": "livro",
             "isbn": "9788536319087",
-            "nota": "Artmed, 3ª ed., 2009 (e-book). Os capítulos iniciais servem para qualquer grupo de organismos."
+            "nota": "Artmed, 3ª ed., 2009 (e-book). Os capítulos iniciais servem para qualquer grupo de organismos.",
+            "lingua": "pt"
           },
           {
             "t": "Evolução",
             "a": "Mark Ridley",
             "tipo": "livro",
             "isbn": "9788536306353",
-            "nota": "Artmed, 3ª ed., 2006. Na bibliografia da USP."
+            "nota": "Artmed, 3ª ed., 2006. Na bibliografia da USP.",
+            "lingua": "pt"
           },
           {
             "t": "Paleontologia: conceitos e métodos",
             "a": "Ismar de Souza Carvalho (org.)",
             "tipo": "livro",
             "isbn": "9788571934719",
-            "nota": "Interciência, 2024. Capítulos de pesquisadores brasileiros."
+            "nota": "Interciência, 2024. Capítulos de pesquisadores brasileiros.",
+            "lingua": "pt"
           },
           {
             "t": "Biogeografia da América do Sul",
             "a": "Claudio de Carvalho e Eduardo Almeida (orgs.)",
             "tipo": "livro",
             "isbn": "9788527729086",
-            "nota": "Roca, 2ª ed., 2016. Análise de tempo, espaço e forma por autores brasileiros. Na bibliografia da USP."
+            "nota": "Roca, 2ª ed., 2016. Análise de tempo, espaço e forma por autores brasileiros. Na bibliografia da USP.",
+            "lingua": "pt"
           },
           {
             "t": "Understanding Evolution",
@@ -25880,7 +29847,7 @@ window.TRILHAS = [
           {
             "id": "bio-sistematica-7",
             "t": "Tempo geológico e datação",
-            "d": "Camadas dão a ordem dos acontecimentos e isótopos dão a idade em anos. A tabela do tempo geológico é revista todo ano por uma comissão internacional.",
+            "d": "Camadas dão a ordem dos acontecimentos e isótopos dão a idade em anos. A tabela do tempo geológico é revista todo ano por uma comissão internacional. Mais no tópico optativo Geologia e paleontologia.",
             "onde": "Carvalho, caps. 6 e 7 (\"O tempo geológico e evolução da vida\"); Digital Encyclopedia of Ancient Life, \"Geological Time\"",
             "fazer": "Faça uma linha do tempo num barbante de 4,6 metros, com 1 milímetro para cada milhão de anos. Marque a primeira célula, os animais, as plantas terrestres, os dinossauros e o Homo sapiens.",
             "comp": [
@@ -25896,7 +29863,7 @@ window.TRILHAS = [
           {
             "id": "bio-sistematica-8",
             "t": "Fósseis e extinções em massa",
-            "d": "Só uma fração mínima dos seres vivos vira fóssil, e o registro favorece partes duras e ambientes com sedimento. Mesmo assim mostra cinco grandes extinções, uma delas ligada ao impacto de um asteroide.",
+            "d": "Só uma fração mínima dos seres vivos vira fóssil, e o registro favorece partes duras e ambientes com sedimento. Mesmo assim mostra cinco grandes extinções, uma delas ligada ao impacto de um asteroide. Mais no tópico optativo Geologia e paleontologia.",
             "onde": "Carvalho, cap. 1 (\"Objetivos e princípios\") e cap. 10, sobre extinções; Ridley, cap. 23; Digital Encyclopedia of Ancient Life, \"Nature of the Fossil Record\"",
             "fazer": "No navegador da Paleobiology Database, filtre o Cretáceo no Brasil e liste os grupos achados no Araripe. Diga que tipo de ser vivo falta ali e por quê.",
             "comp": [
@@ -25953,13 +29920,17 @@ window.TRILHAS = [
         "id": "bio-microbiologia",
         "titulo": "Microbiologia",
         "resumo": "Bactérias, arqueias, vírus, protistas e fungos: diversidade, ecologia e doença. Tudo no plano conceitual, sem cultivo.",
+        "recomenda": [
+          "bio-molecular"
+        ],
         "fontes": [
           {
             "t": "Microbiologia de Brock",
             "a": "Michael Madigan e outros",
             "tipo": "livro",
             "isbn": "9788582712986",
-            "nota": "Artmed, 14ª ed., 2016 (o ISBN é o do e-book). Na bibliografia da USP."
+            "nota": "Artmed, 14ª ed., 2016 (o ISBN é o do e-book). Na bibliografia da USP.",
+            "lingua": "pt"
           },
           {
             "t": "Microbiology",
@@ -25985,7 +29956,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHeTZzuVTNYmih1bKdpR9tnx",
             "livre": true,
-            "nota": "14 aulas em português."
+            "nota": "14 aulas em português.",
+            "lingua": "pt"
           },
           {
             "t": "Virology Lectures 2024 (Universidade Columbia)",
@@ -26193,27 +30165,33 @@ window.TRILHAS = [
         "id": "bio-botanica",
         "titulo": "Botânica",
         "resumo": "A forma, o ciclo de vida e a diversidade das plantas, com atenção às famílias da flora brasileira.",
+        "recomenda": [
+          "bio-genetica"
+        ],
         "fontes": [
           {
             "t": "Biologia vegetal",
             "a": "Peter Raven, Ray Evert e Susan Eichhorn",
             "tipo": "livro",
             "isbn": "9788527723626",
-            "nota": "Guanabara Koogan, 8ª ed., 2014. Na bibliografia da USP."
+            "nota": "Guanabara Koogan, 8ª ed., 2014. Na bibliografia da USP.",
+            "lingua": "pt"
           },
           {
             "t": "Sistemática vegetal: um enfoque filogenético",
             "a": "Walter Judd e outros",
             "tipo": "livro",
             "isbn": "9788536319087",
-            "nota": "Artmed, 3ª ed., 2009 (e-book). Na bibliografia da USP."
+            "nota": "Artmed, 3ª ed., 2009 (e-book). Na bibliografia da USP.",
+            "lingua": "pt"
           },
           {
             "t": "Botânica sistemática",
             "a": "Vinicius Castro Souza e Harri Lorenzi",
             "tipo": "livro",
             "isbn": "9786580684014",
-            "nota": "Plantarum, 4ª ed., 2019. Guia ilustrado para reconhecer famílias de angiospermas no Brasil, baseado no APG IV."
+            "nota": "Plantarum, 4ª ed., 2019. Guia ilustrado para reconhecer famílias de angiospermas no Brasil, baseado no APG IV.",
+            "lingua": "pt"
           },
           {
             "t": "Morfologia Vegetal (UNIVESP)",
@@ -26221,7 +30199,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHca8Ok-uUMV5mS_DsVRMGoB",
             "livre": true,
-            "nota": "28 aulas em português."
+            "nota": "28 aulas em português.",
+            "lingua": "pt"
           },
           {
             "t": "Biology 2e",
@@ -26437,20 +30416,25 @@ window.TRILHAS = [
         "id": "bio-invertebrados",
         "titulo": "Zoologia de invertebrados",
         "resumo": "Os grandes filos de animais sem coluna, sua forma, função e parentesco. Observação sem coleta.",
+        "recomenda": [
+          "bio-sistematica"
+        ],
         "fontes": [
           {
             "t": "Biologia dos invertebrados",
             "a": "Jan Pechenik",
             "tipo": "livro",
             "isbn": "9788580555806",
-            "nota": "AMGH, 7ª ed., 2016. Um capítulo por filo, com perguntas de pesquisa."
+            "nota": "AMGH, 7ª ed., 2016. Um capítulo por filo, com perguntas de pesquisa.",
+            "lingua": "pt"
           },
           {
             "t": "Invertebrados",
             "a": "Richard Brusca, Wendy Moore e Stephen Shuster",
             "tipo": "livro",
             "isbn": "9788527731997",
-            "nota": "Guanabara Koogan, 3ª ed., 2018. Referência mais completa; capítulos citados pela edição em inglês de 2016, que tem a mesma ordem."
+            "nota": "Guanabara Koogan, 3ª ed., 2018. Referência mais completa; capítulos citados pela edição em inglês de 2016, que tem a mesma ordem.",
+            "lingua": "pt"
           },
           {
             "t": "Zoologia de Invertebrados (UNIVESP)",
@@ -26458,7 +30442,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHcy25cft4jD8tRvHiHuv_pd",
             "livre": true,
-            "nota": "28 aulas em português."
+            "nota": "28 aulas em português.",
+            "lingua": "pt"
           },
           {
             "t": "Biology 2e",
@@ -26669,20 +30654,25 @@ window.TRILHAS = [
         "id": "bio-vertebrados",
         "titulo": "Zoologia de vertebrados",
         "resumo": "Dos cordados mais simples aos mamíferos, com a forma do corpo lida como história evolutiva.",
+        "recomenda": [
+          "bio-sistematica"
+        ],
         "fontes": [
           {
             "t": "Princípios integrados de zoologia",
             "a": "Cleveland Hickman Jr. e outros",
             "tipo": "livro",
             "isbn": "9788527738637",
-            "nota": "Guanabara Koogan, 18ª ed., 2022. Na bibliografia da USP."
+            "nota": "Guanabara Koogan, 18ª ed., 2022. Na bibliografia da USP.",
+            "lingua": "pt"
           },
           {
             "t": "Vertebrados: anatomia comparada, função e evolução",
             "a": "Kenneth Kardong",
             "tipo": "livro",
             "isbn": "9788527729574",
-            "nota": "Roca, 7ª ed., 2016. Capítulos citados pela edição em inglês, que tem a mesma ordem."
+            "nota": "Roca, 7ª ed., 2016. Capítulos citados pela edição em inglês, que tem a mesma ordem.",
+            "lingua": "pt"
           },
           {
             "t": "Zoologia dos Vertebrados (UNIVESP)",
@@ -26690,7 +30680,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHcopx1fQDk5J3ygiJRsYaQp",
             "livre": true,
-            "nota": "28 aulas em português."
+            "nota": "28 aulas em português.",
+            "lingua": "pt"
           },
           {
             "t": "Biology 2e",
@@ -26892,20 +30883,25 @@ window.TRILHAS = [
         "id": "bio-fisanimal",
         "titulo": "Fisiologia animal",
         "resumo": "Como os animais mantêm o meio interno, gastam energia, sentem, se movem e se defendem.",
+        "recomenda": [
+          "qui-bioquimica"
+        ],
         "fontes": [
           {
             "t": "Fisiologia animal",
             "a": "Richard Hill, Gordon Wyse e Margaret Anderson",
             "tipo": "livro",
             "isbn": "9788536326832",
-            "nota": "Artmed, 2ª ed. (e-book). Comparativa, com ênfase em ambiente. Na bibliografia da USP."
+            "nota": "Artmed, 2ª ed. (e-book). Comparativa, com ênfase em ambiente. Na bibliografia da USP.",
+            "lingua": "pt"
           },
           {
             "t": "Princípios de fisiologia animal",
             "a": "Christopher Moyes e Patricia Schulte",
             "tipo": "livro",
             "isbn": "9788536323244",
-            "nota": "Artmed, 2ª ed. (e-book). Na bibliografia da USP."
+            "nota": "Artmed, 2ª ed. (e-book). Na bibliografia da USP.",
+            "lingua": "pt"
           },
           {
             "t": "Biology 2e",
@@ -26922,7 +30918,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHcopx1fQDk5J3ygiJRsYaQp",
             "livre": true,
-            "nota": "28 aulas em português."
+            "nota": "28 aulas em português.",
+            "lingua": "pt"
           },
           {
             "t": "7.016 Introductory Biology (MIT)",
@@ -27047,7 +31044,7 @@ window.TRILHAS = [
           {
             "id": "bio-fisanimal-10",
             "t": "Defesa: a resposta imune",
-            "d": "A defesa inata reage rápido e de forma geral; a adaptativa demora, é específica e guarda memória. Vacinas exploram essa memória. Este passo é uma introdução; a imunologia completa fica para depois.",
+            "d": "A defesa inata reage rápido e de forma geral; a adaptativa demora, é específica e guarda memória. Vacinas exploram essa memória. Este passo é uma introdução; a imunologia completa está no tópico Imunologia.",
             "onde": "OpenStax, 42.1 a 42.4; UNIVESP, Microbiologia e Imunologia, aulas 7 a 9",
             "fazer": "Desenhe a resposta a uma primeira e a uma segunda exposição ao mesmo antígeno, com tempo e quantidade de anticorpos. Explique com o gráfico por que algumas vacinas têm reforço.",
             "comp": [
@@ -27076,16 +31073,374 @@ window.TRILHAS = [
         ]
       },
       {
+        "id": "bio-imunologia",
+        "titulo": "Imunologia",
+        "resumo": "Defesa inata, linfócitos, anticorpos, MHC, tolerância, alergia e vacinas, na ordem das disciplinas obrigatórias da USP e da Unicamp.",
+        "recomenda": [
+          "bio-microbiologia",
+          "bio-molecular"
+        ],
+        "fontes": [
+          {
+            "t": "Imunologia celular e molecular",
+            "a": "Abul Abbas, Andrew Lichtman e Shiv Pillai",
+            "tipo": "livro",
+            "isbn": "9788595158900",
+            "nota": "GEN Guanabara Koogan, 10ª ed., 2023. A USP (BMI0296) e a Unicamp (BI381) citam edições anteriores.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Microbiology",
+            "a": "Nina Parker, Mark Schneegurt, Anh-Hue Thi Tu e outros",
+            "tipo": "livro",
+            "isbn": "9781938168147",
+            "url": "https://openstax.org/details/books/microbiology",
+            "livre": true,
+            "nota": "OpenStax. Os caps. 17 a 20 formam um curso curto de imunologia, com métodos de laboratório. Em inglês."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. O cap. 42 dá a visão geral. Em inglês."
+          },
+          {
+            "t": "Microbiologia e Imunologia (UNIVESP)",
+            "a": "Ivana Brito",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHeTZzuVTNYmih1bKdpR9tnx",
+            "livre": true,
+            "nota": "As aulas 7 a 10 tratam de defesa, vacinas e distúrbios imunológicos. Em português.",
+            "lingua": "pt"
+          },
+          {
+            "t": "7.016 Introductory Biology (MIT)",
+            "a": "Barbara Imperiali e Adam Martin",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/",
+            "livre": true,
+            "nota": "As aulas 30 e 31 são de imunologia. Em inglês."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-imunologia-1",
+            "t": "Organização do sistema imune",
+            "d": "Os leucócitos nascem na medula óssea, os linfócitos T amadurecem no timo e as respostas começam nos linfonodos, no baço e nas mucosas. Linfócitos virgens circulam entre o sangue e esses órgãos até achar o antígeno que reconhecem. Base: Fisiologia animal, passo \"Defesa: a resposta imune\".",
+            "onde": "Abbas, caps. 1 a 3; Microbiology, 17.3 e 18.1; OpenStax Biology 2e, 42.1 e 42.2",
+            "fazer": "Desenhe um mapa do corpo com medula óssea, timo, linfonodos, baço e tecido linfoide do intestino. Trace o caminho de um linfócito T desde o timo até encontrar uma bactéria que entrou por um corte no pé e diga em que órgão o encontro acontece.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Cells of the Immune System",
+                "a": "Brittany Anderton (Science Communication Lab)",
+                "url": "https://www.youtube.com/watch?v=bserR4ZDDAQ",
+                "nota": "Seis minutos sobre os tipos de leucócito."
+              }
+            ]
+          },
+          {
+            "id": "bio-imunologia-2",
+            "t": "Imunidade inata: reconhecimento, fagocitose e complemento",
+            "d": "Barreiras, fagócitos e o sistema complemento agem em minutos e reconhecem padrões comuns a grupos de micróbios, como o LPS das bactérias. Os receptores Toll foram achados primeiro em moscas, sinal de que essa defesa é antiga. Janeway propôs que o gatilho da resposta é o reconhecimento de padrões microbianos; Matzinger, que são sinais de dano nos tecidos.",
+            "onde": "Abbas, cap. 4; Microbiology, 17.1 a 17.4; UNIVESP, Microbiologia e Imunologia, aula 7",
+            "fazer": "Faça uma tabela com as três vias do complemento: o que dispara cada uma, o ponto em que se juntam e os três efeitos finais (opsonização, inflamação e lise). Diga qual efeito ainda funciona contra uma bactéria que o complexo de ataque à membrana não consegue furar.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Approaching the Asymptote? Evolution and Revolution in Immunology",
+                "a": "Charles Janeway",
+                "ano": 1989,
+                "url": "https://doi.org/10.1101/SQB.1989.054.01.003",
+                "nota": "Prevê receptores para padrões de micróbios antes de eles serem descritos."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Danger Model: A Renewed Sense of Self",
+                "a": "Polly Matzinger",
+                "ano": 2002,
+                "url": "https://doi.org/10.1126/science.1071059",
+                "nota": "A alternativa: o sistema reage a dano, não à origem estranha da molécula."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Dorsoventral Regulatory Gene Cassette spätzle/Toll/cactus Controls the Potent Antifungal Response in Drosophila Adults",
+                "a": "Bruno Lemaitre e outros",
+                "ano": 1996,
+                "url": "https://doi.org/10.1016/S0092-8674(00)80172-5",
+                "nota": "Moscas com a via Toll defeituosa não resistem a fungos."
+              }
+            ]
+          },
+          {
+            "id": "bio-imunologia-3",
+            "t": "Inflamação",
+            "d": "Os vasos dilatam e ficam permeáveis, neutrófilos e depois monócitos saem do sangue, e mediadores como histamina, prostaglandinas e citocinas produzem calor, vermelhidão, inchaço e dor. Células dendríticas que capturam antígeno no foco levam a informação aos linfonodos, e assim a inflamação liga a defesa inata à adaptativa.",
+            "onde": "Abbas, caps. 3 e 4; Microbiology, 17.5",
+            "fazer": "Na próxima picada de inseto ou arranhão leve, anote a cada seis horas, por dois dias, o tamanho da vermelhidão, o calor, o inchaço e a dor. Ligue cada sinal ao fenômeno vascular ou ao mediador que o causa e marque no seu gráfico onde devem predominar neutrófilos e onde, monócitos.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Origin and physiological roles of inflammation",
+                "a": "Ruslan Medzhitov",
+                "ano": 2008,
+                "url": "https://doi.org/10.1038/nature07201",
+                "nota": "Revisão sobre o que dispara a inflamação e para que ela serve."
+              },
+              {
+                "tipo": "aula",
+                "t": "Introduction to Inflammation",
+                "a": "Ruslan Medzhitov (Science Communication Lab)",
+                "url": "https://www.youtube.com/watch?v=hnxlqKtzOrE",
+                "nota": "Palestra introdutória, em inglês."
+              }
+            ]
+          },
+          {
+            "id": "bio-imunologia-4",
+            "t": "Anticorpos e métodos imunológicos",
+            "d": "Um anticorpo tem duas cadeias pesadas e duas leves. A ponta variável liga o antígeno, e a região constante define a classe (IgM, IgG, IgA, IgE ou IgD) e o que acontece depois. A especificidade dessa ligação é a base do ELISA, dos testes rápidos, da citometria e dos anticorpos monoclonais, obtidos por Köhler e Milstein em 1975.",
+            "onde": "Abbas, caps. 5 e 13 e apêndice IV; Microbiology, 18.4 e 20.1 a 20.5",
+            "fazer": "No PDB-101, abra a molécula do mês sobre anticorpos e a estrutura 1IGT no visualizador 3D. Localize as cadeias pesadas, as leves e as pontas variáveis. Depois desenhe um ELISA sanduíche para dosar um antígeno no soro e diga em que etapa poderia surgir um falso positivo.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Molecule of the Month: Antibodies",
+                "a": "David Goodsell (PDB-101)",
+                "url": "https://pdb101.rcsb.org/motm/21",
+                "nota": "Texto curto com links para estruturas que giram no navegador."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Continuous cultures of fused cells secreting antibody of predefined specificity",
+                "a": "Georges Köhler e César Milstein",
+                "ano": 1975,
+                "url": "https://doi.org/10.1038/256495a0",
+                "nota": "O artigo dos hibridomas, de três páginas."
+              }
+            ]
+          },
+          {
+            "id": "bio-imunologia-5",
+            "t": "Diversidade dos receptores e seleção clonal",
+            "d": "Cada linfócito monta seu receptor juntando ao acaso um segmento V, um D e um J, com nucleotídeos acrescentados ou perdidos nas junções. Assim poucas centenas de segmentos geram bilhões de receptores, e o antígeno seleciona e multiplica os clones que o reconhecem, como Burnet propôs em 1957. As lampreias chegaram a um repertório diverso por outro caminho, com receptores de outra família de proteínas.",
+            "onde": "Abbas, cap. 8; Microbiology, 18.3 e 18.4; MIT 7.016, aula 30",
+            "fazer": "Na tabela de genes do IMGT, conte os genes IGHV marcados como funcionais (F) e faça o mesmo nas tabelas de IGHD e IGHJ. Multiplique, inclua a cadeia leve kappa do mesmo jeito e compare o total com os bilhões de receptores diferentes de uma pessoa. Diga que mecanismos cobrem a diferença.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Gene table: human IGHV",
+                "a": "IMGT, the international ImMunoGeneTics information system",
+                "url": "https://www.imgt.org/IMGTrepertoire/index.php?section=LocusGenes&repertoire=genetable&species=human&group=IGHV",
+                "nota": "Troque IGHV por IGHD, IGHJ, IGKV ou IGKJ no fim do endereço."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Somatic generation of antibody diversity",
+                "a": "Susumu Tonegawa",
+                "ano": 1983,
+                "url": "https://doi.org/10.1038/302575a0",
+                "nota": "Revisão do autor sobre o rearranjo dos genes de anticorpo."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A Modification of Jerne's Theory of Antibody Production using the Concept of Clonal Selection",
+                "a": "Frank Macfarlane Burnet",
+                "ano": 1976,
+                "url": "https://doi.org/10.3322/canjclin.26.2.119",
+                "nota": "Reimpressão do texto de 1957 que propôs a seleção clonal."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Somatic diversification of variable lymphocyte receptors in the agnathan sea lamprey",
+                "a": "Zeev Pancer e outros",
+                "ano": 2004,
+                "url": "https://doi.org/10.1038/nature02740",
+                "nota": "Receptores variáveis de lampreia, sem imunoglobulinas."
+              }
+            ]
+          },
+          {
+            "id": "bio-imunologia-6",
+            "t": "MHC e apresentação de antígenos",
+            "d": "Linfócitos T só reconhecem pedaços de proteína presos a moléculas do MHC. O MHC de classe I mostra o que a célula produz por dentro e é lido por linfócitos T CD8; o de classe II mostra o que células apresentadoras engoliram e é lido por T CD4. Os genes do MHC estão entre os mais variáveis do genoma humano, e por isso cada pessoa apresenta um conjunto diferente de peptídeos.",
+            "onde": "Abbas, cap. 6; Microbiology, 18.2",
+            "fazer": "No preditor MHC-I do IEDB, cole a sequência da proteína spike do SARS-CoV-2 (UniProt P0DTC2) e peça peptídeos de nove aminoácidos para HLA-A*02:01 e depois para HLA-B*07:02. Compare os cinco melhores de cada alelo e explique o que isso significa para a resposta de duas pessoas à mesma vacina.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "MHC-I Binding Predictions",
+                "a": "Immune Epitope Database (IEDB)",
+                "url": "http://tools.iedb.org/mhci/",
+                "nota": "Gratuito e sem conta."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Restriction of in vitro T cell-mediated cytotoxicity in lymphocytic choriomeningitis within a syngeneic or semiallogeneic system",
+                "a": "Rolf Zinkernagel e Peter Doherty",
+                "ano": 1974,
+                "url": "https://doi.org/10.1038/248701a0",
+                "nota": "Mostra que o linfócito T reconhece o antígeno junto com o MHC."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Structure of the human class I histocompatibility antigen, HLA-A2",
+                "a": "Pamela Bjorkman e outros",
+                "ano": 1987,
+                "url": "https://doi.org/10.1038/329506a0",
+                "nota": "A primeira estrutura do MHC, com a fenda onde fica o peptídeo."
+              },
+              {
+                "tipo": "prática",
+                "t": "Molecule of the Month: Major Histocompatibility Complex",
+                "a": "David Goodsell (PDB-101)",
+                "url": "https://pdb101.rcsb.org/motm/62",
+                "nota": "Estruturas de classe I e II para comparar."
+              }
+            ]
+          },
+          {
+            "id": "bio-imunologia-7",
+            "t": "Desenvolvimento dos linfócitos e tolerância",
+            "d": "No timo, morrem os timócitos cujo receptor não reconhece o MHC próprio, e os que reagem forte demais a peptídeos próprios são eliminados ou viram T reguladores. O gene AIRE faz o timo exibir proteínas de outros órgãos. Quando a tolerância falha surge a autoimunidade, que depende de genes, como os do MHC, e de fatores do ambiente.",
+            "onde": "Abbas, caps. 8 e 15; Microbiology, 18.3 e 19.2; MIT 7.016, aula 31",
+            "fazer": "Desenhe a passagem de três timócitos pelo timo: um cujo receptor não liga o MHC próprio, um que liga fraco e um que liga forte a um peptídeo próprio. Diga o destino de cada um e explique por que uma mutação no AIRE causa autoimunidade em vários órgãos ao mesmo tempo.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "An Introduction to T Cell Tolerance",
+                "a": "Diane Mathis (Science Communication Lab)",
+                "url": "https://www.youtube.com/watch?v=32kTE0ZtbT0",
+                "nota": "Primeira parte; a segunda trata do AIRE."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Immunologic self-tolerance maintained by activated T cells expressing IL-2 receptor alpha-chains (CD25). Breakdown of a single mechanism of self-tolerance causes various autoimmune diseases",
+                "a": "Shimon Sakaguchi e outros",
+                "ano": 1995,
+                "url": "https://doi.org/10.4049/jimmunol.155.3.1151",
+                "nota": "Retirar as células T CD25+ provoca doenças autoimunes em camundongos."
+              }
+            ]
+          },
+          {
+            "id": "bio-imunologia-8",
+            "t": "Respostas efetoras e memória",
+            "d": "Ativado pelo antígeno e por sinais coestimuladores, o linfócito T CD4 se diferencia em subtipos que comandam respostas diferentes, e o T CD8 mata células infectadas. O linfócito B, com ajuda de T, troca a classe do anticorpo e aumenta a afinidade nos centros germinativos. Parte dessas células fica como memória e responde mais rápido no reencontro.",
+            "onde": "Abbas, caps. 9 a 12; Microbiology, 18.3 e 18.4; UNIVESP, Microbiologia e Imunologia, aula 8; MIT 7.016, aula 31",
+            "fazer": "Para um vírus respiratório, uma bactéria extracelular com cápsula, um verme intestinal e uma infecção de pele por fungo, diga que subtipo de T CD4, que classe de anticorpo e que célula efetora pesam mais. Aponte em qual caso a resposta de T CD8 é indispensável.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Immunology 2: Memory, T Cells, and Autoimmunity",
+                "a": "Barbara Imperiali e Adam Martin (MIT)",
+                "ano": 2018,
+                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-31-immunology-22014memory-t-cells-and-autoimmunity/",
+                "nota": "Aula 31."
+              },
+              {
+                "tipo": "aula",
+                "t": "Pieces of a Puzzle: T-Cell Activation",
+                "a": "Christopher Rudd (Science Communication Lab)",
+                "url": "https://www.youtube.com/watch?v=Ixftk6yJOMs",
+                "nota": "Perfil de Rudd, que mostrou o papel das tirosina-cinases na ativação do linfócito T."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Two types of murine helper T cell clone. I. Definition according to profiles of lymphokine activities and secreted proteins",
+                "a": "Tim Mosmann e outros",
+                "ano": 1986,
+                "url": "https://doi.org/10.4049/jimmunol.136.7.2348",
+                "nota": "A divisão original entre Th1 e Th2."
+              }
+            ]
+          },
+          {
+            "id": "bio-imunologia-9",
+            "t": "Hipersensibilidade e alergia",
+            "d": "Reações imunes que causam dano se dividem em quatro tipos: as mediadas por IgE e mastócitos (alergia), por anticorpos contra células, por imunocomplexos e por linfócitos T. O aumento das alergias em países ricos levou à hipótese da higiene. Parte dos autores hoje prefere falar na falta de contato com os micróbios com que a espécie humana conviveu por muito tempo, e o papel da limpeza doméstica segue em discussão.",
+            "onde": "Abbas, caps. 19 e 20; Microbiology, 19.1; UNIVESP, Microbiologia e Imunologia, aula 10",
+            "fazer": "Classifique nos tipos I a IV: rinite por ácaro, choque após picada de abelha, anemia por transfusão de sangue incompatível, doença do soro depois de soro antiofídico, reação ao teste tuberculínico e dermatite de contato por níquel. Justifique cada caso pela molécula ou célula que causa o dano.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Hay fever, hygiene, and household size",
+                "a": "David Strachan",
+                "ano": 1989,
+                "url": "https://doi.org/10.1136/bmj.299.6710.1259",
+                "nota": "A observação que deu origem à hipótese da higiene."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Time to abandon the hygiene hypothesis: new perspectives on allergic disease, the human microbiome, infectious disease prevention and the role of targeted hygiene",
+                "a": "Sally Bloomfield, Graham Rook e outros",
+                "ano": 2016,
+                "url": "https://doi.org/10.1177/1757913916650225",
+                "nota": "Defende trocar a ideia de sujeira pela de contato com micróbios específicos."
+              },
+              {
+                "tipo": "aula",
+                "t": "Allergies and the Immune System",
+                "a": "Avery August (Science Communication Lab)",
+                "url": "https://www.youtube.com/watch?v=f68mvRPcNKQ",
+                "nota": "Dezesseis minutos sobre IgE e mastócitos."
+              }
+            ]
+          },
+          {
+            "id": "bio-imunologia-10",
+            "t": "Vacinas e soros",
+            "d": "Vacinas induzem imunidade ativa e memória sem a doença; soros transferem anticorpos prontos, que protegem na hora e por pouco tempo. Vacinas de agente atenuado, inativado, de subunidade, de vetor viral e de mRNA diferem no tipo de resposta que provocam. O Brasil produz soros antiofídicos em cavalos desde o começo do século XX.",
+            "onde": "Microbiology, 18.5 e 20.1; UNIVESP, Microbiologia e Imunologia, aula 9",
+            "fazer": "Compare a vacina de febre amarela (vírus atenuado), uma vacina de mRNA contra covid-19 e o soro antiofídico: imunidade ativa ou passiva, que parte da resposta cada um aciona, quanto tempo protege e por que o soro serve logo após a picada e não evita a próxima.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Vacinas",
+                "a": "Ivana Brito (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=3gxq9wa_0kg",
+                "nota": "Aula 9 de Microbiologia e Imunologia."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Correlates of Protection Induced by Vaccination",
+                "a": "Stanley Plotkin",
+                "ano": 2010,
+                "url": "https://doi.org/10.1128/CVI.00131-10",
+                "nota": "Que medida imune indica proteção, vacina por vacina."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, BMI0296 Imunologia: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BMI0296",
+          "Unicamp, BI381 Imunologia Básica (catálogo 2026): https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/bi.html",
+          "MIT, 7.23 Immunology (eletiva do Course 7); Cambridge NST, opção Infection and Immunity no 2º ano",
+          "Sumário de Cellular and Molecular Immunology, 10ª ed. (Elsevier)",
+          "Sumário de Microbiology (OpenStax), caps. 17 a 20"
+        ]
+      },
+      {
         "id": "bio-fisvegetal",
         "titulo": "Fisiologia vegetal",
         "resumo": "Água, luz, carbono e sinais: como uma planta funciona parada no lugar.",
+        "requer": [
+          "bio-botanica"
+        ],
+        "recomenda": [
+          "qui-bioquimica"
+        ],
         "fontes": [
           {
             "t": "Fisiologia e desenvolvimento vegetal",
             "a": "Lincoln Taiz, Eduardo Zeiger, Ian Møller e Angus Murphy",
             "tipo": "livro",
             "isbn": "9788582713662",
-            "nota": "Artmed, 6ª ed., 2017. Na 7ª edição a numeração dos capítulos muda."
+            "nota": "Artmed, 6ª ed., 2017. Na 7ª edição a numeração dos capítulos muda.",
+            "lingua": "pt"
           },
           {
             "t": "Fisiologia Vegetal (UNIVESP)",
@@ -27093,7 +31448,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHe023Z1TEJVtlfTc6wdp-xM",
             "livre": true,
-            "nota": "14 aulas em português."
+            "nota": "14 aulas em português.",
+            "lingua": "pt"
           },
           {
             "t": "Biology 2e",
@@ -27109,7 +31465,8 @@ window.TRILHAS = [
             "a": "Peter Raven, Ray Evert e Susan Eichhorn",
             "tipo": "livro",
             "isbn": "9788527723626",
-            "nota": "Guanabara Koogan, 8ª ed., 2014. Na bibliografia da USP."
+            "nota": "Guanabara Koogan, 8ª ed., 2014. Na bibliografia da USP.",
+            "lingua": "pt"
           }
         ],
         "passos": [
@@ -27274,258 +31631,22 @@ window.TRILHAS = [
         ]
       },
       {
-        "id": "bio-desenvolvimento",
-        "titulo": "Biologia do desenvolvimento",
-        "resumo": "Como uma célula vira um corpo: especificação, sinais, forma e a ligação com a evolução.",
-        "fontes": [
-          {
-            "t": "Biologia do desenvolvimento",
-            "a": "Scott Gilbert e Michael Barresi",
-            "tipo": "livro",
-            "isbn": "9788582715130",
-            "nota": "Artmed, 11ª ed., 2019."
-          },
-          {
-            "t": "Developmental Biology, 6ª ed.",
-            "a": "Scott Gilbert",
-            "tipo": "livro",
-            "url": "https://www.ncbi.nlm.nih.gov/books/NBK9983/",
-            "livre": true,
-            "nota": "Sinauer, 2000. Edição antiga, aberta no NCBI Bookshelf. Os capítulos são citados pelo título."
-          },
-          {
-            "t": "Biology 2e",
-            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
-            "tipo": "livro",
-            "isbn": "9781947172517",
-            "url": "https://openstax.org/details/books/biology-2e",
-            "livre": true,
-            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
-          },
-          {
-            "t": "Embryo Project Encyclopedia",
-            "a": "Universidade Estadual do Arizona",
-            "tipo": "texto",
-            "url": "https://embryo.asu.edu/",
-            "livre": true,
-            "nota": "Verbetes sobre experimentos, pessoas e debates da embriologia."
-          },
-          {
-            "t": "7.016 Introductory Biology (MIT)",
-            "a": "Barbara Imperiali e Adam Martin",
-            "tipo": "aulas",
-            "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/",
-            "livre": true,
-            "nota": "Curso gravado em 2018, com listas de exercícios. Em inglês."
-          }
-        ],
-        "passos": [
-          {
-            "id": "bio-desenvolvimento-1",
-            "t": "As perguntas da embriologia",
-            "d": "Como surgem tipos celulares diferentes, como se organizam no espaço e como o processo se repete igual a cada geração. A embriologia comparada do século XIX já mostrava semelhanças entre embriões de grupos distantes.",
-            "onde": "Gilbert, cap. 1 (\"Fazendo novos corpos\"); Gilbert 6ª ed., \"Developmental biology: The anatomical tradition\"",
-            "fazer": "Compare fotos de embriões de peixe, galinha e ser humano em estágios equivalentes e liste o que é parecido e o que já é diferente. Explique por que a figura de Haeckel exagerou as semelhanças."
-          },
-          {
-            "id": "bio-desenvolvimento-2",
-            "t": "Expressão gênica diferencial",
-            "d": "Quase todas as células do corpo têm o mesmo genoma. Clonar uma rã a partir de núcleo de célula especializada provou isso, e a reprogramação de células adultas mostrou que o estado da célula é reversível.",
-            "onde": "Gilbert, caps. 2 e 3; Gilbert 6ª ed., \"The genetic core of development: Differential gene expression\"",
-            "fazer": "Escreva o desenho experimental de Gurdon em quatro passos e diga qual resultado teria provado o contrário. Depois compare com o método de Yamanaka.",
-            "comp": [
-              {
-                "tipo": "texto",
-                "t": "The Nobel Prize in Physiology or Medicine 2012: press release",
-                "a": "Assembleia Nobel do Instituto Karolinska",
-                "ano": 2012,
-                "url": "https://www.nobelprize.org/prizes/medicine/2012/press-release/",
-                "nota": "Resume os dois trabalhos premiados, com cinquenta anos de distância."
-              },
-              {
-                "tipo": "artigo",
-                "t": "Induction of Pluripotent Stem Cells from Mouse Embryonic and Adult Fibroblast Cultures by Defined Factors",
-                "a": "Kazutoshi Takahashi e Shinya Yamanaka",
-                "ano": 2006,
-                "url": "https://doi.org/10.1016/j.cell.2006.07.024",
-                "nota": "Quatro genes bastam para reprogramar uma célula adulta."
-              }
-            ]
-          },
-          {
-            "id": "bio-desenvolvimento-3",
-            "t": "Gametas e fecundação",
-            "d": "Espermatozoide e óvulo são células muito especializadas. Na fecundação, mecanismos impedem que mais de um espermatozoide entre e ativam o metabolismo do óvulo.",
-            "onde": "Gilbert, caps. 6 e 7; OpenStax, 43.2, 43.3 e 43.6; Gilbert 6ª ed., \"Fertilization: Beginning a new organism\"",
-            "fazer": "Faça uma linha do tempo dos primeiros 30 minutos depois da fecundação no ouriço-do-mar, com o bloqueio rápido e o lento à polispermia. Diga o que cada um bloqueia.",
-            "comp": [
-              {
-                "tipo": "texto",
-                "t": "Fertilization: Beginning a new organism",
-                "a": "Scott Gilbert",
-                "ano": 2000,
-                "url": "https://www.ncbi.nlm.nih.gov/books/NBK10083/",
-                "nota": "Capítulo da 6ª edição, aberto."
-              }
-            ]
-          },
-          {
-            "id": "bio-desenvolvimento-4",
-            "t": "Clivagem, gastrulação e folhetos",
-            "d": "Depois de dividir o ovo em muitas células, o embrião se reorganiza e forma ectoderma, mesoderma e endoderma. A quantidade de vitelo muda o padrão de cada grupo.",
-            "onde": "Gilbert, caps. 10 a 12; OpenStax, 43.6 e 43.7",
-            "fazer": "Com massinha de três cores, modele a gastrulação de um anfíbio em quatro estágios. Fotografe cada um e escreva onde fica cada folheto e o que ele vai formar."
-          },
-          {
-            "id": "bio-desenvolvimento-5",
-            "t": "Eixos e segmentos na drosófila",
-            "d": "Gradientes de proteínas depositados pela mãe no ovo dão início ao eixo cabeça-cauda, e uma cascata de genes divide o corpo em segmentos. A triagem de mutantes de Nüsslein-Volhard e Wieschaus revelou esses genes.",
-            "onde": "Gilbert, cap. 9; Gilbert 6ª ed., \"The genetics of axis specification in Drosophila\"",
-            "fazer": "Desenhe os quatro níveis da cascata (materno, gap, pair-rule e de polaridade segmentar) com um gene exemplo de cada. Preveja o fenótipo de uma larva sem bicoid.",
-            "comp": [
-              {
-                "tipo": "artigo",
-                "t": "Mutations affecting segment number and polarity in Drosophila",
-                "a": "Christiane Nüsslein-Volhard e Eric Wieschaus",
-                "ano": 1980,
-                "url": "https://doi.org/10.1038/287795a0",
-                "nota": "A triagem que achou os genes de segmentação."
-              },
-              {
-                "tipo": "texto",
-                "t": "The Nobel Prize in Physiology or Medicine 1995: press release",
-                "a": "Assembleia Nobel do Instituto Karolinska",
-                "ano": 1995,
-                "url": "https://www.nobelprize.org/prizes/medicine/1995/press-release/",
-                "nota": "Explica por que genes de mosca interessam à medicina."
-              }
-            ]
-          },
-          {
-            "id": "bio-desenvolvimento-6",
-            "t": "Indução e o organizador",
-            "d": "Um grupo de células pode mudar o destino das vizinhas. Spemann e Mangold transplantaram o lábio do blastóporo e obtiveram um segundo embrião, organizado em boa parte com células do hospedeiro.",
-            "onde": "Gilbert, caps. 4 e 11; Gilbert 6ª ed., \"Early development and axis formation in amphibians\"",
-            "fazer": "Leia o verbete sobre Hilde Mangold e reconstrua o experimento: doador, receptor, onde o enxerto foi posto e como se sabia que células eram de quem. Diga por que as espécies tinham cores diferentes.",
-            "comp": [
-              {
-                "tipo": "texto",
-                "t": "Hilde Mangold (1898-1924)",
-                "a": "Maria Doty",
-                "ano": 2011,
-                "url": "https://embryo.asu.edu/pages/hilde-mangold-1898-1924",
-                "nota": "Verbete da Embryo Project Encyclopedia: biografia e o experimento do organizador."
-              },
-              {
-                "tipo": "artigo",
-                "t": "Induction of embryonic primordia by implantation of organizers from a different species",
-                "a": "Hans Spemann e Hilde Mangold",
-                "ano": 2001,
-                "url": "https://doi.org/10.1387/ijdb.11291841",
-                "nota": "Tradução inglesa do artigo original, publicado em alemão."
-              }
-            ]
-          },
-          {
-            "id": "bio-desenvolvimento-7",
-            "t": "Sistema nervoso e crista neural",
-            "d": "O tubo neural se fecha a partir da placa neural e dá origem a cérebro e medula. A crista neural migra e forma partes do crânio, gânglios e pigmento.",
-            "onde": "Gilbert, caps. 13 a 15; Gilbert 6ª ed., \"Neural crest cells and axonal specificity\"",
-            "fazer": "Liste dez estruturas que vêm da crista neural e marque as que só os vertebrados têm. Explique por que ácido fólico na gestação reduz defeitos de fechamento do tubo neural."
-          },
-          {
-            "id": "bio-desenvolvimento-8",
-            "t": "Somitos, membros e padrões",
-            "d": "Somitos aparecem em sequência, marcados por um relógio de genes que liga e desliga. Nos membros, sinais vindos de pontos fixos organizam os eixos, e padrões repetidos como os dedos podem surgir de interações do tipo proposto por Turing.",
-            "onde": "Gilbert, caps. 17 e 19; Gilbert 6ª ed., \"Development of the tetrapod limb\"",
-            "fazer": "Desenhe o broto de membro com a zona de atividade polarizante e a crista ectodérmica apical e preveja o que acontece se a zona for enxertada também do lado oposto. Compare a previsão com o resultado clássico.",
-            "comp": [
-              {
-                "tipo": "artigo",
-                "t": "Digit patterning is controlled by a Bmp-Sox9-Wnt Turing network modulated by morphogen gradients",
-                "a": "Jelena Raspopovic e outros",
-                "ano": 2014,
-                "url": "https://doi.org/10.1126/science.1252960",
-                "nota": "Liga o padrão dos dedos a um mecanismo de reação e difusão."
-              },
-              {
-                "tipo": "artigo",
-                "t": "The chemical basis of morphogenesis",
-                "a": "Alan Turing",
-                "ano": 1952,
-                "url": "https://doi.org/10.1098/rstb.1952.0012",
-                "nota": "O modelo original, de 1952."
-              }
-            ]
-          },
-          {
-            "id": "bio-desenvolvimento-9",
-            "t": "Células-tronco, regeneração e limites éticos",
-            "d": "Planárias e salamandras regeneram partes inteiras; mamíferos, quase nada. Pesquisa com embriões humanos e modelos de embrião feitos de células-tronco tem limites discutidos e revistos, como a regra dos 14 dias.",
-            "onde": "Gilbert, caps. 5 e 22; MIT 7.016, aulas 24 e 35",
-            "fazer": "Leia a comparação entre as diretrizes de 2021 e a regra dos 14 dias e escreva o argumento principal de quem quer manter o limite e de quem quer estendê-lo.",
-            "comp": [
-              {
-                "tipo": "aula",
-                "t": "Stem Cells, Apoptosis, and Tissue Homeostasis",
-                "a": "Barbara Imperiali e Adam Martin (MIT)",
-                "ano": 2018,
-                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-24-stem-cells-apoptosis-and-tissue-homeostasis/",
-                "nota": "Aula 24."
-              },
-              {
-                "tipo": "artigo",
-                "t": "Human embryo research, stem cell-derived embryo models and in vitro gametogenesis: Considerations leading to the revised ISSCR guidelines",
-                "a": "Amander Clark e outros",
-                "ano": 2021,
-                "url": "https://doi.org/10.1016/j.stemcr.2021.05.008",
-                "nota": "Explica por que a sociedade internacional de pesquisa com células-tronco mudou suas regras."
-              }
-            ]
-          },
-          {
-            "id": "bio-desenvolvimento-10",
-            "t": "Ambiente, plasticidade e evo-devo",
-            "d": "O mesmo genoma pode dar fenótipos diferentes conforme temperatura, alimento ou predadores. Mudanças em genes que controlam o desenvolvimento estão por trás de muitas novidades evolutivas.",
-            "onde": "Gilbert, caps. 25 e 26; Gilbert 6ª ed., \"Developmental mechanisms of evolutionary change\"",
-            "fazer": "Escolha um caso de plasticidade, como o sexo de tartarugas definido pela temperatura do ninho, e diga o que acontece com a razão sexual se as praias do Nordeste esquentarem 2 °C.",
-            "comp": [
-              {
-                "tipo": "artigo",
-                "t": "Deep homology and the origins of evolutionary novelty",
-                "a": "Neil Shubin, Cliff Tabin e Sean Carroll",
-                "ano": 2009,
-                "url": "https://doi.org/10.1038/nature07891",
-                "nota": "Estruturas sem parentesco aparente usam os mesmos genes de controle."
-              },
-              {
-                "tipo": "texto",
-                "t": "Evo-devo",
-                "a": "Museu de Paleontologia da Universidade da Califórnia",
-                "url": "https://evolution.berkeley.edu/evo-devo/",
-                "nota": "Introdução com exemplos."
-              }
-            ]
-          }
-        ],
-        "base": [
-          "Unicamp, BH420 Embriologia Comparada e BH520 Biologia do Desenvolvimento (catálogo 2026)",
-          "Oxford, Biology, ano 2: Cell and Developmental Biology",
-          "Capítulos de Biologia do desenvolvimento, 11ª ed. (Google Livros)",
-          "Capítulos de Developmental Biology, 6ª ed. (NCBI Bookshelf, via E-utilities)"
-        ]
-      },
-      {
         "id": "bio-ecologia",
         "titulo": "Ecologia de indivíduos e populações",
         "resumo": "Clima, tolerância, nicho e dinâmica de populações, com modelos simulados.",
+        "recomenda": [
+          "fis-termo",
+          "mat-edo",
+          "mat-alglin1"
+        ],
         "fontes": [
           {
             "t": "Ecologia",
             "a": "Michael Cain, William Bowman e Sally Hacker",
             "tipo": "livro",
             "isbn": "9788582714683",
-            "nota": "Artmed, 3ª ed., 2017. Na bibliografia da USP."
+            "nota": "Artmed, 3ª ed., 2017. Na bibliografia da USP.",
+            "lingua": "pt"
           },
           {
             "t": "Ecologia (UNIVESP)",
@@ -27533,7 +31654,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHdcNx2ZVBgz61DTqVBQXGI-",
             "livre": true,
-            "nota": "14 aulas em português, duas delas sobre os biomas do Brasil."
+            "nota": "14 aulas em português, duas delas sobre os biomas do Brasil.",
+            "lingua": "pt"
           },
           {
             "t": "EcoVirtual",
@@ -27541,7 +31663,8 @@ window.TRILHAS = [
             "tipo": "site",
             "url": "https://ecovirtual.ib.usp.br/doku.php?id=ecovirt:start",
             "livre": true,
-            "nota": "Roteiros e simulações de ecologia em português, com pacote para o R."
+            "nota": "Roteiros e simulações de ecologia em português, com pacote para o R.",
+            "lingua": "pt"
           },
           {
             "t": "Principles of Evolution, Ecology and Behavior (Yale, EEB 122)",
@@ -27784,20 +31907,25 @@ window.TRILHAS = [
         "id": "bio-comunidades",
         "titulo": "Comunidades, ecossistemas e biomas brasileiros",
         "resumo": "Diversidade, energia e ciclos, os biomas do Brasil e como conservá-los.",
+        "recomenda": [
+          "bio-bioestatistica"
+        ],
         "fontes": [
           {
             "t": "Ecologia",
             "a": "Michael Cain, William Bowman e Sally Hacker",
             "tipo": "livro",
             "isbn": "9788582714683",
-            "nota": "Artmed, 3ª ed., 2017. Na bibliografia da USP."
+            "nota": "Artmed, 3ª ed., 2017. Na bibliografia da USP.",
+            "lingua": "pt"
           },
           {
             "t": "Biomas brasileiros",
             "a": "Leopoldo Magno Coutinho",
             "tipo": "livro",
             "isbn": "9788579752544",
-            "nota": "Oficina de Textos, 2016. Curto, escrito por um ecólogo da USP que estudou o Cerrado."
+            "nota": "Oficina de Textos, 2016. Curto, escrito por um ecólogo da USP que estudou o Cerrado.",
+            "lingua": "pt"
           },
           {
             "t": "Ecologia (UNIVESP)",
@@ -27805,7 +31933,8 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHdcNx2ZVBgz61DTqVBQXGI-",
             "livre": true,
-            "nota": "14 aulas em português, duas delas sobre os biomas do Brasil."
+            "nota": "14 aulas em português, duas delas sobre os biomas do Brasil.",
+            "lingua": "pt"
           },
           {
             "t": "Análises ecológicas no R",
@@ -27814,7 +31943,8 @@ window.TRILHAS = [
             "isbn": "9788579175640",
             "url": "https://analises-ecologicas.com/",
             "livre": true,
-            "nota": "Nupeea e Canal 6, 2022. Em português, com código e dados."
+            "nota": "Nupeea e Canal 6, 2022. Em português, com código e dados.",
+            "lingua": "pt"
           },
           {
             "t": "EcoVirtual",
@@ -27822,7 +31952,8 @@ window.TRILHAS = [
             "tipo": "site",
             "url": "https://ecovirtual.ib.usp.br/doku.php?id=ecovirt:start",
             "livre": true,
-            "nota": "Roteiros e simulações de ecologia em português, com pacote para o R."
+            "nota": "Roteiros e simulações de ecologia em português, com pacote para o R.",
+            "lingua": "pt"
           },
           {
             "t": "Biology 2e",
@@ -28102,14 +32233,577 @@ window.TRILHAS = [
           "Capítulos de Ecologia, 3ª ed. (Google Livros)",
           "Sumário de Biomas brasileiros (Oficina de Textos)"
         ]
+      },
+      {
+        "id": "bio-desenvolvimento",
+        "titulo": "Biologia do desenvolvimento",
+        "resumo": "Como uma célula vira um corpo: especificação, sinais, forma e a ligação com a evolução. Obrigatória na Unicamp.",
+        "requer": [
+          "bio-molecular"
+        ],
+        "recomenda": [
+          "bio-evolucao"
+        ],
+        "fontes": [
+          {
+            "t": "Biologia do desenvolvimento",
+            "a": "Scott Gilbert e Michael Barresi",
+            "tipo": "livro",
+            "isbn": "9788582715130",
+            "nota": "Artmed, 11ª ed., 2019.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Developmental Biology, 6ª ed.",
+            "a": "Scott Gilbert",
+            "tipo": "livro",
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK9983/",
+            "livre": true,
+            "nota": "Sinauer, 2000. Edição antiga, aberta no NCBI Bookshelf. Os capítulos são citados pelo título."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
+          },
+          {
+            "t": "Embryo Project Encyclopedia",
+            "a": "Universidade Estadual do Arizona",
+            "tipo": "texto",
+            "url": "https://embryo.asu.edu/",
+            "livre": true,
+            "nota": "Verbetes sobre experimentos, pessoas e debates da embriologia."
+          },
+          {
+            "t": "7.016 Introductory Biology (MIT)",
+            "a": "Barbara Imperiali e Adam Martin",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/",
+            "livre": true,
+            "nota": "Curso gravado em 2018, com listas de exercícios. Em inglês."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-desenvolvimento-1",
+            "t": "As perguntas da embriologia",
+            "d": "Como surgem tipos celulares diferentes, como se organizam no espaço e como o processo se repete igual a cada geração. A embriologia comparada do século XIX já mostrava semelhanças entre embriões de grupos distantes.",
+            "onde": "Gilbert, cap. 1 (\"Fazendo novos corpos\"); Gilbert 6ª ed., \"Developmental biology: The anatomical tradition\"",
+            "fazer": "Compare fotos de embriões de peixe, galinha e ser humano em estágios equivalentes e liste o que é parecido e o que já é diferente. Explique por que a figura de Haeckel exagerou as semelhanças."
+          },
+          {
+            "id": "bio-desenvolvimento-2",
+            "t": "Expressão gênica diferencial",
+            "d": "Quase todas as células do corpo têm o mesmo genoma. Clonar uma rã a partir de núcleo de célula especializada provou isso, e a reprogramação de células adultas mostrou que o estado da célula é reversível.",
+            "onde": "Gilbert, caps. 2 e 3; Gilbert 6ª ed., \"The genetic core of development: Differential gene expression\"",
+            "fazer": "Escreva o desenho experimental de Gurdon em quatro passos e diga qual resultado teria provado o contrário. Depois compare com o método de Yamanaka.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Nobel Prize in Physiology or Medicine 2012: press release",
+                "a": "Assembleia Nobel do Instituto Karolinska",
+                "ano": 2012,
+                "url": "https://www.nobelprize.org/prizes/medicine/2012/press-release/",
+                "nota": "Resume os dois trabalhos premiados, com cinquenta anos de distância."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Induction of Pluripotent Stem Cells from Mouse Embryonic and Adult Fibroblast Cultures by Defined Factors",
+                "a": "Kazutoshi Takahashi e Shinya Yamanaka",
+                "ano": 2006,
+                "url": "https://doi.org/10.1016/j.cell.2006.07.024",
+                "nota": "Quatro genes bastam para reprogramar uma célula adulta."
+              }
+            ]
+          },
+          {
+            "id": "bio-desenvolvimento-3",
+            "t": "Gametas e fecundação",
+            "d": "Espermatozoide e óvulo são células muito especializadas. Na fecundação, mecanismos impedem que mais de um espermatozoide entre e ativam o metabolismo do óvulo.",
+            "onde": "Gilbert, caps. 6 e 7; OpenStax, 43.2, 43.3 e 43.6; Gilbert 6ª ed., \"Fertilization: Beginning a new organism\"",
+            "fazer": "Faça uma linha do tempo dos primeiros 30 minutos depois da fecundação no ouriço-do-mar, com o bloqueio rápido e o lento à polispermia. Diga o que cada um bloqueia.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Fertilization: Beginning a new organism",
+                "a": "Scott Gilbert",
+                "ano": 2000,
+                "url": "https://www.ncbi.nlm.nih.gov/books/NBK10083/",
+                "nota": "Capítulo da 6ª edição, aberto."
+              }
+            ]
+          },
+          {
+            "id": "bio-desenvolvimento-4",
+            "t": "Clivagem, gastrulação e folhetos",
+            "d": "Depois de dividir o ovo em muitas células, o embrião se reorganiza e forma ectoderma, mesoderma e endoderma. A quantidade de vitelo muda o padrão de cada grupo.",
+            "onde": "Gilbert, caps. 10 a 12; OpenStax, 43.6 e 43.7",
+            "fazer": "Com massinha de três cores, modele a gastrulação de um anfíbio em quatro estágios. Fotografe cada um e escreva onde fica cada folheto e o que ele vai formar."
+          },
+          {
+            "id": "bio-desenvolvimento-5",
+            "t": "Eixos e segmentos na drosófila",
+            "d": "Gradientes de proteínas depositados pela mãe no ovo dão início ao eixo cabeça-cauda, e uma cascata de genes divide o corpo em segmentos. A triagem de mutantes de Nüsslein-Volhard e Wieschaus revelou esses genes.",
+            "onde": "Gilbert, cap. 9; Gilbert 6ª ed., \"The genetics of axis specification in Drosophila\"",
+            "fazer": "Desenhe os quatro níveis da cascata (materno, gap, pair-rule e de polaridade segmentar) com um gene exemplo de cada. Preveja o fenótipo de uma larva sem bicoid.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Mutations affecting segment number and polarity in Drosophila",
+                "a": "Christiane Nüsslein-Volhard e Eric Wieschaus",
+                "ano": 1980,
+                "url": "https://doi.org/10.1038/287795a0",
+                "nota": "A triagem que achou os genes de segmentação."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Nobel Prize in Physiology or Medicine 1995: press release",
+                "a": "Assembleia Nobel do Instituto Karolinska",
+                "ano": 1995,
+                "url": "https://www.nobelprize.org/prizes/medicine/1995/press-release/",
+                "nota": "Explica por que genes de mosca interessam à medicina."
+              }
+            ]
+          },
+          {
+            "id": "bio-desenvolvimento-6",
+            "t": "Indução e o organizador",
+            "d": "Um grupo de células pode mudar o destino das vizinhas. Spemann e Mangold transplantaram o lábio do blastóporo e obtiveram um segundo embrião, organizado em boa parte com células do hospedeiro.",
+            "onde": "Gilbert, caps. 4 e 11; Gilbert 6ª ed., \"Early development and axis formation in amphibians\"",
+            "fazer": "Leia o verbete sobre Hilde Mangold e reconstrua o experimento: doador, receptor, onde o enxerto foi posto e como se sabia que células eram de quem. Diga por que as espécies tinham cores diferentes.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Hilde Mangold (1898-1924)",
+                "a": "Maria Doty",
+                "ano": 2011,
+                "url": "https://embryo.asu.edu/pages/hilde-mangold-1898-1924",
+                "nota": "Verbete da Embryo Project Encyclopedia: biografia e o experimento do organizador."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Induction of embryonic primordia by implantation of organizers from a different species",
+                "a": "Hans Spemann e Hilde Mangold",
+                "ano": 2001,
+                "url": "https://doi.org/10.1387/ijdb.11291841",
+                "nota": "Tradução inglesa do artigo original, publicado em alemão."
+              }
+            ]
+          },
+          {
+            "id": "bio-desenvolvimento-7",
+            "t": "Sistema nervoso e crista neural",
+            "d": "O tubo neural se fecha a partir da placa neural e dá origem a cérebro e medula. A crista neural migra e forma partes do crânio, gânglios e pigmento.",
+            "onde": "Gilbert, caps. 13 a 15; Gilbert 6ª ed., \"Neural crest cells and axonal specificity\"",
+            "fazer": "Liste dez estruturas que vêm da crista neural e marque as que só os vertebrados têm. Explique por que ácido fólico na gestação reduz defeitos de fechamento do tubo neural."
+          },
+          {
+            "id": "bio-desenvolvimento-8",
+            "t": "Somitos, membros e padrões",
+            "d": "Somitos aparecem em sequência, marcados por um relógio de genes que liga e desliga. Nos membros, sinais vindos de pontos fixos organizam os eixos, e padrões repetidos como os dedos podem surgir de interações do tipo proposto por Turing.",
+            "onde": "Gilbert, caps. 17 e 19; Gilbert 6ª ed., \"Development of the tetrapod limb\"",
+            "fazer": "Desenhe o broto de membro com a zona de atividade polarizante e a crista ectodérmica apical e preveja o que acontece se a zona for enxertada também do lado oposto. Compare a previsão com o resultado clássico.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Digit patterning is controlled by a Bmp-Sox9-Wnt Turing network modulated by morphogen gradients",
+                "a": "Jelena Raspopovic e outros",
+                "ano": 2014,
+                "url": "https://doi.org/10.1126/science.1252960",
+                "nota": "Liga o padrão dos dedos a um mecanismo de reação e difusão."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The chemical basis of morphogenesis",
+                "a": "Alan Turing",
+                "ano": 1952,
+                "url": "https://doi.org/10.1098/rstb.1952.0012",
+                "nota": "O modelo original, de 1952."
+              }
+            ]
+          },
+          {
+            "id": "bio-desenvolvimento-9",
+            "t": "Células-tronco, regeneração e limites éticos",
+            "d": "Planárias e salamandras regeneram partes inteiras; mamíferos, quase nada. Pesquisa com embriões humanos e modelos de embrião feitos de células-tronco tem limites discutidos e revistos, como a regra dos 14 dias.",
+            "onde": "Gilbert, caps. 5 e 22; MIT 7.016, aulas 24 e 35",
+            "fazer": "Leia a comparação entre as diretrizes de 2021 e a regra dos 14 dias e escreva o argumento principal de quem quer manter o limite e de quem quer estendê-lo.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Stem Cells, Apoptosis, and Tissue Homeostasis",
+                "a": "Barbara Imperiali e Adam Martin (MIT)",
+                "ano": 2018,
+                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-24-stem-cells-apoptosis-and-tissue-homeostasis/",
+                "nota": "Aula 24."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Human embryo research, stem cell-derived embryo models and in vitro gametogenesis: Considerations leading to the revised ISSCR guidelines",
+                "a": "Amander Clark e outros",
+                "ano": 2021,
+                "url": "https://doi.org/10.1016/j.stemcr.2021.05.008",
+                "nota": "Explica por que a sociedade internacional de pesquisa com células-tronco mudou suas regras."
+              }
+            ]
+          },
+          {
+            "id": "bio-desenvolvimento-10",
+            "t": "Ambiente, plasticidade e evo-devo",
+            "d": "O mesmo genoma pode dar fenótipos diferentes conforme temperatura, alimento ou predadores. Mudanças em genes que controlam o desenvolvimento estão por trás de muitas novidades evolutivas.",
+            "onde": "Gilbert, caps. 25 e 26; Gilbert 6ª ed., \"Developmental mechanisms of evolutionary change\"",
+            "fazer": "Escolha um caso de plasticidade, como o sexo de tartarugas definido pela temperatura do ninho, e diga o que acontece com a razão sexual se as praias do Nordeste esquentarem 2 °C.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Deep homology and the origins of evolutionary novelty",
+                "a": "Neil Shubin, Cliff Tabin e Sean Carroll",
+                "ano": 2009,
+                "url": "https://doi.org/10.1038/nature07891",
+                "nota": "Estruturas sem parentesco aparente usam os mesmos genes de controle."
+              },
+              {
+                "tipo": "texto",
+                "t": "Evo-devo",
+                "a": "Museu de Paleontologia da Universidade da Califórnia",
+                "url": "https://evolution.berkeley.edu/evo-devo/",
+                "nota": "Introdução com exemplos."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "Unicamp, BH420 Embriologia Comparada e BH520 Biologia do Desenvolvimento (catálogo 2026)",
+          "Oxford, Biology, ano 2: Cell and Developmental Biology",
+          "Capítulos de Biologia do desenvolvimento, 11ª ed. (Google Livros)",
+          "Capítulos de Developmental Biology, 6ª ed. (NCBI Bookshelf, via E-utilities)"
+        ],
+        "optativo": true
+      },
+      {
+        "id": "bio-geologia",
+        "titulo": "Geologia e paleontologia",
+        "optativo": true,
+        "resumo": "Tectônica de placas, rochas, estratigrafia, datação, fossilização e a história da vida no registro fóssil, com exemplos do Brasil.",
+        "recomenda": [
+          "fis-ondas",
+          "bio-sistematica"
+        ],
+        "fontes": [
+          {
+            "t": "Decifrando a Terra",
+            "a": "Wilson Teixeira, Thomas Fairchild, Maria Cristina Toledo e Fabio Taioli (orgs.)",
+            "tipo": "livro",
+            "isbn": "9788504014396",
+            "nota": "Companhia Editora Nacional, 2ª ed., 2009. Na bibliografia da USP (0440621) e da Unicamp (GM460).",
+            "lingua": "pt"
+          },
+          {
+            "t": "Paleontologia: conceitos e métodos",
+            "a": "Ismar de Souza Carvalho (org.)",
+            "tipo": "livro",
+            "isbn": "9788571934719",
+            "nota": "Interciência, 2024. A USP e a Unicamp citam edições anteriores da mesma obra.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Physical Geology",
+            "a": "Steven Earle",
+            "tipo": "livro",
+            "isbn": "9781774200278",
+            "url": "https://opentextbc.ca/physicalgeology2ed/",
+            "livre": true,
+            "nota": "BCcampus, 2ª ed., 2019. Livro aberto, em inglês."
+          },
+          {
+            "t": "A paleontologia na sala de aula",
+            "a": "Marina Bento Soares (org.)",
+            "tipo": "livro",
+            "isbn": "9788576973164",
+            "url": "https://igc.usp.br/biblioteca/wp-content/uploads/sites/6/2018/11/LIVRO-Paleontologia_Sala_Aula.pdf",
+            "livre": true,
+            "nota": "Sociedade Brasileira de Paleontologia, 2015. Capítulos e 46 atividades práticas, em português. PDF de 89 MB.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Guia de aulas práticas em paleontologia",
+            "a": "Luiz Eduardo Anelli, Antonio Carlos Rocha-Campos e Thomas Fairchild",
+            "tipo": "texto",
+            "url": "https://repositorio.usp.br/bitstreams/8842884d-de50-48e3-b35d-96eac2791213",
+            "livre": true,
+            "nota": "Instituto de Geociências da USP, 1999. Roteiros das aulas práticas do departamento, digitalizados. PDF de 33 MB.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Digital Encyclopedia of Ancient Life",
+            "a": "Paleontological Research Institution",
+            "tipo": "texto",
+            "url": "https://www.digitalatlasofancientlife.org/learn/",
+            "livre": true,
+            "nota": "Livro aberto sobre fósseis, com modelos 3D. Em inglês."
+          },
+          {
+            "t": "Sistema Terra (UNIVESP)",
+            "a": "Wilson Teixeira e outros",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHeSxvf-NGY-7-pI490Z7zx8",
+            "livre": true,
+            "nota": "26 aulas em português, legendadas, de tectônica a rochas e tempo geológico.",
+            "lingua": "pt"
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-geologia-1",
+            "t": "A Terra por dentro e sua idade",
+            "d": "A Terra se formou com o Sistema Solar há cerca de 4,5 bilhões de anos, idade que Patterson mediu em 1956 com isótopos de chumbo de meteoritos. As ondas sísmicas revelam camadas: crosta, manto, núcleo externo líquido e núcleo interno sólido. Base: Física, tópico Fluidos, oscilações e ondas.",
+            "onde": "Decifrando a Terra, caps. 1 e 2; Physical Geology, 9.1 e 22.3; Sistema Terra (UNIVESP), Introdução, partes 1 a 3",
+            "fazer": "Desenhe a Terra em corte numa folha, com raio de 10 centímetros, e marque crosta, manto, núcleo externo e núcleo interno em escala, com as espessuras do livro. Explique com o desenho por que as ondas S de um terremoto não chegam ao lado oposto do planeta.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Age of meteorites and the earth",
+                "a": "Clair Patterson",
+                "ano": 1956,
+                "url": "https://doi.org/10.1016/0016-7037(56)90036-9",
+                "nota": "A medida da idade da Terra que vale até hoje, com pequenos ajustes."
+              }
+            ]
+          },
+          {
+            "id": "bio-geologia-2",
+            "t": "Minerais, rochas e o ciclo das rochas",
+            "d": "Rochas são agregados de minerais. As ígneas cristalizam a partir do magma, as sedimentares se formam na superfície por acúmulo de fragmentos ou por precipitação, e as metamórficas mudam no estado sólido sob calor e pressão. Qualquer uma pode virar outra, e a textura conta como a rocha se formou.",
+            "onde": "Decifrando a Terra, caps. 5, 6 e 15; Physical Geology, 2.3, 3.1, 3.4 e 7.2; A paleontologia na sala de aula, cap. 2; Sistema Terra (UNIVESP), aulas de Minerais, Rochas Ígneas e Rochas Metamórficas",
+            "fazer": "No Virtual Microscope da Open University, coleção UK Virtual Microscope, examine em lâmina um granito, um basalto, um conglomerado, um calcário com fósseis e um xisto. Para cada um, descreva o tamanho e o arranjo dos grãos e diga o que isso revela: resfriamento lento ou rápido, transporte pela água, crescimento sob pressão.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "The Virtual Microscope",
+                "a": "The Open University",
+                "url": "https://www.virtualmicroscope.org/",
+                "nota": "Lâminas de rochas que giram sob luz polarizada, no navegador."
+              }
+            ]
+          },
+          {
+            "id": "bio-geologia-3",
+            "t": "Tectônica de placas",
+            "d": "Wegener apontou continentes que se encaixam e fósseis iguais dos dois lados do Atlântico, como o réptil Mesosaurus no Brasil e na África. Nos anos 1960, o padrão magnético do fundo do mar mostrou que o assoalho oceânico nasce nas dorsais e afunda nas zonas de subducção. Limites divergentes, convergentes e transformantes explicam onde ocorrem terremotos, vulcões e cordilheiras.",
+            "onde": "Decifrando a Terra, cap. 3; Physical Geology, 10.1 a 10.4; A paleontologia na sala de aula, cap. 3; Guia de aulas práticas em paleontologia, aula 12; Sistema Terra (UNIVESP), Tectônica de Placas, partes 1 a 3",
+            "fazer": "Faça a atividade 5.1 de A paleontologia na sala de aula, \"Descobrindo os limites de placas\", com os mapas de terremotos, vulcões, relevo e idade do fundo oceânico. Depois confira no mapa do USGS os terremotos acima de magnitude 5 do último mês e explique por que o Brasil tem poucos.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Magnetic Anomalies Over Oceanic Ridges",
+                "a": "Fred Vine e Drummond Matthews",
+                "ano": 1963,
+                "url": "https://doi.org/10.1038/199947a0",
+                "nota": "As faixas magnéticas simétricas que confirmaram a expansão do fundo do mar."
+              },
+              {
+                "tipo": "prática",
+                "t": "Placas tectônicas",
+                "a": "PhET (Universidade do Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/plate-tectonics",
+                "nota": "Simulação em português: afaste e aproxime placas e veja o que se forma."
+              },
+              {
+                "tipo": "prática",
+                "t": "Latest Earthquakes",
+                "a": "Serviço Geológico dos Estados Unidos (USGS)",
+                "url": "https://earthquake.usgs.gov/earthquakes/map/",
+                "nota": "Mapa dos terremotos recentes, com filtro de magnitude e período."
+              }
+            ]
+          },
+          {
+            "id": "bio-geologia-4",
+            "t": "Intemperismo, sedimentos e ambientes de sedimentação",
+            "d": "Água, gelo, vento e seres vivos quebram e dissolvem as rochas. O material é transportado e se deposita em rios, lagos, desertos, praias e no fundo do mar. Cada ambiente deixa grãos, estruturas e fósseis típicos, e é nas rochas sedimentares que está quase todo o registro fóssil.",
+            "onde": "Decifrando a Terra, caps. 8, 9 e 11 a 14; Physical Geology, 5.1 a 5.3 e 6.1 a 6.4; Sistema Terra (UNIVESP), Rochas Sedimentares, partes 1 a 3",
+            "fazer": "Faça a atividade 32 de A paleontologia na sala de aula com um punhado de areia de praia: seque, espalhe num prato raso e separe com lupa e pincel os grãos de quartzo, os minerais escuros e as partes de organismos, como conchas e foraminíferos. Diga o que a proporção de grãos biológicos sugere sobre a praia e de onde vêm os minerais."
+          },
+          {
+            "id": "bio-geologia-5",
+            "t": "Estratigrafia e datação relativa",
+            "d": "Steno propôs que as camadas se depositam na horizontal e que a de baixo é a mais antiga; Hutton reconheceu as discordâncias, que são lacunas de tempo no registro. Fósseis-guia permitem correlacionar camadas distantes e foram a base da tabela do tempo geológico. Este passo aprofunda o passo \"Tempo geológico e datação\" do tópico Sistemática, filogenia e biogeografia.",
+            "onde": "Decifrando a Terra, cap. 10; Physical Geology, 8.1 a 8.3; A paleontologia na sala de aula, cap. 5; Digital Encyclopedia of Ancient Life, \"Relative age dating\"; Guia de aulas práticas em paleontologia, aulas 16 e 17; Sistema Terra (UNIVESP), As Ciências da Terra e o Tempo Geológico, partes 1 e 2",
+            "fazer": "Resolva os quatro blocodiagramas da atividade 12 de A paleontologia na sala de aula, numerando as camadas e os eventos da mais antiga para a mais nova. Em cada bloco, diga qual princípio de Steno ou de Hutton decidiu a ordem.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Relative age dating",
+                "a": "Paleontological Research Institution",
+                "url": "https://www.digitalatlasofancientlife.org/learn/geological-time/relative-age-dating/",
+                "nota": "Os princípios da estratigrafia com fotos de afloramentos."
+              }
+            ]
+          },
+          {
+            "id": "bio-geologia-6",
+            "t": "Datação absoluta",
+            "d": "Isótopos instáveis decaem num ritmo constante, medido pela meia-vida. Pela razão entre isótopo-pai e isótopo-filho num mineral se calcula quando ele cristalizou. Fósseis em rochas sedimentares costumam ser datados por camadas vulcânicas acima e abaixo deles, e o carbono-14 só alcança os últimos 50 mil anos, mais ou menos.",
+            "onde": "Decifrando a Terra, cap. 10; Physical Geology, 8.4 e 8.5; Digital Encyclopedia of Ancient Life, \"Absolute age dating\"",
+            "fazer": "Faça a simulação da atividade 13 de A paleontologia na sala de aula, com 100 peças marcadas numa face e sete jogadas, e trace a curva. Depois calcule a idade de um zircão com um átomo de chumbo-206 para cada três de urânio-238 (meia-vida de 4,47 bilhões de anos) e diga por que o carbono-14 não data um dinossauro.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Jogo da Datação Radiativa",
+                "a": "PhET (Universidade do Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/radioactive-dating-game",
+                "nota": "Data objetos e camadas com carbono-14 e urânio-238."
+              },
+              {
+                "tipo": "aula",
+                "t": "Tempo geológico",
+                "a": "Carlos Eduardo Toledo (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=IOaaJdALzGo",
+                "nota": "Aula 18 de Estudos da Atmosfera, Geosfera e Hidrosfera."
+              }
+            ]
+          },
+          {
+            "id": "bio-geologia-7",
+            "t": "Fossilização e tafonomia",
+            "d": "Entre a morte e a descoberta, um organismo passa por decomposição, desarticulação, transporte, soterramento e diagênese. A tafonomia estuda essas etapas e mostra o que o registro perde: partes moles, animais de terra firme, ambientes sem sedimentação. Depósitos excepcionais, como os do Araripe, guardam até tecidos moles.",
+            "onde": "A paleontologia na sala de aula, caps. 4, 11 e 13; Digital Encyclopedia of Ancient Life, \"The process of fossilization\" e \"Types of fossil preservation\"; Guia de aulas práticas em paleontologia, aula 1",
+            "fazer": "Na atividade 43 de A paleontologia na sala de aula, pinte num dos esqueletos as seis etapas da sequência de desarticulação de Toots. Depois diga o que um esqueleto achado inteiro e articulado e outro com só os ossos longos soltos contam sobre o tempo até o soterramento e sobre o transporte.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Sedimentological, ecological and temporal patterns of fossil Lagerstätten",
+                "a": "Adolf Seilacher, W.-E. Reif e F. Westphal",
+                "ano": 1985,
+                "url": "https://doi.org/10.1098/rstb.1985.0134",
+                "nota": "Classifica os depósitos de preservação excepcional pelas condições que os formaram."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Role of Decay and Mineralization in the Preservation of Soft-Bodied Fossils",
+                "a": "Derek Briggs",
+                "ano": 2003,
+                "url": "https://doi.org/10.1146/annurev.earth.31.100901.144746",
+                "nota": "Revisão sobre como partes moles chegam a fossilizar."
+              }
+            ]
+          },
+          {
+            "id": "bio-geologia-8",
+            "t": "Origem da vida e Pré-Cambriano",
+            "d": "Por quase 3 bilhões de anos a vida foi só microbiana. Estromatólitos, microfósseis e assinaturas químicas registram esse tempo, e a fotossíntese das cianobactérias encheu a atmosfera de oxigênio a partir de uns 2,4 bilhões de anos. No fim do período aparecem os organismos de Ediacara, entre eles Corumbella, de Mato Grosso do Sul. A idade dos vestígios mais antigos é disputada.",
+            "onde": "Physical Geology, 22.4; Decifrando a Terra, cap. 20; Guia de aulas práticas em paleontologia, aula 2",
+            "fazer": "Leia os resumos de Nutman e outros (2016) e de Allwood e outros (2018) sobre as estruturas de 3,7 bilhões de anos da Groenlândia. Liste as evidências de cada lado e diga que observação decidiria a questão.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Rapid emergence of life shown by discovery of 3,700-million-year-old microbial structures",
+                "a": "Allen Nutman e outros",
+                "ano": 2016,
+                "url": "https://doi.org/10.1038/nature19355",
+                "nota": "Propõe estromatólitos de 3,7 bilhões de anos."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Reassessing evidence of life in 3,700-million-year-old rocks of Greenland",
+                "a": "Abigail Allwood e outros",
+                "ano": 2018,
+                "url": "https://doi.org/10.1038/s41586-018-0610-4",
+                "nota": "Conclui que as mesmas estruturas são deformação, sem origem biológica."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The rise of oxygen in Earth's early ocean and atmosphere",
+                "a": "Timothy Lyons, Christopher Reinhard e Noah Planavsky",
+                "ano": 2014,
+                "url": "https://doi.org/10.1038/nature13068",
+                "nota": "Revisão sobre quando e como o oxigênio subiu."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Insights into the Skeletonization, Lifestyle, and Affinity of the Unusual Ediacaran Fossil Corumbella",
+                "a": "Mírian Pacheco, Douglas Galante e outros",
+                "ano": 2015,
+                "url": "https://doi.org/10.1371/journal.pone.0114219",
+                "nota": "Estudo brasileiro sobre o esqueleto e o parentesco de Corumbella."
+              }
+            ]
+          },
+          {
+            "id": "bio-geologia-9",
+            "t": "O Paleozoico e as extinções em massa",
+            "d": "No Cambriano aparece, em algumas dezenas de milhões de anos, a maior parte dos filos animais com esqueleto; depois vêm recifes, peixes, plantas e animais em terra firme. O Permiano termina com a maior extinção conhecida. Quanto da curva de diversidade é real e quanto é efeito de amostragem se discute desde Raup e Sepkoski. Este passo continua o passo \"Fósseis e extinções em massa\" do tópico Sistemática, filogenia e biogeografia.",
+            "onde": "Carvalho, cap. 10; A paleontologia na sala de aula, caps. 6 e 7; Digital Encyclopedia of Ancient Life, \"Completeness of the fossil record\"; Guia de aulas práticas em paleontologia, aula 14",
+            "fazer": "No PBDB Navigator, filtre Trilobita e avance pelos intervalos do Cambriano ao Permiano, anotando o último em que ainda aparecem pontos no mapa. Faça o mesmo com Ammonoidea até o Cretáceo e relacione os dois desaparecimentos às extinções do fim do Permiano e do fim do Cretáceo.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Mass Extinctions in the Marine Fossil Record",
+                "a": "David Raup e Jack Sepkoski",
+                "ano": 1982,
+                "url": "https://doi.org/10.1126/science.215.4539.1501",
+                "nota": "Separa as extinções em massa do ritmo normal de extinção, contando famílias marinhas."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Phanerozoic Trends in the Global Diversity of Marine Invertebrates",
+                "a": "John Alroy e outros",
+                "ano": 2008,
+                "url": "https://doi.org/10.1126/science.1156963",
+                "nota": "Refaz a curva com correção de amostragem e acha um aumento recente bem menor."
+              },
+              {
+                "tipo": "aula",
+                "t": "Tempo geológico, registros fósseis da evolução da Terra e da Vida, parte 2",
+                "a": "Carlos Eduardo Toledo (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=Bc3GKqcLvrM",
+                "nota": "Aula 20 de Estudos da Atmosfera, Geosfera e Hidrosfera."
+              }
+            ]
+          },
+          {
+            "id": "bio-geologia-10",
+            "t": "Mesozoico, Cenozoico e o patrimônio fossilífero do Brasil",
+            "d": "O Brasil tem alguns dos dinossauros mais antigos conhecidos, no Triássico do Rio Grande do Sul, peixes e pterossauros do Araripe e mamíferos gigantes do Pleistoceno. Pelo Decreto-Lei 4.146, de 1942, os depósitos fossilíferos são propriedade da Nação e a extração de fósseis depende de autorização. A saída ilegal de fósseis do Araripe já levou a pedidos de devolução.",
+            "onde": "A paleontologia na sala de aula, caps. 10 e 22; Guia de aulas práticas em paleontologia, aulas 10 e 15; Decifrando a Terra, cap. 20",
+            "fazer": "Leia o Decreto-Lei 4.146 e o capítulo 22 de A paleontologia na sala de aula. Escreva quem pode coletar fósseis no Brasil, o que fazer ao achar um numa obra e o que a ciência perde quando um fóssil sai do país sem o registro de onde veio.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Decreto-Lei nº 4.146, de 4 de março de 1942",
+                "a": "Presidência da República",
+                "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1937-1946/del4146.htm",
+                "nota": "A lei dos depósitos fossilíferos, em dois artigos."
+              },
+              {
+                "tipo": "texto",
+                "t": "Geopark Araripe",
+                "a": "Universidade Regional do Cariri",
+                "url": "https://geoparkararipe.urca.br/",
+                "nota": "Geoparque da UNESCO no Ceará, com os sítios fossilíferos e o museu."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, 0440621 Fundamentos de Geologia e Paleontologia: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=0440621",
+          "Unicamp, GM460 Geologia e Paleontologia Básicas (catálogo 2026): https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gm.html",
+          "Cambridge NST, Earth Sciences como opção do 1º ano",
+          "Sumário de Decifrando a Terra, 2ª ed. (catálogo da Biblioteca Graciliano Ramos, Enap)",
+          "Sumários de Physical Geology 2e, de A paleontologia na sala de aula e do Guia de aulas práticas em paleontologia"
+        ]
       }
     ]
   },
   {
     "id": "let",
     "nome": "Letras",
-    "resumo": "Do som da fala ao romance de hoje: a língua portuguesa descrita e discutida, e as literaturas de Portugal, do Brasil e da África em português.",
-    "consultados": "USP (Letras, habilitação em Português) e Unicamp (Letras, Linguística e Estudos Literários), com Cambridge, Yale e MIT para comparar. MIT OpenCourseWare e Open Yale Courses para as aulas em inglês.",
+    "resumo": "Do som da fala ao romance de hoje: a língua portuguesa descrita e discutida, o latim e os clássicos gregos e latinos, e as literaturas de Portugal, do Brasil e da África em português.",
+    "consultados": "USP (Letras, habilitação em Português, com Latim e Estudos Clássicos: FLC0112, FLC0113, FLC0162 e FLC0163) e Unicamp (Letras, Linguística e Estudos Literários, com HL143 e TL155), com Cambridge, Yale e MIT para comparar. MIT OpenCourseWare e Open Yale Courses para as aulas em inglês.",
     "topicos": [
       {
         "id": "let-linguistica",
@@ -28250,21 +32944,24 @@ window.TRILHAS = [
             "tipo": "texto",
             "url": "https://www.libras.ufsc.br/colecaoLetrasLibras/eixoFormacaoBasica/estudosLinguisticos/assets/317/TEXTO_BASE_-_VERSAO_REVISADA.pdf",
             "livre": true,
-            "nota": "Livro-texto do curso de Letras-Libras da UFSC, 2008. Curto e claro, é o fio condutor do tópico."
+            "nota": "Livro-texto do curso de Letras-Libras da UFSC, 2008. Curto e claro, é o fio condutor do tópico.",
+            "lingua": "pt"
           },
           {
             "t": "Introdução à linguística, vol. I: objetos teóricos",
             "a": "José Luiz Fiorin (org.)",
             "tipo": "livro",
             "isbn": "9788572441926",
-            "nota": "Contexto. Dez capítulos de professores da USP, um por problema. É a leitura de apoio mais usada nos cursos brasileiros de introdução."
+            "nota": "Contexto. Dez capítulos de professores da USP, um por problema. É a leitura de apoio mais usada nos cursos brasileiros de introdução.",
+            "lingua": "pt"
           },
           {
             "t": "Curso de linguística geral",
             "a": "Ferdinand de Saussure",
             "tipo": "livro",
             "isbn": "9788531601026",
-            "nota": "Cultrix. Texto fundador do estruturalismo, montado por colegas a partir de anotações de alunos."
+            "nota": "Cultrix. Texto fundador do estruturalismo, montado por colegas a partir de anotações de alunos.",
+            "lingua": "pt"
           },
           {
             "t": "24.900 Introduction to Linguistics",
@@ -28490,35 +33187,40 @@ window.TRILHAS = [
             "a": "Antonio Candido",
             "tipo": "livro",
             "isbn": "9786556927213",
-            "nota": "Todavia, 2024. Seis análises de poemas, da Arcádia ao Modernismo. Modelo de leitura passo a passo."
+            "nota": "Todavia, 2024. Seis análises de poemas, da Arcádia ao Modernismo. Modelo de leitura passo a passo.",
+            "lingua": "pt"
           },
           {
             "t": "O estudo analítico do poema",
             "a": "Antonio Candido",
             "tipo": "livro",
             "isbn": "9788598292236",
-            "nota": "Humanitas (USP). Parte teórica de um curso de 1963."
+            "nota": "Humanitas (USP). Parte teórica de um curso de 1963.",
+            "lingua": "pt"
           },
           {
             "t": "O demônio da teoria: literatura e senso comum",
             "a": "Antoine Compagnon",
             "tipo": "livro",
             "isbn": "9788570418319",
-            "nota": "Editora UFMG. Cada capítulo põe uma noção comum, como autor ou estilo, contra a teoria que a ataca."
+            "nota": "Editora UFMG. Cada capítulo põe uma noção comum, como autor ou estilo, contra a teoria que a ataca.",
+            "lingua": "pt"
           },
           {
             "t": "Teoria literária: uma introdução",
             "a": "Jonathan Culler",
             "tipo": "livro",
             "isbn": "9788587256010",
-            "nota": "Beca. Introdução breve, organizada por perguntas em vez de escolas."
+            "nota": "Beca. Introdução breve, organizada por perguntas em vez de escolas.",
+            "lingua": "pt"
           },
           {
             "t": "A personagem de ficção",
             "a": "Antonio Candido, Anatol Rosenfeld, Décio de Almeida Prado e Paulo Emílio Salles Gomes",
             "tipo": "livro",
             "isbn": "9788527301640",
-            "nota": "Perspectiva. Quatro ensaios: literatura, romance, teatro e cinema."
+            "nota": "Perspectiva. Quatro ensaios: literatura, romance, teatro e cinema.",
+            "lingua": "pt"
           },
           {
             "t": "ENGL 300: Introduction to Theory of Literature",
@@ -28693,35 +33395,40 @@ window.TRILHAS = [
             "tipo": "texto",
             "url": "https://poslinguistica.paginas.ufsc.br/files/2013/04/Livro_Fonetica_e_Fonologia.pdf",
             "livre": true,
-            "nota": "Livro-texto da UFSC, 2011. Segue a ordem deste tópico. A versão comercial está abaixo."
+            "nota": "Livro-texto da UFSC, 2011. Segue a ordem deste tópico. A versão comercial está abaixo.",
+            "lingua": "pt"
           },
           {
             "t": "Para conhecer fonética e fonologia do português brasileiro",
             "a": "Izabel Seara, Vanessa Nunes e Cristiane Lazzarotto-Volcão",
             "tipo": "livro",
             "isbn": "9788572448826",
-            "nota": "Contexto. Versão comercial das mesmas autoras."
+            "nota": "Contexto. Versão comercial das mesmas autoras.",
+            "lingua": "pt"
           },
           {
             "t": "Fonética e fonologia do português: roteiro de estudos e guia de exercícios",
             "a": "Thaïs Cristófaro Silva",
             "tipo": "livro",
             "isbn": "9788552000211",
-            "nota": "Contexto, 11ª edição. O mais completo em exercícios, com respostas."
+            "nota": "Contexto, 11ª edição. O mais completo em exercícios, com respostas.",
+            "lingua": "pt"
           },
           {
             "t": "Estrutura da língua portuguesa: edição crítica",
             "a": "Joaquim Mattoso Câmara Jr.",
             "tipo": "livro",
             "isbn": "9788532658524",
-            "nota": "Vozes. Descrição estrutural clássica do português do Brasil. A parte de morfologia ajuda no tópico seguinte."
+            "nota": "Vozes. Descrição estrutural clássica do português do Brasil. A parte de morfologia ajuda no tópico seguinte.",
+            "lingua": "pt"
           },
           {
             "t": "Iniciação à fonética e à fonologia",
             "a": "Dinah Callou e Yonne Leite",
             "tipo": "livro",
             "isbn": "9788571100961",
-            "nota": "Zahar. Introdução curta, boa para uma primeira passada."
+            "nota": "Zahar. Introdução curta, boa para uma primeira passada.",
+            "lingua": "pt"
           },
           {
             "t": "24.900 Introduction to Linguistics",
@@ -28737,6 +33444,9 @@ window.TRILHAS = [
         "id": "let-gramatica",
         "titulo": "Morfologia e sintaxe do português",
         "resumo": "Como as palavras se formam e se combinam em frases, com a gramática normativa e as descritivas lidas lado a lado.",
+        "recomenda": [
+          "let-linguistica"
+        ],
         "passos": [
           {
             "id": "let-gramatica-1",
@@ -28887,7 +33597,8 @@ window.TRILHAS = [
             "tipo": "texto",
             "url": "https://legado.moodle.ufsc.br/pluginfile.php/2057323/mod_resource/content/1/Livro%20Completo%20de%20Morfologia.PDF",
             "livre": true,
-            "nota": "Livro-texto de Letras da UFSC, 2011. Discute as propostas de Mattoso Câmara Jr. e traz exercícios."
+            "nota": "Livro-texto de Letras da UFSC, 2011. Discute as propostas de Mattoso Câmara Jr. e traz exercícios.",
+            "lingua": "pt"
           },
           {
             "t": "Sintaxe",
@@ -28895,42 +33606,48 @@ window.TRILHAS = [
             "tipo": "texto",
             "url": "https://www.libras.ufsc.br/colecaoLetrasLibras/eixoFormacaoBasica/sintaxe/assets/491/Texto_base_sintaxe_versao_final.pdf",
             "livre": true,
-            "nota": "Livro-texto do curso de Letras-Libras da UFSC. Introdução gerativa, com exemplos do português."
+            "nota": "Livro-texto do curso de Letras-Libras da UFSC. Introdução gerativa, com exemplos do português.",
+            "lingua": "pt"
           },
           {
             "t": "Moderna gramática portuguesa",
             "a": "Evanildo Bechara",
             "tipo": "livro",
             "isbn": "9786556408866",
-            "nota": "Nova Fronteira, 40ª edição. Referência normativa com base linguística declarada."
+            "nota": "Nova Fronteira, 40ª edição. Referência normativa com base linguística declarada.",
+            "lingua": "pt"
           },
           {
             "t": "Nova gramática do português contemporâneo",
             "a": "Celso Cunha e Lindley Cintra",
             "tipo": "livro",
             "isbn": "9786588871638",
-            "nota": "Lexikon, 8ª edição. Descreve a norma culta de Portugal e do Brasil com exemplos literários."
+            "nota": "Lexikon, 8ª edição. Descreve a norma culta de Portugal e do Brasil com exemplos literários.",
+            "lingua": "pt"
           },
           {
             "t": "Gramática descritiva do português brasileiro",
             "a": "Mário A. Perini",
             "tipo": "livro",
             "isbn": "9788532652935",
-            "nota": "Vozes. Descreve a língua falada no Brasil, sem recomendar formas."
+            "nota": "Vozes. Descreve a língua falada no Brasil, sem recomendar formas.",
+            "lingua": "pt"
           },
           {
             "t": "Nova gramática do português brasileiro",
             "a": "Ataliba T. de Castilho",
             "tipo": "livro",
             "isbn": "9788572444620",
-            "nota": "Contexto. Parte de décadas de pesquisa sobre a fala de pessoas escolarizadas."
+            "nota": "Contexto. Parte de décadas de pesquisa sobre a fala de pessoas escolarizadas.",
+            "lingua": "pt"
           },
           {
             "t": "Gramática pedagógica do português brasileiro",
             "a": "Marcos Bagno",
             "tipo": "livro",
             "isbn": "9786588519882",
-            "nota": "Parábola. Feita para professores, propõe ensinar como corretos usos brasileiros já estáveis."
+            "nota": "Parábola. Feita para professores, propõe ensinar como corretos usos brasileiros já estáveis.",
+            "lingua": "pt"
           }
         ]
       },
@@ -28938,6 +33655,10 @@ window.TRILHAS = [
         "id": "let-semantica",
         "titulo": "Semântica e pragmática",
         "resumo": "O que as palavras e frases significam e o que as pessoas fazem ao dizê-las, da implicação lógica ao subentendido.",
+        "recomenda": [
+          "fil-logica",
+          "fil-analitica"
+        ],
         "passos": [
           {
             "id": "let-semantica-1",
@@ -29087,28 +33808,32 @@ window.TRILHAS = [
             "tipo": "texto",
             "url": "https://www.libras.ufsc.br/colecaoLetrasLibras/eixoFormacaoBasica/semanticaEPragmatica/assets/722/Texto_base_Semantica-Final_2_dez_2008.pdf",
             "livre": true,
-            "nota": "Livro-texto do curso de Letras-Libras da UFSC, 2009. Parte da semântica cognitiva e discute os limites da abordagem lógica."
+            "nota": "Livro-texto do curso de Letras-Libras da UFSC, 2009. Parte da semântica cognitiva e discute os limites da abordagem lógica.",
+            "lingua": "pt"
           },
           {
             "t": "Manual de semântica: noções básicas e exercícios",
             "a": "Márcia Cançado",
             "tipo": "livro",
             "isbn": "9788572447225",
-            "nota": "Contexto. O manual mais direto em português, com muitos exercícios."
+            "nota": "Contexto. O manual mais direto em português, com muitos exercícios.",
+            "lingua": "pt"
           },
           {
             "t": "Introdução à semântica: brincando com a gramática",
             "a": "Rodolfo Ilari",
             "tipo": "livro",
             "isbn": "9788572441643",
-            "nota": "Contexto. Lições curtas com piadas, manchetes e anúncios."
+            "nota": "Contexto. Lições curtas com piadas, manchetes e anúncios.",
+            "lingua": "pt"
           },
           {
             "t": "Pragmática",
             "a": "Stephen C. Levinson",
             "tipo": "livro",
             "isbn": "9786586016338",
-            "nota": "Martins Fontes, 2ª edição. Manual clássico: dêixis, implicatura, pressuposição, atos de fala e conversação."
+            "nota": "Martins Fontes, 2ª edição. Manual clássico: dêixis, implicatura, pressuposição, atos de fala e conversação.",
+            "lingua": "pt"
           },
           {
             "t": "Pragmatics",
@@ -29124,6 +33849,9 @@ window.TRILHAS = [
         "id": "let-sociolinguistica",
         "titulo": "Sociolinguística e português brasileiro",
         "resumo": "Por que se fala diferente no mesmo país, o que isso diz da sociedade e como se disputa a norma-padrão.",
+        "recomenda": [
+          "let-fonologia"
+        ],
         "passos": [
           {
             "id": "let-sociolinguistica-1",
@@ -29322,21 +34050,24 @@ window.TRILHAS = [
             "a": "Izete Lehmkuhl Coelho, Edair Görski, Christiane Maria de Souza e Guilherme May",
             "tipo": "livro",
             "isbn": "9788572448901",
-            "nota": "Contexto. Manual brasileiro com exemplos e atividades."
+            "nota": "Contexto. Manual brasileiro com exemplos e atividades.",
+            "lingua": "pt"
           },
           {
             "t": "Padrões sociolinguísticos",
             "a": "William Labov",
             "tipo": "livro",
             "isbn": "9788588456853",
-            "nota": "Parábola. Reúne os estudos que criaram o método."
+            "nota": "Parábola. Reúne os estudos que criaram o método.",
+            "lingua": "pt"
           },
           {
             "t": "O português da gente: a língua que estudamos, a língua que falamos",
             "a": "Rodolfo Ilari e Renato Basso",
             "tipo": "livro",
             "isbn": "9788572443289",
-            "nota": "Contexto. História, variação e norma do português brasileiro em linguagem simples."
+            "nota": "Contexto. História, variação e norma do português brasileiro em linguagem simples.",
+            "lingua": "pt"
           },
           {
             "t": "O português afro-brasileiro",
@@ -29345,28 +34076,250 @@ window.TRILHAS = [
             "isbn": "9788523205966",
             "url": "https://books.scielo.org/id/p5",
             "livre": true,
-            "nota": "EDUFBA, 2009. Aberto na SciELO Livros, capítulo por capítulo."
+            "nota": "EDUFBA, 2009. Aberto na SciELO Livros, capítulo por capítulo.",
+            "lingua": "pt"
           },
           {
             "t": "Norma culta brasileira: desatando alguns nós",
             "a": "Carlos Alberto Faraco",
             "tipo": "livro",
             "isbn": "9788588456822",
-            "nota": "Parábola. Separa conceitos que o debate público confunde."
+            "nota": "Parábola. Separa conceitos que o debate público confunde.",
+            "lingua": "pt"
           },
           {
             "t": "Para conhecer norma linguística",
             "a": "Carlos Alberto Faraco e Ana Maria Zilles",
             "tipo": "livro",
             "isbn": "9788552000303",
-            "nota": "Contexto. Quatro capítulos, do conceito ao ensino."
+            "nota": "Contexto. Quatro capítulos, do conceito ao ensino.",
+            "lingua": "pt"
           },
           {
             "t": "Preconceito linguístico: o que é, como se faz",
             "a": "Marcos Bagno",
             "tipo": "livro",
             "isbn": "9788579340987",
-            "nota": "Parábola. Curto e combativo. Leia junto com Faraco."
+            "nota": "Parábola. Curto e combativo. Leia junto com Faraco.",
+            "lingua": "pt"
+          }
+        ]
+      },
+      {
+        "id": "let-latim",
+        "titulo": "Latim",
+        "resumo": "Ler frases e textos curtos em latim e ver neles a origem da flexão e do vocabulário do português.",
+        "recomenda": [
+          "let-gramatica"
+        ],
+        "passos": [
+          {
+            "id": "let-latim-1",
+            "t": "Alfabeto, pronúncia e acento",
+            "d": "O latim distinguia vogais longas e breves, e essa diferença decide onde cai o acento: numa palavra de três sílabas ou mais, a penúltima leva o acento se for longa; se for breve, ele recua uma sílaba. Ler em voz alta ajuda a guardar as formas e explica o acento de muitas palavras portuguesas.",
+            "onde": "Latine loqui I, Introdução: 'Origem do alfabeto latino', 'Acentuação e quantidade silábica' e 'Pronúncias'; Bennett, §§ 1 a 6",
+            "fazer": "Escolha dez palavras com mácron no glossário da Lectio Prima. Marque a sílaba tônica de cada uma pela regra da penúltima e confira se o acento ficou no mesmo lugar na palavra portuguesa que veio dela.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "New Latin Grammar, Part I: Sounds, Accent, Quantity",
+                "a": "Charles E. Bennett",
+                "ano": 1918,
+                "url": "https://www.gutenberg.org/ebooks/15665",
+                "nota": "Gramática em inglês, em domínio público. O § 6 traz a regra do acento com exemplos."
+              }
+            ]
+          },
+          {
+            "id": "let-latim-2",
+            "t": "Casos: a terminação diz a função",
+            "d": "Em latim, quem age e quem sofre a ação se reconhecem pela terminação do nome, o caso, e não pela ordem das palavras. Nominativo e acusativo bastam para as primeiras frases; as cinco declinações são os modelos dessas terminações.",
+            "onde": "Latine loqui I, Lectio Prima, 'Bellum Troiānum', e Fatos da língua I a VI da lição; Bennett, §§ 17 a 27",
+            "fazer": "Escreva cinco frases de sujeito, verbo e objeto com palavras da Lectio Prima. Mude a ordem das palavras em cada uma e explique por que o sentido continua o mesmo. Faça o mesmo com a tradução portuguesa e anote o que acontece.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Latin Core Vocabulary",
+                "a": "Dickinson College Commentaries",
+                "url": "https://dcc.dickinson.edu/latin-core-list1",
+                "nota": "Lista das palavras latinas mais frequentes, que se pode filtrar por declinação e conjugação."
+              }
+            ]
+          },
+          {
+            "id": "let-latim-3",
+            "t": "O verbo e a concordância",
+            "d": "A desinência do verbo marca pessoa e número, como em português: 'amo, amas, amat' continua em 'amo, amas, ama'. O adjetivo concorda com o nome em gênero, número e caso.",
+            "onde": "Latine loqui I, Lectio Altera, 'Aenēas', Fatos da língua I, 'O verbo', e II, 'Gênero e concordância'; Bennett, §§ 100 a 104 e 234",
+            "fazer": "Conjugue no presente 'amo' e 'habeo' ao lado de 'amar' e 'haver'. Sublinhe as desinências que sobreviveram, circule as que mudaram e diga em qual dos dois verbos a mudança foi maior."
+          },
+          {
+            "id": "let-latim-4",
+            "t": "Ablativo, preposições e o passado",
+            "d": "O ablativo junta vários sentidos: de onde, com quê, onde, quando. Muitas vezes vem com preposição, e é por aí que o português o substituiu. O perfeito latino ('amāvī') deu o pretérito perfeito português ('amei').",
+            "onde": "Latine loqui I, Lectio Tertia, 'Urbs Condita', Fatos da língua I a IV; Bennett, §§ 141 a 144 e 213 a 231",
+            "fazer": "No texto da Lectio Tertia, sublinhe cada ablativo e escreva ao lado a pergunta a que ele responde: de onde, com quê, onde ou quando. Traduza três dessas frases e diga que preposição portuguesa fez o papel do caso."
+          },
+          {
+            "id": "let-latim-5",
+            "t": "O neutro e os numerais",
+            "d": "O latim tinha três gêneros. O neutro sumiu do português, e seus nomes passaram quase todos ao masculino; alguns plurais neutros em '-a' viraram femininos, como 'folia', plural de 'folium', que deu 'folha'.",
+            "onde": "Latine loqui I, Lectio Quarta, 'Reges Romāni', Fatos da língua I a V; Bennett, §§ 63 a 66 e 78",
+            "fazer": "Liste dez nomes neutros dos glossários das quatro primeiras lições e procure a palavra portuguesa que veio de cada um. Diga o gênero dela hoje e se vem do singular ou do plural latino."
+          },
+          {
+            "id": "let-latim-6",
+            "t": "Dativo e voz passiva",
+            "d": "O dativo indica a quem se dá ou para quem se faz algo. O português o trocou pelas preposições 'a' e 'para' e guardou um resto no pronome 'lhe'. A passiva de uma palavra só ('amātur') também se perdeu: dizemos 'é amado' ou 'ama-se'.",
+            "onde": "Latine loqui I, Lectio Quinta, 'Res Publica Romāna', Fatos da língua I a IV; Bennett, §§ 186 a 193 e 256",
+            "fazer": "Passe para a passiva, com ablativo de agente, cinco frases ativas do texto da Lectio Quinta. Traduza cada par e anote as palavras que o português precisou acrescentar."
+          },
+          {
+            "id": "let-latim-7",
+            "t": "Genitivo e discurso indireto em Plauto",
+            "d": "O genitivo diz de quem é ou de que se trata ('liber Mārcī'), e em português ficou a preposição 'de'. Com verbos de dizer e de pensar, o latim põe o sujeito no acusativo e o verbo no infinitivo. A Lectio Septima apresenta Plauto, e o livro usa cenas de comédias dele para leitura em voz alta.",
+            "onde": "Latine loqui I, Lectio Septima, 'Plautus', Fatos da língua I e III; cenas dos Menaechmi nas seções 'Treinando a pronúncia', ao fim das unidades",
+            "fazer": "Leia em voz alta uma das cenas dos Menaechmi do livro, dividindo as falas se tiver companhia. Copie as frases com genitivo e as de acusativo com infinitivo, traduza-as e marque em cada uma a palavra que governa a construção.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Menaechmi",
+                "a": "Plauto",
+                "url": "https://www.thelatinlibrary.com/plautus/menaechmi.shtml",
+                "nota": "Texto latino integral da comédia dos gêmeos, na The Latin Library."
+              },
+              {
+                "tipo": "texto",
+                "t": "Aulularia",
+                "a": "Plauto",
+                "url": "https://www.thelatinlibrary.com/plautus/aulularia.shtml",
+                "nota": "A comédia da panela de ouro, que a HL143 da Unicamp lê em trechos adaptados."
+              }
+            ]
+          },
+          {
+            "id": "let-latim-8",
+            "t": "Relativos e demonstrativos: César e Cícero",
+            "d": "'Quī, quae, quod' liga orações como o 'que' português. Dos demonstrativos latinos vieram 'este' (de 'iste'), 'esse' (de 'ipse') e 'ele' (de 'ille'); de 'ille' veio também o artigo 'o'.",
+            "onde": "Latine loqui I, Lectio Octava, 'Caesar', e Lectio Nona, 'Catilīna', Fatos da língua; Bennett, §§ 87 a 89",
+            "fazer": "Copie a primeira frase do Bellum Gallicum, 'Gallia est omnis divisa in partes tres...', ligue cada relativo ao nome a que se refere e traduza. Depois liste os demonstrativos do trecho de Cícero na Lectio Nona e diga quais deles deixaram descendentes em português.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Commentarii de Bello Gallico, livro I",
+                "a": "Júlio César",
+                "url": "https://www.thelatinlibrary.com/caesar/gall1.shtml",
+                "nota": "Texto latino do primeiro livro. A lição traz a abertura adaptada."
+              },
+              {
+                "tipo": "texto",
+                "t": "In Catilinam I",
+                "a": "Cícero",
+                "url": "https://www.thelatinlibrary.com/cicero/cat1.shtml",
+                "nota": "O primeiro discurso contra Catilina, de onde vem o trecho adaptado da Lectio Nona."
+              }
+            ]
+          },
+          {
+            "id": "let-latim-9",
+            "t": "Do latim falado ao português",
+            "d": "A Appendix Probi, lista antiga de formas 'erradas', registra o latim que se falava: 'oclus' em vez de 'oculus', 'veclus' em vez de 'vetulus'. São essas formas que explicam 'olho' e 'velho'. Dos casos latinos, o português guardou quase só a forma do acusativo.",
+            "onde": "Appendix Probi, no material da etapa; na trilha Letras, tópico 'História da língua portuguesa', passo 'Do latim às línguas românicas'",
+            "fazer": "Tome seis pares da Appendix Probi: 'speculum non speclum', 'vetulus non veclus', 'oculus non oclus', 'auris non oricla', 'calida non calda' e 'mensa non mesa'. Para cada par, diga qual forma deu a palavra portuguesa e descreva a mudança de som.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Appendix Probi",
+                "a": "Anônimo",
+                "url": "https://la.wikisource.org/wiki/Appendix_Probi",
+                "nota": "Texto completo no Wikisource latino, a partir da edição de Baehrens (1922)."
+              }
+            ]
+          },
+          {
+            "id": "let-latim-10",
+            "t": "Ler um poema: Catulo 85",
+            "d": "Com o que já se viu, um poema curto se lê com dicionário. O dístico 'Odi et amo' tem oito verbos em dois versos e nenhum adjetivo; o futuro, que a Lectio Decima apresenta, aparece no poema 13, que abre a lição ('cenābis bene').",
+            "onde": "Latine loqui II, Lectio Decima, 'Catullus'; Bennett, §§ 368 e 369 (hexâmetro e pentâmetro)",
+            "fazer": "Traduza o poema 85 palavra por palavra no Logeion, anotando pessoa, tempo e voz de cada verbo. Compare com a tradução de João Angelo Oliva Neto que a lição reproduz e aponte uma escolha dele que você não faria.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Carmina",
+                "a": "Catulo",
+                "url": "https://www.thelatinlibrary.com/catullus.shtml",
+                "nota": "Os poemas de Catulo em latim, numerados como nas edições."
+              },
+              {
+                "tipo": "prática",
+                "t": "Logeion",
+                "a": "Universidade de Chicago",
+                "url": "https://logeion.uchicago.edu/",
+                "nota": "Consulta vários dicionários de latim ao mesmo tempo e reconhece formas flexionadas."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0162",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0163",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hl.html",
+          "https://repositorio.ufes.br/handle/10/11713",
+          "https://repositorio.ufes.br/handle/10/11714",
+          "https://www.gutenberg.org/ebooks/15665"
+        ],
+        "fontes": [
+          {
+            "t": "Latine loqui: curso básico de latim, vol. I",
+            "a": "Leni Ribeiro Leite",
+            "tipo": "livro",
+            "isbn": "9786588077580",
+            "url": "https://repositorio.ufes.br/handle/10/11713",
+            "livre": true,
+            "nota": "Edufes, 2021, licença Creative Commons. Nove lições, de Troia a Catilina, cada uma com texto, glossário e 'Fatos da língua'.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Latine loqui: curso básico de latim, vol. II",
+            "a": "Leni Ribeiro Leite",
+            "tipo": "livro",
+            "isbn": "9786588077597",
+            "url": "https://repositorio.ufes.br/handle/10/11714",
+            "livre": true,
+            "nota": "Edufes. Continua com Catulo, Virgílio, Horácio, Ovídio e o latim cristão e medieval.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Aprendendo latim",
+            "a": "Peter V. Jones e Keith C. Sidwell",
+            "tipo": "livro",
+            "isbn": "9788578760632",
+            "nota": "Odysseus, 2ª edição (2018). Adaptação brasileira do Reading Latin. A ementa da HL143 da Unicamp cita as seções 1A a 1D, com trechos adaptados da Aulularia de Plauto.",
+            "lingua": "pt"
+          },
+          {
+            "t": "New Latin Grammar",
+            "a": "Charles E. Bennett",
+            "tipo": "livro",
+            "url": "https://www.gutenberg.org/ebooks/15665",
+            "livre": true,
+            "nota": "Gramática de referência em inglês, em domínio público, numerada por parágrafos."
+          },
+          {
+            "t": "O livro de Catulo",
+            "a": "João Angelo Oliva Neto (trad.)",
+            "tipo": "livro",
+            "isbn": "9786557851258",
+            "nota": "Edusp, 2ª edição (2024). Texto latino e tradução de todos os poemas.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Logeion",
+            "a": "Universidade de Chicago",
+            "tipo": "site",
+            "url": "https://logeion.uchicago.edu/",
+            "livre": true,
+            "nota": "Dicionários de latim e grego numa só busca."
           }
         ]
       },
@@ -29374,12 +34327,17 @@ window.TRILHAS = [
         "id": "let-historia",
         "titulo": "História da língua portuguesa",
         "resumo": "Do latim falado ao português de hoje, com a formação do português brasileiro e o debate sobre o peso do contato.",
+        "recomenda": [
+          "let-fonologia",
+          "hist-indigena",
+          "hist-brasilcol"
+        ],
         "passos": [
           {
             "id": "let-historia-1",
             "t": "Do latim às línguas românicas",
             "d": "O português continua o latim falado no noroeste da Península Ibérica. Comparar as línguas românicas mostra o que mudou em todas e o que só mudou aqui.",
-            "onde": "Ilari, Linguística românica, parte sobre o latim vulgar",
+            "onde": "Ilari, Linguística românica, parte sobre o latim vulgar; veja antes o tópico 'Latim'",
             "fazer": "Ponha lado a lado 'filius', 'filho', 'hijo', 'figlio' e 'fils', e faça o mesmo com 'clavis' e 'plenus'. Descreva as mudanças de som que o português partilha com o galego e não com o espanhol."
           },
           {
@@ -29522,35 +34480,40 @@ window.TRILHAS = [
             "a": "Carlos Alberto Faraco",
             "tipo": "livro",
             "isbn": "9788579341090",
-            "nota": "Parábola, 2016. Dois capítulos longos (Portugal e a expansão; lusofonia) e um de conclusões."
+            "nota": "Parábola, 2016. Dois capítulos longos (Portugal e a expansão; lusofonia) e um de conclusões.",
+            "lingua": "pt"
           },
           {
             "t": "Introdução à história do português",
             "a": "Ivo Castro",
             "tipo": "livro",
             "isbn": "9789727726769",
-            "nota": "Colibri, Lisboa, 2ª edição (2006). Manual de um professor da Universidade de Lisboa, escrito do lado europeu."
+            "nota": "Colibri, Lisboa, 2ª edição (2006). Manual de um professor da Universidade de Lisboa, escrito do lado europeu.",
+            "lingua": "pt"
           },
           {
             "t": "O português arcaico: fonologia, morfologia e sintaxe",
             "a": "Rosa Virgínia Mattos e Silva",
             "tipo": "livro",
             "isbn": "9788572443388",
-            "nota": "Contexto, 2006. A edição portuguesa, mais extensa, tem trecho aberto citado na etapa 5."
+            "nota": "Contexto, 2006. A edição portuguesa, mais extensa, tem trecho aberto citado na etapa 5.",
+            "lingua": "pt"
           },
           {
             "t": "Linguística românica",
             "a": "Rodolfo Ilari",
             "tipo": "livro",
             "isbn": "9788552000358",
-            "nota": "Contexto. Situa o português entre as línguas irmãs."
+            "nota": "Contexto. Situa o português entre as línguas irmãs.",
+            "lingua": "pt"
           },
           {
             "t": "Origens do português brasileiro",
             "a": "Anthony Naro e Maria Marta Pereira Scherre",
             "tipo": "livro",
             "isbn": "9788588456655",
-            "nota": "Parábola. A tese da deriva com contato."
+            "nota": "Parábola. A tese da deriva com contato.",
+            "lingua": "pt"
           },
           {
             "t": "O português afro-brasileiro",
@@ -29559,7 +34522,8 @@ window.TRILHAS = [
             "isbn": "9788523205966",
             "url": "https://books.scielo.org/id/p5",
             "livre": true,
-            "nota": "EDUFBA, 2009, aberto na SciELO Livros. A tese da transmissão linguística irregular."
+            "nota": "EDUFBA, 2009, aberto na SciELO Livros. A tese da transmissão linguística irregular.",
+            "lingua": "pt"
           },
           {
             "t": "Corpus Histórico do Português Tycho Brahe",
@@ -29567,7 +34531,8 @@ window.TRILHAS = [
             "tipo": "site",
             "url": "https://www.tycho.iel.unicamp.br/corpus/",
             "livre": true,
-            "nota": "Textos anotados do século XIV ao XX."
+            "nota": "Textos anotados do século XIV ao XX.",
+            "lingua": "pt"
           }
         ]
       },
@@ -29575,6 +34540,9 @@ window.TRILHAS = [
         "id": "let-texto",
         "titulo": "Texto, discurso e escrita",
         "resumo": "O que faz uma sequência de frases virar texto, como os gêneros organizam a escrita e como escrever bem na universidade.",
+        "recomenda": [
+          "fil-logica"
+        ],
         "passos": [
           {
             "id": "let-texto-1",
@@ -29768,42 +34736,48 @@ window.TRILHAS = [
             "a": "Ingedore Villaça Koch e Vanda Maria Elias",
             "tipo": "livro",
             "isbn": "9788572443272",
-            "nota": "Contexto. Escrito para professores, liga teoria e prática de leitura."
+            "nota": "Contexto. Escrito para professores, liga teoria e prática de leitura.",
+            "lingua": "pt"
           },
           {
             "t": "A coesão textual",
             "a": "Ingedore Villaça Koch",
             "tipo": "livro",
             "isbn": "9788585134464",
-            "nota": "Contexto. Livro curto e clássico sobre o tema."
+            "nota": "Contexto. Livro curto e clássico sobre o tema.",
+            "lingua": "pt"
           },
           {
             "t": "Produção textual, análise de gêneros e compreensão",
             "a": "Luiz Antônio Marcuschi",
             "tipo": "livro",
             "isbn": "9788588456747",
-            "nota": "Parábola, 2008. Base de muitos programas de Linguística Textual."
+            "nota": "Parábola, 2008. Base de muitos programas de Linguística Textual.",
+            "lingua": "pt"
           },
           {
             "t": "Os gêneros do discurso",
             "a": "Mikhail Bakhtin",
             "tipo": "livro",
             "isbn": "9788573266368",
-            "nota": "Editora 34, tradução direta do russo por Paulo Bezerra."
+            "nota": "Editora 34, tradução direta do russo por Paulo Bezerra.",
+            "lingua": "pt"
           },
           {
             "t": "Comunicação em prosa moderna",
             "a": "Othon M. Garcia",
             "tipo": "livro",
             "isbn": "9788522508310",
-            "nota": "FGV. Dez partes, da frase à preparação dos originais, com uma parte só de exercícios."
+            "nota": "FGV. Dez partes, da frase à preparação dos originais, com uma parte só de exercícios.",
+            "lingua": "pt"
           },
           {
             "t": "Produção textual na universidade",
             "a": "Désirée Motta-Roth e Graciela Rabuske Hendges",
             "tipo": "livro",
             "isbn": "9788579340253",
-            "nota": "Parábola, 2010. Oito capítulos, da resenha ao resumo acadêmico, com exercícios."
+            "nota": "Parábola, 2010. Oito capítulos, da resenha ao resumo acadêmico, com exercícios.",
+            "lingua": "pt"
           },
           {
             "t": "Laboratório de Produção Textual",
@@ -29811,7 +34785,304 @@ window.TRILHAS = [
             "tipo": "aulas",
             "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHdy5qbIByW4aNjKp6sVahCv",
             "livre": true,
-            "nota": "Videoaulas curtas sobre textualidade, gêneros e escrita acadêmica."
+            "nota": "Videoaulas curtas sobre textualidade, gêneros e escrita acadêmica.",
+            "lingua": "pt"
+          }
+        ]
+      },
+      {
+        "id": "let-classicos",
+        "titulo": "Estudos clássicos: épica, lírica e teatro",
+        "resumo": "Homero, Hesíodo, Safo, a tragédia e a comédia gregas, Virgílio e Horácio em tradução, com a poética de Aristóteles e de Horácio. A prosa antiga fica com a trilha História, tópico 'História antiga', e a trilha Filosofia, tópico 'Sócrates e Platão'.",
+        "recomenda": [
+          "let-latim",
+          "hist-antiga"
+        ],
+        "passos": [
+          {
+            "id": "let-classicos-1",
+            "t": "Homero e a questão homérica",
+            "d": "Desde Milman Parry e Albert Lord, a maioria aceita que a Ilíada e a Odisseia nasceram de uma tradição de canto oral, com fórmulas repetidas. A divergência está em como e quando viraram texto: Janko pensa num poema ditado no século VIII a.C., West data a Ilíada de perto de 630 a.C., e Nagy vê uma fixação lenta, ao longo de séculos de recitação.",
+            "onde": "Frade, 'Homero e a Questão Homérica', no material da etapa; Ilíada, canto 1",
+            "fazer": "Leia o canto 1 da Ilíada e anote cada vez que um herói ou um deus aparece com o mesmo epíteto, a expressão que acompanha o nome. Conte as repetições e escreva para que elas serviriam a um cantor que compunha diante do público.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Homero e a Questão Homérica",
+                "a": "Gustavo Frade",
+                "ano": 2018,
+                "url": "https://doi.org/10.17851/1982-0739.23.3.209-236",
+                "nota": "Percorre a questão de Wolf a Parry, Lord e Nagy, e propõe ler os poemas como unidade mesmo sem saber como foram fixados."
+              },
+              {
+                "tipo": "aula",
+                "t": "Literatura Universal: Ilíada",
+                "a": "André Malta (Univesp)",
+                "url": "https://www.youtube.com/watch?v=mRtUgA3_Mmo",
+                "nota": "Entrevista com um especialista em Homero da USP, primeiro programa da série."
+              }
+            ]
+          },
+          {
+            "id": "let-classicos-2",
+            "t": "Ilíada: a ira e o resgate",
+            "d": "A Ilíada conta algumas semanas do décimo ano da guerra, presos à ira de Aquiles. Começa com um resgate recusado, o do sacerdote Crises, e termina com um resgate aceito, o do corpo de Heitor.",
+            "onde": "Ilíada, cantos 1, 9, 22 e 24",
+            "fazer": "Compare a resposta de Aquiles aos embaixadores no canto 9 com o encontro com Príamo no canto 24. Em uma página, diga o que mudou nele e por que o pedido de Príamo funciona onde o de Odisseu, Fênix e Ájax falhou."
+          },
+          {
+            "id": "let-classicos-3",
+            "t": "Odisseia: o herói que narra",
+            "d": "As aventuras mais famosas da Odisseia, como o Ciclope e as sereias, são contadas pelo próprio Odisseu aos feácios, e ele mente com facilidade em outros cantos. O fim do poema se arma com reconhecimentos por sinais, como a cicatriz e o leito.",
+            "onde": "Odisseia, cantos 9 a 12, 19 e 23",
+            "fazer": "Liste as aventuras dos cantos 9 a 12 e marque as que só conhecemos pela boca de Odisseu. Depois compare a cena da cicatriz, no canto 19, com a do leito, no canto 23: quem põe quem à prova em cada uma?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Literatura Universal: Odisseia",
+                "a": "André Malta (Univesp)",
+                "url": "https://www.youtube.com/watch?v=38QJQmaFuOE",
+                "nota": "Segundo programa da série, sobre as aventuras de Odisseu depois da guerra."
+              }
+            ]
+          },
+          {
+            "id": "let-classicos-4",
+            "t": "Hesíodo: as Musas e a origem dos deuses",
+            "d": "Na Teogonia, as Musas dizem a Hesíodo que sabem contar mentiras parecidas com verdades e, quando querem, dizer verdades. O poema organiza o mundo numa genealogia que termina com Zeus no poder.",
+            "onde": "Teogonia, versos 1 a 115, no material da etapa",
+            "fazer": "Copie o que as Musas dizem a Hesíodo nos versos 26 a 28. Compare com a invocação que abre a Ilíada e a Odisseia: quem fala, quem garante a verdade do canto e o que o poeta pede em cada caso.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Theogony",
+                "a": "Hesíodo, trad. Hugh G. Evelyn-White",
+                "ano": 1914,
+                "url": "http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130",
+                "nota": "Tradução inglesa com o texto grego ao lado, na Perseus Digital Library."
+              },
+              {
+                "tipo": "aula",
+                "t": "Literatura Fundamental 71: Teogonia de Hesíodo",
+                "a": "Jaa Torrano (Univesp)",
+                "url": "https://www.youtube.com/watch?v=tHlJrpJxh5s",
+                "nota": "Entrevista com o tradutor brasileiro do poema."
+              }
+            ]
+          },
+          {
+            "id": "let-classicos-5",
+            "t": "A mélica de Safo",
+            "d": "A poesia que hoje chamamos de lírica grega se dividia, para os antigos, por metro e ocasião: a mélica, cantada à lira por uma voz ou por um coro, o iambo e a elegia. Safo chegou até nós em fragmentos, e um poema dela sobre a velhice só foi publicado em 2005.",
+            "onde": "Ragusa, 'A coralidade e o mundo das parthénoi na poesia mélica de Safo', no material da etapa",
+            "fazer": "Leia a 'Canção sobre a velhice' na tradução de Ragusa. Separe os versos sobre o corpo, a pergunta do verso 7 e o mito de Titono, e explique em dez linhas o que o mito prova no argumento do poema.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A coralidade e o mundo das parthénoi na poesia mélica de Safo",
+                "a": "Giuliana Ragusa",
+                "ano": 2019,
+                "url": "https://doi.org/10.17851/2317-2096.29.4.85-111",
+                "nota": "Traz o texto grego e a tradução da canção, e discute o coro de moças em torno de Safo."
+              },
+              {
+                "tipo": "aula",
+                "t": "Gêneros literários na Antiguidade I",
+                "a": "Carlos Augusto Bonifácio Leite (Univesp)",
+                "url": "https://www.youtube.com/watch?v=5asaw7sTyXo",
+                "nota": "Videoaula do curso de Teoria da Literatura da Univesp."
+              }
+            ]
+          },
+          {
+            "id": "let-classicos-6",
+            "t": "Tragédia: Édipo Rei",
+            "d": "Em Atenas, a tragédia se encenava nos festivais de Dioniso, com coro e atores mascarados. Em Édipo Rei, cada pessoa que entra em cena leva a investigação do rei um passo mais perto dele mesmo.",
+            "onde": "Sófocles, Édipo Rei, trad. Trajano Vieira; A poética clássica: Aristóteles, Poética, cap. 11",
+            "fazer": "Faça uma tabela com cada personagem que entra em cena, o que ele sabe e o que Édipo descobre com ele. Marque a cena que Aristóteles cita no capítulo 11 como exemplo de peripécia.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Literatura Fundamental 05: Édipo Rei",
+                "a": "Adriane Duarte (Univesp)",
+                "url": "https://www.youtube.com/watch?v=Y1EtfbFDdEU",
+                "nota": "Entrevista sobre a peça e o teatro de Sófocles."
+              },
+              {
+                "tipo": "texto",
+                "t": "Oedipus the King",
+                "a": "Sófocles, trad. F. Storr",
+                "url": "https://classics.mit.edu/Sophocles/oedipus.html",
+                "nota": "Tradução inglesa integral, no Internet Classics Archive."
+              }
+            ]
+          },
+          {
+            "id": "let-classicos-7",
+            "t": "Eurípides e a comédia de Aristófanes",
+            "d": "Eurípides dá a personagens como Medeia longos argumentos contra quem os feriu. Em As rãs, de 405 a.C., Aristófanes põe Ésquilo e Eurípides a disputar no Hades o título de melhor trágico, e a comédia vira crítica literária encenada.",
+            "onde": "Aristófanes, As rãs, no material da etapa; para Eurípides, o programa sobre Medeia",
+            "fazer": "Na disputa de As rãs, anote três críticas de Ésquilo a Eurípides e três de Eurípides a Ésquilo. Classifique cada uma: é sobre a linguagem, sobre o enredo ou sobre o efeito no público?",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Frogs",
+                "a": "Aristófanes (Internet Classics Archive)",
+                "url": "https://classics.mit.edu/Aristophanes/frogs.html",
+                "nota": "Tradução inglesa integral da comédia."
+              },
+              {
+                "tipo": "aula",
+                "t": "Literatura Fundamental 70: Medeia",
+                "a": "Adriane da Silva Duarte (Univesp)",
+                "url": "https://www.youtube.com/watch?v=pjnYq8bQbhw",
+                "nota": "Entrevista sobre a tragédia de Eurípides."
+              }
+            ]
+          },
+          {
+            "id": "let-classicos-8",
+            "t": "Aristóteles e Horácio: a poética clássica",
+            "d": "A Poética define a tragédia como imitação de uma ação, põe o enredo acima dos caracteres e compara a tragédia com a epopeia. Mais de três séculos depois, Horácio escreve em verso conselhos de unidade, de estilo adequado ao gênero e de mistura do útil com o agradável. Catarse e mímese também aparecem na trilha Filosofia, tópico 'Estética e teoria crítica'.",
+            "onde": "A poética clássica: Aristóteles, Poética, caps. 6, 9, 13 e 23 a 26; Horácio, Arte poética, versos 1 a 23, 89, 148 e 333 a 344",
+            "fazer": "Aplique a Édipo Rei as seis partes da tragédia do capítulo 6 e o tipo de herói do capítulo 13. Depois ache na Arte poética o conselho de começar 'no meio dos acontecimentos' e diga qual dos dois poemas de Homero o segue melhor.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Poetics",
+                "a": "Aristóteles, trad. W. H. Fyfe",
+                "ano": 1932,
+                "url": "http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0056",
+                "nota": "Tradução inglesa com o texto grego, na Perseus Digital Library."
+              },
+              {
+                "tipo": "texto",
+                "t": "Ars Poetica",
+                "a": "Horácio",
+                "url": "https://www.thelatinlibrary.com/horace/arspoet.shtml",
+                "nota": "Texto latino, com os versos numerados de cinco em cinco."
+              }
+            ]
+          },
+          {
+            "id": "let-classicos-9",
+            "t": "Eneida: Roma reescreve Homero",
+            "d": "Sob Augusto, Virgílio compôs uma epopeia que segue a Odisseia nos seis primeiros cantos e a Ilíada nos seis últimos. Desde o ensaio de Adam Parry sobre as 'duas vozes' do poema (1963), a crítica se divide entre quem lê a Eneida como celebração de Augusto e quem ouve nela o luto pelas perdas da conquista.",
+            "onde": "Virgílio, Eneida, trad. Carlos Alberto Nunes, cantos 1, 2, 4 e 6",
+            "fazer": "Compare os primeiros versos da Eneida com os da Ilíada e da Odisseia e diga o que Virgílio toma de cada um. Depois escreva a despedida de Eneias e Dido, no canto 4, do ponto de vista de Dido, usando só o que ela diz no poema.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Literatura Fundamental 12: Eneida",
+                "a": "Paulo Martins (Univesp)",
+                "url": "https://www.youtube.com/watch?v=usY6Y_tzHrU",
+                "nota": "Entrevista sobre o poema encomendado no tempo de Augusto."
+              },
+              {
+                "tipo": "texto",
+                "t": "Aeneid, livro I",
+                "a": "Virgílio",
+                "url": "https://www.thelatinlibrary.com/vergil/aen1.shtml",
+                "nota": "Texto latino. Depois do tópico Latim, tente ler os sete primeiros versos com dicionário."
+              }
+            ]
+          },
+          {
+            "id": "let-classicos-10",
+            "t": "Horácio, Ovídio e a herança clássica",
+            "d": "As odes de Horácio e as Metamorfoses de Ovídio foram lidas e imitadas na Europa por séculos. Camões abre Os Lusíadas mandando calar os poetas antigos, e assim faz deles a medida do próprio poema.",
+            "onde": "Horácio, Odes, I.11, no material da etapa; Camões, Os Lusíadas, canto I, estâncias 1 a 3. Para Camões e os árcades, veja nesta trilha o tópico 'Literatura portuguesa: dos trovadores ao Arcadismo'",
+            "fazer": "Nas três primeiras estâncias de Os Lusíadas, identifique cada nome antigo e a obra ou o feito a que se refere. Depois traduza o último verso da ode I.11 de Horácio, onde está o 'carpe diem', e explique o conselho no contexto da ode inteira.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Carmina, livro I",
+                "a": "Horácio",
+                "url": "https://www.thelatinlibrary.com/horace/carm1.shtml",
+                "nota": "Texto latino do primeiro livro das odes; a 11 é a dirigida a Leucônoe."
+              },
+              {
+                "tipo": "texto",
+                "t": "Os Lusíadas",
+                "a": "Luís de Camões",
+                "ano": 1572,
+                "url": "https://www.gutenberg.org/ebooks/3333",
+                "nota": "Texto integral no Projeto Gutenberg."
+              },
+              {
+                "tipo": "aula",
+                "t": "Literatura Fundamental 35: Metamorfoses",
+                "a": "Alexandre Hasegawa (Univesp)",
+                "url": "https://www.youtube.com/watch?v=2znAMWHXzTI",
+                "nota": "Entrevista sobre o poema de Ovídio."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0112",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0113",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/tl.html",
+          "https://doi.org/10.17851/1982-0739.23.3.209-236",
+          "https://doi.org/10.17851/2317-2096.29.4.85-111"
+        ],
+        "fontes": [
+          {
+            "t": "Ilíada",
+            "a": "Homero, trad. Frederico Lourenço",
+            "tipo": "livro",
+            "isbn": "9788563560568",
+            "nota": "Penguin-Companhia, 2013. Tradução direta do grego.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Odisseia",
+            "a": "Homero, trad. Frederico Lourenço",
+            "tipo": "livro",
+            "isbn": "9788563560278",
+            "nota": "Penguin-Companhia, 2011. Mesmo tradutor da Ilíada.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Eneida",
+            "a": "Virgílio, trad. Carlos Alberto Nunes",
+            "tipo": "livro",
+            "isbn": "9788573265507",
+            "nota": "Editora 34, 2ª edição (2016), com notas de João Angelo Oliva Neto. Tradução brasileira em verso.",
+            "lingua": "pt"
+          },
+          {
+            "t": "A poética clássica",
+            "a": "Aristóteles, Horácio e Longino, trad. Jaime Bruna",
+            "tipo": "livro",
+            "isbn": "9788531603075",
+            "nota": "Cultrix. A Poética, a Arte poética e o tratado de Longino num volume curto; a USP o põe na bibliografia de FLC0112.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Édipo Rei de Sófocles",
+            "a": "Sófocles, trad. Trajano Vieira",
+            "tipo": "livro",
+            "isbn": "9788527302630",
+            "nota": "Perspectiva. Tradução brasileira citada na bibliografia de FLC0113.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Literatura Fundamental",
+            "a": "Univesp TV",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=Y1EtfbFDdEU",
+            "livre": true,
+            "nota": "Série de entrevistas com professores da USP sobre obras clássicas. O link abre o programa sobre Édipo Rei; os outros estão nos passos, e os dois sobre Homero saíram com o nome Literatura Universal.",
+            "lingua": "pt"
+          },
+          {
+            "t": "Perseus Digital Library",
+            "a": "Tufts University",
+            "tipo": "site",
+            "url": "https://www.perseus.tufts.edu/hopper/",
+            "livre": true,
+            "nota": "Textos gregos e latinos com traduções inglesas e dicionários ligados a cada palavra."
           }
         ]
       },
@@ -29819,6 +35090,10 @@ window.TRILHAS = [
         "id": "let-lp1",
         "titulo": "Literatura portuguesa: dos trovadores ao Arcadismo",
         "resumo": "Cinco séculos de literatura em Portugal, da cantiga medieval a Bocage, lidos nos próprios textos.",
+        "recomenda": [
+          "let-historia",
+          "let-analise"
+        ],
         "passos": [
           {
             "id": "let-lp1-1",
@@ -30023,21 +35298,24 @@ window.TRILHAS = [
             "a": "António José Saraiva e Óscar Lopes",
             "tipo": "livro",
             "isbn": "9789720301703",
-            "nota": "Porto Editora, 17ª edição. A história de referência, com leitura social da literatura."
+            "nota": "Porto Editora, 17ª edição. A história de referência, com leitura social da literatura.",
+            "lingua": "pt"
           },
           {
             "t": "A literatura portuguesa",
             "a": "Massaud Moisés",
             "tipo": "livro",
             "isbn": "9788531602313",
-            "nota": "Cultrix. Manual brasileiro organizado por períodos, muito usado nas faculdades."
+            "nota": "Cultrix. Manual brasileiro organizado por períodos, muito usado nas faculdades.",
+            "lingua": "pt"
           },
           {
             "t": "A lírica trovadoresca",
             "a": "Segismundo Spina",
             "tipo": "livro",
             "isbn": "9788531400216",
-            "nota": "Edusp. Antologia comentada, com introdução ao gênero."
+            "nota": "Edusp. Antologia comentada, com introdução ao gênero.",
+            "lingua": "pt"
           },
           {
             "t": "Cantigas Medievais Galego-Portuguesas",
@@ -30045,7 +35323,8 @@ window.TRILHAS = [
             "tipo": "site",
             "url": "https://cantigas.fcsh.unl.pt/",
             "livre": true,
-            "nota": "Base com todas as cantigas profanas, manuscritos, notas e música."
+            "nota": "Base com todas as cantigas profanas, manuscritos, notas e música.",
+            "lingua": "pt"
           },
           {
             "t": "Os Lusíadas",
@@ -30053,7 +35332,8 @@ window.TRILHAS = [
             "tipo": "texto",
             "url": "https://www.gutenberg.org/ebooks/3333",
             "livre": true,
-            "nota": "Texto integral no Projeto Gutenberg."
+            "nota": "Texto integral no Projeto Gutenberg.",
+            "lingua": "pt"
           }
         ]
       },
@@ -30061,6 +35341,9 @@ window.TRILHAS = [
         "id": "let-lp2",
         "titulo": "Literatura portuguesa: do Romantismo ao presente",
         "resumo": "De Garrett a Saramago, com Pessoa no centro e o fim do império como tema da prosa recente.",
+        "recomenda": [
+          "let-lb2"
+        ],
         "passos": [
           {
             "id": "let-lp2-1",
@@ -30277,7 +35560,8 @@ window.TRILHAS = [
             "a": "António José Saraiva e Óscar Lopes",
             "tipo": "livro",
             "isbn": "9789720301703",
-            "nota": "Porto Editora, 17ª edição. Vai até o século XX."
+            "nota": "Porto Editora, 17ª edição. Vai até o século XX.",
+            "lingua": "pt"
           },
           {
             "t": "Arquivo LdoD: Livro do desassossego",
@@ -30285,42 +35569,48 @@ window.TRILHAS = [
             "tipo": "site",
             "url": "https://ldod.uc.pt/",
             "livre": true,
-            "nota": "Fac-símiles, transcrições e quatro edições críticas lado a lado."
+            "nota": "Fac-símiles, transcrições e quatro edições críticas lado a lado.",
+            "lingua": "pt"
           },
           {
             "t": "Coral e outros poemas",
             "a": "Sophia de Mello Breyner Andresen",
             "tipo": "livro",
             "isbn": "9788535930795",
-            "nota": "Companhia das Letras, 2018. Antologia brasileira."
+            "nota": "Companhia das Letras, 2018. Antologia brasileira.",
+            "lingua": "pt"
           },
           {
             "t": "Novas cartas portuguesas",
             "a": "Maria Isabel Barreno, Maria Teresa Horta e Maria Velho da Costa",
             "tipo": "livro",
             "isbn": "9786556925714",
-            "nota": "Todavia, 2024."
+            "nota": "Todavia, 2024.",
+            "lingua": "pt"
           },
           {
             "t": "Memorial do convento",
             "a": "José Saramago",
             "tipo": "livro",
             "isbn": "9788535930412",
-            "nota": "Companhia das Letras."
+            "nota": "Companhia das Letras.",
+            "lingua": "pt"
           },
           {
             "t": "Os cus de Judas",
             "a": "António Lobo Antunes",
             "tipo": "livro",
             "isbn": "9788556520111",
-            "nota": "Alfaguara."
+            "nota": "Alfaguara.",
+            "lingua": "pt"
           },
           {
             "t": "Caderno de memórias coloniais",
             "a": "Isabela Figueiredo",
             "tipo": "livro",
             "isbn": "9788593828942",
-            "nota": "Todavia, 2018."
+            "nota": "Todavia, 2018.",
+            "lingua": "pt"
           }
         ]
       },
@@ -30328,6 +35618,9 @@ window.TRILHAS = [
         "id": "let-lb1",
         "titulo": "Literatura brasileira: da colônia ao Romantismo",
         "resumo": "Cartas, sermões, sátiras, epopeias e os primeiros romances, e a discussão sobre quando começa uma literatura brasileira.",
+        "recomenda": [
+          "let-analise"
+        ],
         "passos": [
           {
             "id": "let-lb1-1",
@@ -30566,35 +35859,40 @@ window.TRILHAS = [
             "a": "Alfredo Bosi",
             "tipo": "livro",
             "isbn": "9788531601897",
-            "nota": "Cultrix. Oito partes, da condição colonial às tendências contemporâneas. Manual de referência."
+            "nota": "Cultrix. Oito partes, da condição colonial às tendências contemporâneas. Manual de referência.",
+            "lingua": "pt"
           },
           {
             "t": "Formação da literatura brasileira",
             "a": "Antonio Candido",
             "tipo": "livro",
             "isbn": "9786556924014",
-            "nota": "Todavia, 2023. Cobre Arcadismo e Romantismo e propõe a ideia de sistema literário."
+            "nota": "Todavia, 2023. Cobre Arcadismo e Romantismo e propõe a ideia de sistema literário.",
+            "lingua": "pt"
           },
           {
             "t": "O sequestro do barroco na formação da literatura brasileira: o caso Gregório de Matos",
             "a": "Haroldo de Campos",
             "tipo": "livro",
             "isbn": "9788573213386",
-            "nota": "Iluminuras. A resposta a Candido."
+            "nota": "Iluminuras. A resposta a Candido.",
+            "lingua": "pt"
           },
           {
             "t": "Dialética da colonização",
             "a": "Alfredo Bosi",
             "tipo": "livro",
             "isbn": "9788571642768",
-            "nota": "Companhia das Letras, 1992. Ensaios sobre Anchieta, Vieira, Antonil e Alencar, entre outros."
+            "nota": "Companhia das Letras, 1992. Ensaios sobre Anchieta, Vieira, Antonil e Alencar, entre outros.",
+            "lingua": "pt"
           },
           {
             "t": "Úrsula",
             "a": "Maria Firmina dos Reis",
             "tipo": "livro",
             "isbn": "9786587746456",
-            "nota": "Malê, 2022. Também no Wikisource (etapa 9)."
+            "nota": "Malê, 2022. Também no Wikisource (etapa 9).",
+            "lingua": "pt"
           },
           {
             "t": "Biblioteca Digital Brasiliana Guita e José Mindlin",
@@ -30602,7 +35900,8 @@ window.TRILHAS = [
             "tipo": "site",
             "url": "https://digital.bbm.usp.br/",
             "livre": true,
-            "nota": "Primeiras edições digitalizadas de boa parte dos livros deste tópico."
+            "nota": "Primeiras edições digitalizadas de boa parte dos livros deste tópico.",
+            "lingua": "pt"
           }
         ]
       },
@@ -30610,6 +35909,10 @@ window.TRILHAS = [
         "id": "let-lb2",
         "titulo": "Literatura brasileira: de Machado de Assis a Lima Barreto",
         "resumo": "Machado no centro, com naturalismo, poesia do fim do século, Euclides e os escritores negros e mulheres que a história literária deixou à margem.",
+        "recomenda": [
+          "let-analise",
+          "hist-brasilrep1"
+        ],
         "passos": [
           {
             "id": "let-lb2-1",
@@ -30861,35 +36164,40 @@ window.TRILHAS = [
             "a": "Alfredo Bosi",
             "tipo": "livro",
             "isbn": "9788531601897",
-            "nota": "Cultrix. Partes sobre Realismo, Simbolismo e Pré-Modernismo."
+            "nota": "Cultrix. Partes sobre Realismo, Simbolismo e Pré-Modernismo.",
+            "lingua": "pt"
           },
           {
             "t": "Ao vencedor as batatas",
             "a": "Roberto Schwarz",
             "tipo": "livro",
             "isbn": "9788573261691",
-            "nota": "Duas Cidades/Editora 34. Abre com o ensaio 'As ideias fora do lugar'."
+            "nota": "Duas Cidades/Editora 34. Abre com o ensaio 'As ideias fora do lugar'.",
+            "lingua": "pt"
           },
           {
             "t": "Um mestre na periferia do capitalismo: Machado de Assis",
             "a": "Roberto Schwarz",
             "tipo": "livro",
             "isbn": "9788573261776",
-            "nota": "Duas Cidades/Editora 34. A leitura de Brás Cubas."
+            "nota": "Duas Cidades/Editora 34. A leitura de Brás Cubas.",
+            "lingua": "pt"
           },
           {
             "t": "Vários escritos",
             "a": "Antonio Candido",
             "tipo": "livro",
             "isbn": "9786556924854",
-            "nota": "Todavia. Inclui 'Esquema de Machado de Assis'."
+            "nota": "Todavia. Inclui 'Esquema de Machado de Assis'.",
+            "lingua": "pt"
           },
           {
             "t": "O Otelo brasileiro de Machado de Assis",
             "a": "Helen Caldwell",
             "tipo": "livro",
             "isbn": "9786555800289",
-            "nota": "Ateliê, 3ª edição, 2022. O estudo que reabriu o caso Capitu."
+            "nota": "Ateliê, 3ª edição, 2022. O estudo que reabriu o caso Capitu.",
+            "lingua": "pt"
           },
           {
             "t": "Memórias póstumas de Brás Cubas",
@@ -30897,7 +36205,8 @@ window.TRILHAS = [
             "tipo": "texto",
             "url": "https://www.gutenberg.org/ebooks/54829",
             "livre": true,
-            "nota": "Texto integral no Projeto Gutenberg."
+            "nota": "Texto integral no Projeto Gutenberg.",
+            "lingua": "pt"
           }
         ]
       },
@@ -30905,6 +36214,9 @@ window.TRILHAS = [
         "id": "let-lb3",
         "titulo": "Modernismo e romance de 30",
         "resumo": "De 1922 a 1945: a ruptura de linguagem dos anos 20, a virada social dos anos 30 e os poetas e romancistas que ficaram.",
+        "recomenda": [
+          "let-sociolinguistica"
+        ],
         "passos": [
           {
             "id": "let-lb3-1",
@@ -31117,42 +36429,48 @@ window.TRILHAS = [
             "a": "João Luiz Lafetá",
             "tipo": "livro",
             "isbn": "9788573261707",
-            "nota": "Duas Cidades/Editora 34, 2000. Primeira edição de 1974."
+            "nota": "Duas Cidades/Editora 34, 2000. Primeira edição de 1974.",
+            "lingua": "pt"
           },
           {
             "t": "Uma história do romance de 30",
             "a": "Luís Bueno",
             "tipo": "livro",
             "isbn": "9788531409653",
-            "nota": "Edusp, 2015."
+            "nota": "Edusp, 2015.",
+            "lingua": "pt"
           },
           {
             "t": "Libertinagem",
             "a": "Manuel Bandeira",
             "tipo": "livro",
             "isbn": "9788526018891",
-            "nota": "Global."
+            "nota": "Global.",
+            "lingua": "pt"
           },
           {
             "t": "Sentimento do mundo",
             "a": "Carlos Drummond de Andrade",
             "tipo": "livro",
             "isbn": "9786555874600",
-            "nota": "Record."
+            "nota": "Record.",
+            "lingua": "pt"
           },
           {
             "t": "Parque industrial",
             "a": "Pagu (Patrícia Galvão)",
             "tipo": "livro",
             "isbn": "9786559212613",
-            "nota": "Companhia das Letras, 2022."
+            "nota": "Companhia das Letras, 2022.",
+            "lingua": "pt"
           },
           {
             "t": "O quinze",
             "a": "Rachel de Queiroz",
             "tipo": "livro",
             "isbn": "9788503012928",
-            "nota": "José Olympio."
+            "nota": "José Olympio.",
+            "lingua": "pt"
           },
           {
             "t": "Macunaíma, o herói sem nenhum caráter",
@@ -31160,7 +36478,8 @@ window.TRILHAS = [
             "tipo": "texto",
             "url": "https://digital.bbm.usp.br/handle/bbm/8983",
             "livre": true,
-            "nota": "Edição de 1937 digitalizada na Brasiliana. O autor morreu em 1945 e a obra está em domínio público."
+            "nota": "Edição de 1937 digitalizada na Brasiliana. O autor morreu em 1945 e a obra está em domínio público.",
+            "lingua": "pt"
           }
         ]
       },
@@ -31168,6 +36487,10 @@ window.TRILHAS = [
         "id": "let-lb4",
         "titulo": "Literatura brasileira de 1945 ao presente",
         "resumo": "Cabral, Rosa e Clarice, e depois as vozes que ampliaram o cânone: Carolina, Conceição Evaristo, Itamar Vieira Junior.",
+        "recomenda": [
+          "let-gramatica",
+          "let-analise"
+        ],
         "passos": [
           {
             "id": "let-lb4-1",
@@ -31332,42 +36655,48 @@ window.TRILHAS = [
             "a": "João Cabral de Melo Neto",
             "tipo": "livro",
             "isbn": "9788560281329",
-            "nota": "Alfaguara."
+            "nota": "Alfaguara.",
+            "lingua": "pt"
           },
           {
             "t": "Grande sertão: veredas",
             "a": "João Guimarães Rosa",
             "tipo": "livro",
             "isbn": "9788535931983",
-            "nota": "Companhia das Letras."
+            "nota": "Companhia das Letras.",
+            "lingua": "pt"
           },
           {
             "t": "Laços de família",
             "a": "Clarice Lispector",
             "tipo": "livro",
             "isbn": "9786555320244",
-            "nota": "Rocco."
+            "nota": "Rocco.",
+            "lingua": "pt"
           },
           {
             "t": "Quarto de despejo",
             "a": "Carolina Maria de Jesus",
             "tipo": "livro",
             "isbn": "9788508171279",
-            "nota": "Ática, 10ª edição."
+            "nota": "Ática, 10ª edição.",
+            "lingua": "pt"
           },
           {
             "t": "Olhos d'água",
             "a": "Conceição Evaristo",
             "tipo": "livro",
             "isbn": "9788534705257",
-            "nota": "Pallas."
+            "nota": "Pallas.",
+            "lingua": "pt"
           },
           {
             "t": "Torto arado",
             "a": "Itamar Vieira Junior",
             "tipo": "livro",
             "isbn": "9786580309313",
-            "nota": "Todavia, 2019."
+            "nota": "Todavia, 2019.",
+            "lingua": "pt"
           },
           {
             "t": "A personagem do romance brasileiro contemporâneo: 1990-2004",
@@ -31375,7 +36704,8 @@ window.TRILHAS = [
             "tipo": "texto",
             "url": "https://periodicos.unb.br/index.php/estudos/article/view/9077",
             "livre": true,
-            "nota": "Estudos de Literatura Brasileira Contemporânea, n. 26, 2005. Acesso aberto."
+            "nota": "Estudos de Literatura Brasileira Contemporânea, n. 26, 2005. Acesso aberto.",
+            "lingua": "pt"
           }
         ]
       },
@@ -31383,6 +36713,10 @@ window.TRILHAS = [
         "id": "let-africa",
         "titulo": "Literaturas africanas de língua portuguesa",
         "resumo": "Angola, Moçambique, Cabo Verde e São Tomé: da imprensa colonial à poesia de combate e ao romance depois das independências.",
+        "recomenda": [
+          "hist-africa",
+          "let-analise"
+        ],
         "passos": [
           {
             "id": "let-africa-1",
@@ -31621,49 +36955,56 @@ window.TRILHAS = [
             "tipo": "site",
             "url": "https://www.uccla.pt/noticias/edicoes-da-casa-dos-estudantes-do-imperio",
             "livre": true,
-            "nota": "Reedições gratuitas, em PDF, de livros e antologias de 1951 a 1964."
+            "nota": "Reedições gratuitas, em PDF, de livros e antologias de 1951 a 1964.",
+            "lingua": "pt"
           },
           {
             "t": "Luuanda",
             "a": "José Luandino Vieira",
             "tipo": "livro",
             "isbn": "9788535909180",
-            "nota": "Companhia das Letras."
+            "nota": "Companhia das Letras.",
+            "lingua": "pt"
           },
           {
             "t": "Nós matamos o cão-tinhoso",
             "a": "Luís Bernardo Honwana",
             "tipo": "livro",
             "isbn": "9788568846308",
-            "nota": "Kapulana."
+            "nota": "Kapulana.",
+            "lingua": "pt"
           },
           {
             "t": "Mayombe",
             "a": "Pepetela",
             "tipo": "livro",
             "isbn": "9788544107140",
-            "nota": "Leya."
+            "nota": "Leya.",
+            "lingua": "pt"
           },
           {
             "t": "Terra sonâmbula",
             "a": "Mia Couto",
             "tipo": "livro",
             "isbn": "9788535927016",
-            "nota": "Companhia das Letras."
+            "nota": "Companhia das Letras.",
+            "lingua": "pt"
           },
           {
             "t": "Niketche: uma história de poligamia",
             "a": "Paulina Chiziane",
             "tipo": "livro",
             "isbn": "9786559211814",
-            "nota": "Companhia das Letras."
+            "nota": "Companhia das Letras.",
+            "lingua": "pt"
           },
           {
             "t": "Oralidades & escritas nas literaturas africanas",
             "a": "Ana Mafalda Leite",
             "tipo": "livro",
             "isbn": "9789727720538",
-            "nota": "Colibri, Lisboa."
+            "nota": "Colibri, Lisboa.",
+            "lingua": "pt"
           }
         ]
       }

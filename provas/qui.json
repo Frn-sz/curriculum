@@ -1,0 +1,732 @@
+[
+ {
+  "id": "mit-5111-2014-e1",
+  "univ": "MIT",
+  "codigo": "5.111SC",
+  "disciplina": "Princípios de química",
+  "titulo": "prova 1, outono de 2014",
+  "original": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/resources/mit5_111f14_exam1/",
+  "solucoes": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/resources/mit5_111f14_exam1sol/",
+  "curso": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Adaptado de 5.111SC Principles of Chemical Science, outono de 2014, Catherine Drennan. MIT OpenCourseWare. Questões traduzidas e convertidas em múltipla escolha.",
+  "topicos": [
+   "qui-geral1"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "q": "Elétrons com energia cinética de 4,01 × 10⁻¹⁹ J saem de uma placa metálica iluminada por luz de 171 nm. Qual a função trabalho do metal? (h = 6,626 × 10⁻³⁴ J·s; c = 2,998 × 10⁸ m/s)",
+    "opcoes": [
+     "1,56 × 10⁻¹⁸ J",
+     "4,01 × 10⁻¹⁹ J",
+     "7,61 × 10⁻¹⁹ J",
+     "1,162 × 10⁻¹⁸ J"
+    ],
+    "certa": 2,
+    "explica": "A energia do fóton é hc/λ = 1,16 × 10⁻¹⁸ J. A função trabalho é o que sobra depois da energia cinética: 1,16 × 10⁻¹⁸ − 4,01 × 10⁻¹⁹ = 7,61 × 10⁻¹⁹ J. 1,56 × 10⁻¹⁸ J soma em vez de subtrair; 1,162 × 10⁻¹⁸ J é só a energia do fóton.",
+    "origem": "1(a)"
+   },
+   {
+    "q": "Se a intensidade dessa luz aumentar, com o mesmo comprimento de onda:",
+    "opcoes": [
+     "a energia cinética dos elétrons ejetados aumenta",
+     "mais elétrons saem, com a mesma energia cinética",
+     "a energia mínima para ejetar um elétron do metal diminui",
+     "nada muda, porque o comprimento de onda é o mesmo"
+    ],
+    "certa": 1,
+    "explica": "Mais intensidade é mais fótons por segundo, cada um com a mesma energia hν. Saem mais elétrons, cada um com a mesma energia cinética, e a função trabalho é do metal, não da luz.",
+    "origem": "1(b)"
+   },
+   {
+    "q": "Qual o comprimento de onda de de Broglie de um elétron livre a 4,0 × 10⁶ m/s? (mₑ = 9,109 × 10⁻³¹ kg)",
+    "opcoes": [
+     "1,8 × 10⁻⁷ m",
+     "9,9 × 10⁻¹⁴ m",
+     "1,8 × 10⁻¹⁰ m",
+     "3,64 × 10⁻¹⁰ m"
+    ],
+    "certa": 2,
+    "explica": "λ = h/(mv) = 6,626 × 10⁻³⁴/(9,109 × 10⁻³¹ × 4,0 × 10⁶) = 1,8 × 10⁻¹⁰ m, ou 1,8 Å. O gabarito oficial também escreve 180 nm, que é um deslize de unidade: 1,8 × 10⁻⁷ m. 9,9 × 10⁻¹⁴ m usa a massa do próton; 3,64 × 10⁻¹⁰ m põe ½mv no lugar do momento.",
+    "origem": "2(a)"
+   },
+   {
+    "q": "Esse elétron livre, a 4,0 × 10⁶ m/s, é capturado e fica no orbital 1s de um íon He⁺. Qual a variação de energia do elétron? (R_H = 2,18 × 10⁻¹⁸ J)",
+    "opcoes": [
+     "−1,60 × 10⁻¹⁷ J",
+     "−1,43 × 10⁻¹⁸ J",
+     "−9,467 × 10⁻¹⁸ J",
+     "−8,72 × 10⁻¹⁸ J"
+    ],
+    "certa": 0,
+    "explica": "Energia inicial: a cinética, ½mv² = +7,29 × 10⁻¹⁸ J. Energia final: −Z²R_H/n² = −4 × 2,18 × 10⁻¹⁸ = −8,72 × 10⁻¹⁸ J. ΔE = −8,72 × 10⁻¹⁸ − 7,29 × 10⁻¹⁸ = −1,60 × 10⁻¹⁷ J. −1,43 × 10⁻¹⁸ J troca o sinal da energia cinética; −8,72 × 10⁻¹⁸ J a ignora; −9,467 × 10⁻¹⁸ J usa Z = 1.",
+    "origem": "2(b)"
+   },
+   {
+    "q": "No espectro de emissão de um átomo de um elétron, as linhas vêm de transições que terminam em n = 3. A linha da transição 5 → 3 tem 142 nm. Qual o comprimento de onda da transição 6 → 3?",
+    "opcoes": [
+     "121 nm",
+     "142 nm",
+     "166 nm",
+     "98,6 nm"
+    ],
+    "certa": 0,
+    "explica": "1/λ ∝ (1/3² − 1/n²). λ(6→3) = 142 nm × (1/9 − 1/25)/(1/9 − 1/36) = 142 × 0,853 = 121 nm, menor porque o salto é maior. 166 nm inverte a razão; 98,6 nm usa só 25/36, sem o nível final.",
+    "origem": "3(b)"
+   },
+   {
+    "q": "Um elétron 2s do lítio tem energia de ionização 8,64 × 10⁻¹⁹ J. Qual a carga nuclear efetiva Z_ef que ele sente, e há blindagem? (R_H = 2,18 × 10⁻¹⁸ J)",
+    "opcoes": [
+     "1,26; sim, há blindagem",
+     "1,59; sim, pois é menor que Z = 3",
+     "0,63; sim, pois é menor que Z = 3",
+     "3,00; não há blindagem"
+    ],
+    "certa": 0,
+    "explica": "EI = Z_ef²R_H/n², então Z_ef = n√(EI/R_H) = 2√0,396 = 1,26. É bem menor que 3 porque os dois elétrons 1s blindam o núcleo. 0,63 esquece o n = 2; 1,59 esquece a raiz.",
+    "origem": "5(a)"
+   },
+   {
+    "q": "Qual a configuração eletrônica do Co²⁺?",
+    "opcoes": [
+     "[Ar] 4s¹ 3d⁶",
+     "[Ar] 3d⁷",
+     "[Ar] 4s² 3d⁵",
+     "[Ar] 4s² 3d⁷"
+    ],
+    "certa": 1,
+    "explica": "Co neutro é [Ar] 4s² 3d⁷. Nos cátions dos metais de transição os elétrons 4s saem primeiro: Co²⁺ é [Ar] 3d⁷. [Ar] 4s² 3d⁵ tira os elétrons do 3d; [Ar] 4s² 3d⁷ é o átomo neutro.",
+    "origem": "5(b)"
+   },
+   {
+    "q": "Quais destes conjuntos de números quânticos (n, l, mₗ) são permitidos? (a) 3, 3, 0; (b) 2, 1, 0; (c) 4, 0, 0; (d) 3, 1, 2.",
+    "opcoes": [
+     "(a), (b) e (c)",
+     "Só (b) e (c)",
+     "(b), (c) e (d)",
+     "Todos"
+    ],
+    "certa": 1,
+    "explica": "l vai de 0 a n − 1 e mₗ de −l a +l. (a) tem l = n, proibido; (d) tem |mₗ| > l, proibido. (b) é um orbital 2p (2p_z) e (c) é o 4s.",
+    "origem": "6"
+   },
+   {
+    "q": "CaC₂(s) + 2 H₂O(l) → Ca(OH)₂(aq) + C₂H₂(g). Reagem 20 g de água com 50 g de CaC₂. Qual o reagente limitante e a massa de C₂H₂ com rendimento de 100%? (CaC₂ 64,10 g/mol; H₂O 18,02 g/mol; C₂H₂ 26,04 g/mol)",
+    "opcoes": [
+     "CaC₂; 20 g",
+     "CaC₂; 14 g",
+     "H₂O; 29 g",
+     "H₂O; 14 g"
+    ],
+    "certa": 3,
+    "explica": "50 g de CaC₂ são 0,780 mol e pedem 1,56 mol de água; só há 20/18,02 = 1,11 mol. A água limita e dá 1,11/2 = 0,555 mol de C₂H₂, ou 14 g. 29 g esquece a proporção 2:1; 20 g toma o CaC₂ como limitante comparando mols sem a estequiometria.",
+    "origem": "7"
+   }
+  ]
+ },
+ {
+  "id": "mit-5111-2014-e3",
+  "univ": "MIT",
+  "codigo": "5.111SC",
+  "disciplina": "Princípios de química",
+  "titulo": "prova 3, outono de 2014",
+  "original": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/resources/mit5_111f14_exam3/",
+  "solucoes": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/resources/mit5_111f14_exam3sol/",
+  "curso": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Adaptado de 5.111SC Principles of Chemical Science, outono de 2014, Catherine Drennan. MIT OpenCourseWare. Questões traduzidas e convertidas em múltipla escolha.",
+  "topicos": [
+   "qui-geral2",
+   "qui-analitica"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "q": "N₂O₄(g) ⇌ 2 NO₂(g), ΔH° = +58 kJ. Adiciona-se N₂(g) a volume e temperatura constantes, o que aumenta a pressão total. O equilíbrio:",
+    "opcoes": [
+     "desloca-se para os produtos, para consumir o N₂ adicionado",
+     "desloca-se para os produtos, porque K aumenta",
+     "desloca-se para os reagentes, pelo aumento da pressão total",
+     "não se desloca: as pressões parciais não mudam"
+    ],
+    "certa": 3,
+    "explica": "Com o volume fixo, um gás inerte não muda as pressões parciais dos participantes. Q continua igual a K e não há deslocamento. K só muda com a temperatura.",
+    "origem": "1(b)"
+   },
+   {
+    "q": "No mesmo equilíbrio, o volume aumenta a temperatura constante. O equilíbrio:",
+    "opcoes": [
+     "não se desloca, porque a temperatura e K ficam constantes",
+     "desloca-se para os reagentes, porque K diminui",
+     "desloca-se para os reagentes, o lado com menos mols de gás",
+     "desloca-se para os produtos, o lado com mais mols de gás"
+    ],
+    "certa": 3,
+    "explica": "Mais volume baixa as pressões parciais, e Q = P(NO₂)²/P(N₂O₄) cai abaixo de K porque o numerador é quadrático. A reação anda para o lado de 2 mols de gás, os produtos.",
+    "origem": "1(c)"
+   },
+   {
+    "q": "No mesmo equilíbrio, a temperatura diminui. O equilíbrio:",
+    "opcoes": [
+     "desloca-se para os reagentes: a direta é endotérmica",
+     "não se desloca, porque só o valor da constante K muda",
+     "desloca-se para os produtos, porque a reação libera calor",
+     "desloca-se para os produtos"
+    ],
+    "certa": 0,
+    "explica": "Com ΔH° > 0, baixar T diminui K, e o sistema anda no sentido exotérmico, o inverso. Se K muda, Q deixa de ser igual a K e há deslocamento; dizer que a reação libera calor erra o sinal de ΔH°.",
+    "origem": "1(d)"
+   },
+   {
+    "q": "Uma reação só é espontânea em temperaturas altas. Quais os sinais de ΔH° e ΔS°?",
+    "opcoes": [
+     "ΔH° < 0 e ΔS° < 0",
+     "ΔH° > 0 e ΔS° > 0",
+     "ΔH° > 0 e ΔS° < 0",
+     "ΔH° < 0 e ΔS° > 0"
+    ],
+    "certa": 1,
+    "explica": "ΔG° = ΔH° − TΔS°. Para ficar negativo só com T grande, o termo −TΔS° precisa vencer um ΔH° positivo: ΔH° > 0 e ΔS° > 0. ΔH° < 0 com ΔS° < 0 é espontânea só a baixas temperaturas; ΔH° < 0 com ΔS° > 0 é sempre espontânea.",
+    "origem": "2(b)"
+   },
+   {
+    "q": "O equilíbrio de uma reação se desloca para os reagentes quando a temperatura sobe. Qual o sinal de ΔH°r?",
+    "opcoes": [
+     "Positivo",
+     "Zero",
+     "Negativo",
+     "Não dá para saber sem ΔS°"
+    ],
+    "certa": 2,
+    "explica": "Pela equação de van 't Hoff, ln(K₂/K₁) = −(ΔH°/R)(1/T₂ − 1/T₁), K só diminui com o aquecimento se ΔH° < 0. O aquecimento favorece o sentido endotérmico, aqui o inverso.",
+    "origem": "2(c)"
+   },
+   {
+    "q": "Calcule ΔH° de CO(g) + ½ O₂(g) → CO₂(g), dados C(grafite) + ½ O₂(g) → CO(g), ΔH° = −110,54 kJ, e C(grafite) + O₂(g) → CO₂(g), ΔH° = −393,51 kJ.",
+    "opcoes": [
+     "−504,05 kJ",
+     "−393,51 kJ",
+     "−282,97 kJ",
+     "+282,97 kJ"
+    ],
+    "certa": 2,
+    "explica": "Lei de Hess: inverta a primeira (+110,54 kJ) e some à segunda: −393,51 + 110,54 = −282,97 kJ. −504,05 kJ soma sem inverter; +282,97 kJ inverte a errada.",
+    "origem": "3(a)"
+   },
+   {
+    "q": "Para o CO(g), ΔHf° = −110,54 kJ/mol e ΔGf° = −137,16 kJ/mol. Em condições-padrão, o CO é estável em relação à decomposição em seus elementos?",
+    "opcoes": [
+     "Não, porque ΔGf° é mais negativo que ΔHf°",
+     "Sim, porque ΔHf° é maior que ΔGf°, o que indica estabilidade",
+     "Sim: ΔGf° < 0, e a decomposição não é espontânea",
+     "Não, porque ΔHf° < 0 indica que ele libera calor ao se decompor"
+    ],
+    "certa": 2,
+    "explica": "A estabilidade termodinâmica é decidida por ΔG. A decomposição é o inverso da formação e tem ΔG° = +137,16 kJ/mol, então não é espontânea. ΔHf° < 0 quer dizer que a formação libera calor, não a decomposição.",
+    "origem": "3(b)"
+   },
+   {
+    "q": "50,00 mL de CH₃COOH 0,1000 mol/L (Ka = 1,8 × 10⁻⁵) são titulados com NaOH 0,1000 mol/L a 25 °C. Qual o pH depois de adicionar 20,00 mL de NaOH?",
+    "opcoes": [
+     "4,57",
+     "4,74",
+     "2,87",
+     "4,92"
+    ],
+    "certa": 0,
+    "explica": "Havia 5,000 mmol de ácido; 2,000 mmol de OH⁻ deixam 3,000 mmol de HA e 2,000 mmol de A⁻. Henderson-Hasselbalch: pH = 4,74 + log(2,000/3,000) = 4,57. 4,92 inverte a razão; 4,74 é o ponto de meia equivalência; 2,87 é o pH do ácido antes da titulação.",
+    "origem": "6(a)"
+   },
+   {
+    "q": "Na mesma titulação, qual o pH no ponto de meia equivalência?",
+    "opcoes": [
+     "8,72",
+     "2,87",
+     "4,74",
+     "7,00"
+    ],
+    "certa": 2,
+    "explica": "Na meia equivalência [HA] = [A⁻] e pH = pKa = −log(1,8 × 10⁻⁵) = 4,74.",
+    "origem": "6(b)"
+   },
+   {
+    "q": "Na mesma titulação, qual o pH no ponto de equivalência?",
+    "opcoes": [
+     "8,72",
+     "5,28",
+     "8,87",
+     "7,00"
+    ],
+    "certa": 0,
+    "explica": "São 50,00 mL de NaOH; os 5,000 mmol de acetato ficam em 100,00 mL, 0,05000 mol/L. Kb = Kw/Ka = 5,6 × 10⁻¹⁰ e [OH⁻] = √(Kb × 0,05000) = 5,3 × 10⁻⁶, pOH = 5,28 e pH = 8,72. 8,87 esquece a diluição; 7,00 trata o sal como neutro; 5,28 é o pOH.",
+    "origem": "6(c),(d)"
+   }
+  ]
+ },
+ {
+  "id": "mit-5111-2014-e4",
+  "univ": "MIT",
+  "codigo": "5.111SC",
+  "disciplina": "Princípios de química",
+  "titulo": "prova 4, outono de 2014",
+  "original": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/resources/mit5_111f14_exam4/",
+  "solucoes": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/resources/mit5_111f14_exam4sol/",
+  "curso": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Adaptado de 5.111SC Principles of Chemical Science, outono de 2014, Catherine Drennan. MIT OpenCourseWare. Questões traduzidas e convertidas em múltipla escolha.",
+  "topicos": [
+   "qui-cinetica",
+   "qui-inorganica2",
+   "qui-geral2"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "q": "Para o Fe³⁺ num complexo octaédrico, qual a contagem d e quantos elétrons desemparelhados há em campo fraco e em campo forte?",
+    "opcoes": [
+     "d⁶; 4 no campo fraco e 0 no forte",
+     "d⁵; 5 no fraco e 1 no forte",
+     "d³; 3 nos dois casos",
+     "d⁵; 1 no campo fraco e 5 no forte"
+    ],
+    "certa": 1,
+    "explica": "Fe é [Ar] 4s² 3d⁶; Fe³⁺ perde os dois 4s e um 3d, ficando d⁵. Em campo fraco, spin alto, t₂g³e_g² com 5 desemparelhados. Em campo forte, spin baixo, t₂g⁵ com 1 desemparelhado. d⁶ é o Fe²⁺.",
+    "origem": "1(a),(c)"
+   },
+   {
+    "q": "Sem contar a energia de emparelhamento, qual a energia de estabilização do campo cristalino (EECC) do Fe³⁺ octaédrico em spin alto e em spin baixo?",
+    "opcoes": [
+     "0 e −2,4Δo",
+     "−2,0Δo e 0",
+     "0 e −2,0Δo",
+     "−0,4Δo e −2,4Δo"
+    ],
+    "certa": 2,
+    "explica": "Cada elétron t₂g vale −0,4Δo e cada e_g +0,6Δo. Spin alto t₂g³e_g²: 3(−0,4) + 2(0,6) = 0. Spin baixo t₂g⁵: 5(−0,4) = −2,0Δo. −2,4Δo é o d⁶ de spin baixo.",
+    "origem": "1(d),(e)"
+   },
+   {
+    "q": "Um complexo de Fe³⁺ absorve mais intensamente em 700 nm. Qual o Δo em kJ/mol? (h = 6,626 × 10⁻³⁴ J·s; c = 2,998 × 10⁸ m/s; N_A = 6,022 × 10²³ mol⁻¹)",
+    "opcoes": [
+     "2,84 × 10⁻²² kJ/mol",
+     "85 kJ/mol",
+     "342 kJ/mol",
+     "171 kJ/mol"
+    ],
+    "certa": 3,
+    "explica": "Por íon, Δo = hc/λ = 2,84 × 10⁻¹⁹ J. Por mol: × 6,022 × 10²³ = 1,71 × 10⁵ J/mol = 171 kJ/mol. 2,84 × 10⁻²² kJ/mol esquece N_A.",
+    "origem": "1(f)"
+   },
+   {
+    "q": "Num complexo linear, dois ligantes aniônicos ficam sobre o eixo z. Qual orbital sobe mais em energia, d_z² ou d_yz?",
+    "opcoes": [
+     "Os dois sobem igual",
+     "d_z², porque seus lobos apontam direto para os ligantes",
+     "d_yz, porque fica no plano yz, que contém o eixo dos ligantes",
+     "Nenhum: só os orbitais do plano xy sentem os ligantes aniônicos"
+    ],
+    "certa": 1,
+    "explica": "Os lobos do d_z² ficam sobre o eixo z, exatamente onde estão os ligantes, e sofrem a maior repulsão. Os lobos do d_yz ficam a 45° dos eixos e evitam os ligantes.",
+    "origem": "2(b)"
+   },
+   {
+    "q": "Para O₂(g) + 2 NO(g) → 2 NO₂(g): no experimento 1, [O₂]₀ = 1,10 × 10⁻² e [NO]₀ = 1,30 × 10⁻² mol/L dão velocidade inicial 3,21 × 10⁻³ mol·L⁻¹·s⁻¹. Dobrando só [O₂], a velocidade vai a 6,40 × 10⁻³; dobrando só [NO], vai a 12,8 × 10⁻³. Qual a lei de velocidade e o valor de k?",
+    "opcoes": [
+     "v = k[O₂][NO]; k ≈ 22,4 L·mol⁻¹·s⁻¹",
+     "v = k[O₂][NO]²; k ≈ 1,7 × 10³ L²·mol⁻²·s⁻¹",
+     "v = k[O₂]²[NO]; k ≈ 2,04 × 10³ L²·mol⁻²·s⁻¹",
+     "v = k[O₂][NO]²; k ≈ 22,4 L²·mol⁻²·s⁻¹"
+    ],
+    "certa": 1,
+    "explica": "Dobrar [O₂] dobra a velocidade: ordem 1. Dobrar [NO] a quadruplica: ordem 2. Ordem global 3, então k tem unidade L²·mol⁻²·s⁻¹. k = 3,21 × 10⁻³/(1,10 × 10⁻² × (1,30 × 10⁻²)²) ≈ 1,73 × 10³. 22,4 sai de tratar NO como ordem 1; a lei [O₂]²[NO] inverte as ordens.",
+    "origem": "3"
+   },
+   {
+    "q": "Uma fonte de estrôncio-90 tem atividade 3,0 × 10¹⁴ Bq e meia-vida de 28,1 anos. Qual a atividade depois de 75,0 anos?",
+    "opcoes": [
+     "2,1 × 10¹³ Bq",
+     "7,5 × 10¹³ Bq",
+     "1,12 × 10¹⁴ Bq",
+     "4,7 × 10¹³ Bq"
+    ],
+    "certa": 3,
+    "explica": "A = A₀(½)^(t/t½) = 3,0 × 10¹⁴ × (½)^(75,0/28,1) = 3,0 × 10¹⁴ × 0,157 = 4,7 × 10¹³ Bq. 2,1 × 10¹³ usa e^(−t/t½), sem o ln 2; 7,5 × 10¹³ arredonda para duas meias-vidas; 1,12 × 10¹⁴ divide pelo número de meias-vidas.",
+    "origem": "4"
+   },
+   {
+    "q": "Com os potenciais-padrão de redução Au⁺/Au +1,69 V; Cl₂/Cl⁻ +1,36 V; H⁺/H₂ 0; Pb²⁺/Pb −0,13 V; Sn²⁺/Sn −0,15 V; Ni²⁺/Ni −0,26 V; Cd²⁺/Cd −0,40 V; Zn²⁺/Zn −0,76 V, quais são o oxidante mais forte e o redutor mais forte?",
+    "opcoes": [
+     "Au(s) e Zn²⁺",
+     "Au⁺ e Zn(s)",
+     "Cl₂ e Zn(s)",
+     "Au⁺ e Zn²⁺"
+    ],
+    "certa": 1,
+    "explica": "O oxidante mais forte é a espécie oxidada com o maior E°, Au⁺. O redutor mais forte é a espécie reduzida do par de menor E°, Zn(s). Au(s) e Zn²⁺ estão do lado errado das semirreações.",
+    "origem": "6(a),(b)"
+   },
+   {
+    "q": "Com a mesma tabela, entre Zn(s), Ni(s), Sn(s) e Au(s), quais reduzem Pb²⁺ mas não reduzem Cd²⁺?",
+    "opcoes": [
+     "Só Zn(s), o redutor mais forte",
+     "Ni(s) e Sn(s)",
+     "Au(s)",
+     "Zn(s), Ni(s) e Sn(s)"
+    ],
+    "certa": 1,
+    "explica": "Para reduzir Pb²⁺ (−0,13 V) o metal precisa de E° menor que −0,13 V; para não reduzir Cd²⁺, E° maior que −0,40 V. Sn (−0,15) e Ni (−0,26) cabem. Zn (−0,76) reduz os dois; Au não reduz nenhum.",
+    "origem": "6(c)"
+   },
+   {
+    "q": "Uma pilha usa Pb²⁺ + 2e⁻ → Pb(s), E° = −0,13 V, e Cr³⁺ + e⁻ → Cr²⁺, E° = −0,42 V, a 25 °C, com [Pb²⁺] = 0,15 mol/L, [Cr²⁺] = 0,20 mol/L e [Cr³⁺] = 0,0030 mol/L. Qual a tensão inicial?",
+    "opcoes": [
+     "0,37 V",
+     "0,21 V",
+     "0,29 V",
+     "0,457 V"
+    ],
+    "certa": 0,
+    "explica": "Pb²⁺ + 2 Cr²⁺ → Pb + 2 Cr³⁺, E° = −0,13 − (−0,42) = 0,29 V, n = 2. Q = [Cr³⁺]²/([Pb²⁺][Cr²⁺]²) = (0,0030)²/(0,15 × 0,20²) = 1,5 × 10⁻³. E = 0,29 − (0,0592/2) log Q = 0,37 V. 0,21 V troca o sinal do termo de Nernst; 0,457 V usa n = 1; 0,29 V é só E°.",
+    "origem": "7"
+   }
+  ]
+ },
+ {
+  "id": "mit-512-2005-e1",
+  "univ": "MIT",
+  "codigo": "5.12",
+  "disciplina": "Química orgânica I",
+  "titulo": "prova 1, primavera de 2005",
+  "original": "https://ocw.mit.edu/courses/5-12-organic-chemistry-i-spring-2005/resources/exam1_s05/",
+  "solucoes": "https://ocw.mit.edu/courses/5-12-organic-chemistry-i-spring-2005/resources/exam1_key/",
+  "curso": "https://ocw.mit.edu/courses/5-12-organic-chemistry-i-spring-2005/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Adaptado de 5.12 Organic Chemistry I, primavera de 2005, Sarah O’Connor e Kimberly Berkowski. MIT OpenCourseWare. Questões traduzidas e convertidas em múltipla escolha.",
+  "topicos": [
+   "qui-organica1"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "q": "Qual o pKa aproximado de uma ligação C–H num carbono sp, como num alcino terminal?",
+    "opcoes": [
+     "50",
+     "45",
+     "35",
+     "25"
+    ],
+    "certa": 3,
+    "explica": "O carbono sp tem 50% de caráter s e segura bem o par do ânion: pKa ≈ 25. C–H em sp² fica perto de 44 e em sp³ perto de 50.",
+    "origem": "1"
+   },
+   {
+    "q": "Entre etano, propano, butano e cicloexano, qual tem a menor barreira de rotação (ou de inversão do anel) e qual tem a maior?",
+    "opcoes": [
+     "Menor: propano; maior: cicloexano",
+     "Menor: etano; maior: butano",
+     "Menor: cicloexano; maior: butano",
+     "Menor: etano; maior: cicloexano"
+    ],
+    "certa": 3,
+    "explica": "O etano só tem eclipses H/H, cerca de 3 kcal/mol. Propano e butano somam eclipses com metila. A inversão do cicloexano passa pela meia-cadeira e custa cerca de 10 kcal/mol, a maior das quatro.",
+    "origem": "2"
+   },
+   {
+    "q": "Ordene os substituintes pela prioridade de Cahn-Ingold-Prelog, da maior para a menor: −CH=CH₂, −CN, −CH₂NH₂, −CH₂Br.",
+    "opcoes": [
+     "−CN > −CH₂Br > −CH₂NH₂ > −CH=CH₂",
+     "−CH₂Br > −CN > −CH₂NH₂ > −CH=CH₂",
+     "−CH=CH₂ > −CN > −CH₂Br > −CH₂NH₂",
+     "−CH₂Br > −CH₂NH₂ > −CN > −CH=CH₂"
+    ],
+    "certa": 1,
+    "explica": "O primeiro átomo é sempre C, então comparam-se os conjuntos ligados a ele: CH₂Br (Br, H, H), CN (N, N, N, contando a tripla), CH₂NH₂ (N, H, H) e CH=CH₂ (C, C, H). Compara-se o átomo mais alto primeiro: Br vence tudo; depois (N, N, N) > (N, H, H) > (C, C, H). Pôr −CN na frente é somar os N em vez de comparar primeiro o átomo mais alto.",
+    "origem": "3"
+   },
+   {
+    "q": "Uma molécula quiral tem configuração absoluta R. Para que lado ela gira o plano da luz polarizada?",
+    "opcoes": [
+     "Não dá para saber pela letra R",
+     "Anti-horário (levógira)",
+     "Não gira, porque a configuração R é racêmica",
+     "Horário (dextrógira), como toda molécula R"
+    ],
+    "certa": 0,
+    "explica": "R/S é uma convenção de nomenclatura sobre a geometria; o sinal da rotação óptica é uma propriedade medida e não se deduz da letra.",
+    "origem": "4"
+   },
+   {
+    "q": "Use estes custos: Me/Me gauche 0,9 kcal/mol; H/Me eclipsados 1,4 kcal/mol; Me/Me eclipsados 2,6 kcal/mol (H/H eclipsados desprezíveis). Qual a barreira de rotação do 2,2-dimetilbutano em torno da ligação C2–C3?",
+    "opcoes": [
+     "1,8 kcal/mol",
+     "3,6 kcal/mol",
+     "5,4 kcal/mol",
+     "4,5 kcal/mol"
+    ],
+    "certa": 1,
+    "explica": "C2 tem três metilas; C3 tem uma metila e dois H. Na alternada, a metila de C3 fica gauche a duas metilas: 2 × 0,9 = 1,8. Na eclipsada, ela eclipsa uma metila (2,6) e cada H de C3 eclipsa uma metila (2 × 1,4): 5,4. Barreira: 5,4 − 1,8 = 3,6 kcal/mol. 5,4 esquece de subtrair a alternada; 4,5 subtrai um só gauche.",
+    "origem": "11(c)"
+   }
+  ]
+ },
+ {
+  "id": "mit-513-2006-e1",
+  "univ": "MIT",
+  "codigo": "5.13",
+  "disciplina": "Química orgânica II",
+  "titulo": "prova 1, outono de 2006",
+  "original": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/resources/2006_exam_1/",
+  "solucoes": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/resources/exam_1_solutions/",
+  "curso": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Adaptado de 5.13 Organic Chemistry II, outono de 2006, Timothy F. Jamison e Kimberly Berkowski. MIT OpenCourseWare. Questões traduzidas e convertidas em múltipla escolha; os espectros foram descritos em texto.",
+  "topicos": [
+   "qui-espectroscopia"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "q": "Em qual composto o hidrogênio aparece mais para campo alto (menor δ) no RMN de ¹H: CHCl₃, CH₂Cl₂, CH₃Cl ou CH₄?",
+    "opcoes": [
+     "CHCl₃",
+     "CH₄",
+     "CH₃Cl",
+     "CH₂Cl₂"
+    ],
+    "certa": 1,
+    "explica": "Cada cloro retira densidade eletrônica e desblinda o H. Sem nenhum cloro, o CH₄ é o mais blindado e aparece em δ ≈ 0,2. O CHCl₃ fica perto de 7,3.",
+    "origem": "1(B)"
+   },
+   {
+    "q": "Um composto tem análise elementar C 66,62%, H 11,18%, N 22,20% e massa molar 126,20 g/mol. Qual a fórmula molecular e o índice de deficiência de hidrogênio (IDH)?",
+    "opcoes": [
+     "C₆H₁₂N₃; IDH 2,5",
+     "C₇H₁₄N₂; IDH 1",
+     "C₇H₁₄N₂; IDH 3",
+     "C₇H₁₄N₂; IDH 2"
+    ],
+    "certa": 3,
+    "explica": "C: 0,6662 × 126,20/12,011 = 7,0; H: 0,1118 × 126,20/1,008 = 14,0; N: 0,2220 × 126,20/14,007 = 2,0. IDH = (2C + 2 + N − H)/2 = (14 + 2 + 2 − 14)/2 = 2. IDH 1 ignora o nitrogênio; IDH 3 o conta em dobro. C₆H₁₂N₃ tem a massa certa mas não fecha a análise elementar.",
+    "origem": "2(c),(d)"
+   },
+   {
+    "q": "O mesmo composto (C₇H₁₄N₂) tem ¹³C em 140,3; 48,0 e 24,7 ppm; IV com banda forte em 2116 cm⁻¹, mais intensa que as de C–H, e nada mais entre 1500 e 4000 cm⁻¹; ¹H com um dubleto de 6H e um septeto de 1H (J = 6,9 Hz). Qual a estrutura?",
+    "opcoes": [
+     "(CH₃)₂CH–N=C=N–CH(CH₃)₂",
+     "(CH₃)₂CH–NH–CH₂CH₂CH₂–C≡N",
+     "CH₃CH₂CH₂–N=C=N–CH₂CH₂CH₃",
+     "(CH₃)₂CHCH₂–N=C=N–CH₂CH₃"
+    ],
+    "certa": 0,
+    "explica": "Dubleto de 6H com septeto de 1H é um isopropila; as integrais pedem dois isopropilas iguais. Os três sinais de ¹³C são o C central N=C=N (140,3), o CH (48,0) e os CH₃ (24,7). A banda forte em 2116 cm⁻¹ é o estiramento do cumuleno N=C=N, e as duas ligações C=N dão o IDH 2. O n-propila daria quatro carbonos e tripletos; a combinação isobutila e etila não é simétrica; a nitrila mostraria N–H perto de 3300 cm⁻¹.",
+    "origem": "2(a),(b),(e)"
+   },
+   {
+    "q": "Um composto tem M = 107 g/mol. O ¹H mostra um singleto de 6H e, na região aromática, um dubleto de 2H e um tripleto de 1H (J = 7,9 Hz). Qual a estrutura?",
+    "opcoes": [
+     "2,6-dimetilpiridina",
+     "3,5-dimetilpiridina",
+     "N-metilanilina",
+     "2,4-dimetilpiridina"
+    ],
+    "certa": 0,
+    "explica": "Massa ímpar pede número ímpar de N; 107 − 14 = 93 = 7 × 13 + 2 dá C₇H₉N, IDH 4: um anel aromático. Dois CH₃ equivalentes e três H aromáticos vizinhos (2H d + 1H t) exigem simetria com os H em 3, 4 e 5: 2,6-dimetilpiridina. A 3,5 daria dois singletos aromáticos; a 2,4 teria metilas diferentes; a N-metilanilina tem um só CH₃ e cinco H aromáticos.",
+    "origem": "3(a),(c)"
+   },
+   {
+    "q": "Qual o índice de deficiência de hidrogênio de C₇H₉N?",
+    "opcoes": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "certa": 1,
+    "explica": "IDH = (2C + 2 + N − H)/2 = (14 + 2 + 1 − 9)/2 = 4: o anel e as três ligações π da piridina.",
+    "origem": "3(b)"
+   },
+   {
+    "q": "Um hidrocarboneto X (M = 112) tem IV em 2145 cm⁻¹, além de C–H e da região de impressão digital; ¹³C em 77,8; 70,1 e 30,2 ppm; ¹H com um único singleto em 2,45 ppm. Com excesso de n-BuLi e depois de CH₃I, X dá Y, com M = 168 e quatro sinais de ¹³C. Qual é X?",
+    "opcoes": [
+     "ciclo-octano, C₈H₁₆, de mesma massa",
+     "HC≡C–C≡C–CH₂–C≡C–C≡CH",
+     "C(CH=CH₂)₄, tetravinilmetano",
+     "C(C≡CH)₄, tetraetinilmetano"
+    ],
+    "certa": 3,
+    "explica": "112 com só C e H e IV de alcino aponta para C₉H₄, IDH 8: quatro triplas. Um só tipo de H e três carbonos (dois de alcino, 77,8 e 70,1, e um quaternário sp³, 30,2) pedem quatro etinilas num carbono central. Y = C(C≡C–CH₃)₄: 112 + 4 × 14 = 168, quatro tipos de C. O tetra-ino linear tem CH₂ e ≡CH, dois sinais de ¹H; o ciclo-octano não tem banda de alcino; o tetravinilmetano tem M = 120.",
+    "origem": "4"
+   },
+   {
+    "q": "O cubano, C₈H₈, tem IDH 5, mas o cubo tem seis faces. Por quê?",
+    "opcoes": [
+     "Porque uma das seis faces do cubano é, na verdade, uma ligação dupla C=C",
+     "Porque o IDH do cubano é 6 e o valor 5 é um erro de cálculo",
+     "Porque a fórmula do IDH falha em moléculas muito tensionadas como o cubano",
+     "Porque só há cinco anéis independentes: 12 ligações − 8 átomos + 1 = 5"
+    ],
+    "certa": 3,
+    "explica": "O IDH conta quantas hidrogenações levam ao composto saturado e acíclico. No cubano, cinco aberturas de anel bastam; a sexta face não é um anel independente, é o contorno formado pelas outras cinco. Em grafos, o número de ciclos independentes é arestas − vértices + 1.",
+    "origem": "5"
+   }
+  ]
+ },
+ {
+  "id": "mit-561-2017-e1",
+  "univ": "MIT",
+  "codigo": "5.61",
+  "disciplina": "Físico-química (química quântica)",
+  "titulo": "prova 1, outono de 2017",
+  "original": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/resources/mit5_61f17_exam1/",
+  "solucoes": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/resources/mit5_61f17_exam1_sol/",
+  "curso": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Adaptado de 5.61 Physical Chemistry, outono de 2017, Robert Field. MIT OpenCourseWare. Questões traduzidas e convertidas em múltipla escolha.",
+  "topicos": [
+   "qui-quantica"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "q": "Um poço infinito em |x| ≤ a/2 tem uma barreira central V₀ = 9h²/(8ma²) em |x| < a/4. O que vale para as funções de onda dos dois níveis mais baixos em x = 0?",
+    "opcoes": [
+     "ψ₁(0) = 0 e ψ₂(0) = 0",
+     "ψ₁(0) ≠ 0 e dψ₁/dx ≠ 0 em x = 0; ψ₂(0) ≠ 0 e dψ₂/dx = 0 em x = 0",
+     "ψ₁(0) ≠ 0 e dψ₁/dx = 0 em x = 0; ψ₂(0) = 0 e dψ₂/dx ≠ 0 em x = 0",
+     "ψ₁(0) = 0, porque a barreira expulsa a partícula; ψ₂(0) ≠ 0"
+    ],
+    "certa": 2,
+    "explica": "O potencial é simétrico, então ψ₁ é par e ψ₂ é ímpar. O estado fundamental não tem nós: ψ₁(0) ≠ 0 e, sendo par, tem derivada nula em 0. ψ₂ é ímpar, tem nó em 0 e derivada não nula ali. A barreira reduz ψ₁ no centro, mas não a zera.",
+    "origem": "I(B),(C)"
+   },
+   {
+    "q": "Nesse poço, E₁ fica abaixo de V₀. Qual a forma de ψ₁ dentro da barreira, |x| < a/4?",
+    "opcoes": [
+     "cosh kx",
+     "e^(−k|x|)",
+     "e^(ikx) + e^(−ikx)",
+     "cos kx"
+    ],
+    "certa": 0,
+    "explica": "Com E < V₀ a solução na barreira é real exponencial, e^(±kx). Ser par em x exige a combinação simétrica, cosh kx; é a alternativa que o gabarito oficial marca como fora da lista dada. e^(−k|x|) tem um bico em x = 0; cos kx e e^(ikx) + e^(−ikx), que é 2 cos kx, valem para E > V₀.",
+    "origem": "I(D)"
+   },
+   {
+    "q": "Comparados com os níveis sem barreira, E₁⁽⁰⁾ = h²/(8ma²) e E₂⁽⁰⁾ = 4h²/(8ma²), qual nível a barreira empurra mais para cima?",
+    "opcoes": [
+     "Nenhum: uma barreira no meio do poço abaixa os níveis",
+     "E₂, porque tem mais energia",
+     "E₁, porque ψ₁ é máxima no centro e ψ₂ tem nó ali",
+     "Os dois sobem igual, porque a barreira é a mesma para ambos"
+    ],
+    "certa": 2,
+    "explica": "O deslocamento de primeira ordem é ⟨ψ|V|ψ⟩, maior para quem tem mais probabilidade na barreira. ψ₂ tem nó em x = 0 e sente menos a barreira. Resolvendo numericamente, E₁ ≈ 6,7 e E₂ ≈ 7,3, em unidades de h²/(8ma²): subidas de cerca de 5,7 e 3,3. A barreira nunca baixa níveis, porque V só aumenta.",
+    "origem": "I(E),(F)"
+   },
+   {
+    "q": "Num poço infinito de largura a, ψ = (1/3)^(1/2)ψ₁ + (2/3)^(1/2)ψ₂. Que resultados uma única medida de energia pode dar, e qual a média de muitas medidas em sistemas idênticos?",
+    "opcoes": [
+     "E₁ ou E₂; média 2,5h²/(8ma²)",
+     "Sempre (1/3)E₁ + (2/3)E₂",
+     "E₁, E₂ ou a média; média 3h²/(8ma²)",
+     "E₁ ou E₂; média 3h²/(8ma²)"
+    ],
+    "certa": 3,
+    "explica": "Uma medida só pode dar autovalores presentes na superposição: E₁ ou E₂. A média é (1/3)·1 + (2/3)·4 = 3, em unidades de h²/(8ma²). 2,5 é a média simples de 1 e 4, sem os pesos.",
+    "origem": "II(A),(B)"
+   },
+   {
+    "q": "Pela quantização semiclássica, o número de níveis abaixo de E é n = (2/h)∫p(x) dx, com p = [2m(E − V)]^(1/2). O poço V₁ tem profundidade |V₀| e largura a; o V₂ tem profundidade 2|V₀| e largura a/2. Qual a relação entre os números de níveis ligados?",
+    "opcoes": [
+     "n(V₁) = n(V₂)",
+     "n(V₂) = √2 n(V₁)",
+     "n(V₁) = 2 n(V₂)",
+     "n(V₁) = √2 n(V₂)"
+    ],
+    "certa": 3,
+    "explica": "Com E = 0: n(V₁) = (2/h)(2m|V₀|)^(1/2)·a e n(V₂) = (2/h)(4m|V₀|)^(1/2)·a/2 = (2/h)(m|V₀|)^(1/2)·a. A razão é √2. O número de níveis cresce linearmente com a largura e só com a raiz da profundidade, então a largura pesa mais, embora largura × profundidade seja igual.",
+    "origem": "III"
+   },
+   {
+    "q": "Para o oscilador harmônico, ∫ψᵥ* â†â†â†â† â â â ψᵥ′ dx (quatro â† e três â) só é não nulo se:",
+    "opcoes": [
+     "v − v′ = +1",
+     "v − v′ = +7",
+     "v = v′",
+     "v − v′ = −1"
+    ],
+    "certa": 0,
+    "explica": "Cada â† sobe um nível e cada â desce um. O operador sobe 4 − 3 = 1 nível, então ψᵥ′ vira um múltiplo de ψᵥ′₊₁ e a integral só sobrevive com v = v′ + 1.",
+    "origem": "IV(A)"
+   },
+   {
+    "q": "Com N̂ = â†â e [â, â†] = 1, quanto vale [N̂, â]?",
+    "opcoes": [
+     "â†",
+     "−â",
+     "â",
+     "1"
+    ],
+    "certa": 1,
+    "explica": "[N̂, â] = â†ââ − ââ†â = (â†â − ââ†)â = [â†, â]â = −â. Por isso â abaixa o autovalor de N̂ em 1.",
+    "origem": "IV(D)"
+   },
+   {
+    "q": "No estado estacionário ψᵥ do oscilador, com x̂ = (ħ/2μω)^(1/2)(â† + â), quanto vale σₓ?",
+    "opcoes": [
+     "(ħ/μω)^(1/2)(v + 1)^(1/2)",
+     "(ħ/2μω)^(1/2)",
+     "0, porque ⟨x⟩ = 0",
+     "(ħ/2μω)^(1/2)(2v + 1)^(1/2)"
+    ],
+    "certa": 3,
+    "explica": "x̂² = (ħ/2μω)(â†² + â² + 2N̂ + 1). Em ψᵥ, â†² e â² não contribuem, então ⟨x²⟩ = (ħ/2μω)(2v + 1), e ⟨x⟩ = 0. σₓ = (ħ/2μω)^(1/2)(2v + 1)^(1/2). (ħ/2μω)^(1/2) sozinho só vale para v = 0; ⟨x⟩ = 0 não implica σₓ = 0.",
+    "origem": "V(C)"
+   }
+  ]
+ },
+ {
+  "id": "mit-513-2006-provas",
+  "univ": "MIT",
+  "codigo": "5.13",
+  "disciplina": "Química orgânica II",
+  "titulo": "provas 2 a 4, simulados e prova final simulada, outono de 2006",
+  "original": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/exams/",
+  "solucoes": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/exams/",
+  "curso": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "5.13 Organic Chemistry II, outono de 2006, Timothy F. Jamison e Kimberly Berkowski. MIT OpenCourseWare. Só o link; não adaptado, porque as questões dependem de estruturas desenhadas.",
+  "topicos": [
+   "qui-organica2"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "mit-3091-2018-provas",
+  "univ": "MIT",
+  "codigo": "3.091",
+  "disciplina": "Introdução à química do estado sólido",
+  "titulo": "provas e quizzes, outono de 2018",
+  "original": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/exams-and-quizzes/",
+  "solucoes": "",
+  "curso": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "3.091 Introduction to Solid-State Chemistry, outono de 2018, Jeffrey Grossman. MIT OpenCourseWare. Só o link; não adaptado, porque o OCW não publica as soluções.",
+  "topicos": [
+   "qui-inorganica1",
+   "qui-geral1"
+  ],
+  "tipo": "link",
+  "questoes": []
+ }
+]

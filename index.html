@@ -161,6 +161,40 @@ a.chip:hover{text-decoration:underline;text-decoration-color:rgb(42 35 18 / .5)}
 .add{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:end;margin-top:20px}
 .add label{flex:1 1 220px;font-size:15px;font-weight:500}
 .add .field{display:block;margin-top:6px;font-weight:400}
+.extra{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.extra a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:10px;font-weight:500;text-decoration:none}
+.extra a:hover{border-color:var(--line-strong)}
+.rev h3{margin:28px 0 0;font-size:17px}
+.cartas,.qs{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+.carta,.q{padding:14px 18px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.carta summary{min-height:24px;padding-block:10px;margin-block:-10px;font-weight:600;line-height:1.4;cursor:pointer;text-wrap:pretty}
+.carta p,.fb p{margin:8px 0 0;color:var(--muted);max-width:70ch;text-wrap:pretty}
+.q fieldset{margin:0;padding:0;border:0;min-width:0}
+.q legend{padding:0;font-weight:600;line-height:1.4;text-wrap:pretty}
+.q legend .on{display:block;font-size:13px;font-weight:500;color:var(--muted)}
+.op{display:flex;align-items:flex-start;gap:10px;padding-block:10px;max-width:70ch;cursor:pointer;line-height:1.4}
+.op input{flex:none;width:20px;height:20px;margin:0;accent-color:var(--bar);cursor:pointer}
+.q.is-certa{border-color:var(--chip-line)}
+.q.is-errada{border-color:var(--line-strong)}
+.fb .res{color:var(--ink);font-weight:600}
+.roteiro{margin:8px 0 0;padding-inline-start:20px;color:var(--muted);max-width:70ch}
+.ir{padding:0;border:0;background:none;color:inherit;font:inherit;text-align:start;text-decoration:underline;text-decoration-thickness:from-font;text-underline-offset:3px;text-decoration-color:var(--line-strong);cursor:pointer}
+.ir:hover{text-decoration-color:currentColor}
+.op .tag{flex:none;align-self:center;margin-inline-start:0;border-color:var(--chip-line);color:var(--ink)}
+.op .tag.sua{border-color:var(--line-strong);color:var(--muted)}
+.q fieldset:disabled .op,.q fieldset:disabled .op input{cursor:default}
+.fim{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:16px}
+.quiz .fim .btn{margin-top:0}
+.fim p{margin:0;font-size:15px}
+.fim .ir{display:inline-flex;align-items:center;justify-content:center;min-width:32px;min-height:32px}
+.q,.step,.grupo,.rev{scroll-margin-top:16px}
+.q legend,.op span,.fb p,.qtxt,.carta,.roteiro{overflow-wrap:anywhere}
+.qtxt{margin:0;line-height:1.5;max-width:70ch;text-wrap:pretty}
+.qtxt b{font-weight:600}
+.rot summary{display:flex;align-items:center;min-height:44px;width:fit-content;font-weight:600;cursor:pointer}
+.atalhos{display:flex;flex-wrap:wrap;gap:0 20px;margin:4px 0 0;padding:0;list-style:none;font-size:14px;color:var(--muted)}
+.atalhos .ir{min-height:44px}
+.filtros{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:16px}
 .note{margin-top:24px;font-size:14px;color:var(--muted)}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer .wrap{padding-block:24px}
@@ -236,6 +270,9 @@ footer p{margin:0;max-width:62ch}
   if (migrated) store();
 
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  // Texto de revisão e provas: os arquivos marcam índice e expoente como _{…} e ^{…}, ou x_n.
+  const fmt = s => esc(s).replace(/_\{([^{}]*)\}/g, "<sub>$1</sub>").replace(/\^\{([^{}]*)\}/g, "<sup>$1</sup>").replace(/\b([A-Za-z])_([A-Za-z0-9])(?![\w{])/g, "$1<sub>$2</sub>");
+  const lista = xs => new Intl.ListFormat("pt-BR").format(xs);
   const hash = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
   const core = t => t.topicos.filter(x => !x.optativo);
   const opt = t => t.topicos.filter(x => x.optativo);
@@ -331,6 +368,7 @@ footer p{margin:0;max-width:62ch}
       <div class="mini">
         <div class="track" aria-hidden="true"><div class="fill" style="width:${pct(d, n)}%"></div></div>
         <span class="count">${isDone(x) ? "Concluído" : `${d} de ${n} ${plural(n, "passo", "passos")}`}</span>
+        ${saved["q:" + x.id] ? `<span class="count" data-quiz="${x.id}"></span>` : ""}
       </div>
     </li>`;
   }
@@ -347,12 +385,17 @@ footer p{margin:0;max-width:62ch}
         <p class="from">Montada a partir de: ${esc(t.consultados)}</p>
         ${meter("m-" + t.id, sum(c, stepsDone), total, "Progresso em " + t.nome, plural(total, "passo", "passos"))}
         <p class="ctx">${c.filter(isDone).length} de ${c.length} ${plural(c.length, "tópico concluído", "tópicos concluídos")}</p>
+        <nav class="extra" aria-label="Mais desta trilha"><a href="#${t.id}/provas">Provas</a><a href="#${t.id}/recursos">Recursos</a></nav>
       </div>
       <h2 class="sr">Tópicos do núcleo</h2>
       <ol class="list">${c.map((x, i) => trow(x, i, nid, fid)).join("")}</ol>
       ${o.length ? `<div class="sub"><h2>Optativos</h2><span class="count">${o.filter(isDone).length} de ${o.length} concluídos</span></div>
       <ol class="list list-opt">${o.map((x, i) => trow(x, c.length + i, nid, fid)).join("")}</ol>` : ""}
       ${noSave()}`;
+    if (view.querySelector("[data-quiz]")) ler("revisao", t.id).then(d => view.querySelectorAll("[data-quiz]").forEach(el => {
+      const r = d?.[el.dataset.quiz];
+      if (r) el.textContent = `Quiz: ${ultimo("q:" + el.dataset.quiz, r.perguntas.length)}`;
+    }), () => {});
   }
 
   function stepHtml(s, i, nextId) {
@@ -368,18 +411,210 @@ footer p{margin:0;max-width:62ch}
     </li>`;
   }
 
-  function fonteHtml(f) {
+  function fonteHtml(f, extra = "", semTipo = false) {
     const title = f.url ? `<a href="${esc(f.url)}" rel="noopener">${esc(f.t)}</a>` : esc(f.t);
-    return `<li class="fonte">${cover(f)}<div>
+    return `<li class="fonte"${f.livre ? " data-livre" : ""}${f.pt || f.lingua === "pt" ? " data-pt" : ""}>${cover(f)}<div>
       <div class="ft">${title}</div>
       ${f.a ? `<p class="fa">${esc(f.a)}</p>` : ""}
       ${f.pt ? `<p class="fn">Em português: ${esc(f.pt)}</p>` : ""}
       ${f.nota ? `<p class="fn">${esc(f.nota)}</p>` : ""}
-      ${f.tipo || f.livre ? `<p class="tags">${f.tipo ? `<span class="kind">${esc(TIPO[f.tipo] || f.tipo)}</span>` : ""}${f.livre ? `<span class="free">Grátis</span>` : ""}</p>` : ""}
+      ${(f.tipo && !semTipo) || f.livre ? `<p class="tags">${f.tipo && !semTipo ? `<span class="kind">${esc(TIPO[f.tipo] || f.tipo)}</span>` : ""}${f.livre ? `<span class="free">Grátis</span>` : ""}</p>` : ""}
+      ${extra}
     </div></li>`;
   }
 
   const TIPO = { livro: "Livro", aulas: "Aulas", texto: "Texto", site: "Site", artigo: "Artigo", aula: "Aula", palestra: "Palestra", post: "Post" };
+  const GRUPO = { livro: "Livros", aulas: "Aulas", aula: "Aulas", texto: "Textos", artigo: "Artigos", site: "Sites", palestra: "Palestras", post: "Posts" };
+
+  // Revisão e provas ficam num arquivo por trilha, lido só quando uma página precisa dele.
+  const arquivos = {};
+  const ler = (pasta, tid) => arquivos[pasta + tid] ??= fetch(`${pasta}/${tid}.json`).then(r => r.ok ? r.json() : r.status === 404 ? null : Promise.reject(r.status))
+    .catch(e => { delete arquivos[pasta + tid]; throw e; });
+  // Põe o HTML no lugar quando o arquivo chega, se o leitor ainda estiver na página.
+  function preencher(alvo, pasta, tid, html) {
+    ler(pasta, tid).then(d => html(d), () => `<p class="note">Não foi possível carregar esta parte. Verifique a conexão e recarregue a página.</p>`).then(h => {
+      const el = document.getElementById(alvo);
+      if (!el) return;
+      el.innerHTML = h;
+      el.querySelectorAll("form.quiz").forEach(ligarQuiz);
+    });
+  }
+
+  // Quiz de múltipla escolha. Guarda quais perguntas acertou na última tentativa: chave:i, e a chave sozinha diz que já fez.
+  const erradas = (chave, n) => [...Array(n).keys()].filter(i => !saved[`${chave}:${i}`]);
+  const ultimo = (chave, n) => saved[chave] ? `${n - erradas(chave, n).length} de ${n}` : "";
+  const resumo = (chave, n) => {
+    const e = erradas(chave, n).map(i => String(i + 1));
+    return `${n - e.length} de ${n} certas.${e.length ? ` ${e.length === 1 ? "Errou a questão" : "Errou as questões"} ${lista(e)}.` : ""}`;
+  };
+  function quizHtml(chave, perguntas) {
+    const c = esc(chave);
+    return `<form class="quiz" data-chave="${c}">
+      <p class="hint" data-ultimo>${saved[chave] ? `Último resultado: ${resumo(chave, perguntas.length)}` : "Escolha uma resposta em cada pergunta e corrija no fim."}</p>
+      <ol class="qs">${perguntas.map((p, i) => `<li class="q" id="${c}-${i}"><fieldset aria-describedby="${c}-${i}-fb">
+        <legend>${i + 1}. ${fmt(p.q)}${p.origem ? `<span class="on">Questão ${esc(p.origem)} da prova original</span>` : ""}</legend>
+        ${p.opcoes.map((o, k) => `<label class="op"><input type="radio" name="${c}-${i}" value="${k}"><span>${fmt(o)}</span></label>`).join("")}
+      </fieldset><div class="fb" id="${c}-${i}-fb" hidden></div></li>`).join("")}</ol>
+      <div class="fim"><button class="btn" type="submit">Corrigir</button><p data-fim></p></div>
+    </form>`;
+  }
+  function ligarQuiz(form) {
+    const chave = form.dataset.chave, qs = [...form.querySelectorAll(".q")], btn = form.querySelector(".btn"), fim = form.querySelector("[data-fim]");
+    const perguntas = quizes[chave];
+    form.addEventListener("submit", e => {
+      e.preventDefault();
+      if (form.classList.contains("feito")) {
+        form.reset(); form.classList.remove("feito"); btn.textContent = "Corrigir"; fim.textContent = "";
+        qs.forEach(li => {
+          li.classList.remove("is-certa", "is-errada");
+          li.querySelector("fieldset").disabled = false;
+          li.querySelectorAll(".op .tag").forEach(t => t.remove());
+          li.querySelector(".fb").hidden = true;
+        });
+        qs[0].querySelector("input").focus();
+        return;
+      }
+      qs.forEach((li, i) => {
+        const p = perguntas[i], marcada = li.querySelector("input:checked"), ok = !!marcada && +marcada.value === p.certa;
+        if (ok) saved[`${chave}:${i}`] = true; else delete saved[`${chave}:${i}`];
+        li.classList.add(ok ? "is-certa" : "is-errada");
+        li.querySelectorAll(".op")[p.certa].insertAdjacentHTML("beforeend", '<span class="tag">Resposta certa</span>');
+        if (marcada && !ok) marcada.closest(".op").insertAdjacentHTML("beforeend", '<span class="tag sua">Sua resposta</span>');
+        const fb = li.querySelector(".fb");
+        fb.innerHTML = `<p><span class="res">${ok ? "Certa." : `${marcada ? "Errada" : "Sem resposta"}. A certa é: ${fmt(p.opcoes[p.certa])}.`}</span> ${fmt(p.explica || "")}${p.ref ? ` <button type="button" class="ir" data-ir="${esc(p.ref.id)}">${esc(p.ref.rotulo)}</button>` : ""}</p>`;
+        fb.hidden = false;
+        li.querySelector("fieldset").disabled = true;
+      });
+      saved[chave] = true;
+      salvar();
+      form.classList.add("feito");
+      btn.textContent = "Refazer";
+      const n = qs.length, errs = erradas(chave, n), r = resumo(chave, n);
+      form.querySelector("[data-ultimo]").textContent = "Último resultado: " + r;
+      fim.innerHTML = `${n - errs.length} de ${n} certas.${errs.length ? ` Rever: ${errs.map(i => `<button type="button" class="ir" data-ir="${esc(chave)}-${i}" aria-label="Ir para a questão ${i + 1}">${i + 1}</button>`).join(" ")}` : ""}`;
+      status.textContent = r;
+      quizNoTopo(chave, n);
+    });
+  }
+  // Linha no topo do tópico com o último resultado da revisão.
+  function quizNoTopo(chave, n) {
+    const el = document.getElementById("quiz-topo");
+    if (!el || !saved[chave] || chave !== "q:" + el.dataset.topico) return;
+    el.innerHTML = `Quiz da revisão: ${ultimo(chave, n)} certas na última vez. <button type="button" class="ir" data-ir="revisao">Ir para a revisão</button>`;
+    el.hidden = false;
+  }
+
+  function revisaoHtml(x, r) {
+    const ref = id => { const k = steps(x).findIndex(s => s.id === id); return k < 0 ? null : { id, rotulo: `Passo ${k + 1}: ${steps(x)[k].t}.` }; };
+    const perguntas = r.perguntas.map(p => ({ ...p, ref: ref(p.passo) }));
+    quizes["q:" + x.id] = perguntas;
+    quizNoTopo("q:" + x.id, perguntas.length);
+    return `<div class="sec"><h2>Revisar</h2><span class="count">${r.cartas.length} cartas e ${r.perguntas.length} perguntas</span></div>
+      <h3>Cartas</h3>
+      <p class="hint">Responda ou explique cada carta de cabeça antes de abrir.</p>
+      <ol class="cartas">${r.cartas.map(c => `<li><details class="carta"><summary>${fmt(c.f)}</summary><p>${fmt(c.v)}</p></details></li>`).join("")}</ol>
+      <h3>Quiz</h3>
+      ${quizHtml("q:" + x.id, perguntas)}`;
+  }
+  const quizes = {};
+
+  function provas(t, pid) {
+    const nome = t.curto || t.nome;
+    if (pid) {
+      document.title = "Prova · " + nome + " · Curriculum";
+      view.innerHTML = `${back(`#${t.id}/provas`, "Provas de " + nome)}<div id="prova"></div>`;
+      preencher("prova", "provas", t.id, d => {
+        const p = (d || []).find(p => p.id === pid);
+        if (!p) return `<h1>Prova não encontrada</h1><p class="lede"><a href="#${t.id}/provas">Ver as provas de ${esc(nome)}</a></p>`;
+        document.title = `${p.univ} ${p.codigo}: ${p.titulo} · Curriculum`;
+        if (p.tipo === "multipla") quizes["p:" + p.id] = p.questoes;
+        const links = [["original", "Prova original"], ["solucoes", "Soluções"], ["curso", "Página da disciplina"]].filter(([k]) => p[k]).map(([k, r]) => `<a href="${esc(p[k])}" rel="noopener">${r}</a>`);
+        return `<div class="head">
+          <h1>${esc(p.univ)} ${esc(p.codigo)}: ${esc(p.titulo)}</h1>
+          <p class="lede">${esc(p.disciplina)}</p>
+          ${p.topicos?.length ? `<p class="ctx">Tópicos: ${new Intl.ListFormat("pt-BR").format(p.topicos.map(id => `<a href="#${id}">${esc(topicoDe(id)?.titulo)}</a>`))}</p>` : ""}
+          <p class="from">${esc(p.credito)} ${p.licenca ? `Licença <a href="${esc(p.licenca_url)}" rel="noopener">${esc(p.licenca)}</a>.` : ""} ${links.join(" · ")}</p>
+        </div>
+        ${p.tipo === "multipla" ? `<div class="sec"><h2>Perguntas</h2></div>${quizHtml("p:" + p.id, p.questoes)}`
+          : `<div class="sec"><h2>Questões</h2></div><p class="hint">Responda por escrito, compare com o roteiro e marque a questão.</p>
+          <ol class="qs">${p.questoes.map((q, i) => `<li class="q"><p class="qtxt"><b>${i + 1}.</b> ${fmt(q.q)}</p>${q.origem ? `<p class="hint">Questão ${esc(q.origem)} da prova original</p>` : ""}
+            <details class="rot"><summary>Ver o roteiro</summary><ul class="roteiro">${q.roteiro.map(r => `<li>${fmt(r)}</li>`).join("")}</ul></details>
+            <label class="faz"><input type="checkbox" data-feita="p:${esc(p.id)}:${i}"${saved[`p:${p.id}:${i}`] ? " checked" : ""}>Respondi e comparei com o roteiro</label></li>`).join("")}</ol>`}`;
+      });
+      return;
+    }
+    document.title = "Provas · " + nome + " · Curriculum";
+    view.innerHTML = `${back("#" + t.id, t.nome)}
+      <div class="head"><h1>Provas de ${esc(nome)}</h1>
+      <p class="lede">Provas de universidades sobre os tópicos desta trilha, para fazer aqui. As de exatas têm correção; as de humanas, um roteiro do que a resposta precisa cobrir. As que não puderam ser adaptadas estão em <a href="#${t.id}/recursos">Recursos</a>.</p></div>
+      <div id="provas"></div>`;
+    preencher("provas", "provas", t.id, d => {
+      const ps = (d || []).filter(p => p.tipo !== "link");
+      if (!ps.length) return `<p class="note">Nenhuma prova desta trilha pôde ser adaptada. As originais estão em <a href="#${t.id}/recursos">Recursos</a>.</p>`;
+      return `<ol class="list">${ps.map((p, i) => {
+        const n = p.questoes.length, multipla = p.tipo === "multipla";
+        const feitas = multipla ? 0 : p.questoes.filter((q, k) => saved[`p:${p.id}:${k}`]).length;
+        const u = multipla ? (saved["p:" + p.id] ? `${ultimo("p:" + p.id, n)} certas` : "") : feitas ? `${feitas} de ${n} ${plural(n, "respondida", "respondidas")}` : "";
+        const info = `${n} ${plural(n, multipla ? "pergunta" : "questão", multipla ? "perguntas" : "questões")}, ${multipla ? "com correção" : "com roteiro"}`;
+        return `<li class="trow${u ? " is-done" : ""}"><span class="num" aria-hidden="true">${i + 1}</span>
+          <div><a class="chip" href="#${t.id}/provas/${esc(p.id)}">${esc(p.univ)} ${esc(p.codigo)}: ${esc(p.titulo)}</a><p class="sum">${esc(p.disciplina)}. ${info}.</p></div>
+          <div class="mini"><span class="count">${u}</span></div></li>`;
+      }).join("")}</ol>`;
+    });
+  }
+
+  function recursos(t) {
+    const nome = t.curto || t.nome, por = new Map();
+    for (const x of naOrdem(t)) for (const f of x.fontes) {
+      const k = (f.t + "|" + (f.a || "")).toLowerCase();
+      if (!por.has(k)) por.set(k, { f, em: [] });
+      por.get(k).em.push(x);
+    }
+    const grupos = Object.groupBy([...por.values()], r => GRUPO[r.f.tipo] || "Outros");
+    const temPt = [...por.values()].some(r => r.f.pt || r.f.lingua === "pt");
+    document.title = "Recursos · " + nome + " · Curriculum";
+    view.innerHTML = `${back("#" + t.id, t.nome)}
+      <div class="head"><h1>Recursos de ${esc(nome)}</h1>
+      <p class="lede">Todos os livros, aulas e textos dos tópicos desta trilha, sem repetição, com os tópicos em que aparecem.</p>
+      <div class="filtros"><label class="faz"><input type="checkbox" id="f-livre">Só os grátis</label>${temPt ? '<label class="faz"><input type="checkbox" id="f-pt">Só em português</label>' : ""}</div>
+      <p class="ctx" id="f-conta"></p>
+      <ul class="atalhos" id="atalhos" aria-label="Ir para um grupo"></ul></div>
+      <p class="note" id="f-vazio" hidden>Nenhum recurso com esses filtros. <button type="button" class="ir" id="f-limpar">Limpar os filtros</button></p>
+      ${[...new Set([...Object.values(GRUPO), "Outros"])].filter(g => grupos[g]).map((g, k) => `<section class="grupo" id="g-${k}" data-nome="${g}"><div class="sec"><h2>${g}</h2></div>
+        <ul class="fontes">${grupos[g].map(r => fonteHtml(r.f, `<p class="fn">Em: ${lista(r.em.map(x => `<a href="#${x.id}">${esc(x.titulo)}</a>`))}</p>`, true)).join("")}</ul></section>`).join("")}
+      <section class="grupo" id="g-provas" data-nome="Provas no site original" hidden></section>`;
+    wireCovers();
+    const el = id => document.getElementById(id);
+    const marcado = id => !!el(id)?.checked;
+    const filtrar = anunciar => {
+      const livre = marcado("f-livre"), pt = marcado("f-pt");
+      let n = 0;
+      view.querySelectorAll(".fonte").forEach(li => { li.hidden = (livre && !("livre" in li.dataset)) || (pt && !("pt" in li.dataset)); if (!li.hidden) n++; });
+      const vis = [];
+      view.querySelectorAll(".grupo").forEach(g => {
+        if (!g.childElementCount) return; // provas ainda não carregadas
+        g.hidden = !g.querySelector(".fonte:not([hidden])");
+        if (!g.hidden) vis.push(g);
+      });
+      el("atalhos").innerHTML = vis.length > 1 ? vis.map(g => `<li><button type="button" class="ir" data-ir="${g.id}">${esc(g.dataset.nome)} (${g.querySelectorAll(".fonte:not([hidden])").length})</button></li>`).join("") : "";
+      el("f-conta").textContent = `${n} ${plural(n, "recurso", "recursos")}`;
+      el("f-vazio").hidden = n > 0;
+      if (anunciar) status.textContent = el("f-conta").textContent;
+    };
+    el("f-livre").addEventListener("change", () => filtrar(true));
+    el("f-pt")?.addEventListener("change", () => filtrar(true));
+    el("f-limpar").addEventListener("click", () => { el("f-livre").checked = false; if (el("f-pt")) el("f-pt").checked = false; filtrar(true); el("f-livre").focus(); });
+    filtrar();
+    // Provas que não puderam ser adaptadas entram aqui, como link para o original.
+    ler("provas", t.id).then(d => {
+      const g = el("g-provas"), ps = (d || []).filter(p => p.tipo === "link");
+      if (!g || !ps.length) return;
+      g.innerHTML = `<div class="sec"><h2>Provas no site original</h2></div><p class="hint">Não puderam ser adaptadas; abrem no site da universidade.</p>
+        <ul class="fontes">${ps.map(p => fonteHtml({ t: `${p.univ} ${p.codigo}: ${p.titulo}`, a: p.disciplina, url: p.original, livre: true }, p.topicos?.length ? `<p class="fn">Em: ${lista(p.topicos.filter(topicoDe).map(id => `<a href="#${id}">${esc(topicoDe(id).titulo)}</a>`))}</p>` : "", true)).join("")}</ul>`;
+      wireCovers();
+      filtrar();
+    }, () => {});
+  }
 
   function topico(t, x) {
     document.title = x.titulo + " · Curriculum";
@@ -393,6 +628,9 @@ footer p{margin:0;max-width:62ch}
         <h1>${esc(x.titulo)}</h1>
         <p class="lede">${esc(x.resumo)}</p>
         <p class="ctx">${esc(where)}</p>
+        ${ligaHtml(t, x)}
+        <p class="ctx" id="provas-topico" data-topico="${x.id}" hidden></p>
+        <p class="ctx" id="quiz-topo" data-topico="${x.id}" hidden></p>
         ${meter("m-" + x.id, stepsDone(x), n, "Progresso em " + x.titulo, plural(n, "passo", "passos"))}
         <div class="fazw"${isDone(x) ? " hidden" : ""}><label class="faz"><input type="checkbox" id="faz" aria-describedby="faz-dica"${fazendo(x) ? " checked" : ""}>Em progresso</label>
         <p class="hint" id="faz-dica">Fica no lugar do próximo tópico na página inicial e no planejamento. Marcar um passo já põe o tópico em progresso.</p></div>
@@ -400,13 +638,21 @@ footer p{margin:0;max-width:62ch}
       <div class="sec"><h2>O que aprender</h2><span class="count">Marque cada passo ao terminar</span></div>
       <ol class="steps">${steps(x).map((s, k) => stepHtml(s, k, ns && ns.id)).join("")}</ol>
       <div class="sec"><h2>Fontes</h2></div>
-      <ul class="fontes" aria-label="Fontes de ${esc(x.titulo)}">${x.fontes.map(fonteHtml).join("")}</ul>
+      <ul class="fontes" aria-label="Fontes de ${esc(x.titulo)}">${x.fontes.map(f => fonteHtml(f)).join("")}</ul>
+      <div class="rev" id="revisao"></div>
       <nav class="pager" aria-label="Outros tópicos">
         ${prev ? `<a href="#${prev.id}"><span class="dir">Tópico anterior</span>${esc(prev.titulo)}</a>` : "<span></span>"}
         ${next ? `<a class="nx" href="#${next.id}"><span class="dir">Tópico seguinte</span>${esc(next.titulo)}</a>` : ""}
       </nav>
       ${noSave()}`;
     wireCovers();
+    preencher("revisao", "revisao", t.id, d => d?.[x.id] ? revisaoHtml(x, d[x.id]) : "");
+    ler("provas", t.id).then(d => {
+      const ps = (d || []).filter(p => p.tipo !== "link" && p.topicos?.includes(x.id)), el = document.getElementById("provas-topico");
+      if (!ps.length || el?.dataset.topico !== x.id) return;
+      el.innerHTML = `${ps.length === 1 ? "Prova" : "Provas"} sobre este tópico: ${lista(ps.map(p => `<a href="#${t.id}/provas/${esc(p.id)}">${esc(p.univ)} ${esc(p.codigo)}: ${esc(p.titulo)}</a>`))}`;
+      el.hidden = false;
+    }, () => {});
     view.querySelectorAll("input[data-step]").forEach(box => box.addEventListener("change", () => toggle(x, box)));
     const faz = document.getElementById("faz");
     faz.addEventListener("change", () => {
@@ -414,6 +660,16 @@ footer p{margin:0;max-width:62ch}
       salvar();
       status.textContent = `${x.titulo} ${faz.checked ? "está" : "não está mais"} em progresso.`;
     });
+  }
+
+  // Tópicos de qualquer trilha de que este depende (requer) ou que ajudam (recomenda).
+  function ligaHtml(t, x) {
+    const item = id => {
+      const y = topicoDe(id), ty = trilhaDe(id), nota = [ty !== t && (ty.curto || ty.nome), isDone(y) && "concluído"].filter(Boolean);
+      return `<a href="#${id}">${esc(y.titulo)}</a>${nota.length ? ` (${esc(nota.join(", "))})` : ""}`;
+    };
+    const linha = (rotulo, ids) => ids?.length ? `<p class="ctx">${rotulo}: ${new Intl.ListFormat("pt-BR").format(ids.map(item))}</p>` : "";
+    return linha("Requisitos", x.requer) + linha("Recomendados", x.recomenda);
   }
 
   function toggle(x, box) {
@@ -653,7 +909,7 @@ footer p{margin:0;max-width:62ch}
         <p class="hint">Ao entrar, o que já está marcado aqui é somado ao que está na conta. Se a conta já tiver um planejamento, ele substitui o deste navegador.</p>`;
     if (aviso) el.insertAdjacentHTML("beforeend", `<p class="note">${esc(aviso)}</p>`);
     status.textContent = aviso || (e.erro ? "Não foi possível abrir a conta." : "");
-    document.getElementById("tentar")?.addEventListener("click", abrirConta);
+    document.getElementById("tentar")?.addEventListener("click", () => location.reload()); // o navegador reaproveita o conta.js já carregado: só recarregar busca de novo
     document.getElementById("entrar")?.addEventListener("click", () => pronta.entrar().catch(x => {
       if (["auth/popup-closed-by-user", "auth/cancelled-popup-request"].includes(x.code)) return;
       console.error(x);
@@ -676,11 +932,13 @@ footer p{margin:0;max-width:62ch}
   }
 
   function pagina() {
-    const h = decodeURIComponent(location.hash.slice(1));
-    const t = T.find(x => x.id === h);
+    const h = decodeURIComponent(location.hash.slice(1)), [raiz, sub, pid] = h.split("/");
+    const t = T.find(x => x.id === raiz);
     if (h === "plano") planejamento();
     else if (h === "conta") paginaConta();
-    else if (t) trilha(t);
+    else if (t && sub === "provas") provas(t, pid);
+    else if (t && sub === "recursos") recursos(t);
+    else if (t && !sub) trilha(t);
     else {
       const owner = T.find(x => x.topicos.some(y => y.id === h));
       if (owner) topico(owner, owner.topicos.find(y => y.id === h));
@@ -689,7 +947,7 @@ footer p{margin:0;max-width:62ch}
     for (const a of document.querySelectorAll(".nav a")) {
       const alvo = a.hash.slice(1);
       if (alvo === h) a.setAttribute("aria-current", "page");
-      else if (!alvo && trilhaDe(h)) a.setAttribute("aria-current", "true");
+      else if (!alvo && trilhaDe(raiz)) a.setAttribute("aria-current", "true");
       else a.removeAttribute("aria-current");
     }
   }
@@ -698,7 +956,7 @@ footer p{margin:0;max-width:62ch}
 
   // Redesenha sem tirar o leitor do lugar, quando chegam marcações de outro aparelho ou o dia vira.
   function redesenhar() {
-    if (location.hash === "#conta") return;
+    if (location.hash === "#conta" || view.querySelector("form.quiz.feito, form.quiz:not(.feito) input:checked")) return;
     const { id, dataset } = document.activeElement, passo = dataset.step, aberto = document.getElementById("editar")?.open;
     pagina();
     if (aberto) document.getElementById("editar").open = true;
@@ -713,6 +971,21 @@ footer p{margin:0;max-width:62ch}
   });
 
   document.querySelector(".skip").addEventListener("click", e => { e.preventDefault(); main.focus(); });
+  // Botões que levam a outro ponto da página: um link #id trocaria a rota.
+  view.addEventListener("click", e => {
+    const b = e.target.closest("[data-ir]"), alvo = b && document.getElementById(b.dataset.ir);
+    if (!alvo) return;
+    alvo.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    if (!alvo.hasAttribute("tabindex")) alvo.tabIndex = -1;
+    alvo.focus({ preventScroll: true });
+  });
+  // Questão dissertativa marcada como respondida.
+  view.addEventListener("change", e => {
+    const k = e.target.dataset.feita;
+    if (!k) return;
+    if (e.target.checked) saved[k] = true; else delete saved[k];
+    salvar();
+  });
   window.addEventListener("hashchange", () => { route(); main.focus({ preventScroll: true }); });
   // Outra aba deste navegador mudou os dados. Entrar e sair recarregam, para nenhuma aba ficar com dados de outra conta.
   window.addEventListener("storage", e => {

@@ -1,0 +1,1218 @@
+[
+ {
+  "id": "mit-6042-2008-final",
+  "univ": "MIT",
+  "codigo": "6.042J/18.062J",
+  "disciplina": "Matemática para ciência da computação",
+  "titulo": "prova final, dezembro de 2008",
+  "original": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_final_2008/",
+  "solucoes": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_fnl_2008_sol/",
+  "curso": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Tom Leighton e Marten van Dijk, 6.042J/18.062J Mathematics for Computer Science, MIT OpenCourseWare (prova de 2008 publicada no curso do outono de 2010). Traduzida e adaptada para múltipla escolha, com nomes e histórias trocados.",
+  "topicos": [
+   "cc-discreta"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "origem": "1(a)",
+    "q": "Uma prova tem 36 questões de verdadeiro ou falso de 1 ponto, uma questão de indução de 15 pontos e uma questão grande de 49 pontos. Cada ponto das V/F é dado com probabilidade 1/2, por cara ou coroa. A indução é corrigida por Ana com probabilidade 1/3 (ela dá 0 com probabilidade 2/5 e 15 com probabilidade 3/5) ou por Bruno com probabilidade 2/3 (ele sorteia uniformemente um inteiro de 0 a 15). A questão grande vale 49 − R₁·R₂, onde R₁ e R₂ são dois dados justos de 7 faces (1 a 7). Tudo é independente. Qual é a nota esperada?",
+    "opcoes": [
+     "59",
+     "62,75",
+     "59,25",
+     "67"
+    ],
+    "certa": 0,
+    "explica": "Por linearidade, some as esperanças. V/F: 36·½ = 18. Indução: Ana dá em média 15·3/5 = 9 e Bruno 15/2 = 7,5, logo ⅓·9 + ⅔·7,5 = 8. Questão grande: os dados são independentes, então E[R₁R₂] = E[R₁]·E[R₂] = 4·4 = 16 e a média é 49 − 16 = 33. Total 18 + 8 + 33 = 59. 67 vem de somar 4 + 4 em vez de multiplicar. 62,75 usa a média 3,5 de um dado de 6 faces. 59,25 faz a média simples dos dois corretores e ignora os pesos ⅓ e ⅔."
+   },
+   {
+    "origem": "1(b)",
+    "q": "Na mesma prova, qual é a variância da nota nas 36 questões de verdadeiro ou falso (cada ponto dado de forma independente com probabilidade 1/2)?",
+    "opcoes": [
+     "3",
+     "324",
+     "18",
+     "9"
+    ],
+    "certa": 3,
+    "explica": "A nota é soma de 36 variáveis de Bernoulli(½) independentes, e variâncias de independentes se somam: 36·½·½ = 9. 18 é a média, não a variância. 3 é o desvio padrão. 324 trata a nota como 36 vezes uma única moeda, Var(36X) = 36²·¼, o que só valeria se todos os pontos fossem a mesma moeda."
+   },
+   {
+    "origem": "1(e)",
+    "q": "Use a desigualdade de Chebyshev para limitar a probabilidade de a nota nas 36 questões V/F ser pelo menos 24. Qual é a cota?",
+    "opcoes": [
+     "3/4",
+     "1/4",
+     "1/12",
+     "1/36"
+    ],
+    "certa": 1,
+    "explica": "A média é 18 e a variância 9. Nota ≥ 24 implica |C − 18| ≥ 6, logo P ≤ Var/6² = 9/36 = 1/4. 3/4 é a cota de Markov, 18/24, mais fraca. 1/12 põe o desvio padrão 3 no lugar da variância. 1/36 esquece a variância no numerador."
+   },
+   {
+    "origem": "2(a)",
+    "q": "Numa população de cães de pastoreio, 1/3 gostam de pastorear, 2/3 pastoreiam bem, e metade dos que gostam pastoreiam bem. Escolhido um cão ao acaso, qual é a probabilidade de ele gostar de pastorear, dado que pastoreia bem?",
+    "opcoes": [
+     "0,5",
+     "≈ 0,333",
+     "≈ 0,111",
+     "0,25"
+    ],
+    "certa": 3,
+    "explica": "Pela regra de Bayes, P(gosta | bem) = P(bem | gosta)·P(gosta)/P(bem) = (½·⅓)/(⅔) = 1/4. 0,5 = 1/2 é a condicional invertida, P(bem | gosta). 0,333 = 1/3 é a probabilidade a priori de gostar. 0,111 = 1/9 multiplica 1/6 por P(bem) em vez de dividir."
+   },
+   {
+    "origem": "2(b)",
+    "q": "Na mesma população, um cão leva em média 7 ovelhas por dia. Um cão que gosta de pastorear mas não pastoreia bem leva em média 1 ovelha por dia. Um cão que não gosta não leva nenhuma, pastoreie bem ou não. Quantas ovelhas por dia leva, em média, um cão que pastoreia bem?",
+    "opcoes": [
+     "7,00",
+     "10,5",
+     "≈ 6,83",
+     "10,25"
+    ],
+    "certa": 3,
+    "explica": "Pela esperança total sobre três casos (pastoreia bem; não pastoreia bem e gosta; não pastoreia bem e não gosta): 7 = E[W | bem]·⅔ + 1·P(não bem e gosta) + 0. P(não bem e gosta) = (1 − ½)·⅓ = 1/6. Então E[W | bem] = (7 − 1/6)·3/2 = 41/4. 10,5 (21/2) esquece a parcela 1/6. 6,83 (41/6) esquece de dividir por P(bem) = ⅔. 7,00 é a média de todos os cães."
+   },
+   {
+    "origem": "5(a)",
+    "q": "Um grafo simples não dirigido G tem 2n vértices (n ≥ 3) formando dois ciclos disjuntos de n arestas cada. Sorteia-se uniformemente um par de vértices distintos que não são adjacentes e acrescenta-se a aresta entre eles. Qual é a probabilidade de o novo grafo ser conexo?",
+    "opcoes": [
+     "1/2",
+     "n²/(4n² − 6n)",
+     "n/(2n − 1)",
+     "n/(2n − 3)"
+    ],
+    "certa": 3,
+    "explica": "O grafo fica conexo exatamente quando os dois vértices estão em ciclos diferentes: n·n pares. Pares não adjacentes: C(2n, 2) − 2n = 2n² − 3n. Probabilidade n²/(2n² − 3n) = n/(2n − 3). n/(2n − 1) esquece de tirar os 2n pares que já são arestas. n²/(4n² − 6n) conta pares ordenados só no denominador. 1/2 supõe, sem contar, que metade dos pares cruza."
+   },
+   {
+    "origem": "6",
+    "q": "Um curso tem 100 exercícios. O tempo Tᵢ, em dias, para resolver o exercício i é uma variável aleatória com 0 ≤ Tᵢ ≤ 1 e E[Tᵢ] = 0,3, e os Tᵢ são mutuamente independentes. Seja T = Σ Tᵢ. Qual é a melhor cota que a desigualdade de Chernoff dá para P(T ≥ 30e)?",
+    "opcoes": [
+     "1/e",
+     "e^(−30e)",
+     "e^(−30)",
+     "e^(−60)"
+    ],
+    "certa": 2,
+    "explica": "E[T] = 30. A cota de Chernoff do MCS diz P(T ≥ c·E[T]) ≤ e^(−β(c)·E[T]), com β(c) = c·ln c − c + 1. Com c = e, β(e) = e − e + 1 = 1, e a cota é e^(−30). 1/e é a cota de Markov, 30/(30e), fraca demais. e^(−30e) e e^(−60) erram o valor de β(c)."
+   },
+   {
+    "origem": "7(d)",
+    "q": "Uma espécie tem três formas, A, B e C. Todo ano cada indivíduo se divide em dois: A vira A + B, B vira A + C e C vira A + B. No ano 0 há um único indivíduo, da forma A. Seja Bₙ o número de indivíduos da forma B no ano n. Qual é a forma fechada de Bₙ?",
+    "opcoes": [
+     "(2ⁿ + (−1)ⁿ)/3",
+     "(2ⁿ⁺¹ − 2·(−1)ⁿ)/3",
+     "(2ⁿ − (−1)ⁿ)/3",
+     "2ⁿ⁻¹"
+    ],
+    "certa": 2,
+    "explica": "Um B nasce de um A ou de um C, então Bₙ = Aₙ₋₁ + Cₙ₋₁ = Tₙ₋₁ − Bₙ₋₁, onde Tₙ = 2ⁿ é a população total, que dobra todo ano. Isso dá Bₙ + Bₙ₋₁ = 2ⁿ⁻¹. Solução particular 2ⁿ/3, homogênea k·(−1)ⁿ; B₀ = 0 dá k = −1/3. Confere: B₁ = 1, B₂ = 1, B₃ = 3. (2ⁿ + (−1)ⁿ)/3 erra o sinal e dá B₀ = 2/3. 2ⁿ⁻¹ dá B₂ = 2. (2ⁿ⁺¹ − 2·(−1)ⁿ)/3 vem de usar Bₙ + Bₙ₋₁ = 2ⁿ em vez de 2ⁿ⁻¹, e dá B₁ = 2."
+   },
+   {
+    "origem": "8",
+    "q": "Para funções f, g dos naturais nos reais positivos, qual destas combinações de propriedades é impossível?",
+    "opcoes": [
+     "f = Ω(g) e f = ω(g), mas f não é O(g)",
+     "f = O(g), mas f não é Θ(g), nem o(g), nem Ω(g)",
+     "f = o(g), mas f não é O(g)",
+     "f não é O(g) nem Ω(g)"
+    ],
+    "certa": 2,
+    "explica": "f = o(g) implica f = O(g), então a primeira é impossível. As outras existem. f(n) = n² para n par e 1 para n ímpar, com g(n) = n², é O(g) sem ser Ω(g) nem o(g). Se f vale n² nos ímpares e 1 nos pares, e g faz o contrário, f não é O(g) nem Ω(g). f = n² e g = n dá Ω, ω e não O."
+   },
+   {
+    "origem": "10",
+    "q": "Um trilho tem 9 peças numeradas. Um disco central cobre 5 peças consecutivas e pode deslizar uma posição para a esquerda ou para a direita, ou girar 180°, o que inverte a ordem das 5 peças cobertas. Partindo de 2 1 3 4 5 6 7 8 9, por que é impossível chegar a 1 2 3 4 5 6 7 8 9?",
+    "opcoes": [
+     "Cada movimento muda o número de inversões em exatamente 1",
+     "A peça do meio do disco nunca sai do lugar, então as peças 1 e 2 nunca podem trocar de ordem",
+     "O giro preserva o número exato de inversões, que fica sempre igual a 1",
+     "Cada giro troca 10 pares, um número par: a paridade das inversões não muda, começa ímpar e o alvo tem 0"
+    ],
+    "certa": 3,
+    "explica": "Deslizar o disco não muda a ordem das peças. Girar inverte 5 peças: cada um dos C(5, 2) = 10 pares entre elas troca de ordem, então se x desses pares estavam invertidos passam a ser 10 − x, com a mesma paridade de x. O número de inversões fica sempre ímpar, e o estado final tem 0. A solução oficial fala em seis pares, número da versão de 4 peças; com 5 peças são 10, e o argumento vale do mesmo jeito porque 10 também é par. Deslizar não muda as inversões, o giro pode mudar o número em mais de 1, e o disco desliza, então a peça do meio muda."
+   }
+  ]
+ },
+ {
+  "id": "mit-6006-2020-quiz1",
+  "univ": "MIT",
+  "codigo": "6.006",
+  "disciplina": "Introdução a algoritmos",
+  "titulo": "quiz 1, primavera de 2020",
+  "original": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_q1/",
+  "solucoes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_q1_sol/",
+  "curso": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Erik Demaine, Jason Ku e Justin Solomon, 6.006 Introduction to Algorithms, primavera de 2020, MIT OpenCourseWare. Traduzido e adaptado para múltipla escolha, com nomes e histórias trocados.",
+  "topicos": [
+   "cc-algoritmos"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "origem": "2(a)",
+    "q": "Dado um vetor X de n inteiros positivos cujo máximo é k, a função abaixo devolve o valor mais frequente. O dicionário é uma tabela de dispersão com função escolhida ao acaso de uma família universal.\n\nH = {}\npara x em X: H[x] = 0\nmelhor = X[0]\npara x em X:\n    H[x] += 1\n    se H[x] > H[melhor]: melhor = x\ndevolva melhor\n\nQuais são os tempos de pior caso e esperado?",
+    "opcoes": [
+     "Pior caso O(n²), esperado O(n)",
+     "Pior caso O(n log n), esperado O(n)",
+     "Pior caso O(n), esperado O(n)",
+     "Pior caso O(n + k), esperado O(n + k)"
+    ],
+    "certa": 0,
+    "explica": "Cada operação na tabela de dispersão custa O(1) esperado, mas O(n) no pior caso, quando todas as chaves colidem. São O(n) operações: O(n) esperado e O(n²) no pior caso. O valor de k não entra, porque nada é alocado em função dele. A solução oficial aponta como erro comum chamar isso de tempo amortizado."
+   },
+   {
+    "origem": "2(b)",
+    "q": "Agora a mesma tarefa com um vetor de contadores:\n\nA = vetor de k + 1 zeros\nmelhor = X[0]\npara x em X:\n    A[x] += 1\n    se A[x] > A[melhor]: melhor = x\ndevolva melhor\n\nQuais são os tempos de pior caso e esperado?",
+    "opcoes": [
+     "Pior caso e esperado O(n)",
+     "Pior caso O(n²), esperado O(n + k)",
+     "Pior caso O(n·k), esperado O(n + k)",
+     "Pior caso e esperado O(n + k)"
+    ],
+    "certa": 3,
+    "explica": "Criar o vetor custa O(k) e a passada sobre X custa O(n), sem nada aleatório: O(n + k) no pior caso e na média. Dizer O(n) ignora a inicialização, que domina quando k é muito maior que n. Não há colisões nem laço aninhado, então O(n²) e O(n·k) não têm de onde vir."
+   },
+   {
+    "origem": "3(b)",
+    "q": "O vetor [A, B, C, D, E, F, G, H, I, J] representa um heap binário de mínimo com 10 itens de chaves inteiras distintas, na ordem usual (A é a raiz, os filhos do índice i ficam em 2i + 1 e 2i + 2). Em quais posições pode estar o item com a terceira menor chave?",
+    "opcoes": [
+     "Somente D, E, F ou G",
+     "B, C, D, E, F ou G",
+     "Somente B ou C",
+     "Qualquer posição de B a J"
+    ],
+    "certa": 1,
+    "explica": "Num heap de mínimo cada ancestral tem chave menor. O terceiro menor tem no máximo 2 itens menores, então tem no máximo 2 ancestrais e fica nos níveis 1 ou 2: índices 1 a 6, de B a G. Pode estar no nível 2 se a cadeia raiz, filho, neto for crescente. A solução oficial aponta como erro comum achar que ele tem de estar em B ou C."
+   },
+   {
+    "origem": "3(c)",
+    "q": "No mesmo heap de mínimo [A, B, C, D, E, F, G, H, I, J], em quais posições pode estar o item de maior chave?",
+    "opcoes": [
+     "F, G, H, I ou J",
+     "Somente J",
+     "Somente H, I ou J",
+     "E, F, G, H, I ou J"
+    ],
+    "certa": 0,
+    "explica": "Um nó com filho tem chave menor que a do filho, então o máximo é uma folha. Com 10 itens, as folhas são os índices 5 a 9, de F a J. E (índice 4) tem J como filho, então não é folha. Restringir ao último nível é o erro comum citado na solução: qualquer folha serve."
+   },
+   {
+    "origem": "4(a)",
+    "q": "Um heap de máximo tem a árvore implícita com 93 na raiz, 85 e 38 no segundo nível, 23, 63, 11 e 13 no terceiro, e 17 como filho esquerdo de 23. Sua representação em vetor é [93, 85, 38, 23, 63, 11, 13, 17]. Como fica o vetor depois de remover o máximo?",
+    "opcoes": [
+     "[85, 38, 23, 63, 11, 13, 17]",
+     "[85, 63, 38, 23, 17, 11, 13]",
+     "[85, 23, 38, 17, 63, 11, 13]",
+     "[85, 63, 38, 23, 17, 11, 13, 93]"
+    ],
+    "certa": 1,
+    "explica": "Troca-se a raiz com a última folha (17), remove-se o 93 e desce-se o 17, sempre trocando com o maior filho: 17 troca com 85 (filhos 85 e 38), depois com 63 (filhos 23 e 63). Resultado [85, 63, 38, 23, 17, 11, 13]. Trocar com o menor filho dá [85, 23, 38, 17, 63, 11, 13], que nem é heap (23 < 63). Deslocar o vetor para a esquerda confunde a ordem do heap com a ordem do vetor. Deixar o 93 no fim do vetor, como faz o heap sort, não o remove do heap."
+   },
+   {
+    "origem": "5(a)",
+    "q": "n calouros precisam ser ordenados pelo número de amigos que cada um tem entre os outros n − 1 calouros, e esse número se calcula em O(1) por aluno. Qual é o algoritmo mais eficiente?",
+    "opcoes": [
+     "Merge sort, O(n log n), pois é o limite inferior de qualquer ordenação",
+     "Heap sort, O(n log n)",
+     "Ordenação por inserção, O(n²)",
+     "Ordenação por contagem (ou radix), O(n) no pior caso"
+    ],
+    "certa": 3,
+    "explica": "As chaves são inteiros de 0 a n − 1, então a ordenação por contagem leva O(n). Calcular as chaves já custa Ω(n), logo é ótimo. O limite Ω(n log n) vale só para ordenação por comparação."
+   },
+   {
+    "origem": "5(b)",
+    "q": "Agora os calouros devem ser ordenados pelo peso dos livros. Não é possível medir pesos, mas uma balança diz em O(1) se um conjunto de livros pesa mais, menos ou o mesmo que outro. Qual é o melhor tempo possível?",
+    "opcoes": [
+     "Θ(n²), porque cada par de alunos precisa ser pesado na balança",
+     "O(n), com ordenação por contagem, usando a balança para achar cada peso",
+     "Θ(n log n), com merge sort: cada pesagem é uma comparação",
+     "O(n), com radix sort, comparando os pesos dígito a dígito na balança"
+    ],
+    "certa": 2,
+    "explica": "Cada pesagem tem 3 resultados possíveis, então é uma comparação e a árvore de decisão dá Ω(n log n). Merge sort usando a balança para comparar atinge O(n log n). Não há chaves inteiras para contagem ou radix, e não é preciso comparar todos os pares."
+   },
+   {
+    "origem": "5(c)",
+    "q": "Agora a ordem é por coragem, que não pode ser medida. Mas, para qualquer conjunto de alunos, um teste aponta em O(1) o mais corajoso do conjunto. Qual é o melhor tempo?",
+    "opcoes": [
+     "Θ(n²): é preciso comparar todos os pares de alunos",
+     "O(n): pegar o mais corajoso dos que restam, n vezes",
+     "Θ(n log n), por ser ordenação por comparação",
+     "O(n), com ordenação por contagem da coragem"
+    ],
+    "certa": 1,
+    "explica": "Cada consulta escolhe o máximo de um conjunto inteiro em O(1), então n consultas ordenam em O(n). O limite Ω(n log n) vale para comparações de pares com número constante de resultados; esta consulta tem até n resultados. A solução oficial cita o argumento do limite inferior como erro comum. Não há valor numérico para contar."
+   },
+   {
+    "origem": "5(d)",
+    "q": "Por fim, a ordem é pelo número de ancestrais com uma certa característica dentro das 3⌈log n⌉ + 4 gerações anteriores (todo mundo tem dois pais). Esse número se calcula em O(1). Qual ordenação é a mais eficiente, e por quê?",
+    "opcoes": [
+     "Ordenação por contagem em O(n): 2^(3⌈log n⌉+4) é O(n)",
+     "Merge sort em Θ(n log n): o número pode ser exponencial em n",
+     "Ordenação por contagem em O(n): o número é no máximo 3⌈log n⌉ + 4",
+     "Radix sort em O(n): o número é inteiro e O(n³)"
+    ],
+    "certa": 3,
+    "explica": "Na geração i há até 2ⁱ ancestrais, e a soma até 3⌈log n⌉ + 4 fica abaixo de 2^(3⌈log n⌉+5) ≤ 2^(3 log n + 8) = 256·n³. Chaves inteiras até O(n³) se ordenam com radix sort em base n, em 3 dígitos, O(n). As duas opções de contagem são os erros comuns listados na solução: contar gerações em vez de ancestrais, e achar que 2^(3⌈log n⌉+4) é O(n)."
+   },
+   {
+    "origem": "6",
+    "q": "Dados três vetores A, B e C com n inteiros cada (sem limite no tamanho dos inteiros), quer-se saber se existem a ∈ A, b ∈ B e c ∈ C com a + b + c = 0. Qual destes algoritmos resolve em O(n²)?",
+    "opcoes": [
+     "Guardar as somas a + b numa tabela de dispersão e procurar −c: O(n²) esperado",
+     "Ordenar A e, para cada par (b, c), buscar −(b + c) em A por busca binária",
+     "Testar todos os trios (a, b, c), parando no primeiro que somar zero",
+     "Ordenar as n² somas com radix sort e buscar −c: O(n²) no pior caso"
+    ],
+    "certa": 0,
+    "explica": "São n² inserções e n buscas na tabela, O(n²) esperado. Radix sort não serve porque os inteiros não têm limite, e a solução oficial cita isso como erro comum. Testar todos os trios custa Θ(n³). A busca binária para cada par custa O(n² log n). A solução também dá uma versão O(n²) no pior caso: ordenar A e B e, para cada c, varrer os dois com dois ponteiros."
+   },
+   {
+    "origem": "7",
+    "q": "Numa árvore AVL de sequência com n nós, cada nó guarda pai, filhos e o tamanho da sua subárvore. Dado um ponteiro para um nó v, como achar em O(log n) o índice de v (contando de 0) na ordem simétrica?",
+    "opcoes": [
+     "Descer da raiz comparando a chave de v com a de cada nó, como numa árvore de busca",
+     "Percorrer a árvore em ordem simétrica a partir da raiz, contando os nós até encontrar v",
+     "Somar o tamanho da esquerda de v e, ao subir de filho direito, 1 + a esquerda do pai",
+     "Subir de v até a raiz, somando o tamanho da subárvore esquerda de cada um dos ancestrais"
+    ],
+    "certa": 2,
+    "explica": "Os nós antes de v são os da sua subárvore esquerda e, para cada ancestral do qual v está à direita, esse ancestral e a subárvore esquerda dele. Subir custa a altura, O(log n). Percorrer em ordem custa O(n). Uma árvore de sequência é ordenada por posição, não por chave. Somar a subárvore esquerda de todo ancestral conta também nós que vêm depois de v."
+   }
+  ]
+ },
+ {
+  "id": "mit-6004-2009-quiz4",
+  "univ": "MIT",
+  "codigo": "6.004",
+  "disciplina": "Estruturas de computação",
+  "titulo": "quiz 4, primavera de 2009",
+  "original": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/resources/mit6_004s09_quiz04_sol/",
+  "solucoes": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/resources/mit6_004s09_quiz04_sol/",
+  "curso": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Steve Ward e equipe, 6.004 Computation Structures, primavera de 2009, MIT OpenCourseWare. Traduzido e adaptado para múltipla escolha.",
+  "topicos": [
+   "cc-memoria"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "origem": "2(A)",
+    "q": "Uma cache C1 mapeada diretamente tem 8 linhas de uma palavra (4 bytes) e guarda instruções e dados. Cada programa abaixo começa no endereço 0 com uma instrução de inicialização e depois roda um laço de 100 iterações; as instruções têm 4 bytes, então o laço ocupa as palavras 1, 2, 3...\nP0: laço = carregar a palavra no endereço 1024, decrementar, desviar (3 instruções).\nP1: igual a P0, mas carrega o endereço 1028.\nP3: laço = carregar 1028, 1032 e 1036, decrementar, desviar (5 instruções).\nP4: laço = carregar 1028, 1032, 1036 e 1040, decrementar, desviar (6 instruções).\nQual programa tem a maior taxa de acerto em C1?",
+    "opcoes": [
+     "P0 (dado em 1024)",
+     "P3 (dados de 1028 a 1036)",
+     "P4 (dados de 1028 a 1040)",
+     "P1 (dado em 1028)"
+    ],
+    "certa": 0,
+    "explica": "Na cache direta a linha é o endereço da palavra módulo 8. 1024 é a palavra 256, linha 0, que só conflita com a instrução de inicialização (palavra 0), executada uma vez; o laço (palavras 1 a 3) e o dado acertam quase sempre. Em P1, 1028 é a palavra 257, linha 1, a mesma da instrução de carga: as duas se expulsam a cada iteração. P3 e P4 têm mais conflitos desse tipo."
+   },
+   {
+    "origem": "2(B)",
+    "q": "Na mesma cache direta C1 de 8 palavras, qual é aproximadamente a taxa de acerto do programa P1 (laço: carregar 1028, decrementar, desviar, nas palavras 1 a 3)?",
+    "opcoes": [
+     "50%",
+     "25%",
+     "100%",
+     "75%"
+    ],
+    "certa": 0,
+    "explica": "Por iteração há 4 acessos: buscar a instrução de carga (palavra 1), ler o dado 1028 (palavra 257), buscar o decremento e buscar o desvio. As palavras 1 e 257 caem na linha 1 e se expulsam, então as duas erram; o decremento e o desvio acertam. 2 acertos em 4, 50%."
+   },
+   {
+    "origem": "2(C)",
+    "q": "Considere o programa P3 (laço de 5 instruções nas palavras 1 a 5, lendo os dados 1028, 1032 e 1036) e três caches de 8 linhas de uma palavra: C1 direta, C2 associativa de 2 vias (4 conjuntos de 2 linhas, LRU) e C3 totalmente associativa (LRU). Qual dá a maior taxa de acerto?",
+    "opcoes": [
+     "C3",
+     "C2",
+     "C1",
+     "As três empatam"
+    ],
+    "certa": 0,
+    "explica": "O laço toca 8 palavras distintas (5 instruções e 3 dados), que cabem exatamente nas 8 linhas da totalmente associativa: depois da primeira volta, tudo acerta. Em C1 as palavras 257, 258 e 259 disputam as linhas 1, 2 e 3 com as instruções. Em C2 o conjunto 1 recebe as palavras 1, 5 e 257, três palavras para duas vias, e com LRU elas se expulsam em ciclo."
+   },
+   {
+    "origem": "2(D)",
+    "q": "Agora o programa P4 (laço de 6 instruções nas palavras 1 a 6, lendo 1028, 1032, 1036 e 1040). Qual das caches C1 (direta), C2 (2 vias, LRU) ou C3 (totalmente associativa, LRU), todas com 8 linhas de uma palavra, tem taxa de acerto zero?",
+    "opcoes": [
+     "C3",
+     "Nenhuma",
+     "C1",
+     "C2"
+    ],
+    "certa": 0,
+    "explica": "O laço toca 10 palavras distintas em ciclo. Numa cache LRU totalmente associativa de 8 linhas, cada palavra é expulsa exatamente antes de ser usada de novo, então nada acerta. Na direta, algumas palavras (como a 6, na linha 6) não têm conflito e acertam. Esse é o caso clássico em que LRU totalmente associativa perde para a cache direta."
+   },
+   {
+    "origem": "3(A)",
+    "q": "Um sistema tem espaço virtual de 2³⁰ bytes, físico de 2²⁸ bytes, páginas de 2¹⁴ bytes e um mapa de páginas de um nível. Cada entrada guarda o número da página física e os bits de residente e de sujo. Qual é o tamanho total do mapa?",
+    "opcoes": [
+     "2¹⁶ entradas × 16 bits",
+     "2¹⁴ entradas × 16 bits",
+     "2¹⁶ entradas × 14 bits",
+     "2¹⁶ entradas × 18 bits"
+    ],
+    "certa": 0,
+    "explica": "Há uma entrada por página virtual: 2³⁰/2¹⁴ = 2¹⁶. O número da página física tem 28 − 14 = 14 bits, mais os 2 bits de controle, 16 bits por entrada: 2²⁰ bits. 14 bits esquece residente e sujo. 2¹⁴ entradas conta páginas físicas em vez de virtuais. 18 bits usa o número da página virtual (16 bits), que é o índice e não precisa ser guardado."
+   },
+   {
+    "origem": "3(B) e 3(C)",
+    "q": "No mesmo sistema, todo acesso passa primeiro pela MMU (5 ns) e depois por uma cache direta (5 ns); a RAM leva 40 ns. Quais são o tempo de acesso num acerto, numa falta, e o tempo médio com 90% de acertos?",
+    "opcoes": [
+     "5 ns, 40 ns e 8,5 ns",
+     "10, 50 e 14 ns",
+     "10 ns, 40 ns e 13 ns",
+     "5 ns, 45 ns e 9 ns"
+    ],
+    "certa": 1,
+    "explica": "Em série: acerto = tradução + cache = 10 ns; falta = tradução + cache + RAM = 50 ns. Média 0,9·10 + 0,1·50 = 14 ns. 5/45/9 são os números do projeto em que a MMU e a cache trabalham em paralelo. As outras esquecem de somar a MMU ou a consulta à cache na falta."
+   },
+   {
+    "origem": "3(E)",
+    "q": "Para consultar a cache ao mesmo tempo que a MMU, a cache precisa ser indexada só por bits do deslocamento dentro da página (14 bits). Mantendo 2¹⁴ palavras de 4 bytes, qual é o menor grau de associatividade K que permite isso, e qual o novo tempo médio com 90% de acertos?",
+    "opcoes": [
+     "K = 4; 9 ns",
+     "K = 4; 14 ns",
+     "K = 2; 9 ns",
+     "K = 16; 9 ns"
+    ],
+    "certa": 0,
+    "explica": "O deslocamento tem 14 bits; 2 deles escolhem o byte na palavra, sobram 12 para o índice, ou seja, no máximo 2¹² conjuntos. 2¹⁴ palavras em 2¹² conjuntos exige K = 4. Com tradução e cache em paralelo, acerto = 5 ns e falta = 5 + 40 = 45 ns; média 0,9·5 + 0,1·45 = 9 ns. K = 2 ainda precisa de 13 bits de índice. 14 ns é o tempo do projeto em série. K = 16 funciona, mas não é o mínimo."
+   },
+   {
+    "origem": "3(D)",
+    "q": "Nesse sistema a cache usa endereços físicos. Numa troca de contexto, o que o sistema operacional precisa fazer?",
+    "opcoes": [
+     "Invalidar a cache e carregar o mapa de páginas do novo contexto",
+     "Carregar o mapa e ler do disco as páginas do novo processo",
+     "Só carregar o mapa de páginas do novo contexto",
+     "Invalidar a cache, carregar o mapa e ler as páginas do disco"
+    ],
+    "certa": 2,
+    "explica": "A cache guarda endereços físicos, que continuam válidos para qualquer processo, então não precisa ser invalidada. O mapa de páginas define o espaço virtual e precisa ser trocado. As páginas do novo processo são trazidas sob demanda pelas faltas de página, não na troca de contexto."
+   },
+   {
+    "origem": "1(D)",
+    "q": "O que o uso de uma TLB (Translation Lookaside Buffer) faz?",
+    "opcoes": [
+     "Reduz o tempo médio de tradução de endereços",
+     "Impede a reentrada de tratadores de interrupção",
+     "Elimina a necessidade de tabela de páginas na memória",
+     "Reduz a taxa de acerto da cache de dados"
+    ],
+    "certa": 0,
+    "explica": "A TLB guarda traduções recentes de página virtual para física e evita consultar o mapa de páginas na maioria dos acessos. Ela não mexe na cache de dados nem nas interrupções, e o mapa completo continua na memória para as faltas da TLB."
+   }
+  ]
+ },
+ {
+  "id": "mit-6828-2012-quiz1",
+  "univ": "MIT",
+  "codigo": "6.828",
+  "disciplina": "Engenharia de sistemas operacionais",
+  "titulo": "quiz 1, outono de 2012",
+  "original": "https://ocw.mit.edu/courses/6-828-operating-system-engineering-fall-2012/resources/mit6_828f12_q12/",
+  "solucoes": "https://ocw.mit.edu/courses/6-828-operating-system-engineering-fall-2012/resources/mit6_828f12_q12_sol/",
+  "curso": "https://ocw.mit.edu/courses/6-828-operating-system-engineering-fall-2012/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Frans Kaashoek e equipe, 6.828 Operating System Engineering, outono de 2012, MIT OpenCourseWare. Traduzido e adaptado para múltipla escolha.",
+  "topicos": [
+   "cc-so",
+   "cc-concorrhw"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "origem": "1",
+    "q": "O shell do xv6 roda um comando assim:\n\nse fork() == 0: runcmd(parsecmd(buf))\nwait()\n\nO processo filho pode terminar antes de o pai chamar wait?",
+    "opcoes": [
+     "Sim: o escalonador pode rodar o filho primeiro, e ele termina antes do wait",
+     "Sim, mas só em máquinas com mais de um processador, onde os dois rodam juntos",
+     "Não: fork só retorna ao pai depois que o filho termina de executar o comando",
+     "Não: o pai sempre chega ao wait antes de o escalonador dar a vez ao filho"
+    ],
+    "certa": 0,
+    "explica": "Depois do fork pai e filho são processos prontos, e o escalonador escolhe qualquer um. Basta o filho rodar primeiro, mesmo com um único processador, para ele terminar antes do wait. fork não espera o filho."
+   },
+   {
+    "origem": "2",
+    "q": "Como o xv6 garante que wait funcione mesmo quando o filho já terminou antes de o pai chamar wait?",
+    "opcoes": [
+     "wait devolve erro e o shell tenta de novo em laço",
+     "O núcleo executa o filho de novo quando o pai chama wait",
+     "O filho fica zumbi até o pai chamar wait e recolhê-lo",
+     "Não garante: o pai fica bloqueado para sempre nesse caso"
+    ],
+    "certa": 2,
+    "explica": "Ao chamar exit, o processo vira zumbi: libera quase tudo, mas a entrada na tabela de processos fica até o pai chamar wait, que encontra o zumbi, recolhe o estado de saída e libera a entrada."
+   },
+   {
+    "origem": "3",
+    "q": "Uma tabela de dispersão com listas encadeadas ordenadas tem a função put abaixo, que percorre o balde e insere o novo nó antes do primeiro nó de chave maior:\n\nput(chave, valor):\n    p = &tabela[chave % NBALDES]; n = tabela[chave % NBALDES]\n    enquanto n != 0:\n        se n->chave > chave: insere(chave, valor, p, n); vá para fim\n        p = &n->prox; n = n->prox\n    insere(chave, valor, p, n)\n  fim:\n    devolva\n\nonde insere aloca um nó e, no fim, faz *p = novo. Com um único lock global, onde ficam acquire e release para que puts concorrentes funcionem?",
+    "opcoes": [
+     "acquire antes do laço e release depois de fim, antes do devolva",
+     "Nenhum: escrever um ponteiro é atômico no x86",
+     "Só em volta da atribuição *p = novo, dentro de insere",
+     "Só em volta da alocação do nó, que não é segura entre threads"
+    ],
+    "certa": 0,
+    "explica": "O percurso decide p e n, e a inserção usa essa decisão; tudo isso tem de ser atômico. Com o lock só na atribuição, duas threads podem escolher o mesmo p e uma sobrescreve a inserção da outra. A escrita de um ponteiro é atômica, mas a sequência ler-decidir-escrever não é."
+   },
+   {
+    "origem": "4",
+    "q": "Para evitar o lock, usa-se compare-and-swap: CAS(ptr, velho, novo) grava novo em *ptr só se *ptr == velho, de forma atômica, e devolve se gravou. Com o nó novo e já alocado e preenchido, o que fazer ao achar, no percurso do balde, a posição (p, n) onde e entra?",
+    "opcoes": [
+     "e->prox = n; repetir CAS(p, n, e) no mesmo p, sem reler, até dar certo",
+     "*p = e; depois CAS(&e->prox, 0, n) para ligar o resto da lista",
+     "e->prox = n; CAS(p, n, e); se falhar, refazer o percurso do início",
+     "e->prox = n; CAS(p, e, n); se falhar, refazer o percurso do início do balde"
+    ],
+    "certa": 2,
+    "explica": "O CAS só liga o nó se *p ainda aponta para n, isto é, se ninguém mexeu naquele ponto desde o percurso. Se falhar, outra thread inseriu ali e a posição certa pode ter mudado, então é preciso percorrer de novo. Gravar *p antes do CAS publica o nó sem proteção. CAS(p, e, n) tem os argumentos trocados. Repetir o mesmo CAS sem reler nunca terá sucesso se *p mudou."
+   },
+   {
+    "origem": "5",
+    "q": "Para qual carga a vazão do put sem lock cresce linearmente com o número de núcleos, enquanto a versão com lock global não cresce?",
+    "opcoes": [
+     "puts concorrentes sempre com a mesma chave",
+     "puts com chaves em baldes diferentes",
+     "qualquer carga, pois o CAS nunca falha",
+     "puts com chaves crescentes que caem todas no mesmo balde"
+    ],
+    "certa": 1,
+    "explica": "Em baldes diferentes os CAS tocam ponteiros diferentes e não competem, então os núcleos trabalham em paralelo; com o lock global eles se serializam. No mesmo balde os CAS competem e falham, e é preciso repetir."
+   },
+   {
+    "origem": "6 e 7",
+    "q": "Num sistema de arquivos com registro lógico, cada registro descreve uma operação em vez de guardar os setores modificados, e a recuperação refaz as operações do log. O sistema pode cair também durante a recuperação, que então roda de novo. Qual destes registros é recuperado corretamente?",
+    "opcoes": [
+     "'Apagar entrada de diretório' (i-número do pai, nome): a recuperação zera a entrada; refazer é idempotente",
+     "Nenhum, porque registros lógicos nunca são recuperáveis",
+     "'Criar arquivo' (i-número do pai, nome): a recuperação chama create de novo e sempre reaproveita o mesmo i-node",
+     "Os dois, porque o log é gravado antes das modificações"
+    ],
+    "certa": 0,
+    "explica": "Zerar uma entrada de diretório dá o mesmo resultado se feito uma ou duas vezes, desde que a entrada não cruze setores, como no xv6. Refazer uma criação não é idempotente: se a queda ocorrer no meio da recuperação, a próxima rodada aloca outro i-node e o primeiro fica alocado sem uso para sempre."
+   },
+   {
+    "origem": "8",
+    "q": "Paginação x86 de 32 bits (endereço virtual = 10 bits de diretório, 10 de tabela, 12 de deslocamento). %cr3 = 0x00001000. Diretório em 0x1000: PDE 0 → tabela na página física 0x2; PDE 1 → página física 0x3; PDE 2 → página física 0x2; as outras são zero. Tabela em 0x2000: PTE 0 → página 0x5, PTE 1 → página 0x6. Tabela em 0x3000: PTE 0 → página 0x5, PTE 1 → página 0x5. Todas as entradas não nulas são presentes, de usuário e graváveis. Quais endereços virtuais levam ao endereço físico 0x00005555?",
+    "opcoes": [
+     "0x00000555, 0x00400555, 0x00401555 e 0x00800555",
+     "0x00005555 e 0x00405555",
+     "0x00000555, 0x00400555 e 0x00800555",
+     "0x00000555, 0x00400555, 0x00401555, 0x00800555 e 0x00801555"
+    ],
+    "certa": 0,
+    "explica": "O destino é a página física 0x5 com deslocamento 0x555. Pelo PDE 0, a PTE 0 da tabela 0x2 dá 0x00000555. Pelo PDE 1 (base 0x400000), as PTEs 0 e 1 da tabela 0x3 dão 0x00400555 e 0x00401555. Pelo PDE 2 (base 0x800000), a mesma tabela 0x2 dá 0x00800555. 0x00801555 cai na PTE 1 da tabela 0x2, que aponta para a página 0x6. As outras opções esquecem a PTE 1 da tabela 0x3 ou tratam o endereço físico como virtual."
+   },
+   {
+    "origem": "9",
+    "q": "Com essas mesmas tabelas, em qual endereço virtual o núcleo deve escrever para mudar o mapeamento do endereço virtual 0x402000?",
+    "opcoes": [
+     "0x00001004, onde fica a PDE 1, que aponta para essa tabela",
+     "Em nenhum: nenhum endereço virtual mapeia as tabelas",
+     "0x00003008, onde fica a PTE 2 da tabela de páginas em 0x3000",
+     "No próprio 0x00402000, já que o núcleo escreve em qualquer endereço"
+    ],
+    "certa": 1,
+    "explica": "O mapeamento de 0x402000 está na PTE 2 da tabela física 0x3000, no endereço físico 0x3008. Mas carga e escrita usam endereços virtuais, e nenhum endereço virtual mapeia as páginas físicas que guardam o diretório e as tabelas. 0x3008 é um endereço físico, e 0x402000 nem está mapeado (a PTE 2 é zero)."
+   },
+   {
+    "origem": "11",
+    "q": "No fork com cópia na escrita (copy-on-write) de um núcleo didático, para cada página gravável o processo pai chama:\n\n1. sys_page_map(pai, endereço → pai, endereço, COW)\n2. sys_page_map(pai, endereço → filho, endereço, COW)\n\nDepois disso, a página da pilha do pai não está marcada COW. Por quê, e qual é a correção?",
+    "opcoes": [
+     "sys_page_map recusa COW em páginas de pilha e as deixa graváveis; a correção é copiar a pilha inteira",
+     "O pai, já COW, escreve na pilha ao preparar o passo 2 e ganha cópia gravável; mapear no filho primeiro",
+     "A pilha de exceções foi pulada no laço e a pilha comum foi junto; a correção é incluir as duas",
+     "A leitura da tabela de páginas ficou desatualizada entre as duas chamadas; a correção é relê-la antes de cada uma"
+    ],
+    "certa": 1,
+    "explica": "Marcar a própria pilha como COW e logo depois empilhar argumentos dispara o tratador de COW, que copia a página e a deixa gravável no pai. O passo 2 então instala no filho a página física antiga, que não está COW no pai, e o filho vê as escritas do pai. Mapeando primeiro no filho, a página compartilhada já está protegida quando o pai a remarca."
+   }
+  ]
+ },
+ {
+  "id": "mit-18404-2020-final-amostra",
+  "univ": "MIT",
+  "codigo": "18.404J/6.840J",
+  "disciplina": "Teoria da computação",
+  "titulo": "problemas de amostra da prova final, outono de 2020",
+  "original": "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/sample-final-exam/",
+  "solucoes": "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/sample-final-exam-solutions/",
+  "curso": "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Michael Sipser, 18.404J/6.840J Theory of Computation, outono de 2020, MIT OpenCourseWare. Traduzido e adaptado para múltipla escolha.",
+  "topicos": [
+   "cc-teoria"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "origem": "1(a), 1(b), 1(d) e 1(i)",
+    "q": "Segundo o que se sabe hoje em teoria da complexidade, qual destas afirmações é um teorema (verdadeira e provada)?",
+    "opcoes": [
+     "TQBF é EXPSPACE-completo",
+     "NSPACE(n⁵) ⊆ PSPACE",
+     "NP ⊆ BPP",
+     "P ⊆ TIME(n⁵)"
+    ],
+    "certa": 1,
+    "explica": "Pelo teorema de Savitch, NSPACE(n⁵) ⊆ SPACE(n¹⁰) ⊆ PSPACE. P ⊆ TIME(n⁵) é falsa pelo teorema da hierarquia de tempo (há linguagens em TIME(n⁶) fora de TIME(n⁵)). NP ⊆ BPP é questão em aberto. TQBF é PSPACE-completo; se fosse EXPSPACE-completo teríamos PSPACE = EXPSPACE, o que a hierarquia de espaço proíbe."
+   },
+   {
+    "origem": "1(c), 1(g), 1(m) e 1(p)",
+    "q": "Qual destas afirmações é uma questão em aberto?",
+    "opcoes": [
+     "CLIQUE é coNP-difícil",
+     "PATH ≤L complemento de PATH",
+     "TQBF ≤L PATH",
+     "coNP ⊆ PSPACE"
+    ],
+    "certa": 0,
+    "explica": "CLIQUE é NP-completo, e ser coNP-difícil equivale a NP = coNP, problema aberto. coNP ⊆ PSPACE é verdade, pois PSPACE é fechado por complemento e contém NP. PATH ≤L complemento de PATH é verdade porque NL = coNL (Immerman–Szelepcsényi). TQBF ≤L PATH é falsa: daria PSPACE = NL, contra a hierarquia de espaço."
+   },
+   {
+    "origem": "1(l)",
+    "q": "A afirmação 'SAT ≤m complemento de SAT' (redução por mapeamento, computável, sem limite de tempo) é:",
+    "opcoes": [
+     "Em aberto, porque equivale a NP = coNP",
+     "Verdadeira, porque SAT é decidível",
+     "Falsa, porque implicaria P = NP",
+     "Falsa, porque SAT não é decidível"
+    ],
+    "certa": 1,
+    "explica": "A redução por mapeamento só exige uma função computável. Como SAT é decidível, f(φ) decide φ e devolve uma fórmula fixa insatisfazível se φ é satisfazível e uma satisfazível caso contrário. A versão em tempo polinomial, SAT ≤P complemento de SAT, é que equivale a NP = coNP e está em aberto."
+   },
+   {
+    "origem": "2",
+    "q": "Seja C = {⟨M, w, i, j, a⟩ : a é o i-ésimo símbolo da configuração da máquina de Turing determinística M depois do j-ésimo passo sobre w}, com i e j escritos em binário. Por que o algoritmo 'simule M por j passos e olhe o símbolo i' põe C em EXPTIME e não em P?",
+    "opcoes": [
+     "Simular j passos é polinomial no tamanho da entrada, então C ∈ P",
+     "j vem em binário, então simular j passos é exponencial no tamanho da entrada",
+     "A simulação gasta espaço exponencial, então C está em EXPSPACE",
+     "C é indecidível, porque M pode não parar"
+    ],
+    "certa": 1,
+    "explica": "O laço roda j passos de M, cada um em O(j) passos, O(j²) no total; com j em binário, j² ≈ 2^(2|j|), exponencial em n. M pode não parar, mas só se simulam j passos, então C é decidível. A solução também mostra que C é EXPTIME-difícil, reduzindo qualquer A ∈ EXPTIME com j = 2^(n^k) e a = q_aceita."
+   },
+   {
+    "origem": "3",
+    "q": "No jogo SOLITAIRE, um tabuleiro m × m tem casas vazias, com pedra vermelha ou com pedra azul. Em cada coluna remove-se todas as vermelhas ou todas as azuis; o objetivo é deixar pelo menos uma pedra em cada linha. Que redução de 3SAT mostra que SOLITAIRE é NP-difícil?",
+    "opcoes": [
+     "Linha por variável, coluna por cláusula; pedra azul para xᵢ, vermelha para ¬xᵢ",
+     "Linha por cláusula, coluna por variável; azul para xᵢ, vermelha para ¬xᵢ",
+     "Uma pedra de cada cor em todas as casas, e a fórmula decide quais remover",
+     "Reduzir SOLITAIRE a 3SAT: cada coluna vira uma variável e cada linha uma cláusula"
+    ],
+    "certa": 1,
+    "explica": "Na construção certa, a escolha de cor em cada coluna é a atribuição da variável, e uma linha fica com pedra exatamente quando a cláusula tem um literal verdadeiro. Cláusulas com xᵢ e ¬xᵢ ao mesmo tempo são descartadas antes, pois são sempre verdadeiras. Trocar linhas e colunas faz cada cláusula escolher uma cor, o que não corresponde a uma atribuição. Reduzir SOLITAIRE a 3SAT vai no sentido errado: mostra só que SOLITAIRE ∈ NP."
+   },
+   {
+    "origem": "4",
+    "q": "Seja INP = {⟨M⟩ : L(M) ∈ P}. Para provar que INP é indecidível, a solução reduz A_TM a INP construindo, a partir de ⟨M, w⟩, uma máquina M₁ que, com entrada x, aceita se x ∈ EQ_REX↑; senão roda M em w e aceita se M aceitar. Qual é L(M₁)?",
+    "opcoes": [
+     "Σ* se M aceita w; EQ_REX↑ se não aceita",
+     "Σ* nos dois casos",
+     "∅ se M aceita w; Σ* se não aceita",
+     "EQ_REX↑ se M aceita w; Σ* se não aceita"
+    ],
+    "certa": 0,
+    "explica": "Se M aceita w, todo x é aceito: L(M₁) = Σ* ∈ P. Se não, só os x de EQ_REX↑ são aceitos, e EQ_REX↑ não está em P por ser EXPSPACE-completo e P ≠ EXPSPACE. Logo ⟨M₁⟩ ∈ INP se e só se M aceita w, e um decisor de INP decidiria A_TM."
+   },
+   {
+    "origem": "5(b)",
+    "q": "Sabe-se que ODD-PARITY (cadeias binárias com número ímpar de 1s) ≤L PATH. Se alguém descobrisse uma redução em espaço log de PATH para ODD-PARITY, o que se seguiria?",
+    "opcoes": [
+     "P = NP",
+     "L ≠ NL",
+     "NL = L",
+     "PSPACE = NL"
+    ],
+    "certa": 2,
+    "explica": "PATH é NL-completo por reduções em espaço log, e ODD-PARITY se decide em espaço log com um contador de paridade. PATH ≤L ODD-PARITY poria PATH em L, e com ele todo o NL: NL = L, um problema em aberto. As outras opções não têm relação com essa redução."
+   },
+   {
+    "origem": "6",
+    "q": "Qual é uma prova direta de que BPP ⊆ PSPACE, sem usar IP = PSPACE?",
+    "opcoes": [
+     "Rodar M uma vez com moedas aleatórias, já que uma execução usa só espaço polinomial",
+     "Guardar na fita o resultado de cada uma das 2^(n^r) execuções e decidir pela maioria",
+     "Percorrer todas as sequências de moedas, uma por vez, contando quantas fazem M aceitar",
+     "Amplificar o erro rodando M n vezes com moedas novas e aceitar pela maioria das respostas"
+    ],
+    "certa": 2,
+    "explica": "A enumeração é determinística e cada simulação usa espaço polinomial, reaproveitado entre as execuções; o contador tem n^r bits. Pela definição de BPP, se w ∈ L mais de 2/3 dos ramos aceitam, e se não, no máximo 1/3. Rodar uma vez ou amplificar continua sendo aleatório. Guardar todos os resultados gasta espaço exponencial."
+   },
+   {
+    "origem": "7(b)",
+    "q": "Num sistema de prova interativa 'fraco', o provador honesto é uma máquina determinística de tempo polinomial (o verificador continua probabilístico de tempo polinomial, e a condição de corretude vale contra qualquer provador). A classe weak-IP é igual a qual classe conhecida?",
+    "opcoes": [
+     "NP",
+     "IP = PSPACE",
+     "BPP",
+     "P"
+    ],
+    "certa": 2,
+    "explica": "BPP ⊆ weak-IP porque o verificador pode ignorar o provador. weak-IP ⊆ BPP porque uma máquina BPP simula o verificador e o provador fraco juntos em tempo polinomial. Com provador ilimitado seria IP = PSPACE; NP e P não captam a aleatoriedade do verificador."
+   }
+  ]
+ },
+ {
+  "id": "mit-6858-2014-quiz1",
+  "univ": "MIT",
+  "codigo": "6.858",
+  "disciplina": "Segurança de sistemas computacionais",
+  "titulo": "quiz 1, outono de 2014",
+  "original": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/resources/mit6_858f14_q14_1/",
+  "solucoes": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/resources/mit6_858f14_q14_1_sol/",
+  "curso": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Nickolai Zeldovich e equipe, 6.858 Computer Systems Security, outono de 2014, MIT OpenCourseWare. Traduzido e adaptado para múltipla escolha.",
+  "topicos": [
+   "cc-seguranca"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "origem": "1",
+    "q": "Um servidor usa uma biblioteca sem instrumentação e sem estouros de buffer. O atacante escolhe N, e a biblioteca faz p = malloc(N) e escreve 4 bytes por vez até preencher N bytes, sem testar o retorno de malloc. O alocador buddy não atende pedidos maiores que 2¹⁶ bytes. Além disso, a tabela de limites do baggy bounds foi inicializada errado, com entradas aleatórias. Qual é o menor N que com certeza derruba o servidor?",
+    "opcoes": [
+     "33: o pedido passa do slot de 32 bytes e a tabela de limites corrompida dispara erro",
+     "Nenhum N: o código não instrumentado não consulta a tabela de limites",
+     "2¹⁶: o maior bloco do alocador estoura",
+     "2¹⁶ + 1: malloc falha e devolve NULL, e o código escreve a partir de NULL"
+    ],
+    "certa": 3,
+    "explica": "O código não instrumentado nem olha a tabela de limites, então a inicialização errada não importa aqui. Mas ele não testa o retorno de malloc: com N = 2¹⁶ + 1 o pedido falha, malloc devolve NULL e a primeira escrita derruba o processo. 2¹⁶ ainda é atendido."
+   },
+   {
+    "origem": "3",
+    "q": "O canário da pilha fica numa região que o programa pode ler. No ataque típico de estouro de buffer (por exemplo, via gets()), o que impede o atacante de ler o canário e copiá-lo para o payload?",
+    "opcoes": [
+     "O canário fica numa região que só o código do compilador pode ler",
+     "O estouro só escreve na pilha; o atacante não tem como ler o canário antes",
+     "O canário fica cifrado com uma chave que só o núcleo conhece",
+     "O canário muda a cada instrução executada"
+    ],
+    "certa": 1,
+    "explica": "O estouro clássico dá ao atacante uma escrita, não uma leitura: ele manda bytes, e o programa os copia sem checar o tamanho. Sem um vazamento de memória separado, ele não sabe o valor. O canário é gravado no início da função e fica numa memória comum. A solução oficial também aceita, em parte, que o canário contenha bytes como '\\0' que fazem gets() parar."
+   },
+   {
+    "origem": "4",
+    "q": "No ataque BROP, o atacante já conhece um gadget 'stop' (que trava o processo sem derrubá-lo) e um valor 'trap' (que causa falha ao ser usado como endereço). Para achar gadgets que desempilham exatamente duas palavras e retornam (como pop rdi; pop rsi; ret), o que o estouro deve escrever a partir do endereço de retorno, subindo na pilha? (Acima do último item listado, só trap.)",
+    "opcoes": [
+     "probe, trap, trap, trap, stop",
+     "probe, stop, trap, trap",
+     "probe, trap, trap, stop",
+     "probe, trap, stop, trap"
+    ],
+    "certa": 2,
+    "explica": "O endereço de retorno recebe o candidato (probe). Um gadget que desempilha duas palavras consome os dois trap e retorna para stop: o processo trava sem cair, e o atacante percebe. Se desempilhar menos, retorna para um trap e cai; se desempilhar mais, consome o stop e retorna para um trap. Pôr o stop logo depois do probe detecta gadgets sem pop, depois de um trap detecta os de um pop, e depois de três traps detecta os de três."
+   },
+   {
+    "origem": "5",
+    "q": "Suponha um Unix sem passagem de descritores de arquivo entre processos, mas que ainda herda descritores no fork e no exec. O que quebraria no projeto do servidor web OKWS?",
+    "opcoes": [
+     "O okd não poderia rodar como usuário sem privilégios",
+     "Os serviços não conseguiriam mandar mensagens ao oklogd",
+     "Os serviços não conseguiriam conexão TCP com o proxy do banco de dados",
+     "Os serviços não receberiam a conexão TCP do navegador do cliente"
+    ],
+    "certa": 3,
+    "explica": "No OKWS, o okd aceita a conexão do cliente e a repassa ao serviço certo passando o descritor. Sem isso, o serviço não recebe a conexão. Os canais para o oklogd e para o proxy do banco podem ser herdados na criação dos processos ou abertos pelo próprio serviço, e o okd não depende disso para largar privilégios."
+   },
+   {
+    "origem": "6",
+    "q": "Um script roda toda noite como root: percorre /tmp com os.walk (que não segue links simbólicos), monta a lista de arquivos com mais de 2 dias e depois chama os.unlink em cada caminho da lista (unlink num link simbólico remove o link). Como um atacante pode fazê-lo apagar /etc/passwd?",
+    "opcoes": [
+     "Criar /tmp/x/passwd antigo e, após o percurso, trocar /tmp/x por link para /etc",
+     "Criar em /tmp um arquivo chamado '../etc/passwd' com data de modificação antiga",
+     "Criar um link simbólico /tmp/passwd → /etc/passwd com data de modificação antiga",
+     "Criar de início um link simbólico /tmp/x → /etc, para o os.walk listar /etc/passwd"
+    ],
+    "certa": 0,
+    "explica": "É uma condição de corrida entre a checagem e o uso (TOCTOU). O caminho /tmp/x/passwd é checado e guardado na lista; quando o unlink roda, /tmp/x já é um link para /etc, e o núcleo resolve o caminho até /etc/passwd. os.walk não segue links, então o link criado de início não funciona (a solução deu crédito parcial a isso). Nomes de arquivo não podem conter '/'. Apagar um link simbólico remove só o link."
+   },
+   {
+    "origem": "7",
+    "q": "Segundo o artigo do Native Client (x86 de 32 bits), qual afirmação é verdadeira?",
+    "opcoes": [
+     "O Native Client exige instruções extras antes de todo salto direto",
+     "O validador garante que nenhuma instrução atravesse uma fronteira de 32 bytes",
+     "O compilador do Native Client é confiável para gerar código que respeita as restrições",
+     "O Native Client exige instruções extras antes de todo acesso à memória"
+    ],
+    "certa": 1,
+    "explica": "O validador desmonta o código e exige blocos de 32 bytes alinhados sem instrução atravessando a fronteira, para que todo alvo de salto indireto seja início de instrução. O compilador não é confiável; é por isso que existe o validador. Saltos diretos são checados estaticamente, sem instrução extra. Os acessos à memória são confinados pelos segmentos do x86-32, também sem instrução extra; só os saltos indiretos precisam de máscara."
+   },
+   {
+    "origem": "8",
+    "q": "O validador do Native Client recebe este trecho (endereço: instrução):\n\n0x10000: and $0x2e,%eax\n0x10003: inc %eax\n0x10004: add %ecx,%edx\n0x10006: dec %edx\n0x10007: jmp 0x10003\n0x10009: mov $0xdeadbeef,%ecx\n0x1000e: mov (%ecx),%edi\n0x10010: mov 0xdeadbeef,%esi\n0x10016: mov 0x64(%esi),%esp\n0x10019: pop %ebx\n0x1001a: mov 0x5(%eax),%ebx\n0x1001d: and $0xffffffe0,%eax\n0x10020: jmp *%eax\n\nQual é a primeira instrução rejeitada, e por quê?",
+    "opcoes": [
+     "jmp *%eax em 0x10020: a máscara ficou em outro bloco de 32 bytes",
+     "jmp 0x10003 em 0x10007: saltos para trás são proibidos pelo validador",
+     "mov (%ecx),%edi em 0x1000e: acesso à memória por ponteiro arbitrário",
+     "mov 0x64(%esi),%esp em 0x10016: é proibido escrever em %esp"
+    ],
+    "certa": 0,
+    "explica": "Um salto indireto só é aceito como a pseudo-instrução 'and $0xffffffe0, reg; jmp *reg' dentro de um mesmo bloco de 32 bytes. Aqui o and ocupa 0x1001d a 0x1001f e o jmp começa em 0x10020, início de um bloco novo e, portanto, alvo válido de salto: pulando para lá, %eax não seria mascarado. A solução oficial cita o erro 'Bad indirect control transfer'. O salto direto vai para o início de uma instrução, e os acessos à memória ficam presos pelos segmentos."
+   },
+   {
+    "origem": "9",
+    "q": "Num sistema de execução concólica, x é um inteiro simbólico que vale 0 na primeira execução de:\n\ndef f(x):\n    y = x + 7\n    if y > 10: return 0\n    if y * y == 256: return 1\n    if y == 7: return 2\n    return 3\n\nPara explorar o outro lado do segundo if, qual restrição vai ao resolvedor SMT?",
+    "opcoes": [
+     "(x + 7)·(x + 7) = 256",
+     "x·x = 256 ∧ ¬(x > 10)",
+     "(x + 7)·(x + 7) = 256 ∧ ¬((x + 7) > 10)",
+     "(x + 7)·(x + 7) ≠ 256 ∧ ¬((x + 7) > 10) ∧ (x + 7) = 7"
+    ],
+    "certa": 2,
+    "explica": "Com x = 0, y = 7: o primeiro if deu falso e o segundo também (49 ≠ 256). Para o outro lado do segundo if mantém-se a condição do caminho até ali, ¬(y > 10), e nega-se o desvio tomado, y·y = 256, sempre em termos de x. O resolvedor acharia x = −23 (y = −16). A última opção é o caminho que já foi executado, não o outro lado. Sem a condição do caminho ele poderia dar x = 9, que nem chega ao segundo if."
+   },
+   {
+    "origem": "10",
+    "q": "Uma página 'mashup' de outra origem carrega em iframes o e-mail, a loja e o banco do usuário, cada um de uma origem diferente, e esses sites aceitam ser emoldurados. Como a página pai pode roubar o que o usuário digita no banco?",
+    "opcoes": [
+     "Sobrepor um iframe invisível ao do banco e capturar as teclas",
+     "Ler os cookies do banco com document.cookie",
+     "Ler diretamente o DOM do iframe do banco",
+     "Fazer requisições ao banco com os cookies do usuário e ler as respostas"
+    ],
+    "certa": 0,
+    "explica": "A política de mesma origem impede a página pai de ler o DOM, os cookies ou as respostas de outra origem. Mas ela controla o desenho da própria página e pode sobrepor um quadro transparente (clickjacking), recebendo as teclas digitadas. A solução também cita postMessage mal validado e o compartilhamento de tela."
+   },
+   {
+    "origem": "13",
+    "q": "Para evitar adivinhação do número de sequência TCP, um servidor usa ISN = ISN_base ⊕ IP_origem ⊕ IP_destino ⊕ (porta_origem ‖ porta_destino), onde ISN_base começa aleatório e cresce 64 a cada conexão nova. Como um atacante ainda forja uma conexão vinda de outro IP com poucas tentativas?",
+    "opcoes": [
+     "Abrir uma conexão própria, tirar ISN_base por XOR e somar 64",
+     "Nenhum ataque funciona, porque o ISN depende do IP de origem",
+     "Esperar ISN_base dar a volta em 2³² e repetir um valor já visto antes",
+     "Testar todos os 2³² números de sequência possíveis até um ser aceito"
+    ],
+    "certa": 0,
+    "explica": "O XOR com valores públicos é reversível: do ISN da própria conexão sai ISN_base. Mandando os dois SYN em seguida, o ISN_base da conexão forjada é o seguinte, +64, e o atacante calcula o ISN dela sem ver o SYN-ACK. A força bruta não é necessária."
+   },
+   {
+    "origem": "11",
+    "q": "Suponha que o navegador decide como interpretar um objeto pelo tipo MIME da resposta HTTP, e não pela tag que o incluiu: se a página de X tem <img src=\"http://Y/arq\"> e Y responde text/css ou JavaScript, o navegador interpreta como tal dentro da página de X. Por que isso é uma política ruim?",
+    "opcoes": [
+     "X perde o cache das imagens vindas de outra origem",
+     "Aumenta o tráfego, porque o navegador baixa o objeto duas vezes",
+     "Imagens corrompidas podem travar o navegador ao serem lidas como CSS",
+     "Y transforma a imagem de X em código que roda com a autoridade de X"
+    ],
+    "certa": 3,
+    "explica": "Incluir uma imagem de outra origem deveria ser seguro. Se Y decide o tipo, ele transforma uma imagem em script ou estilo executado no contexto de X, com acesso ao que X acessa. As outras opções não são problemas de segurança."
+   }
+  ]
+ },
+ {
+  "id": "mit-6034-2005-quiz1",
+  "univ": "MIT",
+  "codigo": "6.034",
+  "disciplina": "Inteligência artificial",
+  "titulo": "quiz 1, primavera de 2005",
+  "original": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-spring-2005/resources/q1_soln/",
+  "solucoes": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-spring-2005/resources/q1_soln/",
+  "curso": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-spring-2005/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Leslie Kaelbling e Tomás Lozano-Pérez, 6.034 Artificial Intelligence, primavera de 2005, MIT OpenCourseWare. Traduzido e adaptado para múltipla escolha, com histórias trocadas.",
+  "topicos": [
+   "cc-ia"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "origem": "1.1(1)",
+    "q": "A poda alfa-beta explora a árvore de jogo em profundidade, até uma profundidade fixa. Dá para generalizá-la para uma exploração em largura e ainda obter a jogada ótima?",
+    "opcoes": [
+     "Sim, desde que a árvore seja explorada até as folhas finais do jogo",
+     "Não: o valor de um nó depende das subárvores abaixo dele",
+     "Não, porque busca em largura nunca acha a solução ótima",
+     "Sim, com o mesmo resultado e menos memória"
+    ],
+    "certa": 1,
+    "explica": "O valor de um nó só existe depois que as subárvores dele, até a profundidade escolhida, foram avaliadas, e o alfa-beta corta ramos com base em valores já fechados à esquerda. Uma varredura por níveis não tem esses valores quando precisa deles. O minimax não precisa ir até o fim do jogo: usa um avaliador estático na profundidade limite."
+   },
+   {
+    "origem": "1.1(2)",
+    "q": "E com aprofundamento progressivo (iterativo): rodar alfa-beta com profundidade 1, depois 2, depois 3, e assim por diante?",
+    "opcoes": [
+     "Funciona e não repete trabalho nenhum",
+     "Não funciona: repetir a busca muda o valor minimax",
+     "Só funciona sem a poda alfa-beta",
+     "Funciona, e sob limite de tempo sempre há uma jogada pronta"
+    ],
+    "certa": 3,
+    "explica": "Cada iteração é uma busca em profundidade com limite, exatamente o que o alfa-beta já faz. Os níveis rasos repetidos custam pouco perto do último nível quando a ramificação é alta. A vantagem é ter sempre a melhor jogada da última iteração completa quando o tempo acaba."
+   },
+   {
+    "origem": "1.2(1)",
+    "q": "Um problema de busca de caminho tem fator de ramificação enorme, mas as soluções são sempre curtas (de tamanho desconhecido) e todas as ações têm o mesmo custo. Que busca acha a solução ótima com menos memória, e convém usar lista de visitados?",
+    "opcoes": [
+     "Busca em largura com lista de visitados",
+     "Aprofundamento iterativo, sem lista de visitados",
+     "Busca de custo uniforme com lista de expandidos",
+     "Busca em profundidade simples"
+    ],
+    "certa": 1,
+    "explica": "Com custos iguais, largura e aprofundamento iterativo acham o caminho mais curto; com ramificação enorme a memória da largura explode, e o aprofundamento iterativo usa memória linear. Uma lista de visitados gastaria a mesma memória da largura, e aí não compensaria repetir trabalho. A busca em profundidade simples não garante o ótimo."
+   },
+   {
+    "origem": "1.2(2)",
+    "q": "Mesmo cenário, mas agora as ações têm custos muito diferentes entre si e não há heurística útil. Que busca garante a solução ótima?",
+    "opcoes": [
+     "Busca gulosa pela melhor primeiro",
+     "Busca de custo uniforme",
+     "Aprofundamento iterativo",
+     "Busca em largura"
+    ],
+    "certa": 1,
+    "explica": "Com custos variados, só ordenar pelo custo acumulado garante o ótimo, e é o que a busca de custo uniforme faz. Largura e aprofundamento iterativo minimizam o número de passos, não o custo. A gulosa precisa de heurística e não garante o ótimo."
+   },
+   {
+    "origem": "2(2)",
+    "q": "Num tabuleiro, casas vizinhas na horizontal ou na vertical não podem ter a mesma cor, R ou B. Considere cinco casas: 1, 2, 3 na primeira linha e 4, 5 embaixo de 1 e 2 (vizinhanças: 1–2, 2–3, 1–4, 2–5, 4–5). Todos os domínios são {R, B}, exceto o de 5, que é {B}. Depois da propagação completa de restrições, quais são os domínios?",
+    "opcoes": [
+     "Nada muda: só 5 fica {B}",
+     "1 = {R}, 2 = {R}, 3 = {R}, 4 = {R}, 5 = {B}",
+     "Só os vizinhos de 5 mudam: 2 = {R}, 4 = {R}",
+     "1 = {B}, 2 = {R}, 3 = {B}, 4 = {R}, 5 = {B}"
+    ],
+    "certa": 3,
+    "explica": "5 = B tira B de 2 e de 4, que ficam {R}. Então 1, vizinha de 2 e 4, fica {B}, e 3, vizinha de 2, fica {B}. A propagação continua até nada mudar. Parar nos vizinhos de 5 é verificação adiante, não propagação completa."
+   },
+   {
+    "origem": "2(3)",
+    "q": "Agora com todos os domínios {R, B}. Atribui-se 1 = R e faz-se verificação adiante (forward checking). Quais são os domínios das outras casas?",
+    "opcoes": [
+     "2 = {B}, 3 = {R}, 4 = {B}, 5 = {R}",
+     "2 = {B} e 4 = {B}; 3 e 5 ficam {R, B}",
+     "Nenhum domínio muda",
+     "Só 2 = {B}; as demais casas continuam {R, B}"
+    ],
+    "certa": 1,
+    "explica": "A verificação adiante só olha os vizinhos ainda não atribuídos da variável recém-atribuída: 2 e 4 perdem R. Não propaga mais longe, então 3 e 5 ficam intactos. A segunda opção é o resultado da propagação completa."
+   },
+   {
+    "origem": "2(6)",
+    "q": "Com 5 = {B} e as demais {R, B}, faz-se retrocesso com verificação adiante, escolhendo sempre a variável de menor domínio (empate: menor número) e tentando R antes de B. Qual é a sequência de atribuições?",
+    "opcoes": [
+     "5 = B, 2 = R, 1 = B, 3 = B, 4 = R",
+     "1 = R, 2 = B, 1 = B, 2 = R, 3 = B, 4 = R, 5 = B",
+     "5 = B, 2 = R, 4 = R, 1 = B, 3 = B",
+     "5 = B, 4 = R, 2 = R, 1 = B, 3 = B"
+    ],
+    "certa": 0,
+    "explica": "5 tem domínio de tamanho 1 e vai primeiro; a verificação adiante deixa 2 e 4 com {R}, e o empate vai para 2. Depois de 2 = R, as casas 1 e 3 ficam {B} e 4 já era {R}: três domínios de tamanho 1, e o empate vai para 1. Seguem 3 = B e 4 = R, sem retrocesso. A segunda opção é a ordem numérica fixa, que erra em 1 = R e volta."
+   },
+   {
+    "origem": "3 (formulação B)",
+    "q": "Um telescópio tem 3 instrumentos e k horários; os 3 instrumentos apontam para o mesmo alvo em cada horário. m pesquisadores pediram n observações cada (alvo, instrumento, horário), com alvos diferentes entre pesquisadores. Restrições: C1, exatamente duas observações de cada pesquisador são feitas; C2, no máximo uma observação por instrumento e horário; C3, observações no mesmo horário têm o mesmo alvo. Se as variáveis forem os m pesquisadores, qual é o domínio de cada uma e que restrição a formulação já garante?",
+    "opcoes": [
+     "Pedidos individuais, n valores; C2 fica garantida",
+     "{Concedido, Negado}, 2 valores; nenhuma fica garantida",
+     "Pares instrumento/horário, 3k valores; C3 fica garantida",
+     "Pares de pedidos dele, C(n, 2) valores; C1 fica garantida"
+    ],
+    "certa": 3,
+    "explica": "Escolher um valor para o pesquisador é escolher quais duas observações dele serão feitas, o que já cumpre C1. C2 e C3 viram restrições binárias entre pares de pesquisadores. {Concedido, Negado} é o domínio quando as variáveis são os pedidos, e aí C1 deixa de ser binária."
+   },
+   {
+    "origem": "4(5)",
+    "q": "Um robô em Marte precisa coletar uma rocha de cada um de 10 tipos e voltar ao módulo de pouso, minimizando a distância percorrida mais um custo pelo peso. Já coletou l tipos. Qual destas heurísticas é admissível para A*?",
+    "opcoes": [
+     "A soma das distâncias do robô até os 10 − l locais mais próximos com os tipos que faltam",
+     "O comprimento do menor circuito pelos 10 − l locais mais próximos com os tipos que faltam",
+     "A distância do robô de volta ao módulo de pouso",
+     "O número de tipos que faltam vezes a maior distância do mapa"
+    ],
+    "certa": 2,
+    "explica": "O robô tem de voltar ao módulo, então a distância até ele nunca superestima o custo restante; é admissível, mas fraca. A soma das distâncias conta trechos que, numa rota, seriam percorridos uma vez só. O circuito pelos locais mais próximos pode ser mais longo que um circuito por outros locais com os mesmos tipos, e é caro de calcular. A última opção superestima de propósito."
+   }
+  ]
+ },
+ {
+  "id": "mit-6867-2004-meio",
+  "univ": "MIT",
+  "codigo": "6.867",
+  "disciplina": "Aprendizado de máquina",
+  "titulo": "prova de meio de semestre, outubro de 2004",
+  "original": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/midterm_f04/",
+  "solucoes": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/midterm_f04soln/",
+  "curso": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Tommi Jaakkola, 6.867 Machine Learning, MIT OpenCourseWare (prova de 2004 publicada no curso do outono de 2006). Traduzida e adaptada para múltipla escolha.",
+  "topicos": [
+   "cc-ml"
+  ],
+  "tipo": "multipla",
+  "questoes": [
+   {
+    "origem": "2.1",
+    "q": "No modelo de regressão y = w·x + ε, o ruído ε é normal com média 0 e desvio padrão σ·x, com x em [1, 4]; ou seja, y ~ N(w·x, σ²·x²). Para um x fixo, como se distribui y/x?",
+    "opcoes": [
+     "N(w, σ²/x)",
+     "N(w, σ²)",
+     "N(w, σ²·x²)",
+     "N(w·x, σ²)"
+    ],
+    "certa": 1,
+    "explica": "Dividir uma normal por uma constante x divide a média por x e a variância por x²: média w·x/x = w, variância σ²·x²/x² = σ². As outras opções esquecem de dividir a variância por x², ou a média por x."
+   },
+   {
+    "origem": "2.2(a)",
+    "q": "No mesmo modelo, com n pares (xᵢ, yᵢ) independentes, qual é a estimativa de máxima verossimilhança de w?",
+    "opcoes": [
+     "ŵ = (1/n)·Σ xᵢyᵢ",
+     "ŵ = Σ xᵢyᵢ / Σ xᵢ²",
+     "ŵ = Σ yᵢ / Σ xᵢ",
+     "ŵ = (1/n)·Σ yᵢ/xᵢ"
+    ],
+    "certa": 3,
+    "explica": "Cada yᵢ/xᵢ é uma observação independente de N(w, σ²), e a máxima verossimilhança da média de normais com a mesma variância é a média amostral. Σ xᵢyᵢ / Σ xᵢ² é o mínimo quadrado comum, que só é máxima verossimilhança com variância constante; aqui ela cresce com x. Σ yᵢ / Σ xᵢ é outro estimador, não o de máxima verossimilhança. A última nem tem a unidade certa."
+   },
+   {
+    "origem": "2.2(b) e 2.3(a)",
+    "q": "Com os xᵢ fixos, qual é a variância de ŵ devida ao ruído, e qual é a variância da previsão f(x) = ŵ·x?",
+    "opcoes": [
+     "Var(ŵ) = σ²/n e Var(ŵ·x) = σ²/n",
+     "Var(ŵ) = σ²/n² e Var(ŵ·x) = x²·σ²/n²",
+     "Var(ŵ) = σ²/n e Var(ŵ·x) = x²·σ²/n",
+     "Var(ŵ) = σ² e Var(ŵ·x) = x²·σ²"
+    ],
+    "certa": 2,
+    "explica": "ŵ é a média de n variáveis independentes de variância σ², então Var(ŵ) = σ²/n. Multiplicar por x multiplica a variância por x²: x²·σ²/n. Esquecer o fator x², esquecer o 1/n, ou dividir por n² em vez de n são os erros das outras opções."
+   },
+   {
+    "origem": "2.3(b) e 2.3(c)",
+    "q": "Em aprendizado ativo podemos escolher o próximo xₙ₊₁ em [1, 4]. Qual afirmação é correta?",
+    "opcoes": [
+     "Escolher ao acaso reduz a variância máxima tanto quanto escolher x = 4",
+     "A variância da previsão não depende de x",
+     "Deve-se escolher x = 1, onde o ruído é menor",
+     "Deve-se escolher x = 4; ao acaso reduziria menos"
+    ],
+    "certa": 0,
+    "explica": "x²·σ²/n é máxima em x = 4 e vale 16σ²/n. Como Var(ŵ) = σ²/n não depende de quais x foram escolhidos, só de quantos, qualquer novo ponto reduz o máximo do mesmo jeito. A solução oficial marca 'verdadeiro' para a escolha ao acaso."
+   },
+   {
+    "origem": "3.3",
+    "q": "Num modelo de regressão logística com poucos dados de treino, o que tende a acontecer ao acrescentar a penalidade |w₁|²/2 à log-verossimilhança?",
+    "opcoes": [
+     "Reduz o erro de estimação: troca variância por um pouco de viés",
+     "Só tem efeito quando há muitos dados, que é quando a penalidade pesa mais",
+     "Reduz o erro estrutural, o limite do modelo com dados infinitos",
+     "Aumenta sempre o erro de teste, porque o modelo fica enviesado"
+    ],
+    "certa": 0,
+    "explica": "Com poucos dados domina a variância do estimador; a penalidade restringe w e a reduz, ao custo de algum viés. O erro estrutural é o do melhor modelo da classe e não muda com regularização. Com muitos dados a penalidade pesa pouco. Atenção ao vocabulário: o 'approximation error' de Jaakkola é o erro por ter poucos dados, que outros livros chamam de erro de estimação."
+   },
+   {
+    "origem": "4.1 e 4.2",
+    "q": "Dados de treino com entradas binárias, 10 cópias de cada: (x₁, x₂) = (1, 1) → 1, (0, 1) → 0, (1, 0) → 0, (0, 0) → 1, ou seja, y = 1 quando x₁ = x₂. A seleção gulosa começa só com w₀ e adiciona uma variável se ela melhorar estritamente a log-verossimilhança de treino. Qual afirmação é correta para regressão logística?",
+    "opcoes": [
+     "Adiciona qualquer uma, e com as duas juntas o erro de treino é 50%",
+     "Não adiciona nenhuma, e com as duas nenhuma fronteira linear erra menos de 25%",
+     "Não adiciona nenhuma, mas com as duas juntas o erro de treino chega a 0",
+     "Adiciona x₁ primeiro, e com as duas juntas o erro de treino chega a 0"
+    ],
+    "certa": 1,
+    "explica": "Para x₁ = 1 há tantos y = 1 quanto y = 0, e o mesmo para x₁ = 0; sozinha, x₁ não muda nenhuma probabilidade, e x₂ também não. Com as duas, a fronteira é uma reta, e nenhuma reta separa esse padrão de ou-exclusivo; o melhor é errar 1 dos 4 grupos, 25%."
+   },
+   {
+    "origem": "4.3",
+    "q": "Nos mesmos dados (y = 1 quando x₁ = x₂), qual nova variável, junto com x₁ e x₂, permite classificar todo o treino corretamente com regressão logística?",
+    "opcoes": [
+     "Nenhuma das três",
+     "x₁·x₂",
+     "x₁ − x₂",
+     "x₂²"
+    ],
+    "certa": 1,
+    "explica": "x₁ − x₂ é combinação linear das variáveis que já existem, e x₂² = x₂ para valores 0 e 1, então nenhuma das duas muda o modelo. x₁·x₂ só é 1 em (1, 1): escolha w₁ e w₂ que errem só esse ponto e ajuste w₃ para acertá-lo, sem mexer nos outros três."
+   },
+   {
+    "origem": "5.1",
+    "q": "Exemplos positivos em (0, 0) e (2, 2), negativos em (h, 1) e (0, 3), com 0 ≤ h ≤ 3. Para quais valores de h os pontos são linearmente separáveis?",
+    "opcoes": [
+     "h < 2",
+     "Para todo h em [0, 3]",
+     "h < 1/2",
+     "h < 1"
+    ],
+    "certa": 3,
+    "explica": "Os positivos estão na reta y = x. O negativo (h, 1) fica acima dela enquanto h < 1, e uma reta paralela a y = x um pouco acima separa as classes. Em h = 1 o ponto (1, 1) cai sobre o segmento entre os dois positivos, e daí em diante nenhuma reta separa. A solução oficial escreve h ≤ 1; no limite h = 1 a margem já é zero e os pontos não são separáveis de fato."
+   },
+   {
+    "origem": "5.3",
+    "q": "Nesses mesmos pontos, com 0 ≤ h ≤ 1, qual é a distância entre as duas classes, isto é, a largura total da faixa da separação de margem máxima?",
+    "opcoes": [
+     "1 − h",
+     "(1 − h)/(2√2)",
+     "(1 − h)/√2",
+     "√2·(1 − h)"
+    ],
+    "certa": 2,
+    "explica": "A fronteira ótima fica paralela a y = x, e o ponto mais perto do outro lado é (h, 1), a distância |1 − h|/√2 da reta y = x. A solução oficial chama esse valor de margem; se margem for a distância da fronteira ao ponto mais próximo, ela é a metade, (1 − h)/(2√2). (1 − h)/(2√2) é essa meia largura, não a faixa inteira. 1 − h é a distância vertical, não a perpendicular."
+   },
+   {
+    "origem": "5.4",
+    "q": "Com h = 1/2, olhe só a segunda coordenada: os pontos viram 0 (positivo), 1 (negativo), 2 (positivo) e 3 (negativo) na reta. Qual é o menor grau p de um núcleo polinomial que classifica todos corretamente?",
+    "opcoes": [
+     "1",
+     "4, um por ponto",
+     "2",
+     "3"
+    ],
+    "certa": 3,
+    "explica": "O classificador é o sinal de um polinômio de grau p em x. Os rótulos ao longo da reta são +, −, +, −: três trocas de sinal, que exigem pelo menos três raízes reais, logo grau 3. Grau 4 também serve, mas não é o menor. Grau 2 só troca de sinal duas vezes."
+   }
+  ]
+ },
+ {
+  "id": "mit-65840-provas-anteriores",
+  "univ": "MIT",
+  "codigo": "6.5840 (antes 6.824)",
+  "disciplina": "Sistemas distribuídos",
+  "titulo": "provas de anos anteriores, com respostas",
+  "original": "https://pdos.csail.mit.edu/6.824/quizzes.html",
+  "solucoes": "https://pdos.csail.mit.edu/6.824/quizzes.html",
+  "curso": "https://pdos.csail.mit.edu/6.824/",
+  "licenca": "não declarada",
+  "licenca_url": "",
+  "credito": "Robert Morris e equipe, MIT 6.5840. Só o link: a página não declara licença.",
+  "topicos": [
+   "cc-distribuidos"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "mit-61810-provas-anteriores",
+  "univ": "MIT",
+  "codigo": "6.1810 (antes 6.828)",
+  "disciplina": "Engenharia de sistemas operacionais",
+  "titulo": "provas de meio e fim de semestre de anos anteriores, várias com soluções",
+  "original": "https://pdos.csail.mit.edu/6.1810/2025/quiz.html",
+  "solucoes": "https://pdos.csail.mit.edu/6.1810/2025/quiz.html",
+  "curso": "https://pdos.csail.mit.edu/6.1810/2025/",
+  "licenca": "CC BY 3.0 US (selo no rodapé da página; a página não diz se cobre os PDFs)",
+  "licenca_url": "https://creativecommons.org/licenses/by/3.0/us/",
+  "credito": "Equipe do MIT 6.1810. Só o link: o alcance da licença sobre as provas não está claro.",
+  "topicos": [
+   "cc-so"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "berkeley-cs186-provas",
+  "univ": "Berkeley",
+  "codigo": "CS 186",
+  "disciplina": "Introdução a sistemas de bancos de dados",
+  "titulo": "provas anteriores e material de apoio",
+  "original": "https://cs186berkeley.net/resources/",
+  "solucoes": "",
+  "curso": "https://cs186berkeley.net/",
+  "licenca": "não declarada",
+  "licenca_url": "",
+  "credito": "Equipe do CS 186, UC Berkeley. Só o link: a página não declara licença.",
+  "topicos": [
+   "cc-bd"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "berkeley-cs188-provas",
+  "univ": "Berkeley",
+  "codigo": "CS 188",
+  "disciplina": "Introdução à inteligência artificial",
+  "titulo": "provas anteriores (desde 2011), com soluções",
+  "original": "https://inst.eecs.berkeley.edu/~cs188/fa25/resources/",
+  "solucoes": "https://inst.eecs.berkeley.edu/~cs188/fa25/resources/",
+  "curso": "https://inst.eecs.berkeley.edu/~cs188/fa25/",
+  "licenca": "não declarada",
+  "licenca_url": "",
+  "credito": "Equipe do CS 188, UC Berkeley. Só o link: a página não declara licença para as provas.",
+  "topicos": [
+   "cc-ia"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "mit-6004-2009-quizzes",
+  "univ": "MIT",
+  "codigo": "6.004",
+  "disciplina": "Estruturas de computação",
+  "titulo": "os outros quizzes da primavera de 2009 (lógica digital, linguagem de montagem do Beta, pipeline), com soluções",
+  "original": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/pages/exams/",
+  "solucoes": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/pages/exams/",
+  "curso": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Steve Ward e equipe, 6.004 Computation Structures, primavera de 2009, MIT OpenCourseWare. Ainda não adaptados.",
+  "topicos": [
+   "cc-arquitetura",
+   "cc-microarq"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "mit-6046-2015-provas",
+  "univ": "MIT",
+  "codigo": "6.046J/18.410J",
+  "disciplina": "Projeto e análise de algoritmos",
+  "titulo": "quizzes 1 e 2 e prova final da primavera de 2015, com soluções",
+  "original": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/exams/",
+  "solucoes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/exams/",
+  "curso": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Erik Demaine, Srini Devadas e Nancy Lynch, 6.046J Design and Analysis of Algorithms, primavera de 2015, MIT OpenCourseWare. Ainda não adaptadas.",
+  "topicos": [
+   "cc-algavancados"
+  ],
+  "tipo": "link",
+  "questoes": []
+ },
+ {
+  "id": "mit-6172-2018-quizzes",
+  "univ": "MIT",
+  "codigo": "6.172",
+  "disciplina": "Engenharia de desempenho de sistemas de software",
+  "titulo": "quizzes de prática do outono de 2018, a maioria com soluções",
+  "original": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/quizzes/",
+  "solucoes": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/quizzes/",
+  "curso": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/",
+  "licenca": "CC BY-NC-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credito": "Charles Leiserson e Julian Shun, 6.172 Performance Engineering of Software Systems, outono de 2018, MIT OpenCourseWare. Ainda não adaptados.",
+  "topicos": [
+   "cc-desempenho"
+  ],
+  "tipo": "link",
+  "questoes": []
+ }
+]
