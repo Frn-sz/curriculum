@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Curriculum</title>
-<meta name="description" content="Trilhas de estudo montadas a partir dos currículos de universidades: Ciência da computação, Matemática, Física e Filosofia.">
+<meta name="description" content="Trilhas de estudo montadas a partir dos currículos de universidades: Ciência da computação, Matemática, Física, Filosofia, História, Química, Sociologia, Biologia e Letras.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,9 +42,9 @@ a:hover{text-decoration-color:currentColor}
 .brand{display:inline-flex;align-items:center;gap:10px;min-height:40px;font-weight:700;font-size:16px;letter-spacing:-.01em;text-decoration:none;margin-inline-end:auto}
 .mark{width:24px;height:24px;flex:none}
 .nav{display:flex;flex-wrap:wrap;gap:4px}
-.nav a,.plink{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:8px;text-decoration:none;color:var(--muted);font-weight:500;font-size:15px}
-.nav a:hover,.plink:hover{color:var(--ink);background:color-mix(in oklab,var(--ink) 6%,transparent)}
-.nav a[aria-current=page],.plink[aria-current=page]{color:var(--ink);background:color-mix(in oklab,var(--ink) 9%,transparent)}
+.nav a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:8px;text-decoration:none;color:var(--muted);font-weight:500;font-size:15px}
+.nav a:hover{color:var(--ink);background:color-mix(in oklab,var(--ink) 6%,transparent)}
+.nav a[aria-current]{color:var(--ink);background:color-mix(in oklab,var(--ink) 9%,transparent)}
 main:focus-visible{outline:none}
 main{padding-block:clamp(28px,5vw,56px) 64px}
 h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.025em;margin:0 0 12px;text-wrap:balance;font-weight:700}
@@ -102,7 +102,7 @@ a.chip:hover{text-decoration:underline;text-decoration-color:rgb(42 35 18 / .5)}
 .sb p{margin:6px 0 0;color:var(--muted);text-wrap:pretty}
 .sb p:first-child{margin-top:9px}
 .sb .lbl{color:var(--ink);font-weight:500}
-.sb .cp{font-size:14px;overflow-wrap:anywhere}
+.sb .cp{font-size:14px;overflow-wrap:anywhere;max-width:56ch}
 .sb .cp .clbl{font-weight:500}
 .pager{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;margin-top:48px}
 .pager a{display:grid;gap:2px;padding:14px 18px;border:1px solid var(--line);border-radius:14px;text-decoration:none}
@@ -116,15 +116,26 @@ a.chip:hover{text-decoration:underline;text-decoration-color:rgb(42 35 18 / .5)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
 .kind{display:inline-block;padding:0 7px;border-radius:99px;border:1px solid var(--line-strong);font-size:13px;font-weight:500;color:var(--muted)}
 .free{display:inline-block;padding:1px 8px;border-radius:99px;background:color-mix(in oklab,var(--ink) 8%,transparent);font-size:13px;font-weight:500}
-.plan{display:grid;gap:44px;margin-top:36px}
+.plan{display:grid;gap:44px;margin-top:20px}
 .plan>*{align-content:start}
 .hint{margin:6px 0 0;font-size:14px;color:var(--muted);max-width:62ch;text-wrap:pretty}
 .week{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
-.wday{display:grid;grid-template-columns:76px minmax(0,1fr);gap:4px 12px;align-items:start;padding:14px 18px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.wday{display:grid;grid-template-columns:84px minmax(0,1fr);gap:4px 12px;align-items:start;padding:14px 18px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
 .wday.is-next{border-color:var(--chip-line)}
-.wd{padding-top:6px;font-size:15px;color:var(--muted)}
+.wd{margin:0;padding-top:4px;font-size:15px;line-height:1.35;color:var(--muted)}
+.wd b{display:block;font-weight:500}
+.wd time{font-size:14px;font-variant-numeric:tabular-nums}
+.agenda{margin-top:36px}
+.editar{margin-top:32px}
+.editar summary{width:fit-content;min-height:44px;padding:10px 12px;margin-inline-start:-12px;border-radius:8px;font-weight:500;cursor:pointer}
+.editar summary:hover{background:color-mix(in oklab,var(--ink) 6%,transparent)}
+.faz{display:flex;align-items:center;gap:10px;width:fit-content;min-height:44px;margin-top:6px;font-size:15px;font-weight:500;cursor:pointer}
+.fazw .hint{margin-top:0}
+.faz input{flex:none;width:20px;height:20px;margin:0;accent-color:var(--bar);cursor:pointer}
+.conta{margin-top:24px}
+.conta .btn{margin-top:12px}
+.conta b{overflow-wrap:anywhere}
 .is-next .wd{color:var(--ink);font-weight:500}
-.setup{display:grid;gap:36px}
 .days{margin:0;padding:0;border:0}
 .days legend{padding:0;font-size:22px;line-height:1.2;letter-spacing:-.015em;font-weight:600}
 .dayset{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:16px}
@@ -143,7 +154,7 @@ a.chip:hover{text-decoration:underline;text-decoration-color:rgb(42 35 18 / .5)}
 .field,.btn,.quiet{min-height:44px;border-radius:8px;font:inherit}
 .field{width:100%;padding:0 10px;background:var(--bg);color:var(--ink);border:1px solid var(--control)}
 .pc .field{width:auto}
-.btn{padding:0 18px;border:0;background:var(--chip);color:var(--chip-ink);font-weight:600;cursor:pointer}
+.btn{padding:0 18px;border:1px solid transparent;background:var(--chip);color:var(--chip-ink);font-weight:600;cursor:pointer}
 .quiet{padding:0 10px;border:0;background:none;color:var(--muted);font-size:15px;font-weight:500;cursor:pointer}
 .quiet:hover{color:var(--ink);background:color-mix(in oklab,var(--ink) 6%,transparent)}
 .add{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:end;margin-top:20px}
@@ -152,15 +163,15 @@ a.chip:hover{text-decoration:underline;text-decoration-color:rgb(42 35 18 / .5)}
 .note{margin-top:24px;font-size:14px;color:var(--muted)}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer .wrap{padding-block:24px}
-footer p{margin:0;max-width:75ch}
-@media (min-width:960px){.rows{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr);align-items:start}.row .shelf{display:none}.row:last-child:nth-child(odd){grid-column:1/-1}.plan{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}}
+footer p{margin:0;max-width:62ch}
+@media (min-width:960px){.rows{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr);grid-row:span 5;grid-template-rows:subgrid;row-gap:0;align-items:start}.row>div:first-child{display:contents}.row:last-child:nth-child(odd) .meter{max-width:calc(50% - 32px)}.row .shelf{display:none}.row:last-child:nth-child(odd){grid-column:1/-1}.plan{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}}
 @media (prefers-reduced-motion:no-preference){.fill{transition:width .3s cubic-bezier(.2,0,0,1)}.btn{transition:scale .15s cubic-bezier(.2,0,0,1)}.btn:active{scale:.96}}
-@media (hover:none){.nav a:hover,.plink:hover{background:none}}
-@media (forced-colors:active){.day:has(:checked){forced-color-adjust:none;background:Highlight;border-color:Highlight;color:HighlightText;outline-color:CanvasText}}
+@media (hover:none){.nav a:hover{background:none}}
+@media (forced-colors:active){.nav a[aria-current]:not(:focus-visible){outline:1px solid;outline-offset:-1px}.day:has(:checked){forced-color-adjust:none;background:Highlight;border-color:Highlight;color:HighlightText;outline-color:CanvasText}}
+@media (max-width:410px){.brand span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
 @media (max-width:640px){
-  .top .wrap{padding-block:8px 4px}
-  .nav{flex:1 1 100%;margin-inline:-4px;justify-content:space-between;gap:0}
-  .nav a{padding:0 4px;font-size:clamp(13px,3.7vw,14px)}
+  .top .wrap{padding-block:4px;gap:0 8px}
+  .nav a{padding:0 8px}
   .row .lede,.row .shelf,.row .ctx{display:none}
   main{padding-top:16px}
   .rows{margin-top:16px}
@@ -180,9 +191,12 @@ footer p{margin:0;max-width:75ch}
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#3a3a3a" stroke-width="1.4"><rect x="2.7" y="2.7" width="7.6" height="7.6" rx="2"/><rect x="12.2" y="2.7" width="7.6" height="7.6" rx="2"/><rect x="2.7" y="12.2" width="7.6" height="7.6" rx="2"/></g><g fill="#f4e7bd"><rect x="2" y="21.5" width="9" height="9" rx="2.2"/><rect x="11.5" y="21.5" width="9" height="9" rx="2.2"/><rect x="21" y="21.5" width="9" height="9" rx="2.2"/><rect x="11.5" y="12" width="9" height="9" rx="2.2"/><rect x="21" y="12" width="9" height="9" rx="2.2"/><rect x="21" y="2" width="9" height="9" rx="2.2"/></g></svg>Curriculum</a>
-    <a class="plink" id="plink" href="#plano">Planejamento</a>
-    <nav class="nav" aria-label="Trilhas" id="nav"></nav>
+    <a class="brand" href="#"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#3a3a3a" stroke-width="1.4"><rect x="2.7" y="2.7" width="7.6" height="7.6" rx="2"/><rect x="12.2" y="2.7" width="7.6" height="7.6" rx="2"/><rect x="2.7" y="12.2" width="7.6" height="7.6" rx="2"/></g><g fill="#f4e7bd"><rect x="2" y="21.5" width="9" height="9" rx="2.2"/><rect x="11.5" y="21.5" width="9" height="9" rx="2.2"/><rect x="21" y="21.5" width="9" height="9" rx="2.2"/><rect x="11.5" y="12" width="9" height="9" rx="2.2"/><rect x="21" y="12" width="9" height="9" rx="2.2"/><rect x="21" y="2" width="9" height="9" rx="2.2"/></g></svg><span>Curriculum</span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#">Trilhas</a>
+      <a href="#plano">Planejamento</a>
+      <a href="#conta">Conta</a>
+    </nav>
   </div>
 </header>
 <main id="conteudo" tabindex="-1">
@@ -190,7 +204,7 @@ footer p{margin:0;max-width:75ch}
 </main>
 <footer>
   <div class="wrap">
-    <p>Trilhas montadas em dezembro de 2026 comparando as grades oficiais de cada universidade. Capas da Open Library; quando não há capa, aparece uma capa com o título. O progresso e o planejamento ficam salvos só neste navegador.</p>
+    <p>Trilhas montadas em dezembro de 2026 comparando as grades oficiais de cada universidade. Capas da Open Library; quando não há capa, aparece uma capa com o título. O progresso e o planejamento ficam salvos neste navegador e, se você entrar, também na sua conta.</p>
   </div>
 </footer>
 <div class="sr" role="status" id="status"></div>
@@ -200,7 +214,6 @@ footer p{margin:0;max-width:75ch}
   const T = window.TRILHAS || [];
   const KEY = "curriculum:v1";
   const view = document.getElementById("view");
-  const nav = document.getElementById("nav");
   const status = document.getElementById("status");
   const main = document.getElementById("conteudo");
   const CLOTH = ["#2f4a3a", "#5a2b2b", "#24354f", "#6d5320", "#4a2f4a", "#2e4a4f"];
@@ -210,6 +223,8 @@ footer p{margin:0;max-width:75ch}
   try { saved = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; }
   catch { canSave = false; }
   const store = () => { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch { canSave = false; } };
+  let abrindo, pronta, estadoConta = {}; // conta.js, quando carregado
+  const salvar = () => { store(); pronta?.mudou(); };
 
   const steps = x => x.passos || [];
   // Marcações antigas eram por tópico: viram todos os passos do tópico.
@@ -225,12 +240,18 @@ footer p{margin:0;max-width:75ch}
   const opt = t => t.topicos.filter(x => x.optativo);
   const stepsDone = x => steps(x).filter(s => saved[s.id]).length;
   const isDone = x => steps(x).length > 0 && stepsDone(x) === steps(x).length;
+  // "Em progresso" fica junto das marcações, com este prefixo no id do tópico.
+  const FAZ = "fazendo:";
+  const fazendo = x => !!saved[FAZ + x.id] && !isDone(x);
   const sum = (list, f) => list.reduce((n, x) => n + f(x), 0);
-  const nextOf = t => core(t).find(x => !isDone(x)) || opt(t).find(x => !isDone(x));
+  const naOrdem = t => [...core(t), ...opt(t)];
+  const nextOf = t => naOrdem(t).find(x => !isDone(x) && !fazendo(x));
+  const atualOuProximo = t => naOrdem(t).find(fazendo) || nextOf(t);
   const nextStep = x => steps(x).find(s => !saved[s.id]);
   const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
   const plural = (n, one, many) => n === 1 ? one : many;
-  const noSave = () => canSave ? "" : '<p class="note">Este navegador não deixa salvar o progresso nem o planejamento. O que você marcar some ao fechar a página.</p>';
+  const FALHOU = "Não foi possível salvar na conta. O que você marcou continua neste navegador. Recarregue a página para tentar de novo.";
+  const noSave = () => estadoConta.falhou ? `<p class="note">${FALHOU}</p>` : canSave ? "" : '<p class="note">Este navegador não deixa salvar o progresso nem o planejamento. O que você marcar some ao fechar a página.</p>';
   const back = (href, label) => `<a class="back" href="${href}"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg>${esc(label)}</a>`;
 
   const cover = f => {
@@ -253,8 +274,6 @@ footer p{margin:0;max-width:75ch}
     m.querySelector(".count").textContent = `${done} de ${total} ${unit}`;
   };
 
-  const navHtml = cur => T.map(t => `<a href="#${t.id}"${t.id === cur ? ' aria-current="page"' : ""}>${esc(t.curto || t.nome)}</a>`).join("");
-
   function wireCovers() {
     view.querySelectorAll("img[data-cover]").forEach(img => {
       const drop = () => img.remove();
@@ -264,17 +283,16 @@ footer p{margin:0;max-width:75ch}
   }
 
   function home() {
-    nav.innerHTML = navHtml(null);
     document.title = "Curriculum";
     view.innerHTML = `
       <h1>Trilhas de estudo</h1>
       <p class="lede">Montadas a partir das grades de universidades como USP, MIT e Cambridge. Marque cada passo ao terminar.</p>
       <div class="rows">${T.map(t => {
-        const c = core(t), n = nextOf(t);
+        const c = core(t), n = atualOuProximo(t);
         const total = sum(c, x => steps(x).length), done = sum(c, stepsDone);
         const tdone = c.filter(isDone).length;
         const next = n
-          ? `<p class="nextline">Próximo: <a class="chip chip-sm" href="#${n.id}">${esc(n.titulo)}</a></p>`
+          ? `<p class="nextline">${fazendo(n) ? "Em progresso" : "Próximo"}: <a class="chip chip-sm" href="#${n.id}">${esc(n.titulo)}</a></p>`
           : `<p class="nextline">Trilha concluída.</p>`;
         const shelf = n ? `<div class="shelf">${n.fontes.slice(0, 3).map(cover).join("")}</div>` : "";
         return `<section class="row" aria-labelledby="h-${t.id}">
@@ -292,12 +310,13 @@ footer p{margin:0;max-width:75ch}
     wireCovers();
   }
 
-  function trow(x, i, nextId) {
+  function trow(x, i, nextId, focoId) {
     const n = steps(x).length, d = stepsDone(x);
-    return `<li class="trow${isDone(x) ? " is-done" : ""}${x.id === nextId ? " is-next" : ""}">
+    const tag = fazendo(x) ? "Em progresso" : x.id === nextId ? "Próximo" : "";
+    return `<li class="trow${isDone(x) ? " is-done" : ""}${x.id === focoId ? " is-next" : ""}">
       <span class="num" aria-hidden="true">${i + 1}</span>
       <div>
-        <a class="chip" href="#${x.id}">${esc(x.titulo)}${x.id === nextId ? '<span class="tag">Próximo</span>' : ""}</a>
+        <a class="chip" href="#${x.id}">${esc(x.titulo)}${tag ? `<span class="tag">${tag}</span>` : ""}</a>
         <p class="sum">${esc(x.resumo)}</p>
       </div>
       <div class="mini">
@@ -308,9 +327,8 @@ footer p{margin:0;max-width:75ch}
   }
 
   function trilha(t) {
-    nav.innerHTML = navHtml(t.id);
     document.title = t.nome + " · Curriculum";
-    const c = core(t), o = opt(t), n = nextOf(t), nid = n ? n.id : null;
+    const c = core(t), o = opt(t), n = nextOf(t), nid = n ? n.id : null, fid = atualOuProximo(t)?.id;
     const total = sum(c, x => steps(x).length);
     view.innerHTML = `
       ${back("#", "Trilhas")}
@@ -322,9 +340,9 @@ footer p{margin:0;max-width:75ch}
         <p class="ctx">${c.filter(isDone).length} de ${c.length} ${plural(c.length, "tópico concluído", "tópicos concluídos")}</p>
       </div>
       <h2 class="sr">Tópicos do núcleo</h2>
-      <ol class="list">${c.map((x, i) => trow(x, i, nid)).join("")}</ol>
+      <ol class="list">${c.map((x, i) => trow(x, i, nid, fid)).join("")}</ol>
       ${o.length ? `<div class="sub"><h2>Optativos</h2><span class="count">${o.filter(isDone).length} de ${o.length} concluídos</span></div>
-      <ol class="list list-opt">${o.map((x, i) => trow(x, c.length + i, nid)).join("")}</ol>` : ""}
+      <ol class="list list-opt">${o.map((x, i) => trow(x, c.length + i, nid, fid)).join("")}</ol>` : ""}
       ${noSave()}`;
   }
 
@@ -355,7 +373,6 @@ footer p{margin:0;max-width:75ch}
   const TIPO = { livro: "Livro", aulas: "Aulas", texto: "Texto", site: "Site", artigo: "Artigo", aula: "Aula", palestra: "Palestra", post: "Post" };
 
   function topico(t, x) {
-    nav.innerHTML = navHtml(t.id);
     document.title = x.titulo + " · Curriculum";
     const all = [...core(t), ...opt(t)];
     const i = all.indexOf(x), prev = all[i - 1], next = all[i + 1];
@@ -368,6 +385,8 @@ footer p{margin:0;max-width:75ch}
         <p class="lede">${esc(x.resumo)}</p>
         <p class="ctx">${esc(where)}</p>
         ${meter("m-" + x.id, stepsDone(x), n, "Progresso em " + x.titulo, plural(n, "passo", "passos"))}
+        <div class="fazw"${isDone(x) ? " hidden" : ""}><label class="faz"><input type="checkbox" id="faz" aria-describedby="faz-dica"${fazendo(x) ? " checked" : ""}>Em progresso</label>
+        <p class="hint" id="faz-dica">Fica no lugar do próximo tópico na página inicial e no planejamento. Marcar um passo já põe o tópico em progresso.</p></div>
       </div>
       <div class="sec"><h2>O que aprender</h2><span class="count">Marque cada passo ao terminar</span></div>
       <ol class="steps">${steps(x).map((s, k) => stepHtml(s, k, ns && ns.id)).join("")}</ol>
@@ -375,17 +394,28 @@ footer p{margin:0;max-width:75ch}
       <ul class="fontes" aria-label="Fontes de ${esc(x.titulo)}">${x.fontes.map(fonteHtml).join("")}</ul>
       <nav class="pager" aria-label="Outros tópicos">
         ${prev ? `<a href="#${prev.id}"><span class="dir">Tópico anterior</span>${esc(prev.titulo)}</a>` : "<span></span>"}
-        ${next ? `<a class="nx" href="#${next.id}"><span class="dir">Próximo tópico</span>${esc(next.titulo)}</a>` : ""}
+        ${next ? `<a class="nx" href="#${next.id}"><span class="dir">Tópico seguinte</span>${esc(next.titulo)}</a>` : ""}
       </nav>
       ${noSave()}`;
     wireCovers();
     view.querySelectorAll("input[data-step]").forEach(box => box.addEventListener("change", () => toggle(x, box)));
+    const faz = document.getElementById("faz");
+    faz.addEventListener("change", () => {
+      if (faz.checked) saved[FAZ + x.id] = true; else delete saved[FAZ + x.id];
+      salvar();
+      status.textContent = `${x.titulo} ${faz.checked ? "está" : "não está mais"} em progresso.`;
+    });
   }
 
   function toggle(x, box) {
-    const id = box.dataset.step;
+    const id = box.dataset.step, antes = fazendo(x);
+    if (box.checked || isDone(x)) saved[FAZ + x.id] = true;
     if (box.checked) saved[id] = true; else delete saved[id];
-    store();
+    if (isDone(x)) delete saved[FAZ + x.id];
+    salvar();
+    const faz = document.getElementById("faz");
+    faz.checked = fazendo(x);
+    faz.closest(".fazw").hidden = isDone(x);
     const ns = nextStep(x);
     view.querySelectorAll(".step").forEach(li => {
       li.classList.toggle("is-done", !!saved[li.id]);
@@ -398,7 +428,7 @@ footer p{margin:0;max-width:75ch}
     const n = steps(x).length, d = stepsDone(x);
     setMeter("m-" + x.id, d, n, plural(n, "passo", "passos"));
     const s = steps(x).find(y => y.id === id);
-    status.textContent = `${s.t} ${box.checked ? "marcado" : "desmarcado"}. ${d} de ${n} passos${d === n ? ", tópico concluído" : ""}.`;
+    status.textContent = `${s.t} ${box.checked ? "marcado" : "desmarcado"}. ${d} de ${n} passos${d === n ? ", tópico concluído" : ""}.${fazendo(x) && !antes ? " Tópico em progresso." : ""}`;
   }
 
   // Planejamento: frentes {id de trilha ou de tópico, p: 1 baixa, 2 normal, 3 alta} e dias da semana (0 = domingo).
@@ -409,19 +439,27 @@ footer p{margin:0;max-width:75ch}
   const topicoDe = id => trilhaDe(id)?.topicos.find(x => x.id === id);
 
   const plano = { dias: [1, 2, 3, 4, 5], frentes: [] };
-  try {
-    const p = JSON.parse(localStorage.getItem(PKEY) || "{}") || {};
+  let outras = []; // frentes que este data.js não conhece (versão antiga em cache): guardadas para não sumirem do plano
+  const lerPlano = texto => {
+    plano.frentes = outras = [];
+    const p = JSON.parse(texto || "{}") || {};
     if (Array.isArray(p.dias)) plano.dias = DIAS.map(d => d[0]).filter(d => p.dias.includes(d));
-    if (Array.isArray(p.frentes)) plano.frentes = p.frentes.filter((f, i, all) => f && trilhaDe(f.id) && PRIO[f.p] && all.findIndex(g => g?.id === f.id) === i);
-  } catch {}
-  const storePlano = () => { try { localStorage.setItem(PKEY, JSON.stringify(plano)); } catch { canSave = false; } };
+    if (!Array.isArray(p.frentes)) return;
+    const todas = p.frentes.filter((f, i, all) => f && PRIO[f.p] && all.findIndex(g => g?.id === f.id) === i);
+    plano.frentes = todas.filter(f => trilhaDe(f.id));
+    outras = todas.filter(f => !trilhaDe(f.id));
+  };
+  try { lerPlano(localStorage.getItem(PKEY)); } catch {}
+  const textoPlano = () => JSON.stringify({ dias: plano.dias, frentes: [...plano.frentes, ...outras] });
+  const storePlano = () => { try { localStorage.setItem(PKEY, textoPlano()); } catch { canSave = false; } };
 
-  // Tópico atual da frente. A trilha pula os tópicos que estão separados no plano.
+  // Tópico atual da frente: o que está em progresso ou o próximo. A trilha pula os tópicos que estão separados no plano.
   const atual = f => {
     const x = topicoDe(f.id);
     if (x) return isDone(x) ? undefined : x;
     const t = trilhaDe(f.id);
-    return [...core(t), ...opt(t)].find(y => !isDone(y) && !plano.frentes.some(g => g.id === y.id));
+    const faltam = naOrdem(t).filter(y => !isDone(y) && !plano.frentes.some(g => g.id === y.id));
+    return faltam.find(fazendo) || faltam[0];
   };
 
   // Um dia para cada frente, da maior prioridade para a menor; o que sobra é proporcional ao peso (Sainte-Laguë).
@@ -453,21 +491,30 @@ footer p{margin:0;max-width:75ch}
   }
 
   function semanaHtml(s) {
-    if (!plano.frentes.length) return '<p class="hint">Adicione uma trilha ou um tópico para montar a semana.</p>';
-    if (!plano.dias.length) return '<p class="hint">Marque pelo menos um dia de estudo.</p>';
-    if (!s.dias.length) return '<p class="hint">Você concluiu tudo o que está no plano. Adicione outra trilha ou outro tópico para continuar.</p>';
-    const hoje = new Date().getDay(), falta = d => (d.dia[0] - hoje + 7) % 7;
-    const prox = s.dias.reduce((a, b) => falta(b) < falta(a) ? b : a);
-    return `<ol class="week">${s.dias.map(d => {
-      const x = atual(d.f), on = d === prox;
-      return `<li class="wday${on ? " is-next" : ""}">
-        <span class="wd">${d.dia[2]}</span>
-        <div>
-          <a class="chip" href="#${x.id}">${esc(x.titulo)}${on ? `<span class="tag">${falta(d) ? "Próximo" : "Hoje"}</span>` : ""}</a>
-          <p class="hint">${on ? `Próximo passo: ${esc(nextStep(x).t)}` : esc(trilhaDe(x.id).nome)}</p>
-        </div>
+    if (!plano.frentes.length) return '<p class="hint">Seu plano está vazio. Adicione uma trilha ou um tópico em Editar planejamento.</p>';
+    if (!plano.dias.length) return '<p class="hint">Nenhum dia de estudo marcado. Marque pelo menos um em Editar planejamento.</p>';
+    if (!s.dias.length) return '<p class="hint">Você concluiu tudo o que está no plano. Adicione outra trilha ou outro tópico em Editar planejamento.</p>';
+    const hoje = new Date();
+    const dias = Array.from({ length: 7 }, (_, i) => {
+      const data = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate() + i);
+      return { i, data, nome: DIAS.find(d => d[0] === data.getDay())[2], f: s.dias.find(d => d.dia[0] === data.getDay())?.f };
+    });
+    const prox = dias.find(d => d.f);
+    const dois = n => String(n).padStart(2, "0");
+    return `<ol class="week">${dias.map(d => {
+      const x = d.f && atual(d.f), dia = dois(d.data.getDate()), mes = dois(d.data.getMonth() + 1);
+      return `<li class="wday${d === prox ? " is-next" : ""}">
+        <p class="wd"><b>${["Hoje", "Amanhã"][d.i] || d.nome}</b> <time datetime="${d.data.getFullYear()}-${mes}-${dia}">${dia}/${mes}</time></p>
+        ${x ? `<div><a class="chip" href="#${x.id}">${esc(x.titulo)}</a>
+          <p class="hint">${d === prox ? `Próximo passo: ${esc(nextStep(x).t)}` : esc(trilhaDe(x.id).nome)}</p></div>` : '<p class="hint">Sem estudo</p>'}
       </li>`;
-    }).join("")}</ol>`;
+    }).join("")}</ol>${semDia(s)}`;
+  }
+
+  // Frente que não coube nos dias marcados: sem este aviso ela sumiria do calendário.
+  function semDia(s) {
+    const fora = plano.frentes.filter(f => atual(f) && !s.cota(f)).map(f => topicoDe(f.id)?.titulo || trilhaDe(f.id).nome);
+    return fora.length ? `<p class="hint">${esc(new Intl.ListFormat("pt-BR").format(fora))} ${plural(fora.length, "ficou", "ficaram")} sem dia nesta semana. Marque mais dias ou aumente a prioridade em Editar planejamento.</p>` : "";
   }
 
   function frenteHtml(f, s) {
@@ -495,14 +542,13 @@ footer p{margin:0;max-width:75ch}
   }
 
   function planejamento() {
-    nav.innerHTML = navHtml(null);
     document.title = "Planejamento · Curriculum";
     view.innerHTML = `
       <h1>Planejamento</h1>
-      <p class="lede">Escolha os dias e o que estudar. Quanto maior a prioridade, mais dias na semana.</p>
-      <div class="plan">
-        <section aria-labelledby="h-semana"><h2 id="h-semana">Sua semana</h2><div id="semana"></div></section>
-        <div class="setup">
+      <section class="agenda" aria-labelledby="h-semana"><h2 id="h-semana">Próximos 7 dias</h2><div id="semana"></div></section>
+      <details class="editar" id="editar"><summary>Editar planejamento</summary>
+        <p class="hint">Escolha os dias e o que estudar. Quanto maior a prioridade, mais dias na semana.</p>
+        <div class="plan">
           <fieldset class="days"><legend>Dias de estudo</legend>
             <div class="dayset">${DIAS.map(([d, curto, nome]) => `<label class="day"><input type="checkbox" value="${d}" aria-label="${nome}"${plano.dias.includes(d) ? " checked" : ""}><span aria-hidden="true">${curto}</span></label>`).join("")}</div>
           </fieldset>
@@ -515,7 +561,7 @@ footer p{margin:0;max-width:75ch}
             <p class="hint">Para estudar um tópico antes dos outros, adicione-o separado da trilha e dê prioridade alta. A trilha segue sem ele.</p>
           </section>
         </div>
-      </div>
+      </details>
       <div id="aviso"></div>`;
     const el = id => document.getElementById(id);
     const desenhar = () => {
@@ -525,7 +571,7 @@ footer p{margin:0;max-width:75ch}
       el("novo").innerHTML = opcoesHtml();
       el("aviso").innerHTML = noSave();
     };
-    const mudar = msg => { storePlano(); desenhar(); status.textContent = msg; };
+    const mudar = msg => { storePlano(); pronta?.mudou(); desenhar(); status.textContent = msg; };
     const nomeDe = id => topicoDe(id)?.titulo || trilhaDe(id).nome;
 
     view.querySelector(".dayset").addEventListener("change", e => {
@@ -542,9 +588,10 @@ footer p{margin:0;max-width:75ch}
     el("frentes").addEventListener("click", e => {
       const id = e.target.dataset.tirar;
       if (!id) return;
-      plano.frentes = plano.frentes.filter(f => f.id !== id);
+      const i = plano.frentes.findIndex(f => f.id === id);
+      plano.frentes.splice(i, 1);
       mudar(`${nomeDe(id)} saiu do plano.`);
-      el("novo").focus();
+      (el("frentes").querySelectorAll("[data-tirar]")[i] ?? el("novo")).focus();
     });
     el("add").addEventListener("submit", e => {
       e.preventDefault();
@@ -556,24 +603,115 @@ footer p{margin:0;max-width:75ch}
     desenhar();
   }
 
-  function route() {
+  const CKEY = "curriculum:conta:v1";
+  // Conta: conta.js só é baixado para quem já entrou ou abriu esta página.
+  const marcas = () => JSON.stringify([Object.keys(saved).sort(), plano]);
+  const ponte = {
+    ler: () => ({ progresso: { ...saved }, plano: plano.frentes.length + outras.length ? textoPlano() : "" }),
+    gravar(d) {
+      const antes = marcas();
+      saved = { ...d.progresso };
+      lerPlano(d.plano);
+      store();
+      storePlano();
+      if (marcas() !== antes) redesenhar();
+    },
+    avisar(e) {
+      const caiu = e.falhou && !estadoConta.falhou;
+      estadoConta = e;
+      if (location.hash === "#conta") contaHtml();
+      else if (caiu) { redesenhar(); status.textContent = FALHOU; }
+    },
+  };
+  const abrirConta = () => abrindo ??= import("./conta.js").then(m => m.abrir(ponte)).then(c => { pronta = c; })
+    .catch(e => { console.error(e); abrindo = null; ponte.avisar({ erro: true }); });
+
+  function contaHtml(aviso = "") {
+    const e = estadoConta, el = document.getElementById("conta"), foco = el.contains(document.activeElement);
+    el.innerHTML = e.erro ? '<p>Não foi possível abrir a conta.</p><button class="btn" type="button" id="tentar">Tentar de novo</button>'
+      : !e.pronta ? "<p>Carregando…</p>"
+      : e.email ? `<p>Você entrou como <b>${esc(e.email)}</b>.</p>
+        <p class="hint">${e.falhou ? FALHOU : e.salvo ? "Tudo salvo na conta." : "Salvando…"}</p>
+        <button class="btn" type="button" id="sair">Sair</button>
+        <p class="hint">Sair tira o progresso e o planejamento deste navegador. Eles continuam na conta.</p>`
+      : `<button class="btn" type="button" id="entrar">Entrar com o Google</button>
+        <p class="hint">Ao entrar, o que já está marcado aqui é somado ao que está na conta. Se a conta já tiver um planejamento, ele substitui o deste navegador.</p>`;
+    if (aviso) el.insertAdjacentHTML("beforeend", `<p class="note">${esc(aviso)}</p>`);
+    status.textContent = aviso || (e.erro ? "Não foi possível abrir a conta." : "");
+    document.getElementById("tentar")?.addEventListener("click", abrirConta);
+    document.getElementById("entrar")?.addEventListener("click", () => pronta.entrar().catch(x => {
+      if (["auth/popup-closed-by-user", "auth/cancelled-popup-request"].includes(x.code)) return;
+      console.error(x);
+      contaHtml(x.code === "auth/popup-blocked" ? "O navegador bloqueou a janela do Google. Libere pop-ups para este site e tente de novo." : "Não foi possível entrar. Confira a conexão e tente de novo.");
+    }));
+    document.getElementById("sair")?.addEventListener("click", async () => {
+      if (!await pronta.sair()) contaHtml(`Ainda há marcações que não chegaram à conta. ${estadoConta.falhou ? "Recarregue a página" : "Confira a conexão"} e tente sair de novo.`);
+    });
+    if (foco) el.querySelector("button")?.focus();
+  }
+
+  function paginaConta() {
+    document.title = "Conta · Curriculum";
+    view.innerHTML = `
+      <h1>Conta</h1>
+      <p class="lede">Veja o mesmo progresso e o mesmo planejamento em todos os seus aparelhos.</p>
+      <div class="conta" id="conta"></div>`;
+    contaHtml();
+    abrirConta();
+  }
+
+  function pagina() {
     const h = decodeURIComponent(location.hash.slice(1));
-    const plink = document.getElementById("plink");
-    if (h === "plano") plink.setAttribute("aria-current", "page"); else plink.removeAttribute("aria-current");
     const t = T.find(x => x.id === h);
     if (h === "plano") planejamento();
+    else if (h === "conta") paginaConta();
     else if (t) trilha(t);
     else {
       const owner = T.find(x => x.topicos.some(y => y.id === h));
       if (owner) topico(owner, owner.topicos.find(y => y.id === h));
       else home();
     }
-    window.scrollTo(0, 0);
+    for (const a of document.querySelectorAll(".nav a")) {
+      const alvo = a.hash.slice(1);
+      if (alvo === h) a.setAttribute("aria-current", "page");
+      else if (!alvo && trilhaDe(h)) a.setAttribute("aria-current", "true");
+      else a.removeAttribute("aria-current");
+    }
   }
+
+  const route = () => { pagina(); window.scrollTo(0, 0); };
+
+  // Redesenha sem tirar o leitor do lugar, quando chegam marcações de outro aparelho ou o dia vira.
+  function redesenhar() {
+    if (location.hash === "#conta") return;
+    const { id, dataset } = document.activeElement, passo = dataset.step, aberto = document.getElementById("editar")?.open;
+    pagina();
+    if (aberto) document.getElementById("editar").open = true;
+    const foco = passo ? view.querySelector(`[data-step="${CSS.escape(passo)}"]`) : document.getElementById(id);
+    foco?.focus({ preventScroll: true });
+  }
+  let dia = new Date().toDateString();
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden || dia === new Date().toDateString()) return;
+    dia = new Date().toDateString();
+    redesenhar();
+  });
 
   document.querySelector(".skip").addEventListener("click", e => { e.preventDefault(); main.focus(); });
   window.addEventListener("hashchange", () => { route(); main.focus({ preventScroll: true }); });
+  // Outra aba deste navegador mudou os dados. Entrar e sair recarregam, para nenhuma aba ficar com dados de outra conta.
+  window.addEventListener("storage", e => {
+    if (e.key === CKEY && !(e.oldValue && e.newValue)) return location.reload();
+    if (e.key === KEY) saved = JSON.parse(e.newValue || "{}");
+    else if (e.key === PKEY) lerPlano(e.newValue);
+    else return;
+    if (localStorage.getItem(CKEY)) pronta?.mudou();
+    redesenhar();
+  });
+  window.addEventListener("pageshow", e => { if (e.persisted) location.reload(); });
+
   route();
+  try { if (localStorage.getItem(CKEY)) abrirConta(); } catch {}
 }
 </script>
 </body>

@@ -17678,5 +17678,13995 @@ window.TRILHAS = [
         ]
       }
     ]
+  },
+  {
+    "id": "qui",
+    "nome": "Química",
+    "resumo": "Da química geral ao núcleo do bacharelado: orgânica, analítica, físico-química, inorgânica, bioquímica e prática de laboratório.",
+    "consultados": "USP (IQ, Bacharelado em Química), Unicamp (IQ, curso 5), MIT (Course 5 e OCW), Cambridge (Natural Sciences Tripos, Chemistry), Oxford, Yale e Berkeley.",
+    "topicos": [
+      {
+        "id": "qui-geral1",
+        "titulo": "Química geral I: átomos, ligações e matéria",
+        "resumo": "Medidas, mol, estequiometria, estrutura eletrônica, tabela periódica, ligações químicas, gases e fases condensadas.",
+        "fontes": [
+          {
+            "t": "Princípios de química: questionando a vida moderna e o meio ambiente",
+            "a": "Peter Atkins, Loretta Jones e Leroy Laverman",
+            "isbn": "9788582604618",
+            "nota": "7ª ed. (Bookman, 2018). Livro-texto de referência do primeiro ano, mais exigente que os manuais introdutórios.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Química: a ciência central",
+            "a": "Theodore Brown, Eugene LeMay, Bruce Bursten e outros",
+            "isbn": "9788543005652",
+            "nota": "13ª ed. (Pearson, 2016). Muitos exercícios graduados, bom para quem retoma a química do ensino médio.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Chemistry 2e",
+            "a": "Paul Flowers, Klaus Theopold, Richard Langley e William Robinson",
+            "isbn": "9781947172623",
+            "url": "https://openstax.org/details/books/chemistry-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro completo na web e em PDF, com gabarito de parte dos exercícios.",
+            "tipo": "livro"
+          },
+          {
+            "t": "5.111SC Principles of Chemical Science",
+            "a": "Catherine Drennan (MIT OCW)",
+            "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/",
+            "livre": true,
+            "nota": "35 aulas gravadas em 2014, com notas, listas e provas resolvidas.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Química Geral e Inorgânica Básica",
+            "a": "Dalva Lúcia Araújo de Faria (USP)",
+            "url": "https://www.youtube.com/playlist?list=PLAudUnJeNg4vPBwTS8TXgo7mp-3cENkPs",
+            "livre": true,
+            "nota": "Curso do Instituto de Química da USP gravado em 2015, em português.",
+            "tipo": "aulas"
+          }
+        ],
+        "passos": [
+          {
+            "id": "qui-geral1-1",
+            "t": "Medidas, unidades e algarismos significativos",
+            "d": "Grandezas do SI, conversão de unidades, exatidão, precisão e arredondamento. Todo resultado em química é um número com unidade e com incerteza.",
+            "onde": "OpenStax, seções 1.4 a 1.6; USP, aula 2",
+            "fazer": "Copie de cinco rótulos de casa a massa, o volume ou a concentração, converta tudo para kg, m³ e mol/L quando couber e escreva cada resultado com o número correto de algarismos significativos.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The International System of Units (SI Brochure)",
+                "a": "BIPM",
+                "url": "https://www.bipm.org/en/publications/si-brochure",
+                "nota": "Texto oficial do SI, com as definições em vigor desde 2019."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral1-2",
+            "t": "Átomos, isótopos e massa atômica",
+            "d": "Prótons, nêutrons, elétrons, íons e a massa atômica como média ponderada dos isótopos. É a linguagem usada em todas as fórmulas que vêm depois.",
+            "onde": "OpenStax, seções 2.1 a 2.3 e 2.5; MIT 5.111, aula 2",
+            "fazer": "Procure as massas e abundâncias de ³⁵Cl, ³⁷Cl, ⁷⁹Br e ⁸¹Br, calcule as massas atômicas do cloro e do bromo e compare com a tabela da IUPAC.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Isótopos e Massa Atômica",
+                "a": "PhET (University of Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/isotopes-and-atomic-mass",
+                "nota": "Simulação para misturar isótopos e ver a média mudar."
+              },
+              {
+                "tipo": "texto",
+                "t": "Periodic Table of Elements",
+                "a": "IUPAC",
+                "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+                "nota": "Tabela oficial, com as massas atômicas recomendadas."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral1-3",
+            "t": "Mol, fórmulas e concentração",
+            "d": "O mol liga a contagem de partículas à massa na balança. Daí saem a fórmula mínima, a fórmula molecular, a nomenclatura básica e a concentração em mol/L.",
+            "onde": "OpenStax, seções 2.4, 2.6, 2.7 e 3.1 a 3.4",
+            "fazer": "Resolva no laboratório virtual as quatro soluções-estoque pedidas, com NaCl, MgCl₂ e Na₂SO₄·10H₂O. Faça a conta da massa no papel antes e confira a concentração no visor da solução.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Making Stock Solutions from Solids",
+                "a": "ChemCollective",
+                "url": "https://chemcollective.org/activities/vlab/67",
+                "nota": "Preparo de soluções na bancada virtual."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Definition of the mole (IUPAC Recommendation 2017)",
+                "a": "Roberto Marquardt e outros",
+                "ano": 2018,
+                "url": "https://doi.org/10.1515/pac-2017-0106",
+                "nota": "Explica a passagem da definição pelo carbono-12 para o número fixo de Avogadro."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral1-4",
+            "t": "Reações químicas e estequiometria",
+            "d": "Balanceamento, tipos de reação, reagente limitante e rendimento. É o cálculo que responde quanto se gasta e quanto se obtém.",
+            "onde": "OpenStax, seções 4.1 a 4.5; USP, aulas 4 e 5",
+            "fazer": "Resolva os problemas de reagente limitante do ChemCollective e faça uma planilha que receba as massas de dois reagentes e devolva o limitante, o excesso e o rendimento teórico.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Textbook Style Limiting Reagents Problems",
+                "a": "ChemCollective",
+                "url": "https://chemcollective.org/activities/vlab/79",
+                "nota": "Problemas de reagente limitante conferidos na bancada virtual."
+              },
+              {
+                "tipo": "prática",
+                "t": "Reagentes, Produtos e Excesso",
+                "a": "PhET (University of Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/reactants-products-and-leftovers",
+                "nota": "Boa primeira passada para quem trava na ideia de excesso."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral1-5",
+            "t": "Estrutura eletrônica do átomo",
+            "d": "Luz, espectro do hidrogênio, orbitais, números quânticos e configurações eletrônicas. A origem dessas ideias está em Física › Física moderna: as origens da quântica; aqui importa usá-las para prever propriedades.",
+            "onde": "OpenStax, seções 6.1 a 6.4; MIT 5.111, aulas 3 a 7",
+            "fazer": "Calcule com a equação de Rydberg os comprimentos de onda das quatro primeiras linhas de Balmer e confira com as linhas do H I na base do NIST.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Atomic Spectra Database: Lines Form",
+                "a": "NIST",
+                "url": "https://physics.nist.gov/PhysRefData/ASD/lines_form.html",
+                "nota": "Linhas espectrais medidas de todos os elementos; peça H I entre 380 e 700 nm."
+              },
+              {
+                "tipo": "prática",
+                "t": "Modelos do Átomo de Hidrogênio",
+                "a": "PhET (University of Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/models-of-the-hydrogen-atom",
+                "nota": "Compara o que cada modelo atômico prevê com o espectro observado."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral1-6",
+            "t": "Tabela periódica e propriedades periódicas",
+            "d": "Raio, energia de ionização, afinidade eletrônica e eletronegatividade a partir da carga nuclear efetiva. A posição exata de alguns elementos ainda é discutida: há quem ponha lantânio e actínio no grupo 3 e quem ponha lutécio e laurêncio.",
+            "onde": "OpenStax, seções 2.5 e 6.5; MIT 5.111, aula 8",
+            "fazer": "Faça o gráfico da primeira energia de ionização contra o número atômico, de H a Kr, e explique por escrito as quedas de Be para B e de N para O.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Provisional Report on Discussions on Group 3 of The Periodic Table",
+                "a": "Eric Scerri",
+                "ano": 2021,
+                "url": "https://doi.org/10.1515/ci-2021-0115",
+                "nota": "Relatório do grupo da IUPAC encarregado da questão, com os argumentos de cada arranjo."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral1-7",
+            "t": "Ligação iônica, ligação covalente e estruturas de Lewis",
+            "d": "Pares de elétrons, octeto, carga formal, ressonância e energia de ligação. A estrutura de Lewis é um modelo simples que acerta muito, e vale saber onde falha.",
+            "onde": "OpenStax, seções 7.1 a 7.5; MIT 5.111, aulas 9 a 11; USP, aulas 12 a 17",
+            "fazer": "Desenhe as estruturas de NO₃⁻, CO, SO₂, O₃, BF₃ e SF₆ com todas as cargas formais e diga em quais há ressonância e em quais o octeto não é obedecido.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Atom and the Molecule",
+                "a": "Gilbert N. Lewis",
+                "ano": 1916,
+                "url": "https://doi.org/10.1021/ja02261a002",
+                "nota": "O artigo em que a ligação covalente aparece como par de elétrons compartilhado."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral1-8",
+            "t": "Geometria molecular, hibridização e orbitais moleculares",
+            "d": "VSEPR prevê a forma; a hibridização e os orbitais moleculares explicam a ligação. Só a teoria de orbitais moleculares dá conta do paramagnetismo do O₂ de modo direto.",
+            "onde": "OpenStax, seções 7.6 e 8.1 a 8.4; MIT 5.111, aulas 12 a 14; USP, aulas 16 e 18 a 21",
+            "fazer": "Preencha os diagramas de orbitais moleculares de N₂, O₂, O₂⁻ e O₂²⁻, calcule as ordens de ligação e verifique se os comprimentos de ligação tabelados seguem a ordem prevista.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Geometria Molecular",
+                "a": "PhET (University of Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/molecule-shapes",
+                "nota": "Monte as moléculas do exercício e meça os ângulos."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral1-9",
+            "t": "Gases ideais e reais",
+            "d": "Equação do gás ideal, misturas, efusão e os desvios de van der Waals. A teoria cinética está em Física › Termodinâmica; aqui ela serve para calcular quantidades em reações com gases.",
+            "onde": "OpenStax, seções 9.1 a 9.6; USP, aula 24",
+            "fazer": "Baixe do NIST a densidade do CO₂ a 300 K entre 1 e 60 bar, calcule o fator de compressibilidade Z em cada ponto e compare com o previsto pela equação de van der Waals.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Thermophysical Properties of Fluid Systems",
+                "a": "NIST",
+                "url": "https://webbook.nist.gov/chemistry/fluid/",
+                "nota": "Tabela P, V e T de dezenas de fluidos, com opção de isoterma."
+              },
+              {
+                "tipo": "prática",
+                "t": "Propriedades dos Gases",
+                "a": "PhET (University of Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/gas-properties",
+                "nota": "Para ver pressão, volume e temperatura mudarem com as partículas."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral1-10",
+            "t": "Forças intermoleculares, líquidos e sólidos",
+            "d": "Interações de dispersão, entre dipolos e ligação de hidrogênio, com diagramas de fase e redes cristalinas. A natureza da ligação de hidrogênio é debatida: a IUPAC a define por um conjunto de evidências, e há autores que defendem tratá-la como parte do contínuo das ligações covalentes.",
+            "onde": "OpenStax, seções 10.1 a 10.6; USP, aulas 22 e 23",
+            "fazer": "Monte com dados do NIST WebBook a tabela dos pontos de ebulição de CH₄, NH₃, H₂O, HF, SiH₄, PH₃, H₂S e HCl, faça o gráfico por período e separe o efeito da dispersão do efeito da ligação de hidrogênio.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Um Outro Olhar Sobre as Ligações Hidrogênio",
+                "a": "Marcelo Herbst e Antônio Monteiro Filho",
+                "ano": 2019,
+                "url": "https://doi.org/10.21577/0104-8899.20160142",
+                "nota": "Defende que a ligação de hidrogênio não é uma interação intermolecular genuína."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Definition of the hydrogen bond (IUPAC Recommendations 2011)",
+                "a": "Elangannan Arunan e outros",
+                "ano": 2011,
+                "url": "https://doi.org/10.1351/PAC-REC-10-01-02",
+                "nota": "A definição recomendada e os critérios usados como evidência."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL1101",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4601200",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/qg.html",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20IA%20Course%20guide%202026.pdf",
+          "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/",
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      {
+        "id": "qui-geral2",
+        "titulo": "Química geral II: energia, equilíbrio e velocidade",
+        "resumo": "Termoquímica, soluções, equilíbrio, ácidos e bases, solubilidade, eletroquímica e cinética no nível do primeiro ano.",
+        "fontes": [
+          {
+            "t": "Princípios de química: questionando a vida moderna e o meio ambiente",
+            "a": "Peter Atkins, Loretta Jones e Leroy Laverman",
+            "isbn": "9788582604618",
+            "nota": "7ª ed. (Bookman, 2018). Livro-texto de referência do primeiro ano, mais exigente que os manuais introdutórios.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Química: a ciência central",
+            "a": "Theodore Brown, Eugene LeMay, Bruce Bursten e outros",
+            "isbn": "9788543005652",
+            "nota": "13ª ed. (Pearson, 2016). Muitos exercícios graduados, bom para quem retoma a química do ensino médio.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Chemistry 2e",
+            "a": "Paul Flowers, Klaus Theopold, Richard Langley e William Robinson",
+            "isbn": "9781947172623",
+            "url": "https://openstax.org/details/books/chemistry-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro completo na web e em PDF, com gabarito de parte dos exercícios.",
+            "tipo": "livro"
+          },
+          {
+            "t": "5.111SC Principles of Chemical Science",
+            "a": "Catherine Drennan (MIT OCW)",
+            "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/",
+            "livre": true,
+            "nota": "35 aulas gravadas em 2014, com notas, listas e provas resolvidas.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Química Geral e Inorgânica Básica",
+            "a": "Dalva Lúcia Araújo de Faria (USP)",
+            "url": "https://www.youtube.com/playlist?list=PLAudUnJeNg4vPBwTS8TXgo7mp-3cENkPs",
+            "livre": true,
+            "nota": "Curso do Instituto de Química da USP gravado em 2015, em português.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "ChemCollective: Virtual Labs",
+            "a": "David Yaron e outros (Carnegie Mellon)",
+            "url": "https://chemcollective.org/vlabs",
+            "livre": true,
+            "nota": "Bancada virtual que roda no navegador, com vidraria, reagentes e problemas prontos.",
+            "tipo": "site"
+          }
+        ],
+        "passos": [
+          {
+            "id": "qui-geral2-1",
+            "t": "Termoquímica e calorimetria",
+            "d": "Calor, entalpia, lei de Hess e entalpias de formação. Permite prever quanto calor uma reação libera sem medi-la.",
+            "onde": "OpenStax, seções 5.1 a 5.3; MIT 5.111, aula 15; USP, aula 24",
+            "fazer": "Faça no laboratório virtual o experimento da lei de Hess: meça o calor de dissolver NaOH sólido em água (1), de reagir NaOH sólido com HCl (2) e de reagir as duas soluções (3), e verifique se (1) + (3) = (2).",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Heats of Reaction: Hess' Law",
+                "a": "ChemCollective",
+                "url": "https://chemcollective.org/vlab/138",
+                "nota": "Calorimetria de neutralização e dissolução sem manusear reagente algum."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral2-2",
+            "t": "Entropia e energia livre",
+            "d": "Segunda lei, entropia e energia de Gibbs como critério de espontaneidade. A imagem da entropia como desordem é comum e criticada; a leitura estatística fala em número de microestados.",
+            "onde": "OpenStax, seções 16.1 a 16.4; MIT 5.111, aulas 16 e 17; USP, aulas 25 a 27",
+            "fazer": "Com as tabelas do apêndice G do OpenStax, calcule ΔH°, ΔS° e a temperatura em que CaCO₃(s) → CaO(s) + CO₂(g) passa a ter ΔG° negativo. O resultado fica perto de 1100 K.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "As Muitas Interpretações da Entropia e a Criação de Um Material Didático Para o Ensino da Interpretação Probabilística da Entropia",
+                "a": "Higo Cavalcanti e outros",
+                "ano": 2018,
+                "url": "https://doi.org/10.21577/0104-8899.20160115",
+                "nota": "Compara as leituras da entropia em uso, entre elas a da desordem."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral2-3",
+            "t": "Soluções e propriedades coligativas",
+            "d": "Dissolução, solubilidade, eletrólitos, abaixamento da pressão de vapor e pressão osmótica. Explica do sal no gelo à diálise.",
+            "onde": "OpenStax, seções 11.1 a 11.5",
+            "fazer": "Calcule o ponto de congelamento de soluções aquosas 0,10 mol/kg de glicose, NaCl e CaCl₂ e discuta por que os valores medidos para os sais ficam um pouco acima do previsto.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Temperature and the Solubility of Salts",
+                "a": "ChemCollective",
+                "url": "https://chemcollective.org/vlab/87",
+                "nota": "Compara o efeito da temperatura na solubilidade do KCl e do Ce₂(SO₄)₃."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral2-4",
+            "t": "Equilíbrio químico",
+            "d": "Constante de equilíbrio, quociente de reação e princípio de Le Châtelier. Mostra até onde uma reação vai, sem dizer em quanto tempo.",
+            "onde": "OpenStax, seções 13.1 a 13.4; MIT 5.111, aulas 18 e 19; USP, aulas 3, 6 e 9 a 11",
+            "fazer": "Resolva o problema virtual do cloreto de cobalto, registre a cor em três temperaturas e conclua pelo sentido do deslocamento se a formação do complexo com cloreto absorve ou libera calor.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Cobalt Chloride and Le Chatelier's Principle",
+                "a": "ChemCollective",
+                "url": "https://chemcollective.org/vlab/85",
+                "nota": "Equilíbrio colorido simulado, com controle de temperatura e concentração."
+              },
+              {
+                "tipo": "artigo",
+                "t": "O Ensino de Equilíbrio Químico a partir dos trabalhos do cientista alemão Fritz Haber na síntese da amônia e no programa de armas químicas durante a Primeira Guerra Mundial",
+                "a": "Aroldo Silva e Ermelinda Pataca",
+                "ano": 2018,
+                "url": "https://doi.org/10.21577/0104-8899.20160102",
+                "nota": "Liga o equilíbrio da síntese da amônia à história política de seu autor."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral2-5",
+            "t": "Ácidos e bases",
+            "d": "Brønsted e Lowry, pH, força de ácidos, hidrólise de sais e ácidos polipróticos. É o equilíbrio mais usado do curso, da orgânica à bioquímica.",
+            "onde": "OpenStax, seções 14.1 a 14.5; MIT 5.111, aulas 20 a 22",
+            "fazer": "Calcule à mão o pH de soluções 0,010 mol/L de um ácido forte, de um ácido com Ka = 1,8 × 10⁻⁵ e de uma base com Kb = 1,8 × 10⁻⁵; depois refaça as três no simulador, ajustando a força do ácido e da base.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Soluções Ácido-Base",
+                "a": "PhET (University of Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/acid-base-solutions",
+                "nota": "Mostra as espécies em solução e mede o pH com eletrodo ou papel."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral2-6",
+            "t": "Tampões e titulações",
+            "d": "Equação de Henderson e Hasselbalch, capacidade tamponante e curvas de titulação. Tampões controlam o pH do sangue e de quase todo experimento bioquímico.",
+            "onde": "OpenStax, seções 14.6 e 14.7; MIT 5.111, aulas 22 a 24; USP, aulas 7 e 8",
+            "fazer": "Trace em planilha a curva de titulação de 25,00 mL de ácido acético 0,100 mol/L com NaOH 0,100 mol/L e leia nela o pKa, na metade do volume de equivalência, e o pH no ponto de equivalência.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Creating a Buffer Solution",
+                "a": "ChemCollective",
+                "url": "https://chemcollective.org/vlab/104",
+                "nota": "Prepara um tampão de pH pedido na bancada virtual."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral2-7",
+            "t": "Precipitação e equilíbrios acoplados",
+            "d": "Produto de solubilidade, íon comum, ácidos de Lewis e formação de complexos. Explica por que um sal pouco solúvel se dissolve quando outro equilíbrio consome seus íons.",
+            "onde": "OpenStax, seções 15.1 a 15.3",
+            "fazer": "Calcule a solubilidade do AgCl em água pura, em NaCl 0,10 mol/L e em NH₃ 1,0 mol/L, com as constantes dos apêndices J e K, e explique a diferença de ordens de grandeza.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Determining the Solubility Product",
+                "a": "ChemCollective",
+                "url": "https://chemcollective.org/vlab/88",
+                "nota": "Determina o Kps de AgCl, SrSO₄ e outros sais na bancada virtual."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral2-8",
+            "t": "Oxirredução e eletroquímica",
+            "d": "Balanceamento por semirreações, pilhas, potenciais-padrão, equação de Nernst, corrosão e eletrólise. Liga a energia livre a algo que se mede com um voltímetro.",
+            "onde": "OpenStax, seções 17.1 a 17.7; MIT 5.111, aulas 25 e 26; USP, aula 15",
+            "fazer": "Para a pilha Zn | Zn²⁺ || Cu²⁺ | Cu, calcule E°, ΔG° e K a 25 °C, e depois o potencial com [Zn²⁺] = 1,0 mol/L e [Cu²⁺] = 0,010 mol/L.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Exploring Oxidation-Reduction Reactions",
+                "a": "ChemCollective",
+                "url": "https://chemcollective.org/vlab/106",
+                "nota": "Ordena Cu, Mg, Zn e Pb por poder redutor em ensaios virtuais."
+              }
+            ]
+          },
+          {
+            "id": "qui-geral2-9",
+            "t": "Velocidade de reação e leis de velocidade",
+            "d": "Velocidade, ordem de reação e leis integradas. A lei de velocidade sai de medidas e, em geral, não pode ser lida na equação balanceada.",
+            "onde": "OpenStax, seções 12.1 a 12.4; MIT 5.111, aulas 30 e 31",
+            "fazer": "Com os dados de decomposição do H₂O₂ da figura 12.2 do OpenStax, faça os gráficos de [H₂O₂], ln[H₂O₂] e 1/[H₂O₂] contra o tempo, decida a ordem e calcule k e a meia-vida."
+          },
+          {
+            "id": "qui-geral2-10",
+            "t": "Mecanismos, temperatura e catálise",
+            "d": "Colisões, energia de ativação, etapas elementares e catalisadores. Um catalisador muda o caminho e a velocidade e deixa a constante de equilíbrio igual.",
+            "onde": "OpenStax, seções 12.5 a 12.7; MIT 5.111, aulas 32 a 34",
+            "fazer": "Com a tabela de k contra T da decomposição do HI (OpenStax, seção 12.5), faça o gráfico de ln k contra 1/T, obtenha a energia de ativação e estime k a 600 K.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "How a century of ammonia synthesis changed the world",
+                "a": "Jan Willem Erisman e outros",
+                "ano": 2008,
+                "url": "https://doi.org/10.1038/ngeo325",
+                "nota": "Efeitos sociais e ambientais de uma única reação catalisada, a síntese da amônia."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL1103",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL2103",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/qg.html",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20IA%20Course%20guide%202026.pdf",
+          "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/",
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      {
+        "id": "qui-laboratorio",
+        "titulo": "Prática de laboratório, segurança e tratamento de dados",
+        "resumo": "Segurança, vidraria, técnicas de separação, titulação, caderno e incerteza, estudados por demonstrações gravadas, bancada virtual e dados publicados.",
+        "fontes": [
+          {
+            "t": "Prudent Practices in the Laboratory",
+            "a": "National Research Council (EUA)",
+            "isbn": "9780309138642",
+            "nota": "Edição de 2011 (National Academies Press). Referência de segurança química em universidades.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Química Experimental",
+            "a": "Agnaldo Arroio (UNIVESP)",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHfZckMCUDl7BFWS9JhEF6hX",
+            "livre": true,
+            "nota": "Sete aulas em português sobre segurança, rótulos, armazenamento e resíduos.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Organic Chemistry Lab Techniques",
+            "a": "Lisa Nichols (LibreTexts)",
+            "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)",
+            "livre": true,
+            "nota": "Manual ilustrado das técnicas de purificação e análise, com a teoria de cada uma.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Digital Lab Techniques Manual",
+            "a": "Sarah Tabacco e outros (MIT OCW)",
+            "url": "https://ocw.mit.edu/courses/res-5-0001-digital-lab-techniques-manual-spring-2007/",
+            "livre": true,
+            "nota": "Vídeos curtos, um por técnica, filmados no laboratório do MIT.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "5.310 Laboratory Chemistry",
+            "a": "John Dolhun e Sarah Hewett (MIT OCW)",
+            "url": "https://ocw.mit.edu/courses/5-310-laboratory-chemistry-fall-2019/",
+            "livre": true,
+            "nota": "Aulas gravadas em 2019 e manuais dos experimentos.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Analytical Chemistry 2.1",
+            "a": "David Harvey (LibreTexts)",
+            "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)",
+            "livre": true,
+            "nota": "Livro universitário completo, com problemas no fim de cada capítulo.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Introduction to Error Analysis",
+            "a": "John R. Taylor",
+            "isbn": "9780935702750",
+            "nota": "Texto clássico de incerteza e propagação de erros. Também usado em Física › Física experimental e análise de dados.",
+            "tipo": "livro"
+          }
+        ],
+        "passos": [
+          {
+            "id": "qui-laboratorio-1",
+            "t": "Perigo, risco e cultura de segurança",
+            "d": "Reconhecer o perigo, avaliar o risco, reduzi-lo e preparar a emergência. O tópico inteiro é feito sem reagentes em casa: a execução real exige laboratório, capela e supervisão.",
+            "onde": "Prudent Practices, caps. 1, 3 e 4; UNIVESP, aulas 1 e 2",
+            "fazer": "Assista ao vídeo do CSB sobre a explosão na Texas Tech e escreva uma página com o perigo, as decisões que aumentaram o risco e três barreiras que teriam mudado o resultado.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Experimenting with Danger",
+                "a": "U.S. Chemical Safety Board",
+                "ano": 2011,
+                "url": "https://www.csb.gov/videos/experimenting-with-danger/",
+                "nota": "Vídeo de investigação sobre acidentes em laboratórios universitários."
+              }
+            ]
+          },
+          {
+            "id": "qui-laboratorio-2",
+            "t": "Rótulos GHS, incompatibilidade e resíduos",
+            "d": "Pictogramas, frases de perigo, armazenamento por classe e destino dos resíduos. Muitos acidentes começam na prateleira ou no frasco de descarte.",
+            "onde": "Prudent Practices, caps. 5 e 8; UNIVESP, aulas 3 a 7",
+            "fazer": "Consulte na PubChem a classificação GHS de ácido clorídrico, hidróxido de sódio, acetona, ácido nítrico e peróxido de hidrogênio, escreva o rótulo de cada um e distribua os cinco em armários, justificando cada separação.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "GHS Classification Summary",
+                "a": "PubChem (NIH)",
+                "url": "https://pubchem.ncbi.nlm.nih.gov/ghs/",
+                "nota": "Pictogramas e frases H e P com o significado de cada código."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Laboratório de resíduos químicos do campus USP-São Carlos: resultados da experiência pioneira em gestão e gerenciamento de resíduos químicos em um campus universitário",
+                "a": "Leny Alberguini e outros",
+                "ano": 2003,
+                "url": "https://doi.org/10.1590/s0100-40422003000200026",
+                "nota": "Como um campus brasileiro organizou a coleta e o tratamento dos seus resíduos."
+              }
+            ]
+          },
+          {
+            "id": "qui-laboratorio-3",
+            "t": "Caderno e relatório de laboratório",
+            "d": "Registro do que foi feito, na hora e sem apagar, e o relatório que permite a outra pessoa repetir e julgar o trabalho.",
+            "onde": "Harvey, seção 2.7; MIT 5.310, aula 3",
+            "fazer": "Assista ao vídeo Titration do MIT e escreva a entrada de caderno correspondente: objetivo, materiais, procedimento na ordem real, tabela vazia para os dados e observações.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Titration",
+                "a": "MIT OCW",
+                "url": "https://ocw.mit.edu/courses/res-5-0001-digital-lab-techniques-manual-spring-2007/resources/titration/",
+                "nota": "Demonstração completa, da lavagem da bureta à leitura do volume."
+              }
+            ]
+          },
+          {
+            "id": "qui-laboratorio-4",
+            "t": "Balança, vidraria volumétrica e pipetas",
+            "d": "Pesar e medir volumes com a incerteza que o instrumento permite, e saber quando usar proveta, pipeta ou balão.",
+            "onde": "MIT Digital Lab, vídeos 1, 11 e 13; Harvey, seções 2.4 e 2.5",
+            "fazer": "Simule a calibração de uma pipeta de 10 mL: a partir das massas de água 9,969 g, 9,973 g, 9,966 g, 9,975 g e 9,970 g a 22 °C e da densidade da água na base do NIST, calcule o volume médio, o desvio-padrão e o erro em relação ao valor nominal.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Volumetric Techniques",
+                "a": "MIT OCW",
+                "url": "https://ocw.mit.edu/courses/res-5-0001-digital-lab-techniques-manual-spring-2007/resources/volumetric-techniques/",
+                "nota": "Balão, bureta e pipeta usados do jeito certo."
+              }
+            ]
+          },
+          {
+            "id": "qui-laboratorio-5",
+            "t": "Incerteza e propagação de erros",
+            "d": "Erro aleatório, erro sistemático e como a incerteza das medidas chega ao resultado. Sem ela, dois números não podem ser comparados.",
+            "onde": "Taylor, caps. 2 e 3; Harvey, seções 4.1 a 4.3; MIT 5.310, aula 4",
+            "fazer": "Refaça em planilha o exemplo A1 do guia da Eurachem, a preparação de um padrão de calibração, e diga qual componente domina a incerteza final.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Quantifying Uncertainty in Analytical Measurement",
+                "a": "Eurachem/CITAC",
+                "ano": 2012,
+                "url": "https://www.eurachem.org/index.php/publications/guides/quam",
+                "nota": "Guia com sete exemplos resolvidos. Há versão em espanhol."
+              },
+              {
+                "tipo": "artigo",
+                "t": "O conceito de incerteza aplicado aos processos de medição associados à preparação de uma solução de referência para calibração",
+                "a": "José Henrique Buchmann e Jorge Sarkis",
+                "ano": 2002,
+                "url": "https://doi.org/10.1590/s0100-40422002000100019",
+                "nota": "Mesmo problema do exemplo A1, discutido em português."
+              }
+            ]
+          },
+          {
+            "id": "qui-laboratorio-6",
+            "t": "Estatística de medidas repetidas",
+            "d": "Média, intervalo de confiança, testes t e F e valores discrepantes. A base está em Matemática › Estatística; aqui ela decide se um resultado é aceito.",
+            "onde": "Harvey, seções 4.4 a 4.8",
+            "fazer": "Com as massas das sete moedas da tabela 4.1.1 do Harvey, calcule média, desvio-padrão e intervalo de confiança de 95% e repita a conta em Python ou R."
+          },
+          {
+            "id": "qui-laboratorio-7",
+            "t": "Extração, filtração e recristalização",
+            "d": "Separar por solubilidade: partição entre dois líquidos, secagem, filtração e purificação por cristalização.",
+            "onde": "Nichols, seções 1.5, 3.1 a 3.6 e 4.1 a 4.8; MIT Digital Lab, vídeos 5, 7 e 9",
+            "fazer": "Para um soluto com constante de partição 4,0 entre éter e água, calcule quanto resta em 100 mL de água depois de uma extração com 90 mL de éter e depois de três com 30 mL, e generalize para n extrações.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Recrystallization",
+                "a": "MIT OCW",
+                "url": "https://ocw.mit.edu/courses/res-5-0001-digital-lab-techniques-manual-spring-2007/resources/recrystallization/",
+                "nota": "Escolha do solvente, dissolução a quente e filtração filmadas."
+              }
+            ]
+          },
+          {
+            "id": "qui-laboratorio-8",
+            "t": "Destilação e cromatografia em camada delgada",
+            "d": "Separar por pressão de vapor e por adsorção. A camada delgada acompanha a reação e ajuda a escolher o eluente da coluna.",
+            "onde": "Nichols, seções 2.2 a 2.4 e 5.1 a 5.6; MIT Digital Lab, vídeos 3, 4, 10, 15 e 16",
+            "fazer": "Pause o vídeo TLC: The Basics, desenhe a placa, meça os Rf e preveja como cada mancha se move se a polaridade do eluente aumentar; depois diga que tipo de destilação usaria para três misturas com diferenças de ponto de ebulição de 5, 30 e 100 °C.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "TLC: The Basics",
+                "a": "MIT OCW",
+                "url": "https://ocw.mit.edu/courses/res-5-0001-digital-lab-techniques-manual-spring-2007/resources/tlc-the-basics/",
+                "nota": "Aplicação, corrida e revelação da placa."
+              }
+            ]
+          },
+          {
+            "id": "qui-laboratorio-9",
+            "t": "Titulação, tampões e pHmetro",
+            "d": "Padronização de uma solução, ponto final e ponto de equivalência, calibração do eletrodo. É a rotina quantitativa mais comum de um laboratório.",
+            "onde": "MIT Digital Lab, vídeos 2 e 14; Harvey, seção 9.1",
+            "fazer": "Padronize no laboratório virtual a solução de NaOH com o padrão de ftalato ácido de potássio 0,500 mol/L, em três repetições, e informe a concentração média com o desvio-padrão.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Standardization of NaOH with a KHP solution",
+                "a": "ChemCollective",
+                "url": "https://chemcollective.org/vlab/101",
+                "nota": "Bureta, indicador e cálculo da concentração, tudo simulado."
+              }
+            ]
+          },
+          {
+            "id": "qui-laboratorio-10",
+            "t": "Regressão linear e relatório com dados reais",
+            "d": "Ajuste de curva de calibração, resíduos e a redação final do resultado. Fecha o tópico com um relatório completo sem bancada.",
+            "onde": "Harvey, seções 5.4 e 5.6; MIT 5.310, aulas 3 e 4",
+            "fazer": "Ajuste uma reta ao conjunto Norris do NIST, de calibração de monitores de ozônio, confira os coeficientes com os valores certificados, faça o gráfico dos resíduos e escreva um relatório de duas páginas.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "StRD Dataset Norris",
+                "a": "NIST",
+                "url": "https://www.itl.nist.gov/div898/strd/lls/data/Norris.shtml",
+                "nota": "Trinta e seis pontos medidos e os coeficientes certificados para comparar."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL2101",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL2103",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL1423",
+          "https://ocw.mit.edu/courses/5-310-laboratory-chemistry-fall-2019/",
+          "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/",
+          "https://catalog.mit.edu/degree-charts/chemistry-course-5/"
+        ]
+      },
+      {
+        "id": "qui-organica1",
+        "titulo": "Química orgânica I: estrutura, estereoquímica e mecanismos",
+        "resumo": "Estrutura e acidez, conformação, estereoquímica, mecanismos com setas curvas, alcenos, alcinos, haletos, álcoois e éteres.",
+        "fontes": [
+          {
+            "t": "Química Orgânica, volume 1",
+            "a": "T. W. Graham Solomons, Craig Fryhle e Scott Snyder",
+            "isbn": "9788521635475",
+            "nota": "12ª ed. (LTC, 2018). O livro de orgânica mais usado no Brasil, com muitos exercícios.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Organic Chemistry",
+            "a": "Jonathan Clayden, Nick Greeves e Stuart Warren",
+            "isbn": "9780199270293",
+            "nota": "2ª ed. (Oxford University Press, 2012). Explica a reatividade pelos mecanismos e orbitais.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Organic Chemistry: A Tenth Edition",
+            "a": "John McMurry",
+            "isbn": "9781711471853",
+            "url": "https://openstax.org/details/books/organic-chemistry",
+            "livre": true,
+            "nota": "OpenStax. Edição atual do livro de McMurry, liberada de graça pelo autor.",
+            "tipo": "livro"
+          },
+          {
+            "t": "CHEM 125a: Freshman Organic Chemistry I",
+            "a": "J. Michael McBride (Yale)",
+            "url": "https://oyc.yale.edu/chemistry/chem-125a",
+            "livre": true,
+            "nota": "37 aulas gravadas. Pergunta o tempo todo como se sabe o que se afirma sobre moléculas.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "CHEM 125b: Freshman Organic Chemistry II",
+            "a": "J. Michael McBride (Yale)",
+            "url": "https://oyc.yale.edu/chemistry/chem-125b",
+            "livre": true,
+            "nota": "38 aulas gravadas, dos mecanismos de substituição às reações de carbonila.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Química Orgânica I",
+            "a": "Daisy de Brito Rezende (UNIVESP)",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHf0GaPrTFHw3MF19Q53LIZI",
+            "livre": true,
+            "nota": "Curso curto em português, bom como primeira passada.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "5.12 Organic Chemistry I",
+            "a": "Kimberly Berkowski e Sarah O’Connor (MIT OCW)",
+            "url": "https://ocw.mit.edu/courses/5-12-organic-chemistry-i-spring-2005/",
+            "livre": true,
+            "nota": "Material de 2005, sem vídeo: listas e provas com solução.",
+            "tipo": "aulas"
+          }
+        ],
+        "passos": [
+          {
+            "id": "qui-organica1-1",
+            "t": "Ligação e desenho de moléculas orgânicas",
+            "d": "Hibridização do carbono, ligações σ e π e as fórmulas de traços. Ler e desenhar estruturas com rapidez é condição para o resto do curso.",
+            "onde": "McMurry, seções 1.5 a 1.12; Clayden, cap. 2; UNIVESP, aulas 3 e 4",
+            "fazer": "Desenhe em fórmula de traços todos os isômeros estruturais de C₄H₁₀O, marque a hibridização dos átomos de carbono e oxigênio e confira cada um montando a molécula no MolView.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "MolView",
+                "a": "Herman Bergwerf",
+                "url": "https://molview.org/",
+                "nota": "Editor que converte o desenho em modelo tridimensional."
+              }
+            ]
+          },
+          {
+            "id": "qui-organica1-2",
+            "t": "Ressonância, acidez e basicidade",
+            "d": "Deslocalização de carga, efeito indutivo e pKa. A acidez relativa permite prever o lado favorecido de muitas reações orgânicas.",
+            "onde": "McMurry, seções 2.1 a 2.12; Clayden, cap. 8; UNIVESP, aulas 6 e 7; MIT 5.12, aula 2",
+            "fazer": "Ordene por acidez acetona, etanol, fenol, ácido acético, acetileno e amônia, justifique pela base conjugada e só então confira na tabela de pKa.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "pKa Values",
+                "a": "Hans Reich (OrganicChemistryData.org)",
+                "url": "https://organicchemistrydata.org/hansreich/resources/pka/",
+                "nota": "Valores de pKa em água e em DMSO, com referências."
+              }
+            ]
+          },
+          {
+            "id": "qui-organica1-3",
+            "t": "Grupos funcionais e nomenclatura",
+            "d": "Famílias de compostos e as regras da IUPAC. O nome sistemático precisa levar de volta à mesma estrutura.",
+            "onde": "McMurry, seções 3.1 a 3.4 e 4.1; UNIVESP, aula 2",
+            "fazer": "Dê o nome IUPAC de dez moléculas de rótulos ou bulas, entre elas paracetamol, vanilina e mentol, e confira pela PubChem.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "IUPAC Nomenclature",
+                "a": "G. P. Moss (Queen Mary University of London)",
+                "url": "https://iupac.qmul.ac.uk/",
+                "nota": "Recomendações da IUPAC em páginas de consulta."
+              }
+            ]
+          },
+          {
+            "id": "qui-organica1-4",
+            "t": "Conformações de alcanos e cicloalcanos",
+            "d": "Projeções de Newman, tensão de anel e cadeiras do cicloexano. A origem da barreira de rotação do etano é debatida: um grupo a atribui à hiperconjugação, outro à repulsão estérica.",
+            "onde": "McMurry, seções 3.5 a 3.7 e 4.2 a 4.9; Clayden, cap. 16; Yale 125a, aula 33",
+            "fazer": "Desenhe as duas cadeiras do trans-1,2-dimetilcicloexano e do cis-1,3-dimetilcicloexano, some as interações gauche e 1,3-diaxiais com os valores do McMurry e diga qual conformação predomina em cada caso.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Hyperconjugation not steric repulsion leads to the staggered structure of ethane",
+                "a": "Vojislava Pophristic e Lionel Goodman",
+                "ano": 2001,
+                "url": "https://doi.org/10.1038/35079036",
+                "nota": "A posição que atribui a barreira à hiperconjugação."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Theoretical Analysis of the Rotational Barrier of Ethane",
+                "a": "Yirong Mo e Jiali Gao",
+                "ano": 2007,
+                "url": "https://doi.org/10.1021/ar068073w",
+                "nota": "Outra análise, que dá à repulsão estérica o papel principal."
+              },
+              {
+                "tipo": "palestra",
+                "t": "The Principles of Conformational Analysis",
+                "a": "Derek Barton",
+                "ano": 1969,
+                "url": "https://www.nobelprize.org/prizes/chemistry/1969/barton/lecture/",
+                "nota": "A conferência Nobel de quem mostrou o efeito da conformação na reatividade."
+              }
+            ]
+          },
+          {
+            "id": "qui-organica1-5",
+            "t": "Estereoquímica",
+            "d": "Quiralidade, configuração R e S, diastereoisômeros, compostos meso e resolução de racematos. Enantiômeros podem ter efeitos biológicos muito diferentes.",
+            "onde": "McMurry, seções 5.1 a 5.12; Clayden, cap. 14; Yale 125a, aulas 26, 28 e 29",
+            "fazer": "Atribua R ou S a L-alanina, L-cisteína e D-gliceraldeído a partir da projeção de Fischer, e explique por que a L-cisteína é R enquanto quase todos os outros aminoácidos L são S.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Stereochemical Nomenclature; Racemization and Resolution",
+                "a": "J. Michael McBride",
+                "url": "https://oyc.yale.edu/chemistry/chem-125a/lecture-28",
+                "nota": "Aula 28 do curso de Yale, com a história das convenções."
+              }
+            ]
+          },
+          {
+            "id": "qui-organica1-6",
+            "t": "Mecanismos e diagramas de energia",
+            "d": "Setas curvas, nucleófilos e eletrófilos, intermediários, estado de transição e postulado de Hammond. O mecanismo organiza centenas de reações em poucos padrões.",
+            "onde": "McMurry, seções 6.1 a 6.10 e 7.10; Clayden, caps. 5 e 12; Yale 125b, aula 1",
+            "fazer": "Escreva com setas curvas a adição de HBr ao etileno, trace o diagrama de energia com o intermediário e os dois estados de transição e marque qual etapa define a velocidade.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Correlation of Reaction Rates",
+                "a": "George S. Hammond",
+                "ano": 1955,
+                "url": "https://doi.org/10.1021/ja01607a027",
+                "nota": "O artigo do postulado que relaciona a estrutura do estado de transição à energia."
+              }
+            ]
+          },
+          {
+            "id": "qui-organica1-7",
+            "t": "Alcenos e adição eletrofílica",
+            "d": "Estabilidade, regra de Markovnikov, carbocátions e rearranjos, hidroboração, epoxidação e ozonólise. É o primeiro conjunto grande de reações com controle de regioquímica e de estereoquímica.",
+            "onde": "McMurry, seções 7.4 a 7.11 e 8.1 a 8.10; Clayden, cap. 19; Yale 125b, aulas 10 a 14",
+            "fazer": "Monte uma tabela com o produto do 1-metilcicloexeno diante de HBr, H₂SO₄ aquoso, BH₃ seguido de H₂O₂/NaOH, Br₂ e mCPBA, com regioquímica e estereoquímica de cada um.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Carbocations and the Mechanism of Electrophilic Addition to Alkenes and Alkynes",
+                "a": "J. Michael McBride",
+                "url": "https://oyc.yale.edu/chemistry/chem-125b/lecture-11",
+                "nota": "Aula 11, sobre as evidências do mecanismo."
+              }
+            ]
+          },
+          {
+            "id": "qui-organica1-8",
+            "t": "Alcinos e primeira síntese",
+            "d": "Acidez do alcino terminal, alquilação de acetiletos e reduções seletivas. Aqui começa o hábito de planejar a síntese de trás para a frente.",
+            "onde": "McMurry, seções 9.1 a 9.9; UNIVESP, aula 13",
+            "fazer": "Proponha a síntese do cis-3-hexeno e do trans-3-hexeno a partir de acetileno e bromoetano, com os reagentes de cada etapa."
+          },
+          {
+            "id": "qui-organica1-9",
+            "t": "Haletos: substituição e eliminação",
+            "d": "SN1, SN2, E1 e E2 e o que favorece cada caminho: substrato, nucleófilo, base, solvente e temperatura. O cátion 2-norbornila alimentou décadas de controvérsia sobre carbocátions não clássicos.",
+            "onde": "McMurry, seções 10.1 a 10.8 e 11.1 a 11.12; Clayden, caps. 15 e 17; Yale 125b, aulas 6 a 9",
+            "fazer": "Escolha oito combinações de haleto, nucleófilo e solvente do fim do cap. 11 do McMurry, preveja o mecanismo dominante e o produto com estereoquímica e só depois confira o gabarito.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Crystal Structure Determination of the Nonclassical 2-Norbornyl Cation",
+                "a": "Franziska Scholz e outros",
+                "ano": 2013,
+                "url": "https://doi.org/10.1126/science.1238849",
+                "nota": "A estrutura cristalina que sustenta a forma não clássica."
+              },
+              {
+                "tipo": "aula",
+                "t": "Nucleophilic Substitution Tools: Stereochemistry, Rate Law, Substrate, Nucleophile, Leaving Group",
+                "a": "J. Michael McBride",
+                "url": "https://oyc.yale.edu/chemistry/chem-125b/lecture-7",
+                "nota": "Aula 7, com as provas experimentais do mecanismo SN2."
+              }
+            ]
+          },
+          {
+            "id": "qui-organica1-10",
+            "t": "Álcoois, éteres e epóxidos",
+            "d": "Preparo, oxidação, proteção e abertura de epóxidos em meio ácido e básico. São pontos de passagem entre quase todas as funções orgânicas.",
+            "onde": "McMurry, seções 17.1 a 17.10 e 18.1 a 18.7; Yale 125b, aulas 14 e 30",
+            "fazer": "Compare a abertura do 2,2-dimetiloxirano por metanol com catálise ácida e por metóxido de sódio: desenhe os dois produtos e explique a regioquímica de cada um.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "The Search for New Chemical Reactivity",
+                "a": "K. Barry Sharpless",
+                "ano": 2001,
+                "url": "https://www.nobelprize.org/prizes/chemistry/2001/sharpless/lecture/",
+                "nota": "Conferência Nobel do autor da epoxidação assimétrica de álcoois alílicos."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4601400",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL1221",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/qo.html",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20IA%20Course%20guide%202026.pdf",
+          "https://ocw.mit.edu/courses/5-12-organic-chemistry-i-spring-2005/",
+          "https://oyc.yale.edu/chemistry/chem-125a",
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      {
+        "id": "qui-organica2",
+        "titulo": "Química orgânica II: aromáticos, carbonilas e síntese",
+        "resumo": "Sistemas conjugados, aromaticidade, aldeídos, cetonas e ácidos, enolatos, condensações, aminas, reações pericíclicas e planejamento de síntese.",
+        "fontes": [
+          {
+            "t": "Química Orgânica, volume 2",
+            "a": "T. W. Graham Solomons, Craig Fryhle e Scott Snyder",
+            "isbn": "9788521635482",
+            "nota": "12ª ed. (LTC, 2018).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Organic Chemistry",
+            "a": "Jonathan Clayden, Nick Greeves e Stuart Warren",
+            "isbn": "9780199270293",
+            "nota": "2ª ed. (Oxford University Press, 2012). Explica a reatividade pelos mecanismos e orbitais.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Organic Chemistry: A Tenth Edition",
+            "a": "John McMurry",
+            "isbn": "9781711471853",
+            "url": "https://openstax.org/details/books/organic-chemistry",
+            "livre": true,
+            "nota": "OpenStax. Edição atual do livro de McMurry, liberada de graça pelo autor.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Organic Synthesis: The Disconnection Approach",
+            "a": "Stuart Warren e Paul Wyatt",
+            "isbn": "9780470712368",
+            "nota": "2ª ed. (Wiley). Ensina retrossíntese por desconexões, com problemas em livro à parte.",
+            "tipo": "livro"
+          },
+          {
+            "t": "CHEM 125b: Freshman Organic Chemistry II",
+            "a": "J. Michael McBride (Yale)",
+            "url": "https://oyc.yale.edu/chemistry/chem-125b",
+            "livre": true,
+            "nota": "38 aulas gravadas. As aulas 18 a 38 cobrem este tópico.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "5.13 Organic Chemistry II",
+            "a": "Timothy Jamison e Kimberly Berkowski (MIT OCW)",
+            "url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/",
+            "livre": true,
+            "nota": "Material de 2006, sem vídeo: notas de aula, listas e provas.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Química Orgânica II",
+            "a": "Daisy de Brito Rezende (UNIVESP)",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHfpEUOKPfajMHmNc9lDgs1j",
+            "livre": true,
+            "nota": "Curso curto em português sobre carbonilas e haletos.",
+            "tipo": "aulas"
+          }
+        ],
+        "passos": [
+          {
+            "id": "qui-organica2-1",
+            "t": "Dienos conjugados e reação de Diels-Alder",
+            "d": "Controle cinético e termodinâmico e a cicloadição que forma duas ligações C–C de uma vez, com estereoquímica previsível.",
+            "onde": "McMurry, seções 14.1 a 14.6; Clayden, cap. 7; MIT 5.13, aulas 12 e 13; Yale 125b, aula 19",
+            "fazer": "Desenhe os produtos endo e exo da reação entre ciclopentadieno e anidrido maleico, diga qual se forma mais rápido e qual é mais estável, e explique o que muda ao aquecer por muito tempo.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A reação de Diels-Alder no início do século vinte um",
+                "a": "Timothy Brocksom e outros",
+                "ano": 2010,
+                "url": "https://doi.org/10.1590/s0100-40422010001000034",
+                "nota": "Revisão em português dos usos recentes da reação."
+              }
+            ]
+          },
+          {
+            "id": "qui-organica2-2",
+            "t": "Aromaticidade",
+            "d": "Estabilidade do benzeno, regra de Hückel, íons e heterociclos aromáticos. Explica por que o benzeno substitui em vez de adicionar.",
+            "onde": "McMurry, seções 15.1 a 15.6; Clayden, cap. 7; Yale 125b, aula 18",
+            "fazer": "Classifique como aromáticos, antiaromáticos ou não aromáticos o ânion ciclopentadienila, o cátion tropílio, o ciclobutadieno, o ciclooctatetraeno, o pirrol e a piridina, contando os elétrons π de cada um.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Linear and Cyclic Conjugation Theory; 4n+2 Aromaticity",
+                "a": "J. Michael McBride",
+                "url": "https://oyc.yale.edu/chemistry/chem-125b/lecture-18",
+                "nota": "Aula 18, com a origem da regra nos orbitais moleculares."
+              }
+            ]
+          },
+          {
+            "id": "qui-organica2-3",
+            "t": "Substituição eletrofílica aromática",
+            "d": "Halogenação, nitração, sulfonação e Friedel-Crafts, com os efeitos dos substituintes. O mecanismo da nitração ainda é discutido: ataque polar direto ou transferência prévia de um elétron.",
+            "onde": "McMurry, seções 16.1 a 16.5 e 16.10; Clayden, cap. 21; Yale 125b, aulas 25 e 26",
+            "fazer": "Planeje no papel rotas do benzeno até o ácido m-nitrobenzoico e até o ácido p-nitrobenzoico e justifique a ordem das etapas pelo efeito diretor de cada grupo.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Nitração aromática: substituição eletrofílica ou reação com transferência de elétrons?",
+                "a": "Sheila Cardoso e José Walkimar Carneiro",
+                "ano": 2001,
+                "url": "https://doi.org/10.1590/s0100-40422001000300015",
+                "nota": "Reúne os argumentos dos dois mecanismos propostos."
+              }
+            ]
+          },
+          {
+            "id": "qui-organica2-4",
+            "t": "Aldeídos e cetonas: adição nucleofílica",
+            "d": "Hidretos, reagentes de Grignard, acetais, iminas e reação de Wittig. A carbonila é o centro eletrofílico mais explorado da química orgânica.",
+            "onde": "McMurry, seções 19.1 a 19.13; Clayden, caps. 6 e 11; Yale 125b, aulas 27 a 29; UNIVESP, aulas 1 a 3",
+            "fazer": "Escreva o mecanismo completo da formação do acetal entre benzaldeído e etilenoglicol em meio ácido e diga como deslocar o equilíbrio nos dois sentidos.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Triphenylmethyl and an Introduction to Carbonyl Chemistry",
+                "a": "J. Michael McBride",
+                "url": "https://oyc.yale.edu/chemistry/chem-125b/lecture-27",
+                "nota": "Aula 27, que abre a parte de carbonilas do curso."
+              }
+            ]
+          },
+          {
+            "id": "qui-organica2-5",
+            "t": "Ácidos carboxílicos e derivados",
+            "d": "Substituição nucleofílica acílica: haletos de acila, anidridos, ésteres, amidas e tioésteres em ordem de reatividade. É a química dos poliésteres, das proteínas e da acetil-CoA.",
+            "onde": "McMurry, seções 20.1 a 20.7 e 21.1 a 21.9; Clayden, cap. 10; MIT 5.13, aulas 21 a 24; UNIVESP, aulas 4 a 6",
+            "fazer": "Explique pelo mecanismo por que um éster forma amida com amônia e por que a reação inversa, de amida com álcool, exige condições muito mais fortes; ordene cinco derivados por reatividade.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 10: Fischer Esterification",
+                "a": "John Dolhun e Sarah Hewett (MIT OCW)",
+                "url": "https://ocw.mit.edu/courses/5-310-laboratory-chemistry-fall-2019/resources/lecture-10-fischer-esterification/",
+                "nota": "A esterificação vista como experimento, do equilíbrio ao rendimento."
+              }
+            ]
+          },
+          {
+            "id": "qui-organica2-6",
+            "t": "Enóis e enolatos",
+            "d": "Tautomeria, acidez do hidrogênio α, halogenação e alquilação. A posição α é onde se forma a maior parte das novas ligações C–C com carbonilas.",
+            "onde": "McMurry, seções 22.1 a 22.7; Clayden, caps. 20 e 25; MIT 5.13, aulas 25 a 28; Yale 125b, aula 35",
+            "fazer": "Desenhe os dois enolatos da 2-metilcicloexanona, o cinético e o termodinâmico, escolha base, solvente e temperatura para cada um e dê o produto da reação com iodometano."
+          },
+          {
+            "id": "qui-organica2-7",
+            "t": "Reações de condensação",
+            "d": "Aldol, Claisen, Michael e anelação de Robinson. São as mesmas estratégias que as células usam para montar e quebrar cadeias de carbono.",
+            "onde": "McMurry, seções 23.1 a 23.13; Yale 125b, aula 36",
+            "fazer": "Mostre no papel que a 3-metilcicloex-2-enona sai da heptano-2,6-diona por aldol intramolecular, escreva o mecanismo com setas curvas e proponha uma adição de Michael que chegue à dicetona.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Reações aldólicas assimétricas catalíticas",
+                "a": "Ivan Corrêa Jr. e Ronaldo Pilli",
+                "ano": 2003,
+                "url": "https://doi.org/10.1590/s0100-40422003000500027",
+                "nota": "Revisão em português do aldol com controle de configuração."
+              }
+            ]
+          },
+          {
+            "id": "qui-organica2-8",
+            "t": "Aminas e heterociclos",
+            "d": "Basicidade, síntese de aminas, sais de diazônio e anéis com nitrogênio. Estão em boa parte dos fármacos e alcaloides.",
+            "onde": "McMurry, seções 24.1 a 24.9; MIT 5.13, aulas 19 e 20",
+            "fazer": "Ordene por basicidade anilina, piridina, pirrol, trietilamina e p-nitroanilina e proponha a síntese da benzilamina por aminação redutiva e por redução de nitrila, sem contaminação com aminas mais substituídas."
+          },
+          {
+            "id": "qui-organica2-9",
+            "t": "Reações pericíclicas",
+            "d": "Eletrociclizações, cicloadições e rearranjos sigmatrópicos, governados pela simetria dos orbitais. Uma mesma regra prevê o que acontece com calor e com luz.",
+            "onde": "McMurry, seções 30.1 a 30.9; MIT 5.13, aulas 14 a 18",
+            "fazer": "Preveja a estereoquímica do fechamento térmico e do fotoquímico do (2E,4Z,6E)-octa-2,4,6-trieno, desenhando o HOMO de cada caso.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Stereochemistry of Electrocyclic Reactions",
+                "a": "R. B. Woodward e Roald Hoffmann",
+                "ano": 1965,
+                "url": "https://doi.org/10.1021/ja01080a054",
+                "nota": "A primeira das comunicações que deram origem às regras de Woodward e Hoffmann."
+              }
+            ]
+          },
+          {
+            "id": "qui-organica2-10",
+            "t": "Retrossíntese e química verde",
+            "d": "Desconexões, sintons, grupos protetores e a escolha de rotas com menos resíduo. Junta tudo o que veio antes em um plano.",
+            "onde": "Warren e Wyatt, capítulos introdutórios; Clayden, caps. 23 e 28; Yale 125b, aula 31",
+            "fazer": "Faça a análise retrossintética do paracetamol e do ácido acetilsalicílico no papel e calcule a economia atômica da acetilação do ácido salicílico com anidrido acético. O valor fica perto de 75%.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "\"Green chemistry\": os 12 princípios da química verde e sua inserção nas atividades de ensino e pesquisa",
+                "a": "Eder Lenardão e outros",
+                "ano": 2003,
+                "url": "https://doi.org/10.1590/s0100-40422003000100020",
+                "nota": "Os doze princípios explicados em português com exemplos."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Atom Economy: A Search for Synthetic Efficiency",
+                "a": "Barry Trost",
+                "ano": 1991,
+                "url": "https://doi.org/10.1126/science.1962206",
+                "nota": "O artigo que propôs a economia atômica como medida de eficiência."
+              },
+              {
+                "tipo": "palestra",
+                "t": "The Logic of Chemical Synthesis: Multistep Synthesis of Complex Carbogenic Molecules",
+                "a": "E. J. Corey",
+                "ano": 1990,
+                "url": "https://www.nobelprize.org/prizes/chemistry/1990/corey/lecture/",
+                "nota": "Conferência Nobel sobre a análise retrossintética."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL1322",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/qo.html",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20IB%20Course%20guide%202026.pdf",
+          "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/",
+          "https://oyc.yale.edu/chemistry/chem-125b",
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      {
+        "id": "qui-analitica",
+        "titulo": "Química analítica: equilíbrio, volumetria e calibração",
+        "resumo": "Planejamento da análise, calibração, amostragem, equilíbrios em solução, gravimetria, volumetria e validação de métodos.",
+        "fontes": [
+          {
+            "t": "Análise Química Quantitativa",
+            "a": "Daniel C. Harris e Charles A. Lucy",
+            "isbn": "9788521634386",
+            "nota": "9ª ed. (LTC, 2017). Livro-texto padrão da área.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Fundamentos de Química Analítica",
+            "a": "Douglas Skoog, Donald West, James Holler e Stanley Crouch",
+            "isbn": "9788522116607",
+            "nota": "9ª ed. (Cengage, 2014). Muito usado nos cursos brasileiros.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Química Analítica Quantitativa Elementar",
+            "a": "Nivaldo Baccan e outros",
+            "isbn": "9788521202967",
+            "nota": "3ª ed. (Blucher, 2001). Livro brasileiro de gravimetria e volumetria, com procedimentos detalhados.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Analytical Chemistry 2.1",
+            "a": "David Harvey (LibreTexts)",
+            "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)",
+            "livre": true,
+            "nota": "Livro universitário completo, com problemas no fim de cada capítulo.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Química Analítica",
+            "a": "Nilson Antonio de Assunção (UNIVESP)",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHfb06rugyqC_znsk-wNTyQU",
+            "livre": true,
+            "nota": "Curso em português que segue a ordem clássica da analítica quantitativa.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Quantifying Uncertainty in Analytical Measurement",
+            "a": "Eurachem/CITAC",
+            "url": "https://www.eurachem.org/index.php/publications/guides/quam",
+            "livre": true,
+            "nota": "Guia gratuito de estimativa de incerteza, com exemplos completos.",
+            "tipo": "texto"
+          }
+        ],
+        "passos": [
+          {
+            "id": "qui-analitica-1",
+            "t": "O processo analítico",
+            "d": "Da pergunta ao laudo: escolher o método, separar, medir e interpretar. A técnica vem depois da pergunta que o resultado precisa responder.",
+            "onde": "Harvey, seções 1.1 a 1.3 e 3.1 a 3.7; UNIVESP, aulas 1 e 2",
+            "fazer": "Escolha um parâmetro de potabilidade da água da sua cidade, obtenha o relatório anual da companhia de saneamento e descreva em uma página o método que você esperaria para medi-lo: amostra, interferentes, faixa e exatidão necessária."
+          },
+          {
+            "id": "qui-analitica-2",
+            "t": "Calibração e padronização",
+            "d": "Padrão externo, adição de padrão, padrão interno e regressão linear. A curva de calibração transforma sinal em concentração.",
+            "onde": "Harvey, seções 5.1 a 5.6; UNIVESP, aula 4",
+            "fazer": "Resolva os problemas 8 (padrões externos de Cd²⁺) e 9 (adição de padrão) do capítulo 5 do Harvey, fazendo a regressão em planilha ou em R, e compare as incertezas das duas concentrações.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Recomendações para calibração em química analítica: parte I. Fundamentos e calibração com um componente (calibração univariada)",
+                "a": "Benício de Barros Neto, Maria Fernanda Pimentel e Mário César Ugulino de Araújo",
+                "ano": 2002,
+                "url": "https://doi.org/10.1590/s0100-40422002000500024",
+                "nota": "Tutorial em português da regressão até os intervalos de confiança."
+              }
+            ]
+          },
+          {
+            "id": "qui-analitica-3",
+            "t": "Amostragem e preparo da amostra",
+            "d": "Erro de amostragem, tamanho e número de amostras, preservação e separação de interferentes. Um instrumento excelente não corrige uma amostra ruim.",
+            "onde": "Harvey, seções 7.1 a 7.8; UNIVESP, aulas 3 e 4",
+            "fazer": "Simule em planilha um lote com 2% de partículas contaminadas: sorteie amostras de 50, 500 e 5000 partículas, vinte vezes cada, e compare o desvio relativo obtido com o previsto pela distribuição binomial."
+          },
+          {
+            "id": "qui-analitica-4",
+            "t": "Atividade e força iônica",
+            "d": "Íons em solução interagem, e por isso as constantes são escritas em atividades. A equação de Debye e Hückel corrige as concentrações em soluções diluídas.",
+            "onde": "Harvey, seção 6.9; UNIVESP, aula 8",
+            "fazer": "Calcule a força iônica e os coeficientes de atividade do Ca²⁺ e do F⁻ em NaNO₃ 0,050 mol/L e a solubilidade do CaF₂ nessa solução e em água pura."
+          },
+          {
+            "id": "qui-analitica-5",
+            "t": "Equilíbrios ácido-base tratados por inteiro",
+            "d": "Balanços de massa e de carga, diagramas de predominância e solução numérica. Mostra quando as aproximações usuais valem.",
+            "onde": "Harvey, seções 6.4 a 6.8 e 6.10; UNIVESP, aulas 5 a 7",
+            "fazer": "Escreva um programa que resolva o balanço de carga para H₃PO₄, NaH₂PO₄ e Na₂HPO₄ 0,10 mol/L, e compare o pH com o das fórmulas aproximadas.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Escala de pH",
+                "a": "PhET (University of Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/ph-scale",
+                "nota": "Relaciona pH, concentração de H₃O⁺ e quantidade de matéria."
+              }
+            ]
+          },
+          {
+            "id": "qui-analitica-6",
+            "t": "Gravimetria",
+            "d": "Precipitação, digestão, lavagem e calcinação. É um método absoluto: a massa pesada leva ao resultado sem curva de calibração.",
+            "onde": "Harvey, seções 8.1 a 8.4; UNIVESP, aula 9",
+            "fazer": "Faça no laboratório virtual a determinação gravimétrica de arsênio em dois solos e informe o teor de cada um com os algarismos significativos corretos.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Gravimetric Determination of Arsenic",
+                "a": "ChemCollective",
+                "url": "https://chemcollective.org/activities/vlab/75",
+                "nota": "A amostra tóxica existe só na simulação."
+              }
+            ]
+          },
+          {
+            "id": "qui-analitica-7",
+            "t": "Volumetria ácido-base",
+            "d": "Curvas de titulação de ácidos fortes, fracos e polipróticos e a escolha do indicador.",
+            "onde": "Harvey, seções 9.1 e 9.2; UNIVESP, aulas 11 a 13",
+            "fazer": "Trace em planilha a curva de 50,00 mL de Na₂CO₃ 0,050 mol/L com HCl 0,100 mol/L, localize os dois pontos de equivalência pela derivada e escolha um indicador para cada um."
+          },
+          {
+            "id": "qui-analitica-8",
+            "t": "Complexação com EDTA",
+            "d": "Constante condicional, efeito do pH e mascaramento. É o método clássico da dureza da água.",
+            "onde": "Harvey, seção 9.3; UNIVESP, aula 14",
+            "fazer": "Calcule a constante condicional de CaY²⁻ em pH 6, 8 e 10, trace as três curvas de titulação de Ca²⁺ 0,010 mol/L com EDTA 0,010 mol/L e mostre a partir de que pH o salto fica nítido."
+          },
+          {
+            "id": "qui-analitica-9",
+            "t": "Volumetria de oxirredução e de precipitação",
+            "d": "Permanganato, iodometria e métodos argentométricos, com curvas calculadas a partir da equação de Nernst e do Kps.",
+            "onde": "Harvey, seções 9.4 e 9.5; UNIVESP, aulas 10 e 15",
+            "fazer": "Calcule o potencial em 10, 50, 100 e 150% do volume de equivalência na titulação de Fe²⁺ com Ce⁴⁺ em H₂SO₄ 1 mol/L, desenhe a curva e compare com a de Cl⁻ com Ag⁺."
+          },
+          {
+            "id": "qui-analitica-10",
+            "t": "Validação e garantia da qualidade",
+            "d": "Seletividade, linearidade, limite de detecção, exatidão, precisão e cartas de controle. É o que torna um resultado defensável diante de outro laboratório.",
+            "onde": "Harvey, seções 4.7, 14.1 a 14.3 e 15.1 a 15.4; Eurachem QUAM, exemplos A1 a A7; UNIVESP, aulas 18 e 26",
+            "fazer": "Monte a carta de controle pedida nos problemas do capítulo 15 do Harvey, trace os limites de alerta e de ação e diga se o sistema está sob controle estatístico.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Planilha de validação: uma nova ferramenta para estimar figuras de mérito na validação de métodos analíticos univariados",
+                "a": "Fabiana Alves de Lima Ribeiro e outros",
+                "ano": 2008,
+                "url": "https://doi.org/10.1590/s0100-40422008000100029",
+                "nota": "Passo a passo das figuras de mérito com uma planilha."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Evaluation of Analytical Methods Used for Regulation of Foods and Drugs",
+                "a": "William Horwitz",
+                "ano": 1982,
+                "url": "https://doi.org/10.1021/ac00238a002",
+                "nota": "Mostra como a dispersão entre laboratórios cresce quando a concentração cai."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL1111",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL1212",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/qa.html",
+          "https://chemistry.berkeley.edu/node/363",
+          "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)"
+        ]
+      },
+      {
+        "id": "qui-termodinamica",
+        "titulo": "Termodinâmica química",
+        "resumo": "Potencial químico, misturas, equilíbrio de fases, equilíbrio químico e células galvânicas, com a ponte para a termodinâmica estatística.",
+        "fontes": [
+          {
+            "t": "Físico-Química, volume 1",
+            "a": "Peter Atkins e Julio de Paula",
+            "isbn": "9788521634621",
+            "nota": "10ª ed. (LTC, 2017). Livro-texto mais adotado de físico-química.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Physical Chemistry: A Molecular Approach",
+            "a": "Donald McQuarrie e John Simon",
+            "isbn": "9780935702996",
+            "nota": "University Science Books. Começa pela quântica e chega à termodinâmica pelas moléculas.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Thermodynamics and Chemistry",
+            "a": "Howard DeVoe (LibreTexts)",
+            "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/DeVoes_Thermodynamics_and_Chemistry",
+            "livre": true,
+            "nota": "Rigoroso nas definições e nas convenções de sinal, com respostas de parte dos problemas.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Physical Chemistry",
+            "a": "LibreTexts (na ordem de McQuarrie e Simon)",
+            "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Physical_Chemistry_(LibreTexts)",
+            "livre": true,
+            "nota": "Texto universitário aberto, com exercícios por capítulo.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Physical Chemistry",
+            "a": "Patrick Fleming (LibreTexts)",
+            "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Physical_Chemistry_(Fleming)",
+            "livre": true,
+            "nota": "Curso enxuto de termodinâmica e cinética, com exercícios.",
+            "tipo": "livro"
+          },
+          {
+            "t": "5.60 Thermodynamics & Kinetics",
+            "a": "Keith Nelson e Moungi Bawendi (MIT OCW)",
+            "url": "https://ocw.mit.edu/courses/5-60-thermodynamics-kinetics-spring-2008/",
+            "livre": true,
+            "nota": "36 aulas gravadas em 2008, com notas e provas.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Físico-Química I",
+            "a": "Káthia Maria Honório (UNIVESP)",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHdHkbSPYe4rHWJowtWadyEI",
+            "livre": true,
+            "nota": "28 aulas em português, de gases a equilíbrio químico.",
+            "tipo": "aulas"
+          }
+        ],
+        "passos": [
+          {
+            "id": "qui-termodinamica-1",
+            "t": "Primeira lei, entalpia e termoquímica",
+            "d": "Trabalho, calor, capacidade calorífica e a variação da entalpia de reação com a temperatura. As leis gerais estão em Física › Termodinâmica; aqui elas são aplicadas a reações.",
+            "onde": "DeVoe, seções 3.1 a 3.5, 11.3 e 11.5; MIT 5.60, aulas 2 a 7; UNIVESP, aulas 5 a 12",
+            "fazer": "Com as capacidades caloríficas do NIST WebBook, calcule pela lei de Kirchhoff a entalpia de combustão do metano a 1000 K, com água gasosa como produto, e compare com o valor a 298 K.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "NIST Chemistry WebBook",
+                "a": "NIST",
+                "url": "https://webbook.nist.gov/chemistry/",
+                "nota": "Entalpias, entropias e capacidades caloríficas avaliadas, com referência de cada dado."
+              }
+            ]
+          },
+          {
+            "id": "qui-termodinamica-2",
+            "t": "Segunda e terceira leis",
+            "d": "Entropia de processos químicos, desigualdade de Clausius e entropias absolutas. Chamar a entropia de desordem ajuda no começo e confunde depois, e há crítica publicada ao uso da palavra.",
+            "onde": "DeVoe, seções 4.2 a 4.8 e 6.1 a 6.2; MIT 5.60, aulas 8 a 11; UNIVESP, aulas 13 a 16",
+            "fazer": "Calcule a variação de entropia do sistema e da vizinhança quando 1 mol de água a 10 °C negativos congela em ambiente à mesma temperatura, montando um caminho reversível.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Disorder - A Cracked Crutch for Supporting Entropy Discussions",
+                "a": "Frank Lambert",
+                "ano": 2002,
+                "url": "https://doi.org/10.1021/ed079p187",
+                "nota": "Argumenta contra explicar entropia como desordem."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A segunda lei da termodinâmica",
+                "a": "Martina Reis e Adalberto Bassi",
+                "ano": 2012,
+                "url": "https://doi.org/10.1590/s0100-40422012000500035",
+                "nota": "Discute em português os enunciados da segunda lei."
+              }
+            ]
+          },
+          {
+            "id": "qui-termodinamica-3",
+            "t": "Energias de Gibbs e Helmholtz",
+            "d": "Potenciais, relações de Maxwell e critério de espontaneidade a temperatura e pressão constantes.",
+            "onde": "DeVoe, seções 5.1 a 5.8; LibreTexts, seções 22.1 a 22.7; MIT 5.60, aulas 12 e 13",
+            "fazer": "Deduza a equação de Gibbs-Helmholtz e use-a para achar a faixa de temperatura em que uma reação com ΔH° = 50 kJ/mol e ΔS° = 150 J/(K·mol) é espontânea."
+          },
+          {
+            "id": "qui-termodinamica-4",
+            "t": "Substâncias puras: potencial químico, fugacidade e fases",
+            "d": "O potencial químico decide para onde a matéria vai. Dele saem as equações de Clapeyron e Clausius-Clapeyron.",
+            "onde": "DeVoe, seções 7.8 e 8.1 a 8.4; LibreTexts, seções 23.1 a 23.4; MIT 5.60, aulas 14, 18 e 19; UNIVESP, aulas 17 a 20",
+            "fazer": "Obtenha do NIST a pressão de vapor da água entre 280 e 370 K, faça o gráfico de ln p contra 1/T e extraia a entalpia de vaporização; explique por que a reta tem uma curvatura pequena."
+          },
+          {
+            "id": "qui-termodinamica-5",
+            "t": "Misturas e grandezas parciais molares",
+            "d": "Volume e energia de Gibbs parciais molares, equação de Gibbs-Duhem, leis de Raoult e de Henry, atividade.",
+            "onde": "DeVoe, seções 9.2 a 9.7; LibreTexts, seções 24.1 a 24.9; MIT 5.60, aulas 14 e 20 a 22; UNIVESP, aulas 21 a 24",
+            "fazer": "Com uma tabela de densidade de misturas de água e etanol a 20 °C, calcule os volumes parciais molares em três composições pelo método dos interceptos e verifique a equação de Gibbs-Duhem."
+          },
+          {
+            "id": "qui-termodinamica-6",
+            "t": "Diagramas de fases binários",
+            "d": "Regra das fases, destilação, azeótropos, misturas parcialmente miscíveis e eutéticos.",
+            "onde": "DeVoe, seções 13.1 e 13.2; Fleming, seções 8.6 a 8.10; MIT 5.60, aulas 20 a 22",
+            "fazer": "Calcule e desenhe o diagrama T-x-y de benzeno e tolueno a 1 atm com a lei de Raoult, conte os pratos teóricos para ir de 40% a 95% de benzeno e aponte o que mudaria em um azeótropo.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Phase Diagrams and Solidification",
+                "a": "DoITPoMS (University of Cambridge)",
+                "url": "https://www.doitpoms.ac.uk/tlplib/phase-diagrams/index.php",
+                "nota": "Regra da alavanca e eutéticos com animações e questões."
+              }
+            ]
+          },
+          {
+            "id": "qui-termodinamica-7",
+            "t": "Propriedades coligativas e eletrólitos",
+            "d": "Osmose, crioscopia e o limite de Debye e Hückel para íons. Mede massas molares e explica o equilíbrio de membranas.",
+            "onde": "DeVoe, seções 10.1 a 10.4 e 12.4; LibreTexts, seções 25.3 a 25.7; MIT 5.60, aula 23",
+            "fazer": "Calcule pela lei limite o coeficiente médio de atividade do NaCl e do CaCl₂ de 0,001 a 0,1 mol/kg, compare com valores tabelados e diga onde a lei deixa de servir."
+          },
+          {
+            "id": "qui-termodinamica-8",
+            "t": "Equilíbrio químico",
+            "d": "Extensão da reação, constante termodinâmica, efeito da temperatura e da pressão. A constante sai de dados térmicos, sem medir a reação.",
+            "onde": "DeVoe, seções 11.2 e 11.7 a 11.9; LibreTexts, seções 26.1 a 26.7; MIT 5.60, aulas 15 a 17; UNIVESP, aulas 25 a 28",
+            "fazer": "Calcule K da síntese da amônia entre 300 e 800 K com dados do NIST e depois a fração de conversão a 1, 100 e 300 bar, tratando os gases como ideais. Explique por que a indústria não trabalha na temperatura mais favorável."
+          },
+          {
+            "id": "qui-termodinamica-9",
+            "t": "Da molécula à constante de equilíbrio",
+            "d": "Distribuição de Boltzmann e funções de partição de translação, rotação e vibração. O método está em Física › Mecânica estatística; aqui ele calcula entropias e constantes de gases.",
+            "onde": "LibreTexts, seções 17.1 a 17.8, 18.1 a 18.8 e 26.8; MIT 5.60, aulas 24 a 29",
+            "fazer": "Calcule a entropia padrão molar do argônio pela equação de Sackur-Tetrode e a do N₂ somando translação e rotação, e compare com os valores do NIST.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "5.62 Physical Chemistry II: Lecture Notes",
+                "a": "Robert Field e Robert Griffin (MIT OCW)",
+                "url": "https://ocw.mit.edu/courses/5-62-physical-chemistry-ii-spring-2008/pages/lecture-notes/",
+                "nota": "As notas 16 e 17 calculam constantes de equilíbrio a partir de dados moleculares."
+              }
+            ]
+          },
+          {
+            "id": "qui-termodinamica-10",
+            "t": "Células galvânicas",
+            "d": "Potencial da célula, equação de Nernst e grandezas de reação obtidas de medidas elétricas. É um dos meios mais exatos de medir ΔG°.",
+            "onde": "DeVoe, seções 14.1 a 14.6; Fleming, seções 10.1 a 10.5",
+            "fazer": "Use a equação de Bates e Bower para o E° da célula de hidrogênio e prata-cloreto de prata entre 0 e 95 °C, derive-a em relação à temperatura e calcule ΔG°, ΔS° e ΔH° da reação a 25 °C; compare ΔH° com o valor obtido de entalpias de formação.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Standard potential of the silver-silver-chloride electrode from 0 degrees to 95 degrees C and the thermodynamic properties of dilute hydrochloric acid solutions",
+                "a": "Roger G. Bates e Vincent E. Bower",
+                "ano": 1954,
+                "url": "https://doi.org/10.6028/jres.053.037",
+                "nota": "A equação 4 dá E° em função da temperatura; o artigo é aberto."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Nernst Equation and Pourbaix Diagrams",
+                "a": "DoITPoMS (University of Cambridge)",
+                "url": "https://www.doitpoms.ac.uk/tlplib/pourbaix/index.php",
+                "nota": "Usa a equação de Nernst para mapear a estabilidade de metais em água."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL1241",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/qf.html",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20IA%20Course%20guide%202026.pdf",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20IB%20Course%20guide%202026.pdf",
+          "https://ocw.mit.edu/courses/5-60-thermodynamics-kinetics-spring-2008/",
+          "https://catalog.mit.edu/degree-charts/chemistry-course-5/"
+        ]
+      },
+      {
+        "id": "qui-cinetica",
+        "titulo": "Cinética química e catálise",
+        "resumo": "Leis de velocidade, mecanismos, teoria do estado de transição, dinâmica molecular, catálise, superfícies e cinética de eletrodos.",
+        "fontes": [
+          {
+            "t": "Chemical Kinetics and Reaction Dynamics",
+            "a": "Paul L. Houston",
+            "isbn": "9780486453347",
+            "nota": "Dover. Do nível de graduação à dinâmica com feixes moleculares.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Físico-Química, volume 2",
+            "a": "Peter Atkins e Julio de Paula",
+            "isbn": "9788521634638",
+            "nota": "10ª ed. (LTC, 2017).",
+            "tipo": "livro"
+          },
+          {
+            "t": "Physical Chemistry",
+            "a": "LibreTexts (na ordem de McQuarrie e Simon)",
+            "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Physical_Chemistry_(LibreTexts)",
+            "livre": true,
+            "nota": "Texto universitário aberto, com exercícios por capítulo.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Physical Chemistry",
+            "a": "Patrick Fleming (LibreTexts)",
+            "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Physical_Chemistry_(Fleming)",
+            "livre": true,
+            "nota": "Curso enxuto de termodinâmica e cinética, com exercícios.",
+            "tipo": "livro"
+          },
+          {
+            "t": "5.60 Thermodynamics & Kinetics",
+            "a": "Keith Nelson e Moungi Bawendi (MIT OCW)",
+            "url": "https://ocw.mit.edu/courses/5-60-thermodynamics-kinetics-spring-2008/",
+            "livre": true,
+            "nota": "36 aulas gravadas em 2008, com notas e provas.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Físico-Química II",
+            "a": "Káthia Honório (UNIVESP)",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHfwIOkO0vGy_LzUjHbcESIJ",
+            "livre": true,
+            "nota": "14 aulas em português sobre cinética e eletroquímica.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Eletroquímica: princípios e aplicações",
+            "a": "Edson Ticianelli e Ernesto Gonzalez",
+            "isbn": "9788531404245",
+            "nota": "Edusp. Texto brasileiro sobre eletrodos, catálise e conversão de energia.",
+            "tipo": "livro"
+          }
+        ],
+        "passos": [
+          {
+            "id": "qui-cinetica-1",
+            "t": "Medir velocidades e obter a lei",
+            "d": "Métodos experimentais, velocidades iniciais, meia-vida e leis integradas. A ordem vem do experimento.",
+            "onde": "LibreTexts, seções 28.1 a 28.4; Fleming, seções 11.1 a 11.8; MIT 5.60, aula 30; UNIVESP, aulas 1 a 3",
+            "fazer": "Resolva os exercícios do capítulo 11 de Fleming que dão tabelas de concentração e tempo, ajustando cada lei integrada por regressão e escolhendo a ordem pelos resíduos."
+          },
+          {
+            "id": "qui-cinetica-2",
+            "t": "Reações reversíveis, paralelas e consecutivas",
+            "d": "Concentração máxima do intermediário, controle cinético e métodos de relaxação para reações rápidas.",
+            "onde": "LibreTexts, seções 28.5 e 28.6; Fleming, seção 12.2; MIT 5.60, aula 31",
+            "fazer": "Integre numericamente A → B → C para k₁/k₂ igual a 0,1, 1 e 10, compare com a solução analítica e localize o instante em que B é máximo."
+          },
+          {
+            "id": "qui-cinetica-3",
+            "t": "Mecanismos e estado estacionário",
+            "d": "Etapas elementares, balanço detalhado, pré-equilíbrio e aproximação do estado estacionário. Dois mecanismos diferentes podem dar a mesma lei.",
+            "onde": "LibreTexts, seções 29.1 a 29.5; Fleming, seções 12.3 a 12.6; MIT 5.60, aula 32",
+            "fazer": "Deduza a lei de velocidade de 2 NO + O₂ → 2 NO₂ por dois mecanismos, com intermediário N₂O₂ e com intermediário NO₃, e proponha um experimento que ajude a distingui-los."
+          },
+          {
+            "id": "qui-cinetica-4",
+            "t": "Temperatura, Arrhenius e colisões",
+            "d": "Energia de ativação, fator de frequência e fator estérico. A teoria das colisões dá a ordem de grandeza das reações em fase gasosa.",
+            "onde": "LibreTexts, seções 27.7, 28.7 e 30.1 a 30.3; Fleming, seções 11.9 e 11.10; MIT 5.60, aula 34",
+            "fazer": "Escolha na base cinética do NIST uma reação bimolecular com dados de mais de um laboratório, faça o gráfico de Arrhenius com todos e compare as energias de ativação.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "NIST Chemical Kinetics Database",
+                "a": "NIST",
+                "url": "https://kinetics.nist.gov/kinetics/index.jsp",
+                "nota": "Constantes de velocidade publicadas para reações térmicas em fase gasosa."
+              }
+            ]
+          },
+          {
+            "id": "qui-cinetica-5",
+            "t": "Teoria do estado de transição",
+            "d": "Equação de Eyring, entalpia e entropia de ativação e efeito isotópico. Liga a velocidade à estrutura do complexo ativado.",
+            "onde": "LibreTexts, seção 28.8; Fleming, seção 11.11",
+            "fazer": "Com os dados de k e T da decomposição do HI usados em Química geral II, faça o gráfico de Eyring, calcule ΔH‡ e ΔS‡ e interprete o sinal da entropia de ativação.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Activated Complex in Chemical Reactions",
+                "a": "Henry Eyring",
+                "ano": 1935,
+                "url": "https://doi.org/10.1063/1.1749604",
+                "nota": "O artigo que deu nome e forma à teoria."
+              },
+              {
+                "tipo": "texto",
+                "t": "5.62 Physical Chemistry II: Lecture Notes",
+                "a": "Robert Field e Robert Griffin (MIT OCW)",
+                "url": "https://ocw.mit.edu/courses/5-62-physical-chemistry-ii-spring-2008/pages/lecture-notes/",
+                "nota": "As notas 33 e 34 deduzem a teoria e o efeito isotópico cinético."
+              }
+            ]
+          },
+          {
+            "id": "qui-cinetica-6",
+            "t": "Dinâmica molecular de reações",
+            "d": "Seção de choque, feixes cruzados e superfícies de energia potencial. Acompanha uma colisão reativa por vez.",
+            "onde": "LibreTexts, seções 30.4 a 30.10",
+            "fazer": "Desenhe o mapa de contornos da superfície colinear de H + H₂, marque o estado de transição e explique onde a barreira fica e que tipo de energia ajuda mais a atravessá-la em reações exotérmicas e endotérmicas.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Femtochemistry: Atomic-Scale Dynamics of the Chemical Bond Using Ultrafast Lasers",
+                "a": "Ahmed Zewail",
+                "ano": 1999,
+                "url": "https://www.nobelprize.org/prizes/chemistry/1999/zewail/lecture/",
+                "nota": "Como pulsos de femtossegundos acompanham a quebra de uma ligação."
+              }
+            ]
+          },
+          {
+            "id": "qui-cinetica-7",
+            "t": "Reações unimoleculares e em cadeia",
+            "d": "Mecanismo de Lindemann, iniciação, propagação e terminação. Explica combustão, polimerização e a perda de ozônio na estratosfera.",
+            "onde": "LibreTexts, seções 29.6 e 29.7; Fleming, seções 12.7 e 12.9; MIT 5.60, aula 33",
+            "fazer": "Escreva o mecanismo em cadeia de H₂ + Br₂, aplique o estado estacionário aos átomos e chegue à lei experimental, dizendo o papel da inibição por HBr.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Stratospheric sink for chlorofluoromethanes: chlorine atom-catalysed destruction of ozone",
+                "a": "Mario Molina e F. Sherwood Rowland",
+                "ano": 1974,
+                "url": "https://doi.org/10.1038/249810a0",
+                "nota": "A previsão do ciclo do cloro que destrói ozônio."
+              }
+            ]
+          },
+          {
+            "id": "qui-cinetica-8",
+            "t": "Catálise homogênea, enzimática e reações oscilantes",
+            "d": "Ciclos catalíticos, cinética de Michaelis e Menten e sistemas longe do equilíbrio.",
+            "onde": "LibreTexts, seções 29.8 e 29.9; Fleming, seções 12.8, 12.10 e 12.11; MIT 5.60, aulas 35 e 36; UNIVESP, aulas 5 e 6",
+            "fazer": "Integre numericamente o modelo de Lotka-Volterra ou o Brusselator como mecanismo químico, varie uma concentração e mostre quando a oscilação aparece e some.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Time, Structure and Fluctuations",
+                "a": "Ilya Prigogine",
+                "ano": 1977,
+                "url": "https://www.nobelprize.org/prizes/chemistry/1977/prigogine/lecture/",
+                "nota": "Sistemas químicos longe do equilíbrio, pelo autor da teoria."
+              }
+            ]
+          },
+          {
+            "id": "qui-cinetica-9",
+            "t": "Adsorção e catálise heterogênea",
+            "d": "Fisissorção, quimissorção, isoterma de Langmuir e velocidade em superfícies. A síntese da amônia é o caso exemplar.",
+            "onde": "LibreTexts, seções 31.6 a 31.10; UNIVESP, aulas 5 e 6",
+            "fazer": "Gere dados de adsorção pela isoterma de Langmuir com constante de 0,5 kPa⁻¹, volume da monocamada de 2,0 cm³/g e 3% de ruído, linearize-os, recupere os dois parâmetros com sua incerteza e deduza a lei de velocidade de uma reação unimolecular na superfície.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Reactions at Surfaces: From Atoms to Complexity",
+                "a": "Gerhard Ertl",
+                "ano": 2007,
+                "url": "https://www.nobelprize.org/prizes/chemistry/2007/ertl/lecture/",
+                "nota": "Da estrutura do adsorbato ao mecanismo da síntese da amônia."
+              }
+            ]
+          },
+          {
+            "id": "qui-cinetica-10",
+            "t": "Cinética de eletrodos",
+            "d": "Sobrepotencial, equação de Butler e Volmer, inclinação de Tafel e controle por difusão. É a base de baterias, células a combustível e corrosão.",
+            "onde": "Ticianelli e Gonzalez, capítulos de cinética dos processos eletródicos e de catálise e inibição; UNIVESP, aulas 11 e 12",
+            "fazer": "Gere em planilha a curva de Butler-Volmer com i₀ = 1 mA/cm² e α = 0,5 a 25 °C, extraia a inclinação de Tafel na região anódica e na catódica e confira o valor esperado de 118 mV por década.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Fuel Cells",
+                "a": "DoITPoMS (University of Cambridge)",
+                "url": "https://www.doitpoms.ac.uk/tlplib/fuel-cells/index.php",
+                "nota": "Sobrepotenciais e curva de polarização em um dispositivo real."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL1103",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL1444",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/qf.html",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20IA%20Course%20guide%202026.pdf",
+          "https://ocw.mit.edu/courses/5-60-thermodynamics-kinetics-spring-2008/",
+          "https://ocw.mit.edu/courses/5-62-physical-chemistry-ii-spring-2008/"
+        ]
+      },
+      {
+        "id": "qui-bioquimica",
+        "titulo": "Bioquímica",
+        "resumo": "Água, proteínas, enzimas, carboidratos, lipídios e ácidos nucleicos, e as vias centrais do metabolismo com a sua energética.",
+        "fontes": [
+          {
+            "t": "Princípios de Bioquímica de Lehninger",
+            "a": "David L. Nelson, Michael M. Cox e Aaron A. Hoskins",
+            "isbn": "9786558820697",
+            "nota": "8ª ed. (Artmed, 2022). Referência mundial do curso.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Bioquímica Básica",
+            "a": "Anita Marzzoco e Bayardo Baptista Torres",
+            "isbn": "9788527727730",
+            "nota": "Guanabara Koogan, 2015. Livro brasileiro, curto e claro sobre metabolismo.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Fundamentos de Bioquímica",
+            "a": "Donald Voet, Judith Voet e Charlotte Pratt",
+            "isbn": "9788582710654",
+            "nota": "4ª ed. (Artmed, 2014). Dá mais peso à química das reações.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Fundamentals of Biochemistry",
+            "a": "Henry Jakubowski e Patricia Flatt (LibreTexts)",
+            "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)",
+            "livre": true,
+            "nota": "Livro aberto em cinco volumes, com modelos moleculares interativos.",
+            "tipo": "livro"
+          },
+          {
+            "t": "5.07SC Biological Chemistry I",
+            "a": "John Essigmann, JoAnne Stubbe e Bogdan Fedeles (MIT OCW)",
+            "url": "https://ocw.mit.edu/courses/5-07sc-biological-chemistry-i-fall-2013/",
+            "livre": true,
+            "nota": "Curso em 21 sessões, com vídeos, problemas e soluções, centrado em mecanismo e metabolismo.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Introdução à Bioquímica",
+            "a": "Nadja de Souza-Pinto e outros (USP)",
+            "url": "https://www.youtube.com/playlist?list=PLAudUnJeNg4sJXpT-KXR_vVxG7ipT9e1Z",
+            "livre": true,
+            "nota": "Curso do Instituto de Química da USP gravado em 2013.",
+            "tipo": "aulas"
+          }
+        ],
+        "passos": [
+          {
+            "id": "qui-bioquimica-1",
+            "t": "Água, pH e interações fracas",
+            "d": "Ligação de hidrogênio, efeito hidrofóbico, ácidos fracos e tampões fisiológicos. As interações fracas dão forma às biomoléculas.",
+            "onde": "Lehninger, cap. 2; Jakubowski e Flatt, cap. 2; USP, aulas 2 e 3",
+            "fazer": "Calcule a razão entre HCO₃⁻ e CO₂ dissolvido no sangue a pH 7,40 com pKa 6,1 e preveja o pH quando a pressão de CO₂ dobra sem compensação renal."
+          },
+          {
+            "id": "qui-bioquimica-2",
+            "t": "Aminoácidos, peptídeos e análise de proteínas",
+            "d": "Cargas, ponto isoelétrico, ligação peptídica, purificação e sequenciamento.",
+            "onde": "Lehninger, cap. 3; Jakubowski e Flatt, cap. 3; USP, aula 4",
+            "fazer": "Calcule a carga líquida do peptídeo Ala-Glu-Lys-His em pH 2, 7 e 12 e estime o ponto isoelétrico; depois diga em que ordem ele sairia de uma coluna de troca catiônica com um peptídeo sem His.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Seqüenciamento de peptídeos usando espectrometria de massas: um guia prático",
+                "a": "Marcelo Cantú e outros",
+                "ano": 2008,
+                "url": "https://doi.org/10.1590/s0100-40422008000300034",
+                "nota": "Como ler a sequência em um espectro de fragmentação."
+              }
+            ]
+          },
+          {
+            "id": "qui-bioquimica-3",
+            "t": "Estrutura tridimensional das proteínas",
+            "d": "Estruturas secundária, terciária e quaternária, enovelamento e previsão computacional. A sequência determina a estrutura nativa em muitas proteínas; o caminho do enovelamento continua em estudo, mesmo com a boa previsão computacional de estruturas.",
+            "onde": "Lehninger, cap. 4; Jakubowski e Flatt, cap. 4; MIT 5.07, sessão 2; USP, aulas 5 e 6",
+            "fazer": "Abra a hemoglobina 4HHB no PDB, conte as hélices de uma cadeia α, localize o heme e as histidinas próximas e compare com a estrutura prevista da mesma cadeia (P69905) no AlphaFold DB.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Principles that Govern the Folding of Protein Chains",
+                "a": "Christian B. Anfinsen",
+                "ano": 1973,
+                "url": "https://doi.org/10.1126/science.181.4096.223",
+                "nota": "O argumento experimental de que a sequência determina a estrutura nativa."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Highly accurate protein structure prediction with AlphaFold",
+                "a": "John Jumper e outros",
+                "ano": 2021,
+                "url": "https://doi.org/10.1038/s41586-021-03819-2",
+                "nota": "Artigo aberto do método de previsão por redes neurais."
+              }
+            ]
+          },
+          {
+            "id": "qui-bioquimica-4",
+            "t": "Função: ligação e cooperatividade",
+            "d": "Mioglobina, hemoglobina, curvas de saturação, modelo concertado e modelo sequencial. Mostra como uma proteína responde ao ambiente.",
+            "onde": "Lehninger, cap. 5; Jakubowski e Flatt, cap. 5",
+            "fazer": "Trace as curvas de saturação da mioglobina (P₅₀ de 2,8 torr) e da hemoglobina (P₅₀ de 26 torr e coeficiente de Hill 2,8) e calcule quanto O₂ cada uma entrega entre 100 e 30 torr.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "X-ray Analysis of Haemoglobin",
+                "a": "Max Perutz",
+                "ano": 1962,
+                "url": "https://www.nobelprize.org/prizes/chemistry/1962/perutz/lecture/",
+                "nota": "Como a estrutura da hemoglobina foi resolvida."
+              },
+              {
+                "tipo": "texto",
+                "t": "Molecule of the Month: Hemoglobin",
+                "a": "PDB-101",
+                "url": "https://pdb101.rcsb.org/motm/41",
+                "nota": "Introdução curta com as estruturas para explorar."
+              }
+            ]
+          },
+          {
+            "id": "qui-bioquimica-5",
+            "t": "Enzimas: catálise, cinética e inibição",
+            "d": "Estabilização do estado de transição, Michaelis-Menten, tipos de inibição e mecanismos. A cinética geral está em Cinética química e catálise.",
+            "onde": "Lehninger, cap. 6; Jakubowski e Flatt, cap. 6; MIT 5.07, sessões 3 e 4",
+            "fazer": "Gere dados simulados de uma enzima com 5% de ruído, obtenha Km e Vmax por Lineweaver-Burk e por ajuste não linear e compare o erro; repita com inibidor competitivo e calcule Ki.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Original Michaelis Constant: Translation of the 1913 Michaelis-Menten Paper",
+                "a": "Kenneth Johnson e Roger Goody",
+                "ano": 2011,
+                "url": "https://doi.org/10.1021/bi201284u",
+                "nota": "Tradução comentada do artigo original, com reanálise dos dados."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Uma perspectiva computacional sobre catálise enzimática",
+                "a": "Guilherme Arantes",
+                "ano": 2008,
+                "url": "https://doi.org/10.1590/s0100-40422008000200034",
+                "nota": "Discute em português as propostas para a origem do poder catalítico."
+              }
+            ]
+          },
+          {
+            "id": "qui-bioquimica-6",
+            "t": "Carboidratos, lipídios e membranas",
+            "d": "Açúcares, polissacarídeos, ácidos graxos, fosfolipídios e transporte. Energia, estrutura e fronteira da célula.",
+            "onde": "Lehninger, caps. 7, 10 e 11; Jakubowski e Flatt, caps. 7, 10 e 11; USP, aulas 6 e 7",
+            "fazer": "Calcule a energia livre de transporte do Na⁺ e do K⁺ em uma célula com potencial de −70 mV e concentrações típicas e verifique se a hidrólise de um ATP paga o ciclo 3 Na⁺/2 K⁺."
+          },
+          {
+            "id": "qui-bioquimica-7",
+            "t": "Nucleotídeos e ácidos nucleicos",
+            "d": "Química das bases, dupla hélice, estabilidade e desnaturação. A expressão gênica em detalhe fica com a trilha de Biologia.",
+            "onde": "Lehninger, caps. 8 e 9; Jakubowski e Flatt, caps. 8 e 9; USP, aulas 8 e 9",
+            "fazer": "Explique pela estrutura da 2-hidroxila por que o RNA se hidrolisa em meio básico e o DNA não, com o mecanismo em setas curvas, e estime a temperatura de fusão de dois oligonucleotídeos de 12 bases com 25% e 75% de GC.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+                "a": "J. D. Watson e F. H. C. Crick",
+                "ano": 1953,
+                "url": "https://doi.org/10.1038/171737a0",
+                "nota": "Uma página que propõe a dupla hélice."
+              }
+            ]
+          },
+          {
+            "id": "qui-bioquimica-8",
+            "t": "Bioenergética e glicólise",
+            "d": "Energia livre em condições celulares, ATP, acoplamento, glicólise, fermentação e gliconeogênese.",
+            "onde": "Lehninger, caps. 13 e 14; Jakubowski e Flatt, caps. 12 e 13; MIT 5.07, sessões 8, 9 e 19",
+            "fazer": "Com ΔG′° e as concentrações tabeladas em eritrócitos no Lehninger, calcule ΔG de três etapas da glicólise e indique quais são regulatórias.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "KEGG PATHWAY Database",
+                "a": "Kanehisa Laboratories",
+                "url": "https://www.genome.jp/kegg/pathway.html",
+                "nota": "Mapas das vias, com enzimas e estruturas de cada intermediário."
+              }
+            ]
+          },
+          {
+            "id": "qui-bioquimica-9",
+            "t": "Ciclo do ácido cítrico e fosforilação oxidativa",
+            "d": "Oxidação da acetil-CoA, cadeia de elétrons, gradiente de prótons e ATP sintase. O acoplamento quimiosmótico foi contestado por mais de uma década antes de ser aceito.",
+            "onde": "Lehninger, caps. 16 e 19; Jakubowski e Flatt, caps. 16 e 19; MIT 5.07, sessões 10 a 13",
+            "fazer": "Calcule a força próton-motriz para ΔpH de 0,75 e potencial de 150 mV, a energia por mol de prótons e quantos prótons são necessários para sintetizar um ATP nas condições da célula.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Coupling of Phosphorylation to Electron and Hydrogen Transfer by a Chemi-Osmotic type of Mechanism",
+                "a": "Peter Mitchell",
+                "ano": 1961,
+                "url": "https://doi.org/10.1038/191144a0",
+                "nota": "A proposta original da hipótese quimiosmótica."
+              },
+              {
+                "tipo": "palestra",
+                "t": "David Keilin’s Respiratory Chain Concept and Its Chemiosmotic Consequences",
+                "a": "Peter Mitchell",
+                "ano": 1978,
+                "url": "https://www.nobelprize.org/prizes/chemistry/1978/mitchell/lecture/",
+                "nota": "Balanço da controvérsia feito pelo próprio autor."
+              }
+            ]
+          },
+          {
+            "id": "qui-bioquimica-10",
+            "t": "Lipídios, nitrogênio e integração do metabolismo",
+            "d": "β-oxidação, corpos cetônicos, ureia, síntese de ácidos graxos e regulação hormonal. Fecha o quadro de como os tecidos dividem o trabalho.",
+            "onde": "Lehninger, caps. 17, 18, 21 e 23; Jakubowski e Flatt, caps. 14, 17, 18, 21 e 29; MIT 5.07, sessões 14 a 17 e 21",
+            "fazer": "Faça o balanço de ATP da oxidação completa do palmitato e da glicose, compare por grama e desenhe um mapa do fígado, do músculo e do cérebro depois de 24 horas de jejum."
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QBQ1252",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=4601400",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/qo.html",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20IB%20Course%20guide%202026.pdf",
+          "https://ocw.mit.edu/courses/5-07sc-biological-chemistry-i-fall-2013/",
+          "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)"
+        ]
+      },
+      {
+        "id": "qui-quantica",
+        "titulo": "Química quântica",
+        "resumo": "Dos modelos exatos aos cálculos de estrutura eletrônica: átomos, moléculas diatômicas, método de Hückel, Hartree-Fock e teoria do funcional da densidade.",
+        "fontes": [
+          {
+            "t": "Quantum Chemistry",
+            "a": "Ira N. Levine",
+            "isbn": "9780321803450",
+            "nota": "7ª ed. (Pearson). Deduções completas e capítulos extensos sobre cálculo molecular.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Molecular Quantum Mechanics",
+            "a": "Peter Atkins e Ronald Friedman",
+            "isbn": "9780199541423",
+            "nota": "5ª ed. (Oxford University Press). Mais peso em simetria, espectros e propriedades.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Modern Quantum Chemistry",
+            "a": "Attila Szabo e Neil Ostlund",
+            "isbn": "9780486691862",
+            "nota": "Dover. Deduz Hartree-Fock e correlação eletrônica em detalhe; nível de fim de graduação.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Physical Chemistry",
+            "a": "LibreTexts (na ordem de McQuarrie e Simon)",
+            "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Physical_Chemistry_(LibreTexts)",
+            "livre": true,
+            "nota": "Texto universitário aberto, com exercícios por capítulo.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Quantum States of Atoms and Molecules",
+            "a": "Theresa Julia Zielinski e outros (LibreTexts)",
+            "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Book%3A_Quantum_States_of_Atoms_and_Molecules_(Zielinksi_et_al)",
+            "livre": true,
+            "nota": "Texto aberto organizado em torno de espectros reais.",
+            "tipo": "livro"
+          },
+          {
+            "t": "5.61 Physical Chemistry",
+            "a": "Robert Field (MIT OCW)",
+            "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/",
+            "livre": true,
+            "nota": "36 aulas gravadas em 2017, com notas, nove listas resolvidas e provas.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Introdução à Química Quântica",
+            "a": "Agnaldo Arroio e Simone Matorano (UNIVESP)",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHdnfU6bq1Ow1mkjmDy3jY94",
+            "livre": true,
+            "nota": "Oito aulas curtas em português.",
+            "tipo": "aulas"
+          }
+        ],
+        "passos": [
+          {
+            "id": "qui-quantica-1",
+            "t": "Partícula na caixa e moléculas conjugadas",
+            "d": "Equação de Schrödinger, condições de contorno e níveis discretos, aplicados aos elétrons π de corantes. A base está em Física › Mecânica quântica I e Matemática › Equações diferenciais ordinárias.",
+            "onde": "LibreTexts, seções 3.1 a 3.9; MIT 5.61, aulas 4 a 6; UNIVESP, aulas 2 a 4",
+            "fazer": "Calcule pelo modelo do elétron livre o comprimento de onda da primeira transição de butadieno, hexatrieno e octatetraeno, compare com os máximos de absorção medidos e discuta o erro.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Estados Quânticos Ligados",
+                "a": "PhET (University of Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/quantum-bound-states",
+                "nota": "Níveis e funções de onda em vários potenciais, com um ou mais poços."
+              }
+            ]
+          },
+          {
+            "id": "qui-quantica-2",
+            "t": "Postulados e operadores",
+            "d": "Valores esperados, autofunções, comutadores e notação matricial. Usa Matemática › Vetores e álgebra linear computacional.",
+            "onde": "LibreTexts, seções 4.1 a 4.6; MIT 5.61, aulas 10 a 14",
+            "fazer": "Calcule ⟨x⟩, ⟨p⟩ e o produto das incertezas para os três primeiros estados da partícula na caixa e para uma superposição dos dois primeiros, acompanhando a evolução desta no tempo."
+          },
+          {
+            "id": "qui-quantica-3",
+            "t": "Oscilador harmônico e rotor rígido",
+            "d": "Os dois modelos que descrevem vibração e rotação de moléculas, com energia de ponto zero e momento angular quantizado.",
+            "onde": "LibreTexts, seções 5.1 a 5.9; MIT 5.61, aulas 7 a 9, 17 e 18",
+            "fazer": "Calcule a constante de força de H³⁵Cl a partir do número de onda harmônico de 2991 cm⁻¹, preveja o de D³⁵Cl e estime a fração clássica proibida do estado fundamental por integração numérica.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "5.61 Problem Sets",
+                "a": "Robert Field (MIT OCW)",
+                "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/pages/assignments/",
+                "nota": "Nove listas com solução; use-as ao longo do tópico."
+              }
+            ]
+          },
+          {
+            "id": "qui-quantica-4",
+            "t": "Átomo de hidrogênio e orbitais",
+            "d": "Separação de variáveis, funções radiais, harmônicos esféricos e forma dos orbitais. Todo orbital molecular é construído sobre essas funções.",
+            "onde": "LibreTexts, seções 6.1 a 6.6; MIT 5.61, aulas 20 e 21; UNIVESP, aula 5",
+            "fazer": "Faça em Python os gráficos da distribuição radial de 1s, 2s, 2p, 3s, 3p e 3d, ache o raio mais provável de cada uma e explique a penetração com base neles.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Hydrogen Atom Orbital Viewer",
+                "a": "Paul Falstad",
+                "url": "https://www.falstad.com/qmatom/",
+                "nota": "Visualizador interativo de orbitais e superposições."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Orbitron",
+                "a": "Mark Winter (University of Sheffield)",
+                "url": "https://winter.group.shef.ac.uk/orbitron/",
+                "nota": "Galeria de orbitais atômicos e moleculares com as equações."
+              }
+            ]
+          },
+          {
+            "id": "qui-quantica-5",
+            "t": "Métodos variacional e perturbativo",
+            "d": "Quase nenhum problema químico tem solução exata. O princípio variacional garante que toda energia aproximada do estado fundamental fica acima da verdadeira.",
+            "onde": "LibreTexts, seções 7.1 a 7.4; MIT 5.61, aulas 15, 16 e 24",
+            "fazer": "Minimize a energia do hidrogênio com uma única função gaussiana e confira o resultado de −4/(3π), cerca de −0,424 hartree; depois use uma combinação de três gaussianas e veja quanto o erro cai."
+          },
+          {
+            "id": "qui-quantica-6",
+            "t": "Átomos de muitos elétrons",
+            "d": "Spin, antissimetria, determinantes de Slater, campo autoconsistente e termos espectroscópicos.",
+            "onde": "LibreTexts, seções 8.1 a 8.11; MIT 5.61, aulas 22 e 23",
+            "fazer": "Calcule a energia do hélio com carga efetiva 27/16, compare com o valor experimental de −2,904 hartree e escreva os termos da configuração p² com a ordem dada pelas regras de Hund."
+          },
+          {
+            "id": "qui-quantica-7",
+            "t": "A ligação química: Born-Oppenheimer, H₂⁺ e diatômicas",
+            "d": "Superfície de energia potencial, orbitais ligantes e antiligantes, diagramas de diatômicas e espectro fotoeletrônico.",
+            "onde": "LibreTexts, seções 9.1 a 9.16; MIT 5.61, aula 25",
+            "fazer": "Calcule numericamente a curva de energia do H₂⁺ com a combinação de dois orbitais 1s, ache a distância e a energia de ligação e compare com os valores exatos de 106 pm e 2,79 eV.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Spectroscopy, Molecular Orbitals, and Chemical Bonding",
+                "a": "Robert S. Mulliken",
+                "ano": 1966,
+                "url": "https://www.nobelprize.org/prizes/chemistry/1966/mulliken/lecture/",
+                "nota": "A teoria dos orbitais moleculares contada por um de seus autores."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Nature of the Chemical Bond. Application of Results Obtained from the Quantum Mechanics and from a Theory of Paramagnetic Susceptibility to the Structure of Molecules",
+                "a": "Linus Pauling",
+                "ano": 1931,
+                "url": "https://doi.org/10.1021/ja01355a027",
+                "nota": "A abordagem rival, da ligação de valência, com os orbitais híbridos."
+              }
+            ]
+          },
+          {
+            "id": "qui-quantica-8",
+            "t": "Moléculas poliatômicas e método de Hückel",
+            "d": "Deslocalização π como problema de autovalores. Explica aromaticidade e cor com uma matriz pequena.",
+            "onde": "LibreTexts, seções 10.1 a 10.7; MIT 5.61, aula 26",
+            "fazer": "Diagonalize com NumPy as matrizes de Hückel de butadieno, ciclobutadieno e benzeno, calcule ordens de ligação e energias de deslocalização e confira 2β para o benzeno."
+          },
+          {
+            "id": "qui-quantica-9",
+            "t": "Hartree-Fock e conjuntos de base",
+            "d": "O método de campo médio que serve de ponto de partida, e as funções gaussianas usadas na prática.",
+            "onde": "LibreTexts, seções 11.1 a 11.4; Szabo e Ostlund, caps. 2 e 3; MIT 5.61, aulas 28 e 29",
+            "fazer": "Tire da CCCBDB o comprimento de ligação, o ângulo e o momento dipolar da água em Hartree-Fock com STO-3G, 6-31G* e cc-pVTZ, compare com o experimento e veja no MolCalc a forma dos orbitais ocupados.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "MolCalc",
+                "a": "Jan Jensen e colaboradores",
+                "url": "https://molcalc.org/",
+                "nota": "Cálculos rápidos no navegador, feitos para ensino; os valores são aproximados."
+              },
+              {
+                "tipo": "prática",
+                "t": "Computational Chemistry Comparison and Benchmark DataBase",
+                "a": "NIST",
+                "url": "https://cccbdb.nist.gov/",
+                "nota": "Compara resultados de métodos e bases com dados experimentais."
+              }
+            ]
+          },
+          {
+            "id": "qui-quantica-10",
+            "t": "Correlação eletrônica e funcional da densidade",
+            "d": "O que falta ao campo médio, os métodos que corrigem isso e os funcionais mais usados. A escolha do funcional segue em debate, porque nenhum acerta em toda propriedade.",
+            "onde": "Szabo e Ostlund, cap. 4; Levine, capítulos de métodos moleculares; MIT 5.61, aulas 28 e 29",
+            "fazer": "Tire da CCCBDB a energia de atomização e o comprimento de ligação de N₂ e F₂ em HF, MP2, CCSD(T) e B3LYP com a mesma base, monte a tabela de erros e escreva qual método usaria para cada propriedade.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Electronic Structure of Matter: Wave Functions and Density Functionals",
+                "a": "Walter Kohn",
+                "ano": 1999,
+                "url": "https://www.nobelprize.org/prizes/chemistry/1998/kohn/lecture/",
+                "nota": "A conferência Nobel sobre a teoria do funcional da densidade."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Índices de reatividade química a partir da teoria do funcional de densidade: formalismo e perspectivas",
+                "a": "Hélio Duarte",
+                "ano": 2001,
+                "url": "https://doi.org/10.1590/s0100-40422001000400011",
+                "nota": "Eletronegatividade e dureza definidas a partir da densidade."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL1242",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/qf.html",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20IA%20Course%20guide%202026.pdf",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20IB%20Course%20guide%202026.pdf",
+          "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/",
+          "https://catalog.mit.edu/degree-charts/chemistry-course-5/"
+        ]
+      },
+      {
+        "id": "qui-inorganica1",
+        "titulo": "Química inorgânica I: simetria, sólidos e elementos",
+        "resumo": "Simetria molecular, orbitais moleculares, ácidos e bases de Lewis, diagramas de potencial, estrutura e ligação dos sólidos e química dos grupos principais.",
+        "fontes": [
+          {
+            "t": "Química Inorgânica",
+            "a": "Mark Weller, Tina Overton, Jonathan Rourke e Fraser Armstrong",
+            "isbn": "9788582604403",
+            "nota": "6ª ed. (Bookman, 2017). Sucessor do Shriver & Atkins, referência do curso em muitas universidades.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Química Inorgânica, volume 1",
+            "a": "Catherine Housecroft e Alan Sharpe",
+            "isbn": "9788521623274",
+            "nota": "LTC, 2013. Boa cobertura descritiva dos elementos.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Química inorgânica",
+            "a": "Gary Miessler, Paul Fischer e Donald Tarr",
+            "isbn": "9788543000299",
+            "nota": "5ª ed. (Pearson, 2014). Segue a mesma ordem de capítulos do texto aberto do LibreTexts.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Inorganic Chemistry",
+            "a": "LibreTexts (na ordem de Miessler, Fischer e Tarr)",
+            "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Inorganic_Chemistry_(LibreTexts)",
+            "livre": true,
+            "nota": "Texto universitário aberto, com problemas em vários capítulos.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Introduction to Inorganic Chemistry",
+            "a": "Thomas Mallouk e outros (LibreTexts)",
+            "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook)",
+            "livre": true,
+            "nota": "Livro aberto do curso de química inorgânica da Penn State, com problemas.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Química Inorgânica",
+            "a": "Alzir Azevedo Batista e Salete Linhares Queiroz (UNIVESP)",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHfqcbATVGXhz5ipGj9VqWTN",
+            "livre": true,
+            "nota": "28 aulas em português: os grupos da tabela, metais de transição e complexos.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "3.091 Introduction to Solid-State Chemistry",
+            "a": "Jeffrey Grossman (MIT OCW)",
+            "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/",
+            "livre": true,
+            "nota": "Aulas gravadas em 2018 sobre ligação, cristais, difração e semicondutores.",
+            "tipo": "aulas"
+          }
+        ],
+        "passos": [
+          {
+            "id": "qui-inorganica1-1",
+            "t": "Tendências periódicas e raios iônicos",
+            "d": "Carga nuclear efetiva, blindagem, raio, polarizabilidade e anomalias como a contração dos lantanídeos. São a primeira ferramenta para comparar elementos.",
+            "onde": "LibreTexts, seção 2.3; Mallouk, seção 9.1; UNIVESP, aula 1",
+            "fazer": "Calcule pelas regras de Slater a carga efetiva dos elétrons de valência de Li a Ne, faça o gráfico contra o raio covalente e explique por que Zr e Hf têm raios quase iguais.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Revised effective ionic radii and systematic studies of interatomic distances in halides and chalcogenides",
+                "a": "Robert D. Shannon",
+                "ano": 1976,
+                "url": "https://doi.org/10.1107/S0567739476001551",
+                "nota": "A tabela de raios iônicos que a área ainda usa."
+              }
+            ]
+          },
+          {
+            "id": "qui-inorganica1-2",
+            "t": "Elementos de simetria e grupos pontuais",
+            "d": "Rotações, planos, centro de inversão e classificação das moléculas. A simetria diz se uma molécula pode ser polar ou quiral.",
+            "onde": "LibreTexts, seções 4.1 e 4.2; Weller, capítulo de simetria molecular",
+            "fazer": "Determine o grupo pontual de H₂O, NH₃, BF₃, CH₄, SF₆, XeF₄, aleno, H₂O₂ e ferroceno eclipsado, diga quais são polares e quais são quirais e confira no Symotter.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Symmetry@Otterbein",
+                "a": "Otterbein University",
+                "url": "https://symotter.org/",
+                "nota": "Mais de 120 moléculas em 3D com cada operação animada, e um modo de desafio para achar o grupo pontual."
+              }
+            ]
+          },
+          {
+            "id": "qui-inorganica1-3",
+            "t": "Representações e tabelas de caracteres",
+            "d": "Representações redutíveis e irredutíveis e a fórmula de redução. É a versão prática da teoria de grupos de Matemática › Álgebra: grupos, anéis e corpos.",
+            "onde": "LibreTexts, seções 4.3, 4.4 e 16.2",
+            "fazer": "Reduza a representação das coordenadas de H₂O e NH₃, retire translações e rotações e confira que sobram 2A₁ + B₂ (ou B₁, conforme os eixos) e 2A₁ + 2E.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Principles of Inorganic Chemistry II",
+                "a": "Daniel Nocera (LibreTexts)",
+                "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Principles_of_Inorganic_Chemistry_II_(Nocera)",
+                "nota": "Notas e listas de um curso avançado; use as seções 1.1 a 1.5 e a lista 1."
+              }
+            ]
+          },
+          {
+            "id": "qui-inorganica1-4",
+            "t": "Orbitais moleculares com simetria",
+            "d": "Combinações de orbitais adaptadas à simetria e diagramas de moléculas poliatômicas. Evita contas e explica ângulos e espectros.",
+            "onde": "LibreTexts, seções 5.1 a 5.4; Mallouk, seções 2.2 a 2.9",
+            "fazer": "Construa o diagrama de orbitais moleculares de H₂O e o de BeH₂ com orbitais de grupo dos hidrogênios e use-os para explicar por que uma é angular e a outra é linear."
+          },
+          {
+            "id": "qui-inorganica1-5",
+            "t": "Ácidos e bases de Lewis, duros e moles",
+            "d": "Aceitadores e doadores de pares e o princípio HSAB. A regra organiza bem a estabilidade de complexos; seu uso para prever a reatividade de íons ambidentados em orgânica foi contestado.",
+            "onde": "LibreTexts, seções 6.1 a 6.6; Mallouk, seções 3.2 a 3.5",
+            "fazer": "Preveja pelo HSAB em que forma os metais Al, Ca, Cu, Zn, Hg e Pb aparecem na natureza, como óxido, carbonato ou sulfeto, confira com os minérios principais e liste as exceções.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Hard and Soft Acids and Bases",
+                "a": "Ralph G. Pearson",
+                "ano": 1963,
+                "url": "https://doi.org/10.1021/ja00905a001",
+                "nota": "O artigo que propôs o princípio."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Farewell to the HSAB Treatment of Ambident Reactivity",
+                "a": "Herbert Mayr, Martin Breugst e Armin Ofial",
+                "ano": 2011,
+                "url": "https://doi.org/10.1002/anie.201007100",
+                "nota": "Crítica ao uso do princípio para nucleófilos ambidentados."
+              }
+            ]
+          },
+          {
+            "id": "qui-inorganica1-6",
+            "t": "Diagramas de Latimer, Frost e Pourbaix",
+            "d": "Estabilidade dos estados de oxidação em função do potencial e do pH. Prevê desproporcionamento, corrosão e a forma do elemento em águas naturais.",
+            "onde": "Mallouk, seções 4.2 a 4.6",
+            "fazer": "Construa o diagrama de Frost do manganês em meio ácido a partir do diagrama de Latimer, indique as espécies que desproporcionam e calcule a constante para a do Mn³⁺.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Ellingham Diagrams",
+                "a": "DoITPoMS (University of Cambridge)",
+                "url": "https://www.doitpoms.ac.uk/tlplib/ellingham_diagrams/index.php",
+                "nota": "A mesma ideia aplicada à redução de óxidos em alta temperatura."
+              }
+            ]
+          },
+          {
+            "id": "qui-inorganica1-7",
+            "t": "Estrutura dos sólidos cristalinos",
+            "d": "Células unitárias, empacotamento, interstícios e estruturas-tipo. Difração de raios X é a prova experimental.",
+            "onde": "LibreTexts, seção 7.2; Mallouk, seções 6.2 a 6.4 e 8.2 a 8.7; MIT 3.091, aulas 18 a 22",
+            "fazer": "Com o parâmetro de rede do NaCl de 564 pm e radiação Cu Kα de 154 pm, calcule os ângulos 2θ das cinco primeiras reflexões permitidas e a densidade do cristal; depois repita para o CsCl, com os dados da literatura.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Crystallography",
+                "a": "DoITPoMS (University of Cambridge)",
+                "url": "https://www.doitpoms.ac.uk/tlplib/crystallography3/index.php",
+                "nota": "Células, direções e simetria de cristais com questões."
+              }
+            ]
+          },
+          {
+            "id": "qui-inorganica1-8",
+            "t": "Ligação iônica e energia de rede",
+            "d": "Ciclo de Born-Haber, modelo iônico e equação de Kapustinskii. A diferença entre o valor do ciclo e o do modelo mede a covalência.",
+            "onde": "LibreTexts, seções 7.4 e 7.7; Mallouk, seções 9.3 a 9.5 e 9.12",
+            "fazer": "Monte os ciclos de Born-Haber do NaCl e do AgCl com dados tabelados, calcule as energias de rede pela equação de Kapustinskii e explique o desvio maior do sal de prata."
+          },
+          {
+            "id": "qui-inorganica1-9",
+            "t": "Bandas, semicondutores e defeitos",
+            "d": "Dos orbitais às bandas, dopagem e imperfeições. A física completa está em Física › Física do estado sólido; aqui a composição química explica cor e condução.",
+            "onde": "LibreTexts, seções 7.1 e 7.5; Mallouk, seções 10.2 a 10.7; MIT 3.091, aulas 15 a 17, 23 e 24",
+            "fazer": "Relacione a lacuna de ZnO, ZnS, CdS, CdSe, GaAs e Si ao comprimento de onda de absorção, preveja a cor de cada um e diga que dopantes tornariam o GaAs tipo n e tipo p.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Introduction To Semiconductors",
+                "a": "DoITPoMS (University of Cambridge)",
+                "url": "https://www.doitpoms.ac.uk/tlplib/semiconductors/index.php",
+                "nota": "Dopagem e junções explicadas passo a passo."
+              }
+            ]
+          },
+          {
+            "id": "qui-inorganica1-10",
+            "t": "Química dos grupos principais",
+            "d": "Hidrogênio, metais alcalinos e os grupos 13 a 18: obtenção, estruturas e reações que importam. Inclui silicatos, boranos, oxiácidos e compostos de gases nobres.",
+            "onde": "LibreTexts, seções 7.6 e 8.1 a 8.14; Weller, capítulos dos grupos 1, 2 e 13 a 18; UNIVESP, aulas 2 a 20",
+            "fazer": "Faça uma ficha por grupo com ocorrência, processo industrial de obtenção, dois compostos importantes e uma anomalia do primeiro elemento, e explique com orbitais a ligação no B₂H₆ e no XeF₂.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Fixação de nitrogênio: estrutura, função e modelagem bioinorgânica das nitrogenases",
+                "a": "Fábio Nunes e outros",
+                "ano": 2003,
+                "url": "https://doi.org/10.1590/s0100-40422003000600016",
+                "nota": "Como a natureza reduz N₂ em condições brandas."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL1231",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/qi.html",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20IA%20Course%20guide%202026.pdf",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20IB%20Course%20guide%202026.pdf",
+          "https://chemistry.berkeley.edu/node/363",
+          "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/",
+          "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Inorganic_Chemistry_(LibreTexts)"
+        ]
+      },
+      {
+        "id": "qui-espectroscopia",
+        "titulo": "Espectroscopia molecular e determinação de estruturas",
+        "resumo": "Rotação, vibração, espectros eletrônicos e ressonância magnética nuclear, e o uso conjunto de infravermelho, massas e RMN para descobrir uma estrutura.",
+        "fontes": [
+          {
+            "t": "Identificação espectrométrica de compostos orgânicos",
+            "a": "Robert Silverstein, Francis Webster, David Kiemle e David Bryce",
+            "isbn": "9788521636373",
+            "nota": "8ª ed. (LTC, 2019). Referência de infravermelho, massas e RMN, com tabelas.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Introdução à espectroscopia",
+            "a": "Donald Pavia, Gary Lampman, George Kriz e James Vyvyan",
+            "isbn": "9788522107087",
+            "nota": "Tradução da 4ª ed. (Cengage, 2010). Muitos problemas de elucidação.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Symmetry and Spectroscopy",
+            "a": "Daniel Harris e Michael Bertolucci",
+            "isbn": "9780486661445",
+            "nota": "Dover. Teoria de grupos aplicada a espectros vibracionais e eletrônicos.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Physical Chemistry",
+            "a": "LibreTexts (na ordem de McQuarrie e Simon)",
+            "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Physical_Chemistry_(LibreTexts)",
+            "livre": true,
+            "nota": "Texto universitário aberto, com exercícios por capítulo.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Organic Chemistry: A Tenth Edition",
+            "a": "John McMurry",
+            "isbn": "9781711471853",
+            "url": "https://openstax.org/details/books/organic-chemistry",
+            "livre": true,
+            "nota": "OpenStax. Edição atual do livro de McMurry, liberada de graça pelo autor.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Chem 203: Organic Spectroscopy",
+            "a": "James Nowick (UC Irvine)",
+            "url": "https://www.youtube.com/playlist?list=PLC86CC98DDF0CDDAC",
+            "livre": true,
+            "nota": "28 aulas gravadas de pós-graduação, quase todas sobre RMN.",
+            "tipo": "aulas"
+          },
+          {
+            "t": "Understanding NMR Spectroscopy: lecture notes",
+            "a": "James Keeler (University of Cambridge)",
+            "url": "https://www-keeler.ch.cam.ac.uk/lectures/understanding/",
+            "livre": true,
+            "nota": "Notas do autor em PDF, versão anterior ao livro de mesmo título.",
+            "tipo": "texto"
+          }
+        ],
+        "passos": [
+          {
+            "id": "qui-espectroscopia-1",
+            "t": "Luz, matéria e regras de seleção",
+            "d": "Absorção, emissão espontânea e estimulada, momento de transição. Uma transição só aparece se a luz conseguir acoplar os dois estados.",
+            "onde": "LibreTexts, seções 13.1, 13.11 e 15.1 a 15.3",
+            "fazer": "Calcule a razão de populações entre os dois níveis de uma transição rotacional, uma vibracional, uma eletrônica e uma de RMN de ¹H a 300 K e conclua qual técnica é menos sensível.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Moléculas e Luz",
+                "a": "PhET (University of Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/molecules-and-light",
+                "nota": "Mostra o que cada faixa do espectro faz com a molécula."
+              }
+            ]
+          },
+          {
+            "id": "qui-espectroscopia-2",
+            "t": "Espectroscopia rotacional",
+            "d": "Rotor rígido, distorção centrífuga e comprimentos de ligação. É de onde vêm muitas das geometrias moleculares mais exatas.",
+            "onde": "LibreTexts, seções 13.4, 13.8 e 13.12",
+            "fazer": "Com a constante Be do CO na base do NIST, calcule a distância de equilíbrio e as frequências das cinco primeiras linhas rotacionais, e compare a distância com a tabelada, de 1,128 Å.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Constants of Diatomic Molecules: Carbon monoxide",
+                "a": "NIST Chemistry WebBook",
+                "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C630080&Mask=1000",
+                "nota": "Constantes rotacionais e vibracionais do CO em vários estados."
+              }
+            ]
+          },
+          {
+            "id": "qui-espectroscopia-3",
+            "t": "Vibração de moléculas diatômicas",
+            "d": "Espectro de vibração e rotação, anarmonicidade e harmônicos. Dá a força da ligação e a energia de dissociação.",
+            "onde": "LibreTexts, seções 13.2, 13.3, 13.5 e 13.13",
+            "fazer": "Com ωe e ωexe do H³⁵Cl no NIST, calcule as posições da banda fundamental e do primeiro harmônico, estime a energia de dissociação pelo potencial de Morse e compare com o valor termoquímico.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Constants of Diatomic Molecules: Hydrogen chloride",
+                "a": "NIST Chemistry WebBook",
+                "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7647010&Mask=1000",
+                "nota": "Dados para o exercício, com as referências originais."
+              }
+            ]
+          },
+          {
+            "id": "qui-espectroscopia-4",
+            "t": "Modos normais, infravermelho e Raman",
+            "d": "Quantos modos uma molécula tem e quais aparecem em cada técnica. Usa a teoria de grupos de Química inorgânica I.",
+            "onde": "LibreTexts, seções 12.10 a 12.13, 13.9 e 13.14; Harris e Bertolucci, capítulo de espectroscopia vibracional",
+            "fazer": "Determine a simetria dos modos normais de CO₂, BF₃ e XeF₄, diga quais são ativos no infravermelho e no Raman e explique a regra da exclusão mútua com os dois que têm centro de inversão."
+          },
+          {
+            "id": "qui-espectroscopia-5",
+            "t": "Espectros eletrônicos e fotofísica",
+            "d": "Princípio de Franck-Condon, fluorescência, fosforescência e diagrama de Jablonski. Explica corantes, marcadores e LEDs orgânicos.",
+            "onde": "LibreTexts, seções 13.6, 13.7 e 15.1; McMurry, seções 14.7 a 14.9; Harris e Bertolucci, capítulo de espectroscopia eletrônica",
+            "fazer": "Calcule os fatores de Franck-Condon entre dois osciladores harmônicos deslocados, desenhe o espectro para três deslocamentos e explique o espelhamento entre absorção e fluorescência.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "5.61, aulas 30 e 31: Franck-Condon",
+                "a": "Robert Field (MIT OCW)",
+                "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/",
+                "nota": "Veja as aulas 30 e 31 na galeria de vídeos do curso."
+              }
+            ]
+          },
+          {
+            "id": "qui-espectroscopia-6",
+            "t": "Infravermelho de compostos orgânicos",
+            "d": "Regiões características dos grupos funcionais, com os efeitos de conjugação, anel e ligação de hidrogênio.",
+            "onde": "McMurry, seções 12.5 a 12.8; Nowick, aulas 1 a 3; Silverstein, capítulo de infravermelho",
+            "fazer": "Baixe do NIST WebBook os espectros de 1-butanol, butanal, ácido butanoico, acetato de etila e butanonitrila, atribua as bandas principais e depois identifique-os sem os nomes, em ordem sorteada.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 2. Infrared Spectroscopy: C,H,O-Containing Functional Groups",
+                "a": "James Nowick",
+                "url": "https://www.youtube.com/watch?v=oBTUfoYbf1I",
+                "nota": "Correlação entre grupos funcionais e bandas."
+              }
+            ]
+          },
+          {
+            "id": "qui-espectroscopia-7",
+            "t": "Espectrometria de massas",
+            "d": "Íon molecular, padrão isotópico, alta resolução e fragmentações. Fornece a fórmula molecular, o primeiro dado da elucidação.",
+            "onde": "McMurry, seções 12.1 a 12.4; Nowick, aulas 4 a 6; Silverstein, capítulo de massas",
+            "fazer": "Calcule o padrão isotópico M, M+2 e M+4 de moléculas com Cl₂, BrCl e Br₂ e use o espectro de massas da 2-pentanona no NIST WebBook para explicar os picos m/z 43, 58 e 71.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Atribuição absoluta e geral de isômeros constitucionais por espectrometria de massas: o caso das metilpiperidinas",
+                "a": "Marcos Eberlin e Mario Benassi",
+                "ano": 2012,
+                "url": "https://doi.org/10.1590/s0100-40422012000100004",
+                "nota": "Como distinguir isômeros que dão espectros quase iguais."
+              }
+            ]
+          },
+          {
+            "id": "qui-espectroscopia-8",
+            "t": "RMN de ¹H",
+            "d": "Deslocamento químico, integração, acoplamento e equivalência. É a técnica que mais informa sobre a conectividade de uma molécula orgânica.",
+            "onde": "McMurry, seções 13.1 a 13.9; LibreTexts, seções 14.1 a 14.9; Nowick, aulas 7 a 14; Keeler, caps. 2 e 3",
+            "fazer": "Preveja no papel o espectro de ¹H do acetato de etila, do 1-bromopropano e da 4-metoxiacetofenona, com deslocamento, integração e multiplicidade, e só depois compare com o simulador.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "NMRdb: Simulate and predict NMR spectra",
+                "a": "NMRdb.org",
+                "url": "https://www.nmrdb.org/",
+                "nota": "Prevê espectros de ¹H, ¹³C e 2D a partir da estrutura desenhada."
+              },
+              {
+                "tipo": "texto",
+                "t": "NMR Spectroscopy",
+                "a": "Hans Reich (OrganicChemistryData.org)",
+                "url": "https://organicchemistrydata.org/hansreich/resources/nmr/",
+                "nota": "Dados de deslocamentos e constantes de acoplamento, com problemas."
+              }
+            ]
+          },
+          {
+            "id": "qui-espectroscopia-9",
+            "t": "RMN de ¹³C, DEPT e duas dimensões",
+            "d": "Tipos de carbono e as correlações COSY, HSQC, HMBC e NOESY, que ligam os fragmentos e definem a estereoquímica.",
+            "onde": "McMurry, seções 13.10 a 13.13; Nowick, aulas 16, 17, 19 e 21; Keeler, capítulo de RMN em duas dimensões",
+            "fazer": "Desenhe os mapas de COSY, HSQC e HMBC esperados para o crotonato de etila, marcando cada correlação, e indique qual delas prova a posição do éster.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 17. Introduction to 2D NMR Spectroscopy",
+                "a": "James Nowick",
+                "url": "https://www.youtube.com/watch?v=5VVGQ6kNEeQ",
+                "nota": "Primeira aula de duas dimensões do curso."
+              }
+            ]
+          },
+          {
+            "id": "qui-espectroscopia-10",
+            "t": "Elucidação de estruturas com dados combinados",
+            "d": "Da fórmula molecular e do índice de deficiência de hidrogênio até uma estrutura que explique todos os espectros.",
+            "onde": "Silverstein e Pavia, problemas com espectros combinados; Nowick, aulas 24 e 26",
+            "fazer": "Resolva seis problemas do WebSpectra, dois de cada nível (inicial, intermediário e avançado), escrevendo para cada um a fórmula, os fragmentos encontrados, as estruturas descartadas e o motivo.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "WebSpectra",
+                "a": "Craig Merlic e colaboradores (UCLA)",
+                "url": "https://webspectra.chem.ucla.edu/",
+                "nota": "Problemas com ¹H, ¹³C, DEPT, COSY e infravermelho, separados por dificuldade."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL1242",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/qo.html",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/qg.html",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20IA%20Course%20guide%202026.pdf",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20IB%20Course%20guide%202026.pdf",
+          "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/",
+          "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/"
+        ]
+      },
+      {
+        "id": "qui-inorganica2",
+        "titulo": "Química inorgânica II: coordenação e organometálicos",
+        "resumo": "Complexos de metais de transição, campo cristalino e campo ligante, espectros, magnetismo, mecanismos de reação, organometálicos e catálise.",
+        "fontes": [
+          {
+            "t": "Química Inorgânica",
+            "a": "Mark Weller, Tina Overton, Jonathan Rourke e Fraser Armstrong",
+            "isbn": "9788582604403",
+            "nota": "6ª ed. (Bookman, 2017). Sucessor do Shriver & Atkins, referência do curso em muitas universidades.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Química inorgânica",
+            "a": "Gary Miessler, Paul Fischer e Donald Tarr",
+            "isbn": "9788543000299",
+            "nota": "5ª ed. (Pearson, 2014). Segue a mesma ordem de capítulos do texto aberto do LibreTexts.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Organotransition Metal Chemistry: From Bonding to Catalysis",
+            "a": "John F. Hartwig",
+            "isbn": "9781891389535",
+            "nota": "University Science Books. Nível de pós-graduação; consulte a partir do passo 9.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Inorganic Chemistry",
+            "a": "LibreTexts (na ordem de Miessler, Fischer e Tarr)",
+            "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Inorganic_Chemistry_(LibreTexts)",
+            "livre": true,
+            "nota": "Texto universitário aberto, com problemas em vários capítulos.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Introduction to Inorganic Chemistry",
+            "a": "Thomas Mallouk e outros (LibreTexts)",
+            "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Inorganic_Chemistry_(Wikibook)",
+            "livre": true,
+            "nota": "Livro aberto do curso de química inorgânica da Penn State, com problemas.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Organometallic Chemistry",
+            "a": "Michael Evans (LibreTexts)",
+            "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Organometallic_Chemistry_(Evans)",
+            "livre": true,
+            "nota": "Texto aberto e direto sobre ligantes e reações elementares.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Introduction to Organometallic Chemistry",
+            "a": "A. G. Samuelson (IISc Bangalore, NPTEL)",
+            "url": "https://www.youtube.com/playlist?list=PLbMVogVj5nJR65WP0IQaDCBtCRq_HAuI_",
+            "livre": true,
+            "nota": "40 aulas gravadas, dos carbonilos metálicos à catálise.",
+            "tipo": "aulas"
+          }
+        ],
+        "passos": [
+          {
+            "id": "qui-inorganica2-1",
+            "t": "Complexos: ligantes, nomenclatura e isomeria",
+            "d": "Número de coordenação, geometria, quelatos e isômeros. Werner deduziu a geometria octaédrica contando isômeros, antes da difração de raios X.",
+            "onde": "LibreTexts, seções 9.1 a 9.6; Weller, capítulo de introdução aos compostos de coordenação",
+            "fazer": "Desenhe e nomeie todos os isômeros de [CoCl₂(NH₃)₄]⁺, [CoCl₃(NH₃)₃] e [CoCl₂(en)₂]⁺, indique os quirais e explique como o número de isômeros descarta a geometria hexagonal plana.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "On the Constitution and Configuration of Higher-Order Compounds",
+                "a": "Alfred Werner",
+                "ano": 1913,
+                "url": "https://www.nobelprize.org/prizes/chemistry/1913/werner/lecture/",
+                "nota": "A conferência Nobel de quem fundou a química de coordenação."
+              },
+              {
+                "tipo": "texto",
+                "t": "Nomenclature of Inorganic Chemistry: IUPAC Recommendations 2005",
+                "a": "IUPAC",
+                "ano": 2005,
+                "url": "https://iupac.org/wp-content/uploads/2016/07/Red_Book_2005.pdf",
+                "nota": "O Livro Vermelho em PDF; o capítulo IR-9 trata dos compostos de coordenação."
+              }
+            ]
+          },
+          {
+            "id": "qui-inorganica2-2",
+            "t": "Teoria do campo cristalino",
+            "d": "Desdobramento dos orbitais d, série espectroquímica e energia de estabilização. Um modelo eletrostático simples que explica cor, magnetismo e entalpias de hidratação.",
+            "onde": "LibreTexts, seções 10.1 e 10.2; Mallouk, seções 5.3, 5.4, 5.6, 5.7 e 5.9",
+            "fazer": "Calcule a energia de estabilização de d⁰ a d¹⁰ em campo octaédrico fraco e forte e use-a para explicar as duas corcovas da curva de entalpia de hidratação dos íons M²⁺ do Ca ao Zn.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 28: Transition Metals and Crystal Field Theory",
+                "a": "Catherine Drennan (MIT OCW)",
+                "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/",
+                "nota": "Aulas 28 e 29 do curso, com problemas resolvidos."
+              }
+            ]
+          },
+          {
+            "id": "qui-inorganica2-3",
+            "t": "Campo ligante e orbitais moleculares de complexos",
+            "d": "Ligantes σ doadores, π doadores e π aceitadores e o efeito de cada um em Δ. Corrige o campo cristalino onde ele falha, como na posição do CO na série.",
+            "onde": "LibreTexts, seções 10.3 e 10.4; Mallouk, seção 5.5",
+            "fazer": "Monte o diagrama de orbitais de [Co(NH₃)₆]³⁺ e depois acrescente interações π para [CoF₆]³⁻ e [Cr(CO)₆], mostrando como o t₂g se move em cada caso.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Principles of Inorganic Chemistry II",
+                "a": "Daniel Nocera (LibreTexts)",
+                "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Principles_of_Inorganic_Chemistry_II_(Nocera)",
+                "nota": "Seções 1.10 a 1.13, sobre complexos ML₆ com ligação σ e π."
+              }
+            ]
+          },
+          {
+            "id": "qui-inorganica2-4",
+            "t": "Espectros eletrônicos de complexos",
+            "d": "Termos, regras de seleção, bandas d-d e de transferência de carga e diagramas de Tanabe-Sugano.",
+            "onde": "LibreTexts, seções 11.1 a 11.3 e 16.3; Weller, capítulo sobre estrutura eletrônica dos complexos do bloco d",
+            "fazer": "Com as bandas do [Ni(H₂O)₆]²⁺ e do [Ni(NH₃)₆]²⁺ publicadas no artigo de Gushikem, obtenha Δo e o parâmetro de Racah B pelo diagrama de Tanabe-Sugano do d⁸ e compare os dois ligantes.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Espectros eletrônicos de alguns complexos de geometria octaédrica de Ni²⁺: uma introdução prática à teoria do campo cristalino no curso de graduação",
+                "a": "Yoshitaka Gushikem",
+                "ano": 2005,
+                "url": "https://doi.org/10.1590/s0100-40422005000100027",
+                "nota": "Espectros medidos e o cálculo passo a passo."
+              }
+            ]
+          },
+          {
+            "id": "qui-inorganica2-5",
+            "t": "Magnetismo e mudança de spin",
+            "d": "Momento magnético, contribuição orbital e complexos que trocam de spin com a temperatura. É o teste mais direto da configuração eletrônica.",
+            "onde": "LibreTexts, seção 10.1; Mallouk, seções 5.6, 6.7 e 6.8; Weller, capítulo sobre estrutura eletrônica dos complexos do bloco d",
+            "fazer": "Calcule o momento magnético só de spin de [Fe(H₂O)₆]²⁺, [Fe(CN)₆]⁴⁻, [CoF₆]³⁻ e [MnCl₄]²⁻, compare com valores medidos e diga onde a contribuição orbital aparece."
+          },
+          {
+            "id": "qui-inorganica2-6",
+            "t": "Estabilidade, quelatos e distorção de Jahn-Teller",
+            "d": "Constantes sucessivas, efeito quelato, série de Irving-Williams e distorções geométricas.",
+            "onde": "LibreTexts, seções 10.5 a 10.7; Mallouk, seções 5.8, 5.10 e 5.11",
+            "fazer": "Com as constantes de formação de [Ni(NH₃)₆]²⁺ e [Ni(en)₃]²⁺ e as entalpias correspondentes, separe as parcelas entálpica e entrópica do efeito quelato e explique a posição do Cu²⁺ na série de Irving-Williams."
+          },
+          {
+            "id": "qui-inorganica2-7",
+            "t": "Mecanismos de substituição",
+            "d": "Labilidade, mecanismos associativo e dissociativo e efeito trans em complexos quadrado-planares.",
+            "onde": "LibreTexts, seções 12.1 a 12.7; Mallouk, seção 5.12; Evans, seções 4.2, 4.3 e 4.12",
+            "fazer": "Use o efeito trans para planejar no papel a síntese da cisplatina e a do isômero trans a partir de [PtCl₄]²⁻ e de [Pt(NH₃)₄]²⁺, justificando cada substituição."
+          },
+          {
+            "id": "qui-inorganica2-8",
+            "t": "Transferência de elétrons",
+            "d": "Mecanismos de esfera externa e de esfera interna e a teoria de Marcus. Vale para pilhas, fotossíntese e respiração.",
+            "onde": "LibreTexts, seção 12.8",
+            "fazer": "Calcule com a relação cruzada de Marcus a constante de velocidade entre dois pares de complexos a partir das constantes de autotroca tabeladas e explique por que a velocidade cai na região invertida.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Electron Transfer Reactions in Chemistry: Theory and Experiment",
+                "a": "Rudolph A. Marcus",
+                "ano": 1992,
+                "url": "https://www.nobelprize.org/prizes/chemistry/1992/marcus/lecture/",
+                "nota": "A teoria e os dados que a confirmaram, contados pelo autor."
+              }
+            ]
+          },
+          {
+            "id": "qui-inorganica2-9",
+            "t": "Compostos organometálicos",
+            "d": "Carbonilos, alcenos, fosfinas, carbenos e metalocenos, com a contagem de elétrons. A regra dos 18 elétrons prevê a composição de muitos deles.",
+            "onde": "LibreTexts, seções 13.1 a 13.7; Evans, caps. 2 e 3; NPTEL, aulas 1 a 16",
+            "fazer": "Conte os elétrons de Ni(CO)₄, Fe(CO)₅, ferroceno, [Mn(CO)₅]⁻, sal de Zeise, complexo de Vaska e catalisador de Wilkinson, pelos métodos covalente e iônico, e marque os que fogem dos 18 elétrons.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "On the Road to Carbene and Carbyne Complexes",
+                "a": "Ernst Otto Fischer",
+                "ano": 1973,
+                "url": "https://www.nobelprize.org/prizes/chemistry/1973/fischer/lecture/",
+                "nota": "Como foram feitos os primeiros complexos de carbeno."
+              }
+            ]
+          },
+          {
+            "id": "qui-inorganica2-10",
+            "t": "Reações elementares e ciclos catalíticos",
+            "d": "Adição oxidativa, eliminação redutiva, inserção migratória e β-eliminação, montadas em ciclos como hidrogenação, hidroformilação e acoplamento cruzado.",
+            "onde": "LibreTexts, seções 14.1 a 14.4; Evans, seções 4.1 e 4.5 a 4.11; NPTEL, aulas 17 a 21 e 32 a 38",
+            "fazer": "Desenhe os ciclos da hidrogenação com o catalisador de Wilkinson e do acoplamento de Suzuki, anotando em cada etapa o nome da reação elementar, o estado de oxidação e a contagem de elétrons do metal.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Cross-coupling Reactions of Organoboranes: An Easy Way for C-C Bonding",
+                "a": "Akira Suzuki",
+                "ano": 2010,
+                "url": "https://www.nobelprize.org/prizes/chemistry/2010/suzuki/lecture/",
+                "nota": "A origem e o alcance do acoplamento com boro."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Reações de acoplamento cruzado de organossilanos catalisadas por paládio: aspectos históricos, sintéticos e mecanísticos",
+                "a": "Róbson Teixeira e outros",
+                "ano": 2007,
+                "url": "https://doi.org/10.1590/s0100-40422007000700038",
+                "nota": "O mesmo tipo de ciclo com silício, em português."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/qi.html",
+          "https://catalog.mit.edu/degree-charts/chemistry-course-5/",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20IB%20Course%20guide%202026.pdf",
+          "https://teaching.ch.cam.ac.uk/files/Start%20of%20Term%20Arrangements/Part%20II%20Course%20guide%202026.pdf",
+          "https://chemistry.berkeley.edu/node/363",
+          "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Inorganic_Chemistry_(LibreTexts)"
+        ]
+      },
+      {
+        "id": "qui-instrumental",
+        "titulo": "Análise instrumental e separações",
+        "resumo": "Sinal e ruído, métodos ópticos, atômicos e eletroanalíticos, cromatografia, eletroforese, espectrometria de massas e calibração multivariada.",
+        "fontes": [
+          {
+            "t": "Princípios de Análise Instrumental",
+            "a": "F. James Holler, Douglas Skoog e Stanley Crouch",
+            "isbn": "9788577804603",
+            "nota": "6ª ed. (Bookman, 2009). Funcionamento dos instrumentos em detalhe.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Análise Química Quantitativa",
+            "a": "Daniel C. Harris e Charles A. Lucy",
+            "isbn": "9788521634386",
+            "nota": "9ª ed. (LTC, 2017). Boa ponte entre a analítica clássica e os instrumentos.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Fundamentos de cromatografia",
+            "a": "Carol Collins, Gilberto Braga e Pierina Bonato",
+            "isbn": "9788526807044",
+            "nota": "Editora da Unicamp, 2006. O texto brasileiro de referência em cromatografia.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Analytical Chemistry 2.1",
+            "a": "David Harvey (LibreTexts)",
+            "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)",
+            "livre": true,
+            "nota": "Livro universitário completo, com problemas no fim de cada capítulo.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Instrumental Analysis",
+            "a": "LibreTexts",
+            "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Instrumental_Analysis_(LibreTexts)",
+            "livre": true,
+            "nota": "Texto aberto com um capítulo por técnica.",
+            "tipo": "livro"
+          },
+          {
+            "t": "Análise Instrumental",
+            "a": "Valéria Campos dos Santos (UNIVESP)",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHeZYW2y7n4ggS7auFDj8Jwk",
+            "livre": true,
+            "nota": "14 aulas em português, uma por técnica.",
+            "tipo": "aulas"
+          }
+        ],
+        "passos": [
+          {
+            "id": "qui-instrumental-1",
+            "t": "Instrumentos, sinal e ruído",
+            "d": "Componentes de um instrumento, fontes de ruído, médias, filtros e limite de detecção. O ruído define o menor valor que se pode afirmar.",
+            "onde": "LibreTexts, seções 1.1 a 1.5 e 5.1 a 5.3; UNIVESP, aulas 1 e 2",
+            "fazer": "Simule em Python um pico gaussiano com ruído, faça a média de 1, 4, 16 e 64 varreduras e verifique se a razão sinal-ruído cresce com a raiz do número de varreduras; compare com um filtro de média móvel."
+          },
+          {
+            "id": "qui-instrumental-2",
+            "t": "Espectrofotometria no ultravioleta e visível",
+            "d": "Lei de Beer, desvios, instrumentos e análise de misturas. É a técnica quantitativa mais difundida.",
+            "onde": "Harvey, seções 10.1 a 10.3; LibreTexts, seções 13.1 a 13.4 e 14.1 a 14.5; UNIVESP, aulas 3 e 5",
+            "fazer": "No simulador da lei de Beer, meça a absorbância de cinco concentrações de um soluto no comprimento de onda de máximo e em outro, construa as duas curvas de calibração e compare sensibilidade e faixa linear.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Laboratório da Lei de Beer",
+                "a": "PhET (University of Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/beers-law-lab",
+                "nota": "Espectrofotômetro simulado, com solutos, caminho óptico e comprimento de onda ajustáveis."
+              }
+            ]
+          },
+          {
+            "id": "qui-instrumental-3",
+            "t": "Luminescência molecular",
+            "d": "Fluorescência, fosforescência, quimiluminescência, rendimento quântico e supressão. Ganha em sensibilidade porque mede luz sobre fundo escuro.",
+            "onde": "Harvey, seção 10.6; LibreTexts, seções 15.1 a 15.5",
+            "fazer": "Calcule a partir da expressão da intensidade de fluorescência em que absorbância a resposta se afasta 5% da linearidade e faça um gráfico de Stern-Volmer com dados simulados para obter a constante de supressão."
+          },
+          {
+            "id": "qui-instrumental-4",
+            "t": "Espectrometria atômica",
+            "d": "Absorção em chama e forno de grafite, emissão em plasma e ICP-MS, com as interferências de cada uma.",
+            "onde": "Harvey, seções 10.4 e 10.7; LibreTexts, seções 8.1 a 11.3; UNIVESP, aula 4",
+            "fazer": "Escolha e justifique a técnica para chumbo em água potável no limite da norma, sódio em soro fisiológico e 30 elementos em uma rocha; para cada caso, cite uma interferência e a correção.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Lecture 5: Ellen Swallow Richards (Part 1)",
+                "a": "John Dolhun e Sarah Hewett (MIT OCW)",
+                "url": "https://ocw.mit.edu/courses/5-310-laboratory-chemistry-fall-2019/resources/lecture-5-ellen-swallow-richards-part-1/",
+                "nota": "Abre o experimento de análise de água do laboratório do MIT."
+              }
+            ]
+          },
+          {
+            "id": "qui-instrumental-5",
+            "t": "Potenciometria e eletrodos seletivos",
+            "d": "Eletrodos de referência, eletrodo de vidro, seletividade e calibração. O pHmetro é o exemplo mais conhecido.",
+            "onde": "Harvey, seção 11.2; LibreTexts, seções 22.1 a 22.6 e 23.1 a 23.6; UNIVESP, aula 9",
+            "fazer": "Escolha na seção 11.5 do Harvey um problema de calibração de eletrodo íon-seletivo, ajuste a inclinação do eletrodo, compare com 59,2 mV por década a 25 °C e calcule o erro causado por um íon interferente."
+          },
+          {
+            "id": "qui-instrumental-6",
+            "t": "Coulometria e voltametria",
+            "d": "Corrente faradaica e capacitiva, voltametria cíclica, de pulso e de onda quadrada. Serve tanto para quantificar traços quanto para estudar mecanismos.",
+            "onde": "Harvey, seções 11.3 e 11.4; LibreTexts, seções 24.1 a 24.3 e 25.1 a 25.7; UNIVESP, aula 10",
+            "fazer": "Calcule com a equação de Randles-Ševčík a corrente de pico de um par reversível em cinco velocidades de varredura, faça o gráfico contra a raiz da velocidade e diga como reconheceria um sistema irreversível.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Voltametria de onda quadrada. Primeira parte: aspectos teóricos",
+                "a": "Djenaine de Souza, Sergio Machado e Luis Avaca",
+                "ano": 2003,
+                "url": "https://doi.org/10.1590/s0100-40422003000100015",
+                "nota": "Revisão em português da técnica e de suas equações."
+              }
+            ]
+          },
+          {
+            "id": "qui-instrumental-7",
+            "t": "Teoria da cromatografia",
+            "d": "Retenção, seletividade, eficiência e resolução, com a equação de van Deemter. Serve para todas as separações em coluna.",
+            "onde": "Harvey, seções 12.1 a 12.3; LibreTexts, seções 26.1 a 26.5; UNIVESP, aula 11",
+            "fazer": "Faça uma planilha que some dois picos gaussianos a partir de tempos de retenção e número de pratos e use-a para achar a menor eficiência que dá resolução 1,5 com fator de seletividade 1,05 e depois 1,10.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A new form of chromatogram employing two liquid phases",
+                "a": "A. J. P. Martin e R. L. M. Synge",
+                "ano": 1941,
+                "url": "https://doi.org/10.1042/bj0351358",
+                "nota": "O artigo que criou a cromatografia de partição e o conceito de prato teórico na área."
+              },
+              {
+                "tipo": "palestra",
+                "t": "The Development of Partition Chromatography",
+                "a": "Archer J. P. Martin",
+                "ano": 1952,
+                "url": "https://www.nobelprize.org/prizes/chemistry/1952/martin/lecture/",
+                "nota": "O caminho até a partição, contado na conferência Nobel."
+              }
+            ]
+          },
+          {
+            "id": "qui-instrumental-8",
+            "t": "Cromatografia gasosa, líquida e eletroforese",
+            "d": "Colunas, fases móveis, gradientes e detectores; migração em campo elétrico. A escolha depende de volatilidade, polaridade e tamanho do analito.",
+            "onde": "Harvey, seções 12.4 a 12.7; LibreTexts, seções 27.1 a 27.4, 28.1 a 28.7 e 30.1 a 30.3; UNIVESP, aulas 12 e 13",
+            "fazer": "Monte a estratégia de separação para pesticidas voláteis, açúcares, aminoácidos e um par de enantiômeros: técnica, fase estacionária, fase móvel e detector, com uma frase de justificativa para cada escolha.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "O estado da arte da cromatografia líquida de ultra eficiência",
+                "a": "Liane Maldaner e Isabel Jardim",
+                "ano": 2009,
+                "url": "https://doi.org/10.1590/s0100-40422009000100036",
+                "nota": "O ganho das partículas abaixo de 2 µm, explicado pela teoria da coluna."
+              }
+            ]
+          },
+          {
+            "id": "qui-instrumental-9",
+            "t": "Espectrometria de massas acoplada",
+            "d": "Fontes de íons, analisadores e o acoplamento com cromatografia. Identifica e quantifica na mesma corrida.",
+            "onde": "LibreTexts, seções 20.1 a 20.4; UNIVESP, aula 8",
+            "fazer": "Compare quadrupolo, armadilha de íons, tempo de voo e Orbitrap em resolução, faixa de massa e custo, e calcule a resolução necessária para separar os íons [M+H]⁺ de C₁₀H₁₂N₂O e C₁₁H₁₂O₂, que têm a mesma massa nominal.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Electrospray Wings for Molecular Elephants",
+                "a": "John B. Fenn",
+                "ano": 2002,
+                "url": "https://www.nobelprize.org/prizes/chemistry/2002/fenn/lecture/",
+                "nota": "A ionização por eletronebulização, que levou proteínas ao espectrômetro de massas."
+              }
+            ]
+          },
+          {
+            "id": "qui-instrumental-10",
+            "t": "Calibração multivariada e escolha do método",
+            "d": "Regressão com muitos comprimentos de onda, componentes principais e mínimos quadrados parciais. Fecha com a decisão que abriu a analítica: qual método responde à pergunta.",
+            "onde": "Harvey, seções 3.4 e 10.3; LibreTexts, seção 1.4; tutorial de Ferreira e outros, citado abaixo",
+            "fazer": "Simule espectros sobrepostos de dois corantes, calibre por regressão em um só comprimento de onda e por mínimos quadrados parciais no scikit-learn e compare o erro de previsão em amostras novas.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Quimiometria I: calibração multivariada, um tutorial",
+                "a": "Márcia Ferreira e outros",
+                "ano": 1999,
+                "url": "https://doi.org/10.1590/s0100-40421999000500016",
+                "nota": "Tutorial em português de componentes principais e mínimos quadrados parciais."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=QFL1212",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/qa.html",
+          "https://chemistry.berkeley.edu/node/363",
+          "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Instrumental_Analysis_(LibreTexts)",
+          "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "soc",
+    "nome": "Sociologia",
+    "resumo": "Dos clássicos aos métodos e às desigualdades brasileiras, com bases de antropologia e de ciência política.",
+    "consultados": "USP (FFLCH), Unicamp (IFCH), LSE e Berkeley. Open Yale Courses para as aulas de teoria clássica.",
+    "topicos": [
+      {
+        "id": "soc-intro",
+        "titulo": "Introdução à sociologia",
+        "resumo": "O que a disciplina pergunta, com que teorias e com que tipo de prova, antes de entrar nos clássicos.",
+        "fontes": [
+          {
+            "t": "Sociologia",
+            "a": "Anthony Giddens e Philip W. Sutton",
+            "tipo": "livro",
+            "isbn": "9786559760237",
+            "nota": "Penso, 2023. Manual amplo; use como referência durante a trilha toda."
+          },
+          {
+            "t": "Introduction to Sociology 3e",
+            "a": "Tonja R. Conerly, Kathleen Holmes e Asha Lal Tamang (OpenStax)",
+            "tipo": "texto",
+            "url": "https://openstax.org/books/introduction-sociology-3e/pages/1-introduction",
+            "livre": true,
+            "nota": "Livro-texto gratuito em inglês. Exemplos quase todos dos Estados Unidos."
+          },
+          {
+            "t": "Aprendendo a pensar com a sociologia",
+            "a": "Zygmunt Bauman e Tim May",
+            "tipo": "livro",
+            "isbn": "9788537801970",
+            "nota": "Zahar, 2010. Parte de situações comuns para chegar aos conceitos."
+          },
+          {
+            "t": "Sociologia (curso em vídeo)",
+            "a": "UNIVESP",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=N3RLbnb_heI&list=PLxI8Can9yAHdEeECcx32SxoTcAYe26vD6",
+            "livre": true,
+            "nota": "21 vídeos curtos em português."
+          },
+          {
+            "t": "Práticas de Leitura e Escrita Acadêmicas",
+            "a": "André Singer (Canal USP)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=IjfRa5t2W7Y&list=PLAudUnJeNg4vWJhEJ_da26C-QW5qiS7uZ",
+            "livre": true,
+            "nota": "Gravado na FFLCH em 2017. Aulas 2, 8, 9 e 10 neste tópico."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-intro-1",
+            "t": "O olhar sociológico",
+            "d": "A sociologia procura o que há de comum em vidas que parecem só pessoais. Desemprego, casamento e gosto musical variam por grupo, lugar e época, e essa variação pede explicação.",
+            "onde": "Introduction to Sociology, seção 1.1, 'What Is Sociology?'; UNIVESP, 'Introdução ao curso'; Bauman e May, introdução",
+            "fazer": "Escolha uma notícia sobre uma pessoa que perdeu o emprego. Escreva uma explicação com base na biografia dela e outra com base no setor, na região e no ano. Diga que dado separaria uma da outra."
+          },
+          {
+            "id": "soc-intro-2",
+            "t": "De onde veio a disciplina",
+            "d": "A sociologia se formou no século XIX, diante da indústria, das cidades e da política de massas. No Brasil, passou de ensaístas e juristas para cursos universitários a partir dos anos 1930.",
+            "onde": "Introduction to Sociology, seção 1.2, 'The History of Sociology'; UNIVESP, 'História da sociologia'",
+            "fazer": "Com o texto de Antonio Candido, monte uma linha do tempo em duas faixas, Europa e Brasil, com quatro marcos em cada uma. Anote em que ponto o ensino universitário entra na faixa brasileira.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A sociologia no Brasil",
+                "a": "Antonio Candido",
+                "ano": 2006,
+                "url": "https://doi.org/10.1590/s0103-20702006000100015",
+                "nota": "Texto de 1959, republicado pela Tempo Social."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A sociologia e o mundo moderno",
+                "a": "Octavio Ianni",
+                "ano": 1989,
+                "url": "https://doi.org/10.1590/ts.v1i1.83315",
+                "nota": "O texto completo está no PDF."
+              }
+            ]
+          },
+          {
+            "id": "soc-intro-3",
+            "t": "Tradições teóricas em confronto",
+            "d": "Funcionalistas perguntam o que mantém uma sociedade unida; teóricos do conflito, quem ganha e quem perde; interacionistas, como as pessoas dão sentido ao que fazem. A escolha racional parte dos objetivos e das restrições de cada indivíduo.",
+            "onde": "Introduction to Sociology, seção 1.3, 'Theoretical Perspectives in Sociology'; UNIVESP, 'Perspectivas sociológicas'",
+            "fazer": "Explique o vestibular quatro vezes, um parágrafo por tradição. Depois marque uma frase de cada versão que um defensor das outras três recusaria."
+          },
+          {
+            "id": "soc-intro-4",
+            "t": "Da pergunta à evidência",
+            "d": "Uma ideia geral vira pesquisa quando tem conceito definido, indicador e caso de comparação. Experimento, levantamento, trabalho de campo e documentos respondem a perguntas diferentes.",
+            "onde": "Introduction to Sociology, seções 2.1, 'Approaches to Sociological Research', e 2.2, 'Research Methods'",
+            "fazer": "Pegue a frase 'a família está em crise' e troque por três perguntas que possam ser respondidas. Para cada uma, indique um indicador e uma pesquisa pública que o meça.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Nas trincheiras do método: o ensino da metodologia das ciências sociais no Brasil",
+                "a": "Ignacio Cano",
+                "ano": 2012,
+                "url": "https://doi.org/10.1590/s1517-45222012000300005",
+                "nota": "Defende mais pesquisa empírica na graduação."
+              }
+            ]
+          },
+          {
+            "id": "soc-intro-5",
+            "t": "Cultura e etnocentrismo",
+            "d": "Valores, normas e símbolos são aprendidos e variam entre grupos. Compreender uma prática no contexto dela é um passo de método, separado do julgamento que se faça depois.",
+            "onde": "Introduction to Sociology, seções 3.1 a 3.4; UNIVESP, 'Cultura e socialização: o que é cultura?'",
+            "fazer": "Descreva uma fila de padaria ou um churrasco como faria um visitante que desconhece tudo. Depois escreva a versão de quem participa e liste o que só uma das duas percebeu.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Sociologia: mudança cultural",
+                "a": "UNIVESP",
+                "url": "https://www.youtube.com/watch?v=mpbggO5ZnHg&list=PLxI8Can9yAHdEeECcx32SxoTcAYe26vD6",
+                "nota": "Continuação da aula sobre cultura."
+              }
+            ]
+          },
+          {
+            "id": "soc-intro-6",
+            "t": "Socialização e interação",
+            "d": "Família, escola, amigos e mídia ensinam papéis, e as pessoas os negociam no dia a dia. A discussão é quanto dessa formação persiste e quanto muda com novas situações.",
+            "onde": "Introduction to Sociology, seção 4.3, 'Social Constructions of Reality', e cap. 5; UNIVESP, 'Socialização e seus agentes' e 'Interação e Estrutura Social'",
+            "fazer": "Faça uma tabela com uma regra de convivência por linha. Nas colunas, anote quem a ensina, como pune quem a quebra e um lugar em que ela deixa de valer."
+          },
+          {
+            "id": "soc-intro-7",
+            "t": "Grupos, organizações e regras formais",
+            "d": "Escolas, hospitais e empresas dividem tarefas e autoridade por regras escritas. O funcionamento real também depende de relações pessoais e de atalhos que o regulamento não registra.",
+            "onde": "Introduction to Sociology, seções 6.1 a 6.3; UNIVESP, 'Organizações Formais e Burocráticas'",
+            "fazer": "Baixe o regimento de uma universidade ou câmara municipal. Desenhe quem decide o quê em um pedido simples e marque os pontos em que o texto deixa a decisão à escolha de uma pessoa.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Sociologia: grupos e organizações sociais",
+                "a": "UNIVESP",
+                "url": "https://www.youtube.com/watch?v=26q_NUn0PuA&list=PLxI8Can9yAHdEeECcx32SxoTcAYe26vD6",
+                "nota": "Veja antes da aula sobre burocracia."
+              }
+            ]
+          },
+          {
+            "id": "soc-intro-8",
+            "t": "Ler uma desigualdade em números",
+            "d": "O índice de Gini vai de 0, igualdade total, a 1, concentração total. No Brasil, o do rendimento domiciliar per capita era 0,540 em 2012 e 0,511 em 2025, segundo a PNAD Contínua.",
+            "onde": "Introduction to Sociology, seções 9.1 e 9.4; UNIVESP, 'Estratificação Social'",
+            "fazer": "Abra a tabela 7435, faça um gráfico do Gini de 2012 a 2025 e descreva a trajetória em três frases. Repita para dois estados e diga o que a média nacional esconde.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Tabela 7435: índice de Gini do rendimento domiciliar per capita",
+                "a": "IBGE, SIDRA",
+                "url": "https://sidra.ibge.gov.br/tabela/7435",
+                "nota": "Série anual da PNAD Contínua."
+              },
+              {
+                "tipo": "texto",
+                "t": "Economic Inequality",
+                "a": "Our World in Data",
+                "url": "https://ourworldindata.org/economic-inequality",
+                "nota": "Para comparar países e conferir como cada fonte mede renda."
+              }
+            ]
+          },
+          {
+            "id": "soc-intro-9",
+            "t": "Ler, fichar e argumentar",
+            "d": "Um texto sociológico tem problema, tese, conceitos, prova e limites. Separar esses elementos evita tratar uma citação famosa como demonstração.",
+            "onde": "Canal USP, aulas 2, 'Métodos de leitura', 8, 'Fichamento de texto', e 9, 'Teoria da Argumentação'; Introduction to Sociology, seção 2.3, 'Ethical Concerns'",
+            "fazer": "Escreva um ensaio de 800 palavras sobre um dos temas deste tópico. Use dois autores que discordam e um dado público, e termine com o que faria você mudar de ideia.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Introdução à escrita acadêmica",
+                "a": "André Singer (Canal USP)",
+                "url": "https://www.youtube.com/watch?v=Dyb8bOwZkXI&list=PLAudUnJeNg4vWJhEJ_da26C-QW5qiS7uZ",
+                "nota": "Aula 10, parte 1."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0101",
+          "https://sociology.berkeley.edu/major-requirements",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hz.html#disc-hz158",
+          "https://openstax.org/books/introduction-sociology-3e/pages/1-introduction"
+        ]
+      },
+      {
+        "id": "soc-marx",
+        "titulo": "Karl Marx",
+        "resumo": "Alienação, história, classes e capital, lidos nos textos e postos diante das críticas.",
+        "fontes": [
+          {
+            "t": "O capital: crítica da economia política, livro I",
+            "a": "Karl Marx",
+            "tipo": "livro",
+            "isbn": "9788575593202",
+            "nota": "Boitempo, 2013, tradução de Rubens Enderle. Os números dos capítulos seguem a edição alemã."
+          },
+          {
+            "t": "Manuscritos econômico-filosóficos",
+            "a": "Karl Marx",
+            "tipo": "livro",
+            "isbn": "9788575590027",
+            "nota": "Boitempo."
+          },
+          {
+            "t": "A ideologia alemã",
+            "a": "Karl Marx e Friedrich Engels",
+            "tipo": "livro",
+            "isbn": "9788575590737",
+            "nota": "Boitempo."
+          },
+          {
+            "t": "Para entender O capital: livro I",
+            "a": "David Harvey",
+            "tipo": "livro",
+            "isbn": "9788575593233",
+            "nota": "Boitempo, 2013. Guia de leitura na ordem do original, escrito por um marxista."
+          },
+          {
+            "t": "Textos de Marx e Engels em português",
+            "a": "Arquivo Marxista na Internet",
+            "tipo": "texto",
+            "url": "https://www.marxists.org/portugues/marx/1848/ManifestoDoPartidoComunista/index.htm",
+            "livre": true,
+            "nota": "Manifesto, 18 Brumário, Manuscritos, O capital e outros, em traduções variadas."
+          },
+          {
+            "t": "SOCY 151: Foundations of Modern Social Theory",
+            "a": "Iván Szelényi (Open Yale Courses)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/sociology/socy-151",
+            "livre": true,
+            "nota": "Em inglês, com transcrição. Aulas 9 a 13 neste tópico."
+          },
+          {
+            "t": "Capitalismo e moderna teoria social",
+            "a": "Anthony Giddens",
+            "tipo": "livro",
+            "isbn": "9789722317542",
+            "nota": "Presença, edição portuguesa. Compara Marx, Durkheim e Weber."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-marx-1",
+            "t": "O trabalho alienado",
+            "d": "Nos Manuscritos de 1844, o trabalhador perde o controle sobre o produto, a atividade e a relação com os outros. Leitores discutem se essa tese continua na obra madura ou é abandonada.",
+            "onde": "Manuscritos, 'Trabalho estranhado e propriedade privada'; Szelényi, aula 9",
+            "fazer": "Liste as formas de alienação que o texto distingue. Aplique cada uma a um motorista de aplicativo e a um servidor público, e diga em qual caso o conceito não se encaixa bem.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Trabalho alienado (Manuscritos econômico-filosóficos)",
+                "a": "Karl Marx",
+                "ano": 1844,
+                "url": "https://www.marxists.org/portugues/marx/1844/manuscritos/index.htm",
+                "nota": "Outra tradução, gratuita."
+              }
+            ]
+          },
+          {
+            "id": "soc-marx-2",
+            "t": "A concepção materialista da história",
+            "d": "Marx e Engels partem de como as pessoas produzem a própria vida para explicar leis, ideias e política. O prefácio de 1859 resume a tese em uma página, e essa página alimenta o debate sobre determinismo.",
+            "onde": "A ideologia alemã, capítulo sobre Feuerbach; Szelényi, aulas 10 a 12",
+            "fazer": "Copie o parágrafo central do prefácio de 1859 e sublinhe os verbos que indicam causa. Escreva uma leitura em que a economia determina tudo e outra em que ela só limita o possível.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Prefácio a Para a crítica da economia política",
+                "a": "Karl Marx",
+                "ano": 1859,
+                "url": "https://www.marxists.org/portugues/marx/1859/01/prefacio.htm",
+                "nota": "Texto curto, tradução portuguesa."
+              },
+              {
+                "tipo": "texto",
+                "t": "Karl Marx",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/marx/",
+                "nota": "Seção 2, sobre a teoria da história e suas leituras."
+              }
+            ]
+          },
+          {
+            "id": "soc-marx-3",
+            "t": "Classes e luta política",
+            "d": "O Manifesto descreve a burguesia como força revolucionária e anuncia o conflito dela com o proletariado. É um texto de intervenção, escrito para um partido em 1848.",
+            "onde": "Manifesto do Partido Comunista, caps. I e II, no Arquivo Marxista",
+            "fazer": "Separe em duas listas as descrições do capitalismo e as previsões do cap. I. Escolha uma previsão e procure um dado do século XX que a apoie e outro que a contrarie."
+          },
+          {
+            "id": "soc-marx-4",
+            "t": "Uma análise de conjuntura",
+            "d": "Em O 18 Brumário, Marx explica o golpe de Luís Bonaparte com frações de classe, Estado, camponeses e símbolos do passado. O esquema de duas classes fica bem mais complicado.",
+            "onde": "O 18 Brumário de Luís Bonaparte, caps. I e VII, no Arquivo Marxista",
+            "fazer": "Monte um quadro com cada grupo citado, o interesse que Marx atribui a ele e como age na crise. Marque onde o interesse econômico, sozinho, não basta para explicar a ação.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "O 18 Brumário de Louis Bonaparte",
+                "a": "Karl Marx",
+                "ano": 1852,
+                "url": "https://www.marxists.org/portugues/marx/1852/brumario/index.htm",
+                "nota": "Os sete capítulos em português."
+              }
+            ]
+          },
+          {
+            "id": "soc-marx-5",
+            "t": "Mercadoria, valor e fetichismo",
+            "d": "O livro começa pela mercadoria: útil para quem usa e trocável por outras em certa proporção. No fetichismo, relações entre pessoas aparecem como relações entre coisas.",
+            "onde": "O capital, livro I, cap. 1; Harvey, 'Mercadorias e troca'",
+            "fazer": "Siga uma camiseta da loja até o algodão e anote que trabalhos e que países a etiqueta não mostra. Relacione o que ficou escondido com a última seção do cap. 1."
+          },
+          {
+            "id": "soc-marx-6",
+            "t": "Força de trabalho e mais-valor",
+            "d": "Marx pergunta como surge lucro se tudo é trocado pelo valor. Sua resposta é a força de trabalho, que produz mais valor do que custa; economistas de outras escolas rejeitam a teoria do valor em que isso se apoia.",
+            "onde": "O capital, livro I, caps. 4 e 5; Harvey, 'Do capital à força de trabalho' e 'O processo de trabalho e a produção de mais-valor'; Szelényi, aula 13",
+            "fazer": "Numa jornada de 8 horas em que 5 repõem o salário, calcule a taxa de mais-valor. Refaça com jornada de 9 horas e, depois, com produtividade maior, e explique qual caso é absoluto e qual é relativo.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Salário, preço e lucro",
+                "a": "Karl Marx",
+                "ano": 1865,
+                "url": "https://www.marxists.org/portugues/marx/1865/salario/index.htm",
+                "nota": "Seções 6 a 8, versão resumida do argumento."
+              }
+            ]
+          },
+          {
+            "id": "soc-marx-7",
+            "t": "Jornada, manufatura e maquinaria",
+            "d": "A duração do dia de trabalho foi decidida por leis, greves e fiscalização, e Marx usa relatórios oficiais britânicos para contar essa história. Nos capítulos sobre maquinaria, a técnica muda também quem controla o ritmo.",
+            "onde": "O capital, livro I, caps. 8, 12 e 13; Harvey, 'A jornada de trabalho' e 'Maquinaria e grande indústria'",
+            "fazer": "Busque nos dados abertos da Câmara um projeto sobre jornada de trabalho e leia a justificativa. Compare dois argumentos a favor e dois contra com os que aparecem no cap. 8.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Dados Abertos da Câmara dos Deputados",
+                "a": "Câmara dos Deputados",
+                "url": "https://dadosabertos.camara.leg.br/",
+                "nota": "Permite buscar proposições por tema."
+              }
+            ]
+          },
+          {
+            "id": "soc-marx-8",
+            "t": "Acumulação e violência na origem",
+            "d": "A acumulação reproduz a relação entre capital e trabalho e, para Marx, produz uma população excedente. O cap. 24 responde aos economistas que explicavam o capital pela poupança: expropriação, colonização e tráfico vieram antes.",
+            "onde": "O capital, livro I, caps. 23 e 24; Harvey, 'O segredo da acumulação primitiva'",
+            "fazer": "Resuma em dez linhas a explicação que Marx critica e em dez a dele. Depois use o tópico 'História econômica', da trilha de História, para apontar um fato que complica a segunda.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "O capital, livro I",
+                "a": "Karl Marx",
+                "ano": 1867,
+                "url": "https://www.marxists.org/portugues/marx/1867/capital/index.htm",
+                "nota": "Tradução portuguesa da Avante!; o cap. 24 fica na sétima seção."
+              }
+            ]
+          },
+          {
+            "id": "soc-marx-9",
+            "t": "Críticas e herdeiros",
+            "d": "Weberianos contestam a prioridade da economia, e economistas, a teoria do valor. Marxistas analíticos refizeram a ideia de exploração sem ela, enquanto outros mantêm o conjunto original.",
+            "onde": "Giddens, parte sobre Marx e capítulos finais de comparação; Harvey, 'Reflexões'",
+            "fazer": "Escolha entre valor-trabalho, previsão de crise e teoria das classes. Escreva a crítica mais forte que encontrou, a melhor resposta marxista e o que continuaria de pé se a crítica estiver certa.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Karl Marx",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/marx/",
+                "nota": "Seções 3.2, sobre valor, e 3.3, sobre exploração."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Na Íntegra: Karl Marx",
+                "a": "Antônio Carlos Mazzeo (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=lIvN9fLDtsY",
+                "nota": "Entrevista de 55 minutos."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0102",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0534",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hz.html#disc-hz258",
+          "https://oyc.yale.edu/sociology/socy-151"
+        ]
+      },
+      {
+        "id": "soc-durkheim",
+        "titulo": "Émile Durkheim",
+        "resumo": "O fato social, a solidariedade, o suicídio e a religião, com as regras de prova que Durkheim propôs para a disciplina.",
+        "fontes": [
+          {
+            "t": "As regras do método sociológico",
+            "a": "Émile Durkheim",
+            "tipo": "livro",
+            "isbn": "9788533604490",
+            "nota": "Martins Fontes, 1995."
+          },
+          {
+            "t": "Da divisão do trabalho social",
+            "a": "Émile Durkheim",
+            "tipo": "livro",
+            "isbn": "9788533624368",
+            "nota": "Martins Fontes, 2008, tradução de Eduardo Brandão."
+          },
+          {
+            "t": "O suicídio: estudo de sociologia",
+            "a": "Émile Durkheim",
+            "tipo": "livro",
+            "isbn": "9788533611054",
+            "nota": "Martins Fontes, 2004. Se o assunto pesar para você, o CVV atende de graça pelo 188."
+          },
+          {
+            "t": "As formas elementares da vida religiosa",
+            "a": "Émile Durkheim",
+            "tipo": "livro",
+            "isbn": "9788533605152",
+            "nota": "Martins Fontes, 1996, tradução de Paulo Neves."
+          },
+          {
+            "t": "Essencial sociologia",
+            "a": "André Botelho (org.)",
+            "tipo": "livro",
+            "isbn": "9788563560780",
+            "nota": "Penguin-Companhia, 2013. Reúne textos de Marx, Durkheim, Simmel e Weber."
+          },
+          {
+            "t": "SOCY 151: Foundations of Modern Social Theory",
+            "a": "Iván Szelényi (Open Yale Courses)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/sociology/socy-151",
+            "livre": true,
+            "nota": "Em inglês, com transcrição. Aulas 22 a 25 neste tópico."
+          },
+          {
+            "t": "Textos de Durkheim em francês",
+            "a": "Wikisource",
+            "tipo": "texto",
+            "url": "https://fr.wikisource.org/wiki/Les_R%C3%A8gles_de_la_m%C3%A9thode_sociologique",
+            "livre": true,
+            "nota": "As regras completas; Da divisão do trabalho também está no site."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-durkheim-1",
+            "t": "O que é um fato social",
+            "d": "Maneiras de agir, pensar e sentir são fatos sociais quando existem fora de cada indivíduo e exercem pressão sobre ele. A definição dá à sociologia um objeto que a psicologia não cobre.",
+            "onde": "As regras, cap. I; Essencial sociologia, 'O que é um fato social?'; Szelényi, aula 25",
+            "fazer": "Teste a definição em moeda, gíria, tatuagem, imposto e luto. Para cada item, descreva a punição de quem não segue e aponte um caso em que a coerção é quase invisível.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Na Íntegra: Émile Durkheim",
+                "a": "Raquel Weiss (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=BeK3FDE_Iy0",
+                "nota": "Entrevista de 46 minutos com uma especialista."
+              }
+            ]
+          },
+          {
+            "id": "soc-durkheim-2",
+            "t": "Observar, classificar e julgar o normal",
+            "d": "Durkheim manda afastar as ideias prontas e tratar os fatos sociais como coisas. Para ele o crime é normal, por existir em toda sociedade, e essa tese gera debate até hoje.",
+            "onde": "As regras, caps. II e III; Essencial sociologia, 'Regras relativas à observação dos fatos sociais'",
+            "fazer": "Defina 'evasão escolar' em uma frase que permita contar casos. Aplique a definição a três alunos fictícios diferentes e corrija o que ficou ambíguo.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Les Règles de la méthode sociologique",
+                "a": "Émile Durkheim",
+                "ano": 1895,
+                "url": "https://fr.wikisource.org/wiki/Les_R%C3%A8gles_de_la_m%C3%A9thode_sociologique",
+                "nota": "O sumário detalhado ajuda a seguir o argumento, mesmo com pouco francês."
+              }
+            ]
+          },
+          {
+            "id": "soc-durkheim-3",
+            "t": "Solidariedade mecânica e orgânica",
+            "d": "Sociedades podem se manter pela semelhança entre as pessoas ou pela dependência entre funções diferentes. O direito serve de indicador: penal no primeiro caso, restitutivo no segundo.",
+            "onde": "Da divisão do trabalho social, livro I, caps. II e III; Szelényi, aula 22",
+            "fazer": "Escolha cinco artigos do Código Penal e cinco do Código Civil. Classifique a sanção de cada um como repressiva ou restitutiva e diga se a divisão de Durkheim resolve todos os casos.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Código Civil",
+                "a": "Presidência da República",
+                "ano": 2002,
+                "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+                "nota": "Texto compilado."
+              },
+              {
+                "tipo": "texto",
+                "t": "Código Penal",
+                "a": "Presidência da República",
+                "ano": 1940,
+                "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+                "nota": "Texto compilado."
+              }
+            ]
+          },
+          {
+            "id": "soc-durkheim-4",
+            "t": "O que o contrato não diz",
+            "d": "Spencer via a sociedade moderna como rede de contratos livres. Durkheim responde que todo contrato depende de regras anteriores, que as partes não negociaram.",
+            "onde": "Da divisão do trabalho social, livro I, caps. V a VII",
+            "fazer": "Leia dez artigos da Lei do Inquilinato. Anote o que a lei impõe antes de locador e inquilino conversarem e diga como Spencer responderia a cada ponto.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Lei do Inquilinato",
+                "a": "Presidência da República",
+                "ano": 1991,
+                "url": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+                "nota": "Lei 8.245, de 1991."
+              }
+            ]
+          },
+          {
+            "id": "soc-durkheim-5",
+            "t": "Anomia e divisão forçada",
+            "d": "A divisão do trabalho às vezes deixa de gerar solidariedade. Isso ocorre quando faltam regras, na anomia, ou quando as posições são impostas por desigualdades de origem.",
+            "onde": "Da divisão do trabalho social, livro III, caps. I a III; Szelényi, aula 23",
+            "fazer": "Compare anomia em Durkheim e alienação em Marx num quadro de três linhas: causa, sintoma e remédio. Use o mesmo exemplo de trabalho nos dois lados."
+          },
+          {
+            "id": "soc-durkheim-6",
+            "t": "O suicídio como teste de método",
+            "d": "Durkheim compara taxas entre países, religiões e estados civis para mostrar que um ato íntimo tem regularidade social. Antes, descarta clima, raça e imitação como explicações suficientes.",
+            "onde": "O suicídio, livro I, caps. II a IV, e livro II, cap. I; Szelényi, aula 24",
+            "fazer": "Invente uma tabela com duas regiões em que a correlação entre grupos seja o contrário da correlação entre indivíduos. Explique por que isso ameaça uma das conclusões do livro.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Ecological Correlations and the Behavior of Individuals",
+                "a": "W. S. Robinson",
+                "ano": 1950,
+                "url": "https://doi.org/10.2307/2087176",
+                "nota": "O artigo que formulou a falácia ecológica."
+              }
+            ]
+          },
+          {
+            "id": "soc-durkheim-7",
+            "t": "Integração e regulação",
+            "d": "Os tipos egoísta, altruísta e anômico saem de duas dimensões: quanto o grupo integra as pessoas e quanto regula seus desejos. Estudos posteriores confirmaram parte das relações e contestaram os dados originais.",
+            "onde": "O suicídio, livro II, caps. II, III, IV e V",
+            "fazer": "Desenhe os dois eixos e coloque neles os tipos do livro, inclusive o fatalista, que aparece em nota. Diga que medida atual você usaria para integração e para regulação.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Suicide in America: A Test of Durkheim's Theory of Religious and Family Integration, 1933-1980",
+                "a": "K. D. Breault",
+                "ano": 1986,
+                "url": "https://doi.org/10.1086/228544",
+                "nota": "Testa religião e família com dados americanos."
+              }
+            ]
+          },
+          {
+            "id": "soc-durkheim-8",
+            "t": "Religião, ritual e sagrado",
+            "d": "Durkheim define religião por crenças e práticas sobre coisas sagradas que unem uma comunidade moral. Nos rituais, argumenta, o grupo sente a própria força, mas a base etnográfica australiana do livro foi muito criticada.",
+            "onde": "As formas elementares, livro I, cap. I; livro II, cap. VII; livro III, cap. V",
+            "fazer": "Assista à gravação de uma cerimônia pública, como uma posse ou a entrada de um time em campo. Registre objetos tratados como sagrados, regras de distância e momentos de emoção coletiva.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Efervescência, dinamogenia e a ontogênese social do sagrado",
+                "a": "Raquel Andrade Weiss",
+                "ano": 2013,
+                "url": "https://doi.org/10.1590/s0104-93132013000100006",
+                "nota": "Segue a ideia de sagrado em várias obras."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Elementary Forms of the Religious Life",
+                "a": "Émile Durkheim",
+                "ano": 1915,
+                "url": "https://www.gutenberg.org/ebooks/41360",
+                "nota": "Tradução inglesa em domínio público."
+              }
+            ]
+          },
+          {
+            "id": "soc-durkheim-9",
+            "t": "Classificar o mundo e avaliar o legado",
+            "d": "Com Mauss, Durkheim propôs que categorias como espaço e gênero das coisas têm origem social. O legado passa pelo funcionalismo, pela antropologia francesa e por críticas de que ele subestima conflito e indivíduo.",
+            "onde": "Essencial sociologia, 'Algumas formas primitivas de classificação' e 'O dualismo da natureza humana'",
+            "fazer": "Pegue a organização de um supermercado ou de uma biblioteca e descubra a lógica das seções. Escreva o que nela é prático, o que é social e o que Durkheim não explicaria.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Émile Durkheim",
+                "a": "Internet Encyclopedia of Philosophy",
+                "url": "https://iep.utm.edu/emile-durkheim/",
+                "nota": "Panorama da obra e das críticas."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0101",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0102",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hz.html#disc-hz158",
+          "https://oyc.yale.edu/sociology/socy-151"
+        ]
+      },
+      {
+        "id": "soc-weber",
+        "titulo": "Max Weber e Georg Simmel",
+        "resumo": "Sentido da ação, capitalismo, dominação e burocracia em Weber; dinheiro e metrópole em Simmel.",
+        "fontes": [
+          {
+            "t": "A ética protestante e o \"espírito\" do capitalismo",
+            "a": "Max Weber",
+            "tipo": "livro",
+            "isbn": "9788535904703",
+            "nota": "Companhia das Letras, 2004, edição de Antônio Flávio Pierucci."
+          },
+          {
+            "t": "Essencial sociologia",
+            "a": "André Botelho (org.)",
+            "tipo": "livro",
+            "isbn": "9788563560780",
+            "nota": "Penguin-Companhia, 2013. Traz quatro textos de Weber e três de Simmel."
+          },
+          {
+            "t": "Ensaios de sociologia",
+            "a": "Max Weber",
+            "tipo": "livro",
+            "isbn": "9788521613213",
+            "nota": "LTC. Coletânea com os textos sobre burocracia e sobre classe, estamento e partido."
+          },
+          {
+            "t": "Crítica e resignação: Max Weber e a teoria social",
+            "a": "Gabriel Cohn",
+            "tipo": "livro",
+            "isbn": "9788533619074",
+            "nota": "Martins Fontes, 2003. Estudo brasileiro clássico sobre o método de Weber."
+          },
+          {
+            "t": "O desencantamento do mundo: todos os passos do conceito em Max Weber",
+            "a": "Antônio Flávio Pierucci",
+            "tipo": "livro",
+            "isbn": "9788573262780",
+            "nota": "Editora 34."
+          },
+          {
+            "t": "SOCY 151: Foundations of Modern Social Theory",
+            "a": "Iván Szelényi (Open Yale Courses)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/sociology/socy-151",
+            "livre": true,
+            "nota": "Em inglês, com transcrição. Aulas 16 a 21 neste tópico."
+          },
+          {
+            "t": "Na Íntegra: Max Weber",
+            "a": "Gabriel Cohn (UNIVESP)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=XeXtOpETjWs",
+            "livre": true,
+            "nota": "Duas partes, em português."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-weber-1",
+            "t": "Ação social e compreensão",
+            "d": "Weber quer explicar a ação pelo sentido que ela tem para quem age. Ele distingue quatro orientações: por fins, por valores, por afeto e por tradição.",
+            "onde": "Essencial sociologia, 'Conceitos sociológicos fundamentais'; Cohn, Na Íntegra, parte 1",
+            "fazer": "Descreva uma pessoa votando de quatro maneiras, uma para cada orientação. Depois diga que informação você precisaria para saber qual delas é a verdadeira.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Max Weber",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/weber/",
+                "nota": "Seção 5.1, sobre Verstehen."
+              }
+            ]
+          },
+          {
+            "id": "soc-weber-2",
+            "t": "Tipo ideal e objetividade",
+            "d": "O tipo ideal exagera traços de um fenômeno para servir de medida, e nenhum caso real precisa coincidir com ele. Os valores orientam a escolha do tema; a prova tem de valer para quem tem outros valores.",
+            "onde": "Cohn, Crítica e resignação; Cohn, Na Íntegra, parte 2",
+            "fazer": "Construa o tipo ideal de 'igreja' e o de 'time de futebol amador' com cinco traços cada. Compare um caso documentado com cada tipo e anote os desvios.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Max Weber",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/weber/",
+                "nota": "Seção 5.2, sobre o tipo ideal."
+              }
+            ]
+          },
+          {
+            "id": "soc-weber-3",
+            "t": "O espírito do capitalismo",
+            "d": "Weber observa que protestantes eram numerosos entre empresários e trabalhadores qualificados na Alemanha. Daí pergunta pela origem de uma ética em que ganhar dinheiro é dever.",
+            "onde": "A ética protestante, parte I; Szelényi, aula 16",
+            "fazer": "Leia as citações de Benjamin Franklin no capítulo sobre o espírito do capitalismo. Marque o que nelas é conselho útil e o que é obrigação moral, e explique por que a diferença importa para Weber."
+          },
+          {
+            "id": "soc-weber-4",
+            "t": "Vocação, predestinação e ascese",
+            "d": "A incerteza sobre a salvação levaria o fiel calvinista a buscar sinais no trabalho metódico. Weber afirma uma afinidade entre essa conduta e o capitalismo, e evita apresentar a religião como causa única.",
+            "onde": "A ética protestante, parte II",
+            "fazer": "Desenhe a cadeia que vai da doutrina à conduta econômica, com uma caixa para cada passo. Ao lado de cada seta, escreva que documento Weber usa ou o que ficaria faltando provar.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Protestant Ethic and the Spirit of Capitalism",
+                "a": "Max Weber",
+                "ano": 1905,
+                "url": "https://www.marxists.org/reference/archive/weber/protestant-ethic/index.htm",
+                "nota": "Tradução inglesa de Talcott Parsons."
+              }
+            ]
+          },
+          {
+            "id": "soc-weber-5",
+            "t": "A tese posta à prova",
+            "d": "Historiadores e economistas testaram Weber com dados alemães e chegaram a respostas diferentes. Uma explica a vantagem protestante pela alfabetização; outra não encontra efeito sobre o crescimento das cidades.",
+            "onde": "A ética protestante, parte I, capítulo sobre confissão religiosa e estratificação",
+            "fazer": "Preencha para cada artigo: unidade comparada, período, medida de protestantismo e resultado. Diga se os dois se contradizem ou se respondem a perguntas distintas.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Was Weber Wrong? A Human Capital Theory of Protestant Economic History",
+                "a": "Sascha O. Becker e Ludger Woessmann",
+                "ano": 2007,
+                "url": "https://docs.iza.org/dp2886.pdf",
+                "nota": "Versão gratuita do IZA; o artigo saiu em 2009. Condados da Prússia no século XIX."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Economic Effects of the Protestant Reformation",
+                "a": "Davide Cantoni",
+                "ano": 2015,
+                "url": "https://doi.org/10.1111/jeea.12117",
+                "nota": "Cidades alemãs, de 1300 a 1900."
+              }
+            ]
+          },
+          {
+            "id": "soc-weber-6",
+            "t": "Poder, dominação e legitimidade",
+            "d": "Dominação é encontrar obediência, e ela se apoia em tradição, carisma ou regras. Os casos reais misturam os três tipos.",
+            "onde": "Essencial sociologia, 'Política como vocação'; Szelényi, aulas 17, 18 e 19",
+            "fazer": "Escolha dois discursos de posse de presidentes brasileiros de partidos rivais. Classifique cada apelo como tradicional, carismático ou legal e compare a mistura."
+          },
+          {
+            "id": "soc-weber-7",
+            "t": "Burocracia",
+            "d": "Cargos definidos por regra, carreira, documentos e impessoalidade tornam a administração previsível. Weber reconhece a eficiência técnica e teme a perda de liberdade que vem junto.",
+            "onde": "Ensaios de sociologia, capítulo sobre burocracia; Szelényi, aula 20",
+            "fazer": "Procure na Lei 8.112 um artigo para cada traço da burocracia weberiana. Depois liste duas situações em que seguir a regra à risca atrapalha o objetivo do serviço.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Lei 8.112: regime jurídico dos servidores públicos civis da União",
+                "a": "Presidência da República",
+                "ano": 1990,
+                "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+                "nota": "Comece pelos artigos 1 a 20."
+              },
+              {
+                "tipo": "aula",
+                "t": "Sociologia: organizações formais e burocráticas",
+                "a": "UNIVESP",
+                "url": "https://www.youtube.com/watch?v=e-5WZAW3OAQ",
+                "nota": "Revisão em português."
+              }
+            ]
+          },
+          {
+            "id": "soc-weber-8",
+            "t": "Classe, estamento e partido",
+            "d": "Classe depende da posição no mercado; estamento, da honra e do estilo de vida; partido, da disputa por poder organizado. As três distribuições podem divergir na mesma pessoa.",
+            "onde": "Ensaios de sociologia, 'Classe, estamento, partido'; Szelényi, aula 21",
+            "fazer": "Posicione um juiz, um influenciador, um pastor e um dono de padaria nas três dimensões. Compare o resultado com o que a teoria de classes do tópico 'Karl Marx' diria de cada um."
+          },
+          {
+            "id": "soc-weber-9",
+            "t": "Desencantamento, ciência e política",
+            "d": "A ciência explica sem dizer como viver, e a política exige escolher entre valores em conflito. Pierucci separa desencantamento de secularização, dois termos que costumam ser misturados.",
+            "onde": "Essencial sociologia, 'Ciência como vocação' e 'Política como vocação'; Pierucci, O desencantamento do mundo",
+            "fazer": "Redija uma definição de desencantamento e outra de secularização, com um exemplo em que só uma das duas ocorre. Confira as duas com o artigo de Pierucci e corrija.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Secularização em Max Weber: da contemporânea serventia de voltarmos a acessar aquele velho sentido",
+                "a": "Antônio Flávio Pierucci",
+                "ano": 1998,
+                "url": "https://doi.org/10.1590/s0102-69091998000200003",
+                "nota": "Texto polêmico, dirigido a outros sociólogos da religião."
+              }
+            ]
+          },
+          {
+            "id": "soc-weber-10",
+            "t": "Simmel: dinheiro e metrópole",
+            "d": "Simmel estuda formas de interação em vez de grandes sistemas. Na cidade grande, o excesso de estímulos e a economia do dinheiro produzem reserva, cálculo e também liberdade pessoal.",
+            "onde": "Essencial sociologia, 'As grandes cidades e a vida do espírito' e 'O dinheiro na cultura moderna'",
+            "fazer": "Passe vinte minutos em um lugar público movimentado e anote só comportamentos gerais, sem identificar ninguém. Use as notas para apoiar ou contestar a ideia de atitude blasé.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "As grandes cidades e a vida do espírito (1903)",
+                "a": "Georg Simmel",
+                "ano": 2005,
+                "url": "https://doi.org/10.1590/s0104-93132005000200010",
+                "nota": "Tradução publicada na revista Mana."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0102",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0201",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hz.html#disc-hz358",
+          "https://oyc.yale.edu/sociology/socy-151"
+        ]
+      },
+      {
+        "id": "soc-contemp",
+        "titulo": "Teoria sociológica dos séculos XX e XXI",
+        "resumo": "De Parsons a Foucault e às críticas do Sul global: o que cada tradição explica e o que deixa de fora.",
+        "fontes": [
+          {
+            "t": "Social Theory: Twenty Introductory Lectures",
+            "a": "Hans Joas e Wolfgang Knöbl",
+            "tipo": "livro",
+            "isbn": "9780521690881",
+            "nota": "Cambridge University Press. Vinte aulas, em inglês, uma por tradição."
+          },
+          {
+            "t": "A representação do eu na vida cotidiana",
+            "a": "Erving Goffman",
+            "tipo": "livro",
+            "isbn": "9788532608758",
+            "nota": "Vozes."
+          },
+          {
+            "t": "Outsiders: estudos de sociologia do desvio",
+            "a": "Howard S. Becker",
+            "tipo": "livro",
+            "isbn": "9788537801086",
+            "nota": "Zahar, 2008."
+          },
+          {
+            "t": "A lógica da ação coletiva",
+            "a": "Mancur Olson",
+            "tipo": "livro",
+            "isbn": "9788531405037",
+            "nota": "Edusp."
+          },
+          {
+            "t": "A distinção: crítica social do julgamento",
+            "a": "Pierre Bourdieu",
+            "tipo": "livro",
+            "isbn": "9788588840683",
+            "nota": "Edusp e Zouk."
+          },
+          {
+            "t": "Vigiar e punir: nascimento da prisão",
+            "a": "Michel Foucault",
+            "tipo": "livro",
+            "isbn": "9788532605085",
+            "nota": "Vozes."
+          },
+          {
+            "t": "Breve Introdução ao Pensamento de Pierre Bourdieu",
+            "a": "FFLCH-USP",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=R5J-zXXn2aI",
+            "livre": true,
+            "nota": "Curso em quatro aulas."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-contemp-1",
+            "t": "Parsons, Merton e o funcionalismo",
+            "d": "Parsons buscou uma teoria geral da ação e da ordem, baseada em valores compartilhados. Merton preferiu teorias de alcance médio, que explicam um conjunto limitado de fatos e podem ser testadas.",
+            "onde": "Joas e Knöbl, aulas 2 a 4",
+            "fazer": "Aplique a tipologia de Merton a uma escola competitiva: objetivo valorizado, meios legítimos e cinco respostas possíveis. Invente um estudante para cada resposta e diga qual é difícil de observar.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Social Structure and Anomie",
+                "a": "Robert K. Merton",
+                "ano": 1938,
+                "url": "https://doi.org/10.2307/2084686",
+                "nota": "Artigo com a tipologia das cinco adaptações."
+              }
+            ]
+          },
+          {
+            "id": "soc-contemp-2",
+            "t": "Teoria do conflito",
+            "d": "Nos anos 1950 e 1960, autores inspirados em Marx e Weber cobraram do funcionalismo a falta de poder e interesse. Conflito passou a ser tratado como parte regular da vida social, e às vezes como fonte de integração.",
+            "onde": "Joas e Knöbl, aula 8",
+            "fazer": "Escolha uma greve relatada por dois jornais. Conte o episódio como teórico do conflito e como funcionalista, usando os mesmos cinco fatos nas duas versões."
+          },
+          {
+            "id": "soc-contemp-3",
+            "t": "Mead, Blumer e o interacionismo simbólico",
+            "d": "As pessoas agem conforme o significado que as coisas têm para elas, e esse significado se forma na interação. Em Mead, o próprio eu nasce ao assumir o ponto de vista dos outros.",
+            "onde": "Joas e Knöbl, aula 6",
+            "fazer": "Pegue um objeto, como uma aliança ou um uniforme, e descreva quatro significados em quatro situações. Explique o que precisou acontecer entre as pessoas para cada um valer.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "George Herbert Mead",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/mead/",
+                "nota": "Seções 3 e 4, sobre papéis, o eu e o outro generalizado."
+              }
+            ]
+          },
+          {
+            "id": "soc-contemp-4",
+            "t": "Fenomenologia e etnometodologia",
+            "d": "Schutz descreve o conhecimento comum que usamos sem perceber. Garfinkel mostra esse fundo ao romper expectativas pequenas e observar o trabalho que todos fazem para consertar a situação.",
+            "onde": "Joas e Knöbl, aula 7",
+            "fazer": "Transcreva um minuto de um diálogo de filme. Ao lado de cada fala, escreva o que os personagens precisam supor para que ela faça sentido.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Studies of the Routine Grounds of Everyday Activities",
+                "a": "Harold Garfinkel",
+                "ano": 1964,
+                "url": "https://doi.org/10.2307/798722",
+                "nota": "Relata os experimentos de quebra de rotina."
+              },
+              {
+                "tipo": "texto",
+                "t": "Alfred Schutz",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/schutz/",
+                "nota": "Verbete sobre a obra e o contexto."
+              }
+            ]
+          },
+          {
+            "id": "soc-contemp-5",
+            "t": "Goffman e a ordem da interação",
+            "d": "Goffman trata encontros cotidianos como encenações, com palco, bastidores e equipes. A pergunta crítica é onde entram poder e desigualdade nessa dramaturgia.",
+            "onde": "A representação do eu na vida cotidiana, introdução e capítulos 'Representações' e 'Regiões e comportamento regional'",
+            "fazer": "Analise um perfil público de empresa numa rede social: fachada, equipe, plateia e bastidor que escapou. Depois descreva um recurso de poder que a metáfora do teatro não capta.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Goffman e as relações de poder na vida cotidiana",
+                "a": "Édison Gastaldo",
+                "ano": 2008,
+                "url": "https://doi.org/10.1590/s0102-69092008000300013",
+                "nota": "Argumenta que o poder está presente na obra toda."
+              },
+              {
+                "tipo": "aula",
+                "t": "A sociologia interacional de Erving Goffman, aula 1",
+                "a": "FFLCH-USP",
+                "url": "https://www.youtube.com/watch?v=m8AtgSjZJro",
+                "nota": "Aula gravada em português."
+              }
+            ]
+          },
+          {
+            "id": "soc-contemp-6",
+            "t": "Becker e o desvio como relação",
+            "d": "Para Becker, um ato se torna desvio quando um grupo cria a regra, aplica-a e rotula alguém. Isso desloca a atenção para quem faz as regras, e críticos perguntam o que sobra para explicar o ato original.",
+            "onde": "Outsiders, caps. 1, 7, 8 e 10",
+            "fazer": "Compare a história de duas substâncias, cigarro e maconha, na lei brasileira. Aponte quem pediu a regra, com que argumento e quem costuma ser punido por ela.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Lei 9.294: restrições ao uso e à propaganda de produtos fumígeros",
+                "a": "Presidência da República",
+                "ano": 1996,
+                "url": "https://www.planalto.gov.br/ccivil_03/leis/l9294.htm",
+                "nota": "Ponto de partida para o caso do cigarro."
+              }
+            ]
+          },
+          {
+            "id": "soc-contemp-7",
+            "t": "Escolha racional e ação coletiva",
+            "d": "Olson mostra que um interesse comum não garante ação comum: quem não contribui também recebe o benefício. Defensores veem aí um mecanismo geral; críticos dizem que normas e identidades ficam subestimadas.",
+            "onde": "A lógica da ação coletiva, caps. I, II e VI; Joas e Knöbl, aula 5",
+            "fazer": "Monte uma planilha com 20 moradores, custo de 10 por contribuinte e ganho de 2 para todos a cada contribuição. Ache o que compensa para um só e para o grupo, e teste uma multa.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Beyond Rational Choice Theory",
+                "a": "Raymond Boudon",
+                "ano": 2003,
+                "url": "https://doi.org/10.1146/annurev.soc.29.010202.100213",
+                "nota": "Crítica de um autor próximo dessa tradição."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Social Theory, Social Research, and a Theory of Action",
+                "a": "James S. Coleman",
+                "ano": 1986,
+                "url": "https://doi.org/10.1086/228423",
+                "nota": "Liga decisões individuais a resultados coletivos."
+              }
+            ]
+          },
+          {
+            "id": "soc-contemp-8",
+            "t": "Bourdieu: habitus, campo e capitais",
+            "d": "Bourdieu liga posição social e gosto por meio de disposições aprendidas cedo. Capital cultural e social ajudam a explicar desigualdades que a renda não cobre, embora o modelo receba críticas por prever pouca mudança.",
+            "onde": "A distinção, capítulos sobre o espaço social e sobre o habitus e os estilos de vida; Joas e Knöbl, aula 15; FFLCH-USP, aulas 1 a 4",
+            "fazer": "Escolha oito práticas culturais e coloque-as num plano com capital econômico e cultural nos eixos. Compare com o espaço social brasileiro do artigo e corrija três posições.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "O espaço das classes sociais no Brasil",
+                "a": "Edison Bertoncelo",
+                "ano": 2016,
+                "url": "https://doi.org/10.11606/0103-2070.ts.2016.110534",
+                "nota": "Análise de correspondências com dados da pesquisa Dimensões da Desigualdade Social."
+              },
+              {
+                "tipo": "aula",
+                "t": "Sociologia da Educação: Bourdieu e a reprodução social",
+                "a": "UNIVESP",
+                "url": "https://www.youtube.com/watch?v=0qsVp0OCMog",
+                "nota": "Aplicação à escola."
+              }
+            ]
+          },
+          {
+            "id": "soc-contemp-9",
+            "t": "Foucault: poder e disciplina",
+            "d": "Foucault estuda a passagem do suplício público à prisão e descreve técnicas que treinam corpos por horário, exame e vigilância. Historiadores contestam datas e generalizações; a noção de poder produtivo segue muito usada.",
+            "onde": "Vigiar e punir, parte I, cap. II, e parte III; Joas e Knöbl, aula 14",
+            "fazer": "Examine as regras de um sistema de controle de frequência escolar ou de produtividade. Marque vigilância, norma e exame, e diga o que a descrição de Foucault não explica sobre quem o adotou.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Seminário temático Vigiar e punir, parte 3: Disciplina",
+                "a": "Núcleo de Estudos da Violência, USP",
+                "url": "https://www.youtube.com/watch?v=Z81m_oJ_I1c",
+                "nota": "As outras partes tratam de suplício, punição e prisão."
+              },
+              {
+                "tipo": "texto",
+                "t": "Michel Foucault",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/foucault/",
+                "nota": "Seção 3.4, sobre a história da prisão."
+              }
+            ]
+          },
+          {
+            "id": "soc-contemp-10",
+            "t": "Ação, estrutura e quem produz teoria",
+            "d": "Giddens tenta juntar ação e estrutura; Luhmann descreve sistemas que operam por comunicação. Connell pergunta por que quase toda a teoria geral foi escrita na Europa e nos Estados Unidos. A teoria crítica está em 'Estética e teoria crítica', na trilha de Filosofia.",
+            "onde": "Joas e Knöbl, aulas 11, 12 e 20",
+            "fazer": "Monte uma matriz com seis autores deste tópico e quatro colunas: unidade de análise, causa principal, prova típica e ponto cego. Defenda em uma página os dois que melhor explicam a evasão escolar.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A iminente revolução na teoria social",
+                "a": "Raewyn Connell",
+                "ano": 2012,
+                "url": "https://doi.org/10.1590/s0102-69092012000300001",
+                "nota": "Propõe incluir teoria feita fora do Norte global."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0201",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0202",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hz.html#disc-hz657",
+          "https://www.lse.ac.uk/resources/calendar2027-2028/programmeRegulations/undergraduate/2025/BScSociology.htm"
+        ]
+      },
+      {
+        "id": "soc-quanti",
+        "titulo": "Métodos quantitativos",
+        "resumo": "Da pergunta ao modelo: medir, amostrar, montar um questionário e ler uma regressão com dados públicos.",
+        "fontes": [
+          {
+            "t": "Métodos estatísticos para as ciências sociais",
+            "a": "Alan Agresti e Barbara Finlay",
+            "tipo": "livro",
+            "isbn": "9788563899651",
+            "nota": "Penso, 4ª ed. A teoria de base está em 'Probabilidade' e 'Estatística', na trilha de Matemática."
+          },
+          {
+            "t": "Fundamentos da pesquisa em ciência política",
+            "a": "Paul M. Kellstedt e Guy D. Whitten",
+            "tipo": "livro",
+            "isbn": "9788521209973",
+            "nota": "Blucher, 2015. Forte em desenho de pesquisa e causalidade."
+          },
+          {
+            "t": "Métodos de pesquisas de survey",
+            "a": "Earl Babbie",
+            "tipo": "livro",
+            "isbn": "9788570411754",
+            "nota": "Editora UFMG. Referência para amostra e questionário; os exemplos são antigos."
+          },
+          {
+            "t": "Questionários: recomendações para formatação",
+            "a": "Marcelo Medeiros (Ipea)",
+            "tipo": "texto",
+            "url": "http://www.ipea.gov.br/portal/images/stories/PDFs/TDs/td_1063.pdf",
+            "livre": true,
+            "nota": "Texto para Discussão 1063, de 2005."
+          },
+          {
+            "t": "The Effect",
+            "a": "Nick Huntington-Klein",
+            "tipo": "texto",
+            "url": "https://theeffectbook.net/",
+            "livre": true,
+            "nota": "Livro gratuito em inglês sobre desenho de pesquisa e causalidade, com código."
+          },
+          {
+            "t": "Political Science Laboratory (17.871)",
+            "a": "MIT OpenCourseWare",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/17-871-political-science-laboratory-spring-2012/",
+            "livre": true,
+            "nota": "Slides, leituras e exercícios em inglês."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-quanti-1",
+            "t": "Perguntas descritivas e perguntas causais",
+            "d": "'Quanto ganham' e 'por que ganham' pedem provas diferentes. Uma hipótese causal precisa de mecanismo, comparação e de uma resposta para a possibilidade de a causa correr ao contrário.",
+            "onde": "Kellstedt e Whitten, cap. 3; The Effect, caps. 1 e 2",
+            "fazer": "Recolha cinco manchetes que usem 'aumenta', 'reduz' ou 'está ligado a'. Reescreva cada uma como pergunta descritiva e como pergunta causal, e anote uma explicação alternativa.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Research Questions",
+                "a": "Nick Huntington-Klein",
+                "url": "https://theeffectbook.net/ch-ResearchQuestions.html",
+                "nota": "Capítulo 2 de The Effect."
+              }
+            ]
+          },
+          {
+            "id": "soc-quanti-2",
+            "t": "Do conceito ao indicador",
+            "d": "Pobreza, confiança e classe não se medem diretamente. Validade diz se o indicador mede o conceito; confiabilidade, se repete o resultado nas mesmas condições.",
+            "onde": "Kellstedt e Whitten, cap. 5; Babbie, caps. 7 e 8",
+            "fazer": "Proponha três indicadores de 'trabalho precário' usando só perguntas da PNAD Contínua. Classifique dez situações de trabalho inventadas com cada indicador e veja onde eles discordam.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Tabela 4093: ocupação, desocupação e informalidade por sexo",
+                "a": "IBGE, SIDRA",
+                "url": "https://sidra.ibge.gov.br/tabela/4093",
+                "nota": "As notas da tabela trazem as definições oficiais."
+              }
+            ]
+          },
+          {
+            "id": "soc-quanti-3",
+            "t": "Amostra e erro",
+            "d": "Uma amostra probabilística pequena diz mais sobre o país que uma enquete enorme de voluntários. Plano amostral, peso e não resposta fazem parte do resultado.",
+            "onde": "Agresti e Finlay, cap. 2; Babbie, cap. 5",
+            "fazer": "Numa planilha, crie 10 mil pessoas com renda desigual e sorteie cem amostras de 400. Compare a média de cada amostra com a verdadeira; repita excluindo quem ganha mais e veja o viés."
+          },
+          {
+            "id": "soc-quanti-4",
+            "t": "Montar um questionário",
+            "d": "Ordem, redação e opções de resposta alteram o que as pessoas dizem. Perguntas duplas, vagas ou carregadas produzem números precisos sobre algo que ninguém sabe o que é.",
+            "onde": "Babbie, cap. 7; Medeiros, texto inteiro",
+            "fazer": "Redija dez perguntas sobre confiança em instituições, com opções, filtros e texto de consentimento. Responda você mesmo, corrija três problemas e deixe a versão final sem aplicar a ninguém.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Writing Survey Questions",
+                "a": "Pew Research Center",
+                "url": "https://www.pewresearch.org/writing-survey-questions/",
+                "nota": "Trata de redação, ordem e perguntas abertas e fechadas."
+              }
+            ]
+          },
+          {
+            "id": "soc-quanti-5",
+            "t": "Descrever uma distribuição",
+            "d": "Média, mediana, quantis e dispersão contam partes diferentes da mesma história. Em renda, a média sobe com poucos valores muito altos, e a mediana quase não se move.",
+            "onde": "Agresti e Finlay, cap. 3; The Effect, cap. 3",
+            "fazer": "Na tabela 7531, veja o rendimento médio de cada faixa da população no ano mais recente. Faça um gráfico, calcule quantas vezes o topo ganha o que ganha a base e explique a escolha das faixas.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Tabela 7531: rendimento domiciliar per capita por classes de percentual",
+                "a": "IBGE, SIDRA",
+                "url": "https://sidra.ibge.gov.br/tabela/7531",
+                "nota": "PNAD Contínua anual."
+              },
+              {
+                "tipo": "prática",
+                "t": "PNADcIBGE",
+                "a": "IBGE",
+                "url": "https://cran.r-project.org/web/packages/PNADcIBGE/index.html",
+                "nota": "Pacote de R para baixar os microdados com o plano amostral."
+              }
+            ]
+          },
+          {
+            "id": "soc-quanti-6",
+            "t": "Tabelas e terceira variável",
+            "d": "Uma tabela cruzada compara percentuais dentro de cada grupo. Ao controlar por outra variável, a relação pode sumir, crescer ou trocar de sinal.",
+            "onde": "Babbie, cap. 14; Agresti e Finlay, caps. 8 e 10; The Effect, cap. 4",
+            "fazer": "Com a tabela 6402, calcule a diferença de informalidade entre brancos e pretos em cinco estados. Compare com a diferença nacional e sugira o que a composição de cada estado pode explicar.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Tabela 6402: ocupação, desocupação e informalidade por cor ou raça",
+                "a": "IBGE, SIDRA",
+                "url": "https://sidra.ibge.gov.br/tabela/6402",
+                "nota": "Dados trimestrais da PNAD Contínua."
+              }
+            ]
+          },
+          {
+            "id": "soc-quanti-7",
+            "t": "Intervalos e testes",
+            "d": "O intervalo de confiança mostra a faixa de valores compatível com os dados e o plano amostral. Um valor p baixo não mede o tamanho do efeito nem a chance de a hipótese ser verdadeira.",
+            "onde": "Agresti e Finlay, caps. 5, 6 e 7; Kellstedt e Whitten, cap. 6",
+            "fazer": "Uma pesquisa com 1.200 pessoas dá 52% e outra com 800 dá 48%. Calcule os dois intervalos de 95% e o da diferença, e escreva a manchete que os números permitem."
+          },
+          {
+            "id": "soc-quanti-8",
+            "t": "Regressão com uma variável",
+            "d": "A reta de regressão resume quanto Y muda, em média, quando X aumenta uma unidade. Resíduos mostram os casos que a reta explica mal.",
+            "onde": "Agresti e Finlay, cap. 9; Kellstedt e Whitten, cap. 8",
+            "fazer": "Junte, por estado, o Gini da tabela 7435 e a taxa de informalidade da 4093, no 4º trimestre do mesmo ano. Ajuste a reta, interprete a inclinação com unidades e comente os dois maiores resíduos.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Estatística: correlação e regressão linear",
+                "a": "UNIVESP",
+                "url": "https://www.youtube.com/watch?v=uF78_zMorHU",
+                "nota": "Aula em português."
+              },
+              {
+                "tipo": "prática",
+                "t": "Tabela 7435: índice de Gini do rendimento domiciliar per capita",
+                "a": "IBGE, SIDRA",
+                "url": "https://sidra.ibge.gov.br/tabela/7435",
+                "nota": "Selecione o nível Unidade da Federação."
+              }
+            ]
+          },
+          {
+            "id": "soc-quanti-9",
+            "t": "Ler uma tabela de regressão múltipla",
+            "d": "Cada coeficiente descreve a relação com Y mantendo constantes as outras variáveis do modelo. Tamanho, unidade, erro padrão e o que ficou de fora importam mais que os asteriscos.",
+            "onde": "Agresti e Finlay, cap. 11; Kellstedt e Whitten, caps. 9 e 10; The Effect, cap. 13",
+            "fazer": "Pegue a saída comentada da UCLA e reescreva cada linha numa frase com unidades. Diga qual coeficiente é grande, qual é impreciso e que variável omitida preocuparia você.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Annotated Output: Regression Analysis",
+                "a": "UCLA Statistical Methods and Data Analytics",
+                "url": "https://stats.oarc.ucla.edu/stata/output/regression-analysis/",
+                "nota": "Explica cada número da saída."
+              },
+              {
+                "tipo": "aula",
+                "t": "Modelo de regressão múltipla",
+                "a": "UNIVESP",
+                "url": "https://www.youtube.com/watch?v=oYvfZqifrEc",
+                "nota": "Aula em português."
+              }
+            ]
+          },
+          {
+            "id": "soc-quanti-10",
+            "t": "Causalidade sem experimento",
+            "d": "Diagramas causais indicam o que controlar e o que deixar fora do modelo. Comparações antes e depois, com um grupo não afetado, ajudam quando a hipótese de tendências parecidas é defensável.",
+            "onde": "The Effect, caps. 6, 8 e 18; Kellstedt e Whitten, cap. 4",
+            "fazer": "Desenhe o diagrama de escolaridade, renda, origem familiar e região. Liste os caminhos que confundem a relação e escreva um plano de análise de duas páginas, com dados, modelo e limites.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Causal Paths and Closing Back Doors",
+                "a": "Nick Huntington-Klein",
+                "url": "https://theeffectbook.net/ch-CausalPaths.html",
+                "nota": "Capítulo 8 de The Effect."
+              },
+              {
+                "tipo": "texto",
+                "t": "Causal Inference: The Mixtape",
+                "a": "Scott Cunningham",
+                "url": "https://mixtape.scunning.com/",
+                "nota": "Livro gratuito para continuar."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0203",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hz.html#disc-hz631",
+          "https://sociology.berkeley.edu/major-requirements",
+          "https://ocw.mit.edu/courses/17-871-political-science-laboratory-spring-2012/"
+        ]
+      },
+      {
+        "id": "soc-quali",
+        "titulo": "Métodos qualitativos",
+        "resumo": "Observação, entrevista e documentos: como coletar com ética, codificar com cuidado e sustentar uma conclusão.",
+        "fontes": [
+          {
+            "t": "Segredos e truques da pesquisa",
+            "a": "Howard S. Becker",
+            "tipo": "livro",
+            "isbn": "9788537800461",
+            "nota": "Zahar, 2007. Sobre como pensar com os casos."
+          },
+          {
+            "t": "Guia para a pesquisa de campo",
+            "a": "Stéphane Beaud e Florence Weber",
+            "tipo": "livro",
+            "isbn": "9788532635730",
+            "nota": "Vozes, 2007. Do primeiro contato à análise de entrevistas."
+          },
+          {
+            "t": "Sociedade de esquina",
+            "a": "William Foote Whyte",
+            "tipo": "livro",
+            "isbn": "9788571108608",
+            "nota": "Zahar, 2005. O anexo conta como a pesquisa foi feita."
+          },
+          {
+            "t": "A pesquisa qualitativa: enfoques epistemológicos e metodológicos",
+            "a": "Jean Poupart e outros",
+            "tipo": "livro",
+            "isbn": "9788532636812",
+            "nota": "Vozes. Um capítulo por técnica."
+          },
+          {
+            "t": "Museu da Pessoa",
+            "a": "Museu da Pessoa",
+            "tipo": "site",
+            "url": "https://museudapessoa.org/historia-de-vida/lavadeira-dos-outros/",
+            "livre": true,
+            "nota": "Entrevistas de história de vida publicadas com transcrição."
+          },
+          {
+            "t": "Etnografias urbanas",
+            "a": "LabNAU-USP",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=Yx93G4MJBwA&list=PLy0IdlptYwJYwaalB1hqFu9ulneIle6d6",
+            "livre": true,
+            "nota": "Série em vídeo. A aula 6 trata de método."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-quali-1",
+            "t": "O que a pesquisa qualitativa explica",
+            "d": "Poucos casos estudados a fundo mostram processos, significados e mecanismos. Eles não dizem com que frequência algo ocorre no país, e tentar isso é um erro comum.",
+            "onde": "Becker, capítulo 'Representações'; LabNAU, aula 6",
+            "fazer": "Escreva três perguntas sobre entregadores de aplicativo: uma que só uma amostra responde, uma que pede campo e uma que precisa das duas coisas. Justifique cada escolha em duas frases.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Etnografia não é método",
+                "a": "Mariza Peirano",
+                "ano": 2014,
+                "url": "https://doi.org/10.1590/s0104-71832014000200015",
+                "nota": "Discute a relação entre etnografia e teoria."
+              }
+            ]
+          },
+          {
+            "id": "soc-quali-2",
+            "t": "Escolher casos",
+            "d": "A seleção define o alcance da conclusão. Becker sugere procurar de propósito o caso que derrubaria a ideia, e a indução analítica faz disso um procedimento.",
+            "onde": "Becker, capítulo 'Amostragem'; Poupart, capítulo de Deslauriers sobre a indução analítica",
+            "fazer": "Suponha um estudo sobre cursinhos populares. Monte uma grade de seis casos que varie tamanho, cidade e gestão, e descreva um sétimo capaz de contrariar a hipótese."
+          },
+          {
+            "id": "soc-quali-3",
+            "t": "Ética antes do campo",
+            "d": "Consentimento, sigilo e risco são decididos antes do primeiro contato. No Brasil, a Resolução 510, de 2016, trata das ciências humanas e sociais e lista os casos que dispensam avaliação do sistema CEP/Conep.",
+            "onde": "Whyte, anexo metodológico, passagens sobre a relação com os informantes",
+            "fazer": "Leia o artigo 1º da resolução e classifique cinco estudos imaginados: exige avaliação ou não. Para um que exija, redija um termo de consentimento de meia página em linguagem simples.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Resolução 510, de 7 de abril de 2016",
+                "a": "Conselho Nacional de Saúde",
+                "ano": 2016,
+                "url": "https://bvsms.saude.gov.br/bvs/saudelegis/cns/2016/res0510_07_04_2016.html",
+                "nota": "Normas para pesquisas em ciências humanas e sociais."
+              }
+            ]
+          },
+          {
+            "id": "soc-quali-4",
+            "t": "Observar e escrever o diário",
+            "d": "O diário separa o que foi visto, o que foi dito e o que você achou. A memória apaga detalhes em poucas horas, e por isso a nota vem no mesmo dia.",
+            "onde": "Beaud e Weber, capítulos sobre observação e diário de campo",
+            "fazer": "Assista a trinta minutos de uma sessão gravada de câmara municipal. Tome notas em três colunas (cena, fala, interpretação) e depois risque toda interpretação que ficou na primeira."
+          },
+          {
+            "id": "soc-quali-5",
+            "t": "O pesquisador dentro da cena",
+            "d": "Em Boston, Whyte dependeu de um informante que abriu portas e também moldou o que ele viu. Posição, gênero, classe e acaso entram na explicação do que se conseguiu saber.",
+            "onde": "Sociedade de esquina, introdução e anexo metodológico",
+            "fazer": "Marque no anexo cinco decisões de Whyte que mudaram os dados. Para cada uma, escreva o que outra pessoa, em outra posição social, talvez não tivesse visto ou visse melhor.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "O trabalho do antropólogo: olhar, ouvir, escrever",
+                "a": "Roberto Cardoso de Oliveira",
+                "ano": 1996,
+                "url": "https://doi.org/10.11606/2179-0892.ra.1996.111579",
+                "nota": "Mostra como teoria e escrita entram em cada etapa."
+              }
+            ]
+          },
+          {
+            "id": "soc-quali-6",
+            "t": "Roteiro e condução de entrevistas",
+            "d": "Uma boa entrevista pede histórias e exemplos, e deixa o entrevistado discordar da pergunta. Grupos focais servem para observar como as pessoas discutem entre si, um dado que a entrevista individual não produz.",
+            "onde": "Beaud e Weber, capítulos sobre entrevista",
+            "fazer": "Analise as perguntas das dez primeiras páginas de uma transcrição do CPDOC. Classifique cada uma como aberta, fechada ou indutiva, e reescreva cinco para obter um relato concreto.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Entrevista de Alba Zaluar",
+                "a": "CPDOC/FGV",
+                "ano": 2017,
+                "url": "https://cpdoc.fgv.br/sites/default/files/cientistas_sociais/alba_zaluar/TranscricaoAlbaZaluar.pdf",
+                "nota": "Transcrição do projeto Memória das Ciências Sociais no Brasil."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Entrevistas em pesquisas qualitativas",
+                "a": "Rosália Duarte",
+                "ano": 2004,
+                "url": "https://doi.org/10.1590/0104-4060.357",
+                "nota": "Da condução à análise."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Grupos focais como técnica de investigação qualitativa",
+                "a": "Sônia Maria Guedes Gondim",
+                "ano": 2002,
+                "url": "https://doi.org/10.1590/s0103-863x2002000300004",
+                "nota": "Quando usar e quais os limites."
+              }
+            ]
+          },
+          {
+            "id": "soc-quali-7",
+            "t": "Codificar uma entrevista",
+            "d": "Codificar é dar um nome curto a cada trecho e reunir trechos parecidos em temas. O tema precisa dizer algo sobre a pergunta; 'família' sozinho é só um assunto.",
+            "onde": "Becker, capítulo 'Conceitos'; Museu da Pessoa, 'Lavadeira dos outros'",
+            "fazer": "Codifique a entrevista linha por linha, com no máximo 25 códigos. Agrupe em três temas, escreva uma definição para cada um e escolha dois trechos que sustentem e um que contrarie.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Lavadeira dos outros",
+                "a": "Museu da Pessoa",
+                "ano": 2007,
+                "url": "https://museudapessoa.org/historia-de-vida/lavadeira-dos-outros/",
+                "nota": "Entrevista publicada de Valdenice Ferreira Santos."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Using Thematic Analysis in Psychology",
+                "a": "Virginia Braun e Victoria Clarke",
+                "ano": 2006,
+                "url": "https://doi.org/10.1191/1478088706qp063oa",
+                "nota": "Guia em seis fases, muito usado também na sociologia."
+              }
+            ]
+          },
+          {
+            "id": "soc-quali-8",
+            "t": "Comparar e construir teoria",
+            "d": "Na teorização enraizada, coleta e análise andam juntas, e cada comparação refina a categoria. O risco é achar nos dados só aquilo que já se esperava.",
+            "onde": "Poupart, capítulo de Laperrière sobre a teorização enraizada",
+            "fazer": "Aplique seus códigos a uma segunda entrevista do Museu da Pessoa. Registre quais códigos sobreviveram, quais mudaram de definição e qual caso obrigou a criar um novo.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Entrevista de Benedita Carvalho Gonçalves",
+                "a": "Museu da Pessoa",
+                "ano": 2008,
+                "url": "https://museudapessoa.org/historia-de-vida/benedita-carvalho-gon-alves/",
+                "nota": "Transcrição longa, boa para comparar."
+              }
+            ]
+          },
+          {
+            "id": "soc-quali-9",
+            "t": "Documentos e conclusão",
+            "d": "Leis, atas, fotos e reportagens foram feitos por alguém, para alguém, com um fim. Cruzar documento, entrevista e número aumenta a confiança quando os erros de cada fonte são diferentes.",
+            "onde": "Poupart, capítulo de Cellard sobre análise documental",
+            "fazer": "Escolha um projeto de lei e leia a justificativa, um parecer e uma notícia. Monte um quadro com autor, público, interesse e silêncio, e redija uma página de conclusão com os limites.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Dados Abertos da Câmara dos Deputados",
+                "a": "Câmara dos Deputados",
+                "url": "https://dadosabertos.camara.leg.br/",
+                "nota": "Textos e tramitação das proposições."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0204",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hz.html#disc-hz431",
+          "https://www.lse.ac.uk/resources/calendar2027-2028/programmeRegulations/undergraduate/2025/BScSociology.htm"
+        ]
+      },
+      {
+        "id": "soc-antropologia",
+        "titulo": "Fundamentos de antropologia",
+        "resumo": "Trabalho de campo, parentesco, troca, ritual e mito, e a crítica que a antropologia fez a si mesma.",
+        "fontes": [
+          {
+            "t": "Antropologia cultural",
+            "a": "Franz Boas",
+            "tipo": "livro",
+            "isbn": "9788537802885",
+            "nota": "Zahar. Cinco textos, organizados por Celso Castro."
+          },
+          {
+            "t": "Argonautas do Pacífico Ocidental: introdução e capítulo 1",
+            "a": "Bronislaw Malinowski",
+            "tipo": "livro",
+            "isbn": "9788592886950",
+            "nota": "Ubu. Traz só a introdução e o capítulo 1; o livro completo em inglês é gratuito no Gutenberg."
+          },
+          {
+            "t": "Sociologia e antropologia",
+            "a": "Marcel Mauss",
+            "tipo": "livro",
+            "isbn": "9788575032299",
+            "nota": "Cosac Naify, 2003; a Ubu reeditou."
+          },
+          {
+            "t": "Bruxaria, oráculos e magia entre os Azande",
+            "a": "E. E. Evans-Pritchard",
+            "tipo": "livro",
+            "isbn": "9788571108226",
+            "nota": "Zahar. Edição resumida pela antropóloga Eva Gillies."
+          },
+          {
+            "t": "Antropologia estrutural",
+            "a": "Claude Lévi-Strauss",
+            "tipo": "livro",
+            "isbn": "9788540504165",
+            "nota": "Cosac Naify; a Ubu reeditou."
+          },
+          {
+            "t": "A interpretação das culturas",
+            "a": "Clifford Geertz",
+            "tipo": "livro",
+            "isbn": "9788524500893",
+            "nota": "LTC."
+          },
+          {
+            "t": "Introduction to Anthropology",
+            "a": "Jennifer Hasty, David G. Lewis e Marjorie M. Snipes (OpenStax)",
+            "tipo": "texto",
+            "url": "https://openstax.org/books/introduction-anthropology/pages/1-introduction",
+            "livre": true,
+            "nota": "Livro-texto gratuito em inglês."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-antropologia-1",
+            "t": "Do evolucionismo a Boas",
+            "d": "Autores do século XIX punham os povos numa escada que terminava na Europa. Boas exige estudar cada cultura em sua história e separa cultura de raça.",
+            "onde": "Boas, 'As limitações do método comparativo da antropologia' e 'Raça e progresso'; Introduction to Anthropology, seções 1.3 e 1.6",
+            "fazer": "Procure um texto atual que chame um povo de 'atrasado' ou 'primitivo'. Identifique a escada suposta e responda com dois argumentos de Boas, citando o ensaio."
+          },
+          {
+            "id": "soc-antropologia-2",
+            "t": "O trabalho de campo",
+            "d": "Malinowski defende convivência longa, domínio da língua e registro do cotidiano. O diário dele, publicado depois, expôs desprezo e tédio que o livro não mostra, e abriu um debate sobre a autoridade do etnógrafo.",
+            "onde": "Argonautas, introdução; Introduction to Anthropology, seções 2.3 e 2.4",
+            "fazer": "Faça um quadro com os tipos de dado que Malinowski diz coletar. Para cada um, proponha um equivalente num estudo sobre uma feira livre e diga o que só o tempo longo mostraria.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Argonauts of the Western Pacific",
+                "a": "Bronislaw Malinowski",
+                "ano": 1922,
+                "url": "https://www.gutenberg.org/ebooks/55822",
+                "nota": "Livro completo em domínio público."
+              },
+              {
+                "tipo": "palestra",
+                "t": "O centenário de Argonautas do Pacífico Ocidental",
+                "a": "IFCH-Unicamp",
+                "url": "https://www.youtube.com/watch?v=K8Z4N3Zy-g0",
+                "nota": "Antropólogos discutem o livro cem anos depois."
+              }
+            ]
+          },
+          {
+            "id": "soc-antropologia-3",
+            "t": "Dádiva e reciprocidade",
+            "d": "Mauss observa que presentes criam a obrigação de dar, receber e retribuir. A troca junta interesse e generosidade, economia e aliança.",
+            "onde": "Mauss, 'Ensaio sobre a dádiva'; Introduction to Anthropology, seção 7.6",
+            "fazer": "Analise uma troca que conheça bem, como presentes de casamento ou rodada de bar. Descreva prazo, valor aceitável e punição de quem não retribui, e compare com uma compra.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Marcel Mauss e as Categorias",
+                "a": "IFCH-Unicamp",
+                "url": "https://www.youtube.com/watch?v=hirxZIJ2DvI",
+                "nota": "Aprofunda a parte teórica da obra."
+              }
+            ]
+          },
+          {
+            "id": "soc-antropologia-4",
+            "t": "Parentesco",
+            "d": "Quem conta como parente varia: descendência, aliança e residência seguem regras diferentes. Lévi-Strauss põe a troca entre grupos no centro; estudos posteriores dão mais peso ao cuidado e ao convívio.",
+            "onde": "Introduction to Anthropology, seções 11.1 a 11.4; Lévi-Strauss, cap. II",
+            "fazer": "Desenhe a família de um romance ou novela com a notação da antropologia. Depois refaça o desenho segundo quem cria, quem herda e quem manda, e compare os três."
+          },
+          {
+            "id": "soc-antropologia-5",
+            "t": "Ordem política sem Estado",
+            "d": "Há sociedades que resolvem conflitos e tomam decisões sem governo central. Linhagens, conselhos e chefes sem poder de coerção mostram que ordem e Estado são coisas distintas.",
+            "onde": "Introduction to Anthropology, seções 8.2 e 8.3",
+            "fazer": "Compare uma disputa por terra resolvida por linhagens e outra por tribunal. Use uma tabela com autoridade, prova, sanção e custo, e aponte uma vantagem e um risco de cada caminho."
+          },
+          {
+            "id": "soc-antropologia-6",
+            "t": "Crença e racionalidade",
+            "d": "Evans-Pritchard mostra que a bruxaria zande explica por que o infortúnio atingiu aquela pessoa, sem negar a causa física. O livro virou referência na discussão sobre relativismo e razão.",
+            "onde": "Bruxaria, oráculos e magia, capítulos sobre bruxaria e infortúnio e sobre o oráculo do veneno",
+            "fazer": "Reconstrua em passos o raciocínio zande diante de um oráculo que falhou. Ache um raciocínio parecido em torcedores ou investidores e diga onde a comparação deixa de servir."
+          },
+          {
+            "id": "soc-antropologia-7",
+            "t": "Ritual e passagem",
+            "d": "Rituais marcam mudanças de condição, como nascimento, casamento e morte. Van Gennep separa fases, e Turner se interessa pelo meio, em que as posições ficam suspensas.",
+            "onde": "Introduction to Anthropology, seções 13.3 e 13.4",
+            "fazer": "Assista à gravação de uma formatura ou posse e divida-a em separação, margem e agregação. Anote o que muda de nome, de roupa e de lugar em cada fase.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Victor Turner",
+                "a": "IFCH-Unicamp",
+                "url": "https://www.youtube.com/watch?v=O7y1IRBhvRQ",
+                "nota": "Aula da série sobre autores da antropologia."
+              }
+            ]
+          },
+          {
+            "id": "soc-antropologia-8",
+            "t": "Estrutura e mito",
+            "d": "Para Lévi-Strauss, o sentido do mito está nas relações entre as partes e entre versões. Críticos perguntam como saber se a oposição está no mito ou no analista.",
+            "onde": "Antropologia estrutural, cap. XI, 'A estrutura dos mitos'",
+            "fazer": "Pegue três versões de uma lenda brasileira e quebre cada uma em frases curtas. Agrupe as frases em colunas por tema, proponha uma oposição e descreva uma versão que a desmentiria.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Lévi-Strauss Atual",
+                "a": "IFCH-Unicamp",
+                "url": "https://www.youtube.com/watch?v=Um0CVKrQR4g",
+                "nota": "Discussão sobre a recepção da obra."
+              }
+            ]
+          },
+          {
+            "id": "soc-antropologia-9",
+            "t": "Cultura como texto",
+            "d": "Geertz propõe interpretar o sentido das ações, com uma descrição que separe um piscar de olhos de um tique. A objeção mais comum é que faltam critérios para decidir entre duas boas interpretações.",
+            "onde": "A interpretação das culturas, 'Uma descrição densa' e o ensaio sobre a briga de galos em Bali",
+            "fazer": "Escreva dez linhas sobre um aperto de mão numa cena de filme: primeiro só movimentos, depois com os sentidos possíveis. Indique que informação da trama decide entre eles.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Teoria na antropologia desde os anos 60",
+                "a": "Sherry B. Ortner",
+                "ano": 2011,
+                "url": "https://doi.org/10.1590/s0104-93132011000200007",
+                "nota": "Balanço publicado em inglês nos anos 1980."
+              }
+            ]
+          },
+          {
+            "id": "soc-antropologia-10",
+            "t": "Colonialismo, crítica e outros pontos de vista",
+            "d": "Parte da antropologia se fez em colônias e com apoio delas. As respostas vão da revisão da autoridade do autor ao perspectivismo, que leva a sério as teorias indígenas sobre humanos e não humanos.",
+            "onde": "Introduction to Anthropology, seção 19.2",
+            "fazer": "Leia um dos artigos indicados e escreva uma página com o argumento, um exemplo etnográfico e uma objeção. Termine com o que mudaria no seu quadro de dados do passo 2.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "O nativo relativo",
+                "a": "Eduardo Viveiros de Castro",
+                "ano": 2002,
+                "url": "https://doi.org/10.1590/s0104-93132002000100005",
+                "nota": "Texto denso sobre a relação entre antropólogo e nativo."
+              },
+              {
+                "tipo": "artigo",
+                "t": "As mulheres muçulmanas precisam realmente de salvação? Reflexões antropológicas sobre o relativismo cultural e seus Outros",
+                "a": "Lila Abu-Lughod",
+                "ano": 2012,
+                "url": "https://doi.org/10.1590/s0104-026x2012000200006",
+                "nota": "Relativismo, feminismo e intervenção militar."
+              },
+              {
+                "tipo": "artigo",
+                "t": "O \"pessimismo sentimental\" e a experiência etnográfica: por que a cultura não é um \"objeto\" em via de extinção",
+                "a": "Marshall Sahlins",
+                "ano": 1997,
+                "url": "https://doi.org/10.1590/s0104-93131997000100002",
+                "nota": "Parte 1 de um ensaio em duas partes."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLA0101",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLA0102",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLA0205",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLA0206",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hz.html#disc-hz141"
+        ]
+      },
+      {
+        "id": "soc-politica",
+        "titulo": "Fundamentos de ciência política",
+        "resumo": "Estado, regimes, eleições, partidos e o presidencialismo de coalizão, com dados para comparar países.",
+        "fontes": [
+          {
+            "t": "Introduction to Political Science",
+            "a": "Mark Carl Rom, Masaki Hidaka e Rachel Bzostek Walker (OpenStax)",
+            "tipo": "texto",
+            "url": "https://openstax.org/books/introduction-political-science/pages/1-introduction",
+            "livre": true,
+            "nota": "Livro-texto gratuito em inglês."
+          },
+          {
+            "t": "Coerção, capital e Estados europeus",
+            "a": "Charles Tilly",
+            "tipo": "livro",
+            "isbn": "9788531403521",
+            "nota": "Edusp, 1996."
+          },
+          {
+            "t": "Poliarquia: participação e oposição",
+            "a": "Robert A. Dahl",
+            "tipo": "livro",
+            "isbn": "9788531404092",
+            "nota": "Edusp, 1997."
+          },
+          {
+            "t": "Modelos de democracia",
+            "a": "Arend Lijphart",
+            "tipo": "livro",
+            "isbn": "9788520005705",
+            "nota": "Civilização Brasileira, 2003. Compara 36 democracias."
+          },
+          {
+            "t": "Ciência Política",
+            "a": "José Álvaro Moisés (Canal USP)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=6VKTCg1P3-s&list=PLAudUnJeNg4vx_JmejKagYjp9ZQ3UDJSE",
+            "livre": true,
+            "nota": "Curso gravado em nove aulas."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-politica-1",
+            "t": "Poder e política como objeto",
+            "d": "A ciência política estuda quem consegue o quê, como e por quê, com conceitos que possam ser medidos. Separar perguntas normativas de empíricas evita confundir o que se deseja com o que se observa; as normativas estão em 'Filosofia política' e 'Filosofia política contemporânea', na trilha de Filosofia.",
+            "onde": "Introduction to Political Science, seções 1.1, 1.2, 1.4 e 1.5; Moisés, aula 1",
+            "fazer": "Pegue um debate atual, como a reforma tributária. Escreva duas perguntas normativas e duas empíricas sobre ele e indique que dado responderia a cada empírica."
+          },
+          {
+            "id": "soc-politica-2",
+            "t": "Como nasceram os Estados",
+            "d": "Tilly argumenta que a guerra exigiu impostos, exércitos e burocracia, e assim produziu os Estados europeus. O caminho variou conforme a região tinha mais capital ou mais coerção.",
+            "onde": "Tilly, caps. 1 e 3",
+            "fazer": "Monte uma tabela com três trajetórias que Tilly distingue e um país europeu em cada. Depois discuta, em meia página, se a explicação serve para os Estados latino-americanos."
+          },
+          {
+            "id": "soc-politica-3",
+            "t": "Quem influencia o Estado",
+            "d": "Pluralistas veem vários grupos disputando decisões; teóricos das elites, uma minoria estável no comando; marxistas, um Estado preso aos interesses do capital. Cada tradição propõe uma prova diferente.",
+            "onde": "Introduction to Political Science, seções 8.1 e 8.2",
+            "fazer": "Escolha uma lei recente e reúna quem fez lobby, quem financiou campanhas dos relatores e o que mudou no texto. Diga qual tradição o caso apoia e qual dado faltou.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Karl Marx",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/marx/",
+                "nota": "Seção 6, sobre o Estado."
+              }
+            ]
+          },
+          {
+            "id": "soc-politica-4",
+            "t": "Democracia e poliarquia",
+            "d": "Dahl mede regimes por duas dimensões: o direito de contestar o governo e a parcela da população incluída. Índices atuais desdobram essas dimensões em dezenas de indicadores.",
+            "onde": "Poliarquia, cap. 1; Introduction to Political Science, seções 13.1 e 13.2",
+            "fazer": "No gráfico de variáveis do V-Dem, compare Brasil, Chile e México desde 1960 num índice de democracia eleitoral. Explique em três frases a maior queda de cada país.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "V-Dem: gráfico de variáveis",
+                "a": "Varieties of Democracy",
+                "url": "https://www.v-dem.net/data_analysis/VariableGraph/",
+                "nota": "Ferramenta gratuita de comparação."
+              },
+              {
+                "tipo": "texto",
+                "t": "Democracy",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/democracy/",
+                "nota": "Para a discussão normativa."
+              }
+            ]
+          },
+          {
+            "id": "soc-politica-5",
+            "t": "Presidencialismo e parlamentarismo",
+            "d": "No parlamentarismo o governo depende da maioria; no presidencialismo, executivo e legislativo têm mandatos separados. Juan Linz via risco no segundo, e pesquisas posteriores apontaram mais peso nos poderes do presidente e no sistema partidário.",
+            "onde": "Introduction to Political Science, seções 9.2 e 10.4; Lijphart, cap. 7",
+            "fazer": "Simule um impasse orçamentário nos dois sistemas, com os mesmos partidos e votos. Descreva passo a passo como cada um termina e o que acontece com o governo.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Constitutional Choices for New Democracies",
+                "a": "Arend Lijphart",
+                "ano": 1991,
+                "url": "https://doi.org/10.1353/jod.1991.0011",
+                "nota": "Argumenta a favor de parlamentarismo e representação proporcional."
+              }
+            ]
+          },
+          {
+            "id": "soc-politica-6",
+            "t": "Eleições, partidos e regras",
+            "d": "A regra eleitoral muda o número de partidos e o tipo de representação. Majoritário favorece poucos partidos e governos claros; proporcional, mais partidos e coalizões.",
+            "onde": "Lijphart, caps. 5 e 8; Introduction to Political Science, seções 8.3 e 8.5",
+            "fazer": "Distribua dez cadeiras entre quatro partidos com 42%, 28%, 18% e 12% dos votos. Faça uma vez por maioria em distritos e outra pelo método D'Hondt, e compare os resultados."
+          },
+          {
+            "id": "soc-politica-7",
+            "t": "Presidencialismo de coalizão",
+            "d": "O presidente brasileiro governa com coalizões amplas, e por muito tempo isso foi visto como receita de paralisia. Figueiredo e Limongi mostraram que os poderes de agenda do presidente e o controle dos líderes partidários sobre as bancadas dão ao Executivo alta taxa de aprovação.",
+            "onde": "Moisés, aula 8; Introduction to Political Science, seções 10.4 e 10.6",
+            "fazer": "Nos dados abertos da Câmara, escolha cinco votações nominais de um ano e calcule o quanto cada partido seguiu o líder do governo. Compare com a tese do artigo de 1998.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Bases institucionais do presidencialismo de coalizão",
+                "a": "Argelina C. Figueiredo e Fernando Limongi",
+                "ano": 1998,
+                "url": "https://doi.org/10.1590/s0102-64451998000200005",
+                "nota": "Mostra os poderes legislativos do presidente e dos líderes partidários depois de 1988."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A democracia no Brasil: presidencialismo, coalizão partidária e processo decisório",
+                "a": "Fernando Limongi",
+                "ano": 2006,
+                "url": "https://doi.org/10.1590/s0101-33002006000300002",
+                "nota": "Síntese do argumento."
+              }
+            ]
+          },
+          {
+            "id": "soc-politica-8",
+            "t": "Cultura política e ação coletiva",
+            "d": "Putnam associa o desempenho dos governos regionais italianos a redes de associação e confiança. Críticos lembram que confiança também pode ser efeito de boas instituições.",
+            "onde": "Introduction to Political Science, seções 6.2 e 6.4; Moisés, aula 2",
+            "fazer": "No ESEB ou no World Values Survey, compare a confiança no Congresso no Brasil em dois anos. Escreva uma explicação cultural e uma institucional para a mudança.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Estudo Eleitoral Brasileiro (ESEB)",
+                "a": "CESOP-Unicamp",
+                "url": "https://www.cesop.unicamp.br/por/eseb",
+                "nota": "Pesquisas pós-eleitorais desde 2002."
+              },
+              {
+                "tipo": "prática",
+                "t": "WVS Online Data Analysis",
+                "a": "World Values Survey",
+                "url": "https://www.worldvaluessurvey.org/WVSOnline.jsp",
+                "nota": "Tabulação on-line, sem baixar arquivos."
+              }
+            ]
+          },
+          {
+            "id": "soc-politica-9",
+            "t": "Políticas públicas e federalismo",
+            "d": "Políticas passam por agenda, formulação, implementação e avaliação, e em cada fase o resultado pode mudar. No Brasil, a União define regras e financia boa parte do que estados e municípios executam.",
+            "onde": "Introduction to Political Science, seção 10.7",
+            "fazer": "Siga uma política, como o Fundeb, da lei à escola. Liste quem decide, quem paga e quem executa em cada fase, e aponte onde a implementação pode se afastar da lei.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Políticas públicas: uma revisão da literatura",
+                "a": "Celina Souza",
+                "ano": 2006,
+                "url": "https://doi.org/10.1590/s1517-45222006000200003",
+                "nota": "Panorama dos modelos de análise."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Democracia e redução da desigualdade econômica no Brasil: a inclusão dos outsiders",
+                "a": "Marta Arretche",
+                "ano": 2018,
+                "url": "https://doi.org/10.17666/339613/2018",
+                "nota": "Abre no leitor de PDF do SciELO."
+              }
+            ]
+          },
+          {
+            "id": "soc-politica-10",
+            "t": "Instituições sob tensão",
+            "d": "Accountability, Estado de direito e alternância testam uma democracia mais do que a eleição isolada. A pesquisa recente compara erosões graduais em vários países, Brasil incluído.",
+            "onde": "Moisés, aulas 3, 4 e 9",
+            "fazer": "Defina três indicadores de erosão democrática. Acompanhe-os no V-Dem para o Brasil de 2010 até o último ano e redija duas páginas com o que mudou e o que ainda falta medir.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Bolsonaro and Brazil's Illiberal Backlash",
+                "a": "Wendy Hunter e Timothy J. Power",
+                "ano": 2019,
+                "url": "https://doi.org/10.1353/jod.2019.0005",
+                "nota": "Uma das leituras sobre a eleição de 2018."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLP0101",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLP0102",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLP0203",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLP0204",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hz.html#disc-hz345"
+        ]
+      },
+      {
+        "id": "soc-brasil",
+        "titulo": "Pensamento social brasileiro",
+        "resumo": "As grandes interpretações do Brasil, lidas como argumentos que se respondem e que os dados podem corrigir.",
+        "fontes": [
+          {
+            "t": "Um enigma chamado Brasil: 29 intérpretes e um país",
+            "a": "André Botelho e Lilia Moritz Schwarcz (orgs.)",
+            "tipo": "livro",
+            "isbn": "9788535915495",
+            "nota": "Companhia das Letras, 2009. Um capítulo curto por autor."
+          },
+          {
+            "t": "Casa-grande & senzala",
+            "a": "Gilberto Freyre",
+            "tipo": "livro",
+            "isbn": "9788526008694",
+            "nota": "Global."
+          },
+          {
+            "t": "Raízes do Brasil",
+            "a": "Sérgio Buarque de Holanda",
+            "tipo": "livro",
+            "isbn": "9788535925487",
+            "nota": "Companhia das Letras. O autor mudou o texto entre as edições."
+          },
+          {
+            "t": "Formação do Brasil contemporâneo",
+            "a": "Caio Prado Júnior",
+            "tipo": "livro",
+            "isbn": "9788535919622",
+            "nota": "Companhia das Letras, 2011."
+          },
+          {
+            "t": "A integração do negro na sociedade de classes, vol. 1",
+            "a": "Florestan Fernandes",
+            "tipo": "livro",
+            "isbn": "9788525045669",
+            "nota": "Globo. Há um segundo volume."
+          },
+          {
+            "t": "Formação econômica do Brasil",
+            "a": "Celso Furtado",
+            "tipo": "livro",
+            "isbn": "9788535909524",
+            "nota": "Companhia das Letras."
+          },
+          {
+            "t": "Interpretações do Brasil",
+            "a": "Instituto de Economia da Unicamp",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=htQngEmOxfI&list=PLHK-p1PtwCjxQbLOIFsTaC9NDKt3NeqEi",
+            "livre": true,
+            "nota": "Aulas sobre os principais autores deste tópico."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-brasil-1",
+            "t": "Como ler um intérprete do Brasil",
+            "d": "Esses livros misturam pesquisa, ensaio e proposta política. Para avaliá-los, vale separar a pergunta da época, a tese, o tipo de prova e o projeto de país.",
+            "onde": "Um enigma chamado Brasil, apresentação; IE-Unicamp, aula 1",
+            "fazer": "Prepare uma ficha com cinco campos: pergunta, causa principal, prova, projeto e quem fica ausente. Preencha para um autor que você já leu e guarde o modelo para os próximos passos.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Linhagens do pensamento político brasileiro",
+                "a": "Gildo Marçal Brandão",
+                "ano": 2005,
+                "url": "https://doi.org/10.1590/s0011-52582005000200001",
+                "nota": "Propõe agrupar autores por famílias de argumento."
+              }
+            ]
+          },
+          {
+            "id": "soc-brasil-2",
+            "t": "Oliveira Vianna e o Estado forte",
+            "d": "Oliveira Vianna via um país dominado por clãs e defendia um Estado capaz de criar a nação. A obra também tem teses raciais já refutadas, e influenciou a legislação trabalhista.",
+            "onde": "Um enigma chamado Brasil, capítulo sobre Oliveira Vianna; IE-Unicamp, aula 2",
+            "fazer": "Resuma o diagnóstico e o remédio de Oliveira Vianna em quatro frases. Escreva a resposta de um liberal e a de um socialista que aceitem o diagnóstico e recusem o remédio."
+          },
+          {
+            "id": "soc-brasil-3",
+            "t": "Gilberto Freyre",
+            "d": "Freyre troca a explicação racial pela cultural e descreve a casa-grande como centro da formação brasileira. É criticado por suavizar a violência da escravidão e por generalizar a partir do Nordeste açucareiro.",
+            "onde": "Casa-grande & senzala, prefácio e cap. I; Um enigma chamado Brasil, capítulo sobre Freyre; IE-Unicamp, aula 3",
+            "fazer": "Escolha duas páginas sobre senhores e escravizados. Separe numa tabela violência, intimidade e a fonte citada, e veja com 'Brasil colonial', da trilha de História, o que a pesquisa posterior corrige."
+          },
+          {
+            "id": "soc-brasil-4",
+            "t": "Sérgio Buarque de Holanda",
+            "d": "O homem cordial age pelo coração, tanto na amizade quanto no ódio, e estranha regras impessoais. A tese usa tipos ideais, e parte da crítica vê nela uma cultura fixa demais.",
+            "onde": "Raízes do Brasil, caps. 3 e 5; Um enigma chamado Brasil, capítulo sobre Sérgio Buarque; IE-Unicamp, aula 5",
+            "fazer": "Reúna três usos de 'homem cordial' na imprensa. Compare cada um com o cap. 5, diga se respeita o conceito e proponha uma explicação rival para o comportamento descrito."
+          },
+          {
+            "id": "soc-brasil-5",
+            "t": "Caio Prado Júnior",
+            "d": "O sentido da colonização era fornecer produtos ao mercado europeu, e isso organizou trabalho, terra e povoamento. Pesquisas posteriores deram mais peso ao mercado interno e às elites locais.",
+            "onde": "Formação do Brasil contemporâneo, 'Sentido da colonização' e 'Organização social'; IE-Unicamp, aula 4",
+            "fazer": "Escreva a tese em forma de cadeia causal com quatro elos. Procure em 'História econômica', da trilha de História, um achado que enfraqueça um elo e refaça a cadeia."
+          },
+          {
+            "id": "soc-brasil-6",
+            "t": "Patrimonialismo e coronelismo",
+            "d": "Faoro descreve um estamento burocrático que usa o Estado como coisa sua desde Portugal. Victor Nunes Leal explica o coronelismo de outro modo, como troca entre chefes locais fracos e um governo que depende dos votos deles.",
+            "onde": "Um enigma chamado Brasil, capítulo sobre Raymundo Faoro",
+            "fazer": "Com o artigo, defina mandonismo, coronelismo e clientelismo em uma frase cada. Classifique quatro situações políticas, duas antigas e duas recentes, e justifique as que parecem caber em duas categorias.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Mandonismo, coronelismo, clientelismo: uma discussão conceitual",
+                "a": "José Murilo de Carvalho",
+                "ano": 1997,
+                "url": "https://doi.org/10.1590/s0011-52581997000200003",
+                "nota": "Separa três termos usados como sinônimos."
+              }
+            ]
+          },
+          {
+            "id": "soc-brasil-7",
+            "t": "Celso Furtado",
+            "d": "Furtado liga desigualdade, mercado interno e subdesenvolvimento, e conta como a crise de 1929 deslocou a economia para dentro. Economistas liberais contestam o peso que ele dá à industrialização dirigida.",
+            "onde": "Formação econômica do Brasil, caps. 30 a 33; IE-Unicamp, aula 7, 'Furtado'",
+            "fazer": "Desenhe o circuito pelo qual a defesa do café sustentou a renda depois de 1929. Marque que número o autor apresenta em cada seta e onde ele apenas supõe.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Formação econômica do Brasil, cinquenta anos depois",
+                "a": "Alexandre de Freitas Barbosa",
+                "ano": 2010,
+                "url": "https://doi.org/10.11606/issn.2316-901x.v0i50p145-162",
+                "nota": "O texto completo está no PDF."
+              }
+            ]
+          },
+          {
+            "id": "soc-brasil-8",
+            "t": "Florestan Fernandes",
+            "d": "Florestan mostra que a abolição deixou a população negra em desvantagem na ordem competitiva e contesta a imagem de democracia racial. Hasenbalg respondeu que a discriminação atual pesa tanto quanto a herança da escravidão.",
+            "onde": "A integração do negro, vol. 1, cap. 1; Um enigma chamado Brasil, capítulo sobre Florestan; IE-Unicamp, aula 6",
+            "fazer": "Escreva uma previsão para a desigualdade racial em 2025 se a causa for só a herança e outra se for a discriminação presente. Guarde as duas para testar no tópico 'Raça e relações raciais'.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Atitudes raciais de pretos e mulatos em São Paulo",
+                "a": "Tânia Mara Campos de Almeida",
+                "ano": 2011,
+                "url": "https://doi.org/10.1590/s0104-83332011000100018",
+                "nota": "Resenha do estudo de Virgínia Leone Bicudo, escrito em 1945."
+              }
+            ]
+          },
+          {
+            "id": "soc-brasil-9",
+            "t": "Dependência e teoria vinda da periferia",
+            "d": "Cardoso e Faletto argumentam que dependência externa e classes internas formam um mesmo arranjo, com resultados diferentes em cada país. Guerreiro Ramos já cobrava uma sociologia que não importasse problemas prontos.",
+            "onde": "Um enigma chamado Brasil, capítulo sobre Fernando Henrique Cardoso",
+            "fazer": "Escolha um conceito europeu ou americano usado para falar do Brasil. Aplique a ele a redução sociológica descrita no artigo e proponha uma versão adaptada, com um caso que a teste.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Guerreiro Ramos, a redução sociológica e o imaginário pós-colonial",
+                "a": "Fernando de Barros Filgueiras",
+                "ano": 2012,
+                "url": "https://doi.org/10.9771/ccrh.v25i65.19234",
+                "nota": "Apresenta o conceito e o compara com a crítica pós-colonial."
+              }
+            ]
+          },
+          {
+            "id": "soc-brasil-10",
+            "t": "O cânone revisto",
+            "d": "A lista usual tem poucas mulheres e poucos autores negros e indígenas. Incluir Lélia Gonzalez, Virgínia Bicudo e Guerreiro Ramos muda as perguntas, além dos nomes.",
+            "onde": "IE-Unicamp, aula 8, 'Balanços'; Um enigma chamado Brasil, sumário",
+            "fazer": "Reúna suas fichas e escreva três páginas sobre uma pergunta, como 'por que a desigualdade persiste?'. Use três intérpretes, um dado atual e uma pessoa que faltava no cânone.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Lélia Gonzalez: intérprete da formação social do Brasil",
+                "a": "Maria Fernanda Novo",
+                "ano": 2023,
+                "url": "https://doi.org/10.11606/issn.2318-8863.discurso.2023.213914",
+                "nota": "Publicado na revista Discurso, da USP."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hz.html#disc-hz555",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0512",
+          "https://cdl-static.s3-sa-east-1.amazonaws.com/trechos/9788535915495.pdf"
+        ]
+      },
+      {
+        "id": "soc-classes",
+        "titulo": "Estratificação, desigualdade e mobilidade",
+        "resumo": "Como se mede a desigualdade, que esquemas de classe existem e quanto a origem pesa no destino, com dados brasileiros.",
+        "fontes": [
+          {
+            "t": "Análise de classe: abordagens",
+            "a": "Erik Olin Wright (org.)",
+            "tipo": "livro",
+            "isbn": "9788532658692",
+            "nota": "Vozes, 2015. Um capítulo por tradição, cada um escrito por um defensor."
+          },
+          {
+            "t": "Os ricos e os pobres: o Brasil e a desigualdade",
+            "a": "Marcelo Medeiros",
+            "tipo": "livro",
+            "isbn": "9788535935646",
+            "nota": "Companhia das Letras, 2023. Capítulos curtos e com dados."
+          },
+          {
+            "t": "Uma história de desigualdade: a concentração de renda entre os ricos no Brasil, 1926-2013",
+            "a": "Pedro H. G. Ferreira de Souza",
+            "tipo": "livro",
+            "isbn": "9788584041732",
+            "nota": "Hucitec e Anpocs, 2018."
+          },
+          {
+            "t": "Introduction to Sociology 3e",
+            "a": "Tonja R. Conerly, Kathleen Holmes e Asha Lal Tamang (OpenStax)",
+            "tipo": "texto",
+            "url": "https://openstax.org/books/introduction-sociology-3e/pages/9-introduction",
+            "livre": true,
+            "nota": "Cap. 9, sobre estratificação."
+          },
+          {
+            "t": "Mobilidade e estrutura de classes no Brasil contemporâneo",
+            "a": "Carlos Antonio Costa Ribeiro (FE-Unicamp)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=fKXv1Pa3FFI",
+            "livre": true,
+            "nota": "Palestra de pouco mais de duas horas."
+          },
+          {
+            "t": "A distribuição de renda nos anos 2010: uma década perdida para desigualdade e pobreza",
+            "a": "Rogério J. Barbosa, Pedro H. G. Ferreira de Souza e Sergei Soares (Ipea)",
+            "tipo": "texto",
+            "url": "https://doi.org/10.38116/td2610",
+            "livre": true,
+            "nota": "Texto para Discussão 2610, de 2020."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-classes-1",
+            "t": "Desigualdade de quê",
+            "d": "Renda, riqueza, educação e prestígio não se distribuem do mesmo jeito. Também é diferente falar de desigualdade de resultados e de oportunidades.",
+            "onde": "Introduction to Sociology, seções 9.1 e 9.2; Medeiros, parte 'Desigual'",
+            "fazer": "Liste dez bens, como diploma, casa própria e contatos, e diga como medir cada um. Separe os que passam de pais para filhos por herança direta dos que passam por outros caminhos."
+          },
+          {
+            "id": "soc-classes-2",
+            "t": "Medir renda e concentração",
+            "d": "Pesquisas domiciliares captam mal os mais ricos, e dados do imposto de renda corrigem parte disso. No Brasil, a fatia do 1% mais rico muda bastante conforme a fonte.",
+            "onde": "Medeiros, 'A desigualdade está concentrada no topo' e 'Quem é rico?'; Souza, primeira parte",
+            "fazer": "Com a tabela 7531, calcule a razão entre a renda dos 10% mais ricos e dos 40% mais pobres em 2012 e no último ano. Explique por que essa medida pode subestimar o topo.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Tabela 7531: rendimento por classes de percentual",
+                "a": "IBGE, SIDRA",
+                "url": "https://sidra.ibge.gov.br/tabela/7531",
+                "nota": "PNAD Contínua anual."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Os ricos e a desigualdade de renda no Brasil",
+                "a": "Pedro Ferreira de Souza (Cebrap)",
+                "url": "https://www.youtube.com/watch?v=Iep14WSs958",
+                "nota": "Seminário de 2019."
+              }
+            ]
+          },
+          {
+            "id": "soc-classes-3",
+            "t": "A década de 2010 e o presente",
+            "d": "Depois de cair nos anos 2000, a desigualdade de renda subiu com a recessão de 2015 e 2016 e oscilou com a pandemia. O Gini da renda domiciliar per capita foi de 0,543 em 2019 para 0,504 em 2024 e 0,511 em 2025.",
+            "onde": "Barbosa, Souza e Soares, texto inteiro",
+            "fazer": "Faça o gráfico do Gini de 2012 a 2025 com a tabela 7435 e marque recessão, auxílio emergencial e mudanças no salário mínimo. Diga que dado separaria o efeito de cada um.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Tabela 7435: índice de Gini do rendimento domiciliar per capita",
+                "a": "IBGE, SIDRA",
+                "url": "https://sidra.ibge.gov.br/tabela/7435",
+                "nota": "Série anual da PNAD Contínua."
+              },
+              {
+                "tipo": "texto",
+                "t": "Síntese de Indicadores Sociais 2025",
+                "a": "IBGE",
+                "ano": 2025,
+                "url": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102240.pdf",
+                "nota": "Capítulo sobre padrão de vida e distribuição de rendimentos."
+              }
+            ]
+          },
+          {
+            "id": "soc-classes-4",
+            "t": "A desigualdade é funcional?",
+            "d": "Davis e Moore disseram que posições importantes precisam pagar mais para atrair os mais capazes. Tumin respondeu que a desigualdade também restringe quem pode competir.",
+            "onde": "Introduction to Sociology, seção 9.4",
+            "fazer": "Escolha três ocupações e compare importância social, escassez de pessoas qualificadas e salário médio. Diga quais casos favorecem Davis e Moore e quais favorecem Tumin.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Some Principles of Stratification",
+                "a": "Kingsley Davis e Wilbert E. Moore",
+                "ano": 1945,
+                "url": "https://doi.org/10.2307/2085643",
+                "nota": "A tese funcionalista."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Some Principles of Stratification: A Critical Analysis",
+                "a": "Melvin M. Tumin",
+                "ano": 1953,
+                "url": "https://doi.org/10.2307/2087551",
+                "nota": "A crítica."
+              }
+            ]
+          },
+          {
+            "id": "soc-classes-5",
+            "t": "Esquemas de classe",
+            "d": "Neomarxistas definem classe por exploração e controle; neoweberianos, por relação de emprego e chances de vida; Bourdieu, por capitais. Cada esquema serve a perguntas diferentes.",
+            "onde": "Wright (org.), caps. 1, 2 e 4",
+            "fazer": "Classifique dez ocupações nos esquemas de Wright e de Erikson-Goldthorpe. Marque as discordâncias e diga qual esquema prevê melhor a renda e qual prevê melhor o voto, com a razão."
+          },
+          {
+            "id": "soc-classes-6",
+            "t": "Classe média, identidade e consumo",
+            "d": "A 'nova classe média' dos anos 2000 foi definida por faixas de renda, e sociólogos discutiram se aquilo era classe. As pessoas também se classificam, e a autoclassificação nem sempre bate com a renda.",
+            "onde": "Medeiros, 'Os nomes das classes importam' e 'Classes: refinar no topo é melhor'",
+            "fazer": "Compare três definições de classe média com faixas em reais. Aplique-as à distribuição da tabela 7531 e diga quantos brasileiros caberiam em cada definição.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Quem é classe média no Brasil? Um estudo sobre identidades de classe",
+                "a": "André Salata",
+                "ano": 2015,
+                "url": "https://doi.org/10.1590/00115258201540",
+                "nota": "Usa pesquisa de opinião sobre autoclassificação."
+              }
+            ]
+          },
+          {
+            "id": "soc-classes-7",
+            "t": "Mobilidade social",
+            "d": "Mobilidade absoluta conta quantos mudaram de classe; a relativa compara as chances de filhos de origens diferentes. No Brasil, houve muita mobilidade estrutural com a urbanização, e a fluidez relativa mudou menos.",
+            "onde": "Costa Ribeiro, palestra; Introduction to Sociology, seção 9.2",
+            "fazer": "Monte uma tabela de mobilidade fictícia de três classes com 300 pessoas. Calcule mobilidade total, ascendente e uma razão de chances, e explique a diferença em palavras simples.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Quatro décadas de mobilidade social no Brasil",
+                "a": "Carlos Antonio Costa Ribeiro",
+                "ano": 2012,
+                "url": "https://doi.org/10.1590/s0011-52582012000300003",
+                "nota": "Dados de 1973 a 2008."
+              },
+              {
+                "tipo": "aula",
+                "t": "Sociologia: mobilidade social",
+                "a": "UNIVESP",
+                "url": "https://www.youtube.com/watch?v=gBES2jhoqBI",
+                "nota": "Revisão curta em português."
+              }
+            ]
+          },
+          {
+            "id": "soc-classes-8",
+            "t": "Educação: equalizadora ou reprodutora",
+            "d": "A escolaridade explica boa parte da renda, e a origem social explica boa parte da escolaridade. A expansão do ensino superior abriu acesso, mas cursos e instituições continuam estratificados.",
+            "onde": "Medeiros, 'Ensino médio é pouco para a desigualdade' e 'Educação é investimento de longo prazo'",
+            "fazer": "Na tabela 7137, compare a proporção de estudantes de 18 a 24 anos por cor ou raça em 2016 e no último ano. Liste duas explicações para a mudança e o dado que as separaria.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Estratificação horizontal da educação superior no Brasil",
+                "a": "Flavio Carvalhaes e Carlos Antonio Costa Ribeiro",
+                "ano": 2019,
+                "url": "https://doi.org/10.11606/0103-2070.ts.2019.135035",
+                "nota": "Classe, gênero e raça na escolha de cursos."
+              },
+              {
+                "tipo": "prática",
+                "t": "Tabela 7137: estudantes por cor ou raça e grupo de idade",
+                "a": "IBGE, SIDRA",
+                "url": "https://sidra.ibge.gov.br/tabela/7137",
+                "nota": "PNAD Contínua anual."
+              }
+            ]
+          },
+          {
+            "id": "soc-classes-9",
+            "t": "Lugar de origem e oportunidade",
+            "d": "Pesquisas com dados administrativos nos Estados Unidos mostraram que a chance de subir varia muito por bairro e que mudar cedo de bairro altera a renda adulta. Esses dados ainda são raros no Brasil.",
+            "onde": "Introduction to Sociology, seções 9.2 e 9.3",
+            "fazer": "No Opportunity Atlas, compare dois condados vizinhos para filhos de famílias de renda baixa. Liste as características que acompanham a diferença e explique por que nenhuma prova a causa sozinha.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "The Opportunity Atlas",
+                "a": "Opportunity Insights",
+                "url": "https://www.opportunityatlas.org/",
+                "nota": "Mapa interativo dos Estados Unidos."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Where is the Land of Opportunity? The Geography of Intergenerational Mobility in the United States",
+                "a": "Raj Chetty, Nathaniel Hendren, Patrick Kline e Emmanuel Saez",
+                "ano": 2014,
+                "url": "https://doi.org/10.1093/qje/qju022",
+                "nota": "Artigo de base do atlas."
+              }
+            ]
+          },
+          {
+            "id": "soc-classes-10",
+            "t": "Explicações em disputa",
+            "d": "Para uns, a desigualdade vem sobretudo do mercado de trabalho e da educação; para outros, da tributação, da herança e das instituições. Esses diagnósticos levam a políticas muito diferentes.",
+            "onde": "Medeiros, 'Um problema político'; Wright (org.), conclusão",
+            "fazer": "Escreva três páginas sobre uma política, como taxar heranças ou ampliar creches. Apresente o melhor argumento a favor e contra, com um dado público para cada, e diga o que mudaria sua posição.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Trajetória das desigualdades no Brasil",
+                "a": "Marta Arretche (FecomercioSP)",
+                "url": "https://www.youtube.com/watch?v=s715x5VxQTo",
+                "nota": "Resumo da pesquisa do CEM sobre cinquenta anos."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0611",
+          "https://sociology.berkeley.edu/major-requirements",
+          "https://www.lse.ac.uk/resources/calendar2027-2028/programmeRegulations/undergraduate/2025/BScSociology.htm"
+        ]
+      },
+      {
+        "id": "soc-raca",
+        "titulo": "Raça e relações raciais",
+        "resumo": "Raça como categoria social, as medidas da desigualdade racial no Brasil e as explicações que disputam esses números.",
+        "fontes": [
+          {
+            "t": "Classes, raças e democracia",
+            "a": "Antônio Sérgio Alfredo Guimarães",
+            "tipo": "livro",
+            "isbn": "9788573262322",
+            "nota": "Editora 34, 2002."
+          },
+          {
+            "t": "Preconceito de marca: as relações raciais em Itapetininga",
+            "a": "Oracy Nogueira",
+            "tipo": "livro",
+            "isbn": "9788531404405",
+            "nota": "Edusp, 1998."
+          },
+          {
+            "t": "Por um feminismo afro-latino-americano",
+            "a": "Lélia Gonzalez",
+            "tipo": "livro",
+            "isbn": "9788537818893",
+            "nota": "Zahar, 2020. Ensaios e intervenções organizados por Flavia Rios e Márcia Lima."
+          },
+          {
+            "t": "Racismo estrutural",
+            "a": "Silvio Almeida",
+            "tipo": "livro",
+            "isbn": "9788598349749",
+            "nota": "Pólen, 2019, coleção Feminismos Plurais."
+          },
+          {
+            "t": "As almas do povo negro",
+            "a": "W. E. B. Du Bois",
+            "tipo": "livro",
+            "isbn": "9786586691320",
+            "nota": "Veneta, 2021. O original em inglês é gratuito no Gutenberg."
+          },
+          {
+            "t": "Introduction to Sociology 3e",
+            "a": "Tonja R. Conerly, Kathleen Holmes e Asha Lal Tamang (OpenStax)",
+            "tipo": "texto",
+            "url": "https://openstax.org/books/introduction-sociology-3e/pages/11-introduction",
+            "livre": true,
+            "nota": "Cap. 11, sobre raça e etnia, com exemplos dos Estados Unidos."
+          },
+          {
+            "t": "Sociologia: significado social de raça e etnia",
+            "a": "UNIVESP",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=hLjqQuITEUo",
+            "livre": true,
+            "nota": "Seguida de 'Perspectivas Teóricas: Raça e Etnia'."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-raca-1",
+            "t": "Raça como categoria social",
+            "d": "A genética não sustenta a divisão da humanidade em raças distintas. A classificação racial continua a orientar tratamento, oportunidades e identidades, e por isso a sociologia a estuda.",
+            "onde": "Introduction to Sociology, seções 11.1 e 11.2; UNIVESP, 'Significado Social de Raça e Etnia'",
+            "fazer": "Leia o artigo de Guimarães e resuma em dez linhas por que ele mantém o conceito na análise. Depois escreva a objeção de quem prefere falar só em cor e a resposta do texto.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Como trabalhar com \"raça\" em sociologia",
+                "a": "Antônio Sérgio Alfredo Guimarães",
+                "ano": 2003,
+                "url": "https://doi.org/10.1590/s1517-97022003000100008",
+                "nota": "Defende o uso analítico do conceito."
+              },
+              {
+                "tipo": "texto",
+                "t": "Race",
+                "a": "Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/race/",
+                "nota": "Seção 2, sobre se raças existem."
+              }
+            ]
+          },
+          {
+            "id": "soc-raca-2",
+            "t": "Du Bois e a linha de cor",
+            "d": "Em 1903, Du Bois descreveu a dupla consciência de quem se vê pelos olhos de uma sociedade que o despreza. Ele também fez pesquisa empírica sobre a população negra americana.",
+            "onde": "As almas do povo negro, caps. 1 e 9",
+            "fazer": "Separe no cap. 1 as passagens de experiência pessoal, de argumento e de dado. Diga que pesquisa atual poderia testar uma das afirmações de Du Bois sobre trabalho ou escola.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Souls of Black Folk",
+                "a": "W. E. B. Du Bois",
+                "ano": 1903,
+                "url": "https://www.gutenberg.org/ebooks/408",
+                "nota": "Original em domínio público."
+              }
+            ]
+          },
+          {
+            "id": "soc-raca-3",
+            "t": "Medir cor ou raça no Brasil",
+            "d": "O IBGE usa autodeclaração em cinco categorias. No Censo de 2022, 45,3% se declararam pardos, 43,5% brancos, 10,2% pretos, 0,6% indígenas e 0,4% amarelos. Em 2010, os brancos eram o maior grupo.",
+            "onde": "Introduction to Sociology, seção 11.1; artigo de Muniz indicado abaixo",
+            "fazer": "Com a tabela 9605, calcule a variação de cada grupo entre 2010 e 2022. Escreva duas explicações para o crescimento de pretos e pardos, uma demográfica e outra de mudança na autodeclaração.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Tabela 9605: população residente por cor ou raça",
+                "a": "IBGE, SIDRA",
+                "url": "https://sidra.ibge.gov.br/tabela/9605",
+                "nota": "Censos de 2010 e 2022."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Preto no branco? Mensuração, relevância e concordância classificatória no país da incerteza racial",
+                "a": "Jerônimo O. Muniz",
+                "ano": 2012,
+                "url": "https://doi.org/10.1590/s0011-52582012000100007",
+                "nota": "Compara classificações feitas pela pessoa e por outros."
+              }
+            ]
+          },
+          {
+            "id": "soc-raca-4",
+            "t": "Marca e origem",
+            "d": "Nogueira contrastou o preconceito de marca brasileiro, ligado à aparência, com o de origem americano, ligado à ascendência. A distinção explica por que a mesma pessoa pode ser classificada de modos diferentes conforme a situação.",
+            "onde": "Nogueira, artigo de 1954 republicado em 2007; Preconceito de marca, para o estudo de caso em Itapetininga",
+            "fazer": "Monte uma tabela com seis critérios do artigo, como definição de membro e efeito da mistura. Teste cada critério com um caso brasileiro atual e marque onde a distinção funciona mal.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Preconceito racial de marca e preconceito racial de origem: sugestão de um quadro de referência para a interpretação do material sobre relações raciais no Brasil",
+                "a": "Oracy Nogueira",
+                "ano": 2007,
+                "url": "https://doi.org/10.1590/s0103-20702007000100015",
+                "nota": "Texto de 1954 republicado na Tempo Social."
+              }
+            ]
+          },
+          {
+            "id": "soc-raca-5",
+            "t": "O mito da democracia racial e o projeto Unesco",
+            "d": "Nos anos 1950 a Unesco financiou pesquisas esperando um caso de harmonia racial. Os estudos encontraram discriminação, sobretudo em São Paulo, e abriram a crítica sistemática ao mito.",
+            "onde": "Guimarães, Classes, raças e democracia, capítulo 'Democracia racial: o ideal, o pacto e o mito'",
+            "fazer": "Leia o artigo de Maio e faça uma linha do tempo do projeto com cidades, pesquisadores e conclusões. Indique que conclusões confirmaram e quais contrariaram a expectativa inicial.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "O Projeto Unesco e a agenda das ciências sociais no Brasil dos anos 40 e 50",
+                "a": "Marcos Chor Maio",
+                "ano": 1999,
+                "url": "https://doi.org/10.1590/s0102-69091999000300009",
+                "nota": "História do projeto."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Entrevista com Antônio Sérgio Guimarães",
+                "a": "CPDOC/FGV",
+                "url": "https://www.youtube.com/watch?v=rL0UgQFKgSw",
+                "nota": "Trajetória de pesquisa do autor."
+              }
+            ]
+          },
+          {
+            "id": "soc-raca-6",
+            "t": "Desigualdades no trabalho e na renda",
+            "d": "No 3º trimestre de 2026, o rendimento médio do trabalho era de R$ 4.695 para brancos, R$ 2.765 para pretos e R$ 2.892 para pardos. A desocupação foi de 4,2%, 6,2% e 5,8%, e a informalidade de 32,2%, 39,6% e 42,0%.",
+            "onde": "Introduction to Sociology, seção 11.3; UNIVESP, 'Perspectivas Teóricas: Raça e Etnia'",
+            "fazer": "Monte a série desde 2012 com as tabelas 6405 e 6402. Compare a razão de rendimentos entre pretos e brancos no começo e no fim e diga se a distância caiu, subiu ou ficou estável.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Tabela 6405: rendimento médio do trabalho por cor ou raça",
+                "a": "IBGE, SIDRA",
+                "url": "https://sidra.ibge.gov.br/tabela/6405",
+                "nota": "PNAD Contínua trimestral."
+              },
+              {
+                "tipo": "texto",
+                "t": "Retrato das Desigualdades de Gênero e Raça",
+                "a": "Ipea",
+                "url": "https://www.ipea.gov.br/retrato/",
+                "nota": "Séries organizadas por tema."
+              }
+            ]
+          },
+          {
+            "id": "soc-raca-7",
+            "t": "Herança ou discriminação presente",
+            "d": "Florestan atribuiu a desvantagem negra sobretudo ao legado da escravidão. Hasenbalg e Valle Silva mostraram que pretos e pardos de mesma origem e escolaridade ainda ganham e ascendem menos, e passaram a falar de discriminação atual.",
+            "onde": "Guimarães, Classes, raças e democracia, capítulos 'Classe como condição e identidade' e 'Raça e pobreza no Brasil'",
+            "fazer": "Volte às duas previsões que escreveu no tópico 'Pensamento social brasileiro'. Compare com os resultados de Costa Ribeiro e diga qual previsão os dados favorecem e com que ressalva.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Classe, raça e mobilidade social no Brasil",
+                "a": "Carlos Antonio Costa Ribeiro",
+                "ano": 2006,
+                "url": "https://doi.org/10.1590/s0011-52582006000400006",
+                "nota": "Compara efeitos de classe e de cor."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A obra de Carlos Hasenbalg e sua importância para os estudos das relações das desigualdades raciais no Brasil",
+                "a": "Angela Figueiredo",
+                "ano": 2015,
+                "url": "https://doi.org/10.1590/s0102-69922015000100002",
+                "nota": "Panorama da obra."
+              }
+            ]
+          },
+          {
+            "id": "soc-raca-8",
+            "t": "Medir a discriminação",
+            "d": "Experimentos de currículo mandam candidaturas iguais com nomes ou fotos diferentes e comparam as respostas. Decomposições de salário mostram quanto da diferença a escolaridade e a experiência não explicam, sem provar por si só a causa do resto.",
+            "onde": "Introduction to Sociology, seção 11.3",
+            "fazer": "Desenhe um experimento de currículo para estágios no Brasil: perfis, sinal de raça, variável medida e cuidados éticos. Use só currículos fictícios e explique o que o resultado não poderia mostrar.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Are Emily and Greg More Employable than Lakisha and Jamal?",
+                "a": "Marianne Bertrand e Sendhil Mullainathan",
+                "ano": 2003,
+                "url": "https://doi.org/10.3386/w9873",
+                "nota": "Experimento com nomes em currículos."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Mark of a Criminal Record",
+                "a": "Devah Pager",
+                "ano": 2003,
+                "url": "https://doi.org/10.1086/374403",
+                "nota": "Cruza raça e antecedentes criminais."
+              }
+            ]
+          },
+          {
+            "id": "soc-raca-9",
+            "t": "Racismo estrutural e seus críticos",
+            "d": "Almeida trata o racismo como parte do funcionamento normal da economia, do direito e da política. Outros autores preferem separar mecanismos e medir cada um, para não explicar tudo com o mesmo conceito.",
+            "onde": "Racismo estrutural, caps. 1 e 5; Gonzalez, 'Racismo e sexismo na cultura brasileira'",
+            "fazer": "Escolha uma desigualdade, como a entrada no ensino superior. Liste três mecanismos concretos que a produziriam, diga como medir cada um e qual Almeida e um crítico tratariam de modo diferente.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Racismo no Brasil: de hipótese a premissa, sem passar por objeto",
+                "a": "Luiz Augusto Campos",
+                "ano": 2024,
+                "url": "https://doi.org/10.11606/0103-2070.ts.2024.222555",
+                "nota": "Discute o uso atual do conceito."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Understanding Latin American Beliefs about Racial Inequality",
+                "a": "Edward Telles e Stanley Bailey",
+                "ano": 2013,
+                "url": "https://doi.org/10.1086/670268",
+                "nota": "Opinião pública sobre as causas da desigualdade."
+              }
+            ]
+          },
+          {
+            "id": "soc-raca-10",
+            "t": "Ação afirmativa e avaliação",
+            "d": "A Lei 12.711, de 2012, reservou vagas nas universidades federais para estudantes de escola pública, com subcotas por renda e cor. A lei 14.723, de 2023, revisou o programa e manteve a avaliação periódica.",
+            "onde": "Gonzalez, 'A categoria político-cultural de amefricanidade' e 'Por um feminismo afro-latino-americano'",
+            "fazer": "Leia as duas leis e escreva um plano de avaliação da política: pergunta, dados, comparação e possíveis efeitos indesejados. Inclua o argumento mais forte de quem defende e de quem critica as cotas raciais.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Lei 12.711, de 29 de agosto de 2012",
+                "a": "Presidência da República",
+                "ano": 2012,
+                "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12711.htm",
+                "nota": "Texto original da lei de cotas."
+              },
+              {
+                "tipo": "texto",
+                "t": "Lei 14.723, de 13 de novembro de 2023",
+                "a": "Presidência da República",
+                "ano": 2023,
+                "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14723.htm",
+                "nota": "Revisão do programa."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Lélia Gonzalez e seu lugar na antropologia brasileira",
+                "a": "IFCH-Unicamp",
+                "url": "https://www.youtube.com/watch?v=CfYuz2FY03A",
+                "nota": "Situa a autora no debate acadêmico."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0658",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0654",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0665",
+          "https://www.lse.ac.uk/resources/calendar2027-2028/programmeRegulations/undergraduate/2025/BScSociology.htm"
+        ]
+      },
+      {
+        "id": "soc-genero",
+        "titulo": "Gênero, família e sexualidade",
+        "resumo": "Gênero como relação social: trabalho, cuidado, família, renda, sexualidade e política, com dados brasileiros.",
+        "fontes": [
+          {
+            "t": "Gênero: uma perspectiva global",
+            "a": "Raewyn Connell e Rebecca Pearse",
+            "tipo": "livro",
+            "isbn": "9788584440634",
+            "nota": "nVersos, 2015. Oito capítulos, com pesquisas de vários continentes."
+          },
+          {
+            "t": "O segundo sexo",
+            "a": "Simone de Beauvoir",
+            "tipo": "livro",
+            "isbn": "9788520922835",
+            "nota": "Nova Fronteira."
+          },
+          {
+            "t": "Gênero e desigualdades: limites da democracia no Brasil",
+            "a": "Flávia Biroli",
+            "tipo": "livro",
+            "isbn": "9788575596159",
+            "nota": "Boitempo, 2018."
+          },
+          {
+            "t": "Mulheres, raça e classe",
+            "a": "Angela Davis",
+            "tipo": "livro",
+            "isbn": "9788575595039",
+            "nota": "Boitempo, 2016."
+          },
+          {
+            "t": "Career and Family: Women's Century-Long Journey toward Equity",
+            "a": "Claudia Goldin",
+            "tipo": "livro",
+            "isbn": "9780691201788",
+            "nota": "Princeton University Press, 2021. Em inglês."
+          },
+          {
+            "t": "Feminismo e democracia",
+            "a": "Flávia Biroli (TV Boitempo)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=EWM3X-BMbQg&list=PLHiE8QPap5vT0HvgaxKK2xfu1CXEup-sj",
+            "livre": true,
+            "nota": "Curso em cinco aulas."
+          },
+          {
+            "t": "Introduction to Sociology 3e",
+            "a": "Tonja R. Conerly, Kathleen Holmes e Asha Lal Tamang (OpenStax)",
+            "tipo": "texto",
+            "url": "https://openstax.org/books/introduction-sociology-3e/pages/12-introduction",
+            "livre": true,
+            "nota": "Caps. 12, sobre gênero e sexualidade, e 14, sobre família."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-genero-1",
+            "t": "Sexo, gênero e o que é aprendido",
+            "d": "Beauvoir escreveu que ninguém nasce mulher, e a frase abriu o estudo do gênero como coisa aprendida e imposta. O debate atual discute como corpo e sociedade se combinam.",
+            "onde": "O segundo sexo, início de 'A experiência vivida', capítulo 'Infância'; Connell e Pearse, cap. 1; Introduction to Sociology, seção 12.1",
+            "fazer": "Reúna dez brinquedos de um catálogo on-line e registre cor, embalagem e verbo da descrição. Compare as seções 'meninos' e 'meninas' e diga o que Beauvoir e uma crítica biológica diriam do resultado."
+          },
+          {
+            "id": "soc-genero-2",
+            "t": "Gênero como estrutura de relações",
+            "d": "Connell e Pearse descrevem quatro dimensões: produção, poder, emoção e símbolos. Isso permite estudar homens e mulheres na mesma análise e comparar sociedades.",
+            "onde": "Connell e Pearse, caps. 2 e 5",
+            "fazer": "Aplique as quatro dimensões a uma escola que conheça, com um exemplo observável para cada. Indique qual seria mais fácil medir com dados públicos e qual pediria trabalho de campo."
+          },
+          {
+            "id": "soc-genero-3",
+            "t": "Divisão sexual do trabalho e cuidado",
+            "d": "Em 2022, mulheres dedicaram em média 21,3 horas semanais a afazeres domésticos e cuidado, e homens 11,7, segundo a PNAD Contínua. A diferença existe em todas as faixas de renda e cor.",
+            "onde": "Biroli, Gênero e desigualdades, caps. 1, 'Divisão sexual do trabalho', e 2, 'Cuidado e responsabilidades'; TV Boitempo, aulas 1 e 3",
+            "fazer": "Com a tabela 7015, faça a série de 2016 a 2022 por sexo. Depois use a 9379 para comparar mulheres brancas e pretas, e escreva três explicações que a tabela não consegue separar.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Tabela 7015: horas em afazeres domésticos e cuidado, por sexo",
+                "a": "IBGE, SIDRA",
+                "url": "https://sidra.ibge.gov.br/tabela/7015",
+                "nota": "PNAD Contínua, outras formas de trabalho."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Novas configurações da divisão sexual do trabalho",
+                "a": "Helena Hirata e Danièle Kergoat",
+                "ano": 2007,
+                "url": "https://doi.org/10.1590/s0100-15742007000300005",
+                "nota": "Conceitos de base."
+              }
+            ]
+          },
+          {
+            "id": "soc-genero-4",
+            "t": "Família: formas e mudanças",
+            "d": "Casamento, filiação e coabitação mudaram muito no último século, assim como as leis que os regulam. Funcionalistas, feministas e demógrafos explicam essas mudanças por caminhos diferentes.",
+            "onde": "Introduction to Sociology, seções 14.1 e 14.2; TV Boitempo, aula 2",
+            "fazer": "Faça uma linha do tempo das regras de família no Brasil com o Código Civil de 1916, a Lei do Divórcio de 1977, a Constituição de 1988 e o Código de 2002. Ao lado, anote o que cada mudança atingiu.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Políticas e práticas de conciliação entre família e trabalho no Brasil",
+                "a": "Bila Sorj, Adriana Fontes e Danielle Carusi Machado",
+                "ano": 2007,
+                "url": "https://doi.org/10.1590/s0100-15742007000300004",
+                "nota": "Com dados da PNAD."
+              }
+            ]
+          },
+          {
+            "id": "soc-genero-5",
+            "t": "A diferença de rendimentos",
+            "d": "No 3º trimestre de 2026, mulheres ocupadas recebiam em média R$ 3.197 e homens R$ 4.038, cerca de 79%. Goldin mostra que boa parte da diferença atual surge depois do primeiro filho e se concentra em empregos que pagam muito pela disponibilidade total.",
+            "onde": "Goldin, caps. 1, 8 e 9",
+            "fazer": "Com a tabela 5436, compare a razão de rendimentos por sexo desde 2012. Liste quatro explicações (escolaridade, ocupação, horas e discriminação) e diga que dado separaria cada uma.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Tabela 5436: rendimento médio do trabalho por sexo",
+                "a": "IBGE, SIDRA",
+                "url": "https://sidra.ibge.gov.br/tabela/5436",
+                "nota": "PNAD Contínua trimestral."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Children and Gender Inequality: Evidence from Denmark",
+                "a": "Henrik Kleven, Camille Landais e Jakob Egholm Søgaard",
+                "ano": 2018,
+                "url": "https://doi.org/10.3386/w24219",
+                "nota": "Mede a queda de renda das mães depois do nascimento."
+              },
+              {
+                "tipo": "texto",
+                "t": "Claudia Goldin: Prize Lecture",
+                "a": "Prêmio Nobel",
+                "ano": 2023,
+                "url": "https://www.nobelprize.org/prizes/economic-sciences/2023/goldin/lecture/",
+                "nota": "Conferência do Nobel de 2023."
+              }
+            ]
+          },
+          {
+            "id": "soc-genero-6",
+            "t": "Maternidade e discriminação",
+            "d": "Experimentos com currículos iguais mostram que ser mãe reduz a chance de entrevista, e ser pai não reduz ou até aumenta. A dúvida que sobra é quanto pesa a discriminação e quanto pesam as escolhas feitas sob restrição.",
+            "onde": "Biroli, Gênero e desigualdades, cap. 3, 'Família e maternidade'; TV Boitempo, aula 2",
+            "fazer": "Resuma o desenho do experimento de Correll e colegas em cinco linhas. Proponha uma réplica no Brasil só com perfis fictícios e diga que resultado faria você rever a explicação por discriminação.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Getting a Job: Is There a Motherhood Penalty?",
+                "a": "Shelley J. Correll, Stephen Benard e In Paik",
+                "ano": 2007,
+                "url": "https://doi.org/10.1086/511799",
+                "nota": "Combina experimento em laboratório e auditoria."
+              }
+            ]
+          },
+          {
+            "id": "soc-genero-7",
+            "t": "Interseccionalidade",
+            "d": "Gênero, raça e classe não se somam como camadas separadas. Davis mostra como a escravidão moldou o trabalho das mulheres negras, e Crenshaw nomeou a interseção para casos que o direito não via.",
+            "onde": "Davis, caps. 1 e 13; Gonzalez, no tópico 'Raça e relações raciais'",
+            "fazer": "Na tabela 9379, compare as horas de cuidado de mulheres e homens brancos e pretos. Escreva o que uma análise só por sexo e uma só por cor deixariam escapar.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Documento para o encontro de especialistas em aspectos da discriminação racial relativos ao gênero",
+                "a": "Kimberlé Crenshaw",
+                "ano": 2002,
+                "url": "https://doi.org/10.1590/s0104-026x2002000100011",
+                "nota": "Texto da autora que nomeou a interseccionalidade."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Interseccionalidades e consubstancialidades",
+                "a": "IFCH-Unicamp",
+                "url": "https://www.youtube.com/watch?v=4mDU_HJ45-w",
+                "nota": "Compara duas tradições teóricas."
+              }
+            ]
+          },
+          {
+            "id": "soc-genero-8",
+            "t": "Sexualidade e identidade",
+            "d": "A sociologia estuda como sexualidade e identidade de gênero são classificadas, reguladas e vividas. No Brasil, o campo cresceu com a pesquisa sobre HIV e com os movimentos LGBT.",
+            "onde": "Introduction to Sociology, seção 12.3; Connell e Pearse, cap. 3",
+            "fazer": "Faça uma linha do tempo de 1980 a 2020 com cinco decisões, leis ou políticas brasileiras sobre sexualidade. Para cada uma, diga que grupo a pediu e que argumento prevaleceu.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Sexualidade, cultura e política: a trajetória da identidade homossexual masculina na antropologia brasileira",
+                "a": "Sérgio Carrara e Júlio Assis Simões",
+                "ano": 2007,
+                "url": "https://doi.org/10.1590/s0104-83332007000100005",
+                "nota": "Balanço da pesquisa brasileira."
+              }
+            ]
+          },
+          {
+            "id": "soc-genero-9",
+            "t": "Mulheres na política",
+            "d": "Mulheres são maioria do eleitorado e minoria entre eleitos. Regras de cota, financiamento e recrutamento partidário explicam parte da distância.",
+            "onde": "Biroli, Gênero e desigualdades, cap. 5, 'Feminismos e atuação política'; TV Boitempo, aula 5",
+            "fazer": "Pela API de dados abertos da Câmara, conte as deputadas em exercício por partido. Compare com a cota de candidaturas e proponha duas explicações para a distância entre partidos.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "API de dados abertos: deputados",
+                "a": "Câmara dos Deputados",
+                "url": "https://dadosabertos.camara.leg.br/",
+                "nota": "O recurso de deputados filtra por sexo."
+              }
+            ]
+          },
+          {
+            "id": "soc-genero-10",
+            "t": "Explicações em disputa",
+            "d": "Para alguns autores, as diferenças restantes refletem preferências; para outros, normas, discriminação e instituições que moldam as escolhas. A pesquisa empírica tenta separar esses fatores.",
+            "onde": "Connell e Pearse, cap. 8; Goldin, cap. 10",
+            "fazer": "Escreva três páginas sobre uma política, como licença-paternidade longa ou creche em tempo integral. Use um dado deste tópico, o melhor argumento contrário e o resultado que mostraria que a política falhou.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Nobel Prize in Economic Sciences 2023: popular information",
+                "a": "Prêmio Nobel",
+                "ano": 2023,
+                "url": "https://www.nobelprize.org/prizes/economic-sciences/2023/popular-information/",
+                "nota": "Resumo da pesquisa de Goldin."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0542",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0660",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hz.html#disc-hz062",
+          "https://www.lse.ac.uk/resources/calendar2027-2028/programmeRegulations/undergraduate/2025/BScSociology.htm"
+        ]
+      },
+      {
+        "id": "soc-economica",
+        "titulo": "Economia e trabalho",
+        "resumo": "Mercados, dinheiro e trabalho estudados como relações sociais, do processo de trabalho à informalidade e às plataformas.",
+        "fontes": [
+          {
+            "t": "A grande transformação: as origens de nossa época",
+            "a": "Karl Polanyi",
+            "tipo": "livro",
+            "isbn": "9788535251739",
+            "nota": "Elsevier/Campus."
+          },
+          {
+            "t": "Trabalho e capital monopolista",
+            "a": "Harry Braverman",
+            "tipo": "livro",
+            "isbn": "9788521611899",
+            "nota": "LTC."
+          },
+          {
+            "t": "A corrosão do caráter",
+            "a": "Richard Sennett",
+            "tipo": "livro",
+            "isbn": "9788501054616",
+            "nota": "Record, 1999."
+          },
+          {
+            "t": "Práticas de Leitura e Escrita Acadêmicas: A grande transformação",
+            "a": "André Singer (Canal USP)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=KZoaUuHdshQ&list=PLAudUnJeNg4vWJhEJ_da26C-QW5qiS7uZ",
+            "livre": true,
+            "nota": "Aulas 5 e 6 tratam do livro de Polanyi."
+          },
+          {
+            "t": "Introduction to Sociology 3e",
+            "a": "Tonja R. Conerly, Kathleen Holmes e Asha Lal Tamang (OpenStax)",
+            "tipo": "texto",
+            "url": "https://openstax.org/books/introduction-sociology-3e/pages/18-1-economic-systems",
+            "livre": true,
+            "nota": "Cap. 18, sobre economia e trabalho."
+          },
+          {
+            "t": "Sociologia: economia e sociologia econômica",
+            "a": "UNIVESP",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=2zethp638bU",
+            "livre": true,
+            "nota": "Vídeo curto de introdução."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-economica-1",
+            "t": "A economia como objeto da sociologia",
+            "d": "Economistas modelam escolhas; sociólogos perguntam pelas redes, normas e instituições que tornam as trocas possíveis. Os dois campos se aproximaram nas últimas décadas.",
+            "onde": "Introduction to Sociology, seção 18.1; UNIVESP, 'Economia e Sociologia Econômica'",
+            "fazer": "Descreva a compra de um carro usado como faria um economista e como faria um sociólogo. Marque as informações que só a segunda descrição usa e diga se mudariam o preço.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Sociologia econômica: hoje e amanhã",
+                "a": "Richard Swedberg",
+                "ano": 2004,
+                "url": "https://doi.org/10.1590/s0103-20702004000200001",
+                "nota": "Panorama do campo."
+              }
+            ]
+          },
+          {
+            "id": "soc-economica-2",
+            "t": "Polanyi e o mercado autorregulado",
+            "d": "Polanyi argumenta que tratar trabalho, terra e dinheiro como mercadorias foi uma construção política do século XIX. A sociedade reagiu com leis de proteção, num movimento duplo.",
+            "onde": "A grande transformação, caps. 6 e 7; Singer, aulas 5 e 6",
+            "fazer": "Escolha uma regra atual que tira algo do mercado, como o salário mínimo ou o zoneamento urbano. Explique-a com o movimento duplo e escreva a crítica de um economista liberal.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Debate sobre o livro A grande transformação",
+                "a": "André Singer (Canal USP)",
+                "url": "https://www.youtube.com/watch?v=j9q0GPO91XI&list=PLAudUnJeNg4vWJhEJ_da26C-QW5qiS7uZ",
+                "nota": "Aula 6, parte 1."
+              }
+            ]
+          },
+          {
+            "id": "soc-economica-3",
+            "t": "Imersão e redes",
+            "d": "Granovetter critica tanto o indivíduo isolado dos economistas quanto o indivíduo programado por normas. As relações pessoais dão confiança e informação, e também abrem espaço para fraude.",
+            "onde": "Granovetter, 'Ação econômica e estrutura social'",
+            "fazer": "Reconstrua como três pessoas de uma entrevista do Museu da Pessoa conseguiram o primeiro emprego. Classifique cada contato como laço forte ou fraco e compare com a tese de Granovetter.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Ação econômica e estrutura social: o problema da imersão",
+                "a": "Mark Granovetter",
+                "ano": 2007,
+                "url": "https://doi.org/10.1590/s1676-56482007000100006",
+                "nota": "Tradução do artigo de 1985."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Bourdieu e a nova sociologia econômica",
+                "a": "Cécile Raud",
+                "ano": 2007,
+                "url": "https://doi.org/10.1590/s0103-20702007000200008",
+                "nota": "Compara Bourdieu e Granovetter."
+              }
+            ]
+          },
+          {
+            "id": "soc-economica-4",
+            "t": "Mercados como instituições",
+            "d": "Mercados dependem de regras de propriedade, de concorrência e de troca, e de empresas que observam umas às outras. Fligstein descreve setores como arenas em que as maiores firmas buscam estabilidade.",
+            "onde": "Fligstein e Dauter, 'A sociologia dos mercados'",
+            "fazer": "Escolha um setor brasileiro, como bancos ou companhias aéreas, e liste regras, órgãos reguladores e as três maiores empresas. Descreva uma mudança de regra que alterou a disputa.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A sociologia dos mercados",
+                "a": "Neil Fligstein e Luke Dauter",
+                "ano": 2012,
+                "url": "https://doi.org/10.1590/s0103-49792012000300007",
+                "nota": "Revisão das abordagens."
+              }
+            ]
+          },
+          {
+            "id": "soc-economica-5",
+            "t": "Dinheiro e vida íntima",
+            "d": "Zelizer mostra que as pessoas separam dinheiros por origem e uso e misturam afeto e pagamento o tempo todo. A ideia de que o dinheiro corrói relações pessoais aparece mais nos discursos do que nas práticas.",
+            "onde": "Zelizer, 'Dualidades perigosas'",
+            "fazer": "Registre durante uma semana as regras do seu orçamento: dinheiro que não pode ser gasto em certas coisas, presente que não pode ser em espécie, divisão entre parentes. Compare com os casos de Zelizer.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Dualidades perigosas",
+                "a": "Viviana A. Zelizer",
+                "ano": 2009,
+                "url": "https://doi.org/10.1590/s0104-93132009000100009",
+                "nota": "Sobre a separação entre dinheiro e intimidade."
+              }
+            ]
+          },
+          {
+            "id": "soc-economica-6",
+            "t": "O processo de trabalho",
+            "d": "Braverman mostra como a gerência científica separou concepção e execução e reduziu a qualificação de muitos ofícios. Críticos apontaram que trabalhadores resistem e que algumas mudanças criaram novas qualificações.",
+            "onde": "Braverman, capítulo sobre a gerência científica",
+            "fazer": "Descreva o trabalho num atendimento de telemarketing a partir de um roteiro público. Marque o que foi separado em concepção e execução e o que o trabalhador ainda decide.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "O capital, livro I",
+                "a": "Karl Marx",
+                "ano": 1867,
+                "url": "https://www.marxists.org/portugues/marx/1867/capital/index.htm",
+                "nota": "Os caps. 12 e 13 tratam de manufatura e maquinaria."
+              }
+            ]
+          },
+          {
+            "id": "soc-economica-7",
+            "t": "Flexibilidade e carreira",
+            "d": "Sennett compara um pai que fez carreira estável e um filho com empregos curtos e mudanças constantes. A flexibilidade aumenta opções e corrói a capacidade de contar a própria vida como uma trajetória.",
+            "onde": "A corrosão do caráter, cap. 1",
+            "fazer": "Escolha uma entrevista do Museu da Pessoa e desenhe a trajetória de trabalho da pessoa. Compare com os personagens do cap. 1 e diga se a tese de Sennett se aplica ao caso brasileiro.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "As mutações no mundo do trabalho na era da mundialização do capital",
+                "a": "Ricardo Antunes e Giovanni Alves",
+                "ano": 2004,
+                "url": "https://doi.org/10.1590/s0101-73302004000200003",
+                "nota": "Leitura marxista das mudanças no trabalho."
+              }
+            ]
+          },
+          {
+            "id": "soc-economica-8",
+            "t": "Informalidade no Brasil",
+            "d": "No 3º trimestre de 2026, 37,5% dos ocupados estavam na informalidade, segundo a PNAD Contínua. O conceito mistura situações distintas, do empregado sem carteira ao pequeno empresário sem CNPJ.",
+            "onde": "Introduction to Sociology, seção 18.3; LAPS-USP, minicurso de Nadya Guimarães, sessão 1",
+            "fazer": "Com a tabela 4093, compare a taxa de informalidade de homens e mulheres desde 2016. Depois leia Noronha e liste três tipos de informalidade que uma taxa única mistura.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "\"Informal\", ilegal, injusto: percepções do mercado de trabalho no Brasil",
+                "a": "Eduardo G. Noronha",
+                "ano": 2003,
+                "url": "https://doi.org/10.1590/s0102-69092003000300007",
+                "nota": "Discute o conceito."
+              },
+              {
+                "tipo": "aula",
+                "t": "Minicurso Nadya Guimarães, sessão 1",
+                "a": "LAPS-USP",
+                "url": "https://www.youtube.com/watch?v=Df1C9N7ITrY",
+                "nota": "Sobre trabalho e desemprego."
+              }
+            ]
+          },
+          {
+            "id": "soc-economica-9",
+            "t": "Plataformas e uberização",
+            "d": "Aplicativos organizam o trabalho por algoritmo, avaliação e pagamento por tarefa. A disputa é se essas pessoas são autônomas ou empregadas, e cada tribunal e país responde de um jeito.",
+            "onde": "Introduction to Sociology, seção 18.3; Abílio, artigo indicado abaixo",
+            "fazer": "Leia os termos de uso públicos de um aplicativo de entrega. Liste quem define preço, jornada, avaliação e desligamento, e compare com os critérios de vínculo de emprego da CLT.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Uberização e juventude periférica: desigualdades, autogerenciamento e novas formas de controle do trabalho",
+                "a": "Ludmila Costhek Abílio",
+                "ano": 2020,
+                "url": "https://doi.org/10.25091/s01013300202000030008",
+                "nota": "Pesquisa com entregadores ciclistas em São Paulo."
+              }
+            ]
+          },
+          {
+            "id": "soc-economica-10",
+            "t": "Sindicatos e ação coletiva no trabalho",
+            "d": "A taxa de sindicalização caiu em muitos países. Teorias de ação coletiva, reestruturação produtiva e mudanças nas leis concorrem para explicar o declínio.",
+            "onde": "Braverman, capítulos finais",
+            "fazer": "Compare os dois artigos e monte um quadro com período, explicação principal e dado usado por cada autor. Diga que número atual ajudaria a decidir entre as explicações.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Um referente fora de foco: sobre a representatividade do sindicalismo no Brasil",
+                "a": "Adalberto Moreira Cardoso",
+                "ano": 1997,
+                "url": "https://doi.org/10.1590/s0011-52581997000200001",
+                "nota": "Medidas de representatividade."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Do \"novo sindicalismo\" à \"concertação social\"",
+                "a": "Giovanni Alves",
+                "ano": 2000,
+                "url": "https://doi.org/10.1590/s0104-44782000000200008",
+                "nota": "Ascensão e crise do sindicalismo de 1978 a 1998."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0638",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0503",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hz.html#disc-hz051",
+          "https://sociology.berkeley.edu/major-requirements"
+        ]
+      },
+      {
+        "id": "soc-urbana",
+        "titulo": "Cidade, crime e violência",
+        "resumo": "Da Escola de Chicago às periferias brasileiras: segregação, sociabilidade, medição do crime e as explicações para a violência.",
+        "fontes": [
+          {
+            "t": "Cidade de muros: crime, segregação e cidadania em São Paulo",
+            "a": "Teresa Pires do Rio Caldeira",
+            "tipo": "livro",
+            "isbn": "9788573261882",
+            "nota": "Editora 34 e Edusp, 2000."
+          },
+          {
+            "t": "Morte e vida de grandes cidades",
+            "a": "Jane Jacobs",
+            "tipo": "livro",
+            "isbn": "9788578274214",
+            "nota": "WMF Martins Fontes."
+          },
+          {
+            "t": "Great American City: Chicago and the Enduring Neighborhood Effect",
+            "a": "Robert J. Sampson",
+            "tipo": "livro",
+            "isbn": "9780226734569",
+            "nota": "University of Chicago Press, 2012. Em inglês."
+          },
+          {
+            "t": "Irmãos: uma história do PCC",
+            "a": "Gabriel Feltran",
+            "tipo": "livro",
+            "isbn": "9788535931617",
+            "nota": "Companhia das Letras, 2018."
+          },
+          {
+            "t": "Etnografias urbanas",
+            "a": "LabNAU-USP",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/watch?v=Yx93G4MJBwA&list=PLy0IdlptYwJYwaalB1hqFu9ulneIle6d6",
+            "livre": true,
+            "nota": "Série em vídeo sobre antropologia urbana."
+          },
+          {
+            "t": "Introduction to Sociology 3e",
+            "a": "Tonja R. Conerly, Kathleen Holmes e Asha Lal Tamang (OpenStax)",
+            "tipo": "texto",
+            "url": "https://openstax.org/books/introduction-sociology-3e/pages/20-introduction",
+            "livre": true,
+            "nota": "Seções 7.2, sobre teorias do desvio, e 20.2, sobre urbanização."
+          },
+          {
+            "t": "Atlas da Violência",
+            "a": "Ipea e Fórum Brasileiro de Segurança Pública",
+            "tipo": "site",
+            "url": "https://www.ipea.gov.br/atlasviolencia/",
+            "livre": true,
+            "nota": "Dados e relatórios anuais."
+          }
+        ],
+        "passos": [
+          {
+            "id": "soc-urbana-1",
+            "t": "A Escola de Chicago",
+            "d": "Park e Burgess trataram a cidade como laboratório, com mapas, histórias de vida e estatísticas de bairro. A ecologia urbana deles foi criticada por naturalizar a segregação.",
+            "onde": "Introduction to Sociology, seção 20.2; LabNAU, aula 2",
+            "fazer": "Leia o artigo de Park de 1915 e liste as perguntas de pesquisa que ele propõe. Escolha duas e reescreva cada uma para uma cidade brasileira, com um dado público que ajude a responder.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The City: Suggestions for the Investigation of Human Behavior in the City Environment",
+                "a": "Robert E. Park",
+                "ano": 1915,
+                "url": "https://doi.org/10.1086/212433",
+                "nota": "Programa de pesquisa da escola."
+              },
+              {
+                "tipo": "texto",
+                "t": "Introduction to the Science of Sociology",
+                "a": "Robert E. Park e Ernest W. Burgess",
+                "ano": 1921,
+                "url": "https://www.gutenberg.org/ebooks/28496",
+                "nota": "Manual da escola, em domínio público."
+              }
+            ]
+          },
+          {
+            "id": "soc-urbana-2",
+            "t": "Ruas, calçadas e vida pública",
+            "d": "Jacobs defendeu ruas com usos misturados, gente circulando e 'olhos na rua'. Urbanistas discutem até onde as observações sobre Nova York valem em outras cidades.",
+            "onde": "Morte e vida de grandes cidades, caps. 2 a 4",
+            "fazer": "Escolha duas ruas que você conhece, uma movimentada e uma de muros altos, e descreva-as pelos critérios do cap. 2. Use só observação de lugar público, sem fotografar pessoas."
+          },
+          {
+            "id": "soc-urbana-3",
+            "t": "Segregação e periferia",
+            "d": "Em São Paulo, a segregação passou do centro e periferia para enclaves ricos perto de áreas pobres. Villaça propõe estudar a segregação junto com a estrutura do espaço urbano como um todo.",
+            "onde": "Cidade de muros, parte III, cap. 6",
+            "fazer": "Com as tabelas 9897 e 9900, compare a população em favelas e comunidades urbanas em três capitais e por cor ou raça. Diga o que os números mostram e o que precisaria de um mapa.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Tabela 9897: moradores em favelas e comunidades urbanas",
+                "a": "IBGE, SIDRA",
+                "url": "https://sidra.ibge.gov.br/tabela/9897",
+                "nota": "Censo de 2022."
+              },
+              {
+                "tipo": "artigo",
+                "t": "São Paulo: segregação urbana e desigualdade",
+                "a": "Flávio Villaça",
+                "ano": 2011,
+                "url": "https://doi.org/10.1590/s0103-40142011000100004",
+                "nota": "Síntese do argumento."
+              }
+            ]
+          },
+          {
+            "id": "soc-urbana-4",
+            "t": "A cidade de perto e de dentro",
+            "d": "Magnani propõe estudar circuitos e pedaços: os lugares e redes que as pessoas usam de fato. A etnografia urbana mostra sociabilidade onde os mapas mostram só carência.",
+            "onde": "LabNAU, aulas 1 e 6",
+            "fazer": "Descreva o 'pedaço' de um grupo que você conhece, como um time de várzea ou uma igreja, com lugares, horários e regras de quem pertence. Não use nomes nem dados que identifiquem pessoas.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "De perto e de dentro: notas para uma etnografia urbana",
+                "a": "José Guilherme Cantor Magnani",
+                "ano": 2002,
+                "url": "https://doi.org/10.1590/s0102-69092002000200002",
+                "nota": "O artigo de referência do autor."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Antropologia e cidade, aula 1",
+                "a": "José Guilherme Magnani (Escola da Cidade)",
+                "url": "https://www.youtube.com/watch?v=pIATF3Xjc8c",
+                "nota": "Primeira de duas aulas."
+              }
+            ]
+          },
+          {
+            "id": "soc-urbana-5",
+            "t": "Medir o crime",
+            "d": "Homicídio é o crime mais bem medido, porque deixa corpo e registro. O Atlas da Violência de 2026 contou 42.590 homicídios em 2024, 20,1 por 100 mil habitantes, e estimou 7.083 homicídios ocultos, registrados como mortes de causa indeterminada.",
+            "onde": "Atlas da Violência, edição de 2026",
+            "fazer": "No Atlas, monte a série de homicídios do seu estado e a de mortes violentas de causa indeterminada. Explique como a segunda pode distorcer a leitura da primeira e o que o artigo de Cerqueira e Lins propõe.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Mapa dos homicídios ocultos no Brasil entre 1996 e 2021",
+                "a": "Daniel Cerqueira e Gabriel Lins",
+                "ano": 2025,
+                "url": "https://doi.org/10.1590/1413-812320253010.16612025",
+                "nota": "Método para estimar homicídios mal classificados."
+              },
+              {
+                "tipo": "texto",
+                "t": "Atlas da Violência: Brasil registrou 42.590 homicídios em 2024",
+                "a": "Ipea",
+                "ano": 2026,
+                "url": "https://www.ipea.gov.br/portal/categorias/45-todas-as-noticias/noticias/16394-atlas-da-violencia-brasil-registrou-42-590-homicidios-em-2024-menor-resultado-da-serie-historica-mas-subnotificacao-preocupa",
+                "nota": "Nota de lançamento."
+              }
+            ]
+          },
+          {
+            "id": "soc-urbana-6",
+            "t": "Teorias do crime",
+            "d": "Desorganização social, tensão, aprendizado, controle, rotulação e escolha racional explicam partes diferentes do fenômeno. A eficácia coletiva de Sampson junta confiança entre vizinhos e disposição para intervir.",
+            "onde": "Sampson, partes I e III; Introduction to Sociology, seção 7.2",
+            "fazer": "Pegue um dado do Atlas, como a concentração de homicídios entre homens jovens. Escreva uma explicação por três teorias e diga que dado favoreceria cada uma.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Neighborhoods and Violent Crime: A Multilevel Study of Collective Efficacy",
+                "a": "Robert J. Sampson, Stephen W. Raudenbush e Felton Earls",
+                "ano": 1997,
+                "url": "https://doi.org/10.1126/science.277.5328.918",
+                "nota": "Estudo original em Chicago."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Neighborhood Effects and the Contemporary City",
+                "a": "Robert J. Sampson (Chicago Ideas)",
+                "url": "https://www.youtube.com/watch?v=rnKLIvyF0zc",
+                "nota": "Resumo do livro pelo autor."
+              }
+            ]
+          },
+          {
+            "id": "soc-urbana-7",
+            "t": "A fala do crime e os enclaves",
+            "d": "Caldeira mostra que as histórias de crime organizam o medo e justificam muros, segurança privada e distância social. Os condomínios fechados mudam a vida pública da cidade.",
+            "onde": "Cidade de muros, parte I, caps. 1 e 2, e parte III, cap. 7",
+            "fazer": "Recolha dez anúncios de condomínios fechados e marque as palavras ligadas a segurança, exclusividade e natureza. Compare com o que Caldeira diz sobre os enclaves.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "AUH Encontros: Teresa Caldeira",
+                "a": "FAUUSP",
+                "url": "https://www.youtube.com/watch?v=LV4eY7aU7bM",
+                "nota": "A autora fala sobre a pesquisa."
+              }
+            ]
+          },
+          {
+            "id": "soc-urbana-8",
+            "t": "Polícia e violência do Estado",
+            "d": "A violência policial e as mortes cometidas por agentes do Estado fazem parte da história do crime no Brasil. Misse chama de sujeição criminal o processo que transforma certos grupos em suspeitos permanentes.",
+            "onde": "Cidade de muros, parte II, caps. 4 e 5",
+            "fazer": "Compare, no Atlas da Violência ou no Anuário do Fórum, as mortes por intervenção policial em dois estados. Escreva três perguntas que esses números não respondem e onde buscar a resposta.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Crime, sujeito e sujeição criminal",
+                "a": "Michel Misse",
+                "ano": 2010,
+                "url": "https://doi.org/10.1590/s0102-64452010000100003",
+                "nota": "Apresenta o conceito."
+              },
+              {
+                "tipo": "palestra",
+                "t": "As raízes históricas e sociais da violência no Brasil",
+                "a": "Sérgio Adorno (Canal USP)",
+                "url": "https://www.youtube.com/watch?v=YhMbEXnUCPc",
+                "nota": "Conferência de uma hora."
+              }
+            ]
+          },
+          {
+            "id": "soc-urbana-9",
+            "t": "A queda dos homicídios em São Paulo",
+            "d": "Entre os anos 2000 e 2010 os homicídios caíram muito em São Paulo, e as explicações disputam: polícia e prisões, demografia, desarmamento e a hegemonia do PCC, que teria passado a regular a violência nas periferias.",
+            "onde": "Irmãos, caps. 8 e 10",
+            "fazer": "Monte um quadro com quatro explicações, a evidência apresentada por cada artigo e a principal fraqueza. Diga que dado você pediria para decidir entre elas e por que ele é difícil de obter.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Pax Monopolista and Crime: The Case of the Emergence of the Primeiro Comando da Capital in São Paulo",
+                "a": "Ciro Biderman, João M. P. de Mello, Renato S. de Lima e Alexandre Schneider",
+                "ano": 2019,
+                "url": "https://doi.org/10.1007/s10940-018-9393-x",
+                "nota": "Associa a queda à chegada do PCC."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Great São Paulo Homicide Drop",
+                "a": "Ted Goertzel e Tulio Kahn",
+                "ano": 2009,
+                "url": "https://doi.org/10.1177/1088767909348711",
+                "nota": "Atribui a queda sobretudo a políticas públicas."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Governo que produz crime, crime que produz governo",
+                "a": "Gabriel Feltran",
+                "ano": 2012,
+                "url": "https://doi.org/10.31060/rbsp.2012.v6.n2.118",
+                "nota": "Etnografia da regulação pelo crime."
+              }
+            ]
+          },
+          {
+            "id": "soc-urbana-10",
+            "t": "Síntese: um bairro em detalhe",
+            "d": "Juntar dado censitário, registro de crime e observação permite comparar explicações num lugar concreto. Os limites de cada fonte entram na conclusão.",
+            "onde": "Sampson, parte V; Cidade de muros, parte III",
+            "fazer": "Escolha um distrito e reúna população, cor ou raça e favelas no Censo, homicídios no Atlas e uma descrição a partir de fontes públicas. Redija quatro páginas comparando duas teorias deste tópico.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Um debate disperso: violência e crime no Brasil da redemocratização",
+                "a": "Alba Zaluar",
+                "ano": 1999,
+                "url": "https://doi.org/10.1590/s0102-88391999000300002",
+                "nota": "Balanço das explicações para a violência."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0506",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FSL0608",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hz.html#disc-hz652",
+          "https://www.lse.ac.uk/resources/calendar2027-2028/programmeRegulations/undergraduate/2025/BScSociology.htm"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio",
+    "nome": "Biologia",
+    "resumo": "Da célula aos biomas brasileiros, com evolução no centro e prática sem laboratório.",
+    "consultados": "USP (Instituto de Biociências) e Unicamp (Instituto de Biologia). MIT, Oxford, Cambridge e Berkeley para comparar o que é obrigatório.",
+    "topicos": [
+      {
+        "id": "bio-celular",
+        "titulo": "Biologia celular",
+        "resumo": "Como se estuda a vida, e como a célula se organiza, gasta energia, se comunica e se divide.",
+        "fontes": [
+          {
+            "t": "Fundamentos da biologia celular",
+            "a": "Bruce Alberts e outros",
+            "tipo": "livro",
+            "isbn": "9788582714058",
+            "nota": "Artmed, 4ª ed., 2017. Versão curta do livro usado na maioria dos cursos de biologia celular."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
+          },
+          {
+            "t": "Células e Tecidos (UNIVESP)",
+            "a": "Luciana Bolsoni Lourenço e Angelo Luiz Cortelazzo",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHdXaX9jkObe3EvFGLYHcBpK",
+            "livre": true,
+            "nota": "28 aulas em português: biologia celular na primeira metade, tecidos na segunda."
+          },
+          {
+            "t": "7.016 Introductory Biology (MIT)",
+            "a": "Barbara Imperiali e Adam Martin",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/",
+            "livre": true,
+            "nota": "Curso gravado em 2018, com listas de exercícios. Em inglês."
+          },
+          {
+            "t": "Histology Guide",
+            "a": "Robert Sorenson e T. Clark Brelje",
+            "tipo": "site",
+            "url": "https://histologyguide.com/",
+            "livre": true,
+            "nota": "Microscópio virtual da Universidade de Minnesota, com lâminas inteiras."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-celular-1",
+            "t": "O que é a biologia e como ela trabalha",
+            "d": "Os seres vivos partilham células, hereditariedade, metabolismo e uma história comum. O passo apresenta os níveis de organização, da molécula à biosfera, e o modo como hipóteses são testadas.",
+            "onde": "OpenStax, cap. 1 (1.1 e 1.2); Fundamentos, cap. 1, \"Células: as unidades fundamentais da vida\"",
+            "fazer": "Escolha um ser vivo que você vê todo dia e escreva uma pergunta sobre ele em cada nível: molécula, célula, organismo, população e ecossistema. Para uma delas, diga que observação derrubaria a sua hipótese.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "How science works",
+                "a": "Museu de Paleontologia da Universidade da Califórnia",
+                "url": "https://undsci.berkeley.edu/understanding-science-101/how-science-works/",
+                "nota": "Mostra por que a pesquisa real não segue uma receita linear."
+              }
+            ]
+          },
+          {
+            "id": "bio-celular-2",
+            "t": "Ver células: escala e microscopia",
+            "d": "Quase nenhuma célula é visível a olho nu. O que se sabe sobre elas depende do tipo de microscópio, do preparo da amostra e da barra de escala.",
+            "onde": "OpenStax, 4.1; Fundamentos, cap. 1; UNIVESP, Células e Tecidos, aula 4",
+            "fazer": "Abra três lâminas no Histology Guide, meça uma célula de cada com a escala da tela e ponha as três medidas num desenho na mesma escala.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Cell Size and Scale",
+                "a": "Genetic Science Learning Center (Universidade de Utah)",
+                "url": "https://learn.genetics.utah.edu/content/cells/scale/",
+                "nota": "Um controle deslizante vai do grão de café ao átomo."
+              },
+              {
+                "tipo": "aula",
+                "t": "Estudo das células: microscopia",
+                "a": "Angelo Luiz Cortelazzo (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=pJ1nsX6PXc0",
+                "nota": "Aula 4 de Células e Tecidos."
+              }
+            ]
+          },
+          {
+            "id": "bio-celular-3",
+            "t": "Procariotos, eucariotos e endossimbiose",
+            "d": "Bactérias e arqueias não têm núcleo; plantas, animais, fungos e protistas têm. Mitocôndrias e cloroplastos descendem de bactérias que passaram a viver dentro de outra célula.",
+            "onde": "OpenStax, 4.2, 4.3 e 23.1; Fundamentos, caps. 1 e 14",
+            "fazer": "Monte uma tabela com cinco evidências de que a mitocôndria foi uma bactéria. Ao lado de cada uma, escreva que outra explicação ela exclui.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Endosymbiotic theories for eukaryote origin",
+                "a": "William Martin, Sriram Garg e Verena Zimorski",
+                "ano": 2015,
+                "url": "https://doi.org/10.1098/rstb.2014.0330",
+                "nota": "Revê as várias versões da teoria e onde elas ainda discordam."
+              }
+            ]
+          },
+          {
+            "id": "bio-celular-4",
+            "t": "Membranas e transporte",
+            "d": "A bicamada de lipídios separa a célula do meio, e proteínas embutidas nela decidem o que passa. Gradientes entre os dois lados guardam energia que a célula usa.",
+            "onde": "Fundamentos, caps. 11 e 12; OpenStax, cap. 5",
+            "fazer": "Na simulação, deixe um soluto entrar por difusão, depois só por canal e depois por bomba. Registre em cada caso se o fluxo para no equilíbrio e explique a diferença.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Transporte Celular",
+                "a": "PhET (Universidade do Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/membrane-transport",
+                "nota": "Simulação em português."
+              },
+              {
+                "tipo": "aula",
+                "t": "Biomembranas",
+                "a": "Angelo Luiz Cortelazzo (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=N1yQXaYEZRY",
+                "nota": "Aula 5 de Células e Tecidos."
+              }
+            ]
+          },
+          {
+            "id": "bio-celular-5",
+            "t": "Compartimentos e tráfego de proteínas",
+            "d": "A célula eucariótica tem compartimentos com tarefas diferentes. Uma proteína chega ao lugar certo porque leva na sequência um sinal de endereço, ou viaja dentro de vesículas.",
+            "onde": "Fundamentos, cap. 15; OpenStax, 4.4; UNIVESP, Células e Tecidos, aulas 10 a 12",
+            "fazer": "Desenhe o trajeto da insulina desde o ribossomo até sair da célula e marque o que aconteceria se cada etapa falhasse.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Cell Trafficking and Protein Localization",
+                "a": "Barbara Imperiali e Adam Martin (MIT)",
+                "ano": 2018,
+                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-19-cell-trafficking-and-protein-localization/",
+                "nota": "Aula 19, sobre os sinais que levam a proteína ao destino."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Nobel Prize in Physiology or Medicine 2013: press release",
+                "a": "Assembleia Nobel do Instituto Karolinska",
+                "ano": 2013,
+                "url": "https://www.nobelprize.org/prizes/medicine/2013/press-release/",
+                "nota": "Resume os experimentos que mostraram como as vesículas são dirigidas."
+              }
+            ]
+          },
+          {
+            "id": "bio-celular-6",
+            "t": "Mitocôndrias, cloroplastos e energia",
+            "d": "As duas organelas convertem energia bombeando prótons através de uma membrana e deixando-os voltar por uma enzima que fabrica ATP. As reações químicas estão em Química, tópico Bioquímica; aqui interessa como a estrutura da organela torna o processo possível.",
+            "onde": "Fundamentos, caps. 13 e 14; OpenStax, 7.4 e 8.2",
+            "fazer": "Faça dois desenhos lado a lado, da mitocôndria e do cloroplasto, indicando em que espaço os prótons se acumulam e onde fica a ATP-sintase. Escreva o que é igual nos dois.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Mitocôndrias e peroxissomos",
+                "a": "Angelo Luiz Cortelazzo (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=jSWMefj2bUE",
+                "nota": "Aula 6 de Células e Tecidos."
+              }
+            ]
+          },
+          {
+            "id": "bio-celular-7",
+            "t": "Citoesqueleto e movimento",
+            "d": "Filamentos de actina, microtúbulos e filamentos intermediários dão forma à célula. Proteínas motoras andam sobre eles gastando ATP, e é assim que músculos contraem e vesículas viajam.",
+            "onde": "Fundamentos, cap. 17; OpenStax, 4.5; UNIVESP, Células e Tecidos, aula 13",
+            "fazer": "Assista à palestra e calcule quanto tempo uma cinesina a 1 micrômetro por segundo leva para percorrer um axônio de 1 metro. Compare com o tempo por difusão livre e tire a conclusão.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Molecular Motor Proteins",
+                "a": "Ron Vale",
+                "url": "https://www.ibiology.org/cell-biology/motor-proteins/",
+                "nota": "Introdução às proteínas motoras por um dos descobridores da cinesina."
+              }
+            ]
+          },
+          {
+            "id": "bio-celular-8",
+            "t": "Sinalização celular",
+            "d": "Uma célula responde a outra quando um receptor reconhece a molécula que chega e passa o sinal adiante. O mesmo sinal tem efeitos diferentes conforme a célula que o recebe.",
+            "onde": "Fundamentos, cap. 16; OpenStax, cap. 9",
+            "fazer": "Escolha a adrenalina e trace a cascata desde o receptor até a liberação de glicose no fígado. Marque onde o sinal é amplificado e onde é desligado.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Cell Signaling 1: Overview",
+                "a": "Barbara Imperiali e Adam Martin (MIT)",
+                "ano": 2018,
+                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-20-cell-signaling-12014overview/",
+                "nota": "Aula 20, com os componentes comuns às vias de sinalização."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Fight or Flight Response",
+                "a": "Genetic Science Learning Center (Universidade de Utah)",
+                "url": "https://learn.genetics.utah.edu/content/cells/cellcom/",
+                "nota": "Segue um único sinal do cérebro às células do corpo."
+              }
+            ]
+          },
+          {
+            "id": "bio-celular-9",
+            "t": "Ciclo celular, morte celular e câncer",
+            "d": "A célula só avança para a divisão depois de passar por pontos de checagem. Quando os controles do ciclo e da morte programada falham, pode surgir um câncer.",
+            "onde": "Fundamentos, caps. 18 e 20; OpenStax, cap. 10; UNIVESP, Células e Tecidos, aulas 14 e 16",
+            "fazer": "Faça uma tabela com proto-oncogene e supressor de tumor: função normal, tipo de mutação que causa problema e quantas cópias precisam ser alteradas. Dê um exemplo de cada.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Cell Cycle and Checkpoints",
+                "a": "Barbara Imperiali e Adam Martin (MIT)",
+                "ano": 2018,
+                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-23-cell-cycle-and-checkpoints/",
+                "nota": "Aula 23, primeira da série sobre divisão celular."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Hallmarks of Cancer: The Next Generation",
+                "a": "Douglas Hanahan e Robert Weinberg",
+                "ano": 2011,
+                "url": "https://doi.org/10.1016/j.cell.2011.02.013",
+                "nota": "Organiza as capacidades que um tumor adquire ao longo do tempo."
+              }
+            ]
+          },
+          {
+            "id": "bio-celular-10",
+            "t": "Da célula ao tecido",
+            "d": "Nos animais, as células se agrupam em tecidos epitelial, conjuntivo, muscular e nervoso. Reconhecê-los numa lâmina é a base para entender órgãos, fisiologia e desenvolvimento.",
+            "onde": "Fundamentos, cap. 20; OpenStax, 33.2; UNIVESP, Células e Tecidos, aulas 17 a 28",
+            "fazer": "No Histology Guide, abra uma lâmina de pele, uma de intestino e uma de traqueia. Em cada uma, localize o epitélio e o conjuntivo e descreva em uma frase como os distinguiu.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Introdução à biologia tecidual",
+                "a": "Angelo Luiz Cortelazzo (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=WQRyjxS2bJs",
+                "nota": "Aula 17 de Células e Tecidos."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, BIO0206 Biologia Celular e BMC0133 Biologia Tecidual: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIO0206",
+          "Unicamp, BC182 e BC282 Biologia Celular I e II, BH282 Biologia Tecidual (catálogo 2026)",
+          "MIT, 7.016 e 7.06",
+          "Sumário de Fundamentos da biologia celular, 4ª ed. (Google Livros)",
+          "Sumário de Biology 2e (OpenStax)"
+        ]
+      },
+      {
+        "id": "bio-genetica",
+        "titulo": "Genética",
+        "resumo": "De Mendel aos caracteres complexos: como as diferenças passam de uma geração a outra.",
+        "fontes": [
+          {
+            "t": "Introdução à genética",
+            "a": "Anthony Griffiths, John Doebley, Catherine Peichel e David Wassarman",
+            "tipo": "livro",
+            "isbn": "9788527738507",
+            "nota": "Guanabara Koogan, 12ª ed., 2022. Está na bibliografia de genética da USP."
+          },
+          {
+            "t": "Conceitos de genética",
+            "a": "William Klug e outros",
+            "tipo": "livro",
+            "isbn": "9788536322148",
+            "nota": "Artmed, 9ª ed. (e-book)."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
+          },
+          {
+            "t": "Genética (UNIVESP)",
+            "a": "Claudiana Lameu e Poliana Martins",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHcMkgPplY4tRVkTWd11Kukj",
+            "livre": true,
+            "nota": "14 aulas em português."
+          },
+          {
+            "t": "7.016 Introductory Biology (MIT)",
+            "a": "Barbara Imperiali e Adam Martin",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/",
+            "livre": true,
+            "nota": "Curso gravado em 2018, com listas de exercícios. Em inglês."
+          },
+          {
+            "t": "Experiments in Plant Hybridization",
+            "a": "Gregor Mendel",
+            "tipo": "texto",
+            "url": "http://www.esp.org/foundations/genetics/classical/gm-65.pdf",
+            "livre": true,
+            "nota": "Tradução inglesa do artigo de 1866, em PDF aberto."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-genetica-1",
+            "t": "Cromossomos, mitose e meiose",
+            "d": "Na mitose as células-filhas recebem cópias iguais; na meiose, a metade dos cromossomos, embaralhados. Sem entender a meiose, as leis de Mendel parecem regras soltas.",
+            "onde": "Klug, cap. 2; OpenStax, 10.2, 11.1 e 11.2; UNIVESP, Genética, aula 5",
+            "fazer": "Com fios ou tiras de papel de duas cores, encene a meiose de uma célula com dois pares de cromossomos. Conte quantos gametas diferentes saem sem recombinação e depois faça uma troca entre homólogos.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Meiose",
+                "a": "Poliana Martins (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=WlZ5hTGA21Y",
+                "nota": "Aula 5 de Genética."
+              }
+            ]
+          },
+          {
+            "id": "bio-genetica-2",
+            "t": "Mendel e a herança de um gene",
+            "d": "Mendel contou descendentes e deduziu que cada caráter depende de dois fatores que se separam nos gametas. Ele não sabia o que eram genes, mas acertou a regra.",
+            "onde": "Griffiths, cap. 2; Klug, cap. 3; OpenStax, 12.1 e 12.2; Mendel, seções sobre os caracteres isolados",
+            "fazer": "No artigo de Mendel, anote as contagens dos sete caracteres na segunda geração e calcule a razão de cada um. Diga quais se afastam mais de 3 para 1.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Fundamentos da hereditariedade: leis de Mendel",
+                "a": "Poliana Martins (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=4xMSTeet7wQ",
+                "nota": "Aula 4 de Genética."
+              }
+            ]
+          },
+          {
+            "id": "bio-genetica-3",
+            "t": "Dois genes e o acaso",
+            "d": "Genes em cromossomos diferentes se distribuem de modo independente. Como o resultado é de probabilidade, só uma conta diz se um desvio é acaso ou sinal de outra causa. Base: Matemática, tópico Probabilidade.",
+            "onde": "Griffiths, cap. 3; OpenStax, 12.3",
+            "fazer": "Mendel obteve 315, 101, 108 e 32 sementes no cruzamento de dois caracteres. Calcule o qui-quadrado contra 9:3:3:1 e interprete.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Chi-square test of goodness-of-fit",
+                "a": "John McDonald",
+                "ano": 2014,
+                "url": "https://www.biostathandbook.com/chigof.html",
+                "nota": "Explica o teste com exemplos de cruzamentos."
+              }
+            ]
+          },
+          {
+            "id": "bio-genetica-4",
+            "t": "Dominância, alelos múltiplos e epistasia",
+            "d": "Muitos caracteres fogem das razões de Mendel sem violar suas leis. Um gene pode ter vários alelos, e o efeito de um pode esconder o de outro.",
+            "onde": "Griffiths, cap. 5; Klug, cap. 4",
+            "fazer": "Deduza as razões esperadas quando um gene recessivo esconde o outro (9:3:4) e quando os dois são necessários ao mesmo caráter (9:7). Mostre de que casas do quadro vem cada número.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Genes and Blood Type",
+                "a": "Genetic Science Learning Center (Universidade de Utah)",
+                "url": "https://learn.genetics.utah.edu/content/basics/blood/",
+                "nota": "Usa o sistema ABO para ligar genótipo, proteína e fenótipo."
+              }
+            ]
+          },
+          {
+            "id": "bio-genetica-5",
+            "t": "Herança ligada ao sexo",
+            "d": "Em 1910 Morgan viu que olhos brancos em drosófila apareciam quase só em machos e ligou um gene a um cromossomo. Era a prova que faltava de que os genes estão nos cromossomos.",
+            "onde": "Klug, cap. 7; OpenStax, 13.1; UNIVESP, Genética, aulas 6 e 7",
+            "fazer": "Leia as três páginas de Morgan e refaça os cruzamentos na notação atual. Explique por que a primeira fêmea de olhos brancos só apareceu num cruzamento posterior.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Sex limited inheritance in Drosophila",
+                "a": "Thomas Hunt Morgan",
+                "ano": 1910,
+                "url": "https://zenodo.org/records/1448044",
+                "nota": "O relato original, com três páginas."
+              },
+              {
+                "tipo": "prática",
+                "t": "Sex Linkage",
+                "a": "Genetic Science Learning Center (Universidade de Utah)",
+                "url": "https://learn.genetics.utah.edu/content/pigeons/sexlinkage/",
+                "nota": "O mesmo princípio em pombos, em que a fêmea é o sexo heterogamético."
+              }
+            ]
+          },
+          {
+            "id": "bio-genetica-6",
+            "t": "Ligação gênica e mapas",
+            "d": "Genes próximos no mesmo cromossomo tendem a ser herdados juntos. A frequência com que se separam serve de medida de distância, e com ela se faz um mapa.",
+            "onde": "Griffiths, cap. 4; Klug, cap. 5; OpenStax, 13.1",
+            "fazer": "Com as frequências de recombinação do artigo de Sturtevant, ponha os genes em ordem numa régua e confira se as distâncias somam. Explique por que as maiores não somam.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The linear arrangement of six sex-linked factors in Drosophila",
+                "a": "Alfred Sturtevant",
+                "ano": 1913,
+                "url": "http://www.esp.org/foundations/genetics/classical/holdings/s/ahs-13.pdf",
+                "nota": "O primeiro mapa genético, feito por um estudante."
+              },
+              {
+                "tipo": "aula",
+                "t": "Genetics 3: Linkage, Crossing Over",
+                "a": "Barbara Imperiali e Adam Martin (MIT)",
+                "ano": 2018,
+                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-14-genetics-32014linkage-crossing-over/",
+                "nota": "Aula 14, com o raciocínio por trás do mapa."
+              }
+            ]
+          },
+          {
+            "id": "bio-genetica-7",
+            "t": "Mudanças no número e na estrutura dos cromossomos",
+            "d": "Erros na meiose mudam o número de cromossomos, e quebras mudam a ordem dos genes. Em animais costumam causar problemas; em plantas, conjuntos extras de cromossomos são comuns e originaram várias espécies cultivadas.",
+            "onde": "Klug, cap. 8; Griffiths, cap. 17; OpenStax, 13.2; UNIVESP, Genética, aula 9",
+            "fazer": "Desenhe a não disjunção na primeira e na segunda divisão da meiose e compare os gametas. Depois explique por que a banana que você compra não tem sementes.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Aberrações cromossômicas",
+                "a": "Poliana Martins (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=78a4HSIPimU",
+                "nota": "Aula 9 de Genética."
+              }
+            ]
+          },
+          {
+            "id": "bio-genetica-8",
+            "t": "Genética humana e ancestralidade",
+            "d": "Não se fazem cruzamentos com pessoas, então usam-se famílias, populações e genomas. Os dados também mostram que raça, como se usa no cotidiano, descreve mal a variação genética humana.",
+            "onde": "Klug, cap. 24, sobre genética e ética; UNIVESP, Genética, aulas 8 e 10; MIT 7.016, aula 18",
+            "fazer": "Monte um heredograma de três gerações de um caráter inventado por você e peça a alguém que deduza o modo de herança. Depois leia o artigo de Pena e anote o que ele encontrou sobre cor autodeclarada e ancestralidade.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Genomic Ancestry of Individuals from Different Geographical Regions of Brazil Is More Uniform Than Expected",
+                "a": "Sérgio Pena e outros",
+                "ano": 2011,
+                "url": "https://doi.org/10.1371/journal.pone.0017063",
+                "nota": "Compara a ancestralidade genômica de brasileiros de quatro regiões."
+              },
+              {
+                "tipo": "texto",
+                "t": "Help Me Understand Genetics",
+                "a": "National Library of Medicine (EUA)",
+                "url": "https://medlineplus.gov/genetics/understanding/",
+                "nota": "Referência aberta sobre padrões de herança e testes genéticos."
+              }
+            ]
+          },
+          {
+            "id": "bio-genetica-9",
+            "t": "Caracteres quantitativos e herdabilidade",
+            "d": "Altura e produção de leite dependem de muitos genes e do ambiente. A herdabilidade mede quanto da variação numa população se deve a diferenças genéticas, e não diz nada sobre um indivíduo nem sobre a causa da diferença entre grupos.",
+            "onde": "Griffiths, cap. 19; Klug, cap. 25",
+            "fazer": "Meça a altura de dez a vinte pares de pai ou mãe e filho adulto, ou use dados publicados, e calcule a inclinação da regressão. Liste três motivos pelos quais ela não é uma medida pura de genética.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Heritability in the genomics era: concepts and misconceptions",
+                "a": "Peter Visscher, William Hill e Naomi Wray",
+                "ano": 2008,
+                "url": "https://doi.org/10.1038/nrg2322",
+                "nota": "Define o conceito e desfaz os erros mais comuns."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Finding the missing heritability of complex diseases",
+                "a": "Teri Manolio e outros",
+                "ano": 2009,
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2831613/",
+                "nota": "Discute por que os genes achados explicavam tão pouco da herdabilidade estimada em famílias."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, BIO0203 Genética: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIO0203",
+          "Unicamp, BG282 Genética I e BG380 Genética Fisiológica e Molecular (catálogo 2026)",
+          "MIT, 7.03 Genetics e 7.016, aulas 12 a 18",
+          "Sumário de Introduction to Genetic Analysis, 12ª ed. (Macmillan)",
+          "Capítulos de Conceitos de genética (Google Livros)"
+        ]
+      },
+      {
+        "id": "bio-molecular",
+        "titulo": "Biologia molecular",
+        "resumo": "O caminho da informação: do DNA à proteína, seu controle e as ferramentas para lê-la.",
+        "fontes": [
+          {
+            "t": "Biologia molecular do gene",
+            "a": "James Watson e outros",
+            "tipo": "livro",
+            "isbn": "9788582712085",
+            "nota": "Artmed, 7ª ed., 2015. Na bibliografia da USP."
+          },
+          {
+            "t": "Fundamentos da biologia celular",
+            "a": "Bruce Alberts e outros",
+            "tipo": "livro",
+            "isbn": "9788582714058",
+            "nota": "Artmed, 4ª ed., 2017. Versão curta do livro usado na maioria dos cursos de biologia celular."
+          },
+          {
+            "t": "Introdução à genética",
+            "a": "Anthony Griffiths, John Doebley, Catherine Peichel e David Wassarman",
+            "tipo": "livro",
+            "isbn": "9788527738507",
+            "nota": "Guanabara Koogan, 12ª ed., 2022. Está na bibliografia de genética da USP."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
+          },
+          {
+            "t": "Genética e Biologia Molecular (UNIVESP)",
+            "a": "Claudiana Lameu",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHf3ju8GKwpkIOS5xW01pHCf",
+            "livre": true,
+            "nota": "Sete aulas em português, do DNA à regulação gênica."
+          },
+          {
+            "t": "7.016 Introductory Biology (MIT)",
+            "a": "Barbara Imperiali e Adam Martin",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/",
+            "livre": true,
+            "nota": "Curso gravado em 2018, com listas de exercícios. Em inglês."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-molecular-1",
+            "t": "O DNA é o material genético",
+            "d": "Até os anos 1940 se apostava nas proteínas. Os experimentos com pneumococos e com vírus de bactérias mudaram a resposta.",
+            "onde": "Watson, cap. 2; OpenStax, 14.1; Griffiths, cap. 7",
+            "fazer": "Leia o resumo e a discussão de Avery, MacLeod e McCarty. Liste os controles usados para descartar proteína e RNA e diga qual objeção ainda era possível em 1944.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Studies on the chemical nature of the substance inducing transformation of pneumococcal types",
+                "a": "Oswald Avery, Colin MacLeod e Maclyn McCarty",
+                "ano": 1944,
+                "url": "https://doi.org/10.1084/jem.79.2.137",
+                "nota": "O experimento que apontou o DNA."
+              }
+            ]
+          },
+          {
+            "id": "bio-molecular-2",
+            "t": "A dupla hélice e a cromatina",
+            "d": "O pareamento das bases explica como a molécula guarda e copia informação. Nos eucariotos, o DNA se enrola em histonas, e o grau de compactação influencia quais genes são lidos. Base: Química, tópico Bioquímica.",
+            "onde": "Watson, caps. 4 e 8; Fundamentos, cap. 5; OpenStax, 14.2",
+            "fazer": "Abra a estrutura 1BNA no RCSB, gire a molécula e localize os dois sulcos. Escreva a sequência das duas fitas e confira o pareamento.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Molecular Structure of Nucleic Acids",
+                "a": "James Watson e Francis Crick",
+                "ano": 1953,
+                "url": "https://doi.org/10.1038/171737a0",
+                "nota": "O artigo de duas páginas que propôs o modelo."
+              },
+              {
+                "tipo": "prática",
+                "t": "1BNA: estrutura de um dodecâmero de B-DNA",
+                "a": "RCSB Protein Data Bank",
+                "url": "https://www.rcsb.org/structure/1BNA",
+                "nota": "Estrutura em 3D no navegador."
+              }
+            ]
+          },
+          {
+            "id": "bio-molecular-3",
+            "t": "Replicação",
+            "d": "Cada fita serve de molde para uma nova. Como as polimerases só trabalham num sentido, uma das fitas é copiada aos pedaços.",
+            "onde": "Watson, cap. 9; Fundamentos, cap. 6; OpenStax, 14.3 a 14.5",
+            "fazer": "Preveja as bandas do experimento de Meselson e Stahl depois de uma, duas e três gerações em cada um dos três modelos (conservativo, semiconservativo e dispersivo). Diga em que geração cada modelo cai.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Replication of DNA in Escherichia coli",
+                "a": "Matthew Meselson e Franklin Stahl",
+                "ano": 1958,
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC528642/",
+                "nota": "Teste direto dos três modelos de replicação."
+              },
+              {
+                "tipo": "aula",
+                "t": "Replication",
+                "a": "Barbara Imperiali e Adam Martin (MIT)",
+                "ano": 2018,
+                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-7-replication/",
+                "nota": "Aula 7, com a maquinaria da forquilha."
+              }
+            ]
+          },
+          {
+            "id": "bio-molecular-4",
+            "t": "Mutação e reparo",
+            "d": "Erros de cópia, radiação e reações químicas alteram o DNA o tempo todo. Sistemas de reparo corrigem quase tudo, e o que escapa é a matéria-prima da evolução e a origem de doenças.",
+            "onde": "Watson, cap. 10; OpenStax, 14.6; Griffiths, cap. 15",
+            "fazer": "Pegue a sequência ATG GAA TTC TGG TAA, faça à mão uma troca silenciosa, uma de sentido trocado, uma sem sentido e uma inserção de uma base, e escreva a proteína de cada uma.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Nobel Prize in Chemistry 2015: press release",
+                "a": "Real Academia Sueca de Ciências",
+                "ano": 2015,
+                "url": "https://www.nobelprize.org/prizes/chemistry/2015/press-release/",
+                "nota": "Resume três mecanismos de reparo e quem os descobriu."
+              }
+            ]
+          },
+          {
+            "id": "bio-molecular-5",
+            "t": "Transcrição e processamento do RNA",
+            "d": "A RNA-polimerase copia um trecho de DNA em RNA. Nos eucariotos, o transcrito perde íntrons e pode ser montado de mais de um jeito, o que dá várias proteínas a partir do mesmo gene.",
+            "onde": "Watson, caps. 13 e 14; Fundamentos, cap. 7; OpenStax, 15.2 a 15.4",
+            "fazer": "Desenhe um gene com quatro éxons e liste todas as proteínas possíveis se o segundo e o terceiro forem opcionais. Marque promotor, sítios de splicing e cauda poli-A.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Chromatin Remodeling and Splicing",
+                "a": "Barbara Imperiali e Adam Martin (MIT)",
+                "ano": 2018,
+                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-9-chromatin-remodeling-and-splicing/",
+                "nota": "Aula 9, sobre as etapas próprias dos eucariotos."
+              },
+              {
+                "tipo": "aula",
+                "t": "Transcrição e tradução: uma revisão",
+                "a": "Claudiana Lameu (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=fJ1AnYqp5Lo",
+                "nota": "Aula 5 de Genética e Biologia Molecular."
+              }
+            ]
+          },
+          {
+            "id": "bio-molecular-6",
+            "t": "Código genético e tradução",
+            "d": "Cada trinca de bases indica um aminoácido, e o ribossomo lê a mensagem com a ajuda dos RNAs transportadores. O código é quase o mesmo em todos os seres vivos.",
+            "onde": "Watson, caps. 15 e 16; OpenStax, 15.1 e 15.5",
+            "fazer": "Baixe a sequência do mRNA da beta-globina humana no GenBank (NM_000518), cole no ORFfinder e ache o quadro de leitura que começa com a metionina certa. Traduza os dez primeiros códons à mão e compare.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "ORFfinder",
+                "a": "National Center for Biotechnology Information",
+                "url": "https://www.ncbi.nlm.nih.gov/orffinder/",
+                "nota": "Procura quadros abertos de leitura em uma sequência."
+              },
+              {
+                "tipo": "aula",
+                "t": "Translation",
+                "a": "Barbara Imperiali e Adam Martin (MIT)",
+                "ano": 2018,
+                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-10-translation/",
+                "nota": "Aula 10, com os papéis do mRNA, do tRNA e do ribossomo."
+              }
+            ]
+          },
+          {
+            "id": "bio-molecular-7",
+            "t": "Regulação gênica em bactérias",
+            "d": "O operon lac mostra a ideia central da regulação: uma proteína sente o ambiente e bloqueia ou libera a transcrição. Foi o primeiro sistema desses a ser decifrado.",
+            "onde": "Watson, cap. 18; Fundamentos, cap. 8; OpenStax, 16.1 e 16.2; Griffiths, cap. 11",
+            "fazer": "Monte uma tabela com lactose e glicose presentes ou ausentes e preveja a expressão do operon nos quatro casos. Acrescente duas linhas para bactérias sem repressor e sem operador funcional.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Regulação gênica",
+                "a": "Claudiana Lameu (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=JzOek0qh8jg",
+                "nota": "Aula 6 de Genética e Biologia Molecular."
+              }
+            ]
+          },
+          {
+            "id": "bio-molecular-8",
+            "t": "Regulação em eucariotos, epigenética e RNAs reguladores",
+            "d": "Uma célula do fígado e um neurônio têm o mesmo genoma e usam partes diferentes dele. Fatores de transcrição, marcas na cromatina e pequenos RNAs decidem quais.",
+            "onde": "Watson, caps. 19 e 20; OpenStax, 16.3 a 16.7; Griffiths, cap. 12",
+            "fazer": "Na simulação, mude a concentração do fator de transcrição, a afinidade e a degradação do mRNA, uma por vez. Registre qual mudança mais altera a quantidade final de proteína.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Fundamentos da Expressão Genética",
+                "a": "PhET (Universidade do Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/gene-expression-essentials",
+                "nota": "Simulação em português."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Nobel Prize in Physiology or Medicine 2024: press release",
+                "a": "Assembleia Nobel do Instituto Karolinska",
+                "ano": 2024,
+                "url": "https://www.nobelprize.org/prizes/medicine/2024/press-release/",
+                "nota": "Conta como um verme levou à descoberta dos microRNAs."
+              }
+            ]
+          },
+          {
+            "id": "bio-molecular-9",
+            "t": "Ferramentas: clonagem, PCR e edição de genes",
+            "d": "Enzimas de bactérias viraram instrumentos para cortar, copiar e alterar DNA. O objetivo aqui é entender o princípio de cada técnica e o que cada resultado permite afirmar.",
+            "onde": "Watson, cap. 7; Fundamentos, cap. 10; OpenStax, 17.1; UNIVESP, Genética e Biologia Molecular, aula 7",
+            "fazer": "No papel, escolha dois primers de 15 bases para amplificar um trecho de 200 bases do mRNA da beta-globina. Calcule quantas cópias há depois de 30 ciclos a partir de uma e escreva por que o número real é menor.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Recombinant DNA, Cloning, and Editing",
+                "a": "Barbara Imperiali e Adam Martin (MIT)",
+                "ano": 2018,
+                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-16-recombinant-dna-and-cloning/",
+                "nota": "Aula 16."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Nobel Prize in Chemistry 2020: popular information",
+                "a": "Real Academia Sueca de Ciências",
+                "ano": 2020,
+                "url": "https://www.nobelprize.org/prizes/chemistry/2020/popular-information/",
+                "nota": "Conta como uma defesa de bactérias virou método de edição."
+              }
+            ]
+          },
+          {
+            "id": "bio-molecular-10",
+            "t": "Genomas e bancos de dados",
+            "d": "Sequenciar ficou barato, e as sequências são públicas. Comparar um trecho desconhecido com o que já foi depositado é hoje rotina em qualquer área da biologia.",
+            "onde": "Griffiths, cap. 14; OpenStax, 17.2 a 17.5; MIT 7.016, aula 17",
+            "fazer": "Busque a beta-globina humana por BLAST e anote a identidade com chimpanzé, camundongo, galinha e um peixe. Ordene por semelhança e diga o que a ordem sugere e o que ela não prova.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "BLAST",
+                "a": "National Center for Biotechnology Information",
+                "url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi",
+                "nota": "Busca por semelhança em sequências depositadas."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The complete sequence of a human genome",
+                "a": "Sergey Nurk e outros",
+                "ano": 2022,
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9186530/",
+                "nota": "Preenche os 8% do genoma humano que faltavam."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, BIO0205 Fundamentos de Biologia Molecular: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIO0205",
+          "Unicamp, BG380 Genética Fisiológica e Molecular (catálogo 2026)",
+          "MIT, 7.016, aulas 6 a 18",
+          "Capítulos de Biologia molecular do gene, 7ª ed. (Google Livros)"
+        ]
+      },
+      {
+        "id": "bio-bioestatistica",
+        "titulo": "Bioestatística e métodos quantitativos",
+        "resumo": "Planejar, descrever e testar com dados biológicos. A teoria está em Matemática, tópicos Probabilidade e Estatística.",
+        "fontes": [
+          {
+            "t": "Bioestatística: princípios e aplicações",
+            "a": "Sidia Callegari-Jacques",
+            "tipo": "livro",
+            "isbn": "9788536300924",
+            "nota": "Artmed. Exemplos de pesquisa feita no Brasil."
+          },
+          {
+            "t": "Princípios de estatística em ecologia",
+            "a": "Nicholas Gotelli e Aaron Ellison",
+            "tipo": "livro",
+            "isbn": "9788536324326",
+            "nota": "Artmed, 2010. Forte em delineamento de estudos."
+          },
+          {
+            "t": "Análises ecológicas no R",
+            "a": "Fernando Rodrigues da Silva, Thiago Gonçalves-Souza, Gustavo Brant Paterno, Diogo Borges Provete e Maurício Humberto Vancine",
+            "tipo": "livro",
+            "isbn": "9788579175640",
+            "url": "https://analises-ecologicas.com/",
+            "livre": true,
+            "nota": "Nupeea e Canal 6, 2022. Em português, com código e dados."
+          },
+          {
+            "t": "Handbook of Biological Statistics",
+            "a": "John McDonald",
+            "tipo": "texto",
+            "url": "https://www.biostathandbook.com/",
+            "livre": true,
+            "nota": "3ª ed., 2014. Um capítulo curto para cada teste, em inglês."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-bioestatistica-1",
+            "t": "Da pergunta à variável",
+            "d": "A maior parte dos problemas de análise nasce antes da coleta, numa pergunta vaga. Definir a hipótese, a unidade amostral e o tipo de cada variável já indica quase toda a estatística que virá.",
+            "onde": "Análises ecológicas no R, cap. 2; Gotelli e Ellison, cap. 4; Callegari-Jacques, cap. 1",
+            "fazer": "Escolha uma pergunta que dê para responder no seu bairro, como se árvores maiores têm mais líquens. Escreva a hipótese, a unidade amostral, as variáveis e o gráfico que você espera ver.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Voltando ao básico: como dominar a arte de fazer perguntas cientificamente relevantes",
+                "a": "Thiago Gonçalves-Souza e outros",
+                "ano": 2022,
+                "url": "https://analises-ecologicas.com/cap2",
+                "nota": "Capítulo 2 do livro aberto, com um guia que liga a hipótese às variáveis e à análise."
+              }
+            ]
+          },
+          {
+            "id": "bio-bioestatistica-2",
+            "t": "Organizar dados e começar no R",
+            "d": "Uma planilha com uma linha por observação e uma coluna por variável evita horas de conserto. O R é gratuito e é a linguagem mais usada em ecologia e genômica.",
+            "onde": "Análises ecológicas no R, caps. 3 a 5; Gotelli e Ellison, cap. 8",
+            "fazer": "Instale o R, carregue o pacote palmerpenguins e calcule a massa média por espécie e sexo. Salve o script e rode tudo de novo do zero para ver se funciona.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Data Organization in Spreadsheets",
+                "a": "Karl Broman e Kara Woo",
+                "ano": 2018,
+                "url": "https://doi.org/10.1080/00031305.2017.1375989",
+                "nota": "Doze regras curtas para planilhas que não dão problema."
+              },
+              {
+                "tipo": "prática",
+                "t": "palmerpenguins",
+                "a": "Allison Horst, Alison Hill e Kristen Gorman",
+                "url": "https://allisonhorst.github.io/palmerpenguins/",
+                "nota": "Medidas de três espécies de pinguins, prontas para praticar."
+              }
+            ]
+          },
+          {
+            "id": "bio-bioestatistica-3",
+            "t": "Descrever e desenhar dados",
+            "d": "Média e desvio resumem, mas podem esconder grupos, valores extremos e amostras pequenas. Mostrar os pontos costuma ser mais honesto que uma barra.",
+            "onde": "Callegari-Jacques, caps. 1 a 3; Análises ecológicas no R, cap. 6",
+            "fazer": "Faça três gráficos do comprimento do bico dos pinguins: barras com erro, caixa e pontos. Escreva o que só aparece no último.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm",
+                "a": "Tracey Weissgerber e outros",
+                "ano": 2015,
+                "url": "https://doi.org/10.1371/journal.pbio.1002128",
+                "nota": "Mostra como dados diferentes geram a mesma barra."
+              }
+            ]
+          },
+          {
+            "id": "bio-bioestatistica-4",
+            "t": "Delineamento e pseudorrepetição",
+            "d": "Aleatorização, repetição e controle separam o efeito que interessa do resto. Medir dez folhas da mesma planta não equivale a medir dez plantas.",
+            "onde": "Gotelli e Ellison, caps. 6 e 7; Callegari-Jacques, cap. 16",
+            "fazer": "Um pesquisador põe 50 peixes em dois aquários, um com o tratamento e outro sem. Diga qual é o n, por quê, e redesenhe o estudo com os mesmos 50 peixes.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Pseudoreplication and the Design of Ecological Field Experiments",
+                "a": "Stuart Hurlbert",
+                "ano": 1984,
+                "url": "https://doi.org/10.2307/1942661",
+                "nota": "Deu nome ao erro e mostrou como era comum nos artigos da época."
+              }
+            ]
+          },
+          {
+            "id": "bio-bioestatistica-5",
+            "t": "Estimativa e incerteza",
+            "d": "Uma amostra dá uma estimativa, e o intervalo de confiança diz o quanto ela pode variar. Erro-padrão e desvio-padrão medem coisas diferentes e são trocados com frequência.",
+            "onde": "Callegari-Jacques, caps. 4 e 5; Gotelli e Ellison, cap. 3",
+            "fazer": "No R, sorteie mil amostras de 10 pinguins e calcule o intervalo de 95% de cada uma. Conte quantos contêm a média do conjunto todo e repita com amostras de 40.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Confidence limits",
+                "a": "John McDonald",
+                "ano": 2014,
+                "url": "https://www.biostathandbook.com/confidence.html",
+                "nota": "Explica o que o intervalo garante e o que não garante."
+              }
+            ]
+          },
+          {
+            "id": "bio-bioestatistica-6",
+            "t": "Testes de hipótese e a discussão do valor p",
+            "d": "O valor p é a probabilidade de dados tão extremos quanto os seus se a hipótese nula fosse verdadeira. Há debate aberto sobre o que fazer com ele: endurecer o limite, abandonar a palavra \"significativo\" ou mudar de método.",
+            "onde": "Callegari-Jacques, cap. 6; Gotelli e Ellison, caps. 4 e 5",
+            "fazer": "Leia a proposta de Benjamin e a de Amrhein e escreva, em um parágrafo para cada, o problema que veem e a solução. Feche dizendo o que cada uma custaria a um estudo pequeno.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The ASA Statement on p-Values: Context, Process, and Purpose",
+                "a": "Ronald Wasserstein e Nicole Lazar",
+                "ano": 2016,
+                "url": "https://doi.org/10.1080/00031305.2016.1154108",
+                "nota": "Seis princípios da associação americana de estatística."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Redefine statistical significance",
+                "a": "Daniel Benjamin e outros",
+                "ano": 2018,
+                "url": "https://doi.org/10.1038/s41562-017-0189-z",
+                "nota": "Propõe passar o limite para descobertas novas de 0,05 para 0,005."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Scientists rise up against statistical significance",
+                "a": "Valentin Amrhein, Sander Greenland e Blake McShane",
+                "ano": 2019,
+                "url": "https://doi.org/10.1038/d41586-019-00857-9",
+                "nota": "Defende abandonar a divisão entre significativo e não significativo."
+              }
+            ]
+          },
+          {
+            "id": "bio-bioestatistica-7",
+            "t": "Comparar médias: teste t e ANOVA",
+            "d": "O teste t compara dois grupos e a análise de variância compara vários. Os dois têm pressupostos que se conferem olhando os resíduos.",
+            "onde": "Callegari-Jacques, caps. 7 a 9 e 17; Gotelli e Ellison, cap. 10; McDonald, capítulos do teste t e da ANOVA de um fator",
+            "fazer": "Compare a massa das três espécies de pinguins com ANOVA, confira os resíduos e relate o tamanho da diferença em gramas, além do p.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "One-way anova",
+                "a": "John McDonald",
+                "ano": 2014,
+                "url": "https://www.biostathandbook.com/onewayanova.html",
+                "nota": "Um exemplo completo, com pressupostos e alternativas."
+              }
+            ]
+          },
+          {
+            "id": "bio-bioestatistica-8",
+            "t": "Contagens e tabelas",
+            "d": "Muitos dados biológicos são contagens: com flor ou sem, vivo ou morto, macho ou fêmea. O qui-quadrado compara o que se contou com o que se esperaria.",
+            "onde": "Callegari-Jacques, caps. 12 a 15; McDonald, capítulo do qui-quadrado de independência",
+            "fazer": "Conte 100 plantas de calçada ou de praça em dois lugares, anotando se têm flor. Monte a tabela 2 por 2, teste a independência e escreva o resultado numa frase.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Chi-square test of independence",
+                "a": "John McDonald",
+                "ano": 2014,
+                "url": "https://www.biostathandbook.com/chiind.html",
+                "nota": "Com a indicação de quando o teste não serve."
+              }
+            ]
+          },
+          {
+            "id": "bio-bioestatistica-9",
+            "t": "Correlação, regressão e modelos lineares",
+            "d": "A regressão descreve como uma variável muda com outra. Teste t, ANOVA e regressão são casos do mesmo modelo, e correlação entre duas variáveis não mostra qual causa qual.",
+            "onde": "Callegari-Jacques, caps. 10 e 11; Gotelli e Ellison, cap. 9; Análises ecológicas no R, caps. 7 e 8",
+            "fazer": "Ajuste a regressão entre comprimento e profundidade do bico dos pinguins, primeiro com todos e depois por espécie. O sinal da inclinação muda; explique por quê.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Modelos lineares",
+                "a": "Fernando Rodrigues da Silva e outros",
+                "ano": 2022,
+                "url": "https://analises-ecologicas.com/cap7",
+                "nota": "Capítulo 7 do livro aberto, com código e exercícios."
+              }
+            ]
+          },
+          {
+            "id": "bio-bioestatistica-10",
+            "t": "Poder, testes múltiplos e reprodutibilidade",
+            "d": "Um estudo pequeno encontra pouco, e o que encontra tende a estar exagerado. Testar muitas hipóteses sem corrigir produz descobertas falsas em série.",
+            "onde": "McDonald, capítulos de análise de poder e de comparações múltiplas; Callegari-Jacques, cap. 6",
+            "fazer": "No R, gere 100 comparações em que não há diferença nenhuma e conte quantas dão p abaixo de 0,05. Aplique a correção de Benjamini-Hochberg e conte de novo.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Why Most Published Research Findings Are False",
+                "a": "John Ioannidis",
+                "ano": 2005,
+                "url": "https://doi.org/10.1371/journal.pmed.0020124",
+                "nota": "Argumento baseado em poder, viés e número de testes; foi contestado nos detalhes e marcou a discussão."
+              },
+              {
+                "tipo": "texto",
+                "t": "Multiple comparisons",
+                "a": "John McDonald",
+                "ano": 2014,
+                "url": "https://www.biostathandbook.com/multiplecomparisons.html",
+                "nota": "Compara Bonferroni e Benjamini-Hochberg."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, MAE0116 Noções de Estatística: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=MAE0116",
+          "Unicamp, BG200 Bioestatística (catálogo 2026)",
+          "Cambridge, NST IA, Mathematics for Biological Sciences",
+          "Capítulos de Bioestatística: princípios e aplicações e de Princípios de estatística em ecologia (Google Livros)",
+          "Sumário de Análises ecológicas no R"
+        ]
+      },
+      {
+        "id": "bio-evolucao",
+        "titulo": "Evolução",
+        "resumo": "Os processos que mudam as populações e a história que eles produziram. Dá sentido a todo o resto da trilha.",
+        "fontes": [
+          {
+            "t": "Evolução",
+            "a": "Mark Ridley",
+            "tipo": "livro",
+            "isbn": "9788536306353",
+            "nota": "Artmed, 3ª ed., 2006. Na bibliografia da USP."
+          },
+          {
+            "t": "Principles of Evolution, Ecology and Behavior (Yale, EEB 122)",
+            "a": "Stephen Stearns",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122",
+            "livre": true,
+            "nota": "36 aulas gravadas, com transcrição. Em inglês."
+          },
+          {
+            "t": "Evolução (UNIVESP)",
+            "a": "Francisco Rômulo Monte Ferreira",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHdQKHrp-VbA59zTKo6LKCmq",
+            "livre": true,
+            "nota": "Seis aulas em português."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
+          },
+          {
+            "t": "Understanding Evolution",
+            "a": "Museu de Paleontologia da Universidade da Califórnia",
+            "tipo": "texto",
+            "url": "https://evolution.berkeley.edu/evolution-101/",
+            "livre": true,
+            "nota": "Texto introdutório ilustrado, em inglês."
+          },
+          {
+            "t": "On the Origin of Species",
+            "a": "Charles Darwin",
+            "tipo": "texto",
+            "url": "https://darwin-online.org.uk/EditorialIntroductions/Freeman_OntheOriginofSpecies.html",
+            "livre": true,
+            "nota": "Todas as edições inglesas, no Darwin Online. A 1ª, de 1859, é a melhor para começar."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-evolucao-1",
+            "t": "A ideia e as evidências",
+            "d": "As espécies mudam e descendem de ancestrais comuns. Fósseis, anatomia comparada, distribuição geográfica e DNA apontam para a mesma história, e por isso a evolução é fato estabelecido.",
+            "onde": "Ridley, caps. 1 e 3; OpenStax, 18.1; UNIVESP, Evolução, aulas 1 a 3",
+            "fazer": "Liste quatro tipos de evidência e dê, para cada um, um exemplo com organismo do Brasil. Escreva que achado contrariaria a ancestralidade comum.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "The Nature of Evolution: Selection, Inheritance, and History",
+                "a": "Stephen Stearns (Yale)",
+                "ano": 2009,
+                "url": "https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122/lecture-1",
+                "nota": "Aula 1, visão geral do curso."
+              },
+              {
+                "tipo": "aula",
+                "t": "A teoria da evolução de Charles Darwin",
+                "a": "Francisco Rômulo Monte Ferreira (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=wOxj970y5rA",
+                "nota": "Aula 2 de Evolução."
+              }
+            ]
+          },
+          {
+            "id": "bio-evolucao-2",
+            "t": "Populações e o equilíbrio de Hardy-Weinberg",
+            "d": "Evolução, no nível da população, é mudança na frequência de alelos. O modelo sem mudança nenhuma serve de régua: o desvio dele indica que algo está agindo. Base: Matemática, tópico Probabilidade.",
+            "onde": "Ridley, cap. 5; OpenStax, 19.1 e 19.2",
+            "fazer": "Numa população com 360 pessoas MM, 480 MN e 160 NN, calcule as frequências e teste o equilíbrio. Depois mude os números até obter excesso de homozigotos e liste três causas possíveis.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Population and Quantitative Genetics",
+                "a": "Graham Coop",
+                "url": "https://github.com/cooplab/popgen-notes",
+                "nota": "Notas de aula abertas da Universidade da Califórnia em Davis, para ir além do livro."
+              }
+            ]
+          },
+          {
+            "id": "bio-evolucao-3",
+            "t": "Seleção natural",
+            "d": "Se há variação herdável que afeta a reprodução, a composição da população muda. A seleção pode ser medida em poucos anos, em bicos de tentilhões ou em insetos resistentes a inseticida.",
+            "onde": "Ridley, caps. 4 e 5; OpenStax, 19.3",
+            "fazer": "Na simulação, rode cinco vezes a mesma seleção contra pelagem marrom com população inicial pequena. Compare o tempo até o alelo sumir e explique por que varia.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Seleção Natural",
+                "a": "PhET (Universidade do Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/natural-selection",
+                "nota": "Coelhos, lobos e mutações, em português."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Unpredictable Evolution in a 30-Year Study of Darwin's Finches",
+                "a": "Peter Grant e Rosemary Grant",
+                "ano": 2002,
+                "url": "https://doi.org/10.1126/science.1070315",
+                "nota": "Três décadas de medidas numa ilha de Galápagos."
+              }
+            ]
+          },
+          {
+            "id": "bio-evolucao-4",
+            "t": "Deriva genética e teoria neutra",
+            "d": "Em populações finitas, alelos mudam de frequência por acaso. Kimura propôs que a maior parte da evolução molecular é desse tipo, e ainda se discute quanto do genoma segue essa regra.",
+            "onde": "Ridley, caps. 6 e 7; UNIVESP, Evolução, aula 4",
+            "fazer": "Com uma moeda ou no R, simule um alelo com frequência de 0,5 em populações de 10 e de 100 indivíduos por 20 gerações. Faça dez repetições de cada e conte quantas fixaram.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Neutral Theory in Light of Natural Selection",
+                "a": "Andrew Kern e Matthew Hahn",
+                "ano": 2018,
+                "url": "https://doi.org/10.1093/molbev/msy092",
+                "nota": "Defende que a seleção é tão presente que a teoria neutra perdeu o papel de explicação padrão."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The importance of the Neutral Theory in 1968 and 50 years on: a response to Kern and Hahn 2018",
+                "a": "Jeffrey Jensen e outros",
+                "ano": 2019,
+                "url": "https://doi.org/10.1111/evo.13650",
+                "nota": "Resposta que defende a teoria neutra como ponto de partida."
+              }
+            ]
+          },
+          {
+            "id": "bio-evolucao-5",
+            "t": "De onde vem a variação: mutação, recombinação e sexo",
+            "d": "A mutação cria variantes e a recombinação as combina. O sexo custa caro, já que só metade dos genes passa adiante, e explicar por que ele persiste é um problema antigo.",
+            "onde": "Ridley, cap. 12; UNIVESP, Evolução, aula 5",
+            "fazer": "Escreva o custo do sexo como uma conta: compare duas linhagens, uma com machos e outra só de fêmeas, por cinco gerações. Depois anote duas hipóteses que compensariam a diferença e o que cada uma prevê.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "The Evolution of Sex",
+                "a": "Stephen Stearns (Yale)",
+                "ano": 2009,
+                "url": "https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122/lecture-9",
+                "nota": "Aula 9."
+              }
+            ]
+          },
+          {
+            "id": "bio-evolucao-6",
+            "t": "Adaptação e seus limites",
+            "d": "Nem todo traço é adaptação: alguns são subproduto, acaso ou herança. Gould e Lewontin criticaram quem inventa uma função para tudo; outros biólogos respondem que a hipótese adaptativa bem testada continua a melhor ferramenta.",
+            "onde": "Ridley, cap. 10",
+            "fazer": "Escolha um traço humano, como o queixo ou o riso. Escreva uma explicação adaptativa, uma não adaptativa e o dado que decidiria entre elas.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The spandrels of San Marco and the Panglossian paradigm",
+                "a": "Stephen Jay Gould e Richard Lewontin",
+                "ano": 1979,
+                "url": "https://doi.org/10.1098/rspb.1979.0086",
+                "nota": "A crítica clássica ao programa adaptacionista."
+              },
+              {
+                "tipo": "texto",
+                "t": "Adaptationism",
+                "a": "Steven Orzack e Patrick Forber",
+                "url": "https://plato.stanford.edu/entries/adaptationism/",
+                "nota": "Verbete que separa três versões do adaptacionismo e as respostas a cada uma."
+              }
+            ]
+          },
+          {
+            "id": "bio-evolucao-7",
+            "t": "Unidades de seleção e cooperação",
+            "d": "A seleção pode agir sobre genes, indivíduos e, em certas condições, grupos. Quanto peso dar a cada nível, e se o parentesco basta para explicar insetos sociais, segue em disputa.",
+            "onde": "Ridley, cap. 11",
+            "fazer": "Resuma em cinco linhas o argumento de Nowak, Tarnita e Wilson e em cinco o de Abbot e colegas. Marque o ponto exato em que discordam: os fatos, a matemática ou o que conta como explicação.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The evolution of eusociality",
+                "a": "Martin Nowak, Corina Tarnita e Edward Wilson",
+                "ano": 2010,
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3279739/",
+                "nota": "Argumenta que a aptidão inclusiva é dispensável."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Inclusive fitness theory and eusociality",
+                "a": "Patrick Abbot e outros",
+                "ano": 2011,
+                "url": "https://doi.org/10.1038/nature09831",
+                "nota": "Resposta assinada por 137 pesquisadores."
+              },
+              {
+                "tipo": "texto",
+                "t": "Units and Levels of Selection",
+                "a": "Elisabeth Lloyd",
+                "url": "https://plato.stanford.edu/entries/selection-units/",
+                "nota": "Verbete que separa as perguntas misturadas no debate."
+              }
+            ]
+          },
+          {
+            "id": "bio-evolucao-8",
+            "t": "Espécies e especiação",
+            "d": "Há vários conceitos de espécie, porque a fronteira entre linhagens é gradual. O isolamento geográfico é a via mais documentada de especiação, e há casos sem ele.",
+            "onde": "Ridley, caps. 13 e 14; OpenStax, 18.2 e 18.3",
+            "fazer": "Aplique três conceitos (biológico, filogenético e ecológico) a um caso: cão, lobo e coiote. Registre em que cada um dá resposta diferente e que dado falta.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Species Concepts and Species Delimitation",
+                "a": "Kevin de Queiroz",
+                "ano": 2007,
+                "url": "https://doi.org/10.1080/10635150701701083",
+                "nota": "Propõe separar o que uma espécie é dos critérios usados para reconhecê-la."
+              },
+              {
+                "tipo": "aula",
+                "t": "Species and Speciation",
+                "a": "Stephen Stearns (Yale)",
+                "ano": 2009,
+                "url": "https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122/lecture-14",
+                "nota": "Aula 14."
+              }
+            ]
+          },
+          {
+            "id": "bio-evolucao-9",
+            "t": "Seleção sexual e coevolução",
+            "d": "Parte da seleção vem da disputa por parceiros e parte vem de outras espécies. Flores e polinizadores, parasitas e hospedeiros mudam em resposta uns aos outros.",
+            "onde": "Ridley, caps. 12 e 22",
+            "fazer": "Observe por 20 minutos, sem tocar, as visitas a uma planta florida. Anote quem visita, quanto tempo fica e se encosta nas anteras, e diga qual visitante é o melhor candidato a polinizador.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Sexual Selection",
+                "a": "Stephen Stearns (Yale)",
+                "ano": 2009,
+                "url": "https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122/lecture-13",
+                "nota": "Aula 13."
+              },
+              {
+                "tipo": "aula",
+                "t": "Coevolution",
+                "a": "Stephen Stearns (Yale)",
+                "ano": 2009,
+                "url": "https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122/lecture-20",
+                "nota": "Aula 20."
+              }
+            ]
+          },
+          {
+            "id": "bio-evolucao-10",
+            "t": "Macroevolução e a síntese estendida",
+            "d": "Radiações, extinções e novidades de forma aparecem na escala de milhões de anos. Alguns biólogos pedem que a teoria dê mais espaço a desenvolvimento, plasticidade e construção de nicho; outros respondem que ela já os inclui.",
+            "onde": "Ridley, caps. 18, 20, 21 e 23",
+            "fazer": "Na edição de 2014 da Nature, leia os dois lados e preencha uma tabela: fenômeno citado, o que um lado diz que falta, como o outro o acomoda.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Does evolutionary theory need a rethink?",
+                "a": "Kevin Laland, Gregory Wray, Hopi Hoekstra e outros",
+                "ano": 2014,
+                "url": "https://doi.org/10.1038/514161a",
+                "nota": "Dois grupos respondem sim e não, lado a lado."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The extended evolutionary synthesis: its structure, assumptions and predictions",
+                "a": "Kevin Laland e outros",
+                "ano": 2015,
+                "url": "https://doi.org/10.1098/rspb.2015.1019",
+                "nota": "A proposta detalhada pelos defensores."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, BIO0208 Processos Evolutivos: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIO0208",
+          "Unicamp, BG180 Introdução à Evolução e BG480 Genética e Evolução (catálogo 2026)",
+          "Yale, EEB 122, lista de aulas",
+          "Lista de capítulos de Evolução, 3ª ed. (Livraria Martins Fontes)"
+        ]
+      },
+      {
+        "id": "bio-sistematica",
+        "titulo": "Sistemática, filogenia e biogeografia",
+        "resumo": "Como se nomeia, se agrupa e se reconstrói a história dos seres vivos no tempo e no espaço.",
+        "fontes": [
+          {
+            "t": "Sistemática vegetal: um enfoque filogenético",
+            "a": "Walter Judd e outros",
+            "tipo": "livro",
+            "isbn": "9788536319087",
+            "nota": "Artmed, 3ª ed., 2009 (e-book). Os capítulos iniciais servem para qualquer grupo de organismos."
+          },
+          {
+            "t": "Evolução",
+            "a": "Mark Ridley",
+            "tipo": "livro",
+            "isbn": "9788536306353",
+            "nota": "Artmed, 3ª ed., 2006. Na bibliografia da USP."
+          },
+          {
+            "t": "Paleontologia: conceitos e métodos",
+            "a": "Ismar de Souza Carvalho (org.)",
+            "tipo": "livro",
+            "isbn": "9788571934719",
+            "nota": "Interciência, 2024. Capítulos de pesquisadores brasileiros."
+          },
+          {
+            "t": "Biogeografia da América do Sul",
+            "a": "Claudio de Carvalho e Eduardo Almeida (orgs.)",
+            "tipo": "livro",
+            "isbn": "9788527729086",
+            "nota": "Roca, 2ª ed., 2016. Análise de tempo, espaço e forma por autores brasileiros. Na bibliografia da USP."
+          },
+          {
+            "t": "Understanding Evolution",
+            "a": "Museu de Paleontologia da Universidade da Califórnia",
+            "tipo": "texto",
+            "url": "https://evolution.berkeley.edu/evolution-101/",
+            "livre": true,
+            "nota": "Texto introdutório ilustrado, em inglês."
+          },
+          {
+            "t": "Digital Encyclopedia of Ancient Life",
+            "a": "Paleontological Research Institution",
+            "tipo": "texto",
+            "url": "https://www.digitalatlasofancientlife.org/learn/",
+            "livre": true,
+            "nota": "Livro aberto sobre fósseis, com modelos 3D. Em inglês."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-sistematica-1",
+            "t": "Nomear e classificar",
+            "d": "Um nome científico liga a espécie a um exemplar depositado num museu ou herbário. A classificação atual procura espelhar parentesco, e as categorias acima de espécie são convenções.",
+            "onde": "Judd, caps. 1 e 3; OpenStax, 20.1; Carvalho, \"Taxonomia e sistemática\" (cap. 11)",
+            "fazer": "Escolha um animal e uma planta do seu bairro e escreva a classificação completa de cada um. No código zoológico, procure o princípio da prioridade e explique para que serve.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "International Code of Zoological Nomenclature",
+                "a": "Comissão Internacional de Nomenclatura Zoológica",
+                "ano": 1999,
+                "url": "https://code.iczn.org/",
+                "nota": "Texto oficial das regras para nomes de animais."
+              }
+            ]
+          },
+          {
+            "id": "bio-sistematica-2",
+            "t": "Caracteres e homologia",
+            "d": "Semelhança pode vir de um ancestral comum ou de adaptações parecidas. Separar homologia de convergência é o primeiro passo de qualquer árvore.",
+            "onde": "Judd, cap. 4; OpenStax, 20.2; Understanding Evolution, \"Homologies and analogies\"",
+            "fazer": "Compare a asa do morcego, a do pombo e a da borboleta como membro e como asa. Diga em que nível são homólogas e em que nível não são.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Homologies and analogies",
+                "a": "Museu de Paleontologia da Universidade da Califórnia",
+                "url": "https://evolution.berkeley.edu/evolution-101/the-history-of-life-looking-at-the-patterns/homologies-and-analogies/",
+                "nota": "Explicação curta, com figuras."
+              }
+            ]
+          },
+          {
+            "id": "bio-sistematica-3",
+            "t": "Ler uma árvore",
+            "d": "Numa filogenia o que conta é a ordem dos ramos, e os nós podem girar sem mudar nada. Nenhuma espécie viva é ancestral de outra nem está mais acima na escala.",
+            "onde": "OpenStax, 20.1 e 20.2; Understanding Evolution, \"Understanding phylogenies\"; Digital Encyclopedia of Ancient Life, \"Reading trees\"",
+            "fazer": "Desenhe a árvore de humano, chimpanzé, camundongo, galinha e sapo de três modos que pareçam diferentes e sejam iguais. Marque um grupo monofilético e um parafilético.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Tree-Thinking Challenge",
+                "a": "David Baum, Stacey Smith e Samuel Donovan",
+                "ano": 2005,
+                "url": "https://doi.org/10.1126/science.1117727",
+                "nota": "Mostra os erros de leitura mais comuns e traz um teste no material suplementar."
+              },
+              {
+                "tipo": "texto",
+                "t": "Reading Trees",
+                "a": "Paleontological Research Institution",
+                "url": "https://www.digitalatlasofancientlife.org/learn/systematics/phylogenetics/reading-trees/",
+                "nota": "Capítulo com exemplos passo a passo."
+              }
+            ]
+          },
+          {
+            "id": "bio-sistematica-4",
+            "t": "Parcimônia e grupo externo",
+            "d": "Entre árvores possíveis, a parcimônia prefere a que pede menos mudanças. Um parente de fora do grupo indica qual estado do caráter é o mais antigo.",
+            "onde": "Ridley, cap. 15; Judd, cap. 2",
+            "fazer": "Monte uma matriz de cinco animais e seis caracteres, escolha o grupo externo e ache à mão a árvore mais curta. Conte os passos de outra árvore e compare.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Building Trees",
+                "a": "Paleontological Research Institution",
+                "url": "https://www.digitalatlasofancientlife.org/learn/systematics/phylogenetics/building-trees/",
+                "nota": "Constrói uma árvore com caracteres simples, sem programa."
+              }
+            ]
+          },
+          {
+            "id": "bio-sistematica-5",
+            "t": "Árvores com DNA",
+            "d": "Com sequências, a árvore depende de um modelo de como as bases mudam. Máxima verossimilhança e inferência bayesiana são hoje os métodos mais usados. Base: Matemática, tópico Estatística.",
+            "onde": "Judd, cap. 5; Ridley, cap. 15",
+            "fazer": "Baixe a sequência do citocromo b de seis mamíferos no GenBank, alinhe e gere a árvore no NGPhylogeny. Compare com a classificação conhecida e explique uma diferença, se houver.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "NGPhylogeny.fr",
+                "a": "Frédéric Lemoine e outros",
+                "url": "https://ngphylogeny.fr/",
+                "nota": "Alinha sequências e monta árvores no navegador, sem conta."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Molecular phylogenetics: principles and practice",
+                "a": "Ziheng Yang e Bruce Rannala",
+                "ano": 2012,
+                "url": "https://doi.org/10.1038/nrg3186",
+                "nota": "Revisão dos métodos, na bibliografia da USP."
+              }
+            ]
+          },
+          {
+            "id": "bio-sistematica-6",
+            "t": "A árvore da vida",
+            "d": "Woese separou a vida em três domínios ao comparar RNA de ribossomos. Com mais genomas, boa parte dos estudos põe os eucariotos dentro das arqueias, e o desenho segue mudando.",
+            "onde": "OpenStax, 20.3; Ridley, cap. 15",
+            "fazer": "No OneZoom, percorra o caminho do ser humano até a onça-pintada e até o ipê. Anote a idade de cada ancestral comum e dois grupos que você não conhecia.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya",
+                "a": "Carl Woese, Otto Kandler e Mark Wheelis",
+                "ano": 1990,
+                "url": "https://doi.org/10.1073/pnas.87.12.4576",
+                "nota": "A proposta dos três domínios."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A new view of the tree of life",
+                "a": "Laura Hug e outros",
+                "ano": 2016,
+                "url": "https://doi.org/10.1038/nmicrobiol.2016.48",
+                "nota": "Árvore com mais de três mil organismos; grande parte da diversidade é de bactérias nunca cultivadas."
+              },
+              {
+                "tipo": "prática",
+                "t": "OneZoom",
+                "a": "James Rosindell e Yan Wong",
+                "url": "https://www.onezoom.org/",
+                "nota": "A árvore da vida num mapa que aumenta."
+              }
+            ]
+          },
+          {
+            "id": "bio-sistematica-7",
+            "t": "Tempo geológico e datação",
+            "d": "Camadas dão a ordem dos acontecimentos e isótopos dão a idade em anos. A tabela do tempo geológico é revista todo ano por uma comissão internacional.",
+            "onde": "Carvalho, caps. 6 e 7 (\"O tempo geológico e evolução da vida\"); Digital Encyclopedia of Ancient Life, \"Geological Time\"",
+            "fazer": "Faça uma linha do tempo num barbante de 4,6 metros, com 1 milímetro para cada milhão de anos. Marque a primeira célula, os animais, as plantas terrestres, os dinossauros e o Homo sapiens.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "International Chronostratigraphic Chart",
+                "a": "Comissão Internacional de Estratigrafia",
+                "url": "https://stratigraphy.org/chart",
+                "nota": "Tabela oficial, com tradução para o português."
+              }
+            ]
+          },
+          {
+            "id": "bio-sistematica-8",
+            "t": "Fósseis e extinções em massa",
+            "d": "Só uma fração mínima dos seres vivos vira fóssil, e o registro favorece partes duras e ambientes com sedimento. Mesmo assim mostra cinco grandes extinções, uma delas ligada ao impacto de um asteroide.",
+            "onde": "Carvalho, cap. 1 (\"Objetivos e princípios\") e cap. 10, sobre extinções; Ridley, cap. 23; Digital Encyclopedia of Ancient Life, \"Nature of the Fossil Record\"",
+            "fazer": "No navegador da Paleobiology Database, filtre o Cretáceo no Brasil e liste os grupos achados no Araripe. Diga que tipo de ser vivo falta ali e por quê.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "PBDB Navigator",
+                "a": "Paleobiology Database",
+                "url": "https://paleobiodb.org/navigator/",
+                "nota": "Mapa mundial de fósseis por período e grupo."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Extraterrestrial Cause for the Cretaceous-Tertiary Extinction",
+                "a": "Luis Alvarez e outros",
+                "ano": 1980,
+                "url": "https://doi.org/10.1126/science.208.4448.1095",
+                "nota": "A hipótese do impacto, a partir do irídio nas rochas."
+              }
+            ]
+          },
+          {
+            "id": "bio-sistematica-9",
+            "t": "Biogeografia",
+            "d": "Onde as espécies vivem depende do ambiente de hoje e da história: continentes que se separaram, rios que mudaram, dispersões raras. A América do Sul ficou isolada por dezenas de milhões de anos e tem uma fauna própria.",
+            "onde": "Ridley, cap. 17; OpenStax, 44.2; Carvalho e Almeida, capítulos introdutórios",
+            "fazer": "No TimeTree, veja a idade da separação entre avestruz e ema e compare com a abertura do Atlântico Sul. Diga se a data combina melhor com separação dos continentes ou com dispersão.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "TimeTree",
+                "a": "Sudhir Kumar, Blair Hedges e outros",
+                "url": "https://timetree.org/",
+                "nota": "Reúne datas de divergência publicadas."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Amazonia is the primary source of Neotropical biodiversity",
+                "a": "Alexandre Antonelli e outros",
+                "ano": 2018,
+                "url": "https://doi.org/10.1073/pnas.1713819115",
+                "nota": "Mede as trocas de linhagens entre a Amazônia e as outras regiões."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, 0410107 Princípios de Sistemática e Biogeografia: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=0410107",
+          "USP, 0410113 Diversidade Biológica e Filogenia e 0440621 Fundamentos de Geologia e Paleontologia",
+          "Unicamp, BZ183 Sistemática Zoológica e Biodiversidade, BT205 Biogeografia e GM460 (catálogo 2026)",
+          "Capítulos de Sistemática vegetal, Evolução e Paleontologia: conceitos e métodos (Google Livros)"
+        ]
+      },
+      {
+        "id": "bio-microbiologia",
+        "titulo": "Microbiologia",
+        "resumo": "Bactérias, arqueias, vírus, protistas e fungos: diversidade, ecologia e doença. Tudo no plano conceitual, sem cultivo.",
+        "fontes": [
+          {
+            "t": "Microbiologia de Brock",
+            "a": "Michael Madigan e outros",
+            "tipo": "livro",
+            "isbn": "9788582712986",
+            "nota": "Artmed, 14ª ed., 2016 (o ISBN é o do e-book). Na bibliografia da USP."
+          },
+          {
+            "t": "Microbiology",
+            "a": "Nina Parker, Mark Schneegurt, Anh-Hue Thi Tu e outros",
+            "tipo": "livro",
+            "isbn": "9781938168147",
+            "url": "https://openstax.org/details/books/microbiology",
+            "livre": true,
+            "nota": "OpenStax. Em inglês, aberto na web."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
+          },
+          {
+            "t": "Microbiologia e Imunologia (UNIVESP)",
+            "a": "Ivana Brito",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHeTZzuVTNYmih1bKdpR9tnx",
+            "livre": true,
+            "nota": "14 aulas em português."
+          },
+          {
+            "t": "Virology Lectures 2024 (Universidade Columbia)",
+            "a": "Vincent Racaniello",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLGhmZX2NKiNktEViriylQ3haM_a_kAfbk",
+            "livre": true,
+            "nota": "Curso completo de virologia, em inglês."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-microbiologia-1",
+            "t": "Um mundo que não se vê",
+            "d": "Microrganismos surgiram bilhões de anos antes dos animais e fazem quase todos os ciclos da matéria. Os experimentos de Pasteur encerraram a ideia de geração espontânea nas condições atuais.",
+            "onde": "Brock, cap. 1; Microbiology, 1.1 a 1.3 e 3.1; UNIVESP, Microbiologia e Imunologia, aula 1",
+            "fazer": "Desenhe os frascos de pescoço de cisne de Pasteur e escreva o resultado previsto por quem defendia e por quem negava a geração espontânea. Aponte o controle.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "O mundo microbiano e você",
+                "a": "Ivana Brito (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=HljNRejPDrU",
+                "nota": "Aula 1."
+              }
+            ]
+          },
+          {
+            "id": "bio-microbiologia-2",
+            "t": "A célula de bactérias e arqueias",
+            "d": "Sem núcleo e quase sempre muito menores que as nossas, essas células têm parede, ribossomos próprios e às vezes flagelos. Vários antibióticos funcionam porque atacam essas diferenças.",
+            "onde": "Brock, cap. 2; Microbiology, 3.3; UNIVESP, Microbiologia e Imunologia, aula 3",
+            "fazer": "Calcule a razão entre superfície e volume de uma esfera de 1 e de 20 micrômetros. Explique com o resultado por que bactérias absorvem nutrientes sem sistema de transporte interno.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Biologia geral das bactérias e arqueias",
+                "a": "Ivana Brito (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=kri0zUky1Uc",
+                "nota": "Aula 3."
+              }
+            ]
+          },
+          {
+            "id": "bio-microbiologia-3",
+            "t": "Metabolismo e crescimento",
+            "d": "Há microrganismos que respiram oxigênio, ferro, enxofre ou nitrato. Uma população com recursos de sobra cresce em progressão geométrica, e depois para.",
+            "onde": "Brock, caps. 3, 5 e 13; Microbiology, 8.1 a 8.6 e 9.1 a 9.5",
+            "fazer": "Com tempo de geração de 20 minutos, calcule quantas células uma bactéria daria em 48 horas e a massa delas, com 1 picograma por célula. Compare com a massa da Terra e diga o que o modelo ignora.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Crescimento microbiano e controle",
+                "a": "Ivana Brito (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=VZr3iKAlslw",
+                "nota": "Aula 4, sobre as fases do crescimento."
+              }
+            ]
+          },
+          {
+            "id": "bio-microbiologia-4",
+            "t": "Genética bacteriana e transferência de genes",
+            "d": "Bactérias trocam genes entre si, até entre espécies distantes. Por isso uma característica útil, como a resistência a um antibiótico, se espalha sem esperar por mutações novas.",
+            "onde": "Brock, cap. 10; Microbiology, 11.6",
+            "fazer": "Faça uma tabela com transformação, transdução e conjugação: de onde vem o DNA, o que o transporta e que barreira impede cada uma. Diga o que isso muda na ideia de árvore da vida."
+          },
+          {
+            "id": "bio-microbiologia-5",
+            "t": "Vírus",
+            "d": "Um vírus é material genético dentro de uma capa, sem metabolismo próprio. Se é vivo depende da definição de vida; que evolui ninguém discute.",
+            "onde": "Brock, caps. 8 e 9; Microbiology, 6.1, 6.2 e 6.4; OpenStax, cap. 21; Racaniello, aulas 1 e 2",
+            "fazer": "Na ViralZone, abra dengue, influenza, HIV e SARS-CoV-2. Anote o tipo de genoma e o grupo de Baltimore de cada um e o passo que o vírus faz que a célula hospedeira não sabe fazer.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "What is a virus?",
+                "a": "Vincent Racaniello (Universidade Columbia)",
+                "ano": 2024,
+                "url": "https://www.youtube.com/watch?v=GEC36qO3dBU",
+                "nota": "Primeira aula do curso de 2024."
+              },
+              {
+                "tipo": "texto",
+                "t": "ViralZone",
+                "a": "Instituto Suíço de Bioinformática",
+                "url": "https://viralzone.expasy.org/",
+                "nota": "Ficha ilustrada de cada família de vírus."
+              }
+            ]
+          },
+          {
+            "id": "bio-microbiologia-6",
+            "t": "A diversidade das bactérias e arqueias",
+            "d": "A maior parte dos grandes ramos da vida é de procariotos, muitos conhecidos só por sequências. Cianobactérias, por exemplo, mudaram a atmosfera ao liberar oxigênio.",
+            "onde": "Brock, caps. 12, 15 e 16; Microbiology, 4.2 a 4.6; OpenStax, 22.1 a 22.3",
+            "fazer": "Monte fichas de cinco grupos (proteobactérias, firmicutes, actinobactérias, cianobactérias e metanogênicas) com habitat, metabolismo e um efeito sobre a vida humana.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "LPSN: List of Prokaryotic names with Standing in Nomenclature",
+                "a": "Instituto Leibniz DSMZ",
+                "url": "https://lpsn.dsmz.de/",
+                "nota": "Confere nomes válidos, inclusive os de filos trocados em 2021."
+              }
+            ]
+          },
+          {
+            "id": "bio-microbiologia-7",
+            "t": "Protistas",
+            "d": "Protista é um nome de conveniência para eucariotos que não são planta, animal nem fungo. Algas, amebas e o parasita da malária estão em ramos muito distantes.",
+            "onde": "Brock, cap. 17; OpenStax, 23.2 a 23.4; Microbiology, 5.1",
+            "fazer": "Desenhe os supergrupos de eucariotos e ponha neles: plasmódio, tripanossomo, diatomácea, alga parda, ameba, você, um cogumelo e uma samambaia.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Revisions to the Classification, Nomenclature, and Diversity of Eukaryotes",
+                "a": "Sina Adl e outros",
+                "ano": 2019,
+                "url": "https://doi.org/10.1111/jeu.12691",
+                "nota": "Classificação adotada por boa parte dos protistologistas."
+              },
+              {
+                "tipo": "aula",
+                "t": "Evolução dos eucariontes: Amoebozoa e Rhizaria",
+                "a": "Suzana Ursi (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=jR43ePEQznA",
+                "nota": "Aula 11 de Biologia Geral."
+              }
+            ]
+          },
+          {
+            "id": "bio-microbiologia-8",
+            "t": "Fungos e liquens",
+            "d": "Fungos digerem fora do corpo e absorvem o que sobra. São mais próximos dos animais que das plantas, decompõem madeira e vivem associados às raízes da maioria das plantas.",
+            "onde": "OpenStax, 24.1 a 24.5; Microbiology, 5.3 e 5.5",
+            "fazer": "Percorra uma rua arborizada e registre em foto, sem arrancar nem tocar, os tipos de líquen nos troncos. Compare a quantidade perto e longe do tráfego e proponha uma explicação a testar.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Fungos e suas múltiplas linhagens",
+                "a": "Suzana Ursi (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=WaIIqoDFUys",
+                "nota": "Aula 16 de Biologia Geral."
+              }
+            ]
+          },
+          {
+            "id": "bio-microbiologia-9",
+            "t": "Micróbios no ambiente e no corpo",
+            "d": "Microrganismos fixam nitrogênio, reciclam carbono e vivem em cada superfície do corpo. A conta repetida de dez bactérias para cada célula humana estava errada.",
+            "onde": "Brock, caps. 19, 20 e 22; Microbiology, 4.1 e 8.7; OpenStax, 22.5",
+            "fazer": "Refaça a estimativa de Sender, Fuchs e Milo com os números do artigo: células por mililitro no cólon vezes volume. Diga qual entrada mais muda o resultado.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Revised Estimates for the Number of Human and Bacteria Cells in the Body",
+                "a": "Ron Sender, Shai Fuchs e Ron Milo",
+                "ano": 2016,
+                "url": "https://doi.org/10.1371/journal.pbio.1002533",
+                "nota": "Chega perto de um para um."
+              }
+            ]
+          },
+          {
+            "id": "bio-microbiologia-10",
+            "t": "Doença, vacinas e resistência a antibióticos",
+            "d": "Uma infecção depende do micróbio, do hospedeiro e do ambiente. Vacinas preparam a resposta imune, e o uso de antibióticos seleciona linhagens resistentes, que é evolução observada em tempo real.",
+            "onde": "Brock, caps. 23 e 28; Microbiology, 14.5, 15.1, 15.2, 16.1 a 16.3 e 18.5; UNIVESP, Microbiologia e Imunologia, aulas 5, 6 e 9",
+            "fazer": "Com número básico de reprodução igual a 15 para o sarampo e 2 para uma gripe, calcule a fração da população que precisa estar imune. Compare com a cobertura vacinal do seu estado, nos dados do Ministério da Saúde.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Bacteria and Antibiotic Resistance",
+                "a": "Barbara Imperiali e Adam Martin (MIT)",
+                "ano": 2018,
+                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-33-anti-virals/",
+                "nota": "Aula 33, sobre os mecanismos de resistência."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis",
+                "a": "Antimicrobial Resistance Collaborators",
+                "ano": 2022,
+                "url": "https://doi.org/10.1016/S0140-6736(21)02724-0",
+                "nota": "Estima 1,27 milhão de mortes atribuíveis à resistência em 2019."
+              },
+              {
+                "tipo": "texto",
+                "t": "Resistência antimicrobiana",
+                "a": "Organização Pan-Americana da Saúde",
+                "url": "https://www.paho.org/pt/topicos/resistencia-antimicrobiana",
+                "nota": "Resumo em português."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, BMM0290 Microbiologia Básica: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BMM0290",
+          "Unicamp, BM382 Microbiologia I (catálogo 2026)",
+          "Capítulos de Microbiologia de Brock, 14ª ed. (Google Livros)",
+          "Sumário de Microbiology (OpenStax)"
+        ]
+      },
+      {
+        "id": "bio-botanica",
+        "titulo": "Botânica",
+        "resumo": "A forma, o ciclo de vida e a diversidade das plantas, com atenção às famílias da flora brasileira.",
+        "fontes": [
+          {
+            "t": "Biologia vegetal",
+            "a": "Peter Raven, Ray Evert e Susan Eichhorn",
+            "tipo": "livro",
+            "isbn": "9788527723626",
+            "nota": "Guanabara Koogan, 8ª ed., 2014. Na bibliografia da USP."
+          },
+          {
+            "t": "Sistemática vegetal: um enfoque filogenético",
+            "a": "Walter Judd e outros",
+            "tipo": "livro",
+            "isbn": "9788536319087",
+            "nota": "Artmed, 3ª ed., 2009 (e-book). Na bibliografia da USP."
+          },
+          {
+            "t": "Botânica sistemática",
+            "a": "Vinicius Castro Souza e Harri Lorenzi",
+            "tipo": "livro",
+            "isbn": "9786580684014",
+            "nota": "Plantarum, 4ª ed., 2019. Guia ilustrado para reconhecer famílias de angiospermas no Brasil, baseado no APG IV."
+          },
+          {
+            "t": "Morfologia Vegetal (UNIVESP)",
+            "a": "Gregório Ceccantini",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHca8Ok-uUMV5mS_DsVRMGoB",
+            "livre": true,
+            "nota": "28 aulas em português."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
+          },
+          {
+            "t": "Embryophytes (land plants)",
+            "a": "Elizabeth Hermsen",
+            "tipo": "texto",
+            "url": "https://www.digitalatlasofancientlife.org/learn/embryophytes/",
+            "livre": true,
+            "nota": "Capítulo aberto da Digital Encyclopedia of Ancient Life, com fotos e modelos 3D."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-botanica-1",
+            "t": "A conquista da terra",
+            "d": "Plantas terrestres descendem de algas verdes. Sair da água exigiu cutícula, estômatos, esporos resistentes e um embrião protegido pela mãe.",
+            "onde": "Raven, caps. 15 e 16; OpenStax, 25.1 e 25.2; Judd, cap. 7",
+            "fazer": "Faça uma lista dos problemas que uma alga teria fora da água e escreva ao lado a estrutura que resolve cada um. Marque quais já existiam nas algas mais próximas.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Origin of Land Plants",
+                "a": "Elizabeth Hermsen",
+                "url": "https://www.digitalatlasofancientlife.org/learn/embryophytes/land-plant-origins/",
+                "nota": "Cruza fósseis, anatomia e dados moleculares."
+              }
+            ]
+          },
+          {
+            "id": "bio-botanica-2",
+            "t": "Células e tecidos vegetais",
+            "d": "Parede, vacúolo e cloroplasto distinguem a célula vegetal. Meristemas produzem tecidos novos a vida toda, e por isso uma árvore nunca para de crescer.",
+            "onde": "Raven, caps. 3 e 23; OpenStax, 30.1; UNIVESP, Morfologia Vegetal, aulas 4 a 9",
+            "fazer": "Corte um talo de salsão, deixe-o uma hora em água com corante de cozinha e fotografe a seção. Identifique xilema e floema no corte e diga qual deles ficou corado e por quê.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Tecidos fundamentais",
+                "a": "Gregório Ceccantini (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=VBLDovqrJh4",
+                "nota": "Aula 6 de Morfologia Vegetal."
+              }
+            ]
+          },
+          {
+            "id": "bio-botanica-3",
+            "t": "Raiz e caule",
+            "d": "A raiz ancora e absorve; o caule sustenta folhas e leva água e açúcar. Tubérculos, rizomas e gavinhas são esses mesmos órgãos modificados.",
+            "onde": "Raven, caps. 24 a 26; OpenStax, 30.2 e 30.3; UNIVESP, Morfologia Vegetal, aulas 10 a 14",
+            "fazer": "Na feira ou na cozinha, examine batata, batata-doce, gengibre, cenoura, cebola e mandioca. Decida se cada uma é raiz, caule ou folha e cite a evidência, como a presença de gemas.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Raiz: morfologia",
+                "a": "Gregório Ceccantini (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=KCRXNdKjqMo",
+                "nota": "Aula 10 de Morfologia Vegetal."
+              },
+              {
+                "tipo": "aula",
+                "t": "Caule: morfologia",
+                "a": "Gregório Ceccantini (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=u3t9SWBW6JI",
+                "nota": "Aula 12 de Morfologia Vegetal."
+              }
+            ]
+          },
+          {
+            "id": "bio-botanica-4",
+            "t": "Folha",
+            "d": "A folha capta luz e troca gás sem perder água demais. Forma, nervuras e margem ajudam a reconhecer espécies e guardam sinais do clima.",
+            "onde": "Raven, cap. 25; OpenStax, 30.4; UNIVESP, Morfologia Vegetal, aulas 15 e 16",
+            "fazer": "Recolha do chão dez folhas caídas de espécies diferentes. Classifique em simples ou composta, descreva margem e nervuras e monte uma chave de identificação que outra pessoa consiga usar.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Angiosperm leaf architecture",
+                "a": "Elizabeth Hermsen",
+                "url": "https://www.digitalatlasofancientlife.org/learn/embryophytes/angiosperms/angioleaves/",
+                "nota": "Vocabulário ilustrado para descrever folhas."
+              }
+            ]
+          },
+          {
+            "id": "bio-botanica-5",
+            "t": "Briófitas e o ciclo de vida",
+            "d": "Toda planta alterna uma geração haploide e uma diploide. Nas briófitas a fase verde que se vê é a haploide; nas outras plantas, é a diploide.",
+            "onde": "Raven, caps. 8 e 16; OpenStax, 25.3; UNIVESP, Morfologia Vegetal, aula 19",
+            "fazer": "Ache um tapete de musgo num muro úmido e observe com lupa ou com a câmera do celular, sem arrancar. Desenhe gametófito e, se houver, esporófito, com a ploidia de cada um.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Land Plant Life Cycle",
+                "a": "Elizabeth Hermsen",
+                "url": "https://www.digitalatlasofancientlife.org/learn/embryophytes/life_cycle/",
+                "nota": "Compara os ciclos de todos os grandes grupos."
+              }
+            ]
+          },
+          {
+            "id": "bio-botanica-6",
+            "t": "Licófitas e samambaias",
+            "d": "Com vasos condutores, as plantas ganharam altura e formaram as florestas do Carbonífero. Ainda precisam de água para o gameta masculino nadar.",
+            "onde": "Raven, cap. 17; Judd, cap. 8; OpenStax, 25.4",
+            "fazer": "Examine o verso das folhas de três samambaias de vaso ou de jardim. Fotografe os soros, desenhe o arranjo de cada um e explique por que não são pragas nem sementes.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Introduction to Vascular Plant Structure",
+                "a": "Elizabeth Hermsen",
+                "url": "https://www.digitalatlasofancientlife.org/learn/embryophytes/tracheophytes/",
+                "nota": "Explica os tecidos condutores e os tipos de estelo."
+              }
+            ]
+          },
+          {
+            "id": "bio-botanica-7",
+            "t": "Sementes e gimnospermas",
+            "d": "Pólen e semente livraram a reprodução da água livre. A araucária do Sul do Brasil é uma gimnosperma, com árvores masculinas e femininas.",
+            "onde": "Raven, cap. 18; Judd, cap. 8; OpenStax, 26.1 e 26.2; UNIVESP, Morfologia Vegetal, aula 20",
+            "fazer": "Abra um pinhão cozido no sentido do comprimento, desenhe o embrião e a reserva e compare com um feijão aberto. Diga de que tecido vem a reserva de cada um.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Estróbilos",
+                "a": "Gregório Ceccantini (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=V6oce7L_0i0",
+                "nota": "Aula 20 de Morfologia Vegetal."
+              }
+            ]
+          },
+          {
+            "id": "bio-botanica-8",
+            "t": "Flor, polinização, fruto e semente",
+            "d": "A flor reúne num ramo curto as peças da reprodução. O ovário vira fruto, e cor, cheiro e forma costumam corresponder a quem poliniza ou dispersa.",
+            "onde": "Raven, cap. 19; OpenStax, 26.3, 32.1 e 32.2; UNIVESP, Morfologia Vegetal, aulas 21 a 27",
+            "fazer": "Disseque uma flor comprada, como lírio ou alstroeméria, e cole as peças em ordem numa folha. Depois corte um tomate e um morango e localize em cada um o que veio do ovário.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Angiosperm Pollination",
+                "a": "Elizabeth Hermsen",
+                "url": "https://www.digitalatlasofancientlife.org/learn/embryophytes/angiosperms/angiosperm_pollination/",
+                "nota": "Liga a forma da flor ao visitante, com ressalvas."
+              },
+              {
+                "tipo": "aula",
+                "t": "Morfologia floral: atração",
+                "a": "Gregório Ceccantini (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=Wpiod7YjfgM",
+                "nota": "Aula 21 de Morfologia Vegetal."
+              }
+            ]
+          },
+          {
+            "id": "bio-botanica-9",
+            "t": "Angiospermas do Brasil",
+            "d": "O Brasil tem mais espécies de plantas com flor conhecidas que qualquer outro país. Poucas famílias, como Fabaceae, Orchidaceae, Asteraceae e Myrtaceae, concentram boa parte delas.",
+            "onde": "Judd, cap. 9; Souza e Lorenzi, fichas das famílias escolhidas; Raven, cap. 20",
+            "fazer": "Escolha cinco famílias e ache um representante de cada na rua, na feira ou num parque. Fotografe flor e folha e escreva os dois caracteres que bastam para reconhecer a família.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Growing knowledge: an overview of Seed Plant diversity in Brazil",
+                "a": "Daniela Zappi e outros (Brazil Flora Group)",
+                "ano": 2015,
+                "url": "https://doi.org/10.1590/2175-7860201566411",
+                "nota": "Inventário da flora, com números por família e por bioma."
+              },
+              {
+                "tipo": "artigo",
+                "t": "An update of the Angiosperm Phylogeny Group classification: APG IV",
+                "a": "Angiosperm Phylogeny Group",
+                "ano": 2016,
+                "url": "https://doi.org/10.1111/boj.12385",
+                "nota": "A classificação de ordens e famílias em uso."
+              }
+            ]
+          },
+          {
+            "id": "bio-botanica-10",
+            "t": "Herbários e caderno de campo",
+            "d": "Uma planta prensada com data e local é um dado que dura séculos. Milhões de exemplares brasileiros estão fotografados e podem ser consultados de casa.",
+            "onde": "Judd, apêndice 1 (\"Nomenclatura botânica\") e apêndice 2 (\"Preparo e identificação de espécimes\")",
+            "fazer": "Escolha uma árvore perto de casa e acompanhe por dois meses, com foto semanal de folhas, flores e frutos. Na speciesLink, baixe os registros da espécie e compare a época de floração.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "speciesLink",
+                "a": "Centro de Referência em Informação Ambiental (CRIA)",
+                "url": "https://specieslink.net/search/",
+                "nota": "Busca em coleções biológicas do Brasil, com imagens de exsicatas."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, BIB0142 Forma e Função no Desenvolvimento Vegetal e BIB0124 Diversidade e Evolução dos Organismos Fotossintetizantes: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIB0124",
+          "Unicamp, BT285, BT385 e BT485 (catálogo 2026)",
+          "Sumário de Biology of Plants, 8ª ed. (Macmillan)",
+          "Capítulos de Sistemática vegetal, 3ª ed. (Google Livros)"
+        ]
+      },
+      {
+        "id": "bio-invertebrados",
+        "titulo": "Zoologia de invertebrados",
+        "resumo": "Os grandes filos de animais sem coluna, sua forma, função e parentesco. Observação sem coleta.",
+        "fontes": [
+          {
+            "t": "Biologia dos invertebrados",
+            "a": "Jan Pechenik",
+            "tipo": "livro",
+            "isbn": "9788580555806",
+            "nota": "AMGH, 7ª ed., 2016. Um capítulo por filo, com perguntas de pesquisa."
+          },
+          {
+            "t": "Invertebrados",
+            "a": "Richard Brusca, Wendy Moore e Stephen Shuster",
+            "tipo": "livro",
+            "isbn": "9788527731997",
+            "nota": "Guanabara Koogan, 3ª ed., 2018. Referência mais completa; capítulos citados pela edição em inglês de 2016, que tem a mesma ordem."
+          },
+          {
+            "t": "Zoologia de Invertebrados (UNIVESP)",
+            "a": "Ana Paula M. Borges Battel e Francynês da Conceição Oliveira Macedo",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHcy25cft4jD8tRvHiHuv_pd",
+            "livre": true,
+            "nota": "28 aulas em português."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
+          },
+          {
+            "t": "Digital Encyclopedia of Ancient Life",
+            "a": "Paleontological Research Institution",
+            "tipo": "texto",
+            "url": "https://www.digitalatlasofancientlife.org/learn/",
+            "livre": true,
+            "nota": "Livro aberto sobre fósseis, com modelos 3D. Em inglês."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-invertebrados-1",
+            "t": "O que é um animal e como se classificam",
+            "d": "Animais são multicelulares, heterótrofos e, quase todos, com fase embrionária em que se forma uma gástrula. Simetria, folhetos embrionários e cavidades do corpo foram usados para classificá-los; o DNA confirmou parte disso e desmentiu outra parte.",
+            "onde": "Pechenik, caps. 1 e 2; Brusca, caps. 4 e 5; OpenStax, 27.1 a 27.3; UNIVESP, Zoologia de Invertebrados, aulas 1 e 2",
+            "fazer": "Desenhe a árvore dos animais de OpenStax 27.3 e marque nela onde surgem simetria bilateral, celoma e segmentação. Diga quais dessas características surgiram mais de uma vez.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Animal Phylogeny",
+                "a": "Jonathan Hendricks",
+                "url": "https://www.digitalatlasofancientlife.org/learn/animal-phylogeny/",
+                "nota": "Capítulo da Digital Encyclopedia of Ancient Life sobre as relações entre os filos."
+              }
+            ]
+          },
+          {
+            "id": "bio-invertebrados-2",
+            "t": "Esponjas e o primeiro ramo dos animais",
+            "d": "Esponjas não têm tecidos verdadeiros e filtram água com células de colarinho. Se o primeiro ramo a se separar foi o delas ou o dos ctenóforos é uma disputa ainda aberta, com consequências para a origem do sistema nervoso.",
+            "onde": "Pechenik, cap. 4; Brusca, cap. 6; UNIVESP, Zoologia de Invertebrados, aula 3",
+            "fazer": "Leia os resumos dos dois artigos e anote o tipo de dado que cada grupo usou e a objeção que um faria ao outro. Diga o que mudaria na história dos neurônios em cada hipótese.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Improved Modeling of Compositional Heterogeneity Supports Sponges as Sister to All Other Animals",
+                "a": "Roberto Feuda e outros",
+                "ano": 2017,
+                "url": "https://doi.org/10.1016/j.cub.2017.11.008",
+                "nota": "Defende as esponjas como primeiro ramo."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Ancient gene linkages support ctenophores as sister to other animals",
+                "a": "Darrin Schultz e outros",
+                "ano": 2023,
+                "url": "https://doi.org/10.1038/s41586-023-05936-6",
+                "nota": "Defende os ctenóforos, com base na ordem dos genes nos cromossomos."
+              }
+            ]
+          },
+          {
+            "id": "bio-invertebrados-3",
+            "t": "Cnidários e corais",
+            "d": "Águas-vivas, anêmonas e corais caçam com células urticantes e alternam pólipo e medusa. Recifes de coral dependem de algas que vivem dentro dos pólipos, e o calor rompe essa associação.",
+            "onde": "Pechenik, cap. 6; Brusca, cap. 7; OpenStax, 28.2; UNIVESP, Zoologia de Invertebrados, aula 4",
+            "fazer": "No Coral Reef Watch, veja o alerta de branqueamento para a costa do Nordeste nos últimos meses. Explique em três passos o que acontece com o coral quando a água esquenta.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Coral Reef Watch",
+                "a": "Administração Oceânica e Atmosférica dos EUA (NOAA)",
+                "url": "https://coralreefwatch.noaa.gov/",
+                "nota": "Mapas de estresse térmico nos recifes do mundo."
+              },
+              {
+                "tipo": "aula",
+                "t": "Filo Cnidaria",
+                "a": "Francynês da Conceição Oliveira Macedo (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=pA5_McTpbxk",
+                "nota": "Aula 4."
+              }
+            ]
+          },
+          {
+            "id": "bio-invertebrados-4",
+            "t": "Platelmintos, nemertinos e rotíferos",
+            "d": "Vermes achatados vivem livres ou como parasitas com ciclos complicados. Rotíferos, com menos de um milímetro, têm órgãos completos e algumas linhagens vivem há milhões de anos sem machos.",
+            "onde": "Pechenik, caps. 8, 10 e 11; Brusca, caps. 10, 12 e 16; OpenStax, 28.3; UNIVESP, Zoologia de Invertebrados, aulas 6 a 9",
+            "fazer": "Desenhe o ciclo do Schistosoma mansoni com caramujo, água e pessoa, e marque em que ponto o saneamento interrompe o ciclo. Faça o mesmo para a tênia e a carne mal cozida.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Platyhelminthes parasitas",
+                "a": "Francynês da Conceição Oliveira Macedo (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=ENNUyvgjLRU",
+                "nota": "Aula 7."
+              }
+            ]
+          },
+          {
+            "id": "bio-invertebrados-5",
+            "t": "Moluscos",
+            "d": "Caramujos, mexilhões e polvos partilham um plano com pé, manto e massa visceral, muito modificado em cada classe. Os cefalópodes têm o maior sistema nervoso entre os invertebrados.",
+            "onde": "Pechenik, cap. 12; Brusca, cap. 13; OpenStax, 28.4; UNIVESP, Zoologia de Invertebrados, aulas 13 a 15",
+            "fazer": "Compare uma concha de caramujo e uma de bivalve, de coleção ou de foto, com as de um mexilhão comprado para comer. Localize charneira, músculo adutor e linhas de crescimento e estime a idade do mexilhão.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Class Bivalvia",
+                "a": "Warren Allmon e Paula Mikkelsen",
+                "url": "https://www.digitalatlasofancientlife.org/learn/mollusca/bivalvia/",
+                "nota": "Anatomia da concha, com fotos e modelos 3D."
+              }
+            ]
+          },
+          {
+            "id": "bio-invertebrados-6",
+            "t": "Anelídeos",
+            "d": "Minhocas, poliquetas e sanguessugas têm o corpo em anéis repetidos e um celoma que funciona como esqueleto de água. Minhocas mudam a estrutura do solo.",
+            "onde": "Pechenik, cap. 13; Brusca, cap. 14; OpenStax, 28.4; UNIVESP, Zoologia de Invertebrados, aula 16",
+            "fazer": "Depois de uma chuva, observe uma minhoca na calçada sem pegá-la. Descreva como ela se move, quais segmentos encurtam e alongam, e explique com o esqueleto hidrostático.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Filo Annelida I: classe Polychaeta",
+                "a": "Francynês da Conceição Oliveira Macedo (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=x4elBnbV6j4",
+                "nota": "Aula 16."
+              }
+            ]
+          },
+          {
+            "id": "bio-invertebrados-7",
+            "t": "Nematódeos e os animais que trocam a cutícula",
+            "d": "Nematódeos estão em todo solo e sedimento e incluem parasitas de plantas e pessoas. Junto com os artrópodes, formam os ecdisozoários, animais que crescem por mudas.",
+            "onde": "Pechenik, caps. 15 e 16; Brusca, caps. 18 a 20; OpenStax, 28.5; UNIVESP, Zoologia de Invertebrados, aulas 11, 12 e 19",
+            "fazer": "Leia sobre o C. elegans no MIT 7.016, aula 15, e anote três razões para usá-lo como modelo. Diga uma pergunta que ele não serviria para responder.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Genetics 4: The Power of Model Organisms in Biological Discovery",
+                "a": "Barbara Imperiali e Adam Martin (MIT)",
+                "ano": 2018,
+                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-15-genetics-42014the-power-of-model-organisms-in-biological-discovery/",
+                "nota": "Aula 15, com o verme, a mosca e a levedura."
+              }
+            ]
+          },
+          {
+            "id": "bio-invertebrados-8",
+            "t": "Artrópodes: quelicerados, miriápodes e crustáceos",
+            "d": "O esqueleto externo articulado permitiu tamanhos, formas e ambientes muito variados. Aranhas, escorpiões, centopeias, caranguejos e tatuzinhos-de-jardim são parentes.",
+            "onde": "Pechenik, cap. 14; Brusca, caps. 21, 23 e 24; OpenStax, 28.6; UNIVESP, Zoologia de Invertebrados, aulas 20 a 22",
+            "fazer": "Num jardim, observe tatuzinhos-de-jardim por meia hora sem retirá-los dali. Anote onde estão (úmido ou seco, luz ou sombra) e relacione com a perda de água e com a respiração pelos apêndices do abdome.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Arthropod Story",
+                "a": "Museu de Paleontologia da Universidade da Califórnia",
+                "url": "https://evolution.berkeley.edu/the-arthropod-story/",
+                "nota": "Evolução dos apêndices e da segmentação."
+              }
+            ]
+          },
+          {
+            "id": "bio-invertebrados-9",
+            "t": "Insetos",
+            "d": "Mais da metade das espécies descritas são insetos. Voo, metamorfose completa e as relações com plantas explicam boa parte dessa diversidade.",
+            "onde": "Pechenik, cap. 14; Brusca, cap. 22; UNIVESP, Zoologia de Invertebrados, aula 23",
+            "fazer": "Em 15 minutos, fotografe 20 insetos num canteiro sem capturar nenhum. Separe as fotos por ordem e verifique se a mais comum no seu canteiro é também a mais diversa no Brasil.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Phylogenomics resolves the timing and pattern of insect evolution",
+                "a": "Bernhard Misof e outros",
+                "ano": 2014,
+                "url": "https://doi.org/10.1126/science.1257570",
+                "nota": "Árvore e datas das ordens de insetos a partir de 1.478 genes."
+              }
+            ]
+          },
+          {
+            "id": "bio-invertebrados-10",
+            "t": "Equinodermos e o lado dos deuterostômios",
+            "d": "Estrelas e ouriços-do-mar têm simetria radial de cinco partes quando adultos, mas larvas bilaterais. São parentes mais próximos dos vertebrados que dos insetos.",
+            "onde": "Pechenik, caps. 20, 21 e 23; Brusca, caps. 25 a 27; OpenStax, 28.7; UNIVESP, Zoologia de Invertebrados, aulas 25 a 27",
+            "fazer": "Faça uma tabela com o que equinodermos, hemicordados e cordados partilham no embrião e o que perderam. Explique por que a estrela-do-mar está mais perto de você que a minhoca.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Echinodermata",
+                "a": "Jaleigh Pier e Jansen Smith",
+                "url": "https://www.digitalatlasofancientlife.org/learn/echinodermata/",
+                "nota": "Capítulo com classes vivas e fósseis."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, BIZ0213 Invertebrados: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIZ0213",
+          "Unicamp, BZ285 e BZ385 Zoologia de Invertebrados I e II (catálogo 2026)",
+          "Sumário de Biologia dos invertebrados, 7ª ed. (Google Livros)",
+          "Sumário de Invertebrates, 3ª ed. (eCampus)"
+        ]
+      },
+      {
+        "id": "bio-vertebrados",
+        "titulo": "Zoologia de vertebrados",
+        "resumo": "Dos cordados mais simples aos mamíferos, com a forma do corpo lida como história evolutiva.",
+        "fontes": [
+          {
+            "t": "Princípios integrados de zoologia",
+            "a": "Cleveland Hickman Jr. e outros",
+            "tipo": "livro",
+            "isbn": "9788527738637",
+            "nota": "Guanabara Koogan, 18ª ed., 2022. Na bibliografia da USP."
+          },
+          {
+            "t": "Vertebrados: anatomia comparada, função e evolução",
+            "a": "Kenneth Kardong",
+            "tipo": "livro",
+            "isbn": "9788527729574",
+            "nota": "Roca, 7ª ed., 2016. Capítulos citados pela edição em inglês, que tem a mesma ordem."
+          },
+          {
+            "t": "Zoologia dos Vertebrados (UNIVESP)",
+            "a": "Alessandra Fernandes Bizerra e Rosana Louro Ferreira Silva",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHcopx1fQDk5J3ygiJRsYaQp",
+            "livre": true,
+            "nota": "28 aulas em português."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
+          },
+          {
+            "t": "Digital Encyclopedia of Ancient Life",
+            "a": "Paleontological Research Institution",
+            "tipo": "texto",
+            "url": "https://www.digitalatlasofancientlife.org/learn/",
+            "livre": true,
+            "nota": "Livro aberto sobre fósseis, com modelos 3D. Em inglês."
+          },
+          {
+            "t": "Human Origins",
+            "a": "Smithsonian Institution",
+            "tipo": "texto",
+            "url": "https://humanorigins.si.edu/evidence",
+            "livre": true,
+            "nota": "Fósseis de hominíneos com fichas por espécie. Em inglês."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-vertebrados-1",
+            "t": "Cordados e a origem dos vertebrados",
+            "d": "Notocorda, tubo nervoso dorsal, fendas faríngeas e cauda aparecem no embrião de todo cordado. Anfioxo e ascídias mostram como podia ser o corpo antes da cabeça e da coluna.",
+            "onde": "Hickman, cap. 23; Kardong, caps. 2 e 3; OpenStax, 29.1; UNIVESP, Zoologia dos Vertebrados, aulas 4 e 6",
+            "fazer": "Liste as quatro características dos cordados e procure cada uma num girino, num peixe e num embrião humano de quatro semanas, em imagens. Diga onde cada uma foi parar no adulto humano.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Características do filo Chordata",
+                "a": "Alessandra Fernandes Bizerra e Rosana Louro Ferreira Silva (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=eUlM4rV9xl8",
+                "nota": "Aula 4."
+              }
+            ]
+          },
+          {
+            "id": "bio-vertebrados-2",
+            "t": "Peixes sem e com mandíbula",
+            "d": "A mandíbula veio de arcos que sustentavam brânquias. A maioria dos vertebrados vivos é de peixes ósseos, e o Brasil tem uma das maiores faunas de água doce.",
+            "onde": "Hickman, cap. 24; Kardong, cap. 7; OpenStax, 29.2; UNIVESP, Zoologia dos Vertebrados, aulas 7 e 8",
+            "fazer": "No FishBase, conte as espécies de água doce registradas no Brasil e compare com outro país grande. Escolha um peixe amazônico e descreva boca, nadadeiras e corpo em relação ao modo de vida.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Jawless Vertebrates",
+                "a": "Jonathan Hendricks",
+                "url": "https://www.digitalatlasofancientlife.org/learn/chordata/jawless-vertebrates/",
+                "nota": "Lampreias, feiticeiras e os fósseis sem mandíbula."
+              },
+              {
+                "tipo": "prática",
+                "t": "FishBase",
+                "a": "Rainer Froese e Daniel Pauly (eds.)",
+                "url": "https://www.fishbase.se/search.php",
+                "nota": "Base mundial de espécies de peixes."
+              }
+            ]
+          },
+          {
+            "id": "bio-vertebrados-3",
+            "t": "Esqueleto e músculo comparados",
+            "d": "O mesmo conjunto de ossos foi alongado, fundido ou perdido em cada grupo. Comparar esqueletos é a forma mais direta de ver homologia.",
+            "onde": "Kardong, caps. 8 a 10; Hickman, cap. 29; UNIVESP, Zoologia dos Vertebrados, aula 21",
+            "fazer": "No eSkeletons, abra o membro anterior de humano, babuíno e outros primatas disponíveis. Pinte úmero, rádio e ulna da mesma cor em cada desenho e anote o que muda na proporção.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "eSkeletons",
+                "a": "Universidade do Texas em Austin",
+                "url": "https://eskeletons.org/",
+                "nota": "Ossos de primatas em 3D, osso a osso."
+              }
+            ]
+          },
+          {
+            "id": "bio-vertebrados-4",
+            "t": "A saída para a terra",
+            "d": "Peixes de nadadeiras carnosas do Devoniano já tinham pescoço, pulmão e ossos do braço. Tiktaalik, achado em 2004, mostra a transição prevista pela anatomia.",
+            "onde": "Hickman, cap. 25; Kardong, cap. 3; OpenStax, 29.3; UNIVESP, Zoologia dos Vertebrados, aula 9",
+            "fazer": "Leia o resumo do artigo sobre Tiktaalik e anote como os autores escolheram onde cavar. Liste as características de peixe e de tetrápode no fóssil.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A Devonian tetrapod-like fish and the evolution of the tetrapod body plan",
+                "a": "Edward Daeschler, Neil Shubin e Farish Jenkins",
+                "ano": 2006,
+                "url": "https://doi.org/10.1038/nature04639",
+                "nota": "A descrição do Tiktaalik."
+              }
+            ]
+          },
+          {
+            "id": "bio-vertebrados-5",
+            "t": "Anfíbios",
+            "d": "Pele que respira, ovos sem casca e vida dupla prendem os anfíbios à água. O Brasil tem a maior diversidade do mundo, e um fungo de pele dizimou populações em várias regiões, inclusive na Mata Atlântica.",
+            "onde": "Hickman, cap. 25; OpenStax, 29.3; UNIVESP, Zoologia dos Vertebrados, aula 10",
+            "fazer": "Numa noite de chuva, de um lugar seguro e iluminado perto de um lago ou brejo, grave o coro de sapos por cinco minutos sem se aproximar dos animais. Conte quantos cantos diferentes há e compare com gravações disponíveis no AmphibiaWeb.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "AmphibiaWeb",
+                "a": "Universidade da Califórnia em Berkeley",
+                "url": "https://amphibiaweb.org/",
+                "nota": "Fichas de espécies e causas de declínio."
+              }
+            ]
+          },
+          {
+            "id": "bio-vertebrados-6",
+            "t": "Répteis e o ovo amniótico",
+            "d": "O ovo com casca e membranas liberou a reprodução da água. Lagartos, serpentes, tartarugas, crocodilos e aves pertencem a esse ramo; \"réptil\" sem as aves não é um grupo natural.",
+            "onde": "Hickman, cap. 26; OpenStax, 29.4; UNIVESP, Zoologia dos Vertebrados, aulas 11 e 12",
+            "fazer": "Desenhe a árvore dos amniotas e marque o grupo \"répteis\" tradicional e o grupo natural que inclui as aves. Explique por que o crocodilo é mais aparentado ao pombo que ao lagarto.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Reptile Database",
+                "a": "Peter Uetz e outros",
+                "url": "https://reptile-database.reptarium.cz/",
+                "nota": "Lista de espécies, com busca por país."
+              }
+            ]
+          },
+          {
+            "id": "bio-vertebrados-7",
+            "t": "Aves",
+            "d": "Penas, ossos ocos e um pulmão com fluxo de ar contínuo sustentam o voo. Aves são dinossauros terópodes, e o Brasil tem quase duas mil espécies registradas.",
+            "onde": "Hickman, cap. 27; OpenStax, 29.5; UNIVESP, Zoologia dos Vertebrados, aula 13",
+            "fazer": "Faça três contagens de 10 minutos no mesmo ponto, em horários diferentes, anotando espécie e número. Compare suas identificações com fotos e cantos no WikiAves e diga que horário rendeu mais espécies.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Annotated checklist of the birds of Brazil by the Brazilian Ornithological Records Committee, second edition",
+                "a": "José Fernando Pacheco e outros",
+                "ano": 2021,
+                "url": "https://doi.org/10.1007/s43388-021-00058-x",
+                "nota": "Lista oficial das aves do Brasil."
+              },
+              {
+                "tipo": "prática",
+                "t": "WikiAves",
+                "a": "Comunidade WikiAves",
+                "url": "https://www.wikiaves.com.br/",
+                "nota": "Fotos e sons de aves do Brasil, com mapas por município."
+              }
+            ]
+          },
+          {
+            "id": "bio-vertebrados-8",
+            "t": "Mamíferos",
+            "d": "Pelos, glândulas mamárias e um ouvido médio com três ossos definem o grupo. A diversificação veio depois da extinção do fim do Cretáceo, e os marsupiais sul-americanos têm uma história própria.",
+            "onde": "Hickman, cap. 28; OpenStax, 29.6; UNIVESP, Zoologia dos Vertebrados, aula 14",
+            "fazer": "Compare crânios ou fotos de crânio de um carnívoro, um roedor e um herbívoro de grande porte. Descreva os dentes de cada um e preveja a dieta antes de conferir.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Mammal Diversity Database",
+                "a": "American Society of Mammalogists",
+                "url": "https://www.mammaldiversity.org/",
+                "nota": "Lista atualizada das espécies de mamíferos, com filtro por país."
+              }
+            ]
+          },
+          {
+            "id": "bio-vertebrados-9",
+            "t": "Primatas e evolução humana",
+            "d": "Humanos são primatas africanos, e o registro fóssil mostra várias espécies de hominíneos, às vezes vivendo ao mesmo tempo. Os fósseis mais antigos de Homo sapiens, do Marrocos, têm cerca de 300 mil anos.",
+            "onde": "OpenStax, 29.7; UNIVESP, Zoologia dos Vertebrados, aula 15",
+            "fazer": "No Human Origins, monte uma linha do tempo com seis espécies de hominíneos e o intervalo em que viveram. Marque os períodos em que mais de uma conviveu.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens",
+                "a": "Jean-Jacques Hublin e outros",
+                "ano": 2017,
+                "url": "https://doi.org/10.1038/nature22336",
+                "nota": "Datação dos fósseis mais antigos de Homo sapiens."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, BIZ0212 Vertebrados: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIZ0212",
+          "Unicamp, BZ485 Zoologia de Vertebrados (catálogo 2026)",
+          "Sumário de Integrated Principles of Zoology, 18ª ed. (McGraw-Hill)",
+          "Sumário de Vertebrates, 7ª ed. (Google Livros)"
+        ]
+      },
+      {
+        "id": "bio-fisanimal",
+        "titulo": "Fisiologia animal",
+        "resumo": "Como os animais mantêm o meio interno, gastam energia, sentem, se movem e se defendem.",
+        "fontes": [
+          {
+            "t": "Fisiologia animal",
+            "a": "Richard Hill, Gordon Wyse e Margaret Anderson",
+            "tipo": "livro",
+            "isbn": "9788536326832",
+            "nota": "Artmed, 2ª ed. (e-book). Comparativa, com ênfase em ambiente. Na bibliografia da USP."
+          },
+          {
+            "t": "Princípios de fisiologia animal",
+            "a": "Christopher Moyes e Patricia Schulte",
+            "tipo": "livro",
+            "isbn": "9788536323244",
+            "nota": "Artmed, 2ª ed. (e-book). Na bibliografia da USP."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
+          },
+          {
+            "t": "Zoologia dos Vertebrados (UNIVESP)",
+            "a": "Alessandra Fernandes Bizerra e Rosana Louro Ferreira Silva",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHcopx1fQDk5J3ygiJRsYaQp",
+            "livre": true,
+            "nota": "28 aulas em português."
+          },
+          {
+            "t": "7.016 Introductory Biology (MIT)",
+            "a": "Barbara Imperiali e Adam Martin",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/",
+            "livre": true,
+            "nota": "Curso gravado em 2018, com listas de exercícios. Em inglês."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-fisanimal-1",
+            "t": "Homeostase, energia e tamanho do corpo",
+            "d": "O meio interno é mantido por retroalimentação negativa. O gasto de energia cresce menos que a massa, e por isso um camundongo come, por grama, muito mais que um elefante. Base: Química, tópico Bioquímica.",
+            "onde": "Hill, caps. 1 e 6; Moyes, cap. 1; OpenStax, 33.1 e 33.3",
+            "fazer": "Reúna massa e taxa metabólica basal de dez mamíferos, de tabelas do livro ou de artigos, ponha os dois em escala log e meça a inclinação. Compare com 2/3 e 3/4 e diga por que o valor é disputado.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Mammalian basal metabolic rate is proportional to body mass 2/3",
+                "a": "Craig White e Roger Seymour",
+                "ano": 2003,
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC153045/",
+                "nota": "Contesta o expoente 3/4 com 619 espécies."
+              }
+            ]
+          },
+          {
+            "id": "bio-fisanimal-2",
+            "t": "Temperatura",
+            "d": "Endotermos produzem calor internamente; ectotermos dependem do ambiente e do comportamento. As duas estratégias funcionam, com custos diferentes.",
+            "onde": "Hill, cap. 9 (\"Relações térmicas\"); Moyes, cap. 13",
+            "fazer": "Meça a temperatura do ar e de superfícies ao sol e à sombra a cada hora numa manhã, com um termômetro comum. Diga em que horários um lagarto conseguiria ficar ativo em cada lugar.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Body Temperature of the Camel and Its Relation to Water Economy",
+                "a": "Knut Schmidt-Nielsen e outros",
+                "ano": 1956,
+                "url": "https://doi.org/10.1152/ajplegacy.1956.188.1.103",
+                "nota": "O camelo deixa a temperatura subir de dia para economizar água."
+              }
+            ]
+          },
+          {
+            "id": "bio-fisanimal-3",
+            "t": "Neurônios e sinapses",
+            "d": "O potencial de ação é uma onda de abertura de canais de íons, e na sinapse o sinal vira químico. Hodgkin e Huxley descreveram o mecanismo com equações, medindo o axônio gigante da lula.",
+            "onde": "Hill, caps. 11 e 12; Moyes, cap. 4; OpenStax, 35.1 e 35.2",
+            "fazer": "Na simulação, dispare um potencial de ação, depois bloqueie os canais de sódio e depois os de potássio. Desenhe o traçado de cada caso e explique a diferença.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Neurônio",
+                "a": "PhET (Universidade do Colorado)",
+                "url": "https://phet.colorado.edu/pt_BR/simulations/neuron",
+                "nota": "Simulação em português."
+              },
+              {
+                "tipo": "aula",
+                "t": "Neurons, Action Potentials, and Optogenetics",
+                "a": "Barbara Imperiali e Adam Martin (MIT)",
+                "ano": 2018,
+                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-22-neurons-action-potential-and-optogenetics/",
+                "nota": "Aula 22."
+              }
+            ]
+          },
+          {
+            "id": "bio-fisanimal-4",
+            "t": "Sentidos e sistemas nervosos",
+            "d": "Os órgãos dos sentidos transformam estímulos em sinais elétricos, e cada animal percebe uma faixa própria do mundo: abelhas veem ultravioleta, morcegos ouvem ultrassom.",
+            "onde": "Hill, caps. 13 e 14; Moyes, caps. 6 e 7; OpenStax, 36.1 a 36.5",
+            "fazer": "Ache seu ponto cego com o teste do cartão e meça a distância entre dois pontos de toque que você distingue no dedo, na palma e nas costas. Relacione com a densidade de receptores."
+          },
+          {
+            "id": "bio-fisanimal-5",
+            "t": "Músculo e movimento",
+            "d": "O músculo contrai quando a miosina puxa a actina, gastando ATP. O tipo de fibra e o esqueleto, interno, externo ou de água, determinam como o animal se move.",
+            "onde": "Hill, caps. 18 e 19; Moyes, caps. 5 e 12; OpenStax, 38.1 e 38.4",
+            "fazer": "Filme em câmera lenta um cachorro, um gato ou uma pessoa andando e correndo. Conte as passadas por segundo e descreva a mudança na sequência de patas ou no tempo em que nenhum pé toca o chão."
+          },
+          {
+            "id": "bio-fisanimal-6",
+            "t": "Hormônios e reprodução",
+            "d": "Hormônios coordenam processos lentos e espalhados pelo corpo. A mesma molécula pode ter efeitos opostos em tecidos com receptores diferentes.",
+            "onde": "Hill, caps. 15 e 16; Moyes, caps. 3 e 14; OpenStax, 37.1 a 37.5 e 43.1 a 43.4",
+            "fazer": "Desenhe o eixo hipotálamo-hipófise-tireoide com as setas de retroalimentação. Preveja o que acontece com TSH e T4 na falta de iodo e explique por que o sal é iodado no Brasil."
+          },
+          {
+            "id": "bio-fisanimal-7",
+            "t": "Respiração",
+            "d": "A troca de gases depende de superfície grande, parede fina e fluxo de ar ou água. Brânquias, traqueias e pulmões resolvem o mesmo problema de jeitos diferentes.",
+            "onde": "Hill, caps. 21 a 23; Moyes, cap. 9; OpenStax, 39.1 a 39.4",
+            "fazer": "Conte sua frequência respiratória em repouso e depois de subir escadas por dois minutos e meça quanto tempo leva para voltar. Explique o papel do CO2, e não do O2, no controle da respiração."
+          },
+          {
+            "id": "bio-fisanimal-8",
+            "t": "Circulação",
+            "d": "Sistemas abertos e fechados movem fluidos para levar gases, nutrientes e calor. O coração de quatro câmaras separa o sangue que vai ao pulmão do que vai ao corpo.",
+            "onde": "Hill, cap. 24; Moyes, cap. 8; OpenStax, 40.1 a 40.4",
+            "fazer": "Compare os corações de peixe, anfíbio, réptil não crocodiliano e mamífero num só desenho. Diga em qual há mistura de sangue e quando isso pode ser vantagem."
+          },
+          {
+            "id": "bio-fisanimal-9",
+            "t": "Água, sais e excreção",
+            "d": "Animais marinhos, de água doce e terrestres enfrentam problemas de água opostos. O rim filtra quase tudo e depois recupera o que interessa.",
+            "onde": "Hill, caps. 26 a 28; Moyes, cap. 10; OpenStax, 41.1 a 41.5",
+            "fazer": "Explique por que um peixe de água doce quase não bebe água e um peixe marinho bebe muito. Depois diga o que acontece se você beber só água do mar, usando a concentração máxima da urina humana.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Water Balance of the Camel",
+                "a": "Knut Schmidt-Nielsen e outros",
+                "ano": 1956,
+                "url": "https://doi.org/10.1152/ajplegacy.1956.185.1.185",
+                "nota": "Medidas de perda de água em animais no deserto."
+              }
+            ]
+          },
+          {
+            "id": "bio-fisanimal-10",
+            "t": "Defesa: a resposta imune",
+            "d": "A defesa inata reage rápido e de forma geral; a adaptativa demora, é específica e guarda memória. Vacinas exploram essa memória. Este passo é uma introdução; a imunologia completa fica para depois.",
+            "onde": "OpenStax, 42.1 a 42.4; UNIVESP, Microbiologia e Imunologia, aulas 7 a 9",
+            "fazer": "Desenhe a resposta a uma primeira e a uma segunda exposição ao mesmo antígeno, com tempo e quantidade de anticorpos. Explique com o gráfico por que algumas vacinas têm reforço.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Immunology 1: Diversity, Specificity, and B Cells",
+                "a": "Barbara Imperiali e Adam Martin (MIT)",
+                "ano": 2018,
+                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-30-immunology-12014diversity-specificity-and-b-cells/",
+                "nota": "Aula 30."
+              },
+              {
+                "tipo": "aula",
+                "t": "Defesas específicas do hospedeiro",
+                "a": "Ivana Brito (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=GWdrX2pe2Eg",
+                "nota": "Aula 8 de Microbiologia e Imunologia."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, BIF0214 a BIF0217, as quatro disciplinas de fisiologia animal: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIF0215",
+          "Unicamp, BF381 e BF481 Biofísica e Fisiologia Humana (catálogo 2026)",
+          "Capítulos de Fisiologia animal, 2ª ed. (Google Livros)"
+        ]
+      },
+      {
+        "id": "bio-fisvegetal",
+        "titulo": "Fisiologia vegetal",
+        "resumo": "Água, luz, carbono e sinais: como uma planta funciona parada no lugar.",
+        "fontes": [
+          {
+            "t": "Fisiologia e desenvolvimento vegetal",
+            "a": "Lincoln Taiz, Eduardo Zeiger, Ian Møller e Angus Murphy",
+            "tipo": "livro",
+            "isbn": "9788582713662",
+            "nota": "Artmed, 6ª ed., 2017. Na 7ª edição a numeração dos capítulos muda."
+          },
+          {
+            "t": "Fisiologia Vegetal (UNIVESP)",
+            "a": "Marcelo Tadeu Motokane",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHe023Z1TEJVtlfTc6wdp-xM",
+            "livre": true,
+            "nota": "14 aulas em português."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
+          },
+          {
+            "t": "Biologia vegetal",
+            "a": "Peter Raven, Ray Evert e Susan Eichhorn",
+            "tipo": "livro",
+            "isbn": "9788527723626",
+            "nota": "Guanabara Koogan, 8ª ed., 2014. Na bibliografia da USP."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-fisvegetal-1",
+            "t": "Água e transpiração",
+            "d": "A água sobe porque evapora nas folhas e puxa a coluna de baixo, presa por coesão. Uma árvore grande move centenas de litros por dia sem gastar energia na subida.",
+            "onde": "Taiz, caps. 3 e 4; OpenStax, 30.5; Raven, cap. 30; UNIVESP, Fisiologia Vegetal, aulas 1 e 2",
+            "fazer": "Cubra três ramos de uma planta com saco plástico transparente: um ao sol, um à sombra e um sem folhas. Depois de duas horas, compare a água acumulada e explique.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "A água e as plantas",
+                "a": "Marcelo Tadeu Motokane (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=BJ2rWy0JmG8",
+                "nota": "Aula 1."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Hanging by a thread? Forests and drought",
+                "a": "Timothy Brodribb e outros",
+                "ano": 2020,
+                "url": "https://doi.org/10.1126/science.aat7631",
+                "nota": "Como a seca rompe a coluna de água e mata árvores."
+              }
+            ]
+          },
+          {
+            "id": "bio-fisvegetal-2",
+            "t": "Nutrientes e solo",
+            "d": "Plantas absorvem íons dissolvidos e dependem de fungos e bactérias para parte deles. Os solos do Cerrado são ácidos e pobres, e mesmo assim sustentam vegetação rica.",
+            "onde": "Taiz, caps. 5, 6 e 13; OpenStax, 31.1 a 31.3; Raven, cap. 29; UNIVESP, Fisiologia Vegetal, aulas 3 e 4",
+            "fazer": "Arranque com cuidado uma planta de feijão ou de amendoim cultivada em vaso e procure nódulos nas raízes. Corte um e descreva a cor por dentro, ligando-a à fixação de nitrogênio; se não houver nódulos, diga o que faltou no solo do vaso.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Metabolismo do nitrogênio",
+                "a": "Marcelo Tadeu Motokane (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=wefhQ7s9x7M",
+                "nota": "Aula 4."
+              }
+            ]
+          },
+          {
+            "id": "bio-fisvegetal-3",
+            "t": "Fotossíntese: a fase luminosa",
+            "d": "Clorofila e outros pigmentos captam luz e passam a energia a centros de reação que quebram água e liberam oxigênio. A química dessas reações está em Química, tópico Bioquímica.",
+            "onde": "Taiz, cap. 7; OpenStax, 8.1 e 8.2; Raven, cap. 7; UNIVESP, Fisiologia Vegetal, aula 11",
+            "fazer": "Ponha um ramo de elódea ou outra planta aquática num copo d'água ao sol e à sombra e conte as bolhas por minuto em cada caso. Diga que outra variável mudou junto com a luz.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Processos energéticos: fotossíntese",
+                "a": "Marcelo Tadeu Motokane (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=l0rzvXlb81o",
+                "nota": "Aula 11."
+              }
+            ]
+          },
+          {
+            "id": "bio-fisvegetal-4",
+            "t": "Fixação de carbono: C3, C4 e CAM",
+            "d": "A rubisco fixa CO2 mas também reage com O2, e o desperdício cresce no calor. Plantas C4 e CAM concentram CO2 em torno dela, e o metabolismo C4 surgiu dezenas de vezes.",
+            "onde": "Taiz, caps. 8 e 9; OpenStax, 8.3",
+            "fazer": "Escolha uma planta de cada tipo comum no Brasil (feijão, cana e abacaxi, por exemplo). Para cada uma, diga onde e quando o CO2 é capturado e por que isso combina com o lugar de origem.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The C4 plant lineages of planet Earth",
+                "a": "Rowan Sage, Pascal-Antoine Christin e Erika Edwards",
+                "ano": 2011,
+                "url": "https://doi.org/10.1093/jxb/err048",
+                "nota": "Conta e mapeia as origens independentes do metabolismo C4."
+              }
+            ]
+          },
+          {
+            "id": "bio-fisvegetal-5",
+            "t": "Estômatos e a folha no ambiente",
+            "d": "O estômato equilibra a entrada de CO2 com a perda de água. Folhas de sol e de sombra da mesma árvore têm espessura e número de estômatos diferentes.",
+            "onde": "Taiz, caps. 9 e 10; OpenStax, 30.4",
+            "fazer": "Passe esmalte incolor nas duas faces de uma folha, retire a película com fita adesiva e conte os estômatos num microscópio simples, mesmo de brinquedo, com aumento de 100 vezes ou mais. Compare uma folha de sol e uma de sombra."
+          },
+          {
+            "id": "bio-fisvegetal-6",
+            "t": "Floema e respiração",
+            "d": "O açúcar viaja das folhas para onde é usado ou guardado, empurrado por pressão. A planta também respira, de dia e de noite.",
+            "onde": "Taiz, caps. 11 e 12; Raven, cap. 30; UNIVESP, Fisiologia Vegetal, aulas 2 e 12",
+            "fazer": "Explique por que o anelamento (tirar um anel de casca em volta do tronco) mata a árvore devagar, e não de imediato. Use o caminho do floema e o das reservas da raiz.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Processos energéticos: respiração",
+                "a": "Marcelo Tadeu Motokane (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=p_Xfvnlv834",
+                "nota": "Aula 12."
+              }
+            ]
+          },
+          {
+            "id": "bio-fisvegetal-7",
+            "t": "Hormônios e luz",
+            "d": "Auxinas, giberelinas, citocininas, etileno e ácido abscísico regulam crescimento e resposta ao ambiente. A planta mede a cor e a duração da luz com pigmentos próprios.",
+            "onde": "Taiz, caps. 15 e 16; OpenStax, 30.6; Raven, caps. 27 e 28; UNIVESP, Fisiologia Vegetal, aulas 5 a 8",
+            "fazer": "Ponha bananas verdes em dois sacos, um deles com uma maçã madura, e anote a cor por cinco dias. Depois faça germinar feijões numa caixa com uma abertura lateral e fotografe a curvatura.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Hormônios vegetais",
+                "a": "Marcelo Tadeu Motokane (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=nEsATXN3Wo4",
+                "nota": "Aula 5."
+              }
+            ]
+          },
+          {
+            "id": "bio-fisvegetal-8",
+            "t": "Germinação, florescimento e frutos",
+            "d": "A semente decide quando germinar pela água, temperatura e luz. O florescimento depende do comprimento do dia, sentido na folha e transmitido ao ápice por uma proteína.",
+            "onde": "Taiz, caps. 18, 20 e 21; OpenStax, 32.1 e 32.2; UNIVESP, Fisiologia Vegetal, aulas 9 e 10",
+            "fazer": "Germine 20 sementes de alface no claro e 20 no escuro, em papel úmido. Conte a germinação a cada dia por uma semana e explique a diferença com o fitocromo.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "FT Protein Movement Contributes to Long-Distance Signaling in Floral Induction of Arabidopsis",
+                "a": "Laurent Corbesier e outros",
+                "ano": 2007,
+                "url": "https://doi.org/10.1126/science.1141752",
+                "nota": "Mostra que o sinal do florescimento é uma proteína que viaja pelo floema."
+              }
+            ]
+          },
+          {
+            "id": "bio-fisvegetal-9",
+            "t": "Estresse e defesa",
+            "d": "Seca, calor, sal e herbívoros disparam respostas que custam crescimento. Plantas do Cerrado e da Caatinga mostram adaptações à falta de água e ao fogo.",
+            "onde": "Taiz, caps. 23 e 24; UNIVESP, Fisiologia Vegetal, aulas 13 e 14",
+            "fazer": "Compare uma planta de jardim regada e outra de mesma espécie sem rega por uma semana. Meça o murchamento ao meio-dia e de manhã cedo e explique por que a planta se recupera à noite.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Recent assembly of the Cerrado, a neotropical plant diversity hotspot, by in situ evolution of adaptations to fire",
+                "a": "Marcelo Simon e outros",
+                "ano": 2009,
+                "url": "https://doi.org/10.1073/pnas.0903410106",
+                "nota": "Data a origem de linhagens do Cerrado adaptadas ao fogo."
+              },
+              {
+                "tipo": "aula",
+                "t": "Fisiologia do estresse",
+                "a": "Marcelo Tadeu Motokane (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=kPEaucWv9Cs",
+                "nota": "Aula 14."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, BIB0145 Forma e Função do Metabolismo Vegetal: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIB0145",
+          "Unicamp, BV481 e BV581 Fisiologia Vegetal (catálogo 2026)",
+          "Capítulos de Fisiologia e desenvolvimento vegetal, 6ª ed. (Google Livros)"
+        ]
+      },
+      {
+        "id": "bio-desenvolvimento",
+        "titulo": "Biologia do desenvolvimento",
+        "resumo": "Como uma célula vira um corpo: especificação, sinais, forma e a ligação com a evolução.",
+        "fontes": [
+          {
+            "t": "Biologia do desenvolvimento",
+            "a": "Scott Gilbert e Michael Barresi",
+            "tipo": "livro",
+            "isbn": "9788582715130",
+            "nota": "Artmed, 11ª ed., 2019."
+          },
+          {
+            "t": "Developmental Biology, 6ª ed.",
+            "a": "Scott Gilbert",
+            "tipo": "livro",
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK9983/",
+            "livre": true,
+            "nota": "Sinauer, 2000. Edição antiga, aberta no NCBI Bookshelf. Os capítulos são citados pelo título."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
+          },
+          {
+            "t": "Embryo Project Encyclopedia",
+            "a": "Universidade Estadual do Arizona",
+            "tipo": "texto",
+            "url": "https://embryo.asu.edu/",
+            "livre": true,
+            "nota": "Verbetes sobre experimentos, pessoas e debates da embriologia."
+          },
+          {
+            "t": "7.016 Introductory Biology (MIT)",
+            "a": "Barbara Imperiali e Adam Martin",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/",
+            "livre": true,
+            "nota": "Curso gravado em 2018, com listas de exercícios. Em inglês."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-desenvolvimento-1",
+            "t": "As perguntas da embriologia",
+            "d": "Como surgem tipos celulares diferentes, como se organizam no espaço e como o processo se repete igual a cada geração. A embriologia comparada do século XIX já mostrava semelhanças entre embriões de grupos distantes.",
+            "onde": "Gilbert, cap. 1 (\"Fazendo novos corpos\"); Gilbert 6ª ed., \"Developmental biology: The anatomical tradition\"",
+            "fazer": "Compare fotos de embriões de peixe, galinha e ser humano em estágios equivalentes e liste o que é parecido e o que já é diferente. Explique por que a figura de Haeckel exagerou as semelhanças."
+          },
+          {
+            "id": "bio-desenvolvimento-2",
+            "t": "Expressão gênica diferencial",
+            "d": "Quase todas as células do corpo têm o mesmo genoma. Clonar uma rã a partir de núcleo de célula especializada provou isso, e a reprogramação de células adultas mostrou que o estado da célula é reversível.",
+            "onde": "Gilbert, caps. 2 e 3; Gilbert 6ª ed., \"The genetic core of development: Differential gene expression\"",
+            "fazer": "Escreva o desenho experimental de Gurdon em quatro passos e diga qual resultado teria provado o contrário. Depois compare com o método de Yamanaka.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "The Nobel Prize in Physiology or Medicine 2012: press release",
+                "a": "Assembleia Nobel do Instituto Karolinska",
+                "ano": 2012,
+                "url": "https://www.nobelprize.org/prizes/medicine/2012/press-release/",
+                "nota": "Resume os dois trabalhos premiados, com cinquenta anos de distância."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Induction of Pluripotent Stem Cells from Mouse Embryonic and Adult Fibroblast Cultures by Defined Factors",
+                "a": "Kazutoshi Takahashi e Shinya Yamanaka",
+                "ano": 2006,
+                "url": "https://doi.org/10.1016/j.cell.2006.07.024",
+                "nota": "Quatro genes bastam para reprogramar uma célula adulta."
+              }
+            ]
+          },
+          {
+            "id": "bio-desenvolvimento-3",
+            "t": "Gametas e fecundação",
+            "d": "Espermatozoide e óvulo são células muito especializadas. Na fecundação, mecanismos impedem que mais de um espermatozoide entre e ativam o metabolismo do óvulo.",
+            "onde": "Gilbert, caps. 6 e 7; OpenStax, 43.2, 43.3 e 43.6; Gilbert 6ª ed., \"Fertilization: Beginning a new organism\"",
+            "fazer": "Faça uma linha do tempo dos primeiros 30 minutos depois da fecundação no ouriço-do-mar, com o bloqueio rápido e o lento à polispermia. Diga o que cada um bloqueia.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Fertilization: Beginning a new organism",
+                "a": "Scott Gilbert",
+                "ano": 2000,
+                "url": "https://www.ncbi.nlm.nih.gov/books/NBK10083/",
+                "nota": "Capítulo da 6ª edição, aberto."
+              }
+            ]
+          },
+          {
+            "id": "bio-desenvolvimento-4",
+            "t": "Clivagem, gastrulação e folhetos",
+            "d": "Depois de dividir o ovo em muitas células, o embrião se reorganiza e forma ectoderma, mesoderma e endoderma. A quantidade de vitelo muda o padrão de cada grupo.",
+            "onde": "Gilbert, caps. 10 a 12; OpenStax, 43.6 e 43.7",
+            "fazer": "Com massinha de três cores, modele a gastrulação de um anfíbio em quatro estágios. Fotografe cada um e escreva onde fica cada folheto e o que ele vai formar."
+          },
+          {
+            "id": "bio-desenvolvimento-5",
+            "t": "Eixos e segmentos na drosófila",
+            "d": "Gradientes de proteínas depositados pela mãe no ovo dão início ao eixo cabeça-cauda, e uma cascata de genes divide o corpo em segmentos. A triagem de mutantes de Nüsslein-Volhard e Wieschaus revelou esses genes.",
+            "onde": "Gilbert, cap. 9; Gilbert 6ª ed., \"The genetics of axis specification in Drosophila\"",
+            "fazer": "Desenhe os quatro níveis da cascata (materno, gap, pair-rule e de polaridade segmentar) com um gene exemplo de cada. Preveja o fenótipo de uma larva sem bicoid.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Mutations affecting segment number and polarity in Drosophila",
+                "a": "Christiane Nüsslein-Volhard e Eric Wieschaus",
+                "ano": 1980,
+                "url": "https://doi.org/10.1038/287795a0",
+                "nota": "A triagem que achou os genes de segmentação."
+              },
+              {
+                "tipo": "texto",
+                "t": "The Nobel Prize in Physiology or Medicine 1995: press release",
+                "a": "Assembleia Nobel do Instituto Karolinska",
+                "ano": 1995,
+                "url": "https://www.nobelprize.org/prizes/medicine/1995/press-release/",
+                "nota": "Explica por que genes de mosca interessam à medicina."
+              }
+            ]
+          },
+          {
+            "id": "bio-desenvolvimento-6",
+            "t": "Indução e o organizador",
+            "d": "Um grupo de células pode mudar o destino das vizinhas. Spemann e Mangold transplantaram o lábio do blastóporo e obtiveram um segundo embrião, organizado em boa parte com células do hospedeiro.",
+            "onde": "Gilbert, caps. 4 e 11; Gilbert 6ª ed., \"Early development and axis formation in amphibians\"",
+            "fazer": "Leia o verbete sobre Hilde Mangold e reconstrua o experimento: doador, receptor, onde o enxerto foi posto e como se sabia que células eram de quem. Diga por que as espécies tinham cores diferentes.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Hilde Mangold (1898-1924)",
+                "a": "Maria Doty",
+                "ano": 2011,
+                "url": "https://embryo.asu.edu/pages/hilde-mangold-1898-1924",
+                "nota": "Verbete da Embryo Project Encyclopedia: biografia e o experimento do organizador."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Induction of embryonic primordia by implantation of organizers from a different species",
+                "a": "Hans Spemann e Hilde Mangold",
+                "ano": 2001,
+                "url": "https://doi.org/10.1387/ijdb.11291841",
+                "nota": "Tradução inglesa do artigo original, publicado em alemão."
+              }
+            ]
+          },
+          {
+            "id": "bio-desenvolvimento-7",
+            "t": "Sistema nervoso e crista neural",
+            "d": "O tubo neural se fecha a partir da placa neural e dá origem a cérebro e medula. A crista neural migra e forma partes do crânio, gânglios e pigmento.",
+            "onde": "Gilbert, caps. 13 a 15; Gilbert 6ª ed., \"Neural crest cells and axonal specificity\"",
+            "fazer": "Liste dez estruturas que vêm da crista neural e marque as que só os vertebrados têm. Explique por que ácido fólico na gestação reduz defeitos de fechamento do tubo neural."
+          },
+          {
+            "id": "bio-desenvolvimento-8",
+            "t": "Somitos, membros e padrões",
+            "d": "Somitos aparecem em sequência, marcados por um relógio de genes que liga e desliga. Nos membros, sinais vindos de pontos fixos organizam os eixos, e padrões repetidos como os dedos podem surgir de interações do tipo proposto por Turing.",
+            "onde": "Gilbert, caps. 17 e 19; Gilbert 6ª ed., \"Development of the tetrapod limb\"",
+            "fazer": "Desenhe o broto de membro com a zona de atividade polarizante e a crista ectodérmica apical e preveja o que acontece se a zona for enxertada também do lado oposto. Compare a previsão com o resultado clássico.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Digit patterning is controlled by a Bmp-Sox9-Wnt Turing network modulated by morphogen gradients",
+                "a": "Jelena Raspopovic e outros",
+                "ano": 2014,
+                "url": "https://doi.org/10.1126/science.1252960",
+                "nota": "Liga o padrão dos dedos a um mecanismo de reação e difusão."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The chemical basis of morphogenesis",
+                "a": "Alan Turing",
+                "ano": 1952,
+                "url": "https://doi.org/10.1098/rstb.1952.0012",
+                "nota": "O modelo original, de 1952."
+              }
+            ]
+          },
+          {
+            "id": "bio-desenvolvimento-9",
+            "t": "Células-tronco, regeneração e limites éticos",
+            "d": "Planárias e salamandras regeneram partes inteiras; mamíferos, quase nada. Pesquisa com embriões humanos e modelos de embrião feitos de células-tronco tem limites discutidos e revistos, como a regra dos 14 dias.",
+            "onde": "Gilbert, caps. 5 e 22; MIT 7.016, aulas 24 e 35",
+            "fazer": "Leia a comparação entre as diretrizes de 2021 e a regra dos 14 dias e escreva o argumento principal de quem quer manter o limite e de quem quer estendê-lo.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Stem Cells, Apoptosis, and Tissue Homeostasis",
+                "a": "Barbara Imperiali e Adam Martin (MIT)",
+                "ano": 2018,
+                "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/resources/lecture-24-stem-cells-apoptosis-and-tissue-homeostasis/",
+                "nota": "Aula 24."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Human embryo research, stem cell-derived embryo models and in vitro gametogenesis: Considerations leading to the revised ISSCR guidelines",
+                "a": "Amander Clark e outros",
+                "ano": 2021,
+                "url": "https://doi.org/10.1016/j.stemcr.2021.05.008",
+                "nota": "Explica por que a sociedade internacional de pesquisa com células-tronco mudou suas regras."
+              }
+            ]
+          },
+          {
+            "id": "bio-desenvolvimento-10",
+            "t": "Ambiente, plasticidade e evo-devo",
+            "d": "O mesmo genoma pode dar fenótipos diferentes conforme temperatura, alimento ou predadores. Mudanças em genes que controlam o desenvolvimento estão por trás de muitas novidades evolutivas.",
+            "onde": "Gilbert, caps. 25 e 26; Gilbert 6ª ed., \"Developmental mechanisms of evolutionary change\"",
+            "fazer": "Escolha um caso de plasticidade, como o sexo de tartarugas definido pela temperatura do ninho, e diga o que acontece com a razão sexual se as praias do Nordeste esquentarem 2 °C.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Deep homology and the origins of evolutionary novelty",
+                "a": "Neil Shubin, Cliff Tabin e Sean Carroll",
+                "ano": 2009,
+                "url": "https://doi.org/10.1038/nature07891",
+                "nota": "Estruturas sem parentesco aparente usam os mesmos genes de controle."
+              },
+              {
+                "tipo": "texto",
+                "t": "Evo-devo",
+                "a": "Museu de Paleontologia da Universidade da Califórnia",
+                "url": "https://evolution.berkeley.edu/evo-devo/",
+                "nota": "Introdução com exemplos."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "Unicamp, BH420 Embriologia Comparada e BH520 Biologia do Desenvolvimento (catálogo 2026)",
+          "Oxford, Biology, ano 2: Cell and Developmental Biology",
+          "Capítulos de Biologia do desenvolvimento, 11ª ed. (Google Livros)",
+          "Capítulos de Developmental Biology, 6ª ed. (NCBI Bookshelf, via E-utilities)"
+        ]
+      },
+      {
+        "id": "bio-ecologia",
+        "titulo": "Ecologia de indivíduos e populações",
+        "resumo": "Clima, tolerância, nicho e dinâmica de populações, com modelos simulados.",
+        "fontes": [
+          {
+            "t": "Ecologia",
+            "a": "Michael Cain, William Bowman e Sally Hacker",
+            "tipo": "livro",
+            "isbn": "9788582714683",
+            "nota": "Artmed, 3ª ed., 2017. Na bibliografia da USP."
+          },
+          {
+            "t": "Ecologia (UNIVESP)",
+            "a": "Welington Delitti",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHdcNx2ZVBgz61DTqVBQXGI-",
+            "livre": true,
+            "nota": "14 aulas em português, duas delas sobre os biomas do Brasil."
+          },
+          {
+            "t": "EcoVirtual",
+            "a": "Alexandre Adalardo de Oliveira e Paulo Inácio Prado (USP)",
+            "tipo": "site",
+            "url": "https://ecovirtual.ib.usp.br/doku.php?id=ecovirt:start",
+            "livre": true,
+            "nota": "Roteiros e simulações de ecologia em português, com pacote para o R."
+          },
+          {
+            "t": "Principles of Evolution, Ecology and Behavior (Yale, EEB 122)",
+            "a": "Stephen Stearns",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122",
+            "livre": true,
+            "nota": "36 aulas gravadas, com transcrição. Em inglês."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-ecologia-1",
+            "t": "O que estuda a ecologia",
+            "d": "A ecologia explica onde estão os organismos, quantos são e por quê. A escala escolhida, de uma folha a um continente, muda a resposta.",
+            "onde": "Cain, cap. 1; OpenStax, 44.1; UNIVESP, Ecologia, aula 1",
+            "fazer": "Escolha uma espécie fácil de achar, como um pardal ou uma formiga, e escreva uma pergunta ecológica em cada escala: indivíduo, população, comunidade e ecossistema. Indique o dado que cada uma pediria.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Introdução à ecologia",
+                "a": "Welington Delitti (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=AwfEmUnrk9g",
+                "nota": "Aula 1."
+              }
+            ]
+          },
+          {
+            "id": "bio-ecologia-2",
+            "t": "Clima e a distribuição da vida",
+            "d": "Radiação solar, circulação do ar e correntes definem o clima de cada lugar, e o clima define em grande parte onde fica cada bioma. Base: Física, tópico Termodinâmica.",
+            "onde": "Cain, caps. 2 e 3; OpenStax, 44.3 e 44.5; UNIVESP, Ecologia, aula 9",
+            "fazer": "No ClimateCharts, faça o diagrama climático de Manaus, Cuiabá, Petrolina e Porto Alegre. Compare a estação seca de cada uma e ligue cada cidade ao bioma em que está.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "ClimateCharts",
+                "a": "Laura Zepner e outros (Universidade Técnica de Dresden)",
+                "url": "https://climatecharts.net/",
+                "nota": "Gera diagramas de clima para qualquer lugar."
+              },
+              {
+                "tipo": "aula",
+                "t": "Climate and the Distribution of Life on Earth",
+                "a": "Stephen Stearns (Yale)",
+                "ano": 2009,
+                "url": "https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122/lecture-24",
+                "nota": "Aula 24."
+              }
+            ]
+          },
+          {
+            "id": "bio-ecologia-3",
+            "t": "Tolerância, recursos e nicho",
+            "d": "Cada espécie aguenta uma faixa de temperatura, umidade e outros fatores. O nicho reúne essas condições e os recursos de que ela precisa; Hutchinson o definiu como um espaço de muitas dimensões.",
+            "onde": "Cain, caps. 4 e 5; UNIVESP, Ecologia, aula 2",
+            "fazer": "Leia a passagem de Hutchinson sobre o nicho como hipervolume e desenhe o nicho de uma planta do seu bairro em duas dimensões. Marque o nicho realizado dentro do fundamental.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Concluding Remarks",
+                "a": "George Evelyn Hutchinson",
+                "ano": 1957,
+                "url": "https://doi.org/10.1101/sqb.1957.022.01.039",
+                "nota": "O texto em que o nicho vira um hipervolume."
+              },
+              {
+                "tipo": "aula",
+                "t": "Fatores limitantes e nicho ecológico",
+                "a": "Welington Delitti (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=BCmGACVtQbs",
+                "nota": "Aula 2."
+              }
+            ]
+          },
+          {
+            "id": "bio-ecologia-4",
+            "t": "Distribuição e abundância",
+            "d": "Uma espécie é comum em poucos lugares e rara em muitos. Registros de coleções e observações permitem mapear onde ela está e estimar onde poderia estar.",
+            "onde": "Cain, cap. 9; UNIVESP, Ecologia, aula 3",
+            "fazer": "Na busca da speciesLink, procure o pau-brasil (Paubrasilia echinata) e veja os registros no mapa. Diga quais parecem vir de plantios em praças e jardins e quanto isso distorce a distribuição natural.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "speciesLink: busca",
+                "a": "Centro de Referência em Informação Ambiental (CRIA)",
+                "url": "https://specieslink.net/search/",
+                "nota": "Registros de coleções do Brasil e do exterior, com mapa."
+              }
+            ]
+          },
+          {
+            "id": "bio-ecologia-5",
+            "t": "Crescimento populacional",
+            "d": "Sem limites, uma população cresce exponencialmente; com recursos finitos, desacelera perto da capacidade de suporte. Os modelos são simples, e o interessante é ver onde falham. Base: Matemática, tópico Equações diferenciais ordinárias.",
+            "onde": "Cain, cap. 10; OpenStax, 45.3; UNIVESP, Ecologia, aula 3",
+            "fazer": "Siga o roteiro de crescimento exponencial do EcoVirtual e depois o do modelo logístico. Ajuste a curva aos dados de população humana de um censo do IBGE e diga em que década o modelo erra mais.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Crescimento exponencial",
+                "a": "Alexandre Adalardo de Oliveira e Paulo Inácio Prado (USP)",
+                "url": "https://ecovirtual.ib.usp.br/doku.php?id=ecovirt:roteiro:den_ind:di_rcmdr",
+                "nota": "Roteiro com simulação."
+              },
+              {
+                "tipo": "prática",
+                "t": "Modelo logístico",
+                "a": "Alexandre Adalardo de Oliveira e Paulo Inácio Prado (USP)",
+                "url": "https://ecovirtual.ib.usp.br/doku.php?id=ecovirt:roteiro:den_dep:den_deprcmdr",
+                "nota": "Roteiro com simulação."
+              }
+            ]
+          },
+          {
+            "id": "bio-ecologia-6",
+            "t": "Estrutura etária e histórias de vida",
+            "d": "Uma população tem idades e estágios com sobrevivência e fecundidade diferentes. Viver rápido e morrer cedo ou crescer devagar e viver muito são estratégias moldadas pela seleção.",
+            "onde": "Cain, caps. 7 e 10; OpenStax, 45.1 e 45.2",
+            "fazer": "Use o exemplo de palmeiras do roteiro de matriz de Leslie: projete a população por dez anos e calcule a taxa de crescimento. Mude a sobrevivência dos adultos em 10% e diga quanto muda a taxa.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Matriz de Leslie",
+                "a": "Alexandre Adalardo de Oliveira e Paulo Inácio Prado (USP)",
+                "url": "https://ecovirtual.ib.usp.br/doku.php?id=ecovirt:roteiro:pop_str:pstr_mtr",
+                "nota": "Roteiro com uma população de palmeiras em três estágios."
+              },
+              {
+                "tipo": "aula",
+                "t": "Life History Evolution",
+                "a": "Stephen Stearns (Yale)",
+                "ano": 2009,
+                "url": "https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122/lecture-11",
+                "nota": "Aula 11."
+              }
+            ]
+          },
+          {
+            "id": "bio-ecologia-7",
+            "t": "Dinâmica e metapopulações",
+            "d": "Populações oscilam por acaso, por atraso na resposta e pela fragmentação do ambiente. Uma metapopulação persiste porque manchas são recolonizadas enquanto outras se extinguem.",
+            "onde": "Cain, cap. 11; OpenStax, 45.4",
+            "fazer": "Rode o roteiro de chuva de propágulos com três probabilidades de extinção e anote a fração de manchas ocupadas no equilíbrio. Explique o que um fragmento de Mata Atlântica isolado tem a ver com o modelo.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Chuva de propágulos",
+                "a": "Alexandre Adalardo de Oliveira e Paulo Inácio Prado (USP)",
+                "url": "https://ecovirtual.ib.usp.br/doku.php?id=ecovirt:roteiro:metap_uma:metap_chuvarcmdr",
+                "nota": "Modelo de metapopulação com imigração constante."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Metapopulation dynamics",
+                "a": "Ilkka Hanski",
+                "ano": 1998,
+                "url": "https://doi.org/10.1038/23876",
+                "nota": "Revisão de um dos principais autores da teoria."
+              }
+            ]
+          },
+          {
+            "id": "bio-ecologia-8",
+            "t": "Comportamento e forrageio",
+            "d": "Comportamento também evolui: onde comer, quanto tempo ficar e com quem se juntar afetam a sobrevivência. Modelos de forrageio ótimo fazem previsões que se testam no campo.",
+            "onde": "Cain, cap. 8; OpenStax, 45.7",
+            "fazer": "Observe por 20 minutos um beija-flor ou uma abelha num canteiro, sem se aproximar. Anote quantas flores visita em cada planta antes de sair e compare com a previsão do teorema do valor marginal.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Economic Decisions for the Foraging Individual",
+                "a": "Stephen Stearns (Yale)",
+                "ano": 2009,
+                "url": "https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122/lecture-32",
+                "nota": "Aula 32."
+              }
+            ]
+          },
+          {
+            "id": "bio-ecologia-9",
+            "t": "Competição",
+            "d": "Espécies que usam o mesmo recurso se prejudicam. A competição pode excluir uma delas ou empurrar cada uma para uma parte do nicho.",
+            "onde": "Cain, cap. 12; OpenStax, 45.6; UNIVESP, Ecologia, aula 5",
+            "fazer": "Rode o roteiro de coexistência em metapopulações e ache a combinação de colonização e extinção em que o competidor mais fraco persiste. Explique o resultado sem usar fórmulas.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Coexistência em metapopulações",
+                "a": "Alexandre Adalardo de Oliveira e Paulo Inácio Prado (USP)",
+                "url": "https://ecovirtual.ib.usp.br/doku.php?id=ecovirt:roteiro:metap_duas:metap_coexrcmdr",
+                "nota": "Duas espécies, uma boa competidora e outra boa colonizadora."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Influence of Interspecific Competition and Other Factors on the Distribution of the Barnacle Chthamalus stellatus",
+                "a": "Joseph Connell",
+                "ano": 1961,
+                "url": "https://doi.org/10.2307/1933500",
+                "nota": "Experimento de remoção num costão rochoso."
+              }
+            ]
+          },
+          {
+            "id": "bio-ecologia-10",
+            "t": "Predação, parasitismo e mutualismo",
+            "d": "Predadores e presas podem oscilar juntos, parasitas controlam populações e mutualismos sustentam florestas inteiras. A mesma interação pode mudar de sinal conforme o ambiente.",
+            "onde": "Cain, caps. 13 a 15; OpenStax, 45.6; UNIVESP, Ecologia, aula 5",
+            "fazer": "Leia o resumo do experimento de Krebs com lebres e faça uma tabela com os tratamentos e o efeito de cada um. Diga se o ciclo é causado por comida, por predadores ou pelos dois.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Impact of Food and Predation on the Snowshoe Hare Cycle",
+                "a": "Charles Krebs e outros",
+                "ano": 1995,
+                "url": "https://doi.org/10.1126/science.269.5227.1112",
+                "nota": "Experimento de oito anos no Canadá."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, BIE0213 Ecologia de Indivíduos e Populações: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0213",
+          "Unicamp, BE180 Introdução à Ecologia e BE480 Ecologia Básica (catálogo 2026)",
+          "Yale, EEB 122, aulas 24 a 36",
+          "Capítulos de Ecologia, 3ª ed. (Google Livros)",
+          "Índice de roteiros do EcoVirtual"
+        ]
+      },
+      {
+        "id": "bio-comunidades",
+        "titulo": "Comunidades, ecossistemas e biomas brasileiros",
+        "resumo": "Diversidade, energia e ciclos, os biomas do Brasil e como conservá-los.",
+        "fontes": [
+          {
+            "t": "Ecologia",
+            "a": "Michael Cain, William Bowman e Sally Hacker",
+            "tipo": "livro",
+            "isbn": "9788582714683",
+            "nota": "Artmed, 3ª ed., 2017. Na bibliografia da USP."
+          },
+          {
+            "t": "Biomas brasileiros",
+            "a": "Leopoldo Magno Coutinho",
+            "tipo": "livro",
+            "isbn": "9788579752544",
+            "nota": "Oficina de Textos, 2016. Curto, escrito por um ecólogo da USP que estudou o Cerrado."
+          },
+          {
+            "t": "Ecologia (UNIVESP)",
+            "a": "Welington Delitti",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHdcNx2ZVBgz61DTqVBQXGI-",
+            "livre": true,
+            "nota": "14 aulas em português, duas delas sobre os biomas do Brasil."
+          },
+          {
+            "t": "Análises ecológicas no R",
+            "a": "Fernando Rodrigues da Silva, Thiago Gonçalves-Souza, Gustavo Brant Paterno, Diogo Borges Provete e Maurício Humberto Vancine",
+            "tipo": "livro",
+            "isbn": "9788579175640",
+            "url": "https://analises-ecologicas.com/",
+            "livre": true,
+            "nota": "Nupeea e Canal 6, 2022. Em português, com código e dados."
+          },
+          {
+            "t": "EcoVirtual",
+            "a": "Alexandre Adalardo de Oliveira e Paulo Inácio Prado (USP)",
+            "tipo": "site",
+            "url": "https://ecovirtual.ib.usp.br/doku.php?id=ecovirt:start",
+            "livre": true,
+            "nota": "Roteiros e simulações de ecologia em português, com pacote para o R."
+          },
+          {
+            "t": "Biology 2e",
+            "a": "Mary Ann Clark, Matthew Douglas e Jung Choi",
+            "tipo": "livro",
+            "isbn": "9781947172517",
+            "url": "https://openstax.org/details/books/biology-2e",
+            "livre": true,
+            "nota": "OpenStax. Livro-texto completo de graduação, em inglês, aberto na web."
+          }
+        ],
+        "passos": [
+          {
+            "id": "bio-comunidades-1",
+            "t": "O que é uma comunidade",
+            "d": "Para Clements, a comunidade era quase um organismo; para Gleason, um encontro de espécies com tolerâncias parecidas. Os dados de gradientes deram mais razão a Gleason, e a discussão continua em outros termos.",
+            "onde": "Cain, cap. 16; OpenStax, 45.6; UNIVESP, Ecologia, aula 4",
+            "fazer": "Leia as primeiras páginas de Gleason e resuma o argumento em cinco linhas. Diga que padrão você veria ao longo de uma encosta se ele estivesse certo e que padrão se Clements estivesse.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Individualistic Concept of the Plant Association",
+                "a": "Henry Gleason",
+                "ano": 1926,
+                "url": "https://doi.org/10.2307/2479933",
+                "nota": "O argumento contra a comunidade como unidade."
+              }
+            ]
+          },
+          {
+            "id": "bio-comunidades-2",
+            "t": "Medir a diversidade",
+            "d": "Riqueza, equitabilidade e composição medem coisas diferentes. Como o número de espécies depende do esforço, comparar lugares exige rarefação ou estimadores.",
+            "onde": "Cain, cap. 19; Análises ecológicas no R, caps. 10 a 12",
+            "fazer": "No R, use os dados do capítulo de rarefação e compare a riqueza de duas comunidades com o mesmo número de indivíduos. Diga se a ordem muda em relação à contagem bruta.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Rarefação",
+                "a": "Fernando Rodrigues da Silva, Thiago Gonçalves-Souza, Gustavo Brant Paterno, Diogo Borges Provete e Maurício Humberto Vancine",
+                "ano": 2022,
+                "url": "https://analises-ecologicas.com/cap10",
+                "nota": "Capítulo do livro aberto, com dados e código."
+              }
+            ]
+          },
+          {
+            "id": "bio-comunidades-3",
+            "t": "Sucessão e perturbação",
+            "d": "Depois de uma clareira ou de um incêndio, espécies chegam e se substituem. Connell e Slatyer propuseram três mecanismos, que podem agir ao mesmo tempo.",
+            "onde": "Cain, cap. 17; UNIVESP, Ecologia, aula 6",
+            "fazer": "Visite um terreno abandonado e uma mata vizinha e descreva as plantas mais comuns de cada um. Diga qual mecanismo de Connell e Slatyer explica melhor a diferença e que observação o testaria.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Mechanisms of Succession in Natural Communities and Their Role in Community Stability and Organization",
+                "a": "Joseph Connell e Ralph Slatyer",
+                "ano": 1977,
+                "url": "https://doi.org/10.1086/283241",
+                "nota": "Facilitação, tolerância e inibição."
+              },
+              {
+                "tipo": "prática",
+                "t": "Sucessão e distúrbio",
+                "a": "Alexandre Adalardo de Oliveira e Paulo Inácio Prado (USP)",
+                "url": "https://ecovirtual.ib.usp.br/doku.php?id=ecovirt:roteiro:sucess:suc_distrcmdr",
+                "nota": "Simulação de coexistência com perturbação crescente."
+              }
+            ]
+          },
+          {
+            "id": "bio-comunidades-4",
+            "t": "Teias alimentares e cascatas tróficas",
+            "d": "Quem come quem define por onde a energia passa. Retirar um predador de topo pode mudar a vegetação inteira, e há debate sobre quão comum isso é.",
+            "onde": "Cain, cap. 21; UNIVESP, Ecologia, aula 7",
+            "fazer": "Monte a teia de um ambiente que você conhece, com pelo menos 12 espécies. Remova o predador de topo e preveja, em cadeia, o que muda em cada nível.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Community Structure, Population Control, and Competition",
+                "a": "Nelson Hairston, Frederick Smith e Lawrence Slobodkin",
+                "ano": 1960,
+                "url": "https://doi.org/10.1086/282146",
+                "nota": "O argumento de que o mundo é verde porque os predadores controlam os herbívoros."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Trophic Downgrading of Planet Earth",
+                "a": "James Estes e outros",
+                "ano": 2011,
+                "url": "https://doi.org/10.1126/science.1205106",
+                "nota": "Reúne casos de perda de grandes consumidores."
+              }
+            ]
+          },
+          {
+            "id": "bio-comunidades-5",
+            "t": "Energia e produtividade",
+            "d": "Só uma fração da energia passa de um nível trófico ao seguinte. Florestas tropicais e recifes estão entre os ambientes mais produtivos, e o oceano aberto tem produtividade baixa por área.",
+            "onde": "Cain, cap. 20; OpenStax, 46.1 e 46.2",
+            "fazer": "Com eficiência de 10% entre níveis, calcule quantos quilos de capim sustentam 1 kg de onça. Diga por que predadores de topo são raros e vulneráveis.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The Trophic-Dynamic Aspect of Ecology",
+                "a": "Raymond Lindeman",
+                "ano": 1942,
+                "url": "https://doi.org/10.2307/1930126",
+                "nota": "O estudo de um lago que fundou a ecologia de ecossistemas."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The biomass distribution on Earth",
+                "a": "Yinon Bar-On, Rob Phillips e Ron Milo",
+                "ano": 2018,
+                "url": "https://doi.org/10.1073/pnas.1711842115",
+                "nota": "Estima a biomassa de cada grupo; plantas somam cerca de 80%."
+              }
+            ]
+          },
+          {
+            "id": "bio-comunidades-6",
+            "t": "Ciclos biogeoquímicos",
+            "d": "Carbono, nitrogênio, fósforo e água circulam entre seres vivos, solo, ar e oceano. A Amazônia recicla boa parte da própria chuva.",
+            "onde": "Cain, cap. 22; OpenStax, 46.3; UNIVESP, Ecologia, aula 8",
+            "fazer": "Baixe a série de CO2 de Mauna Loa e meça a amplitude da oscilação anual e o aumento por década. Explique a oscilação com a fotossíntese no hemisfério norte.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Trends in Atmospheric Carbon Dioxide",
+                "a": "Laboratório de Monitoramento Global da NOAA",
+                "url": "https://gml.noaa.gov/ccgg/trends/",
+                "nota": "Dados mensais desde 1958."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Recycling of water in the Amazon Basin: an isotopic study",
+                "a": "Enéas Salati e outros",
+                "ano": 1979,
+                "url": "https://doi.org/10.1029/wr015i005p01250",
+                "nota": "Mostrou com isótopos que a floresta devolve parte da chuva ao ar."
+              }
+            ]
+          },
+          {
+            "id": "bio-comunidades-7",
+            "t": "Ilhas, fragmentos e a teoria neutra",
+            "d": "O número de espécies numa ilha resulta do equilíbrio entre chegadas e extinções. A teoria neutra vai além e supõe espécies equivalentes, o que gerou anos de testes e críticas.",
+            "onde": "Cain, cap. 18; OpenStax, 44.2",
+            "fazer": "Rode os roteiros de biogeografia de ilhas e de teoria neutra do EcoVirtual. Compare a curva de espécies por área com a de fragmentos de Mata Atlântica e diga em que os dois modelos discordam.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Biogeografia de ilhas",
+                "a": "Alexandre Adalardo de Oliveira e Paulo Inácio Prado (USP)",
+                "url": "https://ecovirtual.ib.usp.br/doku.php?id=ecovirt:roteiro:neutr:biogeorcmdr",
+                "nota": "Roteiro com o modelo de MacArthur e Wilson."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The unified neutral theory of biodiversity: do the numbers add up?",
+                "a": "Robert Ricklefs",
+                "ano": 2006,
+                "url": "https://doi.org/10.1890/0012-9658(2006)87[1424:TUNTOB]2.0.CO;2",
+                "nota": "Crítica que testa as taxas implícitas na teoria."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A test of the unified neutral theory of biodiversity",
+                "a": "Brian McGill",
+                "ano": 2003,
+                "url": "https://doi.org/10.1038/nature01583",
+                "nota": "Compara as previsões neutras com dados de aves."
+              }
+            ]
+          },
+          {
+            "id": "bio-comunidades-8",
+            "t": "Amazônia, Mata Atlântica e Pantanal",
+            "d": "A Amazônia tem a maior floresta tropical, a Mata Atlântica restou em fragmentos pequenos, e o Pantanal depende do pulso anual de cheia. Coutinho prefere falar em vários biomas dentro de cada região.",
+            "onde": "Coutinho, caps. 2 e 3 (3.1 a 3.8) e cap. 4 (4.1, \"Complexo do Pantanal\"); UNIVESP, Ecologia, aula 10",
+            "fazer": "No MapBiomas, veja a cobertura de floresta do seu município em 1985 e no último ano disponível. Calcule a perda e compare com o que Ribeiro e colegas acharam para a Mata Atlântica.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Biomas do Brasil: Amazônia, Mata Atlântica e Pantanal",
+                "a": "Welington Delitti (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=GsjBmK1Hmjk",
+                "nota": "Aula 10."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The Brazilian Atlantic Forest: How much is left, and how is the remaining forest distributed?",
+                "a": "Milton Ribeiro e outros",
+                "ano": 2009,
+                "url": "https://doi.org/10.1016/j.biocon.2009.02.021",
+                "nota": "Mede o que resta e o tamanho dos fragmentos."
+              },
+              {
+                "tipo": "prática",
+                "t": "MapBiomas",
+                "a": "Rede MapBiomas",
+                "url": "https://brasil.mapbiomas.org/",
+                "nota": "Mapas anuais de uso da terra desde 1985."
+              }
+            ]
+          },
+          {
+            "id": "bio-comunidades-9",
+            "t": "Cerrado, Caatinga e Pampa",
+            "d": "Savanas, florestas secas e campos têm tanta espécie única quanto as florestas, e menos proteção. O fogo faz parte do Cerrado, e manejá-lo é tema de debate entre ecólogos e gestores.",
+            "onde": "Coutinho, cap. 3 (3.12 e 3.13) e cap. 4 (4.2, \"Campos sulinos\"); UNIVESP, Ecologia, aula 11",
+            "fazer": "Compare, no MapBiomas, a perda de vegetação nativa do Cerrado e da Amazônia desde 1985. Depois leia Overbeck e colegas e escreva por que ecossistemas abertos recebem menos atenção.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Biomas do Brasil: Caatinga, Cerrado e Pampa",
+                "a": "Welington Delitti (UNIVESP)",
+                "url": "https://www.youtube.com/watch?v=Jsb9wXhjGLY",
+                "nota": "Aula 11."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Conservation in Brazil needs to include non-forest ecosystems",
+                "a": "Gerhard Overbeck e outros",
+                "ano": 2015,
+                "url": "https://doi.org/10.1111/ddi.12380",
+                "nota": "Defende atenção igual para campos e savanas."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The need for a consistent fire policy for Cerrado conservation",
+                "a": "Giselda Durigan e James Ratter",
+                "ano": 2016,
+                "url": "https://doi.org/10.1111/1365-2664.12559",
+                "nota": "Argumenta contra a supressão total do fogo."
+              }
+            ]
+          },
+          {
+            "id": "bio-comunidades-10",
+            "t": "Conservação",
+            "d": "Perda de hábitat, caça, espécies invasoras e clima são as principais ameaças. Há discussão sobre priorizar áreas protegidas ou paisagens compartilhadas com a agricultura.",
+            "onde": "Cain, caps. 23 a 25; OpenStax, 47.1 a 47.4; Coutinho, cap. 5; UNIVESP, Ecologia, aula 14",
+            "fazer": "No sistema SALVE, escolha uma espécie ameaçada do seu estado e liste as ameaças e a categoria. Depois leia Phalan e Perfecto e diga qual estratégia ajudaria mais essa espécie e por quê.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "SALVE",
+                "a": "Instituto Chico Mendes de Conservação da Biodiversidade",
+                "url": "https://salve.icmbio.gov.br/",
+                "nota": "Avaliações de risco de extinção da fauna brasileira."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Reconciling Food Production and Biodiversity Conservation: Land Sharing and Land Sparing Compared",
+                "a": "Ben Phalan e outros",
+                "ano": 2011,
+                "url": "https://doi.org/10.1126/science.1208742",
+                "nota": "Defende poupar terra e produzir mais por hectare."
+              },
+              {
+                "tipo": "artigo",
+                "t": "The agroecological matrix as alternative to the land-sparing/agriculture intensification model",
+                "a": "Ivette Perfecto e John Vandermeer",
+                "ano": 2010,
+                "url": "https://doi.org/10.1073/pnas.0905455107",
+                "nota": "Defende a qualidade da matriz agrícola entre os fragmentos."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "USP, BIE0214 Ecologia de Comunidades e Ecossistemas: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0214",
+          "USP, BIE0317 Conservação da Biodiversidade (optativa)",
+          "Unicamp, BE480 Ecologia Básica (catálogo 2026)",
+          "Capítulos de Ecologia, 3ª ed. (Google Livros)",
+          "Sumário de Biomas brasileiros (Oficina de Textos)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "let",
+    "nome": "Letras",
+    "resumo": "Do som da fala ao romance de hoje: a língua portuguesa descrita e discutida, e as literaturas de Portugal, do Brasil e da África em português.",
+    "consultados": "USP (Letras, habilitação em Português) e Unicamp (Letras, Linguística e Estudos Literários), com Cambridge, Yale e MIT para comparar. MIT OpenCourseWare e Open Yale Courses para as aulas em inglês.",
+    "topicos": [
+      {
+        "id": "let-linguistica",
+        "titulo": "Introdução à linguística",
+        "resumo": "O que é estudar uma língua cientificamente: signo, sistema, gramática mental, variação, mudança e uso.",
+        "passos": [
+          {
+            "id": "let-linguistica-1",
+            "t": "O que a linguística estuda",
+            "d": "A linguística descreve como as línguas funcionam, em vez de ensinar a falar corretamente. Essa mudança de pergunta organiza todo o curso.",
+            "onde": "Viotti, unidade 1; Fiorin (org.), vol. I, 'Linguagem, língua, linguística' (Margarida Petter); MIT 24.900, aula 1",
+            "fazer": "Anote cinco juízos sobre português que você ouvir ou ler num dia, como 'isso não existe'. Classifique cada um como norma ou descrição e reescreva uma das normas como hipótese que dados possam derrubar.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Linguística e gramática normativa",
+                "a": "Elaine Assolini (Univesp)",
+                "url": "https://www.youtube.com/watch?v=WZRvYDuY8z8",
+                "nota": "Videoaula curta do curso de Introdução à Linguística."
+              }
+            ]
+          },
+          {
+            "id": "let-linguistica-2",
+            "t": "Comunicação e funções da linguagem",
+            "d": "Transmitir informação é só uma das coisas que se fazem com a linguagem. O esquema de Jakobson separa seis funções, e os modelos posteriores mostram o que ele deixa de fora.",
+            "onde": "Fiorin (org.), vol. I, 'A comunicação humana' (Diana Luz Pessoa de Barros)",
+            "fazer": "Escolha uma bula, um anúncio e uma mensagem de voz transcrita. Para cada um, indique a função dominante e aponte uma frase que cumpre outra função ao mesmo tempo."
+          },
+          {
+            "id": "let-linguistica-3",
+            "t": "O signo linguístico",
+            "d": "Saussure define o signo pela união de um conceito e de uma imagem acústica, ligados por convenção. O valor de cada signo depende dos outros signos do sistema.",
+            "onde": "Saussure, primeira parte, cap. I, 'Natureza do signo linguístico', e segunda parte, cap. IV, 'O valor linguístico'; Fiorin (org.), vol. I, 'Teoria dos signos'",
+            "fazer": "Compare os recortes de 'irmão', 'primo' e 'tio' com os termos de outra língua que você conheça ou consulte num dicionário. Mostre num quadro onde as fronteiras de sentido não coincidem.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Ferdinand de Saussure: a ciência da linguagem e o curso de linguística",
+                "a": "Elaine Assolini (Univesp)",
+                "url": "https://www.youtube.com/watch?v=yq1G536SEWw",
+                "nota": "Videoaula sobre o autor e o livro."
+              }
+            ]
+          },
+          {
+            "id": "let-linguistica-4",
+            "t": "Língua, fala e sistema",
+            "d": "Saussure toma a língua, sistema partilhado, como objeto, separa-a da fala individual e distingue o estudo de um momento do estudo da mudança.",
+            "onde": "Viotti, unidade 2, seções 2.1 a 2.4; Saussure, introdução, caps. III e IV, e primeira parte, cap. III; Fiorin (org.), vol. I, 'A língua como objeto da linguística'",
+            "fazer": "Na frase 'O menino comprou dois livros', monte uma coluna com palavras que poderiam ocupar cada posição. Explique o que a linha (sintagma) e a coluna (paradigma) mostram sobre o sistema."
+          },
+          {
+            "id": "let-linguistica-5",
+            "t": "Gramática gerativa e competência",
+            "d": "Chomsky desloca o objeto para o conhecimento que permite ao falante produzir e julgar frases que nunca ouviu. A hipótese de uma faculdade inata da linguagem vem daí e segue em disputa.",
+            "onde": "Viotti, unidade 3, seções 3.1 e 3.2; Fiorin (org.), vol. I, 'A competência linguística'. As gramáticas formais de Chomsky estão na trilha Ciência da computação, tópico 'Teoria da computação'",
+            "fazer": "Invente três frases que você nunca leu e que aceita, e três que rejeita com as mesmas palavras. Tente enunciar a regra que separa os dois grupos sem usar 'soa estranho'."
+          },
+          {
+            "id": "let-linguistica-6",
+            "t": "Os níveis de análise",
+            "d": "Sons, palavras, frases e sentidos têm unidades e regras próprias. Saber em que nível está um fenômeno é o primeiro passo de qualquer análise.",
+            "onde": "Viotti, unidades 4 e 5",
+            "fazer": "Analise a frase 'Os desempregados voltaram cedo' quatro vezes: número de sons, divisão em morfemas, divisão em constituintes e o que ela pressupõe. Registre uma dúvida por nível para os próximos tópicos.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "24.900: Lecture Videos",
+                "a": "Norvin Richards (MIT OpenCourseWare)",
+                "ano": 2022,
+                "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/video_galleries/lecture-videos/",
+                "nota": "As aulas 2 a 21 percorrem morfologia, fonética, fonologia, sintaxe e semântica, nessa ordem. Em inglês."
+              }
+            ]
+          },
+          {
+            "id": "let-linguistica-7",
+            "t": "Toda língua varia",
+            "d": "Falantes da mesma comunidade dizem a mesma coisa de formas diferentes, e a escolha segue padrões ligados a região, classe, idade e situação.",
+            "onde": "Fiorin (org.), vol. I, 'A variação linguística' (Ronald Beline)",
+            "fazer": "Ouça dez minutos de uma entrevista de rádio e conte quantas vezes aparecem 'nós' e 'a gente' como sujeito. Anote em que assunto ou tom cada forma surge.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "O que é sociolinguística?",
+                "a": "Elaine Assolini (Univesp)",
+                "url": "https://www.youtube.com/watch?v=a3xl_-EsgMc",
+                "nota": "Videoaula curta. O assunto volta no tópico 'Sociolinguística e português brasileiro'."
+              }
+            ]
+          },
+          {
+            "id": "let-linguistica-8",
+            "t": "Toda língua muda",
+            "d": "A mudança é regular o bastante para permitir comparar línguas e reconstruir estágios antigos. O português veio do latim falado sem que ninguém decidisse trocar de língua.",
+            "onde": "Fiorin (org.), vol. I, 'A mudança linguística' (Paulo Chagas); MIT 24.900, aula 23 (linguística histórica)",
+            "fazer": "Alinhe as palavras para 'noite', 'oito' e 'leite' em português, espanhol, italiano e francês. Descreva a correspondência de sons que se repete nas três linhas."
+          },
+          {
+            "id": "let-linguistica-9",
+            "t": "A linguagem em uso",
+            "d": "Dizer 'está frio aqui' pode ser um pedido para fechar a janela. A pragmática estuda o que o contexto acrescenta ao que a frase significa.",
+            "onde": "Fiorin (org.), vol. I, 'A linguagem em uso'; Viotti, unidade 5, seção 5.2",
+            "fazer": "Grave na memória uma conversa curta em que alguém pediu algo sem pedir. Escreva a frase dita, o sentido literal e o sentido entendido, e diga que informação do contexto fez a ponte."
+          },
+          {
+            "id": "let-linguistica-10",
+            "t": "Aquisição e diversidade das línguas",
+            "d": "Crianças dominam a gramática da língua ao redor em poucos anos. Quanto disso é inato e quanto vem do uso é um debate aberto, alimentado pela diversidade das línguas do mundo.",
+            "onde": "Fiorin (org.), vol. I, 'A aquisição da linguagem' (Raquel Santos); MIT 24.900, aulas 24 (línguas ameaçadas), 25 (aquisição) e 26 (línguas de sinais)",
+            "fazer": "Monte uma tabela com dois argumentos a favor de universais linguísticos inatos e dois contrários, cada um com um dado de língua que o sustente. Marque qual dado você acha mais difícil de explicar pelo lado oposto.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "The myth of language universals: Language diversity and its importance for cognitive science",
+                "a": "Nicholas Evans e Stephen C. Levinson",
+                "ano": 2009,
+                "url": "https://doi.org/10.1017/S0140525X0999094X",
+                "nota": "Argumenta que há poucos universais absolutos. O número da revista traz respostas de defensores e críticos da tese."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLL0433",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLL0434",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hl.html",
+          "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/video_galleries/lecture-videos/",
+          "https://www.libras.ufsc.br/colecaoLetrasLibras/eixoFormacaoBasica/estudosLinguisticos/assets/317/TEXTO_BASE_-_VERSAO_REVISADA.pdf",
+          "https://linguistics.mit.edu/undergraduate/",
+          "https://catalog.yale.edu/ycps/subjects-of-instruction/linguistics/"
+        ],
+        "fontes": [
+          {
+            "t": "Introdução aos estudos linguísticos",
+            "a": "Evani Viotti",
+            "tipo": "texto",
+            "url": "https://www.libras.ufsc.br/colecaoLetrasLibras/eixoFormacaoBasica/estudosLinguisticos/assets/317/TEXTO_BASE_-_VERSAO_REVISADA.pdf",
+            "livre": true,
+            "nota": "Livro-texto do curso de Letras-Libras da UFSC, 2008. Curto e claro, é o fio condutor do tópico."
+          },
+          {
+            "t": "Introdução à linguística, vol. I: objetos teóricos",
+            "a": "José Luiz Fiorin (org.)",
+            "tipo": "livro",
+            "isbn": "9788572441926",
+            "nota": "Contexto. Dez capítulos de professores da USP, um por problema. É a leitura de apoio mais usada nos cursos brasileiros de introdução."
+          },
+          {
+            "t": "Curso de linguística geral",
+            "a": "Ferdinand de Saussure",
+            "tipo": "livro",
+            "isbn": "9788531601026",
+            "nota": "Cultrix. Texto fundador do estruturalismo, montado por colegas a partir de anotações de alunos."
+          },
+          {
+            "t": "24.900 Introduction to Linguistics",
+            "a": "Norvin Richards (MIT OpenCourseWare)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/",
+            "livre": true,
+            "nota": "Primavera de 2022, com 26 aulas em vídeo, notas e exercícios. Em inglês."
+          }
+        ]
+      },
+      {
+        "id": "let-analise",
+        "titulo": "Teoria literária e análise de textos",
+        "resumo": "Como ler um poema e uma narrativa com método, e o que as principais teorias da literatura procuram num texto.",
+        "passos": [
+          {
+            "id": "let-analise-1",
+            "t": "O que chamamos de literatura",
+            "d": "Nenhuma definição única separa literatura de outros textos: pesam a forma, a ficção, o uso e as instituições. Saber isso evita tratar o conceito como evidente.",
+            "onde": "Compagnon, cap. I, 'A literatura'; Culler, capítulo sobre o que é literatura",
+            "fazer": "Copie um aviso de elevador ou uma notícia curta em versos, quebrando as linhas. Escreva que tipo de atenção a nova forma pede e qual das definições lidas explica melhor essa diferença.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "O que é a literatura?",
+                "a": "Carlos Augusto Bonifácio Leite (Univesp)",
+                "url": "https://www.youtube.com/watch?v=ElSDjDYYgac",
+                "nota": "Abre o curso de Teoria da Literatura da Univesp."
+              }
+            ]
+          },
+          {
+            "id": "let-analise-2",
+            "t": "Contar e escandir versos",
+            "d": "A métrica portuguesa conta sílabas até a última tônica e trata de modo próprio o encontro de vogais. Sem essa conta, não se percebe onde o poeta cumpre ou quebra a expectativa.",
+            "onde": "Candido, O estudo analítico do poema, parte sobre os fundamentos do poema (sonoridade, ritmo, metro)",
+            "fazer": "Escanda as duas primeiras estrofes da 'Canção do exílio'. Marque as tônicas, conte as sílabas de cada verso e diga qual é o metro e onde cai o acento interno.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Tratado de versificação",
+                "a": "Olavo Bilac e Guimarães Passos",
+                "ano": 1905,
+                "url": "https://digital.bbm.usp.br/handle/bbm/4711",
+                "nota": "Manual parnasiano em domínio público. Serve pelas regras de contagem; seu gosto normativo é o da época."
+              },
+              {
+                "tipo": "texto",
+                "t": "Canção do exílio",
+                "a": "Gonçalves Dias",
+                "ano": 1843,
+                "url": "https://pt.wikisource.org/wiki/Canção_do_Exílio_(Gonçalves_Dias)",
+                "nota": "Texto integral no Wikisource."
+              }
+            ]
+          },
+          {
+            "id": "let-analise-3",
+            "t": "Som, ritmo e imagem",
+            "d": "Repetições de som, cortes de verso e figuras produzem sentido. A análise descreve esses recursos antes de dizer o que o poema significa.",
+            "onde": "Candido, O estudo analítico do poema, partes sobre os fundamentos do poema e as unidades expressivas",
+            "fazer": "Num poema de Cruz e Sousa, sublinhe uma consoante que se repete e circule as imagens de cor. Escreva três frases que liguem um recurso sonoro a uma imagem, cada uma com o verso indicado pelo número.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Aspectos da poesia",
+                "a": "Carlos Augusto Bonifácio Leite (Univesp)",
+                "url": "https://www.youtube.com/watch?v=OlHyzFOkqbQ",
+                "nota": "Videoaula do curso de Teoria da Literatura."
+              },
+              {
+                "tipo": "texto",
+                "t": "Broquéis",
+                "a": "Cruz e Sousa",
+                "ano": 1893,
+                "url": "https://digital.bbm.usp.br/handle/bbm/3901",
+                "nota": "Primeira edição digitalizada pela biblioteca da USP."
+              }
+            ]
+          },
+          {
+            "id": "let-analise-4",
+            "t": "Interpretar um poema inteiro",
+            "d": "Candido parte de detalhes formais para chegar a uma leitura do conjunto. Cada análise muda de método conforme o poema pede.",
+            "onde": "Candido, Na sala de aula: prefácio e 'Movimento e parada'",
+            "fazer": "Refaça o caminho de Candido com um soneto à sua escolha: uma página só de descrição formal e, depois, um parágrafo de interpretação. Risque toda frase da interpretação que não se apoie na descrição.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Análise de textos poéticos",
+                "a": "Carlos Augusto Bonifácio Leite (Univesp)",
+                "url": "https://www.youtube.com/watch?v=kvD7EzUASyw",
+                "nota": "Videoaula de leitura aplicada, para comparar com o método de Candido."
+              }
+            ]
+          },
+          {
+            "id": "let-analise-5",
+            "t": "A personagem",
+            "d": "Personagem é construção verbal, e o leitor a completa a partir de poucos traços. O romance, o teatro e o cinema usam meios diferentes para dar essa ilusão de pessoa.",
+            "onde": "Candido e outros, A personagem de ficção, ensaios de Anatol Rosenfeld e de Antonio Candido",
+            "fazer": "Escolha uma personagem de um conto que você conhece. Liste tudo o que o texto afirma sobre ela e, em outra coluna, tudo o que você supôs. Compare o tamanho das colunas.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Aspectos do romance",
+                "a": "Carlos Augusto Bonifácio Leite (Univesp)",
+                "url": "https://www.youtube.com/watch?v=-zNHk_bhgPM",
+                "nota": "Videoaula sobre o gênero em que a personagem mais se desenvolveu."
+              }
+            ]
+          },
+          {
+            "id": "let-analise-6",
+            "t": "Quem narra",
+            "d": "O narrador decide o que o leitor sabe e quando. Um narrador que participa da história pode enganar, errar ou se gabar.",
+            "onde": "Culler, capítulo sobre narrativa; texto: 'O homem que sabia javanês', no material da etapa",
+            "fazer": "Reescreva o primeiro encontro de Castelo com o barão pela voz do barão. Depois liste três informações que o conto original só permite saber porque o narrador é o próprio Castelo.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "O narrador como contador de histórias",
+                "a": "Carlos Augusto Bonifácio Leite (Univesp)",
+                "url": "https://www.youtube.com/watch?v=2ExpFQ7o5ag",
+                "nota": "Videoaula dedicada só ao narrador."
+              },
+              {
+                "tipo": "texto",
+                "t": "O homem que sabia javanês",
+                "a": "Lima Barreto",
+                "ano": 1911,
+                "url": "https://pt.wikisource.org/wiki/O_homem_que_sabia_javanês",
+                "nota": "Conto curto narrado por um impostor orgulhoso."
+              }
+            ]
+          },
+          {
+            "id": "let-analise-7",
+            "t": "Análise de um conto",
+            "d": "O conto concentra: cada detalhe tende a trabalhar para o efeito final. É uma boa forma para treinar uma leitura completa.",
+            "onde": "Culler, capítulo sobre narrativa; texto: 'Pai contra mãe', no material da etapa",
+            "fazer": "Divida 'Pai contra mãe' em cenas e dê a cada uma um título. Explique por que o narrador abre o conto descrevendo instrumentos de ferro e o que essa abertura faz com o desfecho.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Pai contra mãe",
+                "a": "Machado de Assis",
+                "ano": 1906,
+                "url": "https://pt.wikisource.org/wiki/Pai_contra_mãe",
+                "nota": "Texto integral no Wikisource."
+              },
+              {
+                "tipo": "aula",
+                "t": "Análise de conto",
+                "a": "Carlos Augusto Bonifácio Leite (Univesp)",
+                "url": "https://www.youtube.com/watch?v=4wScbNRvMew",
+                "nota": "Videoaula de leitura aplicada. Veja depois de fazer a sua divisão em cenas."
+              }
+            ]
+          },
+          {
+            "id": "let-analise-8",
+            "t": "Formalismo, New Criticism e estruturalismo",
+            "d": "No século XX, três correntes defenderam estudar o texto por dentro: seus procedimentos, suas tensões e seu sistema. O vocabulário delas ainda é o da análise escolar.",
+            "onde": "Yale ENGL 300, aulas 6 (New Criticism), 7 (Russian Formalism) e 8 (Semiotics and Structuralism); Compagnon, cap. V, 'O estilo'",
+            "fazer": "Pegue um poema curto e escreva três perguntas sobre ele: a que faria um formalista russo, a que faria um new critic e a que faria um estruturalista. Responda à que render mais.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Crítica materialista, Formalismo Russo e New Criticism",
+                "a": "Carlos Augusto Bonifácio Leite (Univesp)",
+                "url": "https://www.youtube.com/watch?v=-Y_ebzEi7yE",
+                "nota": "Trata das três correntes numa aula só."
+              }
+            ]
+          },
+          {
+            "id": "let-analise-9",
+            "t": "Literatura e sociedade",
+            "d": "Para Candido, o social entra na obra quando vira forma: modo de narrar, ritmo, relação entre personagens. Procurar só o tema social deixa a obra de fora.",
+            "onde": "Compagnon, cap. III, 'O mundo'; Candido, 'Dialética da malandragem', no material da etapa. Para Adorno e a Escola de Frankfurt, veja na trilha Filosofia o tópico 'Estética e teoria crítica'",
+            "fazer": "Identifique no ensaio de Candido a passagem em que ele liga ordem e desordem à organização do romance. Explique em seis linhas a diferença entre essa ligação e dizer que o livro 'retrata' o Rio de Janeiro.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Dialética da malandragem",
+                "a": "Antonio Candido",
+                "ano": 1970,
+                "url": "https://doi.org/10.11606/issn.2316-901x.v0i8p67-89",
+                "nota": "Ensaio sobre as Memórias de um sargento de milícias, aberto na Revista do IEB (USP)."
+              }
+            ]
+          },
+          {
+            "id": "let-analise-10",
+            "t": "Leitor, identidade e valor",
+            "d": "Teorias do leitor, do feminismo, da crítica negra e do pós-colonialismo perguntam quem lê, quem escreve e quem decide o que vale. Parte da crítica responde que o valor estético não se reduz a essas posições.",
+            "onde": "Yale ENGL 300, aulas 20 a 23; Compagnon, caps. IV, 'O leitor', e VII, 'O valor'",
+            "fazer": "Liste os dez autores que a escola mandou você ler. Conte quantos são mulheres, quantos são negros e quantos morreram antes de 1950. Escreva um argumento a favor de manter a lista e um a favor de mudá-la.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Estruturalismo e Pós-Estruturalismo",
+                "a": "Carlos Augusto Bonifácio Leite (Univesp)",
+                "url": "https://www.youtube.com/watch?v=DTOm6J69z8I",
+                "nota": "Liga as correntes da etapa 8 às teorias posteriores."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLT0123",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLT0124",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/tl.html",
+          "https://oyc.yale.edu/english/engl-300",
+          "https://publicacoes.unifal-mg.edu.br/revistas/index.php/resenhando/pt_BR/article/download/2111/1722/10600",
+          "https://revistas.usp.br/viaatlantica/en/article/download/151702/157516/379476"
+        ],
+        "fontes": [
+          {
+            "t": "Na sala de aula: caderno de análise literária",
+            "a": "Antonio Candido",
+            "tipo": "livro",
+            "isbn": "9786556927213",
+            "nota": "Todavia, 2024. Seis análises de poemas, da Arcádia ao Modernismo. Modelo de leitura passo a passo."
+          },
+          {
+            "t": "O estudo analítico do poema",
+            "a": "Antonio Candido",
+            "tipo": "livro",
+            "isbn": "9788598292236",
+            "nota": "Humanitas (USP). Parte teórica de um curso de 1963."
+          },
+          {
+            "t": "O demônio da teoria: literatura e senso comum",
+            "a": "Antoine Compagnon",
+            "tipo": "livro",
+            "isbn": "9788570418319",
+            "nota": "Editora UFMG. Cada capítulo põe uma noção comum, como autor ou estilo, contra a teoria que a ataca."
+          },
+          {
+            "t": "Teoria literária: uma introdução",
+            "a": "Jonathan Culler",
+            "tipo": "livro",
+            "isbn": "9788587256010",
+            "nota": "Beca. Introdução breve, organizada por perguntas em vez de escolas."
+          },
+          {
+            "t": "A personagem de ficção",
+            "a": "Antonio Candido, Anatol Rosenfeld, Décio de Almeida Prado e Paulo Emílio Salles Gomes",
+            "tipo": "livro",
+            "isbn": "9788527301640",
+            "nota": "Perspectiva. Quatro ensaios: literatura, romance, teatro e cinema."
+          },
+          {
+            "t": "ENGL 300: Introduction to Theory of Literature",
+            "a": "Paul Fry (Open Yale Courses)",
+            "tipo": "aulas",
+            "url": "https://oyc.yale.edu/english/engl-300",
+            "livre": true,
+            "nota": "26 aulas com vídeo e transcrição. Em inglês."
+          }
+        ]
+      },
+      {
+        "id": "let-fonologia",
+        "titulo": "Fonética e fonologia do português",
+        "resumo": "Como os sons do português são produzidos, transcritos e organizados em sistema, da consoante à sílaba e ao acento.",
+        "passos": [
+          {
+            "id": "let-fonologia-1",
+            "t": "Como se produz a fala",
+            "d": "O ar dos pulmões é modificado pela laringe, pela língua, pelos lábios e pelo palato mole. Descrever um som é dizer o que cada uma dessas partes faz.",
+            "onde": "Seara, Nunes e Lazzarotto-Volcão (UFSC), cap. 1 e seção 2.1; Cristófaro Silva, parte Fonética",
+            "fazer": "Com a mão na garganta, alterne 's' e 'z', 'f' e 'v', 'p' e 'b'. Desenhe um corte de perfil da cabeça e marque nele o lugar onde o ar é bloqueado em cada par.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Noções básicas de fonética",
+                "a": "Luciani Tenani (Univesp)",
+                "url": "https://www.youtube.com/watch?v=kc6ii_wvP4A",
+                "nota": "Primeira videoaula do curso de Fonética e Fonologia."
+              }
+            ]
+          },
+          {
+            "id": "let-fonologia-2",
+            "t": "As consoantes",
+            "d": "Modo, lugar de articulação e vozeamento bastam para distinguir as consoantes do português. O 'r' é a que mais varia entre regiões.",
+            "onde": "Seara e outros (UFSC), seção 3.2; Cristófaro Silva, parte Fonética",
+            "fazer": "Monte a tabela de consoantes do seu próprio falar, com uma palavra de exemplo por célula. Depois peça a alguém de outra região que leia 'porta, carro, mar, honra' e anote o que muda.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Características do sistema consonantal do Português Brasileiro",
+                "a": "Luciani Tenani (Univesp)",
+                "url": "https://www.youtube.com/watch?v=IKrQ0Onalio",
+                "nota": "Videoaula sobre as consoantes, com dados do Brasil."
+              },
+              {
+                "tipo": "prática",
+                "t": "Interactive IPA Chart",
+                "a": "ipachart.com",
+                "url": "https://www.ipachart.com/",
+                "nota": "Toque em cada símbolo para ouvir o som. Em inglês."
+              }
+            ]
+          },
+          {
+            "id": "let-fonologia-3",
+            "t": "As vogais",
+            "d": "Altura, anterioridade, arredondamento e nasalidade definem as vogais. As sete tônicas orais viram cinco antes do acento e três no fim da palavra, na maior parte do Brasil.",
+            "onde": "Seara e outros (UFSC), seção 3.1; Callou e Leite, trecho sobre as vogais",
+            "fazer": "Pronuncie 'sete, seteira, sebo, cebola, gole, goleiro' e marque a vogal de cada sílaba. Formule em que posições a diferença entre 'é' e 'ê' desaparece na sua fala.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Características do sistema vocálico do Português Brasileiro",
+                "a": "Luciani Tenani (Univesp)",
+                "url": "https://www.youtube.com/watch?v=lf7Url490DE",
+                "nota": "Videoaula sobre as vogais, com dados do Brasil."
+              }
+            ]
+          },
+          {
+            "id": "let-fonologia-4",
+            "t": "Transcrever com o alfabeto fonético",
+            "d": "O alfabeto fonético internacional dá um símbolo a cada som e libera a análise da ortografia. Transcrever obriga a ouvir o que se diz, e não o que se escreve.",
+            "onde": "Seara e outros (UFSC), seção 3.3; Cristófaro Silva, exercícios da parte Fonética, com respostas no próprio livro",
+            "fazer": "Grave-se dizendo 'Os meninos de Curitiba tomam leite quente'. Transcreva em símbolos fonéticos, espere um dia, transcreva de novo só de ouvido e compare as versões.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Brazilian Portuguese",
+                "a": "Plínio A. Barbosa e Eleonora C. Albano",
+                "ano": 2004,
+                "url": "https://doi.org/10.1017/S0025100304001756",
+                "nota": "Descrição curta do português brasileiro na série de ilustrações do alfabeto fonético, com texto transcrito."
+              }
+            ]
+          },
+          {
+            "id": "let-fonologia-5",
+            "t": "Fonemas e alofones",
+            "d": "Sons diferentes podem contar como o mesmo fonema, e trocar um fonema troca a palavra. O 't' de 'tia', para muitos falantes, é uma variante previsível do 't' de 'tatu'.",
+            "onde": "Seara e outros (UFSC), seções 4.1 a 4.3; Câmara Jr., primeira parte (fonologia)",
+            "fazer": "Ache pares mínimos para as consoantes de 'pato', trocando só o primeiro som. Depois mostre, com seis palavras, que 't' e 'tch' estão em distribuição complementar num falar do Sudeste."
+          },
+          {
+            "id": "let-fonologia-6",
+            "t": "Neutralização e traços distintivos",
+            "d": "Há posições em que uma oposição deixa de valer, como a do 's' e do 'z' em fim de sílaba. Os traços explicam por que certos grupos de sons se comportam juntos.",
+            "onde": "Seara e outros (UFSC), seções 4.4 a 4.6; Câmara Jr., primeira parte (fonologia)",
+            "fazer": "Compare o som final de 'mês' em 'mês passado', 'mês bonito' e 'mês atrasado'. Escreva a regra usando um traço, sem listar consoantes."
+          },
+          {
+            "id": "let-fonologia-7",
+            "t": "A sílaba",
+            "d": "O português aceita poucos sons em fim de sílaba e resolve os casos difíceis acrescentando ou apagando vogais. 'Advogado' falado com cinco sílabas é a regra em ação.",
+            "onde": "Seara e outros (UFSC), seções 5.1 a 5.4; Cristófaro Silva, parte Fonêmica",
+            "fazer": "Divida em ataque, núcleo e coda as sílabas de 'transporte', 'pneu', 'ritmo' e 'quando'. Explique que vogal a fala insere e por que nesse ponto.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "24.900: Lecture Videos",
+                "a": "Norvin Richards (MIT OpenCourseWare)",
+                "ano": 2022,
+                "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/video_galleries/lecture-videos/",
+                "nota": "As aulas 8 a 10 tratam de fonologia com dados de várias línguas. Em inglês."
+              }
+            ]
+          },
+          {
+            "id": "let-fonologia-8",
+            "t": "O acento",
+            "d": "O acento do português cai numa das três últimas sílabas, e a posição pode distinguir palavras. Se ele é previsível por regra ou aprendido palavra por palavra é questão discutida entre fonólogos.",
+            "onde": "Seara e outros (UFSC), seção 5.5; Câmara Jr., primeira parte (fonologia)",
+            "fazer": "Invente dez palavras, como 'dorito' e 'camufel', e peça a três pessoas que as leiam. Anote onde puseram o acento e formule a regra que elas seguiram sem saber.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Acento de palavra e suas funções em Português Brasileiro",
+                "a": "Luciani Tenani (Univesp)",
+                "url": "https://www.youtube.com/watch?v=Y56QecsHK94",
+                "nota": "Videoaula sobre a posição e as funções do acento."
+              }
+            ]
+          },
+          {
+            "id": "let-fonologia-9",
+            "t": "Processos fonológicos",
+            "d": "Assimilação, apagamento, inserção e harmonia vocálica explicam pronúncias como 'minino', 'falano' e 'adevogado'. São processos regulares, com regras que podem ser escritas.",
+            "onde": "Seara e outros (UFSC), seções 6.1 e 6.2; Cristófaro Silva, parte Modelos fonológicos",
+            "fazer": "Colha dez grafias não padronizadas em mensagens ou cartazes, como 'muleque'. Identifique o processo por trás de cada uma e separe as que refletem a fala das que são só erro de digitação."
+          },
+          {
+            "id": "let-fonologia-10",
+            "t": "Entoação e os dois lados do Atlântico",
+            "d": "A melodia da frase distingue pergunta de afirmação e dá o ritmo do falar. O português europeu reduz muito ou apaga vogais átonas que o brasileiro pronuncia.",
+            "onde": "Seara e outros (UFSC), seção 2.2; os dois artigos da série de ilustrações, nesta etapa e na etapa 4",
+            "fazer": "Compare a transcrição brasileira e a europeia da mesma fábula. Conte as vogais átonas que aparecem na primeira e somem ou mudam na segunda, e marque as três palavras mais diferentes.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "European Portuguese",
+                "a": "Madalena Cruz-Ferreira",
+                "ano": 1995,
+                "url": "https://doi.org/10.1017/S0025100300005223",
+                "nota": "Descrição do português europeu na mesma série, com texto transcrito."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0275",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hl.html",
+          "https://poslinguistica.paginas.ufsc.br/files/2013/04/Livro_Fonetica_e_Fonologia.pdf",
+          "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/video_galleries/lecture-videos/",
+          "https://revistas.pucsp.br/index.php/delta/article/download/40200/27071/112617"
+        ],
+        "fontes": [
+          {
+            "t": "Fonética e fonologia do português brasileiro",
+            "a": "Izabel Seara, Vanessa Nunes e Cristiane Lazzarotto-Volcão",
+            "tipo": "texto",
+            "url": "https://poslinguistica.paginas.ufsc.br/files/2013/04/Livro_Fonetica_e_Fonologia.pdf",
+            "livre": true,
+            "nota": "Livro-texto da UFSC, 2011. Segue a ordem deste tópico. A versão comercial está abaixo."
+          },
+          {
+            "t": "Para conhecer fonética e fonologia do português brasileiro",
+            "a": "Izabel Seara, Vanessa Nunes e Cristiane Lazzarotto-Volcão",
+            "tipo": "livro",
+            "isbn": "9788572448826",
+            "nota": "Contexto. Versão comercial das mesmas autoras."
+          },
+          {
+            "t": "Fonética e fonologia do português: roteiro de estudos e guia de exercícios",
+            "a": "Thaïs Cristófaro Silva",
+            "tipo": "livro",
+            "isbn": "9788552000211",
+            "nota": "Contexto, 11ª edição. O mais completo em exercícios, com respostas."
+          },
+          {
+            "t": "Estrutura da língua portuguesa: edição crítica",
+            "a": "Joaquim Mattoso Câmara Jr.",
+            "tipo": "livro",
+            "isbn": "9788532658524",
+            "nota": "Vozes. Descrição estrutural clássica do português do Brasil. A parte de morfologia ajuda no tópico seguinte."
+          },
+          {
+            "t": "Iniciação à fonética e à fonologia",
+            "a": "Dinah Callou e Yonne Leite",
+            "tipo": "livro",
+            "isbn": "9788571100961",
+            "nota": "Zahar. Introdução curta, boa para uma primeira passada."
+          },
+          {
+            "t": "24.900 Introduction to Linguistics",
+            "a": "Norvin Richards (MIT OpenCourseWare)",
+            "tipo": "aulas",
+            "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/",
+            "livre": true,
+            "nota": "Aulas 5 a 10: fonética e fonologia. Em inglês."
+          }
+        ]
+      },
+      {
+        "id": "let-gramatica",
+        "titulo": "Morfologia e sintaxe do português",
+        "resumo": "Como as palavras se formam e se combinam em frases, com a gramática normativa e as descritivas lidas lado a lado.",
+        "passos": [
+          {
+            "id": "let-gramatica-1",
+            "t": "Que gramática é essa",
+            "d": "'Gramática' nomeia pelo menos três coisas: o que o falante sabe, a descrição desse saber e o conjunto de regras recomendadas. Muita briga sobre língua vem de confundi-las.",
+            "onde": "Castilho, cap. 1, 'O que se entende por língua e por gramática'; Bechara e Cunha e Cintra, prefácio e introdução",
+            "fazer": "Leia os prefácios de Bechara, Cunha e Cintra e Perini. Anote que língua cada um diz descrever, de quem são os exemplos e para quem o livro serve.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Modelos de gramática: normativa, descritiva...",
+                "a": "André Wiliam de Assis (Univesp)",
+                "url": "https://www.youtube.com/watch?v=zFKoV0K-ynM",
+                "nota": "Distingue gramática internalizada, descritiva, normativa e pedagógica."
+              }
+            ]
+          },
+          {
+            "id": "let-gramatica-2",
+            "t": "Morfema, morfe e alomorfe",
+            "d": "O morfema é a menor unidade com significado ou função, e pode ter mais de uma forma. Dividir uma palavra pede comparar séries, porque o ouvido sozinho engana.",
+            "onde": "Margotti e Margotti, seções 2.1 a 2.3",
+            "fazer": "Segmente 'infelizmente', 'cantávamos', 'florzinha', 'legalizar' e 'impossível'. Para cada corte, dê outra palavra que prove que aquele pedaço existe.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "24.900: Lecture Videos",
+                "a": "Norvin Richards (MIT OpenCourseWare)",
+                "ano": 2022,
+                "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/video_galleries/lecture-videos/",
+                "nota": "As aulas 2 a 4 mostram a análise morfológica com línguas muito diferentes do português. Em inglês."
+              }
+            ]
+          },
+          {
+            "id": "let-gramatica-3",
+            "t": "Flexão nominal: gênero e número",
+            "d": "O '-s' do plural é regular, enquanto o gênero mistura flexão, palavras diferentes e pura convenção. Nem todo substantivo em '-a' é feminino, e nem todo feminino vem de um masculino.",
+            "onde": "Margotti e Margotti, seções 3.1 a 3.5",
+            "fazer": "Classifique vinte substantivos de uma notícia em três grupos: gênero marcado por desinência, por outra palavra ou só pelo artigo. Explique onde ficam 'o sofá', 'a tribo', 'o estudante' e 'a vítima'."
+          },
+          {
+            "id": "let-gramatica-4",
+            "t": "Flexão verbal",
+            "d": "O verbo regular tem um molde: tema, marca de tempo e modo, marca de pessoa e número. Os irregulares se entendem como desvios localizados desse molde.",
+            "onde": "Margotti e Margotti, seções 4.1 a 4.4",
+            "fazer": "Monte a fórmula de 'falássemos', 'vendo', 'partiram' e 'fiz', com zero onde não houver marca visível. Depois compare o presente de 'falar' com e sem 'você' e 'a gente' e conte quantas terminações sobram."
+          },
+          {
+            "id": "let-gramatica-5",
+            "t": "Formação de palavras",
+            "d": "Derivação e composição criam palavras novas todos os dias, com restrições: 'deletável' passa, e outras combinações ninguém aceita. Neologismos são um bom laboratório.",
+            "onde": "Margotti e Margotti, seções 5.2 a 5.4; Bechara, capítulo sobre formação de palavras",
+            "fazer": "Recolha oito palavras novas em redes sociais e jornais. Identifique o processo de cada uma e invente duas outras pelo mesmo processo, testando com alguém se soam possíveis."
+          },
+          {
+            "id": "let-gramatica-6",
+            "t": "Classes de palavras",
+            "d": "As dez classes da tradição escolar misturam critérios de forma, função e sentido. Mattoso Câmara e os descritivistas propõem separar os critérios, e o mapa muda.",
+            "onde": "Margotti e Margotti, seções 6.1 a 6.3; Perini, capítulo sobre classes de palavras",
+            "fazer": "Defina 'advérbio' com as palavras de uma gramática normativa e aplique a definição a 'muito', 'felizmente', 'não' e 'aqui'. Mostre em que a definição falha e o que você mudaria."
+          },
+          {
+            "id": "let-gramatica-7",
+            "t": "Sintagmas e estrutura da frase",
+            "d": "Palavras formam blocos que se movem e se substituem juntos. Testes simples revelam esses blocos e explicam por que certas frases têm duas leituras.",
+            "onde": "Coelho e outros, Sintaxe (UFSC), unidades 2 e 3",
+            "fazer": "Desenhe as duas árvores de 'O policial viu o ladrão com o binóculo'. Aplique a cada uma os testes de troca por pronome e de deslocamento, e diga que leitura cada teste elimina.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Tipos de sintagmas: uma visão geral",
+                "a": "Saul Cabral Gomes Junior (Univesp)",
+                "url": "https://www.youtube.com/watch?v=GRfPxk9SD4w",
+                "nota": "Apresenta os tipos de sintagma e suas funções na oração."
+              }
+            ]
+          },
+          {
+            "id": "let-gramatica-8",
+            "t": "Argumentos, papéis e funções",
+            "d": "O verbo determina quantos participantes a frase pede e que papel cada um tem. Sujeito e objeto são funções da estrutura, e agente e paciente são papéis de sentido.",
+            "onde": "Coelho e outros, Sintaxe (UFSC), unidades 5, 6 e 7",
+            "fazer": "Analise 'O menino quebrou o vaso', 'O vaso quebrou', 'O vaso foi quebrado' e 'Quebrou o vaso'. Numa tabela, registre quem é o sujeito e qual o papel dele em cada frase.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Funções sintáticas dos sintagmas: um guia completo",
+                "a": "Saul Cabral Gomes Junior (Univesp)",
+                "url": "https://www.youtube.com/watch?v=XVzI-K5sa4g",
+                "nota": "Revisão das funções sintáticas e de seus subtipos."
+              }
+            ]
+          },
+          {
+            "id": "let-gramatica-9",
+            "t": "Período composto",
+            "d": "Orações se encaixam ou se somam a outras. A oração relativa é um bom ponto para ver a distância entre a escrita formal e a fala: 'o livro de que falei' e 'o livro que eu falei'.",
+            "onde": "Cunha e Cintra, capítulo sobre o período; Bechara, capítulos sobre orações complexas; Perini, capítulos sobre orações subordinadas",
+            "fazer": "Separe as orações de um parágrafo longo de editorial e classifique cada uma. Reescreva o trecho como você o diria a um amigo e liste as relativas e conjunções que sumiram.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Oração subordinada substantiva: como identificar e usar",
+                "a": "Saul Cabral Gomes Junior (Univesp)",
+                "url": "https://www.youtube.com/watch?v=BKSB6LnqTv0",
+                "nota": "Diferencia as formas desenvolvidas e reduzidas."
+              }
+            ]
+          },
+          {
+            "id": "let-gramatica-10",
+            "t": "Um fato, cinco gramáticas",
+            "d": "Bechara e Cunha e Cintra tomam a língua exemplar e literária como referência. Perini, Castilho e Bagno partem do uso brasileiro, e Bagno defende que a escola aceite boa parte dele. A escolha do corpus decide a regra.",
+            "onde": "As cinco gramáticas das fontes, pelo índice remissivo: colocação pronominal ou pronome de terceira pessoa como objeto",
+            "fazer": "Procure 'vi ele' e 'me dá' nas cinco gramáticas. Monte uma tabela com a posição de cada autor e o argumento que ele dá, e acrescente dez ocorrências reais tiradas de um corpus.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "A noção de gramaticalidade na linguística",
+                "a": "André Wiliam de Assis (Univesp)",
+                "url": "https://www.youtube.com/watch?v=V7S2hgAYeiw",
+                "nota": "Separa gramaticalidade, aceitabilidade e norma."
+              },
+              {
+                "tipo": "prática",
+                "t": "AC/DC: corpo NILC/São Carlos",
+                "a": "Linguateca",
+                "url": "https://www.linguateca.pt/acesso/corpus.php?corpus=SAOCARLOS",
+                "nota": "Busca gratuita, sem cadastro, em textos brasileiros escritos. Cada palavra vai entre aspas, como em \"vi\" \"ele\"."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0276",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0277",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0114",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0115",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hl.html",
+          "https://legado.moodle.ufsc.br/pluginfile.php/2057323/mod_resource/content/1/Livro%20Completo%20de%20Morfologia.PDF",
+          "https://www.libras.ufsc.br/colecaoLetrasLibras/eixoFormacaoBasica/sintaxe/assets/491/Texto_base_sintaxe_versao_final.pdf"
+        ],
+        "fontes": [
+          {
+            "t": "Morfologia do português",
+            "a": "Felício Wessling Margotti e Rita de Cássia Mello Ferreira Margotti",
+            "tipo": "texto",
+            "url": "https://legado.moodle.ufsc.br/pluginfile.php/2057323/mod_resource/content/1/Livro%20Completo%20de%20Morfologia.PDF",
+            "livre": true,
+            "nota": "Livro-texto de Letras da UFSC, 2011. Discute as propostas de Mattoso Câmara Jr. e traz exercícios."
+          },
+          {
+            "t": "Sintaxe",
+            "a": "Izete Lehmkuhl Coelho e outros",
+            "tipo": "texto",
+            "url": "https://www.libras.ufsc.br/colecaoLetrasLibras/eixoFormacaoBasica/sintaxe/assets/491/Texto_base_sintaxe_versao_final.pdf",
+            "livre": true,
+            "nota": "Livro-texto do curso de Letras-Libras da UFSC. Introdução gerativa, com exemplos do português."
+          },
+          {
+            "t": "Moderna gramática portuguesa",
+            "a": "Evanildo Bechara",
+            "tipo": "livro",
+            "isbn": "9786556408866",
+            "nota": "Nova Fronteira, 40ª edição. Referência normativa com base linguística declarada."
+          },
+          {
+            "t": "Nova gramática do português contemporâneo",
+            "a": "Celso Cunha e Lindley Cintra",
+            "tipo": "livro",
+            "isbn": "9786588871638",
+            "nota": "Lexikon, 8ª edição. Descreve a norma culta de Portugal e do Brasil com exemplos literários."
+          },
+          {
+            "t": "Gramática descritiva do português brasileiro",
+            "a": "Mário A. Perini",
+            "tipo": "livro",
+            "isbn": "9788532652935",
+            "nota": "Vozes. Descreve a língua falada no Brasil, sem recomendar formas."
+          },
+          {
+            "t": "Nova gramática do português brasileiro",
+            "a": "Ataliba T. de Castilho",
+            "tipo": "livro",
+            "isbn": "9788572444620",
+            "nota": "Contexto. Parte de décadas de pesquisa sobre a fala de pessoas escolarizadas."
+          },
+          {
+            "t": "Gramática pedagógica do português brasileiro",
+            "a": "Marcos Bagno",
+            "tipo": "livro",
+            "isbn": "9786588519882",
+            "nota": "Parábola. Feita para professores, propõe ensinar como corretos usos brasileiros já estáveis."
+          }
+        ]
+      },
+      {
+        "id": "let-semantica",
+        "titulo": "Semântica e pragmática",
+        "resumo": "O que as palavras e frases significam e o que as pessoas fazem ao dizê-las, da implicação lógica ao subentendido.",
+        "passos": [
+          {
+            "id": "let-semantica-1",
+            "t": "O que é significar",
+            "d": "Significado pode ser tratado como conceito na mente, como relação com o mundo ou como uso. As teorias deste tópico partem de respostas diferentes a essa escolha.",
+            "onde": "McCleary e Viotti, unidade 1; Ilari, Introdução à semântica, lições iniciais",
+            "fazer": "Explique por escrito o que significa 'cadeira' a quem nunca viu uma, sem desenho. Depois marque no seu texto o que é imagem mental, o que é uso e o que é condição para o objeto contar como cadeira.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "O objeto de estudo da Semântica: o significado",
+                "a": "Fernanda Moraes D'Olivo (Univesp)",
+                "url": "https://www.youtube.com/watch?v=YqNzW1qhLPg",
+                "nota": "Videoaula de abertura do curso de Semântica."
+              }
+            ]
+          },
+          {
+            "id": "let-semantica-2",
+            "t": "Categorias e protótipos",
+            "d": "A definição clássica pede condições necessárias e suficientes. A teoria dos protótipos nota que há membros mais típicos que outros e que as bordas são imprecisas.",
+            "onde": "McCleary e Viotti, unidade 2, seções 2.2 a 2.5",
+            "fazer": "Peça a cinco pessoas que deem, em dez segundos, exemplos de 'fruta' e de 'móvel'. Ordene as respostas por frequência e veja se tomate e televisão aparecem. O resultado combina com qual teoria?"
+          },
+          {
+            "id": "let-semantica-3",
+            "t": "Acarretamento e pressuposição",
+            "d": "'João parou de fumar' acarreta que ele não fuma agora e pressupõe que fumava. A negação separa os dois casos: a pressuposição sobrevive a ela.",
+            "onde": "Cançado, capítulo sobre implicações; McCleary e Viotti, seção 2.6",
+            "fazer": "Aplique o teste da negação a 'Maria lamenta ter saído', 'Pedro comprou um gato', 'Foi Ana quem ligou' e 'O rei da França é careca'. Anote o que continua valendo em cada par.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Pressuposição e argumentação",
+                "a": "Vinícius Massad Castro (Univesp)",
+                "url": "https://www.youtube.com/watch?v=IHjIvvZF8hE",
+                "nota": "Videoaula sobre o valor argumentativo do que se pressupõe."
+              },
+              {
+                "tipo": "texto",
+                "t": "Presupposition",
+                "a": "David I. Beaver, Bart Geurts e Kristie Denlinger (Stanford Encyclopedia of Philosophy)",
+                "url": "https://plato.stanford.edu/entries/presupposition/",
+                "nota": "Panorama dos gatilhos e das teorias rivais. Em inglês."
+              }
+            ]
+          },
+          {
+            "id": "let-semantica-4",
+            "t": "Sentido e referência",
+            "d": "'A estrela da manhã' e 'a estrela da tarde' apontam para o mesmo planeta de modos diferentes. A distinção vem de Frege e passou da filosofia para a linguística.",
+            "onde": "Cançado, capítulo sobre referência e sentido. A fonte filosófica está na trilha Filosofia, tópico 'Filosofia analítica e da linguagem'",
+            "fazer": "Crie três pares de expressões com a mesma referência e sentidos diferentes tirados do noticiário. Ponha cada par na frase 'Ela não sabe que X é Y' e diga por que a frase informa algo."
+          },
+          {
+            "id": "let-semantica-5",
+            "t": "Da palavra à frase",
+            "d": "O sentido da frase depende das palavras e do modo como se combinam. A lógica descreve bem 'todo', 'algum' e 'não', e deixa escapar expressões idiomáticas e contexto.",
+            "onde": "McCleary e Viotti, unidade 3, seções 3.1 e 3.3. Para a lógica em si, veja a trilha Filosofia, tópico 'Lógica'",
+            "fazer": "Dê as duas leituras de 'Todo aluno leu um livro' e desenhe uma situação em que só uma é verdadeira. Repita com 'Não vi todos os filmes'.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "24.900: Lecture Videos",
+                "a": "Norvin Richards (MIT OpenCourseWare)",
+                "ano": 2022,
+                "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/video_galleries/lecture-videos/",
+                "nota": "As aulas 17 a 21 tratam de semântica. Em inglês."
+              }
+            ]
+          },
+          {
+            "id": "let-semantica-6",
+            "t": "Ambiguidade, homonímia e polissemia",
+            "d": "Uma forma pode ter vários sentidos ligados, como 'boca', ou sentidos sem relação, como 'manga'. A fronteira entre os casos é discutida e muda de dicionário para dicionário.",
+            "onde": "McCleary e Viotti, unidade 5, seções 5.3 e 5.4",
+            "fazer": "Compare como dois dicionários tratam 'banco', 'manga', 'linha' e 'ponto': uma entrada ou várias? Escreva o critério que cada dicionário parece ter usado."
+          },
+          {
+            "id": "let-semantica-7",
+            "t": "Dêixis",
+            "d": "'Eu', 'aqui', 'hoje' e 'esse' só se interpretam sabendo quem fala, onde e quando. A dêixis prende a língua à situação de fala.",
+            "onde": "McCleary e Viotti, seção 6.2; Levinson, capítulo sobre dêixis",
+            "fazer": "Imagine achar um bilhete sem data: 'Volto aqui amanhã, me espera desse lado'. Liste tudo o que falta saber e reescreva o bilhete sem nenhum dêitico. O que o texto perdeu?",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Introdução aos dêiticos",
+                "a": "Vinícius Massad Castro (Univesp)",
+                "url": "https://www.youtube.com/watch?v=vlJVxq7ZvNc",
+                "nota": "Videoaula sobre os tipos de dêitico."
+              }
+            ]
+          },
+          {
+            "id": "let-semantica-8",
+            "t": "Atos de fala",
+            "d": "Prometer, batizar, pedir e ameaçar são ações feitas com palavras. Austin separou o dizer, o que se faz ao dizer e o efeito provocado, e Searle sistematizou as condições de cada ato.",
+            "onde": "McCleary e Viotti, seção 6.3; Cançado, capítulo sobre atos de fala; Levinson, capítulo sobre atos de fala",
+            "fazer": "Escreva cinco maneiras de pedir silêncio, da mais direta à mais indireta. Para cada uma, indique a forma da frase, o ato realizado e uma situação em que ela falharia.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Speech Acts",
+                "a": "Mitchell Green (Stanford Encyclopedia of Philosophy)",
+                "url": "https://plato.stanford.edu/entries/speech-acts/",
+                "nota": "Verbete sobre Austin, Searle e os debates posteriores. Em inglês."
+              }
+            ]
+          },
+          {
+            "id": "let-semantica-9",
+            "t": "Implicaturas conversacionais",
+            "d": "Grice explica o subentendido por um princípio de cooperação e por máximas que violamos de propósito. Teorias posteriores reduzem as máximas a poucos princípios.",
+            "onde": "Cançado, capítulo sobre implicaturas conversacionais; Levinson, capítulo sobre implicatura conversacional",
+            "fazer": "Escreva a resposta a 'Você gostou do meu livro?' que elogia só a capa. Mostre, passo a passo, que máxima foi explorada, o que se entende e como o falante poderia negar ter dito isso.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Máximas conversacionais",
+                "a": "Vinícius Massad Castro (Univesp)",
+                "url": "https://www.youtube.com/watch?v=pq9VYIt7vyY",
+                "nota": "Videoaula sobre as máximas de Grice."
+              },
+              {
+                "tipo": "texto",
+                "t": "Implicature",
+                "a": "Wayne Davis (Stanford Encyclopedia of Philosophy)",
+                "url": "https://plato.stanford.edu/entries/implicature/",
+                "nota": "Inclui as críticas à teoria de Grice. Em inglês."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLL0440",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLL0439",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hl.html",
+          "https://www.libras.ufsc.br/colecaoLetrasLibras/eixoFormacaoBasica/semanticaEPragmatica/assets/722/Texto_base_Semantica-Final_2_dez_2008.pdf",
+          "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/video_galleries/lecture-videos/",
+          "https://periodicos.ufjf.br/index.php/veredas/article/view/25145/14176"
+        ],
+        "fontes": [
+          {
+            "t": "Semântica e pragmática",
+            "a": "Leland McCleary e Evani Viotti",
+            "tipo": "texto",
+            "url": "https://www.libras.ufsc.br/colecaoLetrasLibras/eixoFormacaoBasica/semanticaEPragmatica/assets/722/Texto_base_Semantica-Final_2_dez_2008.pdf",
+            "livre": true,
+            "nota": "Livro-texto do curso de Letras-Libras da UFSC, 2009. Parte da semântica cognitiva e discute os limites da abordagem lógica."
+          },
+          {
+            "t": "Manual de semântica: noções básicas e exercícios",
+            "a": "Márcia Cançado",
+            "tipo": "livro",
+            "isbn": "9788572447225",
+            "nota": "Contexto. O manual mais direto em português, com muitos exercícios."
+          },
+          {
+            "t": "Introdução à semântica: brincando com a gramática",
+            "a": "Rodolfo Ilari",
+            "tipo": "livro",
+            "isbn": "9788572441643",
+            "nota": "Contexto. Lições curtas com piadas, manchetes e anúncios."
+          },
+          {
+            "t": "Pragmática",
+            "a": "Stephen C. Levinson",
+            "tipo": "livro",
+            "isbn": "9786586016338",
+            "nota": "Martins Fontes, 2ª edição. Manual clássico: dêixis, implicatura, pressuposição, atos de fala e conversação."
+          },
+          {
+            "t": "Pragmatics",
+            "a": "Kepa Korta e John Perry (Stanford Encyclopedia of Philosophy)",
+            "tipo": "texto",
+            "url": "https://plato.stanford.edu/entries/pragmatics/",
+            "livre": true,
+            "nota": "Panorama das teorias pragmáticas. Em inglês."
+          }
+        ]
+      },
+      {
+        "id": "let-sociolinguistica",
+        "titulo": "Sociolinguística e português brasileiro",
+        "resumo": "Por que se fala diferente no mesmo país, o que isso diz da sociedade e como se disputa a norma-padrão.",
+        "passos": [
+          {
+            "id": "let-sociolinguistica-1",
+            "t": "Língua e sociedade",
+            "d": "A sociolinguística nasce ao recusar a ideia de comunidade homogênea. A variação tem estrutura, e ela se mede.",
+            "onde": "Coelho e outros, cap. 1, 'O estudo da linguagem no contexto social'",
+            "fazer": "Desenhe sua rede de contato de uma semana: com quem falou, onde e sobre o quê. Marque em que conversas você mudou de pronúncia, de pronome ou de vocabulário.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Introdução à sociolinguística",
+                "a": "Elizabeth da Penha Cardoso (Univesp)",
+                "url": "https://www.youtube.com/watch?v=sQMyJ0StUFA",
+                "nota": "Primeira videoaula do curso Variação e Mudanças Linguísticas."
+              }
+            ]
+          },
+          {
+            "id": "let-sociolinguistica-2",
+            "t": "Variável e variantes",
+            "d": "Uma variável é um ponto da língua com mais de uma forma possível para o mesmo valor. Labov mostrou como definir o contexto, contar as formas e cruzar o resultado com fatores linguísticos e sociais.",
+            "onde": "Labov, capítulos sobre Martha's Vineyard e sobre as lojas de departamento de Nova York; Coelho e outros, capítulos seguintes ao primeiro",
+            "fazer": "Defina a variável 'r' final de verbo no infinitivo. Transcreva três minutos de um vídeo e conte presença e ausência, separando antes de vogal, de consoante e de pausa.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Teoria da variação e mudança linguística",
+                "url": "https://www.youtube.com/watch?v=2vohnLcVC-s",
+                "nota": "Aula do curso Variação e Mudanças Linguísticas, da Univesp, sem o nome do professor na página do vídeo."
+              }
+            ]
+          },
+          {
+            "id": "let-sociolinguistica-3",
+            "t": "Variação regional",
+            "d": "O falar muda no espaço sem fronteiras nítidas: cada traço tem seu próprio mapa. 'Mandioca', 'aipim' e 'macaxeira' são o caso famoso, e há isoglossas também na pronúncia.",
+            "onde": "Ilari e Basso, capítulo sobre a variação do português do Brasil; Coelho e outros, trecho sobre variação regional",
+            "fazer": "Pergunte a pessoas de cinco estados o nome do pão de sal, do brinquedo de papel que voa com linha e da fruta bergamota. Monte um mapa e diga se os três traços têm a mesma divisão.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Variação regional: teoria diatópica ou geográfica",
+                "url": "https://www.youtube.com/watch?v=JH_0zxZJHsw",
+                "nota": "Aula do curso Variação e Mudanças Linguísticas, da Univesp, sem o nome do professor na página do vídeo."
+              }
+            ]
+          },
+          {
+            "id": "let-sociolinguistica-4",
+            "t": "Variação social e de estilo",
+            "d": "Classe, escolaridade, idade e gênero influenciam a frequência das formas, e a mesma pessoa muda conforme a situação. Quase ninguém usa só uma variante.",
+            "onde": "Labov, capítulo sobre as lojas de Nova York; Coelho e outros, trecho sobre variação social e estilística",
+            "fazer": "Escolha uma figura pública e compare um discurso oficial com uma entrevista informal. Conte concordâncias de plural marcadas e não marcadas em cada situação e calcule as porcentagens.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Variação social ou diastrática: teoria",
+                "url": "https://www.youtube.com/watch?v=uCf5FcyrXj8",
+                "nota": "Aula do curso Variação e Mudanças Linguísticas, da Univesp, sem o nome do professor na página do vídeo."
+              }
+            ]
+          },
+          {
+            "id": "let-sociolinguistica-5",
+            "t": "O caso da concordância",
+            "d": "'Nós vai' e 'os menino' seguem regras: a marca cai mais quando o sujeito vem depois do verbo ou quando singular e plural soam parecidos. É o fenômeno mais estudado do português brasileiro.",
+            "onde": "Lucchesi, Baxter e Ribeiro, capítulos 'A concordância verbal' e 'A concordância de número'",
+            "fazer": "Colha trinta frases faladas com sujeito plural. Anote em cada uma a posição do sujeito e se o verbo veio marcado. Seus números confirmam o efeito da posição?",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "O papel do tipo de verbo na concordância verbal no português brasileiro",
+                "a": "Maria Marta Pereira Scherre, Anthony Julius Naro e Caroline Rodrigues Cardoso",
+                "ano": 2007,
+                "url": "https://doi.org/10.1590/S0102-44502007000300012",
+                "nota": "Com 4.601 dados de 64 falantes, conclui que pesam a posição e a animacidade do sujeito, e o tipo de verbo não."
+              }
+            ]
+          },
+          {
+            "id": "let-sociolinguistica-6",
+            "t": "Contato e português afro-brasileiro",
+            "d": "Comunidades rurais negras mantêm traços que ajudam a pensar o papel do contato na formação do português popular. Os autores defendem a transmissão linguística irregular, hipótese que outros contestam.",
+            "onde": "Lucchesi, Baxter e Ribeiro, capítulos 'O português afro-brasileiro: as comunidades analisadas' e 'A transmissão linguística irregular'",
+            "fazer": "Localize no mapa as comunidades estudadas e resuma a história de uma delas em cinco linhas. Aponte um traço gramatical que, segundo os autores, a história explica.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "África e Brasil: contatos linguísticos",
+                "a": "Dante Lucchesi, Ana Lívia Agostinho, Alexander Cobbinah e Luana Lamberti (Abralin)",
+                "url": "https://www.youtube.com/watch?v=hlbCm3f0QuY",
+                "nota": "Debate sobre estudos crioulos e a formação do português brasileiro."
+              }
+            ]
+          },
+          {
+            "id": "let-sociolinguistica-7",
+            "t": "Norma culta e norma-padrão",
+            "d": "Norma culta é o que falantes escolarizados de fato usam em situação monitorada. Norma-padrão é o modelo codificado em gramáticas, e os dois não coincidem.",
+            "onde": "Faraco, Norma culta brasileira; Faraco e Zilles, caps. 1, 'Norma: tecendo conceitos', e 2, 'Norma: descrição e prescrição'",
+            "fazer": "Pegue dez regras de um manual de redação e busque-as em editoriais de dois jornais. Separe as que os jornais seguem, as que ignoram e as que oscilam.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Normas, usos e prescrição gramatical",
+                "a": "André Wiliam de Assis (Univesp)",
+                "url": "https://www.youtube.com/watch?v=5DgN6PctUL0",
+                "nota": "Distingue norma-padrão, norma culta e normas sociais."
+              },
+              {
+                "tipo": "prática",
+                "t": "AC/DC: corpo NILC/São Carlos",
+                "a": "Linguateca",
+                "url": "https://www.linguateca.pt/acesso/corpus.php?corpus=SAOCARLOS",
+                "nota": "Busca gratuita em textos brasileiros escritos, útil para medir a distância entre regra e uso."
+              }
+            ]
+          },
+          {
+            "id": "let-sociolinguistica-8",
+            "t": "O debate sobre a norma-padrão",
+            "d": "Para Faraco, o padrão brasileiro foi fixado no século XIX sobre o uso literário português e continua mal resolvido. Críticos dessas propostas verificam em textos de jornal se o padrão defendido por linguistas aparece de fato na escrita formal.",
+            "onde": "Faraco e Zilles, cap. 3, 'Breve histórico da normatização do português'; os dois artigos da etapa",
+            "fazer": "Leia os dois artigos e liste um ponto de acordo e dois de desacordo. Para um dos desacordos, diga que dado a mais faria você mudar de lado.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Norma-padrão e ensino de português no Brasil",
+                "a": "Carlos Alberto Faraco",
+                "ano": 2021,
+                "url": "https://doi.org/10.61248/pel.vi4.125",
+                "nota": "Afirma que falta um padrão brasileiro delimitado com clareza e conta a história dessa falta."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A inexistência da 'nova norma-padrão' brasileira em 1.000 editoriais",
+                "a": "Fernando Pestana",
+                "ano": 2026,
+                "url": "https://doi.org/10.18364/rc.2026n71.1513",
+                "nota": "Testa em editoriais de todo o país vinte estruturas defendidas por Bagno e por Faraco e Vieira. O título antecipa a conclusão."
+              }
+            ]
+          },
+          {
+            "id": "let-sociolinguistica-9",
+            "t": "Preconceito linguístico",
+            "d": "Juízos sobre fala costumam ser juízos sobre quem fala. Bagno popularizou o termo no Brasil. Seus críticos aceitam o diagnóstico e discutem o que a escola deve fazer com ele.",
+            "onde": "Bagno, Preconceito linguístico, parte sobre a mitologia do preconceito",
+            "fazer": "Colha dez comentários que zombam da fala de alguém. Para cada um, identifique o traço criticado e verifique se quem critica usa um traço parecido sem perceber.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Preconceito linguístico",
+                "url": "https://www.youtube.com/watch?v=DxSYvOA_wZU",
+                "nota": "Aula do curso Variação e Mudanças Linguísticas, da Univesp, sem o nome do professor na página do vídeo."
+              }
+            ]
+          },
+          {
+            "id": "let-sociolinguistica-10",
+            "t": "Variação na sala de aula",
+            "d": "Ensinar a norma de prestígio e respeitar a fala do aluno são metas compatíveis para a maior parte dos linguistas. O como segue aberto: que norma, em que ordem e com que exercícios.",
+            "onde": "Faraco e Zilles, cap. 4, 'Norma e ensino'",
+            "fazer": "Planeje uma aula de cinquenta minutos sobre concordância para o 8º ano, com um texto falado e um escrito. Escreva a pergunta de abertura e a resposta que daria a 'então falar assim está errado?'.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Português do Brasil: a construção da norma culta e as práticas de ensino",
+                "a": "Carlos Alberto Faraco (Cenpec)",
+                "url": "https://www.youtube.com/watch?v=SYD1EJAb2iE",
+                "nota": "Palestra de 2011 para professores."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Por que (não) ensinar gramática na escola",
+                "a": "Rodolfo Ilari",
+                "ano": 1997,
+                "url": "https://doi.org/10.1590/S0101-73301997000300011",
+                "nota": "Resenha do livro de mesmo nome, de Sírio Possenti."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLL0436",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC1494",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hl.html",
+          "https://books.scielo.org/id/p5",
+          "https://www.youtube.com/playlist?list=PLxI8Can9yAHflzilqVtM20wROpH_PBuXO",
+          "https://periodicos.unir.br/index.php/RE-UNIR/article/download/4055/3163",
+          "https://revistas.uneb.br/index.php/tabuleirodeletras/article/download/5526/3480/14824"
+        ],
+        "fontes": [
+          {
+            "t": "Para conhecer sociolinguística",
+            "a": "Izete Lehmkuhl Coelho, Edair Görski, Christiane Maria de Souza e Guilherme May",
+            "tipo": "livro",
+            "isbn": "9788572448901",
+            "nota": "Contexto. Manual brasileiro com exemplos e atividades."
+          },
+          {
+            "t": "Padrões sociolinguísticos",
+            "a": "William Labov",
+            "tipo": "livro",
+            "isbn": "9788588456853",
+            "nota": "Parábola. Reúne os estudos que criaram o método."
+          },
+          {
+            "t": "O português da gente: a língua que estudamos, a língua que falamos",
+            "a": "Rodolfo Ilari e Renato Basso",
+            "tipo": "livro",
+            "isbn": "9788572443289",
+            "nota": "Contexto. História, variação e norma do português brasileiro em linguagem simples."
+          },
+          {
+            "t": "O português afro-brasileiro",
+            "a": "Dante Lucchesi, Alan Baxter e Ilza Ribeiro (orgs.)",
+            "tipo": "livro",
+            "isbn": "9788523205966",
+            "url": "https://books.scielo.org/id/p5",
+            "livre": true,
+            "nota": "EDUFBA, 2009. Aberto na SciELO Livros, capítulo por capítulo."
+          },
+          {
+            "t": "Norma culta brasileira: desatando alguns nós",
+            "a": "Carlos Alberto Faraco",
+            "tipo": "livro",
+            "isbn": "9788588456822",
+            "nota": "Parábola. Separa conceitos que o debate público confunde."
+          },
+          {
+            "t": "Para conhecer norma linguística",
+            "a": "Carlos Alberto Faraco e Ana Maria Zilles",
+            "tipo": "livro",
+            "isbn": "9788552000303",
+            "nota": "Contexto. Quatro capítulos, do conceito ao ensino."
+          },
+          {
+            "t": "Preconceito linguístico: o que é, como se faz",
+            "a": "Marcos Bagno",
+            "tipo": "livro",
+            "isbn": "9788579340987",
+            "nota": "Parábola. Curto e combativo. Leia junto com Faraco."
+          }
+        ]
+      },
+      {
+        "id": "let-historia",
+        "titulo": "História da língua portuguesa",
+        "resumo": "Do latim falado ao português de hoje, com a formação do português brasileiro e o debate sobre o peso do contato.",
+        "passos": [
+          {
+            "id": "let-historia-1",
+            "t": "Do latim às línguas românicas",
+            "d": "O português continua o latim falado no noroeste da Península Ibérica. Comparar as línguas românicas mostra o que mudou em todas e o que só mudou aqui.",
+            "onde": "Ilari, Linguística românica, parte sobre o latim vulgar",
+            "fazer": "Ponha lado a lado 'filius', 'filho', 'hijo', 'figlio' e 'fils', e faça o mesmo com 'clavis' e 'plenus'. Descreva as mudanças de som que o português partilha com o galego e não com o espanhol."
+          },
+          {
+            "id": "let-historia-2",
+            "t": "Uma língua sem nome",
+            "d": "Durante séculos não houve nome nem fronteira para o romance falado na Galiza e no norte de Portugal. Faraco conta essa história junto com a do reino que adotou a língua na escrita oficial.",
+            "onde": "Faraco, História sociopolítica da língua portuguesa, cap. 1, 'História', primeiras seções",
+            "fazer": "Monte uma linha do tempo com cinco datas, da conquista romana ao uso do português nos documentos da chancelaria de D. Dinis. Para cada data, diga que fonte a sustenta segundo Faraco."
+          },
+          {
+            "id": "let-historia-3",
+            "t": "O galego-português dos trovadores",
+            "d": "As cantigas mostram a língua literária comum da Galiza e de Portugal nos séculos XIII e XIV, e servem de dado para o linguista.",
+            "onde": "Castro, parte sobre o português antigo",
+            "fazer": "Copie a primeira estrofe de 'Ai flores, ai flores do verde pino' e reescreva-a em português atual. Marque três palavras com forma antiga e consulte o glossário do site para cada uma.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Ai flores, ai flores do verde pino",
+                "a": "D. Dinis (Cantigas Medievais Galego-Portuguesas, FCSH-NOVA)",
+                "url": "https://cantigas.fcsh.unl.pt/cantiga.asp?cdcant=592",
+                "nota": "Texto crítico, manuscritos, notas e glossário."
+              }
+            ]
+          },
+          {
+            "id": "let-historia-4",
+            "t": "A fonologia do português antigo",
+            "d": "Vogais nasais, ditongos e sibilantes passaram por mudanças que explicam grafias e rimas antigas. As quatro sibilantes medievais reduziram-se a duas, salvo em falares do norte de Portugal.",
+            "onde": "Mattos e Silva, O português arcaico, parte de fonologia; Castro, parte sobre o português antigo",
+            "fazer": "Explique por que 'paço' e 'passo', 'cozer' e 'coser' são homófonas para você e não para um falante do século XIV. Desenhe o quadro de sibilantes de antes e de agora."
+          },
+          {
+            "id": "let-historia-5",
+            "t": "A sintaxe do português antigo",
+            "d": "A colocação dos pronomes, o uso de 'haver' e 'ter' e a ordem das palavras mudaram muito desde os primeiros textos. Mattos e Silva compara análises de linhas teóricas diferentes.",
+            "onde": "Mattos e Silva, O português arcaico: uma aproximação, vol. II, cap. III, 'Sintaxe' (trecho aberto)",
+            "fazer": "Leia as primeiras páginas do capítulo e anote os dois primeiros gramáticos citados e o que cada um diz. Procure no texto um exemplo antigo que soe estranho hoje e explique a diferença.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "O português arcaico: uma aproximação, vol. II, Sintaxe e fonologia (trecho)",
+                "a": "Rosa Virgínia Mattos e Silva",
+                "ano": 2008,
+                "url": "https://imprensanacional.pt/wp-content/uploads/2022/05/OPortuguesArcaicoSintaxeFonologia.pdf",
+                "nota": "Amostra gratuita publicada pela Imprensa Nacional, com o início do capítulo de sintaxe."
+              }
+            ]
+          },
+          {
+            "id": "let-historia-6",
+            "t": "Gramáticos e norma no século XVI",
+            "d": "Fernão de Oliveira (1536) e João de Barros (1540) escrevem as primeiras gramáticas no momento da expansão marítima. Aí começa a fixação de uma norma escrita.",
+            "onde": "Faraco, História sociopolítica, cap. 1, seções sobre o século XVI",
+            "fazer": "Leia as citações de Fernão de Oliveira no trecho aberto de Mattos e Silva da etapa anterior. Liste o que ele diz sobre o português diante do latim e do grego e compare com o tom de um manual de redação atual."
+          },
+          {
+            "id": "let-historia-7",
+            "t": "O português chega ao Brasil",
+            "d": "No Brasil colonial o português conviveu com línguas indígenas, com a língua geral de base tupi e com línguas africanas. A historiografia recente descreve esse quadro como uma ecologia multilíngue.",
+            "onde": "Faraco, História sociopolítica, cap. 2, 'Rumo à lusofonia'; artigo de Negrão e Viotti nesta etapa. Para o contexto, veja a trilha História, tópicos 'História indígena e América antiga' e 'Brasil colonial'",
+            "fazer": "Folheie a Arte de gramática de Luís Figueira e anote como ele descreve um ponto do tupi usando categorias do latim. Discuta em dez linhas o que essa escolha revela e o que ela esconde.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Em busca de uma história linguística",
+                "a": "Esmeralda Vailati Negrão e Evani Viotti",
+                "ano": 2012,
+                "url": "https://doi.org/10.17851/2237-2083.20.2.309-342",
+                "nota": "Defende estudar o português brasileiro como vernáculo surgido em contexto de multilinguismo."
+              },
+              {
+                "tipo": "texto",
+                "t": "Arte da grammatica da lingua do Brasil",
+                "a": "Luís Figueira",
+                "url": "https://www.gutenberg.org/ebooks/79695",
+                "nota": "Gramática jesuítica do tupi, no Projeto Gutenberg."
+              }
+            ]
+          },
+          {
+            "id": "let-historia-8",
+            "t": "Como se formou o português brasileiro",
+            "d": "Para Naro e Scherre, os traços do português popular vêm de tendências já presentes na língua, ativadas pelo contato. Para Lucchesi e Baxter, vêm da aquisição do português por africanos e indígenas em situação de escravidão. Os dados são os mesmos e as leituras não.",
+            "onde": "Naro e Scherre, Origens do português brasileiro; Lucchesi, Baxter e Ribeiro, capítulos 'História do contato entre línguas no Brasil' e 'A transmissão linguística irregular'",
+            "fazer": "Escolha a concordância nominal. Escreva um parágrafo como Naro e Scherre o escreveriam e outro como Lucchesi o escreveria. Diga que evidência histórica decidiria entre eles.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "África e Brasil: contatos linguísticos",
+                "a": "Dante Lucchesi, Ana Lívia Agostinho, Alexander Cobbinah e Luana Lamberti (Abralin)",
+                "url": "https://www.youtube.com/watch?v=hlbCm3f0QuY",
+                "nota": "Apresenta a posição que dá peso às línguas africanas."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Por que estudar línguas africanas no Brasil?",
+                "a": "Margarida Maria Taddoni Petter",
+                "ano": 2018,
+                "url": "https://doi.org/10.11606/extraprensa2018.144084",
+                "nota": "Explica por que a linguística brasileira demorou a estudar essas línguas."
+              }
+            ]
+          },
+          {
+            "id": "let-historia-9",
+            "t": "Mudanças em curso",
+            "d": "O português brasileiro falado quase não usa o pronome átono 'o', preenche mais o sujeito e põe o pronome antes do verbo. Corpora históricos permitem datar essas mudanças.",
+            "onde": "Corpus Tycho Brahe, catálogo e manual",
+            "fazer": "No Tycho Brahe, abra as Cartas familiares de D. Francisco Manuel de Melo (século XVII) e as Cartas brasileiras do século XIX. Copie dez frases com pronome átono de cada conjunto e compare a posição do pronome em relação ao verbo.",
+            "comp": [
+              {
+                "tipo": "prática",
+                "t": "Corpus Histórico do Português Tycho Brahe",
+                "a": "Charlotte Galves e outros (Unicamp)",
+                "url": "https://www.tycho.iel.unicamp.br/corpus/",
+                "nota": "95 textos de autores nascidos entre 1380 e 1978, de uso livre."
+              }
+            ]
+          },
+          {
+            "id": "let-historia-10",
+            "t": "Uma língua, vários centros",
+            "d": "O português é língua oficial em nove países e tem duas normas escritas consolidadas. Faraco discute o que a lusofonia promete e o que deixa de fora.",
+            "onde": "Faraco, História sociopolítica, cap. 2, 'Rumo à lusofonia', e cap. 3",
+            "fazer": "Compare a mesma notícia num jornal de Lisboa, num de São Paulo e num de Luanda ou Maputo. Liste diferenças de vocabulário, de pronomes e de grafia, e diga quais o acordo ortográfico de 1990 resolveu."
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0284",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hl.html",
+          "https://books.scielo.org/id/p5",
+          "https://revistas.pucsp.br/index.php/bakhtiniana/article/download/28465/20963/80745",
+          "https://www.editoracontexto.com.br/o-portugues-arcaico-fonologia-morfologia-e-sintaxe/p",
+          "https://imprensanacional.pt/wp-content/uploads/2022/05/OPortuguesArcaicoSintaxeFonologia.pdf"
+        ],
+        "fontes": [
+          {
+            "t": "História sociopolítica da língua portuguesa",
+            "a": "Carlos Alberto Faraco",
+            "tipo": "livro",
+            "isbn": "9788579341090",
+            "nota": "Parábola, 2016. Dois capítulos longos (Portugal e a expansão; lusofonia) e um de conclusões."
+          },
+          {
+            "t": "Introdução à história do português",
+            "a": "Ivo Castro",
+            "tipo": "livro",
+            "isbn": "9789727726769",
+            "nota": "Colibri, Lisboa, 2ª edição (2006). Manual de um professor da Universidade de Lisboa, escrito do lado europeu."
+          },
+          {
+            "t": "O português arcaico: fonologia, morfologia e sintaxe",
+            "a": "Rosa Virgínia Mattos e Silva",
+            "tipo": "livro",
+            "isbn": "9788572443388",
+            "nota": "Contexto, 2006. A edição portuguesa, mais extensa, tem trecho aberto citado na etapa 5."
+          },
+          {
+            "t": "Linguística românica",
+            "a": "Rodolfo Ilari",
+            "tipo": "livro",
+            "isbn": "9788552000358",
+            "nota": "Contexto. Situa o português entre as línguas irmãs."
+          },
+          {
+            "t": "Origens do português brasileiro",
+            "a": "Anthony Naro e Maria Marta Pereira Scherre",
+            "tipo": "livro",
+            "isbn": "9788588456655",
+            "nota": "Parábola. A tese da deriva com contato."
+          },
+          {
+            "t": "O português afro-brasileiro",
+            "a": "Dante Lucchesi, Alan Baxter e Ilza Ribeiro (orgs.)",
+            "tipo": "livro",
+            "isbn": "9788523205966",
+            "url": "https://books.scielo.org/id/p5",
+            "livre": true,
+            "nota": "EDUFBA, 2009, aberto na SciELO Livros. A tese da transmissão linguística irregular."
+          },
+          {
+            "t": "Corpus Histórico do Português Tycho Brahe",
+            "a": "Charlotte Galves e outros (Unicamp)",
+            "tipo": "site",
+            "url": "https://www.tycho.iel.unicamp.br/corpus/",
+            "livre": true,
+            "nota": "Textos anotados do século XIV ao XX."
+          }
+        ]
+      },
+      {
+        "id": "let-texto",
+        "titulo": "Texto, discurso e escrita",
+        "resumo": "O que faz uma sequência de frases virar texto, como os gêneros organizam a escrita e como escrever bem na universidade.",
+        "passos": [
+          {
+            "id": "let-texto-1",
+            "t": "O que faz um texto",
+            "d": "Um texto se reconhece por coesão, coerência, intenção, situação e relação com outros textos. Esses critérios valem para leitura e para escrita.",
+            "onde": "Koch e Elias, Ler e compreender, cap. 1, 'Leitura, texto e sentido'",
+            "fazer": "Recorte um parágrafo de jornal em frases, embaralhe e peça a alguém que o remonte. Anote as palavras que a pessoa usou como pista de ordem e o que ela não conseguiu recuperar.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Textualidade: critérios e exemplos práticos",
+                "a": "Tamires Bonani Conti (Univesp)",
+                "url": "https://www.youtube.com/watch?v=CQNA2eSs-q4",
+                "nota": "Trata dos sete critérios de textualidade com exemplos."
+              }
+            ]
+          },
+          {
+            "id": "let-texto-2",
+            "t": "Coesão",
+            "d": "Pronomes, sinônimos, elipses e conectivos amarram as partes do texto. Cada mecanismo tem custo: repetir demais cansa e retomar de menos confunde.",
+            "onde": "Koch, A coesão textual, capítulos sobre coesão referencial e coesão sequencial",
+            "fazer": "Marque com cores todas as retomadas do personagem principal numa notícia policial. Depois reescreva o texto usando só o nome próprio e veja onde ele fica pior e onde fica mais claro.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Coesão referencial e sequencial",
+                "a": "Tamires Bonani Conti (Univesp)",
+                "url": "https://www.youtube.com/watch?v=ElXjlsCIOEc",
+                "nota": "Videoaula sobre os dois tipos de coesão."
+              }
+            ]
+          },
+          {
+            "id": "let-texto-3",
+            "t": "Referenciação e progressão",
+            "d": "Os referentes do texto são construídos e transformados na leitura. Chamar alguém de 'o acusado' e depois de 'o pai de família' muda a orientação do texto.",
+            "onde": "Marcuschi, artigo desta etapa; Koch, A coesão textual, capítulo sobre coesão referencial",
+            "fazer": "Compare como três veículos nomeiam a mesma pessoa numa notícia polêmica. Liste as expressões em ordem de aparição e diga que posição cada cadeia sugere.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Processos referenciais",
+                "a": "Vinícius Massad Castro (Univesp)",
+                "url": "https://www.youtube.com/watch?v=wtk9HecSxXg",
+                "nota": "Videoaula do curso Linguagem e Significação."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Referenciação e progressão tópica: aspectos cognitivos e textuais",
+                "a": "Luiz Antônio Marcuschi",
+                "url": "https://doi.org/10.20396/cel.v48i1.8637251",
+                "nota": "Relaciona a manutenção do tema com a organização dos referentes ao longo do texto."
+              }
+            ]
+          },
+          {
+            "id": "let-texto-4",
+            "t": "Coerência",
+            "d": "A coerência é construída pelo leitor a partir do texto e do que ele sabe. Um texto sem conectivo algum pode ser coerente, e um cheio de conectivos pode não ser.",
+            "onde": "Koch e Elias, Ler e compreender, cap. 1, seção 'A interação: autor-texto-leitor'",
+            "fazer": "Escreva um parágrafo coerente sem nenhum conectivo e outro com cinco conectivos e nenhuma coerência. Peça a alguém que os leia e anote o que a pessoa disse sobre cada um.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Coerência global e progressão temática",
+                "a": "Tamires Bonani Conti (Univesp)",
+                "url": "https://www.youtube.com/watch?v=JJR4TplN8Sg",
+                "nota": "Videoaula sobre coerência e progressão."
+              }
+            ]
+          },
+          {
+            "id": "let-texto-5",
+            "t": "Gêneros do discurso",
+            "d": "Bakhtin define os gêneros como tipos relativamente estáveis de enunciados, ligados a esferas da vida social. Ninguém fala fora de um gênero.",
+            "onde": "Bakhtin, 'Os gêneros do discurso'; Marcuschi, Produção textual, parte sobre gêneros",
+            "fazer": "Pegue um tema, como a falta de água no bairro, e escreva-o como mensagem ao síndico, como post e como ofício à prefeitura. Liste o que mudou em vocabulário, tamanho e ordem das informações.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "O que são gêneros discursivos? Fundamentos teóricos",
+                "a": "Tamires Bonani Conti (Univesp)",
+                "url": "https://www.youtube.com/watch?v=J08tBTRj77w",
+                "nota": "Parte de Bakhtin e de sua concepção de enunciado."
+              },
+              {
+                "tipo": "aula",
+                "t": "Gêneros do discurso: discutindo um conceito",
+                "a": "Joice Eloi Guimarães (Univesp)",
+                "url": "https://www.youtube.com/watch?v=Buy9hipxbZQ",
+                "nota": "Outra professora sobre o mesmo conceito, útil para comparar."
+              }
+            ]
+          },
+          {
+            "id": "let-texto-6",
+            "t": "Enunciação e discurso",
+            "d": "Pessoa, tempo e espaço do enunciado remetem a quem fala, quando e onde. Esses traços mostram a posição de quem escreve mesmo num texto que se diz neutro.",
+            "onde": "Aula de Fiorin nesta etapa; Bakhtin, 'Os gêneros do discurso', trecho sobre o enunciado",
+            "fazer": "Pegue um texto impessoal de documento oficial e sublinhe as marcas de quem fala que sobraram nele, como adjetivos, advérbios e escolhas de verbo. Reescreva-o assumindo a primeira pessoa.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Enunciação (1): conceito de enunciação",
+                "a": "José Luiz Fiorin (TV Cultura)",
+                "url": "https://www.youtube.com/watch?v=RQzJaFYiqhc",
+                "nota": "Primeira aula de uma série sobre pessoa, tempo e espaço, a partir de Benveniste."
+              }
+            ]
+          },
+          {
+            "id": "let-texto-7",
+            "t": "Argumentar",
+            "d": "Tese, argumentos, refutação e conclusão são a forma básica, e a escolha das premissas pesa tanto quanto a lógica. Garcia ensina a separar fato de opinião e a desconfiar de generalizações.",
+            "onde": "Garcia, Comunicação em prosa moderna, parte 4, 'Eficácia e falácias da comunicação'",
+            "fazer": "Escreva um artigo de opinião de 400 palavras sobre um tema da sua cidade. Inclua a melhor objeção contrária e responda a ela. Releia e circule toda generalização sem dado.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "A argumentação como prática discursiva",
+                "a": "Tamires Bonani Conti (Univesp)",
+                "url": "https://www.youtube.com/watch?v=OJ8nyVfR3n8",
+                "nota": "Videoaula sobre argumentação."
+              }
+            ]
+          },
+          {
+            "id": "let-texto-8",
+            "t": "O parágrafo",
+            "d": "O parágrafo-padrão tem uma ideia-núcleo e seu desenvolvimento por exemplos, comparação, causa ou definição. É a unidade que mais se treina e que mais rende.",
+            "onde": "Garcia, Comunicação em prosa moderna, parte 3, 'O parágrafo'",
+            "fazer": "Escreva o mesmo tópico frasal desenvolvido de quatro modos: por exemplo, por contraste, por causa e consequência e por definição. Escolha o melhor e explique a escolha numa frase."
+          },
+          {
+            "id": "let-texto-9",
+            "t": "Resumo e resenha",
+            "d": "Resumir é reduzir sem trair, e resenhar é descrever e avaliar. A resenha acadêmica tem movimentos previsíveis, o que facilita aprender a escrevê-la.",
+            "onde": "Motta-Roth e Hendges, cap. 2 (resenha)",
+            "fazer": "Escreva um resumo de 150 palavras de um artigo deste tópico e uma resenha de 400. Marque na resenha onde começa a sua avaliação e quantas frases ela ocupa.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "O gênero resumo: síntese e objetividade",
+                "a": "Tamires Bonani Conti (Univesp)",
+                "url": "https://www.youtube.com/watch?v=99ztpSwZg3w",
+                "nota": "Videoaula sobre o resumo."
+              },
+              {
+                "tipo": "aula",
+                "t": "A resenha crítica: leitura, análise e posicionamento",
+                "a": "Tamires Bonani Conti (Univesp)",
+                "url": "https://www.youtube.com/watch?v=--cIAxUD5Sg",
+                "nota": "Diferencia resumir, comentar e avaliar."
+              }
+            ]
+          },
+          {
+            "id": "let-texto-10",
+            "t": "O artigo acadêmico",
+            "d": "Introdução, revisão, método, resultados e conclusão respondem cada uma a uma pergunta do leitor. Saber qual pergunta é a de cada seção evita a maior parte dos problemas.",
+            "onde": "Motta-Roth e Hendges, caps. 4 a 8",
+            "fazer": "Pegue um artigo citado em outro tópico desta trilha e identifique em cada seção a frase que diz o que falta na área e a frase que diz o que o artigo faz. Escreva um resumo acadêmico de 120 palavras dele.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Artigo acadêmico e TCC: estrutura e autoria",
+                "a": "Tamires Bonani Conti (Univesp)",
+                "url": "https://www.youtube.com/watch?v=uT5RbWV46_0",
+                "nota": "Videoaula sobre o artigo e o TCC."
+              },
+              {
+                "tipo": "aula",
+                "t": "Reescrita e revisão: do texto ao hipertexto",
+                "a": "Tamires Bonani Conti (Univesp)",
+                "url": "https://www.youtube.com/watch?v=NSM34jwLDBQ",
+                "nota": "Para a etapa de revisão do próprio texto."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0285",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hl.html",
+          "https://www.redalyc.org/pdf/4783/478355264016.pdf",
+          "https://revistas.pucsp.br/index.php/bakhtiniana/article/download/37791/27029/112198"
+        ],
+        "fontes": [
+          {
+            "t": "Ler e compreender os sentidos do texto",
+            "a": "Ingedore Villaça Koch e Vanda Maria Elias",
+            "tipo": "livro",
+            "isbn": "9788572443272",
+            "nota": "Contexto. Escrito para professores, liga teoria e prática de leitura."
+          },
+          {
+            "t": "A coesão textual",
+            "a": "Ingedore Villaça Koch",
+            "tipo": "livro",
+            "isbn": "9788585134464",
+            "nota": "Contexto. Livro curto e clássico sobre o tema."
+          },
+          {
+            "t": "Produção textual, análise de gêneros e compreensão",
+            "a": "Luiz Antônio Marcuschi",
+            "tipo": "livro",
+            "isbn": "9788588456747",
+            "nota": "Parábola, 2008. Base de muitos programas de Linguística Textual."
+          },
+          {
+            "t": "Os gêneros do discurso",
+            "a": "Mikhail Bakhtin",
+            "tipo": "livro",
+            "isbn": "9788573266368",
+            "nota": "Editora 34, tradução direta do russo por Paulo Bezerra."
+          },
+          {
+            "t": "Comunicação em prosa moderna",
+            "a": "Othon M. Garcia",
+            "tipo": "livro",
+            "isbn": "9788522508310",
+            "nota": "FGV. Dez partes, da frase à preparação dos originais, com uma parte só de exercícios."
+          },
+          {
+            "t": "Produção textual na universidade",
+            "a": "Désirée Motta-Roth e Graciela Rabuske Hendges",
+            "tipo": "livro",
+            "isbn": "9788579340253",
+            "nota": "Parábola, 2010. Oito capítulos, da resenha ao resumo acadêmico, com exercícios."
+          },
+          {
+            "t": "Laboratório de Produção Textual",
+            "a": "Tamires Bonani Conti (Univesp)",
+            "tipo": "aulas",
+            "url": "https://www.youtube.com/playlist?list=PLxI8Can9yAHdy5qbIByW4aNjKp6sVahCv",
+            "livre": true,
+            "nota": "Videoaulas curtas sobre textualidade, gêneros e escrita acadêmica."
+          }
+        ]
+      },
+      {
+        "id": "let-lp1",
+        "titulo": "Literatura portuguesa: dos trovadores ao Arcadismo",
+        "resumo": "Cinco séculos de literatura em Portugal, da cantiga medieval a Bocage, lidos nos próprios textos.",
+        "passos": [
+          {
+            "id": "let-lp1-1",
+            "t": "Cantigas de amigo",
+            "d": "Escritas por homens na voz de uma moça que fala do amado ausente, as cantigas de amigo usam paralelismo e refrão. São o gênero mais próximo da tradição oral peninsular.",
+            "onde": "Spina, A lírica trovadoresca, introdução e antologia; Saraiva e Lopes, trecho sobre a poesia trovadoresca",
+            "fazer": "Em 'Ondas do mar de Vigo', marque com cores os versos que se repetem com pequena variação. Desenhe o esquema de paralelismo e diga o que muda de uma estrofe para a outra.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Ondas do mar de Vigo",
+                "a": "Martim Codax (Cantigas Medievais Galego-Portuguesas, FCSH-NOVA)",
+                "url": "https://cantigas.fcsh.unl.pt/cantiga.asp?cdcant=1308",
+                "nota": "Texto, manuscritos e melodia. Primeira de sete cantigas que a crítica lê como ciclo."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Pero das terras averei soidade: amor e amizade na lírica galego-portuguesa",
+                "a": "Yara Frateschi Vieira (LATHIMM-USP)",
+                "url": "https://www.youtube.com/watch?v=iYorR0nOhmw",
+                "nota": "Comunicação de 2018 sobre amor, amizade e saudade nas cantigas."
+              }
+            ]
+          },
+          {
+            "id": "let-lp1-2",
+            "t": "Cantigas de amor e de escárnio",
+            "d": "A cantiga de amor imita a poesia provençal e louva uma senhora inalcançável. A de escárnio e maldizer ataca pessoas reais, às vezes com obscenidade, e mostra outra face da corte.",
+            "onde": "Spina, A lírica trovadoresca, antologia; Moisés, capítulo do Trovadorismo",
+            "fazer": "Leia a cantiga de amor de D. Dinis e a paródia de João Garcia de Guilhade. Liste as fórmulas de louvor da primeira e mostre como a segunda as vira do avesso.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Quer'eu em maneira de proençal",
+                "a": "D. Dinis (Cantigas Medievais Galego-Portuguesas)",
+                "url": "https://cantigas.fcsh.unl.pt/cantiga.asp?cdcant=544",
+                "nota": "Cantiga de amor de mestria, à maneira provençal."
+              },
+              {
+                "tipo": "texto",
+                "t": "Ai dona fea, fostes-vos queixar",
+                "a": "João Garcia de Guilhade (Cantigas Medievais Galego-Portuguesas)",
+                "url": "https://cantigas.fcsh.unl.pt/cantiga.asp?cdcant=1520",
+                "nota": "Cantiga de escárnio que parodia o elogio cortês."
+              }
+            ]
+          },
+          {
+            "id": "let-lp1-3",
+            "t": "Fernão Lopes e a crônica",
+            "d": "Cronista do reino no século XV, Fernão Lopes escreveu as crônicas de D. Pedro I, D. Fernando e D. João I com multidões, cenas e diálogo. É o começo da prosa narrativa portuguesa.",
+            "onde": "Saraiva e Lopes, capítulo sobre Fernão Lopes",
+            "fazer": "Escolha um capítulo da Crônica de D. Pedro I e marque as passagens em que o cronista diz como sabe o que conta. Compare com o modo como um jornal atual cita suas fontes.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Chronica de el-rei D. Pedro I",
+                "a": "Fernão Lopes",
+                "url": "https://www.gutenberg.org/ebooks/16633",
+                "nota": "Edição antiga no Projeto Gutenberg."
+              }
+            ]
+          },
+          {
+            "id": "let-lp1-4",
+            "t": "Gil Vicente",
+            "d": "O teatro de Gil Vicente mistura auto religioso e farsa, e põe na cena da corte padres, fidalgos, judeus e camponeses falando cada um à sua maneira.",
+            "onde": "Saraiva e Lopes, capítulo sobre Gil Vicente; Moisés, capítulo do Humanismo",
+            "fazer": "Na Farsa de Inês Pereira, ache o provérbio que organiza o enredo. Liste os dois pretendentes e descreva como a fala de cada um o caracteriza.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Farsa de Inês Pereira",
+                "a": "Gil Vicente",
+                "ano": 1523,
+                "url": "https://pt.wikisource.org/wiki/Farsa_de_Inês_Pereira",
+                "nota": "Texto integral no Wikisource."
+              }
+            ]
+          },
+          {
+            "id": "let-lp1-5",
+            "t": "A lírica de Camões",
+            "d": "Camões trabalha o soneto, a redondilha e a canção, e transforma o petrarquismo numa reflexão sobre desconcerto e mudança. Muitos poemas a ele atribuídos são de autoria duvidosa.",
+            "onde": "Saraiva e Lopes, capítulo sobre Camões; Moreira, artigo desta etapa",
+            "fazer": "Escolha dois sonetos da edição do Gutenberg. Em cada um, sublinhe as antíteses e escreva o argumento em três frases. Depois anote o que o artigo de Moreira diz sobre o problema de atribuir poemas a Camões.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Obras completas de Luís de Camões, tomo II",
+                "a": "Luís de Camões",
+                "url": "https://www.gutenberg.org/ebooks/31509",
+                "nota": "Edição de 1843 com os sonetos e outras formas líricas."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Reflexão inicial para a produção de uma edição crítica da lírica de Luís de Camões",
+                "a": "Marcello Moreira",
+                "url": "https://doi.org/10.37508/rcl.2012.n27a144",
+                "nota": "Expõe o que falta para uma edição crítica do corpus atribuído a Camões."
+              }
+            ]
+          },
+          {
+            "id": "let-lp1-6",
+            "t": "Os Lusíadas",
+            "d": "Epopeia da viagem de Vasco da Gama, que é também exame da glória e de seus custos. O Velho do Restelo e a Ilha dos Amores puxam leituras opostas do poema.",
+            "onde": "Saraiva e Lopes, capítulo sobre Camões; Moisés, capítulo do Classicismo",
+            "fazer": "Leia o episódio do Velho do Restelo, no canto IV. Resuma o argumento em cinco pontos e escreva a resposta que Vasco da Gama poderia dar, usando só o que o poema oferece em outros cantos.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Os Lusíadas",
+                "a": "Luís de Camões",
+                "ano": 1572,
+                "url": "https://www.gutenberg.org/ebooks/3333",
+                "nota": "Texto integral no Projeto Gutenberg."
+              },
+              {
+                "tipo": "aula",
+                "t": "Literatura Fundamental 33: Os Lusíadas",
+                "a": "Alcir Pécora (Univesp)",
+                "url": "https://www.youtube.com/watch?v=GQCf8Dze5KI",
+                "nota": "Entrevista sobre o poema."
+              }
+            ]
+          },
+          {
+            "id": "let-lp1-7",
+            "t": "Bernardim Ribeiro e a novela sentimental",
+            "d": "Menina e moça mistura novela de cavalaria, pastoral e confissão feminina, num tom de saudade que marcou a prosa portuguesa.",
+            "onde": "Saraiva e Lopes, trecho sobre Bernardim Ribeiro",
+            "fazer": "Leia o primeiro capítulo e anote as palavras de tristeza e de solidão. Conte quantas vezes a narradora fala de si e quantas narra ações de outros.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Saudades: história de menina e moça",
+                "a": "Bernardim Ribeiro",
+                "url": "https://www.gutenberg.org/ebooks/27725",
+                "nota": "Edição no Projeto Gutenberg."
+              }
+            ]
+          },
+          {
+            "id": "let-lp1-8",
+            "t": "Padre Antônio Vieira",
+            "d": "Vieira faz do sermão arma política e teológica, entre Lisboa, Bahia e Maranhão. A crítica discute se a categoria 'barroco' ajuda a ler textos que seguiam uma retórica própria do século XVII.",
+            "onde": "Saraiva e Lopes, capítulo sobre Vieira; Hansen, artigo desta etapa",
+            "fazer": "No Sermão da Sexagésima, liste as cinco causas que Vieira examina para a palavra não dar fruto. Para cada uma, diga se ela critica os pregadores rivais ou o próprio ofício.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Sermão da Sexagésima",
+                "a": "Padre Antônio Vieira",
+                "ano": 1655,
+                "url": "https://pt.wikisource.org/wiki/Sermões_do_padre_Antonio_Vieira/Sermão_da_Sexagesima",
+                "nota": "Texto integral no Wikisource."
+              },
+              {
+                "tipo": "aula",
+                "t": "Na Íntegra: Padre Antônio Vieira, os jesuítas",
+                "a": "Alcir Pécora (Univesp)",
+                "url": "https://www.youtube.com/watch?v=iV7KUhNmCrM",
+                "nota": "Entrevista gravada em 2010 sobre a obra e o pensamento de Vieira."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Barroco, neobarroco e outras ruínas",
+                "a": "João Adolfo Hansen",
+                "ano": 2001,
+                "url": "https://doi.org/10.11606/issn.2447-8997.teresa.2001.116560",
+                "nota": "Defende ler as letras do século XVII pelos códigos retóricos da época, sem a noção de 'barroco'."
+              }
+            ]
+          },
+          {
+            "id": "let-lp1-9",
+            "t": "Arcádia e Bocage",
+            "d": "No século XVIII, as arcádias pregam a imitação clássica contra os excessos seiscentistas. Bocage cumpre a regra e a rompe, do soneto confessional à sátira.",
+            "onde": "Saraiva e Lopes, trecho sobre Bocage; Moisés, capítulo do Arcadismo",
+            "fazer": "Escolha um soneto e uma sátira da edição do Gutenberg. Compare métrica, vocabulário e o lugar do 'eu' em cada um, e diga qual dos dois ainda segue a regra árcade.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Poesias eróticas, burlescas e satíricas",
+                "a": "Manuel Maria Barbosa du Bocage",
+                "url": "https://www.gutenberg.org/ebooks/58689",
+                "nota": "Edição no Projeto Gutenberg. Inclui poemas obscenos."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0280",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0283",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/tl.html",
+          "https://www.mmll.cam.ac.uk/portuguese-papers"
+        ],
+        "fontes": [
+          {
+            "t": "História da literatura portuguesa",
+            "a": "António José Saraiva e Óscar Lopes",
+            "tipo": "livro",
+            "isbn": "9789720301703",
+            "nota": "Porto Editora, 17ª edição. A história de referência, com leitura social da literatura."
+          },
+          {
+            "t": "A literatura portuguesa",
+            "a": "Massaud Moisés",
+            "tipo": "livro",
+            "isbn": "9788531602313",
+            "nota": "Cultrix. Manual brasileiro organizado por períodos, muito usado nas faculdades."
+          },
+          {
+            "t": "A lírica trovadoresca",
+            "a": "Segismundo Spina",
+            "tipo": "livro",
+            "isbn": "9788531400216",
+            "nota": "Edusp. Antologia comentada, com introdução ao gênero."
+          },
+          {
+            "t": "Cantigas Medievais Galego-Portuguesas",
+            "a": "Graça Videira Lopes, Manuel Pedro Ferreira e outros (FCSH-NOVA)",
+            "tipo": "site",
+            "url": "https://cantigas.fcsh.unl.pt/",
+            "livre": true,
+            "nota": "Base com todas as cantigas profanas, manuscritos, notas e música."
+          },
+          {
+            "t": "Os Lusíadas",
+            "a": "Luís de Camões",
+            "tipo": "texto",
+            "url": "https://www.gutenberg.org/ebooks/3333",
+            "livre": true,
+            "nota": "Texto integral no Projeto Gutenberg."
+          }
+        ]
+      },
+      {
+        "id": "let-lp2",
+        "titulo": "Literatura portuguesa: do Romantismo ao presente",
+        "resumo": "De Garrett a Saramago, com Pessoa no centro e o fim do império como tema da prosa recente.",
+        "passos": [
+          {
+            "id": "let-lp2-1",
+            "t": "Garrett e as Viagens",
+            "d": "Viagens na minha terra mistura crônica de viagem, digressão e novela sentimental. O livro discute o Portugal liberal enquanto brinca com a forma do romance.",
+            "onde": "Saraiva e Lopes, capítulo sobre Garrett",
+            "fazer": "Marque no capítulo inicial três momentos em que o narrador fala diretamente com o leitor. Diga o que cada interrupção faz com a viagem e compare com o narrador das Memórias póstumas de Brás Cubas.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Viagens na minha terra",
+                "a": "Almeida Garrett",
+                "ano": 1846,
+                "url": "https://www.gutenberg.org/ebooks/24401",
+                "nota": "Texto integral no Projeto Gutenberg."
+              },
+              {
+                "tipo": "aula",
+                "t": "Literatura: Viagens na minha terra",
+                "a": "Francisco Maciel Silveira (Univesp)",
+                "url": "https://www.youtube.com/watch?v=32qUpbkJyb4",
+                "nota": "Entrevista com o professor de literatura portuguesa da USP."
+              }
+            ]
+          },
+          {
+            "id": "let-lp2-2",
+            "t": "Camilo e a paixão",
+            "d": "Amor de perdição conta um amor proibido em ritmo de melodrama, com um narrador que diz ter documentos de família.",
+            "onde": "Saraiva e Lopes, capítulo sobre Camilo Castelo Branco",
+            "fazer": "Marque as passagens em que o narrador alega usar documentos ou cartas reais. Explique que efeito isso produz e por que o romance não perde o tom melodramático por causa delas.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Amor de perdição",
+                "a": "Camilo Castelo Branco",
+                "ano": 1862,
+                "url": "https://www.gutenberg.org/ebooks/16425",
+                "nota": "Texto integral no Projeto Gutenberg."
+              }
+            ]
+          },
+          {
+            "id": "let-lp2-3",
+            "t": "A Geração de 70 e Eça de Queirós",
+            "d": "Antero e Eça querem trazer Portugal à Europa das ideias, contra o Romantismo tardio. Eça transforma o projeto em romances de observação. Machado de Assis leu esses romances com atenção e com reservas.",
+            "onde": "Saraiva e Lopes, capítulos sobre a Geração de 70 e sobre Eça",
+            "fazer": "Leia Bom-senso e bom-gosto e anote os três ataques de Antero a Castilho. Depois escolha um capítulo de Os Maias e mostre uma cena em que a ironia do narrador faz a crítica que Antero fazia em panfleto.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Bom-senso e bom-gosto",
+                "a": "Antero de Quental",
+                "ano": 1865,
+                "url": "https://www.gutenberg.org/ebooks/30070",
+                "nota": "Carta que abriu a Questão Coimbrã."
+              },
+              {
+                "tipo": "texto",
+                "t": "Os Maias",
+                "a": "Eça de Queirós",
+                "ano": 1888,
+                "url": "https://www.gutenberg.org/ebooks/40409",
+                "nota": "Texto integral no Projeto Gutenberg."
+              },
+              {
+                "tipo": "aula",
+                "t": "Diálogos de Machado de Assis e Eça de Queirós",
+                "a": "Gisele Frighetto (Univesp)",
+                "url": "https://www.youtube.com/watch?v=AiGfWZrwrSE",
+                "nota": "Videoaula da disciplina Estudos de Literatura em Língua Portuguesa."
+              }
+            ]
+          },
+          {
+            "id": "let-lp2-4",
+            "t": "Cesário Verde e Camilo Pessanha",
+            "d": "Cesário põe Lisboa, comércio e trabalho na poesia. Pessanha, simbolista, faz do verso música e fragmento. Os dois abrem caminho para o Modernismo.",
+            "onde": "Saraiva e Lopes, trechos sobre Cesário Verde e sobre Pessanha",
+            "fazer": "Leia 'O sentimento dum ocidental' e faça um mapa do percurso do poeta pela cidade, com a hora de cada parte. Depois escolha um poema de Clepsydra e mostre como ele dispensa esse tipo de percurso.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "O livro de Cesário Verde",
+                "a": "Cesário Verde",
+                "url": "https://www.gutenberg.org/ebooks/8698",
+                "nota": "Edição póstuma organizada por Silva Pinto."
+              },
+              {
+                "tipo": "texto",
+                "t": "Clepsydra",
+                "a": "Camilo Pessanha",
+                "ano": 1920,
+                "url": "https://www.gutenberg.org/ebooks/22330",
+                "nota": "Primeira edição, de 1920."
+              }
+            ]
+          },
+          {
+            "id": "let-lp2-5",
+            "t": "Sá-Carneiro e Florbela",
+            "d": "A geração de Orpheu leva ao extremo a crise do sujeito. Sá-Carneiro escreve o duplo e o desdobramento. Florbela faz do soneto um lugar de desejo feminino.",
+            "onde": "Saraiva e Lopes, trechos sobre o Orpheu e sobre Florbela Espanca",
+            "fazer": "Leia A confissão de Lúcio até o fim e explique em cinco linhas o papel de Marta entre o narrador e Ricardo. Depois escolha um soneto de Florbela e mostre onde o 'eu' feminino quebra a convenção amorosa.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "A confissão de Lúcio",
+                "a": "Mário de Sá-Carneiro",
+                "ano": 1914,
+                "url": "https://www.gutenberg.org/ebooks/68807",
+                "nota": "Novela de 1914 no Projeto Gutenberg."
+              },
+              {
+                "tipo": "texto",
+                "t": "Livro de Sóror Saudade",
+                "a": "Florbela Espanca",
+                "ano": 1923,
+                "url": "https://www.gutenberg.org/ebooks/68691",
+                "nota": "Livro de sonetos de 1923."
+              }
+            ]
+          },
+          {
+            "id": "let-lp2-6",
+            "t": "Fernando Pessoa",
+            "d": "Pessoa escreveu como Caeiro, Reis, Campos, Bernardo Soares e ele mesmo, cada um com estilo e visão de mundo. O Livro do desassossego nunca teve forma final, e cada edição monta uma versão diferente.",
+            "onde": "Arquivo LdoD, apresentação e comparação de edições; Saraiva e Lopes, capítulo sobre Pessoa",
+            "fazer": "Leia 'Tabacaria' e escolha um fragmento do Livro do desassossego sobre a cidade. Compare a voz dos dois textos em vocabulário, ritmo e relação com o mundo. No LdoD, veja como dois editores ordenaram o mesmo fragmento.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Tabacaria",
+                "a": "Álvaro de Campos (Fernando Pessoa)",
+                "url": "http://arquivopessoa.net/textos/163",
+                "nota": "Texto no Arquivo Pessoa, com fac-símile."
+              },
+              {
+                "tipo": "aula",
+                "t": "Literatura Fundamental 50: Mensagem",
+                "a": "Paola Poma (Univesp)",
+                "url": "https://www.youtube.com/watch?v=kxEjhpzQz7s",
+                "nota": "Sobre os heterônimos e a Mensagem, único livro de Pessoa em português publicado em vida."
+              }
+            ]
+          },
+          {
+            "id": "let-lp2-7",
+            "t": "Sophia e a poesia sob a ditadura",
+            "d": "Sophia de Mello Breyner Andresen escreve uma poesia de mar e de luz, e também poemas de intervenção sobre a ditadura e o 25 de Abril.",
+            "onde": "Sophia, Coral e outros poemas, seleção da edição",
+            "fazer": "Escolha dois poemas de Sophia, um sobre o mar e outro político. Mostre que imagens reaparecem nos dois e discuta se faz sentido separar as duas faces da obra."
+          },
+          {
+            "id": "let-lp2-8",
+            "t": "Novas cartas portuguesas",
+            "d": "Três escritoras retomaram em 1972 as Cartas portuguesas atribuídas a Mariana Alcoforado e escreveram um livro coletivo que questiona a opressão das mulheres. O livro foi apreendido e as autoras processadas pelo regime.",
+            "onde": "Barreno, Horta e Velho da Costa, Novas cartas portuguesas, primeira carta e textos de abertura",
+            "fazer": "Escolha três textos do livro em gêneros diferentes, como carta, poema e ensaio. Para cada um, diga qual autora você acha que o escreveu e por quê, e depois explique por que as autoras não assinaram os textos.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Novas cartas portuguesas: do feminismo à literatura, da literatura ao feminismo",
+                "a": "Finger do Prado",
+                "ano": 2024,
+                "url": "https://doi.org/10.29281/rd.v12i23.13815",
+                "nota": "Lê o livro pela crítica feminista e trata de sua importância para os feminismos portugueses."
+              }
+            ]
+          },
+          {
+            "id": "let-lp2-9",
+            "t": "Saramago e a história",
+            "d": "Memorial do convento conta a construção de Mafra pelo lado dos trabalhadores e de um casal popular, com uma pontuação que imita a fala. O narrador comenta a história e toma o partido dos trabalhadores.",
+            "onde": "Saramago, Memorial do convento",
+            "fazer": "Escolha uma página com diálogo e reescreva-a com travessões e aspas. Compare as duas versões e diga o que se perde em ritmo e em ambiguidade de vozes.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Literatura Fundamental 58: Memorial do convento",
+                "a": "José Horácio Costa (Univesp)",
+                "url": "https://www.youtube.com/watch?v=SDyZhqYT-1k",
+                "nota": "Entrevista sobre o romance."
+              }
+            ]
+          },
+          {
+            "id": "let-lp2-10",
+            "t": "A guerra colonial e o fim do império",
+            "d": "Lobo Antunes narra a guerra em Angola como trauma, num monólogo para uma mulher num bar. Isabela Figueiredo, filha de colono em Moçambique, conta o fim do império pela memória da família, sem desculpar o pai.",
+            "onde": "Lobo Antunes, Os cus de Judas; Figueiredo, Caderno de memórias coloniais",
+            "fazer": "Compare como os dois livros representam africanos: quem fala, quem tem nome, quem só é descrito. Use cinco passagens de cada. Para o lado africano, veja o tópico 'Literaturas africanas de língua portuguesa' desta trilha.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Memórias (pós)coloniais em dois atos: diálogos e distopias entre pais e filhos em Caderno de memórias coloniais",
+                "a": "Vanessa Massoni da Rocha",
+                "ano": 2022,
+                "url": "https://doi.org/10.1590/1517-106x/202224114",
+                "nota": "Lê o livro como confronto entre o pai colonialista e a filha."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0380",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0383",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/tl.html",
+          "https://www.mmll.cam.ac.uk/portuguese-papers"
+        ],
+        "fontes": [
+          {
+            "t": "História da literatura portuguesa",
+            "a": "António José Saraiva e Óscar Lopes",
+            "tipo": "livro",
+            "isbn": "9789720301703",
+            "nota": "Porto Editora, 17ª edição. Vai até o século XX."
+          },
+          {
+            "t": "Arquivo LdoD: Livro do desassossego",
+            "a": "Manuel Portela (coord., Universidade de Coimbra)",
+            "tipo": "site",
+            "url": "https://ldod.uc.pt/",
+            "livre": true,
+            "nota": "Fac-símiles, transcrições e quatro edições críticas lado a lado."
+          },
+          {
+            "t": "Coral e outros poemas",
+            "a": "Sophia de Mello Breyner Andresen",
+            "tipo": "livro",
+            "isbn": "9788535930795",
+            "nota": "Companhia das Letras, 2018. Antologia brasileira."
+          },
+          {
+            "t": "Novas cartas portuguesas",
+            "a": "Maria Isabel Barreno, Maria Teresa Horta e Maria Velho da Costa",
+            "tipo": "livro",
+            "isbn": "9786556925714",
+            "nota": "Todavia, 2024."
+          },
+          {
+            "t": "Memorial do convento",
+            "a": "José Saramago",
+            "tipo": "livro",
+            "isbn": "9788535930412",
+            "nota": "Companhia das Letras."
+          },
+          {
+            "t": "Os cus de Judas",
+            "a": "António Lobo Antunes",
+            "tipo": "livro",
+            "isbn": "9788556520111",
+            "nota": "Alfaguara."
+          },
+          {
+            "t": "Caderno de memórias coloniais",
+            "a": "Isabela Figueiredo",
+            "tipo": "livro",
+            "isbn": "9788593828942",
+            "nota": "Todavia, 2018."
+          }
+        ]
+      },
+      {
+        "id": "let-lb1",
+        "titulo": "Literatura brasileira: da colônia ao Romantismo",
+        "resumo": "Cartas, sermões, sátiras, epopeias e os primeiros romances, e a discussão sobre quando começa uma literatura brasileira.",
+        "passos": [
+          {
+            "id": "let-lb1-1",
+            "t": "Quando começa a literatura brasileira",
+            "d": "Candido conta a formação de um sistema de autores, obras e público, que se completa no Romantismo. Haroldo de Campos responde que Gregório de Matos e Vieira já fazem uma literatura plena, e que a escolha de Candido deixou o barroco de fora.",
+            "onde": "Candido, Formação da literatura brasileira, introdução; Campos, O sequestro do barroco",
+            "fazer": "Escreva em dez linhas a definição de 'sistema literário' de Candido e, em outras dez, a objeção de Haroldo. Depois diga em que lugar cada um poria Gregório de Matos numa linha do tempo.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "As oposições modernistas",
+                "a": "Alcir Pécora",
+                "ano": 2023,
+                "url": "https://revistapesquisa.fapesp.br/wp-content/uploads/2023/01/096_resenha-Cem-anos_323.pdf",
+                "nota": "Resenha na revista Pesquisa FAPESP, de 2023, que resume a disputa entre Candido e Haroldo e toma posição própria."
+              }
+            ]
+          },
+          {
+            "id": "let-lb1-2",
+            "t": "A carta de Caminha",
+            "d": "A carta a D. Manuel é relato de viagem e documento de Estado, e foi chamada de 'certidão de nascimento' do Brasil. Lê-la como literatura exige perguntar para quem e para que foi escrita.",
+            "onde": "Bosi, História concisa, parte I, 'A condição colonial'",
+            "fazer": "Liste os trechos em que Caminha descreve os indígenas e classifique cada um como descrição física, juízo moral ou interesse da Coroa. Diga qual dos três domina e o que isso indica sobre o leitor visado.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Carta a El Rei D. Manuel",
+                "a": "Pero Vaz de Caminha",
+                "ano": 1500,
+                "url": "https://pt.wikisource.org/wiki/Carta_a_El_Rei_D._Manuel_(ortografia_atualizada)",
+                "nota": "Texto em ortografia atualizada no Wikisource."
+              },
+              {
+                "tipo": "aula",
+                "t": "Notícias do Brasil: de Pero Vaz de Caminha a Macunaíma",
+                "a": "Marise Soares Hansen (Univesp)",
+                "url": "https://www.youtube.com/watch?v=DWp1DNqqSTQ",
+                "nota": "Questiona a ideia de 'certidão de batismo' e compara a carta com a paródia de Mário de Andrade em Macunaíma."
+              }
+            ]
+          },
+          {
+            "id": "let-lb1-3",
+            "t": "Jesuítas: catequese e escrita",
+            "d": "Nóbrega e Anchieta escreveram cartas, diálogos, autos e poemas para converter e para relatar a conversão. Bosi lê Anchieta como escritor dividido entre duas culturas.",
+            "onde": "Bosi, Dialética da colonização, capítulo sobre Anchieta",
+            "fazer": "Assista à aula de Pécora sobre o Diálogo da conversão do gentio e resuma os papéis dos dois interlocutores. Depois anote que pergunta sobre os indígenas o diálogo levanta e qual resposta ele dá.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Literatura: Diálogo sobre a conversão do gentio",
+                "a": "Alcir Pécora (Univesp)",
+                "url": "https://www.youtube.com/watch?v=3a_BWbHGCeo",
+                "nota": "Sobre o diálogo de Manuel da Nóbrega, escrito entre 1556 e 1557."
+              }
+            ]
+          },
+          {
+            "id": "let-lb1-4",
+            "t": "Gregório de Matos",
+            "d": "A sátira atribuída a Gregório ataca governadores, clérigos e mestiços da Bahia do século XVII, e a lírica religiosa e amorosa joga com o conceito. Muito do corpus é de autoria incerta e circulou em códices copiados à mão.",
+            "onde": "Bosi, História concisa, parte sobre o barroco; Campos, O sequestro do barroco; artigo de Hansen indicado no tópico 'Literatura portuguesa: dos trovadores ao Arcadismo'",
+            "fazer": "Escolha um soneto religioso e um poema satírico na edição da Brasiliana. Para cada um, marque uma antítese e um jogo de palavras e diga a quem o poema se dirige.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Obras poéticas de Gregório de Mattos Guerra",
+                "a": "Gregório de Matos",
+                "url": "https://digital.bbm.usp.br/handle/bbm/3884",
+                "nota": "Edição antiga na Brasiliana Guita e José Mindlin (USP)."
+              }
+            ]
+          },
+          {
+            "id": "let-lb1-5",
+            "t": "Arcadismo e épica",
+            "d": "No século XVIII, poetas de Minas escrevem pastorais e epopeias à maneira árcade. O Uraguai narra a guerra contra as missões guaranis e Marília de Dirceu é a lírica mais lida do período.",
+            "onde": "Candido, Formação da literatura brasileira, capítulos sobre o Arcadismo",
+            "fazer": "Escolha em O Uraguai um episódio em que portugueses e indígenas falam diretamente. Compare as falas dos dois lados, diga de que lado o poema está e que trechos complicam essa resposta.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "O Uraguay",
+                "a": "Basílio da Gama",
+                "ano": 1769,
+                "url": "https://digital.bbm.usp.br/handle/bbm/3881",
+                "nota": "Edição de 1855 na Brasiliana Guita e José Mindlin (USP)."
+              },
+              {
+                "tipo": "texto",
+                "t": "Marília de Dirceu, tomo primeiro",
+                "a": "Tomás Antônio Gonzaga",
+                "url": "https://digital.bbm.usp.br/handle/bbm/4726",
+                "nota": "Edição antiga na Brasiliana Guita e José Mindlin (USP)."
+              }
+            ]
+          },
+          {
+            "id": "let-lb1-6",
+            "t": "Indianismo",
+            "d": "Gonçalves Dias e Alencar fazem do indígena um herói nacional, mas o herói morre ou se submete. Bosi lê Iracema como mito sacrificial que celebra a união com o colonizador.",
+            "onde": "Bosi, Dialética da colonização, capítulo sobre o indianismo de Alencar; Candido, Formação, parte sobre o Romantismo",
+            "fazer": "Leia 'I-Juca-Pirama' e os capítulos finais de Iracema. Em cada texto, diga quem fala pelo indígena, o que ele ganha e o que perde no fim, e compare com a tese de Bosi.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Iracema",
+                "a": "José de Alencar",
+                "ano": 1865,
+                "url": "https://www.gutenberg.org/ebooks/67740",
+                "nota": "Texto integral no Projeto Gutenberg."
+              },
+              {
+                "tipo": "texto",
+                "t": "Primeiros cantos",
+                "a": "Gonçalves Dias",
+                "ano": 1846,
+                "url": "https://digital.bbm.usp.br/handle/bbm/4135",
+                "nota": "Primeira edição, datada de 1846, na Brasiliana Guita e José Mindlin (USP)."
+              },
+              {
+                "tipo": "aula",
+                "t": "Pátria, terra ou nação? A contribuição do Romantismo",
+                "a": "Marise Soares Hansen (Univesp)",
+                "url": "https://www.youtube.com/watch?v=SCt4OZceG-U",
+                "nota": "Compara o relato de Staden com o poema de Gonçalves Dias."
+              }
+            ]
+          },
+          {
+            "id": "let-lb1-7",
+            "t": "Álvares de Azevedo",
+            "d": "A Lira dos vinte anos tem uma parte de devaneio sentimental e outra irônica e prosaica. O poeta morreu aos 20 anos e virou mito da geração ultrarromântica.",
+            "onde": "Bosi, História concisa, parte sobre o Romantismo; edição da Lira no Wikisource",
+            "fazer": "Escolha um poema da primeira parte e um da segunda. Compare vocabulário, assunto e o modo como o 'eu' fala de si, e diga se a segunda parte zomba da primeira.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Lira dos vinte anos",
+                "a": "Álvares de Azevedo",
+                "ano": 1853,
+                "url": "https://pt.wikisource.org/wiki/Lira_dos_Vinte_Anos",
+                "nota": "Texto no Wikisource, dividido em partes."
+              }
+            ]
+          },
+          {
+            "id": "let-lb1-8",
+            "t": "Memórias de um sargento de milícias",
+            "d": "O romance de Manuel Antônio de Almeida narra o Rio do tempo do rei pelo lado de pequenos funcionários e agregados. Candido o leu como romance da malandragem, que oscila entre ordem e desordem.",
+            "onde": "Candido, 'Dialética da malandragem' (comp do tópico 'Teoria literária e análise de textos'); Bosi, História concisa, parte sobre o Romantismo",
+            "fazer": "Faça uma tabela com dez personagens e marque se cada um está do lado da ordem, da desordem ou dos dois. Compare o resultado com a hipótese de Candido.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Memórias de um sargento de milícias",
+                "a": "Manuel Antônio de Almeida",
+                "url": "https://digital.bbm.usp.br/handle/bbm/5021",
+                "nota": "Edição de 1862, em dois tomos, na Brasiliana Guita e José Mindlin (USP)."
+              }
+            ]
+          },
+          {
+            "id": "let-lb1-9",
+            "t": "Maria Firmina dos Reis",
+            "d": "Úrsula, de 1859, é considerado o primeiro romance publicado por uma mulher negra no Brasil, e dá voz a personagens escravizados. Ficou mais de um século fora das histórias literárias.",
+            "onde": "Reis, Úrsula, cap. IX, 'A preta Susana'; Krachenski, artigo desta etapa",
+            "fazer": "Leia o cap. IX e anote o que Susana conta de sua vida antes e depois da escravidão. Diga o que a fala dela muda no ponto de vista do romance e compare com o modo como um romance de Alencar trata personagens escravizados.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Úrsula",
+                "a": "Maria Firmina dos Reis",
+                "ano": 1859,
+                "url": "https://pt.wikisource.org/wiki/Úrsula",
+                "nota": "Texto integral no Wikisource."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Escravidão e subjetividade: notas sobre o romance Úrsula, de Maria Firmina dos Reis",
+                "a": "Naiara Krachenski",
+                "ano": 2018,
+                "url": "https://doi.org/10.58943/irl.vi46.10221",
+                "nota": "Discute a novidade do romance a partir da biografia da autora e examina o tratamento dos personagens negros e da escravidão."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Maria Firmina dos Reis, precursora da negritude",
+                "a": "Eduardo de Assis Duarte",
+                "url": "https://www.youtube.com/watch?v=biaIcjtP9Tw",
+                "nota": "Palestra de 2018 do pesquisador da UFMG."
+              }
+            ]
+          },
+          {
+            "id": "let-lb1-10",
+            "t": "Castro Alves e Luiz Gama",
+            "d": "Castro Alves faz da escravidão assunto da poesia condoreira, em nome dos escravizados. Luiz Gama, que foi escravizado, escreve sátira em primeira pessoa e atua como advogado de libertação.",
+            "onde": "Bosi, História concisa, parte sobre o Romantismo; entrevista com Ligia Fonseca Ferreira nesta etapa",
+            "fazer": "Leia 'O navio negreiro' e um poema das Primeiras trovas burlescas. Compare quem fala, de onde fala e a quem se dirige em cada um, e diga como isso muda o efeito político do poema.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "O navio negreiro",
+                "a": "Castro Alves",
+                "url": "https://pt.wikisource.org/wiki/O_Navio_Negreiro",
+                "nota": "Texto no Wikisource."
+              },
+              {
+                "tipo": "texto",
+                "t": "Primeiras trovas burlescas de Getulino",
+                "a": "Luiz Gama",
+                "url": "https://digital.bbm.usp.br/handle/bbm/4270",
+                "nota": "Edição antiga na Brasiliana Guita e José Mindlin (USP)."
+              },
+              {
+                "tipo": "aula",
+                "t": "Literatura Fundamental 62: Luiz Gama",
+                "a": "Ligia Fonseca Ferreira (Univesp)",
+                "url": "https://www.youtube.com/watch?v=WqSuNcU2jdA",
+                "nota": "Sobre a trajetória e a obra de Luiz Gama."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0200",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0201",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/tl.html",
+          "https://revistapesquisa.fapesp.br/wp-content/uploads/2023/01/096_resenha-Cem-anos_323.pdf"
+        ],
+        "fontes": [
+          {
+            "t": "História concisa da literatura brasileira",
+            "a": "Alfredo Bosi",
+            "tipo": "livro",
+            "isbn": "9788531601897",
+            "nota": "Cultrix. Oito partes, da condição colonial às tendências contemporâneas. Manual de referência."
+          },
+          {
+            "t": "Formação da literatura brasileira",
+            "a": "Antonio Candido",
+            "tipo": "livro",
+            "isbn": "9786556924014",
+            "nota": "Todavia, 2023. Cobre Arcadismo e Romantismo e propõe a ideia de sistema literário."
+          },
+          {
+            "t": "O sequestro do barroco na formação da literatura brasileira: o caso Gregório de Matos",
+            "a": "Haroldo de Campos",
+            "tipo": "livro",
+            "isbn": "9788573213386",
+            "nota": "Iluminuras. A resposta a Candido."
+          },
+          {
+            "t": "Dialética da colonização",
+            "a": "Alfredo Bosi",
+            "tipo": "livro",
+            "isbn": "9788571642768",
+            "nota": "Companhia das Letras, 1992. Ensaios sobre Anchieta, Vieira, Antonil e Alencar, entre outros."
+          },
+          {
+            "t": "Úrsula",
+            "a": "Maria Firmina dos Reis",
+            "tipo": "livro",
+            "isbn": "9786587746456",
+            "nota": "Malê, 2022. Também no Wikisource (etapa 9)."
+          },
+          {
+            "t": "Biblioteca Digital Brasiliana Guita e José Mindlin",
+            "a": "USP",
+            "tipo": "site",
+            "url": "https://digital.bbm.usp.br/",
+            "livre": true,
+            "nota": "Primeiras edições digitalizadas de boa parte dos livros deste tópico."
+          }
+        ]
+      },
+      {
+        "id": "let-lb2",
+        "titulo": "Literatura brasileira: de Machado de Assis a Lima Barreto",
+        "resumo": "Machado no centro, com naturalismo, poesia do fim do século, Euclides e os escritores negros e mulheres que a história literária deixou à margem.",
+        "passos": [
+          {
+            "id": "let-lb2-1",
+            "t": "Instinto de nacionalidade",
+            "d": "Em 1873 Machado pede que o escritor seja do seu tempo e do seu país mesmo tratando de assuntos remotos. O ensaio responde ao nacionalismo de cor local do Romantismo.",
+            "onde": "Machado de Assis, 'Instinto de nacionalidade'; Candido, Vários escritos, 'Esquema de Machado de Assis'",
+            "fazer": "Resuma o ensaio em cinco teses numeradas. Para cada uma, ache um romance ou poema dos tópicos anteriores que a confirme ou a contrarie.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Literatura brasileira: instinto de nacionalidade",
+                "a": "Machado de Assis",
+                "ano": 1873,
+                "url": "https://pt.wikisource.org/wiki/Critica_(Machado_de_Assis,_1910)/Literatura_Brasileira_-_Instinto_de_Nacionalidade",
+                "nota": "Texto no Wikisource, na coletânea Crítica de 1910."
+              }
+            ]
+          },
+          {
+            "id": "let-lb2-2",
+            "t": "Memórias póstumas de Brás Cubas",
+            "d": "Um defunto narra a própria vida com ironia, digressões e capítulos minúsculos. Schwarz lê a volubilidade do narrador como forma da classe dominante brasileira, que mistura ideias liberais e escravidão.",
+            "onde": "Schwarz, Um mestre na periferia do capitalismo",
+            "fazer": "Escolha cinco capítulos curtos e descreva o que cada um faz com o leitor: provoca, engana, adia ou confessa. Depois escreva um parágrafo dizendo se a leitura de Schwarz explica esses gestos.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Memórias póstumas de Brás Cubas",
+                "a": "Machado de Assis",
+                "ano": 1881,
+                "url": "https://www.gutenberg.org/ebooks/54829",
+                "nota": "Texto integral no Projeto Gutenberg."
+              },
+              {
+                "tipo": "aula",
+                "t": "Um intérprete do Brasil",
+                "a": "Marise Soares Hansen (Univesp)",
+                "url": "https://www.youtube.com/watch?v=Ud5KO6ZjMcI",
+                "nota": "Mostra como Machado trata questões universais sem deixar de retratar a sociedade brasileira."
+              }
+            ]
+          },
+          {
+            "id": "let-lb2-3",
+            "t": "Os contos",
+            "d": "Os contos de Machado vão da anedota filosófica ao estudo de crueldade. Contos sobre a escravidão alimentam o debate sobre a posição política do autor.",
+            "onde": "Candido, Vários escritos, 'Esquema de Machado de Assis'; Silva e Ricieri, artigo desta etapa",
+            "fazer": "Leia 'O alienista' e 'Teoria do medalhão' em Papéis avulsos. Para cada conto, diga que instituição é satirizada e quem tem poder sobre quem, em cinco linhas.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Papéis avulsos",
+                "a": "Machado de Assis",
+                "ano": 1882,
+                "url": "https://www.gutenberg.org/ebooks/57001",
+                "nota": "Inclui 'O alienista', 'Teoria do medalhão' e 'O espelho'."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Machado de Assis e a escravidão: marcas do cativeiro nos contos 'O caso da vara' e 'Pai contra mãe'",
+                "a": "Renata Lopes da Silva e Francine Fernandes Weiss Ricieri",
+                "ano": 2021,
+                "url": "https://doi.org/10.1590/1983-682120211412",
+                "nota": "Discute a tese de que Machado se absteve politicamente diante da escravidão."
+              },
+              {
+                "tipo": "aula",
+                "t": "A um bruxo, com amor: contos de Machado de Assis",
+                "a": "José Miguel Wisnik (Atelier Paulista)",
+                "url": "https://www.youtube.com/watch?v=SVm5sn0IbwY",
+                "nota": "Aula inaugural de um curso sobre os contos."
+              }
+            ]
+          },
+          {
+            "id": "let-lb2-4",
+            "t": "Dom Casmurro e o caso Capitu",
+            "d": "Por décadas o romance foi lido como história de adultério. Helen Caldwell propôs em 1960 que o narrador Bento é quem precisa ser julgado, e a crítica depois leu o livro como retrato do ciúme e do poder de um proprietário.",
+            "onde": "Caldwell, O Otelo brasileiro de Machado de Assis",
+            "fazer": "Monte duas colunas: as provas que Bento apresenta contra Capitu e o que, em cada caso, só ele viu ou interpretou. Conclua dizendo o que o romance permite afirmar com certeza.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Dom Casmurro",
+                "a": "Machado de Assis",
+                "ano": 1899,
+                "url": "https://www.gutenberg.org/ebooks/55752",
+                "nota": "Texto integral no Projeto Gutenberg."
+              },
+              {
+                "tipo": "aula",
+                "t": "Ser vista, ver, escrever",
+                "a": "Marise Soares Hansen (Univesp)",
+                "url": "https://www.youtube.com/watch?v=pRreOHVk8ng",
+                "nota": "Percorre textos do século XIX até a figura de Capitu."
+              }
+            ]
+          },
+          {
+            "id": "let-lb2-5",
+            "t": "O cortiço e o Naturalismo",
+            "d": "Aluísio Azevedo faz do cortiço um organismo, com personagens movidos por meio, raça e instinto, segundo as teorias da época. O romance também mostra a acumulação de capital do português João Romão.",
+            "onde": "Bosi, História concisa, parte sobre Realismo e Naturalismo",
+            "fazer": "Leia a abertura do capítulo III, o despertar do cortiço. Sublinhe as comparações com animais e plantas e discuta o que elas dizem sobre como o narrador vê os moradores.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "O cortiço",
+                "a": "Aluísio Azevedo",
+                "ano": 1890,
+                "url": "https://www.gutenberg.org/ebooks/69187",
+                "nota": "Texto integral no Projeto Gutenberg."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Literatura: O cortiço",
+                "a": "Laura Camilo dos Santos Cruz (Univesp)",
+                "url": "https://www.youtube.com/watch?v=4UZCbQmceVg",
+                "nota": "Entrevista sobre o romance com a pesquisadora da USP."
+              }
+            ]
+          },
+          {
+            "id": "let-lb2-6",
+            "t": "Júlia Lopes de Almeida",
+            "d": "Foi uma das escritoras mais publicadas do seu tempo e ficou décadas fora das histórias da literatura. A falência acompanha a ruína de um comerciante do café e a vida das mulheres da casa.",
+            "onde": "Muzart e Galindo, artigos desta etapa",
+            "fazer": "Leia os primeiros capítulos de A falência e liste o que cada personagem feminina pode e não pode decidir sobre dinheiro, casamento e saída de casa. Compare com Capitu.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "A falência",
+                "a": "Júlia Lopes de Almeida",
+                "ano": 1901,
+                "url": "https://www.gutenberg.org/ebooks/69229",
+                "nota": "Texto integral no Projeto Gutenberg."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Um romance emblemático de Júlia Lopes de Almeida: crise e queda de um sistema",
+                "a": "Zahidé Lupinacci Muzart",
+                "ano": 2015,
+                "url": "https://doi.org/10.15448/1983-4276.2014.2.21026",
+                "nota": "Apresenta a autora e analisa os personagens principais e o adultério de Camila."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Vozes femininas na literatura brasileira entresséculos (XIX-XX): Júlia Lopes de Almeida e A falência",
+                "a": "Marina Ambrozio Galindo",
+                "ano": 2021,
+                "url": "https://doi.org/10.11606/issn.2525-8133.opiniaes.2021.180072",
+                "nota": "Situa a autora na historiografia e analisa o romance."
+              }
+            ]
+          },
+          {
+            "id": "let-lb2-7",
+            "t": "Cruz e Sousa e o Simbolismo",
+            "d": "O Simbolismo busca a música, a sugestão e o branco. Cruz e Sousa, filho de escravizados, fez desse vocabulário uma poesia de angústia e de exclusão, e em 'Emparedado' fala do racismo que enfrentou.",
+            "onde": "Bosi, História concisa, parte sobre o Simbolismo; Carvalho, artigo desta etapa",
+            "fazer": "Leia 'Emparedado' e marque as imagens de cerco e de parede. Escreva um parágrafo ligando essas imagens ao que o texto diz sobre a condição do autor.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Emparedado",
+                "a": "Cruz e Sousa",
+                "ano": 1898,
+                "url": "https://pt.wikisource.org/wiki/Emparedado_(grafia_de_2008)",
+                "nota": "Prosa poética de Evocações, em grafia atualizada no Wikisource."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Três pretos tristes: André Rebouças, Cruz e Sousa e Lima Barreto",
+                "a": "Maria Alice Rezende de Carvalho",
+                "ano": 2017,
+                "url": "https://doi.org/10.1590/2237-101X0183401",
+                "nota": "Ensaio de sociologia histórica sobre a crítica à ordem burguesa nos três autores."
+              }
+            ]
+          },
+          {
+            "id": "let-lb2-8",
+            "t": "Augusto dos Anjos",
+            "d": "O único livro do poeta, Eu, de 1912, usa vocabulário científico, decomposição e sonetos de rima rica.",
+            "onde": "Bosi, História concisa, trecho sobre Augusto dos Anjos",
+            "fazer": "Escolha um soneto de Eu e faça a escansão de dois versos. Liste os termos científicos e diga o que eles fazem com o tom do poema.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Eu",
+                "a": "Augusto dos Anjos",
+                "ano": 1912,
+                "url": "https://digital.bbm.usp.br/handle/bbm/7656",
+                "nota": "Edição de 1920 (Poesias completas) na Brasiliana Guita e José Mindlin (USP)."
+              }
+            ]
+          },
+          {
+            "id": "let-lb2-9",
+            "t": "Os sertões",
+            "d": "Euclides da Cunha narra a guerra de Canudos em três partes, a terra, o homem e a luta, com a ciência racial da época e uma denúncia do massacre. O livro é ao mesmo tempo ciência, história e literatura.",
+            "onde": "Bosi, História concisa, parte sobre o Pré-Modernismo. Para o contexto, veja na trilha História o tópico 'Brasil República I: 1889 a 1945'",
+            "fazer": "Leia a nota preliminar e um capítulo de 'A luta'. Liste onde o narrador usa o vocabulário da ciência racial e onde acusa o Exército, e diga como os dois convivem no livro.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Os sertões",
+                "a": "Euclides da Cunha",
+                "ano": 1902,
+                "url": "https://digital.bbm.usp.br/handle/bbm/5351",
+                "nota": "Edição de 1905 na Brasiliana Guita e José Mindlin (USP)."
+              },
+              {
+                "tipo": "aula",
+                "t": "Literatura Fundamental 20: Os sertões",
+                "a": "Leopoldo Bernucci (Univesp)",
+                "url": "https://www.youtube.com/watch?v=SI97o38QfjY",
+                "nota": "Entrevista sobre Euclides e Canudos."
+              }
+            ]
+          },
+          {
+            "id": "let-lb2-10",
+            "t": "Lima Barreto",
+            "d": "Lima Barreto escreveu sobre subúrbio, racismo, burocracia e nacionalismo no Rio da Primeira República, e a crítica de seu tempo o tratou como desleixado. Policarpo Quaresma leva o patriotismo ao absurdo.",
+            "onde": "Bosi, História concisa, parte sobre o Pré-Modernismo; Carvalho, artigo da etapa 7",
+            "fazer": "Liste os três projetos de Policarpo, o linguístico, o agrícola e o político, e diga como cada um termina. Escreva um parágrafo sobre o que o romance diz do nacionalismo.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Triste fim de Policarpo Quaresma",
+                "a": "Lima Barreto",
+                "ano": 1915,
+                "url": "https://digital.bbm.usp.br/handle/bbm/4361",
+                "nota": "Primeira edição em livro, de 1915, na Brasiliana Guita e José Mindlin (USP)."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0300",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0301",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/tl.html",
+          "https://www.mmll.cam.ac.uk/portuguese-papers"
+        ],
+        "fontes": [
+          {
+            "t": "História concisa da literatura brasileira",
+            "a": "Alfredo Bosi",
+            "tipo": "livro",
+            "isbn": "9788531601897",
+            "nota": "Cultrix. Partes sobre Realismo, Simbolismo e Pré-Modernismo."
+          },
+          {
+            "t": "Ao vencedor as batatas",
+            "a": "Roberto Schwarz",
+            "tipo": "livro",
+            "isbn": "9788573261691",
+            "nota": "Duas Cidades/Editora 34. Abre com o ensaio 'As ideias fora do lugar'."
+          },
+          {
+            "t": "Um mestre na periferia do capitalismo: Machado de Assis",
+            "a": "Roberto Schwarz",
+            "tipo": "livro",
+            "isbn": "9788573261776",
+            "nota": "Duas Cidades/Editora 34. A leitura de Brás Cubas."
+          },
+          {
+            "t": "Vários escritos",
+            "a": "Antonio Candido",
+            "tipo": "livro",
+            "isbn": "9786556924854",
+            "nota": "Todavia. Inclui 'Esquema de Machado de Assis'."
+          },
+          {
+            "t": "O Otelo brasileiro de Machado de Assis",
+            "a": "Helen Caldwell",
+            "tipo": "livro",
+            "isbn": "9786555800289",
+            "nota": "Ateliê, 3ª edição, 2022. O estudo que reabriu o caso Capitu."
+          },
+          {
+            "t": "Memórias póstumas de Brás Cubas",
+            "a": "Machado de Assis",
+            "tipo": "texto",
+            "url": "https://www.gutenberg.org/ebooks/54829",
+            "livre": true,
+            "nota": "Texto integral no Projeto Gutenberg."
+          }
+        ]
+      },
+      {
+        "id": "let-lb3",
+        "titulo": "Modernismo e romance de 30",
+        "resumo": "De 1922 a 1945: a ruptura de linguagem dos anos 20, a virada social dos anos 30 e os poetas e romancistas que ficaram.",
+        "passos": [
+          {
+            "id": "let-lb3-1",
+            "t": "A Semana de 1922",
+            "d": "A Semana reuniu em São Paulo músicos, pintores e poetas contra o academicismo, no ano do centenário da Independência. Sua centralidade na história literária é discutida, pois havia renovação em outras cidades e antes de 1922.",
+            "onde": "Ajzenberg, artigo desta etapa; Lafetá, 1930: a crítica e o Modernismo, cap. 1",
+            "fazer": "Folheie o primeiro número da Klaxon na Brasiliana. Liste os alvos atacados e as referências estrangeiras citadas, e diga o que o grupo queria ser e contra quem.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Klaxon, mensário de arte moderna",
+                "ano": 1922,
+                "url": "https://digital.bbm.usp.br/handle/bbm/6863",
+                "nota": "Coleção da revista, de 1922 e 1923, digitalizada na Brasiliana Guita e José Mindlin (USP)."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A Semana de Arte Moderna de 1922",
+                "a": "Elza Ajzenberg",
+                "ano": 2022,
+                "url": "https://doi.org/10.5935/2317-6660.20220019",
+                "nota": "Texto do centenário sobre os objetivos e desdobramentos da Semana, que reconhece as controvérsias em torno dela."
+              }
+            ]
+          },
+          {
+            "id": "let-lb3-2",
+            "t": "Pauliceia desvairada",
+            "d": "Mário de Andrade abre o livro com o 'Prefácio interessantíssimo', que defende o verso livre e o lirismo sem freio, e escreve a cidade de São Paulo em versos simultâneos.",
+            "onde": "Lafetá, 1930: a crítica e o Modernismo, cap. 1",
+            "fazer": "Leia o 'Prefácio interessantíssimo' e liste cinco regras que Mário propõe. Depois escolha um poema do livro e mostre onde ele cumpre e onde quebra as próprias regras.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Paulicea desvairada",
+                "a": "Mário de Andrade",
+                "ano": 1922,
+                "url": "https://digital.bbm.usp.br/handle/bbm/7651",
+                "nota": "Primeira edição, de 1922, na Brasiliana Guita e José Mindlin (USP)."
+              }
+            ]
+          },
+          {
+            "id": "let-lb3-3",
+            "t": "Macunaíma",
+            "d": "Rapsódia de Mário de Andrade que junta mitos indígenas, lendas e falas de várias regiões num herói sem caráter. A 'Carta pras Icamiabas' parodia a língua dos bacharéis.",
+            "onde": "Macunaíma, capítulo 'Carta pras Icamiabas'; aula de Marise Hansen nesta etapa",
+            "fazer": "Leia a 'Carta pras Icamiabas' e anote cinco construções que imitam o português lusitano e erudito. Reescreva um parágrafo no português falado que o resto do livro usa e diga o que a paródia critica.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Macunaíma, o herói sem nenhum caráter",
+                "a": "Mário de Andrade",
+                "ano": 1928,
+                "url": "https://digital.bbm.usp.br/handle/bbm/8983",
+                "nota": "Edição de 1937 na Brasiliana Guita e José Mindlin (USP)."
+              },
+              {
+                "tipo": "aula",
+                "t": "Notícias do Brasil: de Pero Vaz de Caminha a Macunaíma",
+                "a": "Marise Soares Hansen (Univesp)",
+                "url": "https://www.youtube.com/watch?v=DWp1DNqqSTQ",
+                "nota": "Lê a carta de Macunaíma como paródia da carta de Caminha."
+              }
+            ]
+          },
+          {
+            "id": "let-lb3-4",
+            "t": "Oswald: Pau-Brasil e Antropofagia",
+            "d": "Oswald propõe uma poesia de exportação, curta e irônica, que relê a história do Brasil. O Manifesto Antropófago de 1928 transforma o canibalismo em programa: devorar o estrangeiro e digerir.",
+            "onde": "Lafetá, 1930: a crítica e o Modernismo, cap. 1; aulas de Marise Hansen nesta etapa",
+            "fazer": "Leia em Pau brasil os poemas da seção 'História do Brasil', que recortam cronistas coloniais. Escolha dois, encontre a passagem de origem citada e diga o que o corte muda no sentido.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Pau brasil",
+                "a": "Oswald de Andrade",
+                "ano": 1925,
+                "url": "https://digital.bbm.usp.br/handle/bbm/7829",
+                "nota": "Primeira edição, de 1925, na Brasiliana Guita e José Mindlin (USP)."
+              },
+              {
+                "tipo": "texto",
+                "t": "Memórias sentimentais de João Miramar",
+                "a": "Oswald de Andrade",
+                "ano": 1924,
+                "url": "https://digital.bbm.usp.br/handle/bbm/8828",
+                "nota": "Primeira edição, de 1924, na Brasiliana Guita e José Mindlin (USP)."
+              },
+              {
+                "tipo": "aula",
+                "t": "Cultura brasileira: ser ou não ser antropófago",
+                "a": "Marise Soares Hansen (Univesp)",
+                "url": "https://www.youtube.com/watch?v=4XYBSIZM2cs",
+                "nota": "Trata da visão crítica dos modernistas sobre a história do Brasil, do Abaporu e da Antropofagia."
+              },
+              {
+                "tipo": "aula",
+                "t": "Um projeto modernista",
+                "a": "Marise Soares Hansen (Univesp)",
+                "url": "https://www.youtube.com/watch?v=VOQCsdbg8_g",
+                "nota": "Segue a Antropofagia até a música popular e volta a Gregório de Matos."
+              }
+            ]
+          },
+          {
+            "id": "let-lb3-5",
+            "t": "Manuel Bandeira",
+            "d": "Bandeira passa do Simbolismo ao verso livre e faz do cotidiano e da memória matéria de poesia. Libertinagem saiu em 1930.",
+            "onde": "Bandeira, Libertinagem",
+            "fazer": "Leia 'Poética' e 'Evocação do Recife'. Liste o que o primeiro poema recusa e mostre, no segundo, um verso que pratique cada recusa."
+          },
+          {
+            "id": "let-lb3-6",
+            "t": "Pagu e o romance proletário",
+            "d": "Parque industrial, de 1933, publicado sob pseudônimo, narra operárias de São Paulo em quadros curtos. Pagu juntou militância comunista, jornalismo e Modernismo, e sua obra ficou pouco estudada por muito tempo.",
+            "onde": "Walnice Galvão, artigo desta etapa; Pagu, Parque industrial",
+            "fazer": "Escolha três quadros do romance e descreva como o texto marca classe e gênero ao mesmo tempo. Compare a técnica de cortes rápidos com a de Memórias sentimentais de João Miramar.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Pagu e Parque Industrial",
+                "a": "Walnice Nogueira Galvão",
+                "ano": 2023,
+                "url": "https://doi.org/10.11606/issn.2525-8133.opiniaes.2023.212777",
+                "nota": "Panorama da trajetória de Patrícia Galvão e apresentação do romance de 1933."
+              }
+            ]
+          },
+          {
+            "id": "let-lb3-7",
+            "t": "O romance de 30",
+            "d": "A seca, o cangaço, a decadência dos engenhos e a cidade entram no romance. Luís Bueno mostra que o período teve fases, com a polarização política de 1933 e o desgaste do romance social a partir de 1937.",
+            "onde": "Bueno, Uma história do romance de 30; artigo de Bueno nesta etapa",
+            "fazer": "Leia O quinze e anote como Rachel de Queiroz alterna a história de Conceição e a dos retirantes. Diga se as duas linhas se encontram e o que o livro ganha ou perde com isso.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Os três tempos do romance de 30",
+                "a": "Luís Bueno",
+                "ano": 2002,
+                "url": "https://doi.org/10.11606/issn.2447-8997.teresa.2002.121151",
+                "nota": "Propõe três fases para o romance da década, com o romance proletário de 1933 e o desgaste a partir de 1937."
+              }
+            ]
+          },
+          {
+            "id": "let-lb3-8",
+            "t": "Graciliano Ramos",
+            "d": "Vidas secas conta uma família de retirantes em capítulos que podem ser lidos separados, num narrador que entra na cabeça de quem quase não fala.",
+            "onde": "Bueno, Uma história do romance de 30, parte sobre Graciliano; aula de Zenir Campos Reis nesta etapa",
+            "fazer": "Leia o capítulo 'Baleia'. Marque as frases que dão o ponto de vista da cachorra e diga como o narrador consegue isso sem fazer o animal falar.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Vidas secas",
+                "a": "Graciliano Ramos",
+                "ano": 1938,
+                "url": "https://digital.bbm.usp.br/handle/bbm/8399",
+                "nota": "Primeira edição, de 1938, na Brasiliana Guita e José Mindlin (USP). O autor morreu em 1953 e a obra está em domínio público no Brasil."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Literatura: Vidas secas",
+                "a": "Zenir Campos Reis (Univesp)",
+                "url": "https://www.youtube.com/watch?v=rSUVf_q89f8",
+                "nota": "Entrevista com o professor da USP, especialista na obra de Graciliano."
+              },
+              {
+                "tipo": "aula",
+                "t": "Ser gente: Os sertões, Vidas secas e Torto arado",
+                "a": "Marise Soares Hansen (Univesp)",
+                "url": "https://www.youtube.com/watch?v=--miCIhtTYM",
+                "nota": "Compara visões de fora e de dentro do sertanejo."
+              }
+            ]
+          },
+          {
+            "id": "let-lb3-9",
+            "t": "Drummond e o mundo",
+            "d": "Sentimento do mundo, de 1940, traz para a poesia a guerra, a cidade e a solidariedade, e volta a Itabira, cidade natal do poeta.",
+            "onde": "Drummond, Sentimento do mundo; aulas de Wisnik nesta etapa",
+            "fazer": "Leia 'Confidência do itabirano' e 'Mãos dadas'. Compare o que cada poema diz sobre o passado e sobre o presente, e diga onde aparece a ironia.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Drummond e a maquinação do mundo, aula 1",
+                "a": "José Miguel Wisnik (Instituto Moreira Salles)",
+                "url": "https://www.youtube.com/watch?v=b8cgFYw9J54",
+                "nota": "Primeira de três aulas a partir do ensaio A maquinação do mundo (2019), sobre Itabira e a mineração."
+              }
+            ]
+          },
+          {
+            "id": "let-lb3-10",
+            "t": "Balanço: projeto estético e projeto ideológico",
+            "d": "Lafetá descreve o Modernismo como tensão entre um projeto estético, de renovação da linguagem, e um projeto ideológico, de consciência nacional e de classe. Nos anos 20 prevalece o primeiro e nos 30 o segundo, sem que um apague o outro.",
+            "onde": "Lafetá, 1930: a crítica e o Modernismo, cap. 1",
+            "fazer": "Classifique cinco obras deste tópico em uma escala do mais estético ao mais ideológico. Justifique cada posição com um trecho e diga qual obra desmente a escala."
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0300",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0301",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/tl.html"
+        ],
+        "fontes": [
+          {
+            "t": "1930: a crítica e o Modernismo",
+            "a": "João Luiz Lafetá",
+            "tipo": "livro",
+            "isbn": "9788573261707",
+            "nota": "Duas Cidades/Editora 34, 2000. Primeira edição de 1974."
+          },
+          {
+            "t": "Uma história do romance de 30",
+            "a": "Luís Bueno",
+            "tipo": "livro",
+            "isbn": "9788531409653",
+            "nota": "Edusp, 2015."
+          },
+          {
+            "t": "Libertinagem",
+            "a": "Manuel Bandeira",
+            "tipo": "livro",
+            "isbn": "9788526018891",
+            "nota": "Global."
+          },
+          {
+            "t": "Sentimento do mundo",
+            "a": "Carlos Drummond de Andrade",
+            "tipo": "livro",
+            "isbn": "9786555874600",
+            "nota": "Record."
+          },
+          {
+            "t": "Parque industrial",
+            "a": "Pagu (Patrícia Galvão)",
+            "tipo": "livro",
+            "isbn": "9786559212613",
+            "nota": "Companhia das Letras, 2022."
+          },
+          {
+            "t": "O quinze",
+            "a": "Rachel de Queiroz",
+            "tipo": "livro",
+            "isbn": "9788503012928",
+            "nota": "José Olympio."
+          },
+          {
+            "t": "Macunaíma, o herói sem nenhum caráter",
+            "a": "Mário de Andrade",
+            "tipo": "texto",
+            "url": "https://digital.bbm.usp.br/handle/bbm/8983",
+            "livre": true,
+            "nota": "Edição de 1937 digitalizada na Brasiliana. O autor morreu em 1945 e a obra está em domínio público."
+          }
+        ]
+      },
+      {
+        "id": "let-lb4",
+        "titulo": "Literatura brasileira de 1945 ao presente",
+        "resumo": "Cabral, Rosa e Clarice, e depois as vozes que ampliaram o cânone: Carolina, Conceição Evaristo, Itamar Vieira Junior.",
+        "passos": [
+          {
+            "id": "let-lb4-1",
+            "t": "João Cabral: Morte e vida severina",
+            "d": "Auto de Natal em que um retirante desce do sertão ao Recife e só encontra morte no caminho. O poema usa a redondilha da tradição popular com a contenção que Cabral pregava.",
+            "onde": "Cabral, Morte e vida severina; Siqueira, artigo desta etapa",
+            "fazer": "Faça a escansão das quatro primeiras falas de Severino e confirme se são redondilhas maiores. Depois liste três momentos de humor ou ironia que o artigo de Siqueira aponta e ache cada um no texto.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Sobre o humor em Morte e vida severina (1956), de João Cabral de Melo Neto",
+                "a": "Joelma Santana Siqueira",
+                "ano": 2021,
+                "url": "https://doi.org/10.5380/rel.v102i0.75576",
+                "nota": "Parte de uma queixa do próprio Cabral, de que a crítica não notou o humor do poema."
+              },
+              {
+                "tipo": "aula",
+                "t": "Ter terra, ser da terra, ser a terra",
+                "a": "Marise Soares Hansen (Univesp)",
+                "url": "https://www.youtube.com/watch?v=CMSDvfuuLSE",
+                "nota": "Lê Morte e vida severina e um dos 'Cemitérios pernambucanos'."
+              }
+            ]
+          },
+          {
+            "id": "let-lb4-2",
+            "t": "Grande sertão: a língua",
+            "d": "Rosa inventa palavras, recupera arcaísmos e imita a fala sertaneja numa prosa que não é dialeto de ninguém. Ler Rosa é também um exercício de morfologia.",
+            "onde": "Rosa, Grande sertão: veredas, primeiras vinte páginas",
+            "fazer": "Liste dez palavras das primeiras páginas que não estão no dicionário. Para cada uma, proponha a formação (prefixo, sufixo, composição, mudança de classe) com as categorias do tópico 'Morfologia e sintaxe do português'."
+          },
+          {
+            "id": "let-lb4-3",
+            "t": "Grande sertão: o pacto e Diadorim",
+            "d": "Riobaldo conta sua vida a um ouvinte que nunca fala e volta sempre à pergunta sobre se fez ou não o pacto com o diabo. A revelação sobre Diadorim no fim obriga a reler o livro todo.",
+            "onde": "Rosa, Grande sertão: veredas; entrevista com Willi Bolle nesta etapa",
+            "fazer": "Anote todas as vezes que Riobaldo afirma e nega a existência do diabo nas primeiras cem páginas. Diga o que essa oscilação faz com a confiança do leitor no narrador.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Literatura Fundamental 42: Grande sertão: veredas",
+                "a": "Willi Bolle (Univesp)",
+                "url": "https://www.youtube.com/watch?v=Jcfpbm7owCo",
+                "nota": "Entrevista sobre a vida e a obra de Guimarães Rosa."
+              }
+            ]
+          },
+          {
+            "id": "let-lb4-4",
+            "t": "Clarice Lispector",
+            "d": "Os contos de Laços de família mostram mulheres de classe média em que um incidente banal abre uma crise. A narração acompanha a consciência da personagem de perto.",
+            "onde": "Lispector, Laços de família, conto 'Amor'",
+            "fazer": "Leia 'Amor' e marque o momento exato em que Ana vê o cego. Divida o conto em antes, durante e depois desse momento, e diga o que muda na casa, no marido e nos filhos ao final.",
+            "comp": [
+              {
+                "tipo": "aula",
+                "t": "Literatura de autoria feminina: 'Mulher é desdobrável'",
+                "a": "Marise Soares Hansen (Univesp)",
+                "url": "https://www.youtube.com/watch?v=Aao_xIu7WeE",
+                "nota": "Trata da ampliação da autoria feminina no século XX, com Carolina Maria de Jesus e Clarice."
+              },
+              {
+                "tipo": "aula",
+                "t": "Literatura Fundamental 63: Clarice Lispector",
+                "a": "Marília Librandi (Univesp)",
+                "url": "https://www.youtube.com/watch?v=267TNFtoxHc",
+                "nota": "Entrevista centrada em A hora da estrela."
+              }
+            ]
+          },
+          {
+            "id": "let-lb4-5",
+            "t": "Carolina Maria de Jesus",
+            "d": "Quarto de despejo, diário de uma catadora da favela do Canindé, vendeu muito em 1960 e foi lido como documento. A crítica recente lê nele uma autora com projeto literário, que os mediadores da época não reconheceram.",
+            "onde": "Jesus, Quarto de despejo; Coronel, artigo desta etapa",
+            "fazer": "Escolha três entradas do diário em que Carolina fala de escrever ou de livros. Mostre que recursos literários ela usa ali, como imagens, ironia e repetição, e discuta se 'documento' basta para descrever o livro.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A censura ao direito de sonhar em Quarto de despejo, de Carolina Maria de Jesus",
+                "a": "Luciana Paiva Coronel",
+                "ano": 2014,
+                "url": "https://doi.org/10.1590/2316-40184412",
+                "nota": "Contesta a leitura do livro como mero documento sobre a fome e fala de uma censura implícita dos mediadores."
+              }
+            ]
+          },
+          {
+            "id": "let-lb4-6",
+            "t": "Conceição Evaristo e a escrevivência",
+            "d": "Conceição Evaristo chama de escrevivência a escrita feita a partir da experiência de mulheres negras. Os contos de Olhos d'água tratam de violência, maternidade e memória.",
+            "onde": "Evaristo, Olhos d'água; entrevista nesta etapa",
+            "fazer": "Leia o conto que dá título ao livro e mais dois. Anote quem narra cada um, de onde e para quem, e escreva um parágrafo dizendo como a ideia de escrevivência aparece na forma dos contos.",
+            "comp": [
+              {
+                "tipo": "palestra",
+                "t": "Conceição Evaristo: escrevivência",
+                "a": "Conceição Evaristo (Leituras Brasileiras)",
+                "url": "https://www.youtube.com/watch?v=QXopKuvxevY",
+                "nota": "Entrevista em que a autora fala de sua obra e de outros romances sobre a experiência negra."
+              }
+            ]
+          },
+          {
+            "id": "let-lb4-7",
+            "t": "Torto arado",
+            "d": "Duas irmãs, filhas de trabalhadores de uma fazenda na Chapada Diamantina, contam a vida sem salário e sem terra depois da abolição. O romance retoma o regionalismo de 30 e acrescenta a religião do jarê.",
+            "onde": "Vieira Junior, Torto arado; Chagas, artigo desta etapa",
+            "fazer": "Compare a família de Torto arado com a de Vidas secas: trabalho, terra, linguagem e religião. Faça uma tabela e diga o que mudou na representação do trabalhador rural entre 1938 e 2019.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Torto arado ou torto encanto: o jarê contando história",
+                "a": "Silvania Núbia Chagas",
+                "ano": 2022,
+                "url": "https://doi.org/10.1590/2316-40186605",
+                "nota": "Lê o romance na tradição regionalista e mostra o trabalho análogo à escravidão depois da abolição."
+              },
+              {
+                "tipo": "aula",
+                "t": "Ser gente: Os sertões, Vidas secas e Torto arado",
+                "a": "Marise Soares Hansen (Univesp)",
+                "url": "https://www.youtube.com/watch?v=--miCIhtTYM",
+                "nota": "Compara as visões do sertanejo nos três livros."
+              }
+            ]
+          },
+          {
+            "id": "let-lb4-8",
+            "t": "Quem aparece no romance brasileiro",
+            "d": "Regina Dalcastagnè analisou 258 romances publicados por três grandes editoras entre 1990 e 2004. A maioria das personagens é branca, masculina e de classe média, e os outros grupos aparecem em estereótipos.",
+            "onde": "Dalcastagnè, artigo desta etapa",
+            "fazer": "Escolha dez romances brasileiros publicados nos últimos cinco anos e anote gênero, cor e classe do protagonista. Compare com os números de 2005 e diga que limites o seu levantamento tem.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "A personagem do romance brasileiro contemporâneo: 1990-2004",
+                "a": "Regina Dalcastagnè",
+                "ano": 2005,
+                "url": "https://periodicos.unb.br/index.php/estudos/article/view/9077",
+                "nota": "Pesquisa com 258 romances. Mostra o espaço social restrito do romance brasileiro do período."
+              }
+            ]
+          },
+          {
+            "id": "let-lb4-9",
+            "t": "Cânone em debate",
+            "d": "Os critérios que formam um cânone mudam: valor estético, representatividade, circulação escolar, prêmios. A inclusão de autores negros e mulheres nas listas recentes é defendida como correção e criticada como troca de critério estético por critério social.",
+            "onde": "Dalcastagnè, artigo da etapa 8; para a questão do valor, o tópico 'Teoria literária e análise de textos'",
+            "fazer": "Conte gênero e cor dos autores estudados nos quatro tópicos de literatura brasileira desta trilha. Escreva uma página defendendo uma mudança na lista e outra respondendo a ela com o melhor argumento contrário."
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0300",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0301",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/tl.html"
+        ],
+        "fontes": [
+          {
+            "t": "Morte e vida severina",
+            "a": "João Cabral de Melo Neto",
+            "tipo": "livro",
+            "isbn": "9788560281329",
+            "nota": "Alfaguara."
+          },
+          {
+            "t": "Grande sertão: veredas",
+            "a": "João Guimarães Rosa",
+            "tipo": "livro",
+            "isbn": "9788535931983",
+            "nota": "Companhia das Letras."
+          },
+          {
+            "t": "Laços de família",
+            "a": "Clarice Lispector",
+            "tipo": "livro",
+            "isbn": "9786555320244",
+            "nota": "Rocco."
+          },
+          {
+            "t": "Quarto de despejo",
+            "a": "Carolina Maria de Jesus",
+            "tipo": "livro",
+            "isbn": "9788508171279",
+            "nota": "Ática, 10ª edição."
+          },
+          {
+            "t": "Olhos d'água",
+            "a": "Conceição Evaristo",
+            "tipo": "livro",
+            "isbn": "9788534705257",
+            "nota": "Pallas."
+          },
+          {
+            "t": "Torto arado",
+            "a": "Itamar Vieira Junior",
+            "tipo": "livro",
+            "isbn": "9786580309313",
+            "nota": "Todavia, 2019."
+          },
+          {
+            "t": "A personagem do romance brasileiro contemporâneo: 1990-2004",
+            "a": "Regina Dalcastagnè",
+            "tipo": "texto",
+            "url": "https://periodicos.unb.br/index.php/estudos/article/view/9077",
+            "livre": true,
+            "nota": "Estudos de Literatura Brasileira Contemporânea, n. 26, 2005. Acesso aberto."
+          }
+        ]
+      },
+      {
+        "id": "let-africa",
+        "titulo": "Literaturas africanas de língua portuguesa",
+        "resumo": "Angola, Moçambique, Cabo Verde e São Tomé: da imprensa colonial à poesia de combate e ao romance depois das independências.",
+        "passos": [
+          {
+            "id": "let-africa-1",
+            "t": "Como estudar essas literaturas",
+            "d": "Literaturas que nascem sob o colonialismo e se afirmam na luta pela independência pedem que se conheça a história e as línguas africanas ao redor. Rita Chaves discute como o passado volta como tema e como problema.",
+            "onde": "Chaves, 'O passado presente na literatura africana'. Para o contexto histórico, veja na trilha História o tópico 'História da África'",
+            "fazer": "Faça uma linha do tempo com a independência de cada país africano de língua oficial portuguesa e, ao lado, uma obra de cada país citada neste tópico. Anote quais foram escritas antes e quais depois da independência.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "O passado presente na literatura africana",
+                "a": "Rita Chaves",
+                "ano": 2004,
+                "url": "https://doi.org/10.11606/va.v0i7.49794",
+                "nota": "Ensaio de 2004 sobre o lugar da história nessas literaturas."
+              },
+              {
+                "tipo": "aula",
+                "t": "Literaturas africanas de língua portuguesa: Angola e Moçambique, aula 1",
+                "a": "Jacqueline Kaczorowski (FFLCH-USP)",
+                "url": "https://www.youtube.com/watch?v=TnMqmVj3sqQ",
+                "nota": "Primeira aula de um curso de difusão de 2021."
+              }
+            ]
+          },
+          {
+            "id": "let-africa-2",
+            "t": "O século XIX: imprensa e folhetim",
+            "d": "No fim do século XIX, jornais de Luanda e de Lisboa publicavam ficção em folhetim. Nga Mutúri: cenas de Luanda, de Alfredo Troni, saiu assim em 1881 e 1882 e só virou livro quase cem anos depois.",
+            "onde": "Lucotti, artigo desta etapa",
+            "fazer": "Leia o artigo de Lucotti e liste as leituras críticas de Nga Mutúri que ele reconstrói. Diga o que cada uma vê na sociedade de Luanda e qual leitura o título do artigo chama de equívoco.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Crioulidade e outros equívocos: notas sobre a recepção de Nga Mutúri",
+                "a": "Eugenio Lucotti",
+                "ano": 2025,
+                "url": "https://doi.org/10.11606/va.v26.n2.2025.234373",
+                "nota": "Reconstrói a história do texto e as leituras que ele recebeu."
+              }
+            ]
+          },
+          {
+            "id": "let-africa-3",
+            "t": "Cabo Verde: Claridade e sua crítica",
+            "d": "A revista Claridade, de 1936, deu nova direção à literatura cabo-verdiana, com a terra, a seca e a emigração. Em 1963 Onésimo Silveira acusou os claridosos de evasionismo, e a questão da negritude no arquipélago segue discutida.",
+            "onde": "Silveira, Consciencialização na literatura caboverdiana; Laranjeira, artigo desta etapa",
+            "fazer": "Leia o ensaio de Onésimo Silveira e resuma sua crítica ao 'drama da evasão' em cinco frases. Depois leia o testemunho de Laranjeira e diga que ponto ele acrescenta ou contesta.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Consciencialização na literatura caboverdiana",
+                "a": "Onésimo Silveira",
+                "ano": 1963,
+                "url": "https://www.uccla.pt/sites/default/files/consciencializacao_litera_caboverde.pdf",
+                "nota": "Ensaio de 1963 da Casa dos Estudantes do Império, reeditado pela UCCLA."
+              },
+              {
+                "tipo": "artigo",
+                "t": "O negro na Claridade de Cabo Verde: algumas ideias sobre esta zona de sombra",
+                "a": "José Luís Pires Laranjeira",
+                "ano": 2020,
+                "url": "https://doi.org/10.22409/abriluff.v12i25.47009",
+                "nota": "Testemunho sobre o modo como a revista tratou a questão do negro."
+              }
+            ]
+          },
+          {
+            "id": "let-africa-4",
+            "t": "A Casa dos Estudantes do Império",
+            "d": "Em Lisboa, estudantes das colônias editaram antologias e livros que circularam entre 1951 e 1963 e formaram uma geração de escritores e dirigentes políticos. Inocência Mata conta essa história.",
+            "onde": "Mata, A Casa dos Estudantes do Império e o lugar da literatura na consciencialização política",
+            "fazer": "Folheie a antologia de poesia da Casa e escolha um poema de cada país. Para cada um, anote o tema, o 'nós' a quem o poema fala e uma palavra de língua africana, se houver.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "A Casa dos Estudantes do Império e o lugar da literatura na consciencialização política",
+                "a": "Inocência Mata",
+                "ano": 2015,
+                "url": "https://www.uccla.pt/sites/default/files/a_casa_dos_estudantes.pdf",
+                "nota": "Ensaio de 2015 em edição gratuita da UCCLA."
+              },
+              {
+                "tipo": "texto",
+                "t": "Antologias de poesia da Casa dos Estudantes do Império, 1951-1963",
+                "a": "Casa dos Estudantes do Império (reedição UCCLA)",
+                "url": "https://www.uccla.pt/sites/default/files/antologia_mocambique_finais.pdf",
+                "nota": "Reedição das antologias, em PDF gratuito."
+              }
+            ]
+          },
+          {
+            "id": "let-africa-5",
+            "t": "Poesia angolana: Viriato da Cruz e Agostinho Neto",
+            "d": "Os poetas angolanos dos anos 50 escrevem Luanda e os musseques, misturando o português com o quimbundo. Agostinho Neto foi depois o primeiro presidente de Angola.",
+            "onde": "Edições da Casa dos Estudantes do Império desta etapa",
+            "fazer": "Leia 'Makèzú', de Viriato da Cruz, e 'Mussunda amigo', de Agostinho Neto. Liste as palavras em quimbundo de cada poema e diga que função elas têm: cor local, fala de personagem ou afirmação política.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Poemas",
+                "a": "Viriato da Cruz",
+                "ano": 1961,
+                "url": "https://www.uccla.pt/sites/default/files/poemas_viriato_da_cruz.pdf",
+                "nota": "Edição de 1961 da Casa dos Estudantes do Império, reeditada pela UCCLA."
+              },
+              {
+                "tipo": "texto",
+                "t": "Poemas",
+                "a": "Agostinho Neto",
+                "ano": 1961,
+                "url": "https://www.uccla.pt/sites/default/files/colectania_poemas_ag_neto.pdf",
+                "nota": "Edição de 1961 da Casa dos Estudantes do Império, reeditada pela UCCLA."
+              }
+            ]
+          },
+          {
+            "id": "let-africa-6",
+            "t": "Poesia moçambicana: Craveirinha",
+            "d": "José Craveirinha escreveu o trabalho forçado e o corpo negro, com ritmo de batuque e palavras das línguas do sul de Moçambique. Ana Mafalda Leite mostra como a oralidade do sul de Moçambique marca também sua prosa.",
+            "onde": "Leite, Oralidades & escritas nas literaturas africanas; artigo de Leite nesta etapa",
+            "fazer": "Leia o poema 'Chigubo' em voz alta e marque as repetições. Escreva um parágrafo sobre o que o ritmo faz com o sentido e compare com a escansão regular de um soneto.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "Chigubo",
+                "a": "José Craveirinha",
+                "url": "https://www.uccla.pt/sites/default/files/chigubo.pdf",
+                "nota": "Edição da Casa dos Estudantes do Império, reeditada pela UCCLA."
+              },
+              {
+                "tipo": "artigo",
+                "t": "A oficina narrativa da poesia na escrita de José Craveirinha",
+                "a": "Ana Mafalda Leite",
+                "ano": 2006,
+                "url": "https://doi.org/10.11606/va.v0i9.50053",
+                "nota": "Liga a poesia e a prosa do autor às poéticas orais do sul de Moçambique."
+              }
+            ]
+          },
+          {
+            "id": "let-africa-7",
+            "t": "Luandino Vieira",
+            "d": "Os contos de Luandino põem o português dos musseques de Luanda na página. Luuanda recebeu em 1965 o prêmio da Sociedade Portuguesa de Escritores, e o regime respondeu com uma campanha na imprensa e com censura.",
+            "onde": "Luandino Vieira, Luuanda; Macedo, artigo desta etapa",
+            "fazer": "Leia um conto de A cidade e a infância e um de Luuanda. Compare a sintaxe e o vocabulário dos diálogos e diga o que mudou na língua do autor de um livro para o outro.",
+            "comp": [
+              {
+                "tipo": "texto",
+                "t": "A cidade e a infância",
+                "a": "Luandino Vieira",
+                "ano": 1960,
+                "url": "https://www.uccla.pt/sites/default/files/a_cidade_e_a_infancia.pdf",
+                "nota": "Contos de 1960 da Casa dos Estudantes do Império, reeditados pela UCCLA."
+              },
+              {
+                "tipo": "artigo",
+                "t": "Intelectuais e a censura em Portugal: o caso do livro Luuanda, de José Luandino Vieira",
+                "a": "Tania Macedo",
+                "ano": 2023,
+                "url": "https://doi.org/10.1590/1806-93472023v43n93-10",
+                "nota": "Reconstrói, com documentos da PIDE, o prêmio e a censura ao livro."
+              }
+            ]
+          },
+          {
+            "id": "let-africa-8",
+            "t": "Honwana: Nós matamos o cão-tinhoso",
+            "d": "Os contos de Luís Bernardo Honwana mostram o colonialismo em Moçambique, muitas vezes pelos olhos de crianças. A violência aparece nas relações miúdas do dia a dia.",
+            "onde": "Honwana, Nós matamos o cão-tinhoso; Daie, artigo desta etapa",
+            "fazer": "No conto que dá título ao livro, faça um diagrama de quem manda em quem entre Ginho, Quim, Isaura e o cão. Diga o que o diagrama revela sobre a ordem colonial.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Nós ainda não matamos ninguém: opressão e violência em O cão-tinhoso, de Honwana",
+                "a": "Fábio Salem Daie",
+                "ano": 2014,
+                "url": "https://doi.org/10.11606/issn.1981-7169.crioula.2014.78582",
+                "nota": "Analisa as relações de poder entre os personagens do conto."
+              }
+            ]
+          },
+          {
+            "id": "let-africa-9",
+            "t": "Pepetela e o romance da guerra",
+            "d": "Mayombe acompanha um grupo de guerrilheiros do MPLA na floresta e expõe as tensões dentro do movimento.",
+            "onde": "Pepetela, Mayombe; Chaves, 'Pepetela: romance e utopia na história de Angola'",
+            "fazer": "Liste os narradores que se alternam em Mayombe e, para cada um, a origem e a desconfiança principal. Discuta o que a alternância de vozes permite dizer sobre o movimento.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Pepetela: romance e utopia na história de Angola",
+                "a": "Rita Chaves",
+                "ano": 1999,
+                "url": "https://doi.org/10.11606/va.v0i2.48795",
+                "nota": "Ensaio de 1999 sobre o romance de Pepetela."
+              }
+            ]
+          },
+          {
+            "id": "let-africa-10",
+            "t": "Depois das independências: Mia Couto e Paulina Chiziane",
+            "d": "Terra sonâmbula narra a guerra civil moçambicana com cadernos encontrados na estrada e uma língua cheia de invenções. Niketche, de Paulina Chiziane, discute a poligamia a partir de uma narradora mulher e da oralidade.",
+            "onde": "Couto, Terra sonâmbula; Chiziane, Niketche; Silva, artigo desta etapa",
+            "fazer": "Separe dez neologismos de Terra sonâmbula e compare sua formação com os de Guimarães Rosa. Depois escolha três passagens de Niketche com marcas da fala, como provérbio, repetição ou interpelação, e diga o que cada uma faz no relato.",
+            "comp": [
+              {
+                "tipo": "artigo",
+                "t": "Aspectos da oralidade em Niketche, uma história de poligamia, de Paulina Chiziane",
+                "a": "Jéssica Fabrícia da Silva",
+                "ano": 2017,
+                "url": "https://doi.org/10.11606/issn.1981-7169.crioula.2017.134823",
+                "nota": "Mostra como a oralidade organiza a estrutura do romance."
+              },
+              {
+                "tipo": "palestra",
+                "t": "Banja 1: encontros com as literaturas africanas de língua portuguesa",
+                "a": "NEIA (Faculdade de Letras da UFMG)",
+                "url": "https://www.youtube.com/watch?v=E4WGlUy80p8",
+                "nota": "Primeiro encontro de um ciclo mensal de conversas, de 2022."
+              }
+            ]
+          }
+        ],
+        "base": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0483",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=FLC0484",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/tl.html",
+          "https://www.mmll.cam.ac.uk/portuguese-papers",
+          "https://www.uccla.pt/noticias/edicoes-da-casa-dos-estudantes-do-imperio"
+        ],
+        "fontes": [
+          {
+            "t": "Edições da Casa dos Estudantes do Império",
+            "a": "UCCLA",
+            "tipo": "site",
+            "url": "https://www.uccla.pt/noticias/edicoes-da-casa-dos-estudantes-do-imperio",
+            "livre": true,
+            "nota": "Reedições gratuitas, em PDF, de livros e antologias de 1951 a 1964."
+          },
+          {
+            "t": "Luuanda",
+            "a": "José Luandino Vieira",
+            "tipo": "livro",
+            "isbn": "9788535909180",
+            "nota": "Companhia das Letras."
+          },
+          {
+            "t": "Nós matamos o cão-tinhoso",
+            "a": "Luís Bernardo Honwana",
+            "tipo": "livro",
+            "isbn": "9788568846308",
+            "nota": "Kapulana."
+          },
+          {
+            "t": "Mayombe",
+            "a": "Pepetela",
+            "tipo": "livro",
+            "isbn": "9788544107140",
+            "nota": "Leya."
+          },
+          {
+            "t": "Terra sonâmbula",
+            "a": "Mia Couto",
+            "tipo": "livro",
+            "isbn": "9788535927016",
+            "nota": "Companhia das Letras."
+          },
+          {
+            "t": "Niketche: uma história de poligamia",
+            "a": "Paulina Chiziane",
+            "tipo": "livro",
+            "isbn": "9786559211814",
+            "nota": "Companhia das Letras."
+          },
+          {
+            "t": "Oralidades & escritas nas literaturas africanas",
+            "a": "Ana Mafalda Leite",
+            "tipo": "livro",
+            "isbn": "9789727720538",
+            "nota": "Colibri, Lisboa."
+          }
+        ]
+      }
+    ]
   }
 ];

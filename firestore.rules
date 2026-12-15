@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Cada conta só lê e grava o próprio documento.
+    match /users/{uid} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['progresso', 'plano'])
+        && request.resource.data.get('progresso', {}) is map
+        && request.resource.data.get('progresso', {}).size() <= 10000
+        && request.resource.data.get('plano', '') is string
+        && request.resource.data.get('plano', '').size() <= 50000;
+    }
+  }
+}
