@@ -2,7 +2,12 @@
 // Só carrega para quem já entrou ou abriu a página Conta.
 // A chave do Firebase é pública por natureza; quem protege os dados é firestore.rules.
 const SDK = "https://www.gstatic.com/firebasejs/13.5.1/firebase-";
-const CONFIG = null;
+const CONFIG = {
+  apiKey: "AIzaSyAwAxdhQoTVih01Ai5SlxM8bGKBlZ5E_5w",
+  authDomain: "curriculum-2a85c.firebaseapp.com",
+  projectId: "curriculum-2a85c",
+  appId: "1:23594027420:web:06e0dcd189098d3f2fe059",
+};
 const KEY = "curriculum:conta:v1";
 const VAZIO = { progresso: {}, plano: '{"dias":[1,2,3,4,5]}' };
 
