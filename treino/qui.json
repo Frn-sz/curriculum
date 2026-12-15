@@ -1,0 +1,4204 @@
+{
+ "fontes": {
+  "chem2e": {
+   "t": "Chemistry 2e (OpenStax)",
+   "url": "https://openstax.org/details/books/chemistry-2e",
+   "licenca": "CC BY-NC-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "credito": "Adaptado e traduzido de Paul Flowers, Klaus Theopold, Richard Langley e William R. Robinson, Chemistry 2e, OpenStax"
+  },
+  "harvey": {
+   "t": "Analytical Chemistry 2.1 (David Harvey) e Solutions Manual",
+   "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_(Harvey)",
+   "licenca": "CC BY-NC-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "credito": "Adaptado e traduzido de David Harvey, Analytical Chemistry 2.1 e Solutions Manual for Analytical Chemistry 2.1, DePauw University (LibreTexts)"
+  },
+  "mit561": {
+   "t": "MIT 5.61 Physical Chemistry (outono de 2017): listas e provas com soluções",
+   "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/",
+   "licenca": "CC BY-NC-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "credito": "Adaptado e traduzido de Robert W. Field, 5.61 Physical Chemistry, outono de 2017, MIT OpenCourseWare"
+  },
+  "devoe": {
+   "t": "Thermodynamics and Chemistry, 2ª ed. (Howard DeVoe), com o Apêndice I de respostas",
+   "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/DeVoes_Thermodynamics_and_Chemistry",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credito": "Adaptado e traduzido de Howard DeVoe, Thermodynamics and Chemistry, 2ª edição (LibreTexts)"
+  }
+ },
+ "passos": {
+  "qui-geral1-1": [
+   {
+    "tipo": "multipla",
+    "q": "Quantos algarismos significativos há, respectivamente, em 2,05 × 10⁸ m, 86 002 J e 0,88400 s?",
+    "opcoes": [
+     "3, 5 e 5",
+     "3, 5 e 3",
+     "3, 2 e 5",
+     "3, 3 e 3"
+    ],
+    "certa": 0,
+    "explica": "A potência de dez não conta; zeros entre algarismos não nulos contam (86 002 tem cinco) e zeros finais depois da vírgula também (0,88400 tem cinco).",
+    "fonte": "chem2e",
+    "origem": "seção 1.5, exercício 49 (b), (c) e (g)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Arredonde para dois algarismos significativos, seguindo a regra de arredondamento do livro: 0,436; 135; 0,445.",
+    "opcoes": [
+     "0,44; 130; 0,45",
+     "0,44; 140; 0,45",
+     "0,44; 140; 0,44",
+     "0,43; 130; 0,44"
+    ],
+    "certa": 2,
+    "explica": "Quando o algarismo descartado é exatamente 5, o livro arredonda para que o último algarismo mantido fique par: 13|5 vira 14 (140) e 0,44|5 fica 0,44.",
+    "fonte": "chem2e",
+    "origem": "seção 1.5, exercício 51 (a), (d) e (f)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Calcule 14,98 + 27 340 + 84,7593 e dê o resultado com o número correto de algarismos significativos (o zero final de 27 340 não é significativo).",
+    "opcoes": [
+     "27 439,7",
+     "27 440",
+     "27 439,7593",
+     "27 400"
+    ],
+    "certa": 1,
+    "explica": "Numa soma, o resultado para na casa decimal do termo menos preciso, aqui a das dezenas de 27 340: 27 439,7593 vira 27 440.",
+    "fonte": "chem2e",
+    "origem": "seção 1.5, exercício 53 (e)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um professor precisa de 225 g de ácido fosfórico (densidade 1,83 g/mL), e o único recipiente à mão é um erlenmeyer de 150 mL. Ele basta?",
+    "opcoes": [
+     "Não: o ácido ocupa cerca de 411,8 mL",
+     "Sim: o ácido ocupa cerca de 82 mL",
+     "Não: o ácido ocupa 225 mL",
+     "Sim: o ácido ocupa cerca de 123 mL"
+    ],
+    "certa": 3,
+    "explica": "V = m/d = 225 g ÷ 1,83 g/mL ≈ 123 mL, menos que 150 mL. Multiplicar pela densidade (412 mL) inverte a conta.",
+    "fonte": "chem2e",
+    "origem": "seção 1.6, exercício 81"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A amônia líquida ferve a −28,1 °F. Qual é essa temperatura em graus Celsius e em kelvin?",
+    "opcoes": [
+     "−33,4 °C e 239,8 K",
+     "−33,4 °C e 306,55 K",
+     "−15,61 °C e 257,54 K",
+     "−18,58 °C e 254,57 K"
+    ],
+    "certa": 0,
+    "explica": "°C = (°F − 32) × 5/9 = (−28,1 − 32) × 5/9 = −33,4 °C; K = °C + 273,15 = 239,8 K.",
+    "fonte": "chem2e",
+    "origem": "seção 1.6, exercício 97"
+   }
+  ],
+  "qui-geral1-2": [
+   {
+    "tipo": "multipla",
+    "q": "Qual o símbolo do íon que tem 53 prótons, 54 elétrons e 74 nêutrons?",
+    "opcoes": [
+     "¹²⁷I⁺",
+     "¹²⁷I⁻",
+     "¹²⁸Xe",
+     "¹²⁷Xe⁻"
+    ],
+    "certa": 1,
+    "explica": "53 prótons fazem dele iodo; um elétron a mais dá carga 1−; o número de massa é 53 + 74 = 127.",
+    "fonte": "chem2e",
+    "origem": "seção 2.3, exercício 11 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um isótopo essencial na dieta tem número atômico 26, número de massa 58 e carga 2+. Quantos prótons, elétrons e nêutrons ele tem?",
+    "opcoes": [
+     "26 prótons, 28 elétrons e 32 nêutrons (ferro)",
+     "26 prótons, 24 elétrons e 58 nêutrons (ferro)",
+     "26 prótons, 24 elétrons, 32 nêutrons (ferro)",
+     "24 prótons, 24 elétrons e 34 nêutrons (crômio)"
+    ],
+    "certa": 2,
+    "explica": "Z = 26 é o ferro; a carga 2+ significa dois elétrons a menos que os 26 prótons (24); nêutrons = 58 − 26 = 32.",
+    "fonte": "chem2e",
+    "origem": "seção 2.3, exercício 17 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O bromo tem dois isótopos: ⁷⁹Br (78,9183 u, 50,69%) e ⁸¹Br (80,9163 u, 49,31%). Qual a massa atômica média do bromo?",
+    "opcoes": [
+     "79,9173 u",
+     "79,931 u",
+     "79,00 u",
+     "79,90 u"
+    ],
+    "certa": 3,
+    "explica": "Média ponderada: 78,9183 × 0,5069 + 80,9163 × 0,4931 = 79,90 u. A média simples dá 79,92 u, e trocar as abundâncias dá 79,93 u.",
+    "fonte": "chem2e",
+    "origem": "seção 2.3, exercício 23"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O boro natural tem ¹⁰B (10,0129 u) e ¹¹B (11,00931 u). Sua massa atômica é 10,807 em minério da Turquia e 10,819 em minério dos Estados Unidos. Qual a porcentagem de ¹⁰B em cada um?",
+    "opcoes": [
+     "20,3% na Turquia e 19,1% nos EUA",
+     "19,1% na Turquia e 20,3% nos EUA",
+     "79,7% na Turquia e 80,9% nos Estados Unidos",
+     "80,7% na Turquia e 81,9% nos EUA"
+    ],
+    "certa": 0,
+    "explica": "Com x a fração de ¹⁰B: 10,0129x + 11,00931(1 − x) = 10,807 dá x = 0,203; com 10,819, x = 0,191. Mais ¹⁰B puxa a média para baixo.",
+    "fonte": "chem2e",
+    "origem": "seção 2.3, exercício 25"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A existência de isótopos contraria qual das ideias originais da teoria atômica de Dalton?",
+    "opcoes": [
+     "Que os átomos não são criados nem destruídos numa reação química",
+     "Que todos os átomos de um elemento são idênticos, inclusive na massa",
+     "Que um composto tem sempre a mesma proporção entre os átomos de cada tipo",
+     "Que os átomos de elementos diferentes se combinam em razões de números inteiros"
+    ],
+    "certa": 1,
+    "explica": "Dalton supôs que os átomos de um elemento eram idênticos em tudo, até na massa; isótopos têm massas diferentes, e o postulado passou a exigir só as mesmas propriedades químicas.",
+    "fonte": "chem2e",
+    "origem": "seção 2.2, exercício 5"
+   }
+  ],
+  "qui-geral1-3": [
+   {
+    "tipo": "multipla",
+    "q": "Qual amostra contém a maior massa de alumínio: 122 g de AlPO₄, 266 g de Al₂Cl₆ ou 225 g de Al₂S₃?",
+    "opcoes": [
+     "A de Al₂Cl₆, com cerca de 54 g de Al",
+     "A de AlPO₄, com cerca de 27 g de Al",
+     "A de Al₂S₃, com cerca de 81 g de Al",
+     "As três, com cerca de 27 g de Al cada"
+    ],
+    "certa": 2,
+    "explica": "São 1,00 mol de AlPO₄ (27 g de Al), 0,997 mol de Al₂Cl₆ (54 g de Al) e 1,50 mol de Al₂S₃ (3,00 mol de Al, 81 g).",
+    "fonte": "chem2e",
+    "origem": "seção 3.1, exercício 25"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um composto de carbono e hidrogênio tem 92,3% de C em massa e massa molar 78,1 g/mol. Qual sua fórmula molecular?",
+    "opcoes": [
+     "CH",
+     "C₂H₂",
+     "C₆H₁₂",
+     "C₆H₆"
+    ],
+    "certa": 3,
+    "explica": "92,3 g de C e 7,7 g de H dão 7,69 mol de cada: fórmula mínima CH (13,0 g/mol). Como 78,1 ÷ 13,0 = 6, a fórmula molecular é C₆H₆.",
+    "fonte": "chem2e",
+    "origem": "seção 3.2, exercício 39"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um novo corante amarelo tem 75,95% de C, 17,72% de N e 6,33% de H em massa, e massa molar de cerca de 240 g/mol. Qual sua fórmula molecular?",
+    "opcoes": [
+     "C₁₅H₁₅N₃",
+     "C₅H₅N",
+     "C₁₆H₁₆N₂",
+     "C₁₄H₁₄N₄"
+    ],
+    "certa": 0,
+    "explica": "Em 100 g: 6,32 mol de C, 1,27 mol de N e 6,28 mol de H, razão 5 : 1 : 5, fórmula mínima C₅H₅N (79 g/mol). Como 240 ÷ 79 ≈ 3, a fórmula é C₁₅H₁₅N₃.",
+    "fonte": "chem2e",
+    "origem": "seção 3.2, exercício 43"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Há cerca de 1,0 g de cálcio, na forma de Ca²⁺, em 1,0 L de leite. Qual a concentração de Ca²⁺ em mol/L?",
+    "opcoes": [
+     "1,0 mol/L",
+     "0,025 mol/L",
+     "0,25 mol/L",
+     "0,0025 mol/L"
+    ],
+    "certa": 1,
+    "explica": "1,0 g ÷ 40,08 g/mol = 0,025 mol em 1,0 L, ou seja, 0,025 mol/L.",
+    "fonte": "chem2e",
+    "origem": "seção 3.3, exercício 57"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que volume de uma solução 0,33 mol/L de sacarose deve ser diluído para preparar 25 mL de solução 0,025 mol/L?",
+    "opcoes": [
+     "330 mL",
+     "23 mL",
+     "1,9 mL",
+     "0,52 mL"
+    ],
+    "certa": 2,
+    "explica": "Na diluição, c₁V₁ = c₂V₂: V₁ = 0,025 × 25 ÷ 0,33 = 1,9 mL.",
+    "fonte": "chem2e",
+    "origem": "seção 3.3, exercício 61"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quais os nomes de CrO₃ e de CoCl₂·6H₂O?",
+    "opcoes": [
+     "óxido de crômio(III) e cloreto de cobalto(VI) hidratado",
+     "óxido de crômio(III) e cloreto de cobalto(II) hexa-hidratado",
+     "óxido de crômio(VI) e cloreto de cobalto(III) hexa-hidratado",
+     "óxido de crômio(VI) e cloreto de cobalto(II) hexa-hidratado"
+    ],
+    "certa": 3,
+    "explica": "Com três O²⁻, o crômio tem carga +6; com dois Cl⁻, o cobalto tem +2; as seis águas de hidratação dão o hexa-hidratado.",
+    "fonte": "chem2e",
+    "origem": "seção 2.7, exercício 57 (c) e (e)"
+   }
+  ],
+  "qui-geral1-4": [
+   {
+    "tipo": "multipla",
+    "q": "Balanceie com os menores inteiros: Cu(s) + HNO₃(aq) → Cu(NO₃)₂(aq) + H₂O(l) + NO(g). Quais os coeficientes, na ordem da equação?",
+    "opcoes": [
+     "2, 10, 2, 5, 2",
+     "3, 8, 3, 4, 2",
+     "3, 12, 3, 6, 2",
+     "6, 16, 6, 8, 4"
+    ],
+    "certa": 1,
+    "explica": "3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 4H₂O + 2NO: 3 Cu, 8 N (6 + 2), 8 H e 24 O de cada lado. As outras opções deixam O ou N desbalanceados.",
+    "fonte": "chem2e",
+    "origem": "seção 4.1, exercício 3 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O carbeto de silício se prepara por SiO₂ + 3C → SiC + 2CO. Quanto SiO₂ é preciso para produzir 3,00 kg de SiC?",
+    "opcoes": [
+     "3,00 kg",
+     "13,49 kg",
+     "2,00 kg",
+     "4,50 kg"
+    ],
+    "certa": 3,
+    "explica": "3,00 kg ÷ 40,10 g/mol = 74,8 mol de SiC, que exigem 74,8 mol de SiO₂ × 60,08 g/mol = 4,50 kg.",
+    "fonte": "chem2e",
+    "origem": "seção 4.3, exercício 51"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual o reagente limitante quando 8 g de sódio reagem com 8 g de cloro (Cl₂) para formar cloreto de sódio?",
+    "opcoes": [
+     "Cl₂: 8 g de Na exigiriam cerca de 12 g de Cl₂",
+     "Na, porque sua massa molar é menor que a do Cl₂",
+     "Na, porque 8 g de Cl₂ exigiriam cerca de 12 g de Na",
+     "Nenhum: massas iguais reagem por completo"
+    ],
+    "certa": 0,
+    "explica": "Em 2Na + Cl₂ → 2NaCl, 8 g de Na (0,35 mol) pedem 0,17 mol de Cl₂, cerca de 12 g; só há 8 g, então o Cl₂ acaba primeiro.",
+    "fonte": "chem2e",
+    "origem": "seção 4.4, exercício 61"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O tolueno é oxidado a ácido benzoico: 2C₆H₅CH₃ + 3O₂ → 2C₆H₅CO₂H + 2H₂O. Qual o rendimento percentual se 1,000 kg de tolueno dá 1,21 kg de ácido benzoico?",
+    "opcoes": [
+     "121%",
+     "82,6%",
+     "91,3%",
+     "60,9%"
+    ],
+    "certa": 2,
+    "explica": "1,000 kg ÷ 92,14 g/mol = 10,85 mol, que dariam no máximo 10,85 × 122,12 = 1,325 kg de ácido; 1,21 ÷ 1,325 = 91,3%.",
+    "fonte": "chem2e",
+    "origem": "seção 4.4, exercício 67"
+   }
+  ],
+  "qui-geral1-6": [
+   {
+    "tipo": "multipla",
+    "q": "Pela posição na tabela periódica, qual a ordem crescente de primeira energia de ionização de F, Li, N e Rb?",
+    "opcoes": [
+     "F < N < Li < Rb",
+     "Li < Rb < N < F",
+     "Rb < Li < F < N",
+     "Rb < Li < N < F"
+    ],
+    "certa": 3,
+    "explica": "A energia de ionização cresce ao longo do período e diminui ao descer no grupo: Rb < Li < N < F.",
+    "fonte": "chem2e",
+    "origem": "seção 6.5, exercício 71"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual a ordem crescente de raio dos íons K⁺, Ca²⁺, Al³⁺ e Si⁴⁺?",
+    "opcoes": [
+     "Si⁴⁺ < Al³⁺ < Ca²⁺ < K⁺",
+     "K⁺ < Ca²⁺ < Al³⁺ < Si⁴⁺",
+     "Al³⁺ < Si⁴⁺ < K⁺ < Ca²⁺",
+     "Si⁴⁺ < Al³⁺ < K⁺ < Ca²⁺"
+    ],
+    "certa": 0,
+    "explica": "Si⁴⁺ e Al³⁺ têm a configuração do neônio, e K⁺ e Ca²⁺ a do argônio, uma camada a mais; em cada par isoeletrônico, mais prótons encolhem o íon.",
+    "fonte": "chem2e",
+    "origem": "seção 6.5, exercício 77"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quais destas espécies são isoeletrônicas de Br⁺: Se²⁺, Se, As⁻, Kr, Ga³⁺, Cl⁻?",
+    "opcoes": [
+     "Kr e Se²⁺",
+     "Se e As⁻",
+     "Se²⁺ e Ga³⁺",
+     "Cl⁻ e Kr"
+    ],
+    "certa": 1,
+    "explica": "Br⁺ tem 35 − 1 = 34 elétrons, como Se (34) e As⁻ (33 + 1); Se²⁺ tem 32, Kr 36, Ga³⁺ 28 e Cl⁻ 18.",
+    "fonte": "chem2e",
+    "origem": "seção 6.5, exercício 79"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual átomo de um grupo principal deve ter a menor segunda energia de ionização?",
+    "opcoes": [
+     "Frâncio (Fr), metal alcalino",
+     "Césio (Cs), metal alcalino",
+     "Rádio (Ra), metal alcalinoterroso",
+     "Berílio (Be), metal alcalinoterroso"
+    ],
+    "certa": 2,
+    "explica": "No grupo 2 o segundo elétron ainda sai da camada de valência, enquanto nos alcalinos ele sairia de uma camada interna; entre os alcalinoterrosos, o maior átomo, Ra, perde esse elétron com mais facilidade.",
+    "fonte": "chem2e",
+    "origem": "seção 6.5, exercício 85"
+   }
+  ],
+  "qui-geral1-7": [
+   {
+    "tipo": "multipla",
+    "q": "Pelas cargas formais, qual o arranjo mais provável dos átomos no ácido hipocloroso: HOCl ou OClH?",
+    "opcoes": [
+     "OClH, porque o oxigênio fica com carga formal zero",
+     "HOCl: todas as cargas formais ficam nulas",
+     "As duas, porque têm as mesmas cargas formais",
+     "OClH, porque o átomo central deve ser o maior"
+    ],
+    "certa": 1,
+    "explica": "Em HOCl todas as cargas formais são zero; em OClH o O fica com −1 e o Cl com +1. O arranjo com cargas formais nulas é o preferido.",
+    "fonte": "chem2e",
+    "origem": "seção 7.4, exercício 57"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Entre CO₂ e CO, qual tem a ligação carbono-oxigênio mais forte?",
+    "opcoes": [
+     "CO₂, porque tem duas ligações C–O",
+     "Nenhum dos dois: a ressonância torna as duas ligações iguais",
+     "CO, porque C e O se unem por ligação tripla",
+     "CO₂, porque cada uma de suas duas ligações é dupla"
+    ],
+    "certa": 2,
+    "explica": "No CO há uma ligação tripla entre C e O; no CO₂ cada ligação C–O é dupla. A tripla é a mais forte.",
+    "fonte": "chem2e",
+    "origem": "seção 7.4, exercício 49"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Com as energias de ligação H–H 436, Br–Br 190 e H–Br 370 kJ/mol, estime ΔH de H₂(g) + Br₂(g) → 2HBr(g).",
+    "opcoes": [
+     "+1366 kJ",
+     "−114 kJ",
+     "+114 kJ",
+     "−256 kJ"
+    ],
+    "certa": 1,
+    "explica": "ΔH ≈ ligações rompidas − ligações formadas = (436 + 190) − 2 × 370 = −114 kJ.",
+    "fonte": "chem2e",
+    "origem": "seção 7.5, exercício 65 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A energia de rede do LiF é 1023 kJ/mol, com distância Li–F de 201 pm. O MgO tem a mesma estrutura, com distância Mg–O de 205 pm. Qual valor mais se aproxima da energia de rede do MgO?",
+    "opcoes": [
+     "4008 kJ/mol",
+     "2046 kJ/mol",
+     "1023 kJ/mol",
+     "512 kJ/mol"
+    ],
+    "certa": 0,
+    "explica": "A energia de rede cresce com o produto das cargas; no MgO as duas cargas dobram, o produto fica quatro vezes maior, e a distância quase não muda.",
+    "fonte": "chem2e",
+    "origem": "seção 7.5, exercício 79"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Pela posição na tabela periódica, qual a ordem crescente de eletronegatividade de F, H, O, P e S?",
+    "opcoes": [
+     "S < P < H < O < F",
+     "H < S < P < O < F",
+     "H < P < S < F < O",
+     "H < P < S < O < F"
+    ],
+    "certa": 3,
+    "explica": "A eletronegatividade cresce para a direita no período e para cima no grupo; o gabarito do livro põe o H abaixo do P: H < P < S < O < F.",
+    "fonte": "chem2e",
+    "origem": "seção 7.2, exercício 17 (c)"
+   }
+  ],
+  "qui-geral1-8": [
+   {
+    "tipo": "multipla",
+    "q": "Qual a geometria dos pares de elétrons e a forma da molécula de SeF₄?",
+    "opcoes": [
+     "Pares em bipirâmide trigonal; molécula em gangorra",
+     "Pares em tetraedro; molécula tetraédrica",
+     "Pares em octaedro; molécula quadrado-planar",
+     "Pares em bipirâmide trigonal; molécula em forma de T"
+    ],
+    "certa": 0,
+    "explica": "O Se tem quatro ligações e um par isolado: cinco regiões em bipirâmide trigonal; com o par isolado numa posição equatorial, a forma é de gangorra.",
+    "fonte": "chem2e",
+    "origem": "seção 7.6, exercício 93 (e)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um composto tem 77,55% de Xe e 22,45% de F em massa. Supondo que a fórmula mínima seja a molecular, qual a forma da molécula e a hibridização do Xe?",
+    "opcoes": [
+     "XeF₂, angular, sp³",
+     "XeF₄, quadrado-planar, sp³d²",
+     "XeF₂, linear, sp",
+     "XeF₂, linear, sp³d"
+    ],
+    "certa": 3,
+    "explica": "0,591 mol de Xe para 1,18 mol de F dá XeF₂. O Xe tem duas ligações e três pares isolados (cinco regiões, sp³d); os pares ficam no equador e a molécula é linear.",
+    "fonte": "chem2e",
+    "origem": "seção 8.2, exercício 17"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual a hibridização do átomo central em CS₂, Cl₂CO (C central) e Cl₂SO (S central), nessa ordem?",
+    "opcoes": [
+     "sp, sp² e sp²",
+     "sp, sp² e sp³",
+     "sp², sp² e sp³",
+     "sp, sp³ e sp³"
+    ],
+    "certa": 1,
+    "explica": "No CS₂ o C tem duas regiões (sp); no Cl₂CO, três (sp²); no Cl₂SO o S tem três ligações e um par isolado, quatro regiões (sp³).",
+    "fonte": "chem2e",
+    "origem": "seção 8.3, exercício 27 (b), (c) e (d)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Pela teoria dos orbitais moleculares, qual a ordem de ligação de O₂, O₂²⁺ e O₂²⁻, e qual deles tem a ligação mais forte?",
+    "opcoes": [
+     "2, 1 e 3; a mais forte é a do íon O₂²⁻",
+     "2, 3 e 1; a mais forte é a do O₂",
+     "2, 3 e 1; a mais forte é a do O₂²⁺",
+     "2, 2 e 2; as três são iguais"
+    ],
+    "certa": 2,
+    "explica": "Tirar dois elétrons dos orbitais π* do O₂ sobe a ordem para 3; pôr dois ali a baixa para 1. Maior ordem de ligação, ligação mais forte: O₂²⁺.",
+    "fonte": "chem2e",
+    "origem": "seção 8.4, exercício 41 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que carga o F₂ precisaria ter para formar um íon com ordem de ligação 2?",
+    "opcoes": [
+     "2−, ganhando dois elétrons",
+     "1+, perdendo um elétron",
+     "4+, perdendo quatro elétrons",
+     "2+, perdendo 2 elétrons"
+    ],
+    "certa": 3,
+    "explica": "O F₂ tem ordem 1, com os π* cheios; tirar dois elétrons antiligantes sobe a ordem para 2, o que dá F₂²⁺.",
+    "fonte": "chem2e",
+    "origem": "seção 8.4, exercício 47"
+   }
+  ],
+  "qui-geral1-9": [
+   {
+    "tipo": "multipla",
+    "q": "Uma lata de aerossol vazia ainda tem gás propelente a 1344 torr e 23 °C. Jogada no fogo, chega a 475 °C. Qual a pressão dentro dela?",
+    "opcoes": [
+     "2,78 × 10⁴ torr",
+     "3,40 × 10³ torr",
+     "532 torr",
+     "1,344 × 10³ torr"
+    ],
+    "certa": 1,
+    "explica": "A volume constante, P₂ = P₁T₂/T₁ = 1344 × 748 K ÷ 296 K = 3,40 × 10³ torr. Usar °C em vez de kelvin dá o valor absurdo de 2,78 × 10⁴ torr.",
+    "fonte": "chem2e",
+    "origem": "seção 9.2, exercício 27"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um fluoreto gasoso de fósforo tem densidade 3,93 g/L nas CNTP (0 °C e 1 atm). Qual sua massa molar e sua fórmula?",
+    "opcoes": [
+     "88,1 g/mol; PF₃",
+     "126,0 g/mol; PF₅",
+     "69,0 g/mol; PF₂",
+     "50,0 g/mol; PF"
+    ],
+    "certa": 0,
+    "explica": "M = d × 22,4 L/mol = 3,93 × 22,4 ≈ 88,1 g/mol, que é a massa de PF₃ (31,0 + 3 × 19,0).",
+    "fonte": "chem2e",
+    "origem": "seção 9.3, exercício 55"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que volume de O₂ é preciso para queimar 12,00 L de etano, C₂H₆, até CO₂ e água, com os dois gases medidos nas mesmas temperatura e pressão?",
+    "opcoes": [
+     "24,00 L",
+     "84,00 L",
+     "12,00 L",
+     "42,00 L"
+    ],
+    "certa": 3,
+    "explica": "2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O: a razão de volumes é 7 : 2, então 12,00 L × 3,5 = 42,00 L.",
+    "fonte": "chem2e",
+    "origem": "seção 9.3, exercício 71"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um balão de hélio leva 6 h para perder metade do volume. Quanto tempo levaria um balão idêntico com o mesmo volume de hidrogênio?",
+    "opcoes": [
+     "8,5 h",
+     "3,0 h",
+     "4,2 h",
+     "12 h"
+    ],
+    "certa": 2,
+    "explica": "Pela lei de Graham, o tempo é proporcional à raiz da massa molar: 6 h × √(2,0/4,0) ≈ 4,2 h. O gás mais leve escapa mais depressa.",
+    "fonte": "chem2e",
+    "origem": "seção 9.4, exercício 81"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Em quais condições um gás real se comporta mais como gás ideal?",
+    "opcoes": [
+     "Pressão alta e volume pequeno",
+     "Temperatura baixa e pressão alta",
+     "Temperatura alta e pressão baixa",
+     "Temperatura baixa e pressão baixa"
+    ],
+    "certa": 2,
+    "explica": "Pressão baixa deixa as moléculas afastadas e temperatura alta lhes dá energia cinética para vencer as atrações; as duas coisas reduzem as interações.",
+    "fonte": "chem2e",
+    "origem": "seção 9.6, exercício 101"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Para qual destes gases a correção de van der Waals para o volume das moléculas deve ser a maior: CO, CO₂, H₂, He, NH₃, SF₆?",
+    "opcoes": [
+     "NH₃",
+     "He",
+     "CO₂",
+     "SF₆"
+    ],
+    "certa": 3,
+    "explica": "A correção b cresce com o tamanho da molécula, e SF₆ é a maior da lista.",
+    "fonte": "chem2e",
+    "origem": "seção 9.6, exercício 103"
+   }
+  ],
+  "qui-geral1-10": [
+   {
+    "tipo": "multipla",
+    "q": "Ordene por ponto de ebulição crescente: (1) HCl, H₂O, SiH₄; (2) O₂, NO, N₂.",
+    "opcoes": [
+     "(1) HCl < SiH₄ < H₂O; (2) N₂ < O₂ < NO",
+     "(1) SiH₄ < HCl < H₂O; (2) NO < N₂ < O₂",
+     "(1) SiH₄ < HCl < H₂O; (2) N₂ < O₂ < NO",
+     "(1) H₂O < HCl < SiH₄; (2) N₂ < NO < O₂"
+    ],
+    "certa": 2,
+    "explica": "SiH₄ só tem dispersão, HCl soma dipolo-dipolo e H₂O faz ligação de hidrogênio. N₂ e O₂ são apolares (o O₂, maior, ferve depois), e NO, polar, ferve por último.",
+    "fonte": "chem2e",
+    "origem": "seção 10.1, exercício 11 (a) e (d)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O gelo funde a 0 °C. Qual destes valores você esperaria para o ponto de fusão do H₂S sólido?",
+    "opcoes": [
+     "−85 °C, porque o H₂S não faz ligações de hidrogênio fortes",
+     "185 °C, porque o H₂S tem massa molar maior que a da água",
+     "0 °C, porque H₂S e H₂O têm a mesma geometria angular",
+     "185 °C, porque o enxofre é menos eletronegativo que o oxigênio"
+    ],
+    "certa": 0,
+    "explica": "A água tem ligações de hidrogênio mais fortes, que exigem mais energia para romper; por isso funde muito acima do H₂S (−85 °C).",
+    "fonte": "chem2e",
+    "origem": "seção 10.1, exercício 15"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que forças intermoleculares atuam no cloroetano sólido, CH₃CH₂Cl?",
+    "opcoes": [
+     "Só forças de dispersão",
+     "Dipolo-dipolo e dispersão",
+     "Ligação de hidrogênio, dipolo-dipolo e dispersão",
+     "Íon-dipolo e dispersão"
+    ],
+    "certa": 1,
+    "explica": "A ligação C–Cl torna a molécula polar (dipolo-dipolo) e toda molécula tem dispersão; não há H ligado a N, O ou F para fazer ligação de hidrogênio.",
+    "fonte": "chem2e",
+    "origem": "seção 10.1, exercício 21 (c)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quanto calor é preciso para transformar 422 g de água líquida a 23,5 °C em vapor a 150 °C? Use c(líquido) = 4,184 J/(g·°C), c(vapor) = 1,864 J/(g·°C) e ΔH de vaporização = 40,67 kJ/mol.",
+    "opcoes": [
+     "Cerca de 1,09 × 10³ kJ",
+     "Cerca de 135 kJ",
+     "Cerca de 990 kJ",
+     "Cerca de 1,13 × 10³ kJ"
+    ],
+    "certa": 3,
+    "explica": "Aquecer o líquido até 100 °C (135 kJ) + vaporizar 23,4 mol (952 kJ) + aquecer o vapor até 150 °C (39 kJ) ≈ 1125 kJ. Esquecer o vapor dá 1,09 × 10³ kJ.",
+    "fonte": "chem2e",
+    "origem": "seção 10.3, exercício 51"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma substância A é brilhante, conduz bem a eletricidade e funde a 975 °C. Que tipo de sólido ela provavelmente é?",
+    "opcoes": [
+     "Sólido iônico",
+     "Sólido molecular",
+     "Sólido de rede covalente",
+     "Sólido metálico"
+    ],
+    "certa": 3,
+    "explica": "Brilho e boa condução no estado sólido são marcas dos metais, cujos elétrons de valência se movem pela rede.",
+    "fonte": "chem2e",
+    "origem": "seção 10.5, exercício 73"
+   }
+  ],
+  "qui-geral2-1": [
+   {
+    "tipo": "multipla",
+    "q": "Uma peça de 437,2 g de um sólido desconhecido absorve 8460 J ao passar de 19,3 °C para 68,9 °C. Qual seu calor específico e qual substância ela provavelmente é?",
+    "opcoes": [
+     "0,390 J/(g·°C); provavelmente cobre",
+     "2,56 J/(g·°C); provavelmente etanol",
+     "0,281 J/(g·°C); provavelmente prata",
+     "0,897 J/(g·°C); provavelmente alumínio"
+    ],
+    "certa": 0,
+    "explica": "c = q/(mΔT) = 8460 J ÷ (437,2 g × 49,6 °C) = 0,390 J/(g·°C), o valor tabelado do cobre.",
+    "fonte": "chem2e",
+    "origem": "seção 5.1, exercício 11"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma amostra de 0,740 g de TNT é queimada numa bomba calorimétrica com capacidade calorífica de 534 J/°C e 675 mL de água. A temperatura sobe de 23,4 °C para 26,9 °C. Quanto calor a combustão produziu?",
+    "opcoes": [
+     "9,9 kJ",
+     "1,87 kJ",
+     "11,7 kJ",
+     "15,8 kJ"
+    ],
+    "certa": 2,
+    "explica": "O calor vai para a água e para o aparelho: (675 g × 4,184 J/(g·°C) + 534 J/°C) × 3,5 °C = 11,7 kJ. Contar só a água dá 9,9 kJ; só a bomba, 1,87 kJ.",
+    "fonte": "chem2e",
+    "origem": "seção 5.2, exercício 31"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quando 2,50 g de metano queimam em oxigênio, liberam 125 kJ de calor. Qual a entalpia de combustão por mol de metano?",
+    "opcoes": [
+     "−50,0 kJ/mol",
+     "+802 kJ/mol",
+     "−313 kJ/mol",
+     "−802 kJ/mol"
+    ],
+    "certa": 3,
+    "explica": "2,50 g ÷ 16,04 g/mol = 0,156 mol; 125 kJ ÷ 0,156 mol = 802 kJ/mol, com sinal negativo porque o calor é liberado.",
+    "fonte": "chem2e",
+    "origem": "seção 5.3, exercício 49"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Calcule a entalpia-padrão de formação do NO(g) a partir de: N₂(g) + 2O₂(g) → 2NO₂(g), ΔH° = +66,4 kJ; 2NO(g) + O₂(g) → 2NO₂(g), ΔH° = −114,1 kJ.",
+    "opcoes": [
+     "+180,5 kJ/mol",
+     "+90,3 kJ/mol",
+     "−23,85 kJ/mol",
+     "−47,7 kJ/mol"
+    ],
+    "certa": 1,
+    "explica": "Somando a primeira equação com a segunda invertida: N₂ + O₂ → 2NO, ΔH° = 66,4 + 114,1 = 180,5 kJ; por mol de NO, 90,3 kJ/mol.",
+    "fonte": "chem2e",
+    "origem": "seção 5.3, exercício 67"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Calcule a entalpia de combustão do butano, C₄H₁₀(g), formando CO₂(g) e H₂O(g). Dados ΔH°f: C₄H₁₀(g) −126; CO₂(g) −393,5; H₂O(g) −241,8 kJ/mol.",
+    "opcoes": [
+     "−2,91 × 10³ kJ/mol",
+     "−2,88 × 10³ kJ/mol",
+     "−2,66 × 10³ kJ/mol",
+     "−509 kJ/mol"
+    ],
+    "certa": 2,
+    "explica": "C₄H₁₀ + 13/2 O₂ → 4CO₂ + 5H₂O: ΔH = 4(−393,5) + 5(−241,8) − (−126) ≈ −2,66 × 10³ kJ/mol. Trocar o sinal do butano dá −2,91 × 10³; usar água líquida dá −2,88 × 10³.",
+    "fonte": "chem2e",
+    "origem": "seção 5.3, exercício 73"
+   }
+  ],
+  "qui-geral2-2": [
+   {
+    "tipo": "multipla",
+    "q": "Com S° (J/(mol·K)) N₂(g) 191,6; H₂(g) 130,7; NH₃(g) 192,8, calcule ΔS° de N₂(g) + 3H₂(g) → 2NH₃(g).",
+    "opcoes": [
+     "+198,1 J/K",
+     "−129,5 J/K",
+     "−198,1 J/K",
+     "−6,5 J/K"
+    ],
+    "certa": 2,
+    "explica": "ΔS° = 2(192,8) − [191,6 + 3(130,7)] = −198,1 J/K. O sinal negativo combina com a passagem de 4 para 2 mol de gás.",
+    "fonte": "chem2e",
+    "origem": "seção 16.3, exercício 25 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma reação tem ΔH° = +100 kJ/mol e ΔS° = +250 J/(mol·K). Ela é espontânea à temperatura ambiente? Se não, em que condição passa a ser?",
+    "opcoes": [
+     "Não; passa a ser espontânea acima de 400 K",
+     "Sim, porque ΔS° é positivo",
+     "Não; passa a ser espontânea abaixo de 400 K",
+     "Não; passa a ser espontânea acima de 0,4 K"
+    ],
+    "certa": 0,
+    "explica": "ΔG = ΔH − TΔS fica negativo quando T > ΔH/ΔS = 100 000 J ÷ 250 J/K = 400 K; a 298 K, ΔG = +25,5 kJ/mol.",
+    "fonte": "chem2e",
+    "origem": "seção 16.4, exercício 31"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual o sinal de ΔS para Na⁺(aq) + Cl⁻(aq) → NaCl(s)?",
+    "opcoes": [
+     "Positivo, porque a reação libera energia para o meio",
+     "Negativo, porque íons móveis passam a um sólido ordenado",
+     "Zero, porque o número de íons não muda",
+     "Positivo, porque as águas de hidratação ficam livres"
+    ],
+    "certa": 1,
+    "explica": "O sólido que precipita tem bem menos microestados acessíveis do que os íons livres em solução, então a entropia do sistema diminui.",
+    "fonte": "chem2e",
+    "origem": "seção 16.2, exercício 17 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Cloreto de amônio dissolve espontaneamente em água, e a solução esfria. Quais os sinais de ΔG, ΔH e ΔS desse processo?",
+    "opcoes": [
+     "ΔG < 0, ΔH < 0 e ΔS < 0",
+     "ΔG > 0, ΔH > 0 e ΔS > 0",
+     "ΔG < 0, ΔH > 0 e ΔS < 0",
+     "ΔG < 0, ΔH > 0 e ΔS > 0"
+    ],
+    "certa": 3,
+    "explica": "Espontâneo: ΔG < 0. A solução esfria: o processo absorve calor, ΔH > 0. Com ΔH positivo, só um ΔS positivo pode deixar ΔG negativo.",
+    "fonte": "chem2e",
+    "origem": "seção 16.4, exercício 64"
+   }
+  ],
+  "qui-geral2-3": [
+   {
+    "tipo": "multipla",
+    "q": "A constante da lei de Henry do CO₂ é 3,4 × 10⁻² mol/(L·atm) a 25 °C. Que pressão de CO₂ mantém sua concentração em 0,10 mol/L numa lata de refrigerante?",
+    "opcoes": [
+     "3,4 × 10⁻³ atm",
+     "2,9 atm",
+     "0,34 atm",
+     "29 atm"
+    ],
+    "certa": 1,
+    "explica": "C = kP, então P = C/k = 0,10 ÷ 0,034 = 2,9 atm. Multiplicar em vez de dividir dá 3,4 × 10⁻³ atm.",
+    "fonte": "chem2e",
+    "origem": "seção 11.3, exercício 23"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma solução 1,0 mol/kg de HCl em benzeno congela a 0,4 °C. O benzeno puro congela a 5,5 °C, com K_f = 5,14 °C·kg/mol. O HCl é eletrólito em benzeno?",
+    "opcoes": [
+     "Sim: o abaixamento é o dobro do esperado para i = 1",
+     "Sim: o HCl é ácido forte e se ioniza em qualquer solvente",
+     "Não: o abaixamento de 5,1 °C é o esperado para i = 1",
+     "Não dá para dizer sem a massa molar do HCl"
+    ],
+    "certa": 2,
+    "explica": "Sem ionização, ΔT_f = 1,0 × 5,14 = 5,1 °C, exatamente o observado (5,5 − 0,4). Logo o HCl não se ioniza em benzeno.",
+    "fonte": "chem2e",
+    "origem": "seção 11.4, exercício 51"
+   },
+   {
+    "tipo": "multipla",
+    "q": "12,0 g de um não eletrólito dissolvidos em 80,0 g de água congelam a −1,94 °C (K_f = 1,86 °C·kg/mol). Qual a massa molar da substância?",
+    "opcoes": [
+     "144 g/mol",
+     "0,144 g/mol",
+     "41,5 g/mol",
+     "11,5 g/mol"
+    ],
+    "certa": 0,
+    "explica": "m = 1,94 ÷ 1,86 = 1,04 mol/kg; em 0,0800 kg há 0,0834 mol; 12,0 g ÷ 0,0834 mol = 144 g/mol.",
+    "fonte": "chem2e",
+    "origem": "seção 11.4, exercício 53"
+   },
+   {
+    "tipo": "multipla",
+    "q": "0,210 g de enxofre dissolvidos em 17,8 g de CS₂ (K_b = 2,34 °C·kg/mol) elevam o ponto de ebulição em 0,107 °C. Qual a fórmula da molécula de enxofre nesse solvente?",
+    "opcoes": [
+     "S₂",
+     "S₄",
+     "S₆",
+     "S₈"
+    ],
+    "certa": 3,
+    "explica": "m = 0,107 ÷ 2,34 = 0,0457 mol/kg; em 0,0178 kg, 8,14 × 10⁻⁴ mol; 0,210 g ÷ 8,14 × 10⁻⁴ mol ≈ 258 g/mol ≈ 8 × 32,06: S₈.",
+    "fonte": "chem2e",
+    "origem": "seção 11.4, exercício 57"
+   },
+   {
+    "tipo": "multipla",
+    "q": "0,100 L de solução com 0,0750 g da enzima lisozima tem pressão osmótica de 1,32 × 10⁻³ atm a 25 °C. Qual a massa molar da lisozima?",
+    "opcoes": [
+     "1,17 × 10³ g/mol",
+     "1,39 × 10⁴ g/mol",
+     "1,39 × 10⁷ g/mol",
+     "5,40 × 10⁻⁶ g/mol"
+    ],
+    "certa": 1,
+    "explica": "n = ΠV/RT = 1,32 × 10⁻³ × 0,100 ÷ (0,08206 × 298) = 5,40 × 10⁻⁶ mol; 0,0750 g ÷ 5,40 × 10⁻⁶ mol = 1,39 × 10⁴ g/mol. Usar 25 em vez de 298 K dá 1,17 × 10³.",
+    "fonte": "chem2e",
+    "origem": "seção 11.4, exercício 59"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma solução aquosa de NaCl congela a −0,93 °C. Qual seu ponto de ebulição? (K_f = 1,86 e K_b = 0,512 °C·kg/mol)",
+    "opcoes": [
+     "100,93 °C",
+     "100,52 °C",
+     "99,07 °C",
+     "100,26 °C"
+    ],
+    "certa": 3,
+    "explica": "i·m = 0,93 ÷ 1,86 = 0,50 mol/kg; ΔT_b = 0,50 × 0,512 = 0,26 °C, logo 100,26 °C. O fator de van't Hoff já está dentro de i·m.",
+    "fonte": "chem2e",
+    "origem": "seção 11.4, exercício 63"
+   }
+  ],
+  "qui-geral2-4": [
+   {
+    "tipo": "multipla",
+    "q": "Se as concentrações de reagentes e produtos são iguais, o sistema está em equilíbrio?",
+    "opcoes": [
+     "Sim, porque as velocidades direta e inversa também ficam iguais",
+     "Só se K for igual a 1",
+     "Não, porque no equilíbrio os produtos sempre predominam",
+     "Não necessariamente: no equilíbrio as concentrações ficam constantes, não iguais"
+    ],
+    "certa": 3,
+    "explica": "O equilíbrio se caracteriza por concentrações constantes, com velocidades direta e inversa iguais; os valores dessas concentrações não precisam coincidir.",
+    "fonte": "chem2e",
+    "origem": "seção 13.1, exercício 5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "0,72 mol de PCl₅ é aquecido num frasco de 1,00 L. No equilíbrio há 0,40 mol de PCl₃ e 0,40 mol de Cl₂. Qual o K_c de PCl₅ ⇌ PCl₃ + Cl₂ nessa temperatura?",
+    "opcoes": [
+     "0,22",
+     "0,50",
+     "2,0",
+     "1,25"
+    ],
+    "certa": 1,
+    "explica": "Restam 0,72 − 0,40 = 0,32 mol/L de PCl₅; K_c = (0,40 × 0,40) ÷ 0,32 = 0,50. Usar 0,72 no denominador dá 0,22.",
+    "fonte": "chem2e",
+    "origem": "seção 13.4, exercício 54"
+   },
+   {
+    "tipo": "multipla",
+    "q": "PCl₅ puro, a 2,00 mol/L, se decompõe em PCl₃ e Cl₂ (K_c = 0,0211). Quais as concentrações no equilíbrio?",
+    "opcoes": [
+     "[PCl₅] = 2,00; [PCl₃] = [Cl₂] = 0,205 mol/L",
+     "[PCl₅] = 1,80; [PCl₃] = [Cl₂] = 0,195 mol/L",
+     "[PCl₅] = 1,98; [PCl₃] = [Cl₂] = 0,0211 mol/L",
+     "[PCl₅] = 1,90; [PCl₃] = [Cl₂] = 0,100 mol/L"
+    ],
+    "certa": 1,
+    "explica": "x²/(2,00 − x) = 0,0211 dá x = 0,195 mol/L; [PCl₅] = 1,80 mol/L. Desprezar x no denominador leva a 0,205, erro de 5%.",
+    "fonte": "chem2e",
+    "origem": "seção 13.4, exercício 78"
+   }
+  ],
+  "qui-geral2-5": [
+   {
+    "tipo": "multipla",
+    "q": "A 60 °C, K_w = 9,311 × 10⁻¹⁴. Qual o pH da água pura nessa temperatura, e ela é ácida, básica ou neutra?",
+    "opcoes": [
+     "pH = 7,00, neutra",
+     "pH = 6,52, ácida",
+     "pH = 6,52 e pOH = 7,48",
+     "pH = pOH = 6,52, neutra"
+    ],
+    "certa": 3,
+    "explica": "[H₃O⁺] = [OH⁻] = √K_w = 3,05 × 10⁻⁷ mol/L, pH = pOH = 6,52. Com as duas concentrações iguais, a água é neutra, embora o pH não seja 7.",
+    "fonte": "chem2e",
+    "origem": "seção 14.2, exercício 17"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A metilamina, CH₃NH₂, tem K_b = 4,4 × 10⁻⁴ a 25 °C. Qual o K_a de seu ácido conjugado, CH₃NH₃⁺?",
+    "opcoes": [
+     "4,4 × 10⁻⁴",
+     "2,3 × 10⁻¹¹",
+     "2,3 × 10³",
+     "4,4 × 10⁻¹⁸"
+    ],
+    "certa": 1,
+    "explica": "Para um par conjugado, K_a × K_b = K_w: K_a = 1,0 × 10⁻¹⁴ ÷ 4,4 × 10⁻⁴ = 2,3 × 10⁻¹¹.",
+    "fonte": "chem2e",
+    "origem": "seção 14.3, exercício 35"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual é mais ácido em cada par: NH₃ ou PH₃? H₂S ou HBr?",
+    "opcoes": [
+     "NH₃ e HBr",
+     "PH₃ e H₂S",
+     "PH₃ e HBr",
+     "NH₃ e H₂S"
+    ],
+    "certa": 2,
+    "explica": "Nos hidretos de não metais, a acidez cresce ao descer no grupo (PH₃ > NH₃) e ao andar para a direita no período (HBr > H₂S, e o Br ainda está abaixo do S).",
+    "fonte": "chem2e",
+    "origem": "seção 14.3, exercício 41 (d) e (e)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O vinagre branco tem 5,0% de ácido acético em massa e densidade 1,007 g/cm³. Qual o pH? (K_a = 1,8 × 10⁻⁵)",
+    "opcoes": [
+     "2,41",
+     "0,08",
+     "4,74",
+     "1,72"
+    ],
+    "certa": 0,
+    "explica": "1 L tem 50,4 g de ácido, 0,839 mol/L; [H₃O⁺] = √(1,8 × 10⁻⁵ × 0,839) = 3,9 × 10⁻³ mol/L, pH 2,41. Tratar como ácido forte daria 0,08.",
+    "fonte": "chem2e",
+    "origem": "seção 14.3, exercício 62"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A nicotina, C₁₀H₁₄N₂, aceita dois prótons (K_b1 = 7 × 10⁻⁷; K_b2 = 1,4 × 10⁻¹¹). Numa solução 0,050 mol/L de nicotina, qual a concentração da forma diprotonada, C₁₀H₁₄N₂H₂²⁺?",
+    "opcoes": [
+     "1,9 × 10⁻⁴ mol/L",
+     "7 × 10⁻⁷ mol/L",
+     "5,3 × 10⁻¹¹ mol/L",
+     "1,4 × 10⁻¹¹ mol/L"
+    ],
+    "certa": 3,
+    "explica": "A primeira etapa dá [BH⁺] = [OH⁻] = 1,9 × 10⁻⁴ mol/L; na segunda, esses dois termos se cancelam e [BH₂²⁺] ≈ K_b2 = 1,4 × 10⁻¹¹ mol/L.",
+    "fonte": "chem2e",
+    "origem": "seção 14.3, exercício 64"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Soluções aquosas de FeCl₃, K₂CO₃, NH₄Br e KClO₄ são, respectivamente:",
+    "opcoes": [
+     "neutra, básica, ácida e neutra",
+     "ácida, básica, ácida e neutra",
+     "ácida, básica, neutra e ácida",
+     "ácida, neutra, ácida e neutra"
+    ],
+    "certa": 1,
+    "explica": "Fe³⁺ hidratado e NH₄⁺ são ácidos; CO₃²⁻ é base; K⁺ e ClO₄⁻ não reagem com a água, e o KClO₄ dá solução neutra.",
+    "fonte": "chem2e",
+    "origem": "seção 14.4, exercício 70"
+   }
+  ],
+  "qui-geral2-6": [
+   {
+    "tipo": "multipla",
+    "q": "Qual a [H₃O⁺] numa solução 0,25 mol/L de CH₃CO₂H e 0,030 mol/L de NaCH₃CO₂? (K_a = 1,8 × 10⁻⁵)",
+    "opcoes": [
+     "2,2 × 10⁻⁶ mol/L",
+     "2,1 × 10⁻³ mol/L",
+     "1,5 × 10⁻⁴ mol/L",
+     "1,8 × 10⁻⁵ mol/L"
+    ],
+    "certa": 2,
+    "explica": "No tampão, [H₃O⁺] = K_a × [ácido]/[base] = 1,8 × 10⁻⁵ × 0,25 ÷ 0,030 = 1,5 × 10⁻⁴ mol/L. Inverter a razão dá 2,2 × 10⁻⁶.",
+    "fonte": "chem2e",
+    "origem": "seção 14.6, exercício 80"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual o pH de um tampão com 0,20 mol de NH₃ e 0,40 mol de NH₄NO₃ em 1,00 L? (K_b do NH₃ = 1,8 × 10⁻⁵)",
+    "opcoes": [
+     "9,56",
+     "5,05",
+     "9,26",
+     "8,95"
+    ],
+    "certa": 3,
+    "explica": "pOH = pK_b + log([NH₄⁺]/[NH₃]) = 4,74 + log 2 = 5,05; pH = 14 − 5,05 = 8,95. Com a razão invertida, pH 9,56.",
+    "fonte": "chem2e",
+    "origem": "seção 14.6, exercício 86"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quanto NaCH₃CO₂·3H₂O (136,08 g/mol) deve ser dissolvido em 0,300 L de ácido acético 0,50 mol/L para um tampão de pH 5,00? (K_a = 1,8 × 10⁻⁵; despreze a variação de volume)",
+    "opcoes": [
+     "37 g",
+     "22 g",
+     "11 g",
+     "20 g"
+    ],
+    "certa": 0,
+    "explica": "[base]/[ácido] = K_a/[H₃O⁺] = 1,8; com 0,15 mol de ácido, são 0,27 mol de acetato × 136,08 g/mol = 37 g. Usar a massa molar do sal anidro dá 22 g.",
+    "fonte": "chem2e",
+    "origem": "seção 14.6, exercício 88"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Como escolher o indicador para titular uma base fraca com um ácido forte?",
+    "opcoes": [
+     "Um que mude de cor na faixa básica, como a fenolftaleína",
+     "Um que mude de cor na faixa ácida, como o alaranjado de metila",
+     "Qualquer um que mude perto de pH 7, como o azul de bromotimol",
+     "Um que só mude abaixo de pH 1, já que o titulante é ácido forte"
+    ],
+    "certa": 1,
+    "explica": "No ponto de equivalência só resta o ácido conjugado da base fraca, e a solução é levemente ácida; o indicador deve virar na faixa ácida, em torno desse pH.",
+    "fonte": "chem2e",
+    "origem": "seção 14.7, exercício 92"
+   }
+  ],
+  "qui-geral2-7": [
+   {
+    "tipo": "multipla",
+    "q": "Uma solução está saturada de Ag₂CrO₄, com 1,0 g do sólido no fundo. Juntam-se mais 100 g de Ag₂CrO₄ sólido. O que acontece com [Ag⁺] e [CrO₄²⁻]?",
+    "opcoes": [
+     "As duas aumentam cem vezes",
+     "Aumentam até atingir de novo o Kps",
+     "Não mudam",
+     "Diminuem, por efeito do íon comum"
+    ],
+    "certa": 2,
+    "explica": "A atividade de um sólido puro vale 1, com pouco ou muito sólido; a solução já estava saturada, e as concentrações continuam as mesmas.",
+    "fonte": "chem2e",
+    "origem": "seção 15.1, exercício 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual a solubilidade molar do PbI₂ (Kps = 1,4 × 10⁻⁸), supondo que só ocorra a dissolução?",
+    "opcoes": [
+     "1,2 × 10⁻⁴ mol/L",
+     "2,4 × 10⁻³ mol/L",
+     "3,5 × 10⁻⁹ mol/L",
+     "1,5 × 10⁻³ mol/L"
+    ],
+    "certa": 3,
+    "explica": "Kps = [Pb²⁺][I⁻]² = x(2x)² = 4x³, então x = (1,4 × 10⁻⁸ ÷ 4)^(1/3) = 1,5 × 10⁻³ mol/L. Tirar a raiz quadrada de Kps dá 1,2 × 10⁻⁴.",
+    "fonte": "chem2e",
+    "origem": "seção 15.1, exercício 13 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma solução tem 0,0758 mol/L de Ba²⁺. Em que concentração de sulfato o BaSO₄ (Kps = 1,08 × 10⁻¹⁰) começa a precipitar?",
+    "opcoes": [
+     "1,42 × 10⁻⁹ mol/L",
+     "1,04 × 10⁻⁵ mol/L",
+     "8,19 × 10⁻¹² mol/L",
+     "7,02 × 10⁸ mol/L"
+    ],
+    "certa": 0,
+    "explica": "A precipitação começa quando Q = Kps: [SO₄²⁻] = 1,08 × 10⁻¹⁰ ÷ 0,0758 = 1,42 × 10⁻⁹ mol/L.",
+    "fonte": "chem2e",
+    "origem": "seção 15.1, exercício 33"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma solução tem 1,0 × 10⁻² mol/L de KI e 0,10 mol/L de KCl. Adiciona-se AgNO₃ aos poucos. Qual sólido se forma primeiro? (Kps: AgCl 1,6 × 10⁻¹⁰; AgI 1,5 × 10⁻¹⁶)",
+    "opcoes": [
+     "AgCl, porque o cloreto está dez vezes mais concentrado",
+     "AgI, porque exige [Ag⁺] muito menor para atingir seu Kps",
+     "Os dois ao mesmo tempo, porque têm a mesma estequiometria 1 : 1",
+     "AgCl, porque seu Kps é maior que o do AgI"
+    ],
+    "certa": 1,
+    "explica": "AgI precipita quando [Ag⁺] passa de 1,5 × 10⁻¹⁴ mol/L; AgCl só quando passa de 1,6 × 10⁻⁹ mol/L. O AgI vem primeiro.",
+    "fonte": "chem2e",
+    "origem": "seção 15.1, exercício 47"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O ácido bórico, H₃BO₃, é ácido de Lewis, não de Brønsted-Lowry. Como ele reage com a água, e qual a forma do ânion formado?",
+    "opcoes": [
+     "Doa um próton de um grupo OH e forma H₂BO₃⁻, trigonal plano, com boro sp²",
+     "Aceita um OH⁻ da água e forma B(OH)₄⁻, quadrado-planar, com boro dsp²",
+     "Aceita um OH⁻ da água e forma B(OH)₄⁻, tetraédrico, com boro sp³",
+     "Doa um par de elétrons à água e forma H₃BO₃·H₂O, piramidal"
+    ],
+    "certa": 2,
+    "explica": "O boro, com o octeto incompleto, recebe o par de um OH⁻ da água, liberando H⁺: H₃BO₃ + H₂O → B(OH)₄⁻ + H⁺. O ânion é tetraédrico, coerente com sp³.",
+    "fonte": "chem2e",
+    "origem": "seção 15.2, exercício 84"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quais destes compostos são mais solúveis em HClO₄ 0,01 mol/L do que em água pura: AgBr, BaF₂, Ca₃(PO₄)₂, ZnS, PbI₂?",
+    "opcoes": [
+     "Todos, porque o ácido aumenta a força iônica",
+     "Só AgBr e PbI₂, cujos ânions são de ácidos fortes",
+     "Nenhum, porque o H⁺ não participa desses equilíbrios",
+     "BaF₂, Ca₃(PO₄)₂ e ZnS"
+    ],
+    "certa": 3,
+    "explica": "F⁻, PO₄³⁻ e S²⁻ são bases conjugadas de ácidos fracos; o H₃O⁺ do ácido os consome e desloca a dissolução. Br⁻ e I⁻ vêm de ácidos fortes e não reagem.",
+    "fonte": "chem2e",
+    "origem": "seção 15.3, exercício 103"
+   }
+  ],
+  "qui-geral2-8": [
+   {
+    "tipo": "multipla",
+    "q": "Escreva a reação da pilha Cu(s)│Cu²⁺(aq)║Au³⁺(aq)│Au(s) e calcule seu potencial-padrão (E°: Au³⁺/Au +1,498 V; Cu²⁺/Cu +0,34 V). Ela é espontânea?",
+    "opcoes": [
+     "Cu + Au³⁺ → Cu²⁺ + Au; +1,16 V; espontânea",
+     "3Cu + 2Au³⁺ → 3Cu²⁺ + 2Au; +1,84 V; espontânea",
+     "3Cu²⁺ + 2Au → 3Cu + 2Au³⁺; −1,16 V; não espontânea",
+     "3Cu + 2Au³⁺ → 3Cu²⁺ + 2Au; +1,16 V; espontânea"
+    ],
+    "certa": 3,
+    "explica": "Cobre se oxida no ânodo e ouro se reduz no cátodo; seis elétrons pedem 3 Cu e 2 Au³⁺. E° = 1,498 − 0,34 = +1,16 V > 0: espontânea. Os potenciais não se multiplicam pelos coeficientes.",
+    "fonte": "chem2e",
+    "origem": "seção 17.3, exercício 23"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma reação com E°cel = +0,434 V transfere n = 2 elétrons. Qual seu ΔG°?",
+    "opcoes": [
+     "−41,9 kJ",
+     "+83,7 kJ",
+     "−83,7 kJ",
+     "−8,37 × 10⁴ kJ"
+    ],
+    "certa": 2,
+    "explica": "ΔG° = −nFE° = −2 × 96 485 C/mol × 0,434 V = −83,7 kJ.",
+    "fonte": "chem2e",
+    "origem": "seção 17.4, exercício 27 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Entre Ag, Au, Mg, Ni e Zn, quais servem de ânodo de sacrifício para proteger um tanque de aço enterrado? (Use E° = −0,447 V para o aço.)",
+    "opcoes": [
+     "Mg e Zn",
+     "Ag e Au",
+     "Ni e Zn",
+     "Mg, Ni e Zn"
+    ],
+    "certa": 0,
+    "explica": "O ânodo de sacrifício precisa ter potencial de redução mais negativo que o do ferro, para se oxidar no lugar dele: Mg (−2,37 V) e Zn (−0,76 V). O Ni (−0,26 V) não serve.",
+    "fonte": "chem2e",
+    "origem": "seção 17.6, exercício 38"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Passa uma carga de 3,33 × 10⁵ C pela eletrólise de AlCl₃ fundido. Que massas de Al e de Cl₂ se formam?",
+    "opcoes": [
+     "93,1 g de Al e 122 g de Cl₂",
+     "31,0 g de Al e 61,2 g de Cl₂",
+     "46,6 g de Al e 245 g de Cl₂",
+     "31,0 g de Al e 122 g de Cl₂"
+    ],
+    "certa": 3,
+    "explica": "3,33 × 10⁵ C ÷ 96 485 C/mol = 3,45 mol de elétrons; Al³⁺ pede 3 e⁻ (1,15 mol, 31,0 g) e cada Cl₂ libera 2 e⁻ (1,73 mol, 122 g).",
+    "fonte": "chem2e",
+    "origem": "seção 17.7, exercício 46 (c)"
+   }
+  ],
+  "qui-geral2-9": [
+   {
+    "tipo": "multipla",
+    "q": "A reação CO(g) + NO₂(g) → CO₂(g) + NO(g) tem lei de velocidade v = k[NO₂]². O que acontece com a velocidade se (a) a pressão de NO₂ cai de 0,50 para 0,25 atm e (b) [CO] passa de 0,01 para 0,03 mol/L?",
+    "opcoes": [
+     "(a) cai à metade; (b) triplica",
+     "(a) cai a um quarto; (b) não muda",
+     "(a) cai a um quarto; (b) triplica",
+     "(a) cai à metade; (b) não muda"
+    ],
+    "certa": 1,
+    "explica": "Com ordem 2 em NO₂, reduzir [NO₂] à metade divide a velocidade por 4; o CO não aparece na lei de velocidade, então sua concentração não a altera.",
+    "fonte": "chem2e",
+    "origem": "seção 12.3, exercício 15"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Para 2NOCl(g) → 2NO(g) + Cl₂(g), [NOCl] = 0,10; 0,20; 0,30 mol/L dão velocidades 8,0 × 10⁻¹⁰; 3,2 × 10⁻⁹; 7,2 × 10⁻⁹ mol·L⁻¹·h⁻¹. Qual a lei de velocidade?",
+    "opcoes": [
+     "v = k[NOCl]; k = 8,0 × 10⁻⁹ h⁻¹; primeira ordem",
+     "v = k[NOCl]²; k = 8,0 × 10⁻⁹ L·mol⁻¹·h⁻¹; segunda ordem",
+     "v = k[NOCl]²; k = 8,0 × 10⁻⁸ L·mol⁻¹·h⁻¹; segunda ordem",
+     "v = k[NOCl]³; k = 8,0 × 10⁻⁷ L²·mol⁻²·h⁻¹; terceira ordem"
+    ],
+    "certa": 2,
+    "explica": "Dobrar [NOCl] multiplica a velocidade por 4 e triplicar, por 9: segunda ordem. k = 8,0 × 10⁻¹⁰ ÷ (0,10)² = 8,0 × 10⁻⁸ L·mol⁻¹·h⁻¹.",
+    "fonte": "chem2e",
+    "origem": "seção 12.3, exercício 23"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O decaimento do fósforo-32 é de primeira ordem, com k = 4,85 × 10⁻² dia⁻¹. Qual a meia-vida?",
+    "opcoes": [
+     "20,6 dias",
+     "14,3 dias",
+     "3,36 × 10⁻² dias",
+     "7,15 dias"
+    ],
+    "certa": 1,
+    "explica": "Em primeira ordem, t₁/₂ = ln 2/k = 0,693 ÷ 0,0485 dia⁻¹ = 14,3 dias. 1/k dá 20,6 dias.",
+    "fonte": "chem2e",
+    "origem": "seção 12.4, exercício 36"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um esteroide tem meia-vida de 42 dias no corpo e se degrada em primeira ordem. Depois de quanto tempo resta 1/64 da dose?",
+    "opcoes": [
+     "2688 dias",
+     "126 dias",
+     "1344 dias",
+     "252 dias"
+    ],
+    "certa": 3,
+    "explica": "1/64 = (1/2)⁶: são seis meias-vidas, 6 × 42 = 252 dias.",
+    "fonte": "chem2e",
+    "origem": "seção 12.4, exercício 46"
+   }
+  ],
+  "qui-geral2-10": [
+   {
+    "tipo": "multipla",
+    "q": "Que dois fatores podem impedir que uma colisão entre reagentes produza reação?",
+    "opcoes": [
+     "Energia abaixo da energia de ativação e orientação desfavorável",
+     "Ausência de catalisador e concentração baixa",
+     "Pressão baixa e temperatura alta",
+     "ΔH positivo e ΔS negativo"
+    ],
+    "certa": 0,
+    "explica": "Pela teoria das colisões, as moléculas precisam colidir com energia suficiente para alcançar o complexo ativado e com a orientação certa.",
+    "fonte": "chem2e",
+    "origem": "seção 12.5, exercício 50"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A velocidade de uma reação dobra a cada 10 °C de aumento. Quantas vezes mais rápida ela fica a 45 °C e a 95 °C, comparada com 25 °C?",
+    "opcoes": [
+     "2 e 7 vezes",
+     "4 e 14 vezes",
+     "4 e 128 vezes",
+     "20 e 70 vezes"
+    ],
+    "certa": 2,
+    "explica": "De 25 para 45 °C são dois intervalos de 10 °C: 2² = 4. De 25 para 95 °C são sete: 2⁷ = 128.",
+    "fonte": "chem2e",
+    "origem": "seção 12.5, exercício 56"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A 325 °C, a decomposição C₄H₈ → 2C₂H₄ tem k = 6,1 × 10⁻⁸ s⁻¹ e E_a = 261 kJ/mol. Qual o fator de frequência A?",
+    "opcoes": [
+     "6,4 × 10⁻⁸ s⁻¹",
+     "9,8 × 10⁻³¹ s⁻¹",
+     "5,4 × 10³⁴ s⁻¹",
+     "3,9 × 10¹⁵ s⁻¹"
+    ],
+    "certa": 3,
+    "explica": "A = k·e^{E_a/RT}, com T = 598 K: E_a/RT = 261 000 ÷ (8,314 × 598) ≈ 52,5, e A ≈ 3,9 × 10¹⁵ s⁻¹. Esquecer de passar kJ para J dá 6,4 × 10⁻⁸.",
+    "fonte": "chem2e",
+    "origem": "seção 12.5, exercício 58"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual a lei de velocidade das reações elementares termoleculares A + 2B → produtos e 3A → produtos?",
+    "opcoes": [
+     "v = k[A][B] e v = k[A]",
+     "v = k[A][B]² e v = k[A]³",
+     "Só podem ser obtidas por experimento",
+     "v = k[A]²[B] e v = k[A]³"
+    ],
+    "certa": 1,
+    "explica": "Numa etapa elementar, a ordem de cada reagente é igual ao seu coeficiente; só para reações globais a lei precisa vir do experimento.",
+    "fonte": "chem2e",
+    "origem": "seção 12.6, exercício 70"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por que um catalisador aumenta a velocidade de uma reação?",
+    "opcoes": [
+     "Porque desloca o equilíbrio para os produtos",
+     "Porque aumenta a energia cinética média das moléculas",
+     "Porque oferece um caminho de menor energia de ativação, acelerando também a reação inversa",
+     "Porque torna ΔH da reação mais negativo"
+    ],
+    "certa": 2,
+    "explica": "O catalisador abre um mecanismo de energia de ativação menor; as reações direta e inversa ficam mais rápidas e o equilíbrio é atingido antes, com a mesma constante.",
+    "fonte": "chem2e",
+    "origem": "seção 12.7, exercício 76"
+   }
+  ],
+  "qui-laboratorio-4": [
+   {
+    "tipo": "multipla",
+    "q": "Uma balança analítica tem tolerância de ±0,1 mg. Qual a menor massa que se pode pesar nela mantendo o erro relativo abaixo de 0,1%?",
+    "opcoes": [
+     "10 mg",
+     "100 mg",
+     "1 g",
+     "0,1 mg"
+    ],
+    "certa": 1,
+    "explica": "É preciso que 0,1 mg ÷ x ≤ 0,001, o que dá x ≥ 100 mg.",
+    "fonte": "harvey",
+    "origem": "cap. 4, problema 10"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Para dispensar 100,0 mL com a menor incerteza, dispõe-se de pipetas volumétricas de 50 mL (±0,05 mL), 25 mL (±0,03 mL) e 10 mL (±0,02 mL). Tratando as tolerâncias como erros aleatórios, que se somam em quadratura, qual a melhor escolha?",
+    "opcoes": [
+     "A pipeta de 50 mL duas vezes, por exigir menos transferências",
+     "A pipeta de 25 mL quatro vezes",
+     "A pipeta de 10 mL dez vezes, por ter a menor tolerância",
+     "Tanto faz: as três dão a mesma incerteza"
+    ],
+    "certa": 1,
+    "explica": "Para n usos da mesma pipeta, u = √n · u_pipeta: 50 mL dá ±0,071 mL, 25 mL dá ±0,060 mL e 10 mL dá ±0,063 mL. Menos transferências reduz erros determinados, não os aleatórios.",
+    "fonte": "harvey",
+    "origem": "cap. 4, problema 11"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Com uma proveta, a exatidão é de ±1% do volume máximo dela. Qual a incerteza relativa ao medir 15 mL numa proveta de 25 mL?",
+    "opcoes": [
+     "±1,0%",
+     "±3,3%",
+     "±1,7%",
+     "±0,25%"
+    ],
+    "certa": 2,
+    "explica": "A incerteza absoluta é 1% de 25 mL, ±0,25 mL, e 0,25 ÷ 15 = ±1,7%. Numa proveta de 50 mL seria ±0,50 mL, ou ±3,3%.",
+    "fonte": "harvey",
+    "origem": "cap. 2, problema 14"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Dissolvem-se 1,917 g de NaCl (58,44 g/mol) em 50 mL de água medidos numa proveta. Como se deve escrever a concentração dessa solução?",
+    "opcoes": [
+     "0,66 mol/L",
+     "0,6561 mol/L",
+     "0,656 mol/L",
+     "0,7 mol/L"
+    ],
+    "certa": 0,
+    "explica": "A proveta tem incerteza de cerca de 1 parte em 50, e isso limita o resultado a dois algarismos significativos: 0,66 mol/L.",
+    "fonte": "harvey",
+    "origem": "cap. 2, problema 18"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A solução de 1,917 g de NaCl (58,44 g/mol) é transferida quantitativamente para um balão volumétrico de 250,0 mL e completada até a marca. Qual a concentração final?",
+    "opcoes": [
+     "0,13 mol/L, pois a proveta usada antes limita o resultado",
+     "0,1312 mol/L",
+     "0,656 mol/L",
+     "0,1640 mol/L"
+    ],
+    "certa": 1,
+    "explica": "Toda a massa de NaCl vai para o balão, cuja incerteza é cerca de 1 parte em 2500; assim 1,917 ÷ 58,44 ÷ 0,2500 = 0,1312 mol/L, com quatro algarismos. A medida da proveta não entra no cálculo.",
+    "fonte": "harvey",
+    "origem": "cap. 2, problema 18"
+   }
+  ],
+  "qui-laboratorio-5": [
+   {
+    "tipo": "multipla",
+    "q": "A massa molar de um gás é obtida de M = gRT/(PV), com g = 0,118 ± 0,002 g, R = 0,082056 ± 0,000001 L·atm/(mol·K), T = 298,2 ± 0,1 K, P = 0,724 ± 0,005 atm e V = 0,250 ± 0,005 L. Qual o resultado com sua incerteza?",
+    "opcoes": [
+     "16,0 ± 0,1 g/mol",
+     "16,0 ± 0,71 g/mol",
+     "16,0 ± 0,3 g/mol",
+     "16,0 ± 0,4 g/mol"
+    ],
+    "certa": 3,
+    "explica": "Num produto e quociente, as incertezas relativas se somam em quadratura: √(0,017² + 1,2×10⁻⁵² + 0,00034² + 0,007² + 0,020²) = 0,0271, e 0,0271 × 16,0 = 0,43 g/mol.",
+    "fonte": "harvey",
+    "origem": "cap. 4, problema 5 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "No cálculo M = gRT/(PV) com g = 0,118 ± 0,002 g, T = 298,2 ± 0,1 K, P = 0,724 ± 0,005 atm e V = 0,250 ± 0,005 L, que medidas convém melhorar para reduzir a incerteza de M?",
+    "opcoes": [
+     "A massa e o volume",
+     "A temperatura, que tem a maior incerteza absoluta",
+     "A pressão e a temperatura",
+     "A constante dos gases"
+    ],
+    "certa": 0,
+    "explica": "O que pesa são as incertezas relativas: massa 0,017 e volume 0,020, contra 0,007 da pressão e 3,4×10⁻⁴ da temperatura.",
+    "fonte": "harvey",
+    "origem": "cap. 4, problema 5 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um composto higroscópico (121,34 ± 0,01 g/mol) é pesado por diferença: frasco com composto 23,5811 g, depois da transferência 22,1559 g (cada pesagem ±0,0001 g). A porção vai para um balão de 100 mL (±0,08 mL). Qual a concentração?",
+    "opcoes": [
+     "1,826 ± 0,001 mol/L",
+     "0,1175 ± 0,0001 mol/L",
+     "1,943 ± 0,001 mol/L",
+     "0,01175 ± 0,00001 mol/L"
+    ],
+    "certa": 1,
+    "explica": "A massa é a diferença, 1,4252 g, com u = √(0,0001² + 0,0001²) = 0,00014 g; 1,4252 ÷ 121,34 ÷ 0,1000 = 0,1175 mol/L e a incerteza relativa 0,00081 dá ±0,0001 mol/L.",
+    "fonte": "harvey",
+    "origem": "cap. 4, problema 7"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Dissolvem-se 0,250 g de Mn em 10 mL de HNO₃, transfere-se para um balão de 100 mL e completa-se; uma alíquota de 10 mL vai para um balão de 500 mL. Qual a concentração final de Mn?",
+    "opcoes": [
+     "2,50 × 10³ mg/L",
+     "500 mg/L",
+     "50,0 mg/L",
+     "5,00 mg/L"
+    ],
+    "certa": 2,
+    "explica": "0,250 g em 0,1000 L dá 2500 mg/L, e a diluição de 10,00 mL para 500,0 mL dá 50,0 mg/L; a propagação de incerteza dá ±0,3 mg/L.",
+    "fonte": "harvey",
+    "origem": "cap. 4, problema 6 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "No preparo da solução de Mn (0,250 g dissolvidos em 10 mL de HNO₃ medidos em proveta, balão de 100 mL e diluição de 10 mL para 500 mL), medir o HNO₃ com pipeta reduz a incerteza da concentração?",
+    "opcoes": [
+     "Sim, porque a proveta é a vidraria menos exata do procedimento",
+     "Sim, mas só se a massa também for pesada com tara",
+     "Não, porque a pipeta tem a mesma tolerância da proveta",
+     "Não, porque o volume de HNO₃ não entra no cálculo da concentração"
+    ],
+    "certa": 3,
+    "explica": "A concentração depende só da massa de Mn e dos volumes dos balões e da pipeta; o volume de HNO₃ não aparece na conta nem na incerteza.",
+    "fonte": "harvey",
+    "origem": "cap. 4, problema 6 (b)"
+   }
+  ],
+  "qui-laboratorio-6": [
+   {
+    "tipo": "multipla",
+    "q": "Oito análises de um aço de referência dão (% m/m de Cr) 16,968; 16,922; 16,840; 16,883; 16,887; 16,977; 16,857; 16,728. Média 16,883 e s = 0,0794. Qual o intervalo de 95% de confiança da média (t = 2,365 para 7 graus de liberdade)?",
+    "opcoes": [
+     "16,883 ± 0,1878",
+     "16,883 ± 0,066",
+     "16,883 ± 0,055",
+     "16,883 ± 0,079"
+    ],
+    "certa": 1,
+    "explica": "O intervalo é média ± t·s/√n = 16,883 ± 2,365 × 0,0794 ÷ √8 = 16,883 ± 0,066% m/m.",
+    "fonte": "harvey",
+    "origem": "cap. 4, problema 17"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma amostra com 40,0 ppt de um gás dá, em nove análises, média 36,1 ppt e s = 4,15 ppt. Com α = 0,05 (t crítico = 2,306 para 8 graus de liberdade), o que se conclui?",
+    "opcoes": [
+     "t_exp = 2,82: a diferença é significativa e não se explica só por erro aleatório",
+     "t_exp = 0,94: não há diferença significativa",
+     "t_exp = 2,82: não há diferença significativa, porque 36,1 está a menos de 1 s de 40,0",
+     "Não dá para testar sem conhecer o desvio-padrão verdadeiro"
+    ],
+    "certa": 0,
+    "explica": "t_exp = |40,0 − 36,1| · √9 ÷ 4,15 = 2,82, maior que 2,306; rejeita-se a hipótese nula.",
+    "fonte": "harvey",
+    "origem": "cap. 4, problema 18 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Sete leituras de absorbância de um padrão de valor esperado 0,640 dão média 0,639 e s = 0,00082. Com α = 0,01 (t crítico = 3,707 para 6 graus de liberdade), o espectrofotômetro tem erro?",
+    "opcoes": [
+     "Sim: t_exp = 3,23 supera o t crítico de 2,447",
+     "Não se pode concluir sem mais leituras",
+     "Sim: qualquer diferença entre média e valor esperado indica erro",
+     "Não há evidência: t_exp = 3,23 é menor que 3,707"
+    ],
+    "certa": 3,
+    "explica": "t_exp = |0,640 − 0,639| · √7 ÷ 0,00082 = 3,23 < 3,707; mantém-se a hipótese nula. Usar o t de α = 0,05 (2,447) leva à conclusão oposta.",
+    "fonte": "harvey",
+    "origem": "cap. 4, problema 19"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Hg em cinzas (ppb): digestão com HNO₃ dá 161, 165, 160, 167, 166 (média 163,8; s = 3,11); com HNO₃–HCl dá 159, 145, 140, 147, 143, 156 (média 148,3; s = 7,53). F crítico = 9,364 e t crítico (9 g.l.) = 2,262. As médias diferem a α = 0,05?",
+    "opcoes": [
+     "Não: F_exp = 5,86 mostra que os desvios diferem e o teste t não se aplica",
+     "Sim: F_exp = 5,86 permite juntar os desvios (s = 5,98) e t_exp = 4,28 supera 2,262",
+     "Não: t_exp = 1,73 fica abaixo de 2,262",
+     "Sim, porque 163,8 e 148,3 diferem em mais de 10 ppb"
+    ],
+    "certa": 1,
+    "explica": "F_exp = 7,53² ÷ 3,11² = 5,86 < 9,364, então os desvios podem ser combinados (s = 5,98); t_exp = (163,8 − 148,3) ÷ 5,98 × √(5·6/11) = 4,28 > 2,262.",
+    "fonte": "harvey",
+    "origem": "cap. 4, problema 22"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Cinco padrões de dicromato dão diferenças (medido − esperado) de 0,0001; 0,0013; −0,0003; 0,0015; −0,0006, com média 0,00040 e s = 0,00095. Com t crítico = 2,776 (α = 0,05; 4 g.l.), o espectrofotômetro é inexato?",
+    "opcoes": [
+     "Sim, porque a maioria das diferenças é positiva",
+     "Sim: t_exp = 2,11 supera o valor crítico",
+     "Não há evidência: t_exp = 0,94 é menor que 2,776",
+     "Não se aplica o teste t, pois os padrões têm concentrações diferentes"
+    ],
+    "certa": 2,
+    "explica": "É um teste t pareado: t_exp = 0,00040 · √5 ÷ 0,00095 = 0,942 < 2,776, e mantém-se a hipótese nula.",
+    "fonte": "harvey",
+    "origem": "cap. 4, problema 25"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Em dez resultados de um laboratório, o menor é 12,9, o seguinte 13,5 e o maior 14,2. Pelo teste Q de Dixon (Q crítico = 0,466 para n = 10, α = 0,05), o 12,9 deve ser descartado?",
+    "opcoes": [
+     "Sim, pois Q_exp = 0,462",
+     "Não, pois Q_exp = 0,462 fica abaixo de 0,466",
+     "Sim, pois Q_exp = 0,600",
+     "Não, pois Q_exp = 0,538"
+    ],
+    "certa": 1,
+    "explica": "Q_exp = (13,5 − 12,9) ÷ (14,2 − 12,9) = 0,462 < 0,466; o teste não aponta valor discrepante, embora fique perto do limite.",
+    "fonte": "harvey",
+    "origem": "cap. 4, problema 30"
+   }
+  ],
+  "qui-laboratorio-10": [
+   {
+    "tipo": "multipla",
+    "q": "Padrões de Cd²⁺ (nM) 15,4; 30,4; 44,9; 59,0; 72,7; 86,0 dão sinais (nA) 4,8; 11,4; 18,2; 26,6; 32,3; 37,7. Qual a reta de calibração por mínimos quadrados?",
+    "opcoes": [
+     "S = 0,477·C − 2,69",
+     "S = 0,477·C + 2,69",
+     "S = 2,10·C − 2,69",
+     "S = 0,434·C"
+    ],
+    "certa": 0,
+    "explica": "Com Σx = 308,4, Σy = 131,0, Σxy = 8397,5 e Σx² = 19339,6, a inclinação é 0,477 nA/nM e o intercepto −2,69 nA. Forçar a reta pela origem dá 0,434.",
+    "fonte": "harvey",
+    "origem": "cap. 5, problema 8 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A calibração de Cd²⁺ dá S = 0,477·C − 2,69 em pH 4,6 e S = 1,43·C − 5,02 em pH 3,7 (S em nA, C em nM). Comparando os dois pHs, o que se conclui sobre a sensibilidade?",
+    "opcoes": [
+     "Igual nos dois pHs, pois os padrões são os mesmos",
+     "Maior em pH 4,6, que tem o menor intercepto em módulo",
+     "Três vezes maior em pH 3,7",
+     "Duas vezes maior em pH 3,7, pela razão dos interceptos"
+    ],
+    "certa": 2,
+    "explica": "A sensibilidade é a inclinação: 1,43 ÷ 0,477 = 3,00.",
+    "fonte": "harvey",
+    "origem": "cap. 5, problema 8 (c)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Com a calibração S = 1,43·C − 5,02 (S em nA, C em nM), uma amostra dá 66,3 nA. Qual a concentração de Cd²⁺?",
+    "opcoes": [
+     "42,9 nM",
+     "46,4 nM",
+     "145 nM",
+     "49,9 nM"
+    ],
+    "certa": 3,
+    "explica": "C = (S − b₀) ÷ b₁ = (66,3 + 5,02) ÷ 1,43 = 49,9 nM; o intervalo de 95% é ±5,9 nM.",
+    "fonte": "harvey",
+    "origem": "cap. 5, problema 8 (d)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Numa padronização interna, a regressão de S_A/S_PI contra C_A/C_PI dá intercepto 0,3037 ± 0,2484 e inclinação 0,5576 ± 0,1001 (95% de confiança). Por que os autores julgaram o modelo inadequado?",
+    "opcoes": [
+     "Porque a inclinação é menor que 1",
+     "Porque o intervalo do intercepto não inclui zero e os resíduos mostram curvatura",
+     "Porque o intervalo da inclinação é largo demais",
+     "Porque cada padrão foi medido duas vezes"
+    ],
+    "certa": 1,
+    "explica": "Se a razão de sinais fosse proporcional à razão de concentrações, o intercepto seria zero; o intervalo não inclui zero e os dados têm curvatura sutil.",
+    "fonte": "harvey",
+    "origem": "cap. 5, problema 10 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Três conjuntos de dados dão a mesma regressão: inclinação 0,500, intercepto 3,00 e s_r = 1,24. Nos gráficos de resíduos, o primeiro espalha-se ao acaso em torno de zero e os outros dois mostram padrão nítido. O que se conclui?",
+    "opcoes": [
+     "Os três conjuntos são equivalentes, pois têm as mesmas estatísticas",
+     "Só o terceiro é inadequado, pois tem o maior resíduo",
+     "Só o primeiro é bem descrito por uma reta",
+     "Nenhum é bem descrito, pois s_r é alto nos três"
+    ],
+    "certa": 2,
+    "explica": "Estatísticas iguais não garantem o mesmo ajuste: resíduos com padrão mostram que a reta não descreve os conjuntos 2 e 3.",
+    "fonte": "harvey",
+    "origem": "cap. 5, problema 12 (b)"
+   }
+  ],
+  "qui-analitica-2": [
+   {
+    "tipo": "multipla",
+    "q": "Três medidas de um padrão de 10,0 ppm dão 0,163; 0,157 e 0,161, e o branco dos reagentes dá 0,002. Qual a concentração de uma amostra com sinal 0,118?",
+    "opcoes": [
+     "7,36 ppm",
+     "13,58 ppm",
+     "7,33 ppm",
+     "7,24 ppm"
+    ],
+    "certa": 2,
+    "explica": "Com a média 0,1603 = k·(10,0) + 0,002, k = 0,01583 ppm⁻¹; então 0,118 = 0,01583·C + 0,002 dá C = 7,33 ppm.",
+    "fonte": "harvey",
+    "origem": "cap. 5, problema 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma amostra de 50,00 mL dá sinal 11,5. Outra alíquota de 50 mL, com 1,00 mL de padrão de 10,0 ppm adicionado, dá 23,1. Qual a concentração do analito na amostra?",
+    "opcoes": [
+     "0,196 ppm",
+     "0,198 ppm",
+     "9,91 ppm",
+     "0,191 ppm"
+    ],
+    "certa": 3,
+    "explica": "11,5/C = 23,1/[C·50,00/51,00 + 10,0·1,00/51,00], o que dá 23,1·C = 11,27·C + 2,255 e C = 0,191 ppm; a diluição da amostra pela adição também conta.",
+    "fonte": "harvey",
+    "origem": "cap. 5, problema 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um padrão com 10,0 mg/L de analito e 15,0 mg/L de padrão interno dá sinais 0,155 e 0,233. A amostra, com o padrão interno também em 15,0 mg/L, dá 0,274 e 0,198. Qual a concentração do analito?",
+    "opcoes": [
+     "13,8 mg/L",
+     "17,68 mg/L",
+     "20,8 mg/L",
+     "4,81 mg/L"
+    ],
+    "certa": 2,
+    "explica": "No padrão, K = (0,155/0,233) ÷ 10,0 = 0,06652 L/mg; na amostra, C = (0,274/0,198) ÷ 0,06652 = 20,8 mg/L.",
+    "fonte": "harvey",
+    "origem": "cap. 5, problema 6"
+   },
+   {
+    "tipo": "multipla",
+    "q": "10,00 g de amostra são diluídos a 250 mL. Uma alíquota de 10,00 mL levada a 25,00 mL dá sinal 0,235; outra alíquota de 10,00 mL com 10,00 mL de padrão de 1,00 ppm, levada a 25,00 mL, dá 0,502. Qual o teor do analito na amostra sólida?",
+    "opcoes": [
+     "8,800 × 10⁻³ % m/m",
+     "2,20 × 10⁻⁵ % m/m",
+     "5,50 × 10⁻³ % m/m",
+     "2,20 × 10⁻³ % m/m"
+    ],
+    "certa": 3,
+    "explica": "0,235/(0,400·C) = 0,502/(0,400·C + 0,400) dá C = 0,880 ppm na solução; 0,880 mg/L × 0,250 L = 0,220 mg em 10,00 g, ou 2,20 × 10⁻³ % m/m.",
+    "fonte": "harvey",
+    "origem": "cap. 5, problema 3"
+   }
+  ],
+  "qui-analitica-3": [
+   {
+    "tipo": "multipla",
+    "q": "A constante de amostragem do ²⁴Na em fígado homogeneizado é cerca de 35 g. Qual o desvio-padrão relativo de amostragem esperado para amostras de 1,0 g?",
+    "opcoes": [
+     "5,9%",
+     "35%",
+     "17%",
+     "3,5%"
+    ],
+    "certa": 0,
+    "explica": "Pela constante de amostragem, m·R² = K_s, logo R = √(35 g ÷ 1,0 g) = 5,9%.",
+    "fonte": "harvey",
+    "origem": "cap. 7, problema 8 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Com desvio de amostragem de 5,9% por amostra de 1,0 g, quantas amostras são necessárias para erro máximo de ±5% a 95% de confiança?",
+    "opcoes": [
+     "5, usando t = 1,960",
+     "11, usando t de 4 graus de liberdade",
+     "8, iterando até o t concordar com o número de amostras",
+     "1, pois 5,9% já está perto de 5%"
+    ],
+    "certa": 2,
+    "explica": "n = t²s²/e² depende de t, que depende de n; itera-se até haver acordo: com t(0,05; 7) = 2,365, n = 2,365² × 5,9² ÷ 5,0² = 7,8, isto é, 8 amostras.",
+    "fonte": "harvey",
+    "origem": "cap. 7, problema 8 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A variância de amostragem é 0,050 e a do método 0,0025. Qual esquema dá o menor erro: (a) nove amostras analisadas uma vez; (b) uma amostra analisada nove vezes; (c) cinco amostras analisadas duas vezes?",
+    "opcoes": [
+     "(b), porque repetir a análise elimina o erro aleatório",
+     "(a), com erro de cerca de ±0,18",
+     "(c), porque combina amostragem e repetição",
+     "Os três dão o mesmo erro, pois fazem cerca de nove análises"
+    ],
+    "certa": 1,
+    "explica": "e = t·√(s²_amostra/n_amostras + s²_método/(n_amostras·n_rep)) dá 0,176 em (a), 0,517 em (b) e 0,229 em (c); como a amostragem domina, o que mais ajuda é coletar mais amostras.",
+    "fonte": "harvey",
+    "origem": "cap. 7, problema 12"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um soluto tem razão de distribuição D = 7,5 entre éter e água. Extraindo 50,0 mL de amostra aquosa, qual a eficiência com uma porção de 50,0 mL de éter e com cinco porções de 10,0 mL?",
+    "opcoes": [
+     "88,2% nos dois casos, pois o volume total é o mesmo",
+     "88,2% e 99,0%",
+     "99,0% e 88,2%",
+     "86,7% e 99,0%"
+    ],
+    "certa": 1,
+    "explica": "A fração que resta é [V_aq/(D·V_org + V_aq)]ⁿ: 50/(7,5·50 + 50) = 0,118 numa extração e [50/(7,5·10 + 50)]⁵ = 0,0102 em cinco.",
+    "fonte": "harvey",
+    "origem": "cap. 7, problema 22"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um ácido fraco (Ka = 1,0 × 10⁻⁵, K_D = 1,2 × 10³) em 50,0 mL de amostra a pH 7,0 é extraído com porções de 50,0 mL de solvente orgânico. Quantas extrações são necessárias para extrair 99,9%?",
+    "opcoes": [
+     "Uma, pois K_D é muito grande",
+     "Duas",
+     "Dez",
+     "Três"
+    ],
+    "certa": 3,
+    "explica": "A pH 7, D = K_D[H₃O⁺]/([H₃O⁺] + Ka) = 11,9; resolvendo 0,001 = [50/(11,9·50 + 50)]ⁿ, n = 2,7, logo três extrações. Usar K_D no lugar de D esquece a ionização do ácido.",
+    "fonte": "harvey",
+    "origem": "cap. 7, problema 26"
+   }
+  ],
+  "qui-analitica-6": [
+   {
+    "tipo": "multipla",
+    "q": "Um minério tem cerca de 55% m/m de Fe, determinado como Fe₂O₃ (159,7 g/mol). Que massa de amostra garante pelo menos 1,0 g de Fe₂O₃?",
+    "opcoes": [
+     "1,3 g",
+     "1,8 g",
+     "0,70 g",
+     "0,38 g"
+    ],
+    "certa": 0,
+    "explica": "1,0 g de Fe₂O₃ contém 1,0 × 111,7/159,7 = 0,70 g de Fe, e 0,70 ÷ 0,55 = 1,3 g de amostra.",
+    "fonte": "harvey",
+    "origem": "cap. 8, problema 12"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma amostra de 1,627 g de inseticida dá 106,5 mg de Mg₂As₂O₇ (310,45 g/mol). Qual o teor de As₂O₃ (197,84 g/mol)?",
+    "opcoes": [
+     "3,16% m/m",
+     "6,546% m/m",
+     "2,09% m/m",
+     "4,17% m/m"
+    ],
+    "certa": 3,
+    "explica": "Cada Mg₂As₂O₇ corresponde a um As₂O₃: 0,1065 × 197,84/310,45 = 0,0679 g, e 0,0679 ÷ 1,627 = 4,17% m/m.",
+    "fonte": "harvey",
+    "origem": "cap. 8, problema 13"
+   },
+   {
+    "tipo": "multipla",
+    "q": "1,2931 g de alúmen, K₂SO₄·Al₂(SO₄)₃·24H₂O (948,77 g/mol), dão 0,1357 g de Al₂O₃ (101,96 g/mol) após precipitação e calcinação. Qual a pureza do alúmen?",
+    "opcoes": [
+     "48,8%",
+     "97,7%",
+     "10,5%",
+     "5,554%"
+    ],
+    "certa": 1,
+    "explica": "O alúmen puro teria 1,2931 × 53,96/948,77 = 0,07354 g de Al; o Al₂O₃ contém 0,1357 × 53,96/101,96 = 0,07182 g, e 0,07182 ÷ 0,07354 = 97,7%.",
+    "fonte": "harvey",
+    "origem": "cap. 8, problema 14"
+   },
+   {
+    "tipo": "multipla",
+    "q": "516,7 mg de mistura de K₂SO₄ (174,26 g/mol) e (NH₄)₂SO₄ (132,14 g/mol) dão 863,5 mg de BaSO₄ (233,39 g/mol). Qual o teor de K₂SO₄?",
+    "opcoes": [
+     "77,78% m/m",
+     "124,8% m/m, supondo que todo o sulfato venha do K₂SO₄",
+     "22,22% m/m",
+     "50,0% m/m"
+    ],
+    "certa": 2,
+    "explica": "Com x + y = 0,5167 g e x/174,26 + y/132,14 = 0,8635/233,39, sai x = 0,1148 g de K₂SO₄, ou 22,22%; 77,78% é o (NH₄)₂SO₄.",
+    "fonte": "harvey",
+    "origem": "cap. 8, problema 18"
+   },
+   {
+    "tipo": "multipla",
+    "q": "7,16539 g de MnBr₂ puro dão 12,53112 g de AgBr (187,772 g/mol). Com Br = 79,904, qual a massa atômica do Mn?",
+    "opcoes": [
+     "134,835",
+     "54,931",
+     "214,739",
+     "107,369"
+    ],
+    "certa": 1,
+    "explica": "São 0,0667358 mol de AgBr, metade disso de MnBr₂; 7,16539 ÷ 0,0333679 = 214,739 g/mol, e tirando 2 × 79,904 fica 54,931.",
+    "fonte": "harvey",
+    "origem": "cap. 8, problema 21"
+   }
+  ],
+  "qui-analitica-7": [
+   {
+    "tipo": "multipla",
+    "q": "Numa análise de Kjeldahl de 1,2846 g de cereal, o NH₃ é recolhido em 50,00 mL de HCl 0,09552 mol/L e o excesso gasta 37,84 mL de NaOH 0,05992 mol/L. Com proteína de 17,54% m/m de N, qual o teor de proteína?",
+    "opcoes": [
+     "2,74% m/m",
+     "15,59% m/m",
+     "29,7% m/m",
+     "14,1% m/m"
+    ],
+    "certa": 1,
+    "explica": "Mol de NH₃ = 4,776 − 2,267 = 2,509 mmol, ou 0,03514 g de N; 0,03514 ÷ 0,1754 = 0,2003 g de proteína, 15,59% m/m. 2,74% é o teor de N.",
+    "fonte": "harvey",
+    "origem": "cap. 9, problema 18"
+   },
+   {
+    "tipo": "multipla",
+    "q": "3,00 mL de metiletilcetona (72,11 g/mol; 0,805 g/mL) reagem com cloridrato de hidroxilamina, e o HCl liberado gasta 32,68 mL de NaOH 0,9989 mol/L. Qual a pureza?",
+    "opcoes": [
+     "97,47%",
+     "78,5%",
+     "63,2%",
+     "4,71%"
+    ],
+    "certa": 0,
+    "explica": "0,03264 mol de NaOH equivalem a 2,354 g de cetona; a amostra pesa 3,00 × 0,805 = 2,415 g, logo 97,47%. Dividir 2,354 g por 3,00 mL ignora a densidade.",
+    "fonte": "harvey",
+    "origem": "cap. 9, problema 21"
+   },
+   {
+    "tipo": "multipla",
+    "q": "250,0 mg de um ácido orgânico fraco gastam 32,58 mL de NaOH 0,0556 mol/L até o ponto final. Qual o peso equivalente do composto?",
+    "opcoes": [
+     "276 g/mol",
+     "69 g/mol",
+     "138 g/mol",
+     "7,24 × 10⁻³ g/mol"
+    ],
+    "certa": 2,
+    "explica": "Supõe-se um mol de ácido por mol de base: 0,03258 × 0,0556 = 0,001811 mol, e 0,2500 g ÷ 0,001811 mol = 138 g/mol.",
+    "fonte": "harvey",
+    "origem": "cap. 9, problema 23"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por que uma titulação ácido-base dá o peso equivalente de um analito, mas não sua massa molar?",
+    "opcoes": [
+     "Porque o ponto final nunca coincide com o ponto de equivalência",
+     "Porque a concentração do titulante tem incerteza alta demais",
+     "Porque a massa molar só se mede por espectrometria de massas",
+     "Porque não se sabe quantos prótons cada molécula cede até aquele ponto de equivalência"
+    ],
+    "certa": 3,
+    "explica": "Calcular a massa molar exige a estequiometria entre analito e titulante; um só ponto de equivalência pode corresponder a vários prótons de força parecida, como no ácido cítrico, que consome três mols de NaOH.",
+    "fonte": "harvey",
+    "origem": "cap. 9, problema 27"
+   }
+  ],
+  "qui-analitica-8": [
+   {
+    "tipo": "multipla",
+    "q": "Para titular Ca²⁺ na presença de Mg²⁺, qual ligante é a melhor escolha? (log K_f Mg²⁺ / Ca²⁺) EDTA 8,7 / 10,7; HEDTA 7,0 / 8,0; EGTA 5,4 / 10,9; CyDTA 10,3 / 12,3.",
+    "opcoes": [
+     "CyDTA, que forma o complexo de Ca²⁺ mais estável",
+     "EDTA, o titulante padrão",
+     "EGTA",
+     "HEDTA, que tem as menores constantes com os dois íons"
+    ],
+    "certa": 2,
+    "explica": "O que importa é a maior diferença entre os log K_f dos dois íons: 5,5 no EGTA, contra 2,0 no EDTA e no CyDTA.",
+    "fonte": "harvey",
+    "origem": "cap. 9, problema 35"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma casca de ovo de 5,613 g é dissolvida e diluída a 250 mL. Uma alíquota de 10,00 mL, em pH 10, gasta 44,11 mL de EDTA 0,04988 mol/L. Qual o teor de CaCO₃ (100,09 g/mol) na casca?",
+    "opcoes": [
+     "3,92% m/m",
+     "39,3% m/m",
+     "98,08% m/m",
+     "1,57% m/m"
+    ],
+    "certa": 2,
+    "explica": "0,04411 × 0,04988 = 2,200 × 10⁻³ mol de Ca na alíquota, ou 0,2202 g de CaCO₃; vezes 250/10 dá 5,505 g, 98,08% de 5,613 g. Esquecer a alíquota dá 3,92%.",
+    "fonte": "harvey",
+    "origem": "cap. 9, problema 37"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O AlY⁻ tem K_f = 2,0 × 10¹⁶ e o AlF₆³⁻ tem β₆ = 6,3 × 10¹⁹. O F⁻ serve de agente mascarante do Al³⁺ numa titulação com EDTA?",
+    "opcoes": [
+     "Não, porque o EDTA forma complexo 1:1 e o fluoreto 1:6",
+     "Não, porque K_f do AlY⁻ é muito grande",
+     "Só se o pH for ácido",
+     "Sim: AlF₆³⁻ + Y⁴⁻ → AlY⁻ + 6F⁻ tem K = 3,2 × 10⁻⁴"
+    ],
+    "certa": 3,
+    "explica": "A constante da troca é K_f/β₆ = 2,0 × 10¹⁶ ÷ 6,3 × 10¹⁹ = 3,2 × 10⁻⁴; o Al³⁺ fica com o fluoreto e não reage com o EDTA.",
+    "fonte": "harvey",
+    "origem": "cap. 7, problema 19"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por que o cianeto mascara íons metálicos melhor em soluções mais básicas?",
+    "opcoes": [
+     "Porque o OH⁻ também se liga ao metal e ajuda a mascará-lo",
+     "Porque em meio ácido o CN⁻ vira HCN, a concentração de CN⁻ cai e o complexo se desfaz",
+     "Porque o HCN forma complexos mais fracos só em temperatura alta",
+     "Porque em meio básico o metal precipita e sai da solução"
+    ],
+    "certa": 1,
+    "explica": "O CN⁻ é uma base fraca: ácido desloca CN⁻ + H₃O⁺ → HCN e, com menos CN⁻ livre, o equilíbrio de dissociação do complexo avança.",
+    "fonte": "harvey",
+    "origem": "cap. 7, problema 20"
+   }
+  ],
+  "qui-analitica-9": [
+   {
+    "tipo": "multipla",
+    "q": "0,4185 g de meteorito, com o ferro reduzido a Fe²⁺, gastam 41,27 mL de KMnO₄ 0,02500 mol/L. Qual o teor de Fe₂O₃ (159,69 g/mol)?",
+    "opcoes": [
+     "19,68% m/m",
+     "68,84% m/m",
+     "98,42% m/m",
+     "196,84% m/m"
+    ],
+    "certa": 2,
+    "explica": "Cada MnO₄⁻ oxida 5 Fe²⁺: 5,159 × 10⁻³ mol de Fe, metade disso de Fe₂O₃, 0,4119 g, ou 98,42%. 68,84% é o teor de Fe.",
+    "fonte": "harvey",
+    "origem": "cap. 9, problema 49"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Em meio básico, Mn²⁺ e MnO₄⁻ formam ambos MnO₂. 0,5165 g de mineral gastam 34,88 mL de KMnO₄ 0,03358 mol/L. Qual o teor de Mn?",
+    "opcoes": [
+     "62,29% m/m",
+     "8,31% m/m",
+     "12,46% m/m",
+     "18,69% m/m"
+    ],
+    "certa": 3,
+    "explica": "3Mn²⁺ + 2MnO₄⁻ → 5MnO₂, logo mol de Mn²⁺ = 1,5 × 1,171 × 10⁻³ = 1,757 × 10⁻³, 0,09652 g, 18,69%. A razão 5:1 vale para o permanganato em meio ácido.",
+    "fonte": "harvey",
+    "origem": "cap. 9, problema 50"
+   },
+   {
+    "tipo": "multipla",
+    "q": "No método de Winkler, o I₂ liberado por 100,0 mL de água gasta 8,90 mL de Na₂S₂O₃ 0,00870 mol/L. Qual a concentração de O₂ dissolvido?",
+    "opcoes": [
+     "Cerca de 3,1 ppm",
+     "Cerca de 24,8 ppm",
+     "Cerca de 12,4 ppm",
+     "Cerca de 6,2 ppm"
+    ],
+    "certa": 3,
+    "explica": "Cada O₂ acaba consumindo 4 S₂O₃²⁻: 7,74 × 10⁻⁵ ÷ 4 = 1,94 × 10⁻⁵ mol de O₂, 6,2 × 10⁻⁴ g em 100,0 mL, cerca de 6,2 ppm.",
+    "fonte": "harvey",
+    "origem": "cap. 9, problema 54"
+   },
+   {
+    "tipo": "multipla",
+    "q": "0,5131 g de amostra com KBr (119,00 g/mol) gastam 25,13 mL de AgNO₃ 0,04614 mol/L até o ponto final de Mohr; o branco gasta 0,65 mL. Qual o teor de KBr?",
+    "opcoes": [
+     "26,19% m/m",
+     "26,89% m/m",
+     "27,59% m/m",
+     "17,590% m/m"
+    ],
+    "certa": 0,
+    "explica": "Desconta-se o branco: 24,48 mL × 0,04614 mol/L = 1,1295 × 10⁻³ mol, 0,1344 g de KBr, 26,19%. Sem descontar o branco sai 26,89%.",
+    "fonte": "harvey",
+    "origem": "cap. 9, problema 59"
+   },
+   {
+    "tipo": "multipla",
+    "q": "0,1093 g de Na₂CO₃ impuro recebem 50,00 mL de AgNO₃ 0,06911 mol/L; o excesso de Ag⁺ gasta 27,36 mL de KSCN 0,05781 mol/L (Volhard). Qual a pureza?",
+    "opcoes": [
+     "181,7%",
+     "90,9%",
+     "76,7%",
+     "167,5%"
+    ],
+    "certa": 1,
+    "explica": "Ag⁺ consumido = 3,456 − 1,582 = 1,874 mmol; como Ag₂CO₃ leva 2 Ag⁺, são 0,937 mmol de Na₂CO₃, 0,09931 g, 90,9%.",
+    "fonte": "harvey",
+    "origem": "cap. 9, problema 60"
+   },
+   {
+    "tipo": "multipla",
+    "q": "No método de Volhard para Cl⁻, o AgCl é mais solúvel que o AgSCN. Que erro isso causa se o AgCl não for removido antes da retrotitulação?",
+    "opcoes": [
+     "Nenhum, porque o AgCl já precipitou",
+     "Erro positivo, porque sobra Ag⁺ não titulado",
+     "Erro negativo, porque o SCN⁻ desloca o Cl⁻ do AgCl, gasta-se mais titulante e subestima-se o Cl⁻",
+     "Erro aleatório, porque a troca é lenta e irregular"
+    ],
+    "certa": 2,
+    "explica": "AgCl + SCN⁻ → AgSCN + Cl⁻ consome titulante extra; o Ag⁺ em excesso parece maior e o Cl⁻ calculado sai menor. Filtrar o AgCl antes elimina o erro.",
+    "fonte": "harvey",
+    "origem": "cap. 9, problema 57"
+   }
+  ],
+  "qui-analitica-4": [
+   {
+    "tipo": "multipla",
+    "q": "Qual a força iônica de uma solução 0,025 mol/L de CuCl₂?",
+    "opcoes": [
+     "0,025 mol/L",
+     "0,050 mol/L",
+     "0,075 mol/L",
+     "0,15 mol/L"
+    ],
+    "certa": 2,
+    "explica": "I = ½ Σ cᵢzᵢ² = ½ [0,025 × (+2)² + 0,050 × (−1)²] = 0,075 mol/L.",
+    "fonte": "harvey",
+    "origem": "cap. 6, problema 15 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual a força iônica de uma solução 0,10 mol/L de Na₂SO₄?",
+    "opcoes": [
+     "0,10 mol/L",
+     "0,30 mol/L",
+     "0,15 mol/L",
+     "0,50 mol/L"
+    ],
+    "certa": 1,
+    "explica": "A solução tem 0,20 mol/L de Na⁺ e 0,10 mol/L de SO₄²⁻: I = ½ [0,20 × 1² + 0,10 × 2²] = 0,30 mol/L.",
+    "fonte": "harvey",
+    "origem": "cap. 6, problema 15 (c)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Pela equação de Debye e Hückel estendida, −log γ = 0,51 z² √I ÷ (1 + 3,3 α √I), com α = 0,40 nm para o Hg₂²⁺. Qual o coeficiente de atividade do Hg₂²⁺ em força iônica 0,075 mol/L?",
+    "opcoes": [
+     "0,389",
+     "0,776",
+     "0,410",
+     "0,724"
+    ],
+    "certa": 0,
+    "explica": "−log γ = 0,51 × 4 × √0,075 ÷ (1 + 3,3 × 0,40 × √0,075) = 0,410, e γ = 10^(−0,410) = 0,389.",
+    "fonte": "harvey",
+    "origem": "cap. 6, problema 16 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Ignorando a atividade, a solubilidade do Hg₂Br₂ em Hg₂(NO₃)₂ 0,025 mol/L é 2,4 × 10⁻¹¹ mol/L. Corrigindo pela força iônica (γ do Hg₂²⁺ = 0,389; γ do Br⁻ = 0,776), o que acontece?",
+    "opcoes": [
+     "Diminui, porque os íons do sal empurram o equilíbrio para o sólido",
+     "Não muda, porque a solubilidade é muito pequena para alterar a força iônica",
+     "Aumenta para cerca de 4,9 × 10⁻¹¹ mol/L",
+     "Aumenta para cerca de 2,4 × 10⁻⁸ mol/L, o valor em água pura"
+    ],
+    "certa": 2,
+    "explica": "Kps = (0,025)(2x)² × 0,389 × 0,776² = 5,6 × 10⁻²³ dá x = 4,9 × 10⁻¹¹ mol/L: os coeficientes menores que 1 aumentam a solubilidade.",
+    "fonte": "harvey",
+    "origem": "cap. 6, problema 16 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A solubilidade do Hg₂Br₂ em água pura é 2,4 × 10⁻⁸ mol/L sem considerar a atividade. Corrigir pela força iônica muda esse valor?",
+    "opcoes": [
+     "Não de modo apreciável: tão poucos íons em solução quase não alteram a força iônica",
+     "Sim, ela dobra, porque o Hg₂²⁺ tem carga 2",
+     "Sim, ela cai pela metade, porque γ é menor que 1",
+     "Não, porque a correção só vale para ácidos e bases"
+    ],
+    "certa": 0,
+    "explica": "Com só 10⁻⁸ mol/L de íons, a força iônica fica perto de zero, os coeficientes de atividade ficam perto de 1 e a solubilidade continua 2,4 × 10⁻⁸ mol/L.",
+    "fonte": "harvey",
+    "origem": "cap. 6, problema 16 (a)"
+   }
+  ],
+  "qui-analitica-5": [
+   {
+    "tipo": "multipla",
+    "q": "Qual o pH de uma solução 1,00 × 10⁻⁷ mol/L de HCl?",
+    "opcoes": [
+     "7,00",
+     "7,21",
+     "6,79",
+     "6,50"
+    ],
+    "certa": 2,
+    "explica": "Com o balanço de carga [H₃O⁺] = [Cl⁻] + [OH⁻] e Kw, sai [H₃O⁺]² − 10⁻⁷[H₃O⁺] − 10⁻¹⁴ = 0, e o pH é 6,79. A autoionização da água não pode ser ignorada nessa concentração.",
+    "fonte": "harvey",
+    "origem": "cap. 6, problema 7 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual o pH de uma solução 0,025 mol/L de HOCl (Ka = 3,0 × 10⁻⁸)?",
+    "opcoes": [
+     "1,60",
+     "4,56",
+     "9,12",
+     "7,00, pois o ácido é fraco demais"
+    ],
+    "certa": 1,
+    "explica": "Supondo x ≪ 0,025 e [OH⁻] desprezível, x² ÷ 0,025 = 3,0 × 10⁻⁸ dá x = 2,74 × 10⁻⁵ e pH 4,56; as duas suposições ficam abaixo de 5%.",
+    "fonte": "harvey",
+    "origem": "cap. 6, problema 7 (c)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual a solubilidade molar do Mg(OH)₂ (Kps = 7,1 × 10⁻¹²) numa solução tamponada em pH 7,00, comparada à da água não tamponada?",
+    "opcoes": [
+     "Igual nos dois casos, 1,2 × 10⁻⁴ mol/L",
+     "Menor no tampão, porque o OH⁻ é íon comum",
+     "Cerca de 710 mol/L no tampão, ou seja, muito solúvel, contra 1,2 × 10⁻⁴ mol/L sem tampão",
+     "7,1 × 10² mol/L sem tampão e 1,2 × 10⁻⁴ mol/L no tampão"
+    ],
+    "certa": 2,
+    "explica": "Com [OH⁻] fixo em 10⁻⁷, x = 7,1 × 10⁻¹² ÷ (10⁻⁷)² = 710 mol/L; sem tampão o próprio OH⁻ dissolvido sobe e x = 1,2 × 10⁻⁴ mol/L.",
+    "fonte": "harvey",
+    "origem": "cap. 6, problema 12"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Em que faixa de pH o Ca₃(PO₄)₂ tem a menor solubilidade?",
+    "opcoes": [
+     "Abaixo de 2,15, onde predomina o H₃PO₄",
+     "Em torno de 7, onde a água é neutra",
+     "Entre 7,20 e 12,35, onde predomina o HPO₄²⁻",
+     "Acima de 12,35, onde predomina o PO₄³⁻"
+    ],
+    "certa": 3,
+    "explica": "O fosfato é base fraca; quando ele se protona, o equilíbrio de dissolução avança. Pelo diagrama de predominância, o PO₄³⁻ domina acima de pH 12,35.",
+    "fonte": "harvey",
+    "origem": "cap. 6, problema 17"
+   }
+  ],
+  "qui-analitica-10": [
+   {
+    "tipo": "multipla",
+    "q": "Um branco de reagentes analisado 12 vezes dá média 0,16 ppt e desvio-padrão 1,20 ppt. Somando à média do branco z·σ, com z = 3,00 para o limite de detecção e z = 10 para o de quantificação, quais são esses limites?",
+    "opcoes": [
+     "Detecção 3,60 ppt e quantificação 12,0 ppt",
+     "Detecção 3,76 ppt e quantificação 12,16 ppt",
+     "Detecção 0,16 ppt e quantificação 1,20 ppt",
+     "Detecção 12,16 ppt e quantificação 3,76 ppt"
+    ],
+    "certa": 1,
+    "explica": "C_LD = C_branco + 3σ = 0,16 + 3,00 × 1,20 = 3,76 ppt; C_LQ = C_branco + 10σ = 0,16 + 12,0 = 12,16 ppt.",
+    "fonte": "harvey",
+    "origem": "cap. 4, problema 18 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Seis análises em duplicata de um padrão de 5,00 ppm de NO₃⁻ dão diferenças 0,12; −0,08; 0,12; −0,05; −0,10; 0,07 ppm, com média geral 5,005 ppm. O limite é 1,5% de desvio relativo. Os resultados são aceitáveis?",
+    "opcoes": [
+     "Não: o desvio é 0,099 ppm, ou 2,0%",
+     "Não: a maior diferença, 0,12 ppm, passa de 1,5% de 5,00",
+     "Sim, porque a média 5,005 está perto de 5,00",
+     "Sim: s = √(Σd²/2n) = 0,066 ppm, ou 1,3%"
+    ],
+    "certa": 3,
+    "explica": "Para duplicatas, s = √(Σd²/2n) = 0,066 ppm; 0,066 ÷ 5,005 = 1,3%, abaixo de 1,5%.",
+    "fonte": "harvey",
+    "origem": "cap. 15, problema 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma goma de mascar tem 0,20 mg/g de BHA. Cinco amostras fortificadas com 0,135 mg/g dão 0,342; 0,340; 0,340; 0,324 e 0,322 mg/g. Qual a recuperação média?",
+    "opcoes": [
+     "99,0%",
+     "247%",
+     "61,8%",
+     "98,4%"
+    ],
+    "certa": 0,
+    "explica": "R = (C_fortificada − C_amostra) ÷ C_adicionada: a primeira dá (0,342 − 0,20) ÷ 0,135 = 105,2%, e a média das cinco é 99,0%.",
+    "fonte": "harvey",
+    "origem": "cap. 15, problema 5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A calibração é S = 0,273·C (C em ppm) e o limite de recuperação é ±10%. Um branco do método fortificado a 2,00 ppm dá sinal 0,464. O que se conclui?",
+    "opcoes": [
+     "Recuperação de 115%: aceitável",
+     "Recuperação de 85%: fora do limite, indicando erro sistemático no laboratório",
+     "Recuperação de 105%: aceitável",
+     "Não se pode concluir sem analisar o branco de campo"
+    ],
+    "certa": 1,
+    "explica": "0,464 ÷ 0,273 = 1,70 ppm; (1,70 − 0) ÷ 2,00 = 85%, fora de ±10%, o que aponta erro sistemático no laboratório.",
+    "fonte": "harvey",
+    "origem": "cap. 15, problema 6 (b)"
+   }
+  ],
+  "qui-organica1-1": [
+   {
+    "tipo": "multipla",
+    "q": "Na conversão 3 C₂H₂ → C₆H₆ (acetileno em benzeno), qual a hibridização dos carbonos em cada composto?",
+    "opcoes": [
+     "sp no acetileno e sp² no benzeno",
+     "sp² no acetileno e sp³ no benzeno",
+     "sp³ nos dois",
+     "sp no acetileno e sp³ no benzeno"
+    ],
+    "certa": 0,
+    "explica": "No acetileno cada carbono faz uma tripla ligação e usa híbridos sp; no benzeno cada carbono tem três vizinhos no plano e é sp².",
+    "fonte": "chem2e",
+    "origem": "seção 20.1, exercício 23"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na acetona, CH₃COCH₃, qual a geometria em torno de cada carbono?",
+    "opcoes": [
+     "Os três carbonos são tetraédricos",
+     "Os carbonos das pontas são tetraédricos e o central é trigonal plano",
+     "O carbono central é linear, por causa da dupla C=O",
+     "Os três carbonos são trigonais planos"
+    ],
+    "certa": 1,
+    "explica": "Os carbonos dos grupos CH₃ têm quatro ligações simples e são tetraédricos; o carbono da carbonila tem três grupos ao redor e é trigonal plano.",
+    "fonte": "chem2e",
+    "origem": "seção 20.3, exercício 47 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual a estrutura em torno do nitrogênio na trimetilamina, (CH₃)₃N, e no íon trimetilamônio, (CH₃)₃NH⁺, e qual a hibridização do N em cada um?",
+    "opcoes": [
+     "Trigonal plana, sp², nos dois",
+     "Piramidal, sp³, na amina; trigonal plana, sp², no íon",
+     "Piramidal, sp³, na amina; tetraédrica, sp³, no íon",
+     "Tetraédrica, sp³, na amina; piramidal, sp³, no íon"
+    ],
+    "certa": 2,
+    "explica": "Nos dois o N tem quatro pares de elétrons e é sp³; na amina um deles é par isolado, o que dá pirâmide, e no íon os quatro são ligantes, o que dá tetraedro.",
+    "fonte": "chem2e",
+    "origem": "seção 20.4, exercício 55"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por que alcenos não ramificados podem ter isômeros geométricos (cis e trans) e alcanos não ramificados não podem?",
+    "opcoes": [
+     "Porque alcenos têm mais átomos de hidrogênio",
+     "Porque nos alcanos as ligações C–C são mais curtas",
+     "Porque alcenos são planos e alcanos são lineares",
+     "Porque a ligação C=C não gira, e as posições dos substituintes ficam fixas"
+    ],
+    "certa": 3,
+    "explica": "Nas ligações simples C–C há rotação livre e todas as orientações se convertem umas nas outras; a dupla impede a rotação e fixa os substituintes de cada lado.",
+    "fonte": "chem2e",
+    "origem": "seção 20.1, exercício 5"
+   }
+  ],
+  "qui-organica1-3": [
+   {
+    "tipo": "multipla",
+    "q": "Qual o nome IUPAC de CH₃CH₂CBr₂CH₃?",
+    "opcoes": [
+     "2,2-dibromobutano",
+     "3,3-dibromobutano",
+     "1,1-dibromobutano",
+     "2-dibromobutano"
+    ],
+    "certa": 0,
+    "explica": "A cadeia tem quatro carbonos e os dois bromos ficam no carbono 2, numerando pela ponta mais próxima: 2,2-dibromobutano.",
+    "fonte": "chem2e",
+    "origem": "seção 20.1, exercício 11 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual o nome IUPAC de (CH₃)₃CCl?",
+    "opcoes": [
+     "1-cloro-1,1-dimetiletano",
+     "2-cloro-2-metilpropano",
+     "2-clorobutano",
+     "cloreto de trimetila"
+    ],
+    "certa": 1,
+    "explica": "A cadeia mais longa tem três carbonos; o cloro e um metil ficam no carbono 2: 2-cloro-2-metilpropano.",
+    "fonte": "chem2e",
+    "origem": "seção 20.1, exercício 11 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual o nome IUPAC de (CH₃)₂CHCH₂CH=CH₂?",
+    "opcoes": [
+     "2-metil-4-penteno",
+     "2-metil-5-penteno",
+     "4-metil-1-penteno",
+     "isoexeno"
+    ],
+    "certa": 2,
+    "explica": "Numera-se a partir da ponta mais próxima da dupla: a dupla fica no carbono 1 e o metil no 4, dando 4-metil-1-penteno.",
+    "fonte": "chem2e",
+    "origem": "seção 20.1, exercício 11 (g)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O isoctano, padrão 100 da octanagem, é (CH₃)₃CCH₂CH(CH₃)₂. Qual o seu nome IUPAC?",
+    "opcoes": [
+     "2,4,4-trimetilpentano",
+     "1,1,1,3-tetrametilbutano",
+     "2,2,4-trimetilbutano",
+     "2,2,4-trimetilpentano"
+    ],
+    "certa": 3,
+    "explica": "A cadeia mais longa tem cinco carbonos, com dois metis no carbono 2 e um no 4; numerar pela outra ponta daria 2,4,4, com localizadores maiores.",
+    "fonte": "chem2e",
+    "origem": "seção 20.1, exercício 17 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual o nome IUPAC do éter CH₃CH₂–O–CH₂CH₂CH₂CH₃ (éter butil etílico)?",
+    "opcoes": [
+     "1-etoxibutano",
+     "1-butoxietano",
+     "etoxipentano",
+     "éter hexílico"
+    ],
+    "certa": 0,
+    "explica": "Nomeia-se como alcoxialcano, com o grupo menor como substituinte do alcano maior: etoxi no carbono 1 do butano.",
+    "fonte": "chem2e",
+    "origem": "seção 20.2, exercício 33 (a)"
+   }
+  ],
+  "qui-inorganica1-7": [
+   {
+    "tipo": "multipla",
+    "q": "O cobalto metálico cristaliza num empacotamento hexagonal compacto. Qual o número de coordenação de cada átomo de Co?",
+    "opcoes": [
+     "6",
+     "8",
+     "12",
+     "4"
+    ],
+    "certa": 2,
+    "explica": "Num empacotamento compacto, hexagonal ou cúbico, cada átomo toca 6 vizinhos na própria camada e 3 em cada camada adjacente: 12.",
+    "fonte": "chem2e",
+    "origem": "seção 10.6, exercício 79"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O tungstênio cristaliza numa cela cúbica de corpo centrado com aresta de 3,165 Å. Qual o raio atômico do W?",
+    "opcoes": [
+     "1,583 Å",
+     "1,119 Å",
+     "1,370 Å",
+     "2,741 Å"
+    ],
+    "certa": 2,
+    "explica": "Na cela de corpo centrado os átomos se tocam ao longo da diagonal do cubo: 4r = a√3, então r = 3,165 × √3 ÷ 4 = 1,370 Å.",
+    "fonte": "chem2e",
+    "origem": "seção 10.6, exercício 81 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "No sulfeto de cádmio, os íons Cd²⁺ ocupam metade dos buracos tetraédricos de um arranjo compacto de íons sulfeto. Qual a fórmula?",
+    "opcoes": [
+     "CdS",
+     "CdS₂",
+     "Cd₂S",
+     "Cd₂S₃"
+    ],
+    "certa": 0,
+    "explica": "Num arranjo compacto há dois buracos tetraédricos por ânion; ocupando a metade, há um cátion por ânion: CdS.",
+    "fonte": "chem2e",
+    "origem": "seção 10.6, exercício 87"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Num óxido de cobalto magnético, o cobalto ocupa um oitavo dos buracos tetraédricos e metade dos octaédricos de um arranjo compacto de íons óxido. Qual a fórmula?",
+    "opcoes": [
+     "CoO",
+     "Co₂O₃",
+     "Co₃O₄",
+     "Co₅O₈"
+    ],
+    "certa": 2,
+    "explica": "Por óxido há 2 buracos tetraédricos e 1 octaédrico: 2 × 1/8 + 1 × 1/2 = 3/4 de Co por O, isto é, Co₃O₄.",
+    "fonte": "chem2e",
+    "origem": "seção 10.6, exercício 89"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um óxido de manganês tem cela cúbica com íons Mn nos vértices e no centro, e íons óxido no meio de cada aresta. Qual a fórmula?",
+    "opcoes": [
+     "MnO₃",
+     "MnO",
+     "Mn₂O₃",
+     "MnO₂"
+    ],
+    "certa": 2,
+    "explica": "Vértices dão 8 × 1/8 = 1 Mn e o centro mais 1, total 2; as 12 arestas dão 12 × 1/4 = 3 O. Fórmula Mn₂O₃.",
+    "fonte": "chem2e",
+    "origem": "seção 10.6, exercício 97"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual a distância entre planos cristalinos que difratam raios X de comprimento de onda 1,541 Å num ângulo θ de 15,55°, em primeira ordem?",
+    "opcoes": [
+     "5,748 Å",
+     "1,437 Å",
+     "2,874 Å",
+     "1,601 Å"
+    ],
+    "certa": 2,
+    "explica": "Pela lei de Bragg, nλ = 2d sen θ: d = 1,541 ÷ (2 × sen 15,55°) = 2,874 Å.",
+    "fonte": "chem2e",
+    "origem": "seção 10.6, exercício 101"
+   }
+  ],
+  "qui-inorganica1-8": [
+   {
+    "tipo": "multipla",
+    "q": "Para qual destas substâncias é preciso menos energia para separar um mol do sólido em íons: MgO, SrO, KF, CsF ou MgF₂?",
+    "opcoes": [
+     "MgO",
+     "CsF",
+     "KF",
+     "MgF₂"
+    ],
+    "certa": 1,
+    "explica": "A energia de rede cresce com as cargas e diminui com a distância entre íons; o CsF tem cargas 1+ e 1− e o cátion maior.",
+    "fonte": "chem2e",
+    "origem": "seção 7.5, exercício 77"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destes compostos exige mais energia para separar um mol do sólido em íons: K₂S, K₂O, CaS, Cs₂S ou CaO?",
+    "opcoes": [
+     "CaS",
+     "K₂O",
+     "Cs₂S",
+     "CaO"
+    ],
+    "certa": 3,
+    "explica": "O CaO junta cargas 2+ e 2− com íons pequenos, o que dá a maior energia de rede da lista.",
+    "fonte": "chem2e",
+    "origem": "seção 7.5, exercício 83"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual tem maior energia de rede, K₂O ou Na₂O?",
+    "opcoes": [
+     "Na₂O, porque o Na⁺ é menor que o K⁺",
+     "K₂O, porque o K⁺ é maior e tem mais elétrons",
+     "São iguais, porque as cargas são as mesmas",
+     "K₂O, porque o potássio é mais eletropositivo"
+    ],
+    "certa": 0,
+    "explica": "Com as mesmas cargas, decide a distância entre íons: o Na⁺ é menor, os íons ficam mais próximos e a energia de rede é maior.",
+    "fonte": "chem2e",
+    "origem": "seção 7.5, exercício 81 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Ba²⁺ e K⁺ têm raios parecidos, assim como S²⁻ e Cl⁻. Qual tem maior energia de rede, BaS ou BaCl₂?",
+    "opcoes": [
+     "BaCl₂, porque tem mais íons por fórmula",
+     "São iguais, porque os raios são parecidos",
+     "BaS, porque o S²⁻ tem carga maior",
+     "BaCl₂, porque o cloro é mais eletronegativo"
+    ],
+    "certa": 2,
+    "explica": "Com raios parecidos, a carga decide: o S²⁻ tem o dobro da carga do Cl⁻.",
+    "fonte": "chem2e",
+    "origem": "seção 7.5, exercício 81 (d)"
+   }
+  ],
+  "qui-inorganica1-10": [
+   {
+    "tipo": "multipla",
+    "q": "O PbCl₂ funde a 501 °C, e o PbCl₄ é um líquido instável à temperatura ambiente. O que isso indica sobre as ligações?",
+    "opcoes": [
+     "As duas são covalentes; só a massa molar difere",
+     "PbCl₂ é covalente e PbCl₄ é iônico",
+     "PbCl₂ é iônico e PbCl₄ é covalente",
+     "As duas são iônicas; o PbCl₄ é instável por ter mais cloro"
+    ],
+    "certa": 2,
+    "explica": "O ponto de fusão alto do PbCl₂ indica ligação iônica; o PbCl₄, líquido a temperatura ambiente, tem ligações covalentes.",
+    "fonte": "chem2e",
+    "origem": "seção 18.1, exercício 13"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O nitrogênio existe como N₂, muito estável. Por que o fósforo forma moléculas P₄ em vez de P₂?",
+    "opcoes": [
+     "Porque o fósforo tem mais elétrons de valência que o nitrogênio",
+     "Porque o fósforo é um metal e forma redes",
+     "Porque o P₂ seria iônico",
+     "Porque o P, do terceiro período, não forma ligações π com eficiência e completa suas ligações com três ligações σ"
+    ],
+    "certa": 3,
+    "explica": "No N₂ há uma σ e duas π fortes. O fósforo, do terceiro período, não forma ligações π com eficiência; no P₄ cada átomo faz três ligações σ.",
+    "fonte": "chem2e",
+    "origem": "seção 18.4, exercício 45"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual o produto da queima do frâncio no ar?",
+    "opcoes": [
+     "FrO₂",
+     "Fr₂O",
+     "Fr₂O₂",
+     "FrO"
+    ],
+    "certa": 0,
+    "explica": "Como K, Rb e Cs, o metal alcalino mais pesado forma o superóxido ao queimar no ar: FrO₂.",
+    "fonte": "chem2e",
+    "origem": "seção 18.9, exercício 79"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que par de equações mostra o caráter anfótero do Al(OH)₃?",
+    "opcoes": [
+     "Al(OH)₃ + 3H⁺ → Al³⁺ + 3H₂O e Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻",
+     "Al(OH)₃ → Al³⁺ + 3OH⁻ e Al³⁺ + 3e⁻ → Al",
+     "2Al(OH)₃ → Al₂O₃ + 3H₂O e Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O",
+     "Al(OH)₃ + 3OH⁻ → Al³⁺ + 3H₂O e Al(OH)₃ + 3H⁺ → [Al(OH)₄]⁻"
+    ],
+    "certa": 0,
+    "explica": "Anfótero reage com ácido e com base: com H⁺ forma Al³⁺ e água, com OH⁻ forma o íon aluminato [Al(OH)₄]⁻.",
+    "fonte": "chem2e",
+    "origem": "seção 18.9, exercício 83"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual é o ácido mais forte, HClO₄ ou HBrO₄, e por quê?",
+    "opcoes": [
+     "HBrO₄, porque o Br é maior e a ligação O–H fica mais fraca",
+     "HClO₄, porque o Cl é mais eletronegativo e puxa mais a densidade eletrônica da ligação O–H",
+     "São iguais, porque têm o mesmo número de oxigênios",
+     "HBrO₄, porque o Br tem mais elétrons"
+    ],
+    "certa": 1,
+    "explica": "Em oxiácidos de fórmula parecida, quanto mais eletronegativo o átomo central, mais polarizada a ligação O–H e mais forte o ácido.",
+    "fonte": "chem2e",
+    "origem": "seção 18.9, exercício 87"
+   }
+  ],
+  "qui-inorganica2-1": [
+   {
+    "tipo": "multipla",
+    "q": "Qual a fórmula e o número de coordenação do diaminotetraclorocromato(III) de potássio?",
+    "opcoes": [
+     "K₃[Cr(NH₃)₂Cl₄], NC 6",
+     "K[Cr(NH₃)₂Cl₄], NC 6",
+     "K[Cr(NH₃)₂Cl₄], NC 4",
+     "K₂[Cr(NH₃)₂Cl₄], NC 6"
+    ],
+    "certa": 1,
+    "explica": "Cr³⁺ com quatro Cl⁻ e duas NH₃ neutras dá o ânion [Cr(NH₃)₂Cl₄]⁻, que pede um K⁺; seis ligantes monodentados dão NC 6.",
+    "fonte": "chem2e",
+    "origem": "seção 19.2, exercício 27 (e)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual a fórmula e o número de coordenação do nitrato de dibromobis(etilenodiamina)cobalto(III)?",
+    "opcoes": [
+     "[Co(en)₂Br₂]NO₃, NC 6",
+     "[Co(en)₂Br₂](NO₃)₃, NC 4",
+     "[Co(en)₂Br₂]NO₃, NC 4",
+     "[Co(en)Br₂]NO₃, NC 4"
+    ],
+    "certa": 0,
+    "explica": "Cada etilenodiamina é bidentada: 2 × 2 + 2 Br = NC 6. Co³⁺ com dois Br⁻ dá carga 1+, compensada por um NO₃⁻.",
+    "fonte": "chem2e",
+    "origem": "seção 19.2, exercício 27 (g)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual o nome de [Pt(NH₃)₄][PtCl₄]?",
+    "opcoes": [
+     "Tetraaminoplatina(II) tetracloroplatina(II)",
+     "Tetracloroplatinato(II) de tetraaminoplatina(IV)",
+     "Octaaminotetracloro diplatina(II)",
+     "Tetracloroplatinato(II) de tetraaminoplatina(II)"
+    ],
+    "certa": 3,
+    "explica": "O cátion [Pt(NH₃)₄]²⁺ e o ânion [PtCl₄]²⁻ têm Pt(II); o ânion complexo recebe a terminação -ato: tetracloroplatinato(II) de tetraaminoplatina(II).",
+    "fonte": "chem2e",
+    "origem": "seção 19.2, exercício 31 (d)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O complexo [Pt(en)₂Cl₂]Cl₂ tem isômeros?",
+    "opcoes": [
+     "Não, porque a etilenodiamina é simétrica",
+     "Sim: os dois Cl podem ficar cis ou trans, e o cis tem ainda um isômero óptico",
+     "Sim, só os isômeros cis e trans",
+     "Sim, só um par de enantiômeros"
+    ],
+    "certa": 1,
+    "explica": "No octaedro os dois cloretos podem estar cis ou trans; o arranjo cis com dois quelatos não se sobrepõe à sua imagem especular.",
+    "fonte": "chem2e",
+    "origem": "seção 19.2, exercício 33 (c)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O complexo [Co(en)₃]Cl₃ tem isômeros?",
+    "opcoes": [
+     "Não tem nenhum isômero",
+     "Tem isômeros cis e trans",
+     "Não tem isômeros geométricos, mas tem um isômero óptico",
+     "Tem isômeros de ligação"
+    ],
+    "certa": 2,
+    "explica": "Com três quelatos iguais só há um arranjo geométrico, mas a imagem especular não é sobreponível: há um par de enantiômeros.",
+    "fonte": "chem2e",
+    "origem": "seção 19.3, exercício 45"
+   }
+  ],
+  "qui-inorganica2-2": [
+   {
+    "tipo": "multipla",
+    "q": "Quantos elétrons desemparelhados há no [RhCl₆]³⁻, de spin baixo?",
+    "opcoes": [
+     "4",
+     "0",
+     "2",
+     "6"
+    ],
+    "certa": 1,
+    "explica": "Rh³⁺ é d⁶; em spin baixo os seis elétrons enchem os três orbitais t₂g e não sobra nenhum desemparelhado.",
+    "fonte": "chem2e",
+    "origem": "seção 19.3, exercício 41 (e)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Para o mesmo íon metálico, a estabilidade cresce com o número de elétrons nos orbitais t₂g. Qual é mais estável, [Co(NH₃)₆]³⁺ ou [CoF₆]³⁻?",
+    "opcoes": [
+     "[CoF₆]³⁻, porque o F⁻ tem carga negativa",
+     "Os dois, porque ambos têm Co³⁺",
+     "[CoF₆]³⁻, porque o F⁻ é mais eletronegativo",
+     "[Co(NH₃)₆]³⁺, porque a NH₃ é ligante de campo mais forte"
+    ],
+    "certa": 3,
+    "explica": "Co³⁺ é d⁶: com NH₃ o campo é forte e o complexo é de spin baixo, t₂g⁶; com F⁻, campo fraco, fica t₂g⁴e_g². Mais elétrons em t₂g, mais estável.",
+    "fonte": "chem2e",
+    "origem": "seção 19.3, exercício 43 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Sais de ouro(I), Au⁺, devem ser coloridos?",
+    "opcoes": [
+     "Sim, porque o ouro metálico é amarelo",
+     "Não, porque o Au⁺ tem o subnível 5d completo",
+     "Sim, porque o Au⁺ tem um elétron 6s",
+     "Não, porque o Au⁺ não forma complexos"
+    ],
+    "certa": 1,
+    "explica": "Au⁺ é d¹⁰: sem vaga nos orbitais d não há transição d–d para absorver luz visível.",
+    "fonte": "chem2e",
+    "origem": "seção 19.3, exercício 47"
+   }
+  ],
+  "qui-inorganica2-5": [
+   {
+    "tipo": "multipla",
+    "q": "O CoCl₂ anidro é azul e absorve água do ar. Que produto se forma e quantos elétrons desemparelhados ele tem?",
+    "opcoes": [
+     "[Co(H₂O)₆]Cl₂, com 3 elétrons desemparelhados",
+     "[Co(H₂O)₆]Cl₂, com 1 elétron desemparelhado",
+     "[CoCl₄(H₂O)₂], sem elétrons desemparelhados",
+     "Co(OH)₂, com 3 elétrons desemparelhados"
+    ],
+    "certa": 0,
+    "explica": "Forma-se o aquacomplexo [Co(H₂O)₆]²⁺; Co²⁺ é d⁷ e, com a água de campo fraco, fica em spin alto, t₂g⁵e_g², com 3 desemparelhados.",
+    "fonte": "chem2e",
+    "origem": "seção 19.3, exercício 39"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quantos elétrons desemparelhados há no [CoF₆]³⁻, de spin alto?",
+    "opcoes": [
+     "0",
+     "2",
+     "4",
+     "6"
+    ],
+    "certa": 2,
+    "explica": "Co³⁺ é d⁶; em spin alto fica t₂g⁴e_g², com quatro elétrons desemparelhados.",
+    "fonte": "chem2e",
+    "origem": "seção 19.3, exercício 41 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quantos elétrons desemparelhados há no [Mn(CN)₆]⁴⁻, de spin baixo?",
+    "opcoes": [
+     "1",
+     "5",
+     "3",
+     "0"
+    ],
+    "certa": 0,
+    "explica": "Mn²⁺ é d⁵; em spin baixo os cinco elétrons ficam nos t₂g, dois pares e um elétron isolado.",
+    "fonte": "chem2e",
+    "origem": "seção 19.3, exercício 41 (c)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O [Co(en)₃]Cl₃ tem elétrons desemparelhados?",
+    "opcoes": [
+     "Sim, quatro, como todo Co³⁺",
+     "Sim, um",
+     "Sim, três, como o Co²⁺",
+     "Não: Co³⁺ d⁶ com a etilenodiamina, de campo forte, fica em spin baixo, t₂g⁶"
+    ],
+    "certa": 3,
+    "explica": "O complexo não tem elétrons desemparelhados: a etilenodiamina é ligante de campo forte e o Co³⁺ d⁶ fica t₂g⁶.",
+    "fonte": "chem2e",
+    "origem": "seção 19.3, exercício 45"
+   }
+  ],
+  "qui-instrumental-2": [
+   {
+    "tipo": "multipla",
+    "q": "Uma solução tem transmitância de 35,0%. Qual a transmitância depois de diluir 25,0 mL dela a 50,0 mL?",
+    "opcoes": [
+     "17,5%",
+     "70,0%",
+     "59,2%",
+     "35,0%"
+    ],
+    "certa": 2,
+    "explica": "O que é proporcional à concentração é a absorbância: A = −log 0,350 = 0,456; na metade da concentração A = 0,228 e T = 10^(−0,228) = 59,2%.",
+    "fonte": "harvey",
+    "origem": "cap. 10, problema 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma solução tem transmitância de 85,0% numa cubeta de 1,00 cm. Qual a transmitância numa cubeta de 10,00 cm?",
+    "opcoes": [
+     "8,50%",
+     "19,7%",
+     "0%, pois a luz não atravessa",
+     "85,0%"
+    ],
+    "certa": 1,
+    "explica": "A = −log 0,850 = 0,0706; com o caminho óptico dez vezes maior, A = 0,706 e T = 10^(−0,706) = 19,7%.",
+    "fonte": "harvey",
+    "origem": "cap. 10, problema 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma solução de 60,06 ppm de K₂Cr₂O₇ (294,18 g/mol) deve ter absorbância 0,640 em 350 nm, numa cubeta de 1,00 cm. Qual a absortividade molar esperada?",
+    "opcoes": [
+     "0,0107 L/(mg·cm)",
+     "1,07 × 10⁻² M⁻¹ cm⁻¹",
+     "3134 M⁻¹ cm⁻¹",
+     "1567 M⁻¹ cm⁻¹"
+    ],
+    "certa": 2,
+    "explica": "60,06 mg/L ÷ 294,18 g/mol = 2,042 × 10⁻⁴ mol/L; ε = A/(bC) = 0,640 ÷ (1,00 × 2,042 × 10⁻⁴) = 3134 M⁻¹ cm⁻¹.",
+    "fonte": "harvey",
+    "origem": "cap. 10, problema 5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Depois de montar a curva de calibração num espectrofotômetro de feixe único, o analista quebra a cubeta e mede a amostra numa cubeta nova. Isso causa erro determinado?",
+    "opcoes": [
+     "Não, porque a absortividade molar não depende da cubeta",
+     "Não, desde que a cubeta nova seja do mesmo material",
+     "Só causa erro aleatório",
+     "Sim, porque a cubeta nova pode ter caminho óptico e propriedades ópticas um pouco diferentes"
+    ],
+    "certa": 3,
+    "explica": "A absorbância é proporcional ao caminho óptico, e diferenças ópticas mudam P₀; qualquer das duas introduz erro determinado.",
+    "fonte": "harvey",
+    "origem": "cap. 10, problema 9"
+   }
+  ],
+  "qui-instrumental-7": [
+   {
+    "tipo": "multipla",
+    "q": "Numa coluna capilar de 20 m, um composto tem tempo de retenção 8,04 min e largura de pico na base 0,15 min. Quantos pratos teóricos isso representa?",
+    "opcoes": [
+     "2,9 × 10³",
+     "1,1 × 10⁴",
+     "53,6",
+     "4,6 × 10⁴"
+    ],
+    "certa": 3,
+    "explica": "N = 16 (t_r/w)² = 16 × (8,04/0,15)² ≈ 46 000 pratos.",
+    "fonte": "harvey",
+    "origem": "cap. 12, problema 1 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma coluna de 20 m tem, em média, 46 300 pratos teóricos. Qual a altura de um prato?",
+    "opcoes": [
+     "0,43 mm",
+     "2,3 mm",
+     "0,043 mm",
+     "4,3 mm"
+    ],
+    "certa": 0,
+    "explica": "H = L/N = 20 000 mm ÷ 46 300 = 0,43 mm por prato.",
+    "fonte": "harvey",
+    "origem": "cap. 12, problema 1 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Os compostos A (t_r = 8,04 min, w = 0,15 min), B (8,26 min; 0,15 min) e C (8,43 min; 0,16 min) saem em sequência. Qual a resolução entre A e B e entre B e C?",
+    "opcoes": [
+     "0,73 e 0,55",
+     "1,5 e 1,1",
+     "1,03 e 1,02",
+     "3,0 e 2,2"
+    ],
+    "certa": 1,
+    "explica": "R = 2(t_r,2 − t_r,1)/(w₁ + w₂): A–B dá 2 × 0,22/0,30 = 1,47 e B–C dá 2 × 0,17/0,31 = 1,10. 1,03 e 1,02 são os fatores de seletividade.",
+    "fonte": "harvey",
+    "origem": "cap. 12, problema 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma coluna empacotada segue H = A + B/u + C·u com A = 1,65 mm, B = 25,8 mm·mL/min e C = 0,0236 mm·min/mL. Qual a vazão ótima e a altura de prato correspondente?",
+    "opcoes": [
+     "33 mL/min e 3,20 mm",
+     "33 mL/min e 1,56 mm",
+     "1093 mL/min e 27,4 mm",
+     "16 mL/min e 3,30 mm"
+    ],
+    "certa": 0,
+    "explica": "O mínimo de H fica em u = √(B/C) = √(25,8/0,0236) ≈ 33 mL/min, onde H = A + 2√(BC) = 3,20 mm.",
+    "fonte": "harvey",
+    "origem": "cap. 12, problema 7 (c)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na mesma coluna (A = 1,65 mm, H ótimo 3,20 mm), uma coluna tubular aberta de igual comprimento elimina o termo A e mantém B e C. Quantos pratos ela tem a mais?",
+    "opcoes": [
+     "O mesmo número, pois B e C não mudam",
+     "Cerca de duas vezes mais",
+     "Cerca de 1,65 vez mais",
+     "Cerca de dez vezes mais"
+    ],
+    "certa": 1,
+    "explica": "Sem o termo A, o H ótimo cai para 1,56 mm na mesma vazão; com L igual, N_aberta/N_empacotada = 3,20/1,56 = 2,05.",
+    "fonte": "harvey",
+    "origem": "cap. 12, problema 7 (d) e (e)"
+   }
+  ],
+  "qui-cinetica-1": [
+   {
+    "tipo": "multipla",
+    "q": "Uma reação é de pseudo-primeira ordem no analito A. Medidas: t = 2, 4, 6, 8, 10, 12, 14, 16, 18, 20 s; [A] = 1,36; 1,24; 1,12; 1,02; 0,924; 0,838; 0,760; 0,690; 0,626; 0,568 mM. Quais a constante de velocidade e a concentração inicial de A?",
+    "opcoes": [
+     "k = 0,0486 s⁻¹; [A]₀ = 1,36 mM",
+     "k = 0,0486 s⁻¹; [A]₀ = 1,50 mM",
+     "k = 0,0441 s⁻¹; [A]₀ = 1,46 mM",
+     "k = 0,0211 s⁻¹; [A]₀ = 1,50 mM"
+    ],
+    "certa": 1,
+    "explica": "Para primeira ordem, ln[A] contra t é uma reta de inclinação −k e intercepto ln[A]₀; a regressão dá ln[A] = 0,4069 − 0,04862t, logo k = 0,0486 s⁻¹ e [A]₀ = e^{0,4069} = 1,50 mM.",
+    "fonte": "harvey",
+    "origem": "cap. 13, problema 7"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Os analitos A e B reagem com o mesmo reagente, ambos com cinética de primeira ordem. Para que 99,9% de A reaja antes que 0,1% de B tenha reagido, qual a razão mínima k_A/k_B?",
+    "opcoes": [
+     "999",
+     "1,0 × 10⁶",
+     "6900",
+     "3,0"
+    ],
+    "certa": 2,
+    "explica": "Com ln([A]/[A]₀) = −k_A t e ln([B]/[B]₀) = −k_B t no mesmo instante, k_A/k_B = ln(0,001)/ln(0,999) = 6900.",
+    "fonte": "harvey",
+    "origem": "cap. 13, problema 13"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O ⁶⁰Co tem meia-vida de 5,3 anos. Uma amostra de 5,00 mL de uma solução de ⁶⁰Co tem atividade de 2,1 × 10⁷ desintegrações por segundo. Qual a concentração molar de ⁶⁰Co?",
+    "opcoes": [
+     "1,7 × 10⁻⁶ M",
+     "1,2 × 10⁻⁶ M, sem dividir por ln 2",
+     "1,7 × 10⁻⁹ M",
+     "5,3 × 10⁻¹⁴ M, com t½ em anos"
+    ],
+    "certa": 0,
+    "explica": "Como A = λN e λ = 0,693/t½, N = A t½/0,693 = 5,06 × 10¹⁵ átomos (com t½ em segundos); divididos por 6,022 × 10²³ e por 0,00500 L dão 1,7 × 10⁻⁶ M.",
+    "fonte": "harvey",
+    "origem": "cap. 13, problema 16"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A amostra mais antiga que se pode datar por ¹⁴C (t½ = 5730 anos) tem cerca de 30 000 anos. Que porcentagem do ¹⁴C original ainda resta nela?",
+    "opcoes": [
+     "5,2%",
+     "19%",
+     "2,7%",
+     "0,027%"
+    ],
+    "certa": 2,
+    "explica": "Para decaimento de primeira ordem, ln(A/A₀) = −0,693t/t½ = −0,693 × 30 000/5730 = −3,628, e A/A₀ = 0,0266, ou 2,66%.",
+    "fonte": "harvey",
+    "origem": "cap. 13, problema 19"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na datação potássio-argônio, o ⁴⁰K decai a ⁴⁰Ar com t½ = 1,3 × 10⁹ anos. Uma rocha sem ⁴⁰Ar inicial, e que não perdeu argônio, contém hoje 4,63 × 10⁻⁶ mol de ⁴⁰K e 2,09 × 10⁻⁶ mol de ⁴⁰Ar. Qual a idade da rocha?",
+    "opcoes": [
+     "1,5 × 10⁹ anos",
+     "7,0 × 10⁸ anos",
+     "4,8 × 10⁸ anos, sem o fator ln 2",
+     "1,0 × 10⁹ anos"
+    ],
+    "certa": 1,
+    "explica": "O ⁴⁰K inicial é a soma de ⁴⁰K e ⁴⁰Ar de hoje, 6,72 × 10⁻⁶ mol; ln(4,63/6,72) = −0,3725 = −0,693t/t½, e t = 7,0 × 10⁸ anos.",
+    "fonte": "harvey",
+    "origem": "cap. 13, problema 20"
+   }
+  ],
+  "qui-cinetica-8": [
+   {
+    "tipo": "multipla",
+    "q": "A acetilcolinesterase tem K_m = 9 × 10⁻⁵ M e k₂ = 1,4 × 10⁴ s⁻¹. Com 6,61 × 10⁻⁷ M de enzima, a velocidade medida é 12,33 µM s⁻¹. Supondo [acetilcolina] muito menor que K_m, qual a concentração de acetilcolina?",
+    "opcoes": [
+     "1,3 µM, porque a velocidade é máxima",
+     "1,2 × 10⁻⁷ M",
+     "1,2 × 10⁻⁴ M",
+     "9,0 × 10⁻⁵ M"
+    ],
+    "certa": 1,
+    "explica": "Com [S] ≪ K_m, a equação de Michaelis-Menten fica v = k₂[E]₀[S]/K_m; daí [S] = vK_m/(k₂[E]₀) = 1,2 × 10⁻⁷ M.",
+    "fonte": "harvey",
+    "origem": "cap. 13, problema 8"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma solução padrão de fumarase 0,150 µM tem velocidade de 2,00 µM min⁻¹ com substrato muito acima de K_m. Nas mesmas condições, uma amostra tem velocidade de 1,15 µM min⁻¹. Qual a concentração de fumarase na amostra?",
+    "opcoes": [
+     "0,261 µM",
+     "0,0863 µM",
+     "0,150 µM, porque a velocidade só depende do substrato",
+     "0,173 µM"
+    ],
+    "certa": 1,
+    "explica": "Com [S] ≫ K_m, v = V_max = k₂[E]₀; o padrão dá k₂ = 2,00/0,150 = 13,33 min⁻¹, e a amostra tem [E]₀ = 1,15/13,33 = 0,0863 µM.",
+    "fonte": "harvey",
+    "origem": "cap. 13, problema 9"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Com urease fixa, a velocidade de hidrólise da ureia foi medida para [ureia] = 0,100 a 1,00 µM: v = 6,25; 12,5; 18,8; 25,0; 31,2; 37,5; 43,7; 50,0; 56,2; 62,5 µM s⁻¹. Ajustando uma reta ao gráfico de Lineweaver-Burk, que V_max e K_m resultam?",
+    "opcoes": [
+     "V_max = 62,5 µM s⁻¹; K_m = 0,5 µM",
+     "V_max = 4,1 × 10⁵ µM s⁻¹; K_m = 6,5 × 10³ µM",
+     "V_max = 2,5 × 10⁻⁶ µM s⁻¹; K_m = 0,016 µM",
+     "V_max = 4,1 × 10⁵ µM s⁻¹; K_m = 0,016 µM, a própria inclinação"
+    ],
+    "certa": 1,
+    "explica": "A regressão de 1/v contra 1/[ureia] dá intercepto 2,464 × 10⁻⁶ e inclinação 0,01600 s; V_max = 1/intercepto = 4,06 × 10⁵ µM s⁻¹ e K_m = inclinação × V_max = 6,49 × 10³ µM. Como v cresce quase em proporção a [ureia], o intercepto é muito pequeno e esses valores ficam mal determinados; só a razão V_max/K_m é confiável.",
+    "fonte": "harvey",
+    "origem": "cap. 13, problema 10"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Ao aumentar a concentração de um inibidor, V_max permanece praticamente constante, mas K_m aumenta. Qual o mecanismo de inibição?",
+    "opcoes": [
+     "Inibição não competitiva",
+     "Inibição incompetitiva",
+     "Inibição competitiva",
+     "Inibição irreversível da enzima"
+    ],
+    "certa": 2,
+    "explica": "No gráfico de Lineweaver-Burk o intercepto 1/V_max não muda e a inclinação K_m/V_max cresce com o inibidor, que é o padrão da inibição competitiva.",
+    "fonte": "harvey",
+    "origem": "cap. 13, problema 11"
+   }
+  ],
+  "qui-instrumental-3": [
+   {
+    "tipo": "multipla",
+    "q": "Ferro é determinado por fluorescência de um complexo, com a curva de calibração I_f = −0,03 + 1,594 × C (C em mg Fe³⁺/L). Uma amostra de 0,5113 g de ração seca é calcinada, o resíduo é dissolvido em HCl e diluído a 50 mL num balão volumétrico. A solução dá intensidade 5,72. Qual o teor de ferro na ração?",
+    "opcoes": [
+     "349 µg Fe/g, com 3,57 mg/L na solução medida",
+     "353 µg Fe/g, com 3,61 mg/L na solução medida",
+     "7,05 µg Fe/g, com 3,61 mg/L na solução medida",
+     "3,53 × 10³ µg Fe/g, com 3,61 mg/L na solução"
+    ],
+    "certa": 1,
+    "explica": "C = (5,72 + 0,03)/1,594 = 3,607 mg/L; nos 0,05000 L há 0,1804 mg = 180,4 µg, que divididos por 0,5113 g dão 353 µg/g.",
+    "fonte": "harvey",
+    "origem": "cap. 10, problema 38"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma solução 5,00 × 10⁻⁵ mol/L de 1,3-di-hidroxinaftaleno em NaOH 2 mol/L tem intensidade de fluorescência 4,85 em 459 nm. Nas mesmas condições, qual a concentração de uma solução com intensidade 3,74?",
+    "opcoes": [
+     "6,48 × 10⁻⁵ mol/L",
+     "1,11 × 10⁻⁵ mol/L",
+     "3,86 × 10⁻⁵ mol/L",
+     "5,00 × 10⁻⁵ mol/L"
+    ],
+    "certa": 2,
+    "explica": "Com um único padrão externo, I = kC: k = 4,85/(5,00 × 10⁻⁵) = 9,70 × 10⁴ L/mol, e C = 3,74/(9,70 × 10⁴) = 3,86 × 10⁻⁵ mol/L.",
+    "fonte": "harvey",
+    "origem": "cap. 10, problema 39"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Padrões de benzo[a]pireno dão estas intensidades de fosforescência: 0 mol/L → 0,00; 1,00 × 10⁻⁵ → 0,98; 3,00 × 10⁻⁵ → 3,22; 6,00 × 10⁻⁵ → 6,25; 1,00 × 10⁻⁴ → 10,21. Pela reta de mínimos quadrados, qual a concentração de uma amostra com intensidade 4,97?",
+    "opcoes": [
+     "4,97 × 10⁻⁵ mol/L",
+     "4,87 × 10⁻⁵ mol/L",
+     "2,05 × 10⁻⁴ mol/L",
+     "4,82 × 10⁻⁵ mol/L"
+    ],
+    "certa": 3,
+    "explica": "A regressão dá I = 0,0350 + 1,024 × 10⁵ C; então C = (4,97 − 0,0350)/(1,024 × 10⁵) = 4,82 × 10⁻⁵ mol/L.",
+    "fonte": "harvey",
+    "origem": "cap. 10, problema 40"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Se(IV) em água natural é determinado por fluorescência (excitação em 380 nm, emissão em 520 nm) com adições de padrão feitas à própria amostra, sem mudança apreciável de volume: Se(IV) adicionado 0,00; 2,00; 4,00 e 6,00 nmol/L dão intensidades 323, 597, 862 e 1123. Qual a concentração de Se(IV) na amostra?",
+    "opcoes": [
+     "2,45 nmol/L",
+     "0,41 nmol/L",
+     "2,36 nmol/L",
+     "4,90 nmol/L"
+    ],
+    "certa": 0,
+    "explica": "A reta é I = 326,5 + 133,25 × C_adicionado; numa adição de padrão a concentração é o valor absoluto do intercepto no eixo x: 326,5/133,25 = 2,45 nmol/L.",
+    "fonte": "harvey",
+    "origem": "cap. 10, problema 42"
+   }
+  ],
+  "qui-instrumental-4": [
+   {
+    "tipo": "multipla",
+    "q": "Fósforo é determinado por absorção atômica em chama, com a calibração: 2130 mg P/L → A = 0,048; 4260 → 0,110; 6400 → 0,173; 8530 → 0,230. Para avaliar a pureza de um Na₂HPO₄ (141,96 g/mol; P = 30,974 g/mol), 2,469 g são dissolvidos e diluídos a 100 mL; a solução dá A = 0,135. Qual a pureza?",
+    "opcoes": [
+     "20,8%, que é a fração em massa de P",
+     "95,5%",
+     "92,9%, com a reta forçada pela origem",
+     "9,55%"
+    ],
+    "certa": 1,
+    "explica": "A reta é A = −0,01186 + 2,854 × 10⁻⁵ C, o que dá 5146 mg P/L; em 0,1000 L são 0,5146 g P, ou 2,359 g de Na₂HPO₄, e 2,359/2,469 = 95,5%.",
+    "fonte": "harvey",
+    "origem": "cap. 10, problema 34"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Para determinar Cu numa suspensão cáustica, 200,0 mL da amostra são acidificados, digeridos e diluídos a 500 mL, e a solução é medida por absorção atômica em chama contra padrões de matriz ajustada: branco 0,000 mg/L → A = 0,007; 0,200 → 0,014; 0,500 → 0,036; 1,000 → 0,072; 2,000 → 0,146; amostra → 0,027. Qual a concentração de Cu na suspensão original?",
+    "opcoes": [
+     "0,346 mg/L",
+     "0,138 mg/L",
+     "0,865 mg/L",
+     "0,704 mg/L"
+    ],
+    "certa": 2,
+    "explica": "A reta é A = 0,00243 + 0,07104 C, o que dá 0,346 mg/L na solução medida; corrigindo a diluição de 200,0 para 500,0 mL, 0,346 × 500,0/200,0 = 0,865 mg/L.",
+    "fonte": "harvey",
+    "origem": "cap. 10, problema 35 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Mn²⁺ em água do mar é determinado por absorção atômica em forno de grafite. Os metais de 1,00 L de água são coprecipitados com Fe(OH)₃, redissolvidos e levados a 50 mL; 1,00 mL dessa solução é diluído a 100 mL. Injeta-se no forno 2,5 µL dessa solução + 2,5 µL de padrão de Mn²⁺ com 0, 2,5 e 5,0 ppb, com absorbâncias 0,223; 0,294 e 0,361. Qual o teor de Mn²⁺ na água do mar?",
+    "opcoes": [
+     "8,12 ppb",
+     "812 ppb",
+     "20,3 ppb",
+     "40,6 ppb"
+    ],
+    "certa": 3,
+    "explica": "No volume injetado o padrão fica diluído à metade (0; 1,25; 2,50 ppb); a reta A = 0,224 + 0,0552 C dá 4,06 ppb na mistura, 8,12 ppb na solução diluída, 812 ppb nos 50 mL e, dividindo pelo fator de concentração 1000/50, 40,6 ppb na água do mar.",
+    "fonte": "harvey",
+    "origem": "cap. 10, problema 36"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Sódio em farelo de aveia é determinado por emissão atômica em chama. Uma amostra de 4,0264 g é calcinada, e o resíduo é dissolvido e diluído a 50 mL. Padrões: 0,00 mg Na/L → 0,0; 2,00 → 90,3; 4,00 → 181; 6,00 → 272; 8,00 → 363; 10,00 → 448; amostra → 238. Qual o teor de Na no farelo?",
+    "opcoes": [
+     "65,5 µg Na/g",
+     "5,27 µg Na/g",
+     "1,31 µg Na/g",
+     "655 µg Na/g"
+    ],
+    "certa": 0,
+    "explica": "A reta I = 0,781 + 44,99 C dá 5,273 mg Na/L; em 0,0500 L há 0,2637 mg = 263,7 µg, e 263,7/4,0264 g = 65,5 µg/g.",
+    "fonte": "harvey",
+    "origem": "cap. 10, problema 37"
+   }
+  ],
+  "qui-instrumental-5": [
+   {
+    "tipo": "multipla",
+    "q": "Um eletrodo de penicilina (penicilinase imobilizada sobre um eletrodo de vidro) dá: 1,0 × 10⁻² mol/L → 220 mV; 2,0 × 10⁻³ → 204; 1,0 × 10⁻³ → 190; 2,0 × 10⁻⁴ → 153; 1,0 × 10⁻⁴ → 135; 1,0 × 10⁻⁵ → 96; 1,0 × 10⁻⁶ → 80. Usando só a faixa em que E é linear com log C, qual a concentração de uma amostra que dá 142 mV?",
+    "opcoes": [
+     "8,3 × 10⁻⁵ mol/L, com a reta ajustada a todos os pontos",
+     "1,1 × 10⁻⁴ mol/L, com a reta de 1,0 × 10⁻⁵ a 2,0 × 10⁻³ mol/L",
+     "1,1 × 10⁻³ mol/L, com a reta de 1,0 × 10⁻⁵ a 2,0 × 10⁻³ mol/L",
+     "3,0 × 10⁻⁴ mol/L, interpolando entre 135 e 153 mV"
+    ],
+    "certa": 1,
+    "explica": "O primeiro e o último pontos saem da reta; de 1,0 × 10⁻⁵ a 2,0 × 10⁻³ mol/L a regressão dá E = 331,4 + 47,76 log C, e 142 mV corresponde a log C = −3,97, ou 1,1 × 10⁻⁴ mol/L.",
+    "fonte": "harvey",
+    "origem": "cap. 11, problema 10"
+   },
+   {
+    "tipo": "multipla",
+    "q": "K⁺ em soro é medido com um eletrodo íon-seletivo em fluxo, com padrões: 0,10 mmol/L → 25,5; 0,20 → 37,2; 0,40 → 50,8; 0,60 → 58,7; 0,80 → 64,0; 1,00 → 66,8 (unidades arbitrárias). 1,00 mL de soro é diluído a 10 mL e dá 51,1. Qual a concentração de K⁺ no soro?",
+    "opcoes": [
+     "0,41 mmol/L",
+     "5,3 mmol/L",
+     "41 mmol/L",
+     "4,1 mmol/L"
+    ],
+    "certa": 3,
+    "explica": "O sinal é linear em log[K⁺]: E = 67,56 + 42,36 log[K⁺], o que dá 0,41 mmol/L na solução medida; como o soro foi diluído 10 vezes, a concentração nele é 4,1 mmol/L.",
+    "fonte": "harvey",
+    "origem": "cap. 11, problema 11"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Numa análise por injeção em batelada, um eletrodo de pH dá estes picos com padrões: pH 2,0 → +300 mV; 3,0 → +240; 4,0 → +168; 5,0 → +81; 6,0 → +35; 8,0 → −92; 9,0 → −168; 10,0 → −235; 11,0 → −279. Quais os pH da água da torneira (−27 mV) e do café (122 mV)?",
+    "opcoes": [
+     "4,7 e 6,9",
+     "7,7 e 5,2, com a inclinação teórica de 59,16 mV",
+     "6,9 e 4,7",
+     "6,4 e 4,2"
+    ],
+    "certa": 2,
+    "explica": "A reta de calibração é E = 427,4 − 65,46 pH; −27 mV dá pH 6,9 e 122 mV dá pH 4,7. A inclinação real, e não a teórica, é a que vale para este eletrodo.",
+    "fonte": "harvey",
+    "origem": "cap. 11, problema 12"
+   },
+   {
+    "tipo": "multipla",
+    "q": "NO₃⁻ em água é determinado com eletrodo íon-seletivo por uma adição de padrão: 25,00 mL de amostra dão 0,102 V; após adicionar 1,00 mL de padrão com 200,0 mg NO₃⁻/L, o potencial passa a 0,089 V. Supondo resposta nernstiana (0,05916 V por década), qual a concentração na amostra?",
+    "opcoes": [
+     "12,1 mg/L, sem corrigir a mudança de volume",
+     "11,0 mg/L",
+     "4,3 mg/L, com 0,02958 V por década",
+     "7,7 mg/L, a concentração do padrão já diluído"
+    ],
+    "certa": 1,
+    "explica": "0,013 = 0,05916 log{(25,00 C + 200,0 × 1,00)/26,00 ÷ C}; resolvendo, 1,659 C = 0,9615 C + 7,692, e C = 11,0 mg/L.",
+    "fonte": "harvey",
+    "origem": "cap. 11, problema 13"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Fluoreto em água da torneira: 25,0 mL de amostra + 25,0 mL de TISAB, com cinco adições de 1,00 mL de padrão de 100,0 ppm F⁻. Potenciais médios (mV): 0 mL → −80,7; 1 → −118,7; 2 → −133; 3 → −142; 4 → −148,3; 5 → −153,3. O gráfico de V_total × 10^(−E/0,05916) contra V_padrão dá intercepto 1,115 L e inclinação 4068. Qual o teor de F⁻ na água da torneira?",
+    "opcoes": [
+     "0,548 ppm",
+     "2,19 ppm",
+     "1,10 ppm",
+     "0,274 ppm"
+    ],
+    "certa": 2,
+    "explica": "C = b₀C_padrão/(b₁V) = 1,115 × 100,0/(4068 × 0,0500) = 0,548 ppm na solução medida, que é a amostra diluída 1:2 pelo TISAB; na água da torneira, 1,10 ppm.",
+    "fonte": "harvey",
+    "origem": "cap. 11, problema 14 (a)"
+   }
+  ],
+  "qui-instrumental-6": [
+   {
+    "tipo": "multipla",
+    "q": "A pureza de um ácido pícrico (C₆H₃N₃O₇, 229,10 g/mol) é determinada por coulometria a potencial controlado, que o reduz a triaminofenol (C₆H₉N₃O). 0,2917 g são diluídos a 1000 mL e 10,00 mL dessa solução exigem 21,67 C na eletrólise exaustiva. Qual a pureza?",
+    "opcoes": [
+     "98,0%",
+     "0,980%",
+     "294%",
+     "32,7%"
+    ],
+    "certa": 0,
+    "explica": "Os três grupos nitro viram amino, com 18 elétrons por molécula: n = 21,67/(18 × 96485) = 1,248 × 10⁻⁵ mol em 10,00 mL; no total, 1,248 × 10⁻³ mol × 229,10 g/mol = 0,2859 g, ou 98,0%.",
+    "fonte": "harvey",
+    "origem": "cap. 11, problema 17"
+   },
+   {
+    "tipo": "multipla",
+    "q": "H₂S em água de drenagem é determinado por titulação coulométrica com I₃⁻ gerado a partir de KI (H₂S + I₃⁻ → S + 3 I⁻ + 2 H⁺). Para 50,00 mL de amostra, a corrente de 84,6 mA leva 386 s até o ponto final do amido. Qual a concentração de H₂S (34,08 g/mol)?",
+    "opcoes": [
+     "230 µg/mL",
+     "115 µg/mL",
+     "57,7 µg/mL",
+     "5,77 × 10³ µg/mL"
+    ],
+    "certa": 1,
+    "explica": "Q = it = 0,0846 A × 386 s = 32,66 C; com 2 elétrons por H₂S, n = 32,66/(2 × 96485) = 1,692 × 10⁻⁴ mol, ou 5,77 mg, que em 50,00 mL dão 115 µg/mL.",
+    "fonte": "harvey",
+    "origem": "cap. 11, problema 18"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na produção de adiponitrila, NC(CH₂)₄CN, por redução de acrilonitrila, CH₂=CHCN (53,06 g/mol), 0,594 g de acrilonitrila são diluídos a 1 L e 1,00 mL dessa solução exige 1,080 C numa eletrólise exaustiva a potencial controlado. Quantos elétrons por molécula de acrilonitrila a reação consome?",
+    "opcoes": [
+     "2",
+     "4",
+     "1",
+     "0,5"
+    ],
+    "certa": 2,
+    "explica": "Há 1,119 × 10⁻⁵ mol de acrilonitrila em 1,00 mL, e 1,080 C/96485 C mol⁻¹ = 1,119 × 10⁻⁵ mol de elétrons: um elétron por molécula, pois duas acrilonitrilas se unem com dois elétrons.",
+    "fonte": "harvey",
+    "origem": "cap. 11, problema 20"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A pureza de um K₃Fe(CN)₆ (329,25 g/mol) é determinada por voltametria hidrodinâmica de varredura linear. Padrões: 2,0 mmol/L → 127 µA; 4,0 → 252; 6,0 → 376; 8,0 → 500; 10,0 → 624. Uma amostra de 0,246 g é diluída a 100 mL e dá corrente limite de 444 µA. Qual a pureza?",
+    "opcoes": [
+     "9,50%",
+     "106%, usando a massa molar do K₄Fe(CN)₆",
+     "7,10%",
+     "95,0%"
+    ],
+    "certa": 3,
+    "explica": "A reta i = 3,2 + 62,10 C dá 7,10 mmol/L; em 0,1000 L há 7,10 × 10⁻⁴ mol × 329,25 g/mol = 0,2338 g, ou 95,0% de 0,246 g.",
+    "fonte": "harvey",
+    "origem": "cap. 11, problema 23"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Resíduo de disparo: o algodão usado nas mãos de um suspeito é deixado em 5,0 mL de HCl; 4,0 mL dessa solução vão para a célula com 100 µL de HgCl₂. A voltametria de redissolução anódica dá 0,38 µA para o Sb; depois de adicionar 100 µL de padrão de 5,00 × 10² ppb Sb, a corrente sobe a 1,14 µA. Quantos nanogramas de Sb foram coletados?",
+    "opcoes": [
+     "6,03 ng",
+     "30,2 ng",
+     "24,1 ng",
+     "31,3 ng, sem corrigir as diluições na célula"
+    ],
+    "certa": 1,
+    "explica": "0,38 = k(C × 4,00/4,10) e 1,14 = k(C × 4,00/4,20 + 500 × 0,100/4,20) dão C = 6,03 ppb (ng/mL) na solução do frasco; nos 5,00 mL há 30,2 ng.",
+    "fonte": "harvey",
+    "origem": "cap. 11, problema 24"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um fármaco tioamida é determinado por voltametria de redissolução catódica. 2,00 mL de urina + 2,00 mL de tampão dão pico de 0,562 µA; após adicionar 0,10 mL de padrão 5,00 µmol/L à mesma solução, o pico é 0,837 µA. Qual a concentração do fármaco na urina?",
+    "opcoes": [
+     "0,24 µmol/L",
+     "0,51 µmol/L, sem corrigir a mudança de volume",
+     "0,47 µmol/L",
+     "1,02 µmol/L"
+    ],
+    "certa": 2,
+    "explica": "0,562 = k(C × 2,00/4,00) e 0,837 = k(C × 2,00/4,10 + 5,00 × 0,10/4,10); igualando os k, 0,1444 C = 0,06856, e C = 0,47 µmol/L.",
+    "fonte": "harvey",
+    "origem": "cap. 11, problema 33"
+   }
+  ],
+  "qui-instrumental-8": [
+   {
+    "tipo": "multipla",
+    "q": "Salicilato de metila em álcool de massagem é determinado por cromatografia gasosa com adições de padrão: em três balões de 25 mL põem-se 20,00 mL da amostra e 0,00, 0,20 e 0,50 mL de salicilato de metila puro, e completa-se com isopropanol. As alturas dos picos são 57,00, 88,5 e 132,5 mm. Qual o teor de salicilato de metila na amostra, em % v/v?",
+    "opcoes": [
+     "1,53%",
+     "1,91%",
+     "2,39%",
+     "0,38%"
+    ],
+    "certa": 1,
+    "explica": "A reta é h = 57,51 + 150,66 V_adicionado; C = b₀ × 100%/(b₁ × 20,00 mL) = 57,51 × 100/(150,66 × 20,00) = 1,91% v/v.",
+    "fonte": "harvey",
+    "origem": "cap. 12, problema 13"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Cânfora em pomada é determinada por CG com padrão interno (hidrato de terpeno). O padrão tem 45,2 mg de cânfora e 2,00 mL de solução 6,00 mg/mL do padrão interno em 25 mL, com sinais 67,3 (cânfora) e 19,8 (terpeno). Uma amostra de 53,6 mg de pomada é extraída e recebe os mesmos 2,00 mL do padrão interno em 25 mL; os sinais são 24,9 (cânfora) e 13,5 (terpeno). Qual o teor de cânfora?",
+    "opcoes": [
+     "31,2%, sem a correção pelo padrão interno",
+     "4,58%",
+     "45,8%",
+     "84,3%"
+    ],
+    "certa": 2,
+    "explica": "K = (67,3/19,8)/(45,2/12,0) = 0,902; na amostra, 24,9/13,5 = 0,902 × m/12,0, e m = 24,5 mg de cânfora, ou 45,8% de 53,6 mg.",
+    "fonte": "harvey",
+    "origem": "cap. 12, problema 14"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Numa coluna de CG, os tempos de retenção ajustados do octano, do tolueno e do nonano são 15,98, 17,73 e 20,42 min. Qual o índice de retenção do tolueno?",
+    "opcoes": [
+     "839",
+     "858",
+     "700",
+     "842"
+    ],
+    "certa": 3,
+    "explica": "Por definição o octano vale 800 e o nonano 900; I = 100 × [log 17,73 − log 15,98]/[log 20,42 − log 15,98] + 800 = 842. A interpolação usa o logaritmo do tempo, não o tempo.",
+    "fonte": "harvey",
+    "origem": "cap. 12, problema 16"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Cafeína num comprimido é determinada por HPLC com padrões de 50,0 a 250,0 ppm (reta: sinal = 30,20 + 167,91 × C). O comprimido é dissolvido em metanol e levado a 25 mL; depois de filtrar, 1,00 mL é diluído a 10 mL. O sinal da amostra é 21 469. Quanta cafeína há no comprimido?",
+    "opcoes": [
+     "31,9 mg",
+     "3,19 mg",
+     "128 mg",
+     "319 mg"
+    ],
+    "certa": 0,
+    "explica": "C = (21 469 − 30,20)/167,91 = 127,7 ppm na solução injetada; com a diluição de 10 vezes, 1277 mg/L nos 0,02500 L do balão, ou 31,9 mg.",
+    "fonte": "harvey",
+    "origem": "cap. 12, problema 23"
+   },
+   {
+    "tipo": "multipla",
+    "q": "NO₃⁻ em água de aquário é determinado por eletroforese capilar de zona com IO₄⁻ como padrão interno. Um padrão com 15,0 ppm NO₃⁻ e 10,0 ppm IO₄⁻ dá picos de 95,0 e 100,1. A amostra é diluída 1:100 e recebe IO₄⁻ até 10,0 ppm; os picos são 29,2 (NO₃⁻) e 105,8 (IO₄⁻). Qual o teor de NO₃⁻ na água do aquário?",
+    "opcoes": [
+     "4,36 ppm",
+     "461 ppm",
+     "436 ppm",
+     "43,6 ppm"
+    ],
+    "certa": 2,
+    "explica": "K = (95,0/100,1)/15,0 = 0,06327 ppm⁻¹; na amostra, (29,2/105,8)/0,06327 = 4,36 ppm, e desfazendo a diluição de 100 vezes, 436 ppm.",
+    "fonte": "harvey",
+    "origem": "cap. 12, problema 31"
+   }
+  ],
+  "qui-quantica-1": [
+   {
+    "tipo": "multipla",
+    "q": "Uma partícula está numa caixa infinita de largura a, com ψₙ = (2/a)^(1/2) sen(nπx/a). Qual a probabilidade de encontrá-la na primeira quarta parte da caixa, 0 ≤ x ≤ a/4, nos estados n = 2 e n = 3?",
+    "opcoes": [
+     "1/4 nos dois estados, porque as quatro regiões têm a mesma largura",
+     "1/4 para n = 2; 1/4 − 1/(6π) ≈ 0,20 para n = 3, porque há um nó nessa região",
+     "1/4 para n = 2; 1/4 + 1/(6π) ≈ 0,30 para n = 3",
+     "1/2 para n = 2 e 1/3 para n = 3, uma fração por lobo"
+    ],
+    "certa": 2,
+    "explica": "Para n = 2 cada quarto contém exatamente meio lobo, e a probabilidade é 1/4. Para n = 3 os nós ficam em a/3 e 2a/3, dentro dos quartos centrais; os quartos das pontas não têm nó e ficam com 1/4 + 1/(6π).",
+    "fonte": "mit561",
+    "origem": "lista 3, problema 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma partícula de massa µ está presa num anel de raio a, onde o potencial é zero (modelo grosseiro dos elétrons π do benzeno). Impondo a condição periódica ψ(φ) = ψ(φ + 2π), quais são os níveis de energia?",
+    "opcoes": [
+     "E = m²ħ²/(2µa²), com m = 0, ±1, ±2, …; só o nível mais baixo não é degenerado",
+     "E = n²ħ²/(8µa²), com n = 1, 2, 3, …, como numa caixa de comprimento 2πa",
+     "E = m²ħ²/(2µa²), com m = 1, 2, 3, …, todos não degenerados",
+     "E = (m + ½)ħ²/(µa²), com m = 0, 1, 2, …, igualmente espaçados"
+    ],
+    "certa": 0,
+    "explica": "No anel a equação fica −(ħ²/2µa²) d²ψ/dφ² = Eψ, com solução e^(imφ); a periodicidade exige m inteiro, incluindo 0 e os negativos, e E = m²ħ²/(2µa²): +m e −m têm a mesma energia.",
+    "fonte": "mit561",
+    "origem": "lista 3, problema 5"
+   }
+  ],
+  "qui-quantica-2": [
+   {
+    "tipo": "multipla",
+    "q": "No oscilador harmônico, ⟨v + 1|â†|v⟩ = (v + 1)^(1/2) e os demais elementos de â† são nulos. O operador â† é hermitiano?",
+    "opcoes": [
+     "Sim, porque todos os seus elementos de matriz são reais",
+     "Não, porque (â†)_{v+1,v} = (v + 1)^(1/2), mas (â†)_{v,v+1} = 0",
+     "Sim, porque â† é o conjugado hermitiano de â",
+     "Não, porque seus elementos de matriz são imaginários puros"
+    ],
+    "certa": 1,
+    "explica": "Hermitiano exige A_{ij} = (A_{ji})*. A matriz de â† só tem elementos logo abaixo da diagonal, e os simétricos acima são zero; a conjugada transposta de â† é â, não ele mesmo.",
+    "fonte": "mit561",
+    "origem": "prova 2 de 2017, questão I (D)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Com â e â† do oscilador harmônico, quais destes operadores são hermitianos: â† + â e i(â† − â)?",
+    "opcoes": [
+     "Só â† + â; o fator i torna i(â† − â) anti-hermitiano",
+     "Só i(â† − â), porque â† + â tem elementos de matriz reais e assimétricos",
+     "Nenhum dos dois, porque nem â nem â† são hermitianos",
+     "Os dois: são proporcionais a x̂ e a p̂"
+    ],
+    "certa": 3,
+    "explica": "â† + â é proporcional a x̂ e i(â† − â) é proporcional a p̂, observáveis hermitianos. Nos elementos de matriz, (â† + â)_{v+1,v} = (â† + â)_{v,v+1} = (v + 1)^(1/2), e no segundo o i converte a antissimetria em conjugação.",
+    "fonte": "mit561",
+    "origem": "prova 2 de 2017, questão I (E e F)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A função 2^(−1/2)[ψ_{L,M} + ψ_{L,M−1}] é autofunção do operador de subida L̂₊ = L̂ₓ + iL̂ᵧ?",
+    "opcoes": [
+     "Sim, com autovalor ħ[L(L + 1) − M(M + 1)]^(1/2)",
+     "Sim, porque é combinação de autofunções de L̂²",
+     "Não: L̂₊ produz uma combinação de ψ_{L,M+1} e ψ_{L,M}, que não contém ψ_{L,M−1}",
+     "Não, porque L̂₊ não comuta com L̂²"
+    ],
+    "certa": 2,
+    "explica": "L̂₊ leva ψ_{L,M} em ψ_{L,M+1} e ψ_{L,M−1} em ψ_{L,M}; o resultado não é múltiplo da função original, que tinha uma parte em M − 1.",
+    "fonte": "mit561",
+    "origem": "lista 6, problema 2 (D)"
+   }
+  ],
+  "qui-quantica-3": [
+   {
+    "tipo": "multipla",
+    "q": "A intensidade de uma transição vibracional é I = |∫ψ_f µ̂(x) ψ_i dx|², com µ̂ = µ₀ + µ₁x̂ + µ₂x̂²/2 e x̂ = (ħ/2µω)^(1/2)(â + â†). Para o oscilador harmônico, qual a razão entre as intensidades das bandas v = 11 ← 10 e v = 1 ← 0?",
+    "opcoes": [
+     "1, porque todas as bandas Δv = 1 têm a mesma intensidade",
+     "11",
+     "121",
+     "(11)^(1/2) ≈ 3,3"
+    ],
+    "certa": 1,
+    "explica": "Só o termo µ₁x̂ liga v a v + 1, com ⟨v + 1|x̂|v⟩ ∝ (v + 1)^(1/2); a intensidade, que é o quadrado, fica proporcional a v + 1, e a razão é 11/1.",
+    "fonte": "mit561",
+    "origem": "lista 4, problema 2 (A e B)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quais destes operadores comutam com o hamiltoniano do oscilador harmônico, Ĥ = ħω(N̂ + ½): (i) â†; (ii) â†â; (iii) ââ†; (iv) âââ†â†â†?",
+    "opcoes": [
+     "Só (ii)",
+     "(ii) e (iii)",
+     "(i), (ii), (iii) e (iv)",
+     "(ii), (iii) e (iv)"
+    ],
+    "certa": 3,
+    "explica": "[Ĥ, â†] = ħωâ† ≠ 0. Já â†â = N̂, ââ† = N̂ + 1 e âââ†â†â† (que sobe três níveis e desce três) são diagonais na base ψᵥ, com âââ†â†â†ψᵥ = (v + 1)(v + 2)(v + 3)ψᵥ, e comutam com Ĥ.",
+    "fonte": "mit561",
+    "origem": "lista 6, problema 2 (B)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Com as autofunções ψ_{J,M} de Ĵ² e Ĵ_z e o operador de subida Ĵ₊, quanto valem ∫ψ*_{3,3} Ĵ₊ ψ_{2,−1} dτ e ∫ψ*_{3,3} Ĵ₊ ψ_{3,−3} dτ?",
+    "opcoes": [
+     "Os dois são nulos",
+     "O primeiro é nulo; o segundo vale ħ√6",
+     "O primeiro vale ħ√6; o segundo é nulo",
+     "Os dois valem ħ√6"
+    ],
+    "certa": 0,
+    "explica": "Ĵ₊ não muda J: ψ_{2,−1} vira ψ_{2,0}, ortogonal a ψ_{3,3}. E ψ_{3,−3} vira um múltiplo de ψ_{3,−2}, que tem outro M e também é ortogonal a ψ_{3,3}.",
+    "fonte": "mit561",
+    "origem": "lista 6, problema 2 (A, ii e iii)"
+   }
+  ],
+  "qui-quantica-4": [
+   {
+    "tipo": "multipla",
+    "q": "Num átomo hidrogenoide, compare um elétron 2s com um elétron 2p quanto a ⟨r⟩ e a ⟨1/r⟩.",
+    "opcoes": [
+     "⟨r⟩ é maior no 2p; ⟨1/r⟩ é maior no 2s",
+     "⟨r⟩ é maior no 2s; ⟨1/r⟩ é igual nos dois, Z/(4a₀)",
+     "⟨r⟩ e ⟨1/r⟩ são iguais nos dois, porque a energia só depende de n",
+     "⟨r⟩ é maior no 2s; ⟨1/r⟩ também é maior no 2s"
+    ],
+    "certa": 1,
+    "explica": "⟨r⟩ = (a₀/2Z)[3n² − l(l + 1)] dá 6a₀/Z para 2s e 5a₀/Z para 2p. ⟨1/r⟩ = Z/(n²a₀) não depende de l, como mostra o teorema do virial.",
+    "fonte": "mit561",
+    "origem": "lista 7, problema 1 (A e B)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual a média ⟨r⟩ de um elétron 2s no He⁺ e de um elétron 1s no H?",
+    "opcoes": [
+     "1,5a₀ nos dois, porque n/Z é o mesmo",
+     "0,75a₀ e 1,5a₀",
+     "3a₀ e 1,5a₀: o elétron 2s do He⁺ fica, em média, ao dobro da distância",
+     "6a₀ e 1,5a₀"
+    ],
+    "certa": 2,
+    "explica": "Com ⟨r⟩ = (a₀/2Z)[3n² − l(l + 1)], o 2s do He⁺ (Z = 2) dá 12a₀/4 = 3a₀ e o 1s do H dá 1,5a₀; o raio cresce com n², não com n.",
+    "fonte": "mit561",
+    "origem": "lista 7, problema 1 (C)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual é maior: ⟨r⟩ de um elétron 3d no Fe²⁵⁺ ou ⟨r⟩ de um elétron 1s no C⁵⁺?",
+    "opcoes": [
+     "O do 1s no C⁵⁺, porque a carga +26 do Fe puxa o elétron 3d para dentro",
+     "São iguais, porque os dois íons são hidrogenoides",
+     "O do 1s no C⁵⁺, cerca de 0,4a₀ contra 0,25a₀",
+     "O do 3d no Fe²⁵⁺, cerca de 0,4a₀ contra 0,25a₀"
+    ],
+    "certa": 3,
+    "explica": "Para o 3d do Fe²⁵⁺ (Z = 26), ⟨r⟩ = (a₀/52)(27 − 6) ≈ 0,4a₀; para o 1s do C⁵⁺ (Z = 6), 1,5a₀/6 = 0,25a₀. A carga maior não compensa o n maior.",
+    "fonte": "mit561",
+    "origem": "lista 7, problema 1 (D)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quantos nós radiais e quantos nós angulares tem um orbital 8g?",
+    "opcoes": [
+     "3 radiais e 4 angulares",
+     "4 radiais e 3 angulares",
+     "7 radiais e nenhum angular",
+     "4 radiais e 4 angulares"
+    ],
+    "certa": 0,
+    "explica": "Um orbital g tem l = 4, logo 4 nós angulares; os nós radiais são n − l − 1 = 8 − 4 − 1 = 3.",
+    "fonte": "mit561",
+    "origem": "lista 7, problema 1 (E)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Compare o espaçamento entre os nós radiais de um orbital 14s e de um orbital 16d.",
+    "opcoes": [
+     "É maior no 14s, que tem mais nós radiais que o 16d",
+     "É igual, porque os dois têm o mesmo número de nós radiais",
+     "Os dois têm 13 nós radiais, e o espaçamento é maior no 16d, cujo ⟨r⟩ é maior",
+     "É maior no 14s, porque o orbital s penetra mais perto do núcleo"
+    ],
+    "certa": 2,
+    "explica": "14s tem 14 − 0 − 1 = 13 nós radiais e 16d tem 16 − 2 − 1 = 13; como o 16d se estende mais longe, os mesmos 13 nós ficam mais espaçados.",
+    "fonte": "mit561",
+    "origem": "lista 7, problema 1 (F)"
+   }
+  ],
+  "qui-quantica-5": [
+   {
+    "tipo": "multipla",
+    "q": "Um elétron preso por uma mola, V(x) = ½kx², recebe um campo elétrico constante E₀, e o potencial vira V(x) = ½kx² + eE₀x. Resolvendo exatamente (completando o quadrado), quais são os níveis de energia?",
+    "opcoes": [
+     "E_v = ħω(v + ½) + e²E₀²/(2mω²), com ω inalterado",
+     "E_v = ħω′(v + ½), com ω′ maior que ω",
+     "E_v = ħω(v + ½) − e²E₀²/(2mω²), com ω inalterado",
+     "E_v = ħω(v + ½) − e²E₀²/(2mω²) só para v = 0"
+    ],
+    "certa": 2,
+    "explica": "O mínimo se desloca para x = −eE₀/(mω²) e desce e²E₀²/(2mω²); a curvatura não muda, então ω e o espaçamento ħω continuam os mesmos e todos os níveis descem igual.",
+    "fonte": "mit561",
+    "origem": "lista 6, problema 1 (A e B)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "No mesmo problema, tratando H⁽¹⁾ = eE₀x̂ como perturbação do oscilador, com x̂ = (ħ/2mω)^(1/2)(â + â†), o que dão as correções de primeira e de segunda ordem à energia?",
+    "opcoes": [
+     "E⁽¹⁾ = 0 e E⁽²⁾ = −e²E₀²/(2mω²) para todo v, igual ao resultado exato",
+     "E⁽¹⁾ = eE₀(ħ/2mω)^(1/2) e E⁽²⁾ = 0",
+     "E⁽¹⁾ = 0 e E⁽²⁾ proporcional a (2v + 1), uma aproximação do resultado exato",
+     "E⁽¹⁾ = −e²E₀²/(2mω²) e E⁽²⁾ = 0"
+    ],
+    "certa": 0,
+    "explica": "x̂ só liga v a v ± 1, então ⟨v|H⁽¹⁾|v⟩ = 0. Na segunda ordem, os termos com v − 1 e v + 1 têm denominadores +ħω e −ħω, e a soma dá e²E₀²(v − v − 1)/(2mω²) = −e²E₀²/(2mω²).",
+    "fonte": "mit561",
+    "origem": "lista 6, problema 1 (E e F)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Ainda no oscilador em campo elétrico, com E_v = ħω(v + ½) − e²E₀²/(2mω²), qual a polarizabilidade α_v = −d²E_v/dE₀²?",
+    "opcoes": [
+     "α = e²/(mω²), a mesma para todos os níveis",
+     "α = e²(2v + 1)/(mω²), maior nos níveis excitados",
+     "α = e²/(2mω²), a mesma para todos os níveis",
+     "α = 0, porque o campo não muda o espaçamento dos níveis"
+    ],
+    "certa": 0,
+    "explica": "Derivando duas vezes −e²E₀²/(2mω²) em relação a E₀ e trocando o sinal, α = e²/(mω²) = e²/k, sem dependência de v.",
+    "fonte": "mit561",
+    "origem": "lista 6, problema 1 (C)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um sistema de três níveis tem H = ħω × [[10, 1, 0], [1, 0, 2], [0, 2, −10]], com H⁽⁰⁾ diagonal e o resto como perturbação. Pela teoria de perturbação não degenerada até a segunda ordem, quais as energias dos estados dominados por E⁽⁰⁾ = 10 e por E⁽⁰⁾ = 0?",
+    "opcoes": [
+     "10,0ħω e 0,0ħω, porque a primeira ordem é nula",
+     "10,1ħω e −0,1ħω",
+     "9,9ħω e −0,3ħω",
+     "10,1ħω e 0,3ħω"
+    ],
+    "certa": 3,
+    "explica": "E₁₀ = 10 + 1²/(10 − 0) = 10,1; E₀ = 0 + 1²/(0 − 10) + 2²/(0 + 10) = −0,1 + 0,4 = 0,3, em unidades de ħω.",
+    "fonte": "mit561",
+    "origem": "prova 2 de 2017, questão II (A)"
+   }
+  ],
+  "qui-quantica-6": [
+   {
+    "tipo": "multipla",
+    "q": "Para o Sc⁺, compare [Ar]4s¹3d¹ (E_A = ε₄ₛ + ε₃d + J₄ₛ₃d − K₄ₛ₃d) com [Ar]4s² (E_B = 2ε₄ₛ + J₄ₛ₄ₛ). Em unidades atômicas, ε₄ₛ − ε₃d = 0,1164, J₄ₛ₄ₛ = 0,303, J₄ₛ₃d = 0,150 e K₄ₛ₃d = 0,002. Qual configuração tem menor energia?",
+    "opcoes": [
+     "[Ar]4s², por 0,035 hartree",
+     "[Ar]4s¹3d¹, por 0,271 hartree",
+     "[Ar]4s², por 0,271 hartree",
+     "[Ar]4s¹3d¹, por 0,117 hartree"
+    ],
+    "certa": 1,
+    "explica": "E_B − E_A = (ε₄ₛ − ε₃d) + J₄ₛ₄ₛ − J₄ₛ₃d + K₄ₛ₃d = 0,1164 + 0,303 − 0,150 + 0,002 = 0,271 > 0, então [Ar]4s¹3d¹ é mais estável.",
+    "fonte": "mit561",
+    "origem": "prova 3 de 2017, questão III (A a C)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na configuração [Ar]4s¹3d¹ do Sc⁺, qual arranjo de spins tem menor energia, e por quê?",
+    "opcoes": [
+     "Spins antiparalelos, porque o termo de troca K₄ₛ₃d aumenta a energia do arranjo paralelo",
+     "Os dois têm a mesma energia, porque J₄ₛ₃d é igual nos dois",
+     "Spins paralelos: E(antiparalelo) − E(paralelo) = K₄ₛ₃d > 0",
+     "Spins antiparalelos, porque os elétrons ficam emparelhados"
+    ],
+    "certa": 2,
+    "explica": "O estado de spin alto tem ε₄ₛ + ε₃d + J₄ₛ₃d − K₄ₛ₃d e o de spin baixo não tem o −K; como K > 0, o spin alto fica abaixo, como diz a primeira regra de Hund.",
+    "fonte": "mit561",
+    "origem": "prova 3 de 2017, questão III (D e E)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Todas as integrais de Coulomb (J) e de troca (K) são positivas. Qual conjunto de comparações está correto?",
+    "opcoes": [
+     "J₁ₛ,₂ₛ > J₁ₛ,₄ₛ; J₁ₛ,₁ₛ > J₁₀ₛ,₁₀ₛ; K₂ₛ,₂p_z < K₂pₓ,₂p_z; J₂ₛ,₂ₛ > K₂ₛ,₂ₛ",
+     "J₁ₛ,₂ₛ > J₁ₛ,₄ₛ; J₁ₛ,₁ₛ > J₁₀ₛ,₁₀ₛ; K₂ₛ,₂p_z > K₂pₓ,₂p_z; J₂ₛ,₂ₛ = K₂ₛ,₂ₛ",
+     "J₁ₛ,₂ₛ < J₁ₛ,₄ₛ; J₁ₛ,₁ₛ < J₁₀ₛ,₁₀ₛ; K₂ₛ,₂p_z > K₂pₓ,₂p_z; J₂ₛ,₂ₛ = K₂ₛ,₂ₛ",
+     "J₁ₛ,₂ₛ > J₁ₛ,₄ₛ; J₁ₛ,₁ₛ < J₁₀ₛ,₁₀ₛ; K₂ₛ,₂p_z > K₂pₓ,₂p_z; J₂ₛ,₂ₛ < K₂ₛ,₂ₛ"
+    ],
+    "certa": 1,
+    "explica": "Orbitais mais difusos (4s, 10s) repelem menos; a troca cresce com a sobreposição, que existe entre 2s e 2p_z e não entre 2pₓ e 2p_z; e J e K de um mesmo orbital são, por definição, a mesma integral.",
+    "fonte": "mit561",
+    "origem": "prova 3 de 2017, questão III (G)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O Ca, isoeletrônico do Sc⁺, tem estado fundamental [Ar]4s², enquanto o Sc⁺ prefere [Ar]4s¹3d¹. Qual explicação é compatível com E_B − E_A = (ε₄ₛ − ε₃d) + J₄ₛ₄ₛ − J₄ₛ₃d + K₄ₛ₃d?",
+    "opcoes": [
+     "No Ca o termo de troca K₄ₛ₃d é bem maior e favorece 4s²",
+     "No Ca o orbital 3d fica abaixo do 4s, e por isso o 4s² sai mais estável",
+     "O Sc⁺ tem um elétron a menos que o Ca, e por isso as configurações não são comparáveis",
+     "No Ca, com carga nuclear menor, o 4s é maior e J₄ₛ₄ₛ menor, o que pode tornar E_B − E_A negativo"
+    ],
+    "certa": 3,
+    "explica": "O termo positivo grande é J₄ₛ₄ₛ. Com carga nuclear efetiva menor, o 4s do Ca é mais difuso e a repulsão entre dois elétrons 4s diminui o bastante para inverter a desigualdade.",
+    "fonte": "mit561",
+    "origem": "prova 3 de 2017, questão III (F)"
+   }
+  ],
+  "qui-quantica-7": [
+   {
+    "tipo": "multipla",
+    "q": "O Be₂ tem a configuração de valência σg(2s)² σu*(2s)². O estado fundamental deve ser ligado?",
+    "opcoes": [
+     "Sim, com ordem de ligação 1, porque há quatro elétrons de valência",
+     "Provavelmente não: σu*(2s) é mais antiligante do que σg(2s) é ligante, e a ligação quase se cancela",
+     "Sim, com ordem de ligação 2, porque o 2p se mistura ao 2s",
+     "Não, porque o Be não tem elétrons p para formar ligações π"
+    ],
+    "certa": 1,
+    "explica": "A ordem de ligação formal é zero; a mistura com σg(2p) estabiliza um pouco o σg(2s), mas o efeito sobre σu*(2s) é pequeno, e espera-se um estado fundamental praticamente não ligado.",
+    "fonte": "mit561",
+    "origem": "prova 3 de 2017, questão I (A, i a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma configuração π² de molécula diatômica dá três estados: ³Σ⁻, ¹Δ e ¹Σ⁺. Qual deles a primeira regra de Hund prevê como o de menor energia?",
+    "opcoes": [
+     "¹Δ, porque tem o maior Λ",
+     "¹Σ⁺, porque é o mais simétrico",
+     "Os três têm a mesma energia, porque vêm da mesma configuração",
+     "³Σ⁻, porque tem a maior multiplicidade"
+    ],
+    "certa": 3,
+    "explica": "A primeira regra de Hund põe embaixo o estado de maior multiplicidade de spin de cada configuração, e o único tripleto é ³Σ⁻.",
+    "fonte": "mit561",
+    "origem": "prova 3 de 2017, questão I (A, ii)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O O₂ tem 12 elétrons de valência. Qual a configuração do estado fundamental e qual o estado resultante?",
+    "opcoes": [
+     "σg(2s)² σu*(2s)² σg(2p)² πu(2p)⁴ πg*(2p)², estado ³Σg⁻",
+     "σg(2s)² σu*(2s)² πu(2p)⁴ σg(2p)² πg*(2p)², estado ¹Δg",
+     "σg(2s)² σu*(2s)² σg(2p)² πu(2p)⁴ πg*(2p)², estado ¹Σg⁺",
+     "σg(2s)² σu*(2s)² σg(2p)² πu(2p)⁴ σu*(2p)², estado ¹Σg⁺"
+    ],
+    "certa": 0,
+    "explica": "Os dois últimos elétrons vão para o par degenerado πg*(2p), e o estado de menor energia dessa configuração π*² é o tripleto ³Σg⁻; o salto até σu*(2p) é grande, e a previsão é segura.",
+    "fonte": "mit561",
+    "origem": "prova 3 de 2017, questão I (A, iii)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por que o argumento que prevê o tripleto do O₂ não serve para prever o estado fundamental do C₂ (8 elétrons de valência)?",
+    "opcoes": [
+     "Porque o C₂ tem número par de elétrons e por isso é sempre singleto",
+     "Porque no C₂ o σu*(2s) fica acima do πu(2p)",
+     "Porque no carbono 2s e 2p são próximos em energia: o σg(2p) é empurrado para cima pela mistura com o σg(2s), e o provável estado fundamental é πu(2p)⁴, ¹Σg⁺",
+     "Porque o C₂ não tem orbitais π ocupados"
+    ],
+    "certa": 2,
+    "explica": "A mistura σg(2s)–σg(2p) sobe o σg(2p) até perto do πu(2p); o provável fundamental é σg(2s)²σu*(2s)²πu(2p)⁴, ¹Σg⁺, com o ³Πu logo acima, e a conclusão é bem menos firme que no O₂.",
+    "fonte": "mit561",
+    "origem": "prova 3 de 2017, questão I (A, iv)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "As moléculas isoeletrônicas C₂, BN, BeO e LiF (8 elétrons de valência) têm ωe de 1855, 1515, 1489 e 910 cm⁻¹. Como os diagramas de OM explicam essa queda?",
+    "opcoes": [
+     "A massa reduzida cresce de C₂ para LiF, e isso sozinho explica a queda de ωe",
+     "A diferença de energia de ionização entre os orbitais dos dois átomos cresce, o caráter covalente cai e o LiF é quase só iônico",
+     "O número de elétrons em orbitais antiligantes cresce de C₂ para LiF",
+     "A ordem de ligação covalente sobe de C₂ para LiF, mas as ligações ficam mais longas"
+    ],
+    "certa": 1,
+    "explica": "Quanto mais diferentes as energias dos orbitais atômicos, menos eles se misturam; o C₂ tem ordem de ligação covalente 2, e no LiF os OM ficam quase todos localizados num átomo, com ligação iônica.",
+    "fonte": "mit561",
+    "origem": "prova 3 de 2017, questão I (B)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "No tratamento LCAO do H₂⁺, E_σ = (ε + H₁₂)/(1 + S). Minimizando E_σ(R), o que se obtém para o comprimento e a energia da ligação, comparados aos valores experimentais de 1,06 Å e 2,8 eV?",
+    "opcoes": [
+     "1,06 Å e 2,8 eV, porque o método variacional dá o resultado exato",
+     "0,80 Å e 3,5 eV: ligação mais curta e mais forte que a real",
+     "1,32 Å e 1,76 eV: ligação mais longa e mais fraca que a real",
+     "1,32 Å e 3,5 eV: ligação mais longa e mais forte que a real"
+    ],
+    "certa": 2,
+    "explica": "O mínimo numérico fica em R = 2,49 bohr = 1,32 Å, com energia de ligação 0,0648 hartree = 1,76 eV; a função tentativa limitada dá uma ligação mais fraca, como o princípio variacional permite.",
+    "fonte": "mit561",
+    "origem": "lista 8, problema 1 (B)"
+   }
+  ],
+  "qui-quantica-8": [
+   {
+    "tipo": "multipla",
+    "q": "No butadieno, os autovetores de Hückel (coeficientes nos carbonos 1 a 4) são (0,37; 0,60; 0,60; 0,37), (−0,60; −0,37; 0,37; 0,60), (0,60; −0,37; −0,37; 0,60) e (−0,37; 0,60; −0,60; 0,37). Lembrando que α e β são negativos, qual deles é o orbital de menor energia?",
+    "opcoes": [
+     "(−0,37; 0,60; −0,60; 0,37), com três nós e energia α + 1,62β",
+     "(0,37; 0,60; 0,60; 0,37), sem nós, com energia α + 1,62β",
+     "(0,37; 0,60; 0,60; 0,37), sem nós, com energia α − 1,62β",
+     "(0,60; −0,37; −0,37; 0,60), com dois nós e energia α + 0,62β"
+    ],
+    "certa": 1,
+    "explica": "A energia cresce com o número de nós. O orbital sem nós tem E = α + β[(3 + √5)/2]^(1/2) = α + 1,62β, a mais baixa porque β < 0.",
+    "fonte": "mit561",
+    "origem": "prova 3 de 2017, questão II (A)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Os 4 elétrons π do butadieno ocupam os dois orbitais mais baixos. O HOMO é (−0,60; −0,37; 0,37; 0,60). Quantos elétrons π esse orbital, sozinho, põe em cada carbono (1 a 4)?",
+    "opcoes": [
+     "0,36; 0,14; 0,14; 0,36",
+     "0,50; 0,50; 0,50; 0,50",
+     "0,72; 0,27; 0,27; 0,72",
+     "1,20; 0,74; 0,74; 1,20"
+    ],
+    "certa": 2,
+    "explica": "Com dois elétrons no orbital, a população em cada átomo é 2c²: 2 × 0,60² = 0,72 e 2 × 0,37² = 0,27.",
+    "fonte": "mit561",
+    "origem": "prova 3 de 2017, questão II (B, iii)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A ordem de ligação π entre os átomos a e b é a soma de 2c_a c_b sobre os orbitais ocupados. Com os orbitais ocupados (0,37; 0,60; 0,60; 0,37) e (−0,60; −0,37; 0,37; 0,60), quais as ordens de ligação π C1–C2 e C2–C3 do butadieno?",
+    "opcoes": [
+     "0,89 e 0,45",
+     "1,00 e 0,00, como na estrutura de Lewis",
+     "0,45 e 0,89",
+     "0,89 e 0,72"
+    ],
+    "certa": 0,
+    "explica": "O₁₂ = 2(0,37 × 0,60) + 2(−0,60 × −0,37) = 0,89; O₂₃ = 2(0,60 × 0,60) + 2(−0,37 × 0,37) = 0,45. Somando a ligação σ, 1,89 e 1,45.",
+    "fonte": "mit561",
+    "origem": "prova 3 de 2017, questão II (C)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Com os mesmos orbitais ocupados do butadieno, quanto vale a ordem de ligação π entre os carbonos 1 e 4, que não são vizinhos?",
+    "opcoes": [
+     "0, porque átomos não vizinhos não têm termo β no método de Hückel",
+     "+0,45: há uma interação ligante 1–4 que antecipa o ciclobuteno",
+     "−0,45: os átomos 1 e 4 ficam antiligantes entre si",
+     "−0,89: o dobro da ligação C1–C2, com sinal trocado"
+    ],
+    "certa": 2,
+    "explica": "O₁₄ = 2(0,37 × 0,37) + 2(−0,60 × 0,60) = −0,45. Pela estrutura de Lewis esperaríamos zero; o valor negativo vem de os OM se estenderem pelos quatro átomos.",
+    "fonte": "mit561",
+    "origem": "prova 3 de 2017, questão II (D)"
+   }
+  ],
+  "qui-termodinamica-1": [
+   {
+    "tipo": "multipla",
+    "q": "Num sistema com fronteira adiabática, um peso externo de 1,50 kg desce 20,0 cm e, por meio de uma roda de pás, muda o estado do sistema (g = 9,81 m/s²). Por quanto tempo uma pilha externa com diferença de potencial de 1,30 V, ligada a um resistor de 5,50 kΩ dentro do sistema, precisa funcionar para causar a mesma mudança de estado?",
+    "opcoes": [
+     "9,58 s, com R tomado como 5,50 Ω",
+     "9,58 × 10³ s (2 h 40 min)",
+     "9,58 × 10⁵ s",
+     "3,17 × 10⁻⁴ s"
+    ],
+    "certa": 1,
+    "explica": "As duas mudanças de estado exigem o mesmo trabalho, mgh = 1,50 × 9,81 × 0,200 = 2,94 J. A potência elétrica é (Δφ)²/R = 1,69/5500 = 3,07 × 10⁻⁴ W, e t = 2,94/3,07 × 10⁻⁴ = 9,58 × 10³ s.",
+    "fonte": "devoe",
+    "origem": "cap. 3, problema 3.11"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A 1 atm, a capacidade calorífica molar do alumínio é C_p,m = a + bT, com a = 20,67 J K⁻¹ mol⁻¹ e b = 0,01238 J K⁻² mol⁻¹. Quanto trabalho elétrico é preciso para aquecer 2,000 mol de alumínio de 300,00 K a 400,00 K num recipiente adiabático a 1 atm?",
+    "opcoes": [
+     "4,13 × 10³ J",
+     "2,50 × 10³ J, o valor por mol",
+     "5,87 × 10³ J",
+     "5,00 × 10³ J"
+    ],
+    "certa": 3,
+    "explica": "Num processo adiabático a pressão constante, o trabalho elétrico é ΔH = n∫C_p,m dT = 2,000 × [20,67 × 100,00 + ½ × 0,01238 × (400² − 300²)] = 5,00 × 10³ J.",
+    "fonte": "devoe",
+    "origem": "cap. 7, problema 7.11"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Entre 298 K e 2000 K, C°_p,m do CO₂(g) = a + bT + c/T², com a = 44,2 J K⁻¹ mol⁻¹, b = 8,8 × 10⁻³ J K⁻² mol⁻¹ e c = −8,6 × 10⁵ J K mol⁻¹. Quais ΔH e ΔS ao aquecer 1 mol de CO₂ a 1 bar de 300,00 K a 800,00 K?",
+    "opcoes": [
+     "ΔH = 2,27 × 10⁴ J; ΔS = 43,6 J/K",
+     "ΔH = 2,45 × 10⁴ J; ΔS = 47,8 J/K",
+     "ΔH = 2,27 × 10⁴ J; ΔS = 28,4 J/K",
+     "ΔH = 2,27 × 10⁴ J; ΔS = 75,8 J/K"
+    ],
+    "certa": 0,
+    "explica": "ΔH = ∫C_p dT = a(T₂ − T₁) + (b/2)(T₂² − T₁²) − c(1/T₂ − 1/T₁) = 2,27 × 10⁴ J, e ΔS = ∫(C_p/T)dT = a ln(T₂/T₁) + b(T₂ − T₁) − (c/2)(1/T₂² − 1/T₁²) = 43,6 J/K.",
+    "fonte": "devoe",
+    "origem": "cap. 7, problema 7.12"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Calorimetria por queda: 500,0 g de um líquido a 24,80 °C, num recipiente isolado, recebem um bloco de 60,17 g de alumínio (26,9815 g/mol, C_p,m = 20,67 + 0,01238T J K⁻¹ mol⁻¹) tirado de água fervendo a 100,00 °C. A temperatura final é 27,92 °C. Supondo o processo adiabático e isobárico, qual a capacidade calorífica específica do líquido?",
+    "opcoes": [
+     "2,51 J K⁻¹ g⁻¹",
+     "2,56 J K⁻¹ g⁻¹",
+     "5,12 J K⁻¹ g⁻¹",
+     "1,28 J K⁻¹ g⁻¹"
+    ],
+    "certa": 1,
+    "explica": "ΔH total = 0: o alumínio, ao esfriar de 373,15 K a 301,07 K, perde n∫C_p,m dT = 3,99 × 10³ J, e o líquido ganha o mesmo; 3,99 × 10³ J/(500,0 g × 3,12 K) = 2,56 J K⁻¹ g⁻¹.",
+    "fonte": "devoe",
+    "origem": "cap. 7, problema 7.14 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Dados a 298,15 K: H⁺(aq) + OH⁻(aq) → H₂O(l), ΔrH° = −55,82 kJ/mol; Na(s) + H₂O(l) → Na⁺(aq) + OH⁻(aq) + ½H₂(g), ΔrH° = −184,52 kJ/mol; NaOH(s) → NaOH(aq), ΔsolH^∞ = −44,75 kJ/mol; ΔfH°(NaOH, s) = −425,61 kJ/mol. Usando só esses valores, qual ΔfH° do Na⁺(aq)?",
+    "opcoes": [
+     "−230,02 kJ/mol",
+     "−470,36 kJ/mol",
+     "−240,34 kJ/mol",
+     "−184,52 kJ/mol"
+    ],
+    "certa": 2,
+    "explica": "ΔfH°(NaOH, aq) = −425,61 − 44,75 = −470,36 kJ/mol, que é a soma Na⁺ + OH⁻; a segunda reação dá ΔfH°(H₂O, l) = −470,36 + 184,52 = −285,84 kJ/mol, a primeira dá ΔfH°(OH⁻) = −285,84 + 55,82 = −230,02 kJ/mol, e então ΔfH°(Na⁺) = −470,36 + 230,02 = −240,34 kJ/mol.",
+    "fonte": "devoe",
+    "origem": "cap. 11, problema 11.4 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Metano queima com ar em proporção estequiométrica, a 1 bar, partindo de 298,15 K: CH₄(g) + 2 O₂(g) → CO₂(g) + 2 H₂O(g), com ΔrH°(298,15 K) = −802,3 kJ/mol. Para os produtos de 1 mol de CH₄ (incluindo o N₂ do ar), C_p = a + bT, com a = 297,0 J/K e b = 8,520 × 10⁻² J/K². Qual a temperatura adiabática de chama?",
+    "opcoes": [
+     "2999 K",
+     "1974 K",
+     "2449 K, com H₂O líquida nos produtos",
+     "2272 K"
+    ],
+    "certa": 3,
+    "explica": "Num processo adiabático a pressão constante, ΔH = 0: o calor da reação a 298,15 K aquece os produtos, a(T₂ − 298,15) + (b/2)(T₂² − 298,15²) = 802,3 × 10³ J, o que dá T₂ = 2272 K.",
+    "fonte": "devoe",
+    "origem": "cap. 11, problema 11.9"
+   }
+  ],
+  "qui-termodinamica-4": [
+   {
+    "tipo": "multipla",
+    "q": "O potássio tem ponto de ebulição padrão (1 bar) de 773 °C e ΔvapH = 84,9 kJ/mol. Estime a pressão de vapor do potássio líquido a 400 °C.",
+    "opcoes": [
+     "4,5 × 10⁻³ bar",
+     "4,4 × 10⁻⁶ bar, com as temperaturas em °C",
+     "2,2 × 10² bar",
+     "0,52 bar"
+    ],
+    "certa": 0,
+    "explica": "Pela equação de Clausius-Clapeyron integrada, ln(p₂/p₁) = −(ΔvapH/R)(1/T₂ − 1/T₁), com T₁ = 1046 K e T₂ = 673 K: ln p₂ = −5,41, e p₂ = 4,5 × 10⁻³ bar.",
+    "fonte": "devoe",
+    "origem": "cap. 8, problema 8.4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O naftaleno funde a 78,2 °C sob 1 bar e a 81,7 °C sob 100 bar. A variação do volume molar na fusão é 19 cm³/mol. Qual a entalpia molar de fusão, com dois algarismos significativos?",
+    "opcoes": [
+     "1,9 × 10⁷ J/mol",
+     "1,9 × 10⁴ J/mol",
+     "1,9 × 10² J/mol",
+     "19 J/mol"
+    ],
+    "certa": 1,
+    "explica": "Pela equação de Clapeyron, ΔfusH = T ΔfusV (dp/dT) = 351,35 K × 19 × 10⁻⁶ m³/mol × (99 × 10⁵ Pa/3,5 K) ≈ 1,9 × 10⁴ J/mol.",
+    "fonte": "devoe",
+    "origem": "cap. 8, problema 8.5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Perto de 298 K, a pressão de vapor do benzeno líquido segue ln(p/bar) = a − b/(T + c), com a = 9,25092, b = 2771,233 K e c = −53,262 K. Qual o ponto de ebulição padrão (1 bar) e qual ΔvapH a 298,15 K pela equação de Clausius-Clapeyron?",
+    "opcoes": [
+     "299,56 K e 34,15 kJ/mol",
+     "352,82 K e 23,04 kJ/mol",
+     "352,82 K e 34,15 kJ/mol",
+     "405,0 K e 28,6 kJ/mol"
+    ],
+    "certa": 2,
+    "explica": "Com p = 1 bar, ln p = 0 e T = b/a − c = 352,82 K. Clausius-Clapeyron dá ΔvapH = RT² d(ln p)/dT = RT²b/(T + c)² = 34,15 kJ/mol a 298,15 K.",
+    "fonte": "devoe",
+    "origem": "cap. 8, problema 8.6"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A 1 atm, água e vapor coexistem a 99,97 °C, com densidades 0,958 g/cm³ (líquido) e 5,98 × 10⁻⁴ g/cm³ (vapor) e ΔvapH = 40,66 kJ/mol. Pela equação de Clapeyron, qual a inclinação dp/dT da curva líquido-gás, e qual o ponto de ebulição estimado a 1 bar?",
+    "opcoes": [
+     "3,62 × 10³ Pa/K; 100,34 °C",
+     "2,76 × 10⁻⁴ Pa/K; 99,60 °C",
+     "3,62 Pa/K; 99,60 °C",
+     "3,62 × 10³ Pa/K; 99,60 °C"
+    ],
+    "certa": 3,
+    "explica": "dp/dT = ΔvapH/(TΔvapV) = 3,62 × 10³ Pa/K. Como 1 bar é 1325 Pa menor que 1 atm, a temperatura cai 1325/3620 = 0,37 K: 99,60 °C (experimental: 99,61 °C).",
+    "fonte": "devoe",
+    "origem": "cap. 8, problema 8.7"
+   },
+   {
+    "tipo": "multipla",
+    "q": "100,00 mol de água líquida, a 1 bar, são superaquecidos 5,00 °C acima do ponto de ebulição padrão (99,61 °C, onde ΔvapH = 40,67 kJ/mol), com C_p,m do líquido ≈ 75,94 J K⁻¹ mol⁻¹. Isolado adiabaticamente, o sistema volta ao equilíbrio a 99,61 °C com ΔH = 0. Quanta água vaporiza?",
+    "opcoes": [
+     "0,93 mol",
+     "9,3 mol",
+     "0,0093 mol",
+     "4,7 mol"
+    ],
+    "certa": 0,
+    "explica": "O calor liberado ao esfriar o líquido 5,00 K, cerca de 100,00 × 75,94 × 5,00 = 3,80 × 10⁴ J, vaporiza 3,80 × 10⁴/40 670 = 0,93 mol.",
+    "fonte": "devoe",
+    "origem": "cap. 8, problema 8.9"
+   }
+  ],
+  "qui-termodinamica-5": [
+   {
+    "tipo": "multipla",
+    "q": "Uma mistura gasosa de 4,0000 × 10⁻² mol de N₂ (A) e 4,0000 × 10⁻² mol de CO₂ (B) ocupa 1,0000 × 10⁻³ m³ a 298,15 K. Os segundos coeficientes do virial são B_AA = −4,8, B_BB = −124,5 e B_AB = −47,5 × 10⁻⁶ m³/mol. Compare a pressão real (equação do virial com B da mistura) com a do gás ideal.",
+    "opcoes": [
+     "Real 1,9832 bar; ideal 1,9743 bar",
+     "Real 1,9743 bar; ideal 1,9832 bar",
+     "Real 1,9545 bar; ideal 1,9832 bar",
+     "As duas valem 1,9832 bar, porque B_AB é a média de B_AA e B_BB"
+    ],
+    "certa": 1,
+    "explica": "B = y_A²B_AA + 2y_Ay_BB_AB + y_B²B_BB = −56,1 × 10⁻⁶ m³/mol; p = (nRT/V)(1 + Bn/V) = 1,9743 bar, contra nRT/V = 1,9832 bar.",
+    "fonte": "devoe",
+    "origem": "cap. 9, problema 9.4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A 25 °C, as constantes de Henry são k_H(N₂) = 8,64 × 10⁴ bar e k_H(O₂) = 4,41 × 10⁴ bar, e a pressão de vapor da água é 0,032 bar. Ar seco (y_N₂ = 0,788; y_O₂ = 0,212) é equilibrado a 1,000 bar com tão pouca água que sobra só uma gota. Quais as frações molares de N₂ e O₂ dissolvidos na gota?",
+    "opcoes": [
+     "x(N₂) = 8,83 × 10⁻⁶; x(O₂) = 4,65 × 10⁻⁶",
+     "x(N₂) = 9,12 × 10⁻⁶; x(O₂) = 4,81 × 10⁻⁶",
+     "x(N₂) = 9,85 × 10⁻⁶; x(O₂) = 2,65 × 10⁻⁶",
+     "x(N₂) = 4,65 × 10⁻⁶; x(O₂) = 8,83 × 10⁻⁶"
+    ],
+    "certa": 0,
+    "explica": "O gás domina e mantém a razão do ar seco: p(N₂) = 0,788 × 0,968 = 0,763 bar e p(O₂) = 0,205 bar. Pela lei de Henry, x = p/k_H: 8,83 × 10⁻⁶ e 4,65 × 10⁻⁶.",
+    "fonte": "devoe",
+    "origem": "cap. 9, problema 9.5 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Com os mesmos dados (k_H(N₂) = 8,64 × 10⁴ bar, k_H(O₂) = 4,41 × 10⁴ bar, p(H₂O) = 0,032 bar, 1,000 bar, 25 °C), muita água é equilibrada com tão pouco ar que sobra só uma bolha. Agora é a solução que mantém a razão N₂/O₂ do ar. Qual a composição do gás da bolha?",
+    "opcoes": [
+     "y(N₂) = 0,763; y(O₂) = 0,205",
+     "y(N₂) = 0,788; y(O₂) = 0,212",
+     "y(N₂) = 0,117; y(O₂) = 0,851",
+     "y(N₂) = 0,851; y(O₂) = 0,117"
+    ],
+    "certa": 3,
+    "explica": "Com x(N₂)/x(O₂) = 0,788/0,212 e k_H x(N₂) + k_H x(O₂) = 0,968 bar, vêm x(N₂) = 9,85 × 10⁻⁶ e x(O₂) = 2,65 × 10⁻⁶; as pressões parciais são 0,851 e 0,117 bar. O O₂, mais solúvel, fica empobrecido na bolha.",
+    "fonte": "devoe",
+    "origem": "cap. 9, problema 9.5 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Ao nível do mar a atmosfera tem 1,00 bar, com y_N₂ = 0,788 e y_O₂ = 0,212. Tratando-a como mistura ideal em equilíbrio a 0 °C num campo gravitacional (g = 9,80665 m/s²), qual a pressão total e a fração molar de N₂ a 10,0 km de altitude?",
+    "opcoes": [
+     "0,286 bar; y(N₂) = 0,788",
+     "0,288 bar; y(N₂) = 0,761",
+     "0,288 bar; y(N₂) = 0,815",
+     "0,535 bar; y(N₂) = 0,815"
+    ],
+    "certa": 2,
+    "explica": "Cada gás segue sua própria fórmula barométrica, p_i = p_i(0) exp(−M_i gh/RT): p(N₂) = 0,235 bar e p(O₂) = 0,0532 bar; total 0,288 bar e y(N₂) = 0,815, porque o O₂, mais pesado, cai mais depressa.",
+    "fonte": "devoe",
+    "origem": "cap. 9, problema 9.13"
+   }
+  ],
+  "qui-termodinamica-8": [
+   {
+    "tipo": "multipla",
+    "q": "Para ½N₂(g) + 5/4 O₂(g) + ½H₂O(l) → H⁺(aq) + NO₃⁻(aq) a 298,15 K, use: ΔfH°(NO₃⁻, aq) = −206,85 e ΔfG° = −110,84 kJ/mol; ΔfH°(H₂O, l) = −285,830 e ΔfG° = −237,16 kJ/mol (H⁺, N₂ e O₂ valem zero). Quais ΔrH° e K?",
+    "opcoes": [
+     "ΔrH° = −206,85 kJ/mol; K = 4,4 × 10⁻²",
+     "ΔrH° = −63,94 kJ/mol; K = 4,4 × 10⁻²",
+     "ΔrH° = −63,94 kJ/mol; K = 22,7",
+     "ΔrH° = −349,77 kJ/mol; K = 4,4 × 10⁻²"
+    ],
+    "certa": 1,
+    "explica": "ΔrH° = −206,85 − ½(−285,830) = −63,94 kJ/mol; ΔrG° = −110,84 − ½(−237,16) = +7,74 kJ/mol, e K = exp(−ΔrG°/RT) = 4,4 × 10⁻².",
+    "fonte": "devoe",
+    "origem": "cap. 11, problema 11.1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Para o mercúrio, ΔfG°(Hg, g) = 31,84 kJ/mol e ΔfH°(Hg, g) = 61,38 kJ/mol a 298,15 K (Hg líquido é o estado de referência). Estime a pressão de vapor do mercúrio líquido a 298,15 K e a 273,15 K.",
+    "opcoes": [
+     "2,6 × 10⁻⁶ bar e 2,7 × 10⁻⁷ bar",
+     "2,6 × 10⁻⁶ bar e 2,5 × 10⁻⁵ bar",
+     "1,0 bar e 1,0 bar, porque ΔfG° do líquido é zero",
+     "1,8 × 10⁻¹¹ bar e 1,9 × 10⁻¹² bar"
+    ],
+    "certa": 0,
+    "explica": "Para Hg(l) → Hg(g), K = p/p° = exp(−31 840/RT) = 2,6 × 10⁻⁶ a 298,15 K. Com van 't Hoff e ΔH° = 61,38 kJ/mol, a 273,15 K a pressão cai para 2,7 × 10⁻⁷ bar.",
+    "fonte": "devoe",
+    "origem": "cap. 11, problema 11.3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A 600,00 K, ΔfG° do HgO cristalino é −26,386 kJ/mol. Estime a pressão parcial de O₂ em equilíbrio com HgO nessa temperatura: 2 HgO(s) ⇌ 2 Hg(l) + O₂(g).",
+    "opcoes": [
+     "5,05 × 10⁻³ bar, usando ΔfG° de um só mol de HgO",
+     "2,55 × 10⁻⁵ bar",
+     "3,9 × 10⁴ bar",
+     "6,5 × 10⁻¹⁰ bar"
+    ],
+    "certa": 1,
+    "explica": "Para a reação escrita, ΔrG° = −2ΔfG°(HgO) = +52,77 kJ/mol, e K = p(O₂)/p° = exp(−52 772/(8,3145 × 600,00)) = 2,55 × 10⁻⁵.",
+    "fonte": "devoe",
+    "origem": "cap. 11, problema 11.10"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Para H₂(g) + ½O₂(g) → H₂O(l) a 298,15 K, ΔfG°(H₂O, l) = −237,16 kJ/mol. Qual a constante de equilíbrio e qual a pressão parcial de H₂ em equilíbrio quando p(O₂) = 1,0 bar?",
+    "opcoes": [
+     "K = 3,5 × 10⁴¹; p(H₂) = 1,9 × 10⁻²¹ bar",
+     "K = 2,8 × 10⁻⁴²; p(H₂) = 3,5 × 10⁴¹ bar",
+     "K = 3,5 × 10⁴¹; p(H₂) = 2,8 × 10⁻⁴² bar",
+     "K = 9,6 × 10⁴¹; p(H₂) = 1,0 × 10⁻⁴² bar"
+    ],
+    "certa": 2,
+    "explica": "K = exp(237 160/RT) = 3,5 × 10⁴¹; como K = 1/[(p_H₂/p°)(p_O₂/p°)^(1/2)], com p(O₂) = 1 bar, p(H₂) = 1/K = 2,8 × 10⁻⁴² bar: menos de uma molécula por metro cúbico.",
+    "fonte": "devoe",
+    "origem": "cap. 11, problema 11.11 (a e b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Com ΔfG°(NO₂, g) = 51,22 kJ/mol e ΔfG°(N₂O₄, g) = 97,72 kJ/mol, qual a constante de equilíbrio de N₂O₄(g) ⇌ 2 NO₂(g) a 298,15 K?",
+    "opcoes": [
+     "6,7",
+     "0,39",
+     "0,15",
+     "9,6 × 10⁻¹¹"
+    ],
+    "certa": 2,
+    "explica": "ΔrG° = 2(51,22) − 97,72 = 4,72 kJ/mol, e K = exp(−4720/(8,3145 × 298,15)) = 0,15.",
+    "fonte": "devoe",
+    "origem": "cap. 11, problema 11.13 (c)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Com ΔfG° (kJ/mol) CaCO₃(calcita) −1128,8; CO₂(g) −394,41; H₂O(l) −237,16; Ca²⁺(aq) −552,8; HCO₃⁻(aq) −586,90, qual a constante de equilíbrio a 298,15 K da reação do calcário, CaCO₃(s) + CO₂(g) + H₂O(l) → Ca²⁺(aq) + 2 HCO₃⁻(aq)?",
+    "opcoes": [
+     "1,2 × 10⁻⁶",
+     "8,3 × 10⁵",
+     "1,3 × 10⁻¹⁷",
+     "1,0"
+    ],
+    "certa": 0,
+    "explica": "ΔrG° = −552,8 + 2(−586,90) − (−1128,8 − 394,41 − 237,16) = +33,8 kJ/mol, e K = exp(−ΔrG°/RT) = 1,2 × 10⁻⁶.",
+    "fonte": "devoe",
+    "origem": "cap. 12, problema 12.16"
+   }
+  ],
+  "qui-termodinamica-10": [
+   {
+    "tipo": "multipla",
+    "q": "Para a pilha Pt | H₂(g) | HCl(aq) | AgCl(s) | Ag a 298,15 K, E° = 0,22217 V e dE°/dT = −6,462 × 10⁻⁴ V/K. Quais ΔrG°, ΔrS° e ΔrH° de ½H₂(g) + AgCl(s) → H⁺(aq) + Cl⁻(aq) + Ag(s)?",
+    "opcoes": [
+     "ΔrG° = −21,44 kJ/mol; ΔrS° = +62,35 J K⁻¹ mol⁻¹; ΔrH° = −2,85 kJ/mol",
+     "ΔrG° = −42,87 kJ/mol; ΔrS° = −124,7 J K⁻¹ mol⁻¹; ΔrH° = −80,06 kJ/mol",
+     "ΔrG° = +21,44 kJ/mol; ΔrS° = −62,35 J K⁻¹ mol⁻¹; ΔrH° = +40,03 kJ/mol",
+     "ΔrG° = −21,44 kJ/mol; ΔrS° = −62,35 J K⁻¹ mol⁻¹; ΔrH° = −40,03 kJ/mol"
+    ],
+    "certa": 3,
+    "explica": "Com z = 1: ΔrG° = −zFE° = −21,44 kJ/mol; ΔrS° = zF dE°/dT = −62,35 J K⁻¹ mol⁻¹; ΔrH° = ΔrG° + TΔrS° = −40,03 kJ/mol.",
+    "fonte": "devoe",
+    "origem": "cap. 14, problema 14.3 (a)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Para ½H₂(g) + AgCl(s) → H⁺(aq) + Cl⁻(aq) + Ag(s), ΔrH° = −40,03 kJ/mol a 298,15 K, medido numa pilha. Com ΔfH°(Cl⁻, aq) = −167,08 kJ/mol e a convenção ΔfH°(H⁺, aq) = 0, qual ΔfH° do AgCl cristalino?",
+    "opcoes": [
+     "−207,11 kJ/mol, somando os dois valores",
+     "−127,05 kJ/mol",
+     "+127,05 kJ/mol",
+     "−167,08 kJ/mol"
+    ],
+    "certa": 1,
+    "explica": "ΔrH° = ΔfH°(Cl⁻) − ΔfH°(AgCl), pois H₂, H⁺ e Ag valem zero; ΔfH°(AgCl) = −167,08 − (−40,03) = −127,05 kJ/mol.",
+    "fonte": "devoe",
+    "origem": "cap. 14, problema 14.3 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A pilha Ag | AgCl(s) | HCl(aq) | Cl₂(g) | Pt tem E° = 1,13579 V e dE°/dT = −5,9863 × 10⁻⁴ V/K a 298,15 K. A reação da pilha é Ag(s) + ½Cl₂(g) → AgCl(s). Quais ΔfH° e ΔfG° do AgCl?",
+    "opcoes": [
+     "ΔfH° = −126,81 kJ/mol; ΔfG° = −109,59 kJ/mol",
+     "ΔfH° = −109,59 kJ/mol; ΔfG° = −126,81 kJ/mol",
+     "ΔfH° = −253,62 kJ/mol; ΔfG° = −219,17 kJ/mol",
+     "ΔfH° = −92,37 kJ/mol; ΔfG° = −109,59 kJ/mol"
+    ],
+    "certa": 0,
+    "explica": "A reação da pilha é a formação do AgCl, com z = 1: ΔfG° = −FE° = −109,59 kJ/mol e ΔfH° = ΔfG° + TF dE°/dT = −109,59 − 17,22 = −126,81 kJ/mol.",
+    "fonte": "devoe",
+    "origem": "cap. 14, problema 14.4 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A pilha Pt | H₂(g) | HCl(aq) | Hg₂Cl₂(s) | Hg(l) | Pt tem E° = 0,2680 V a 298,15 K. Com ΔfG°(Cl⁻, aq) = −131,22 kJ/mol, qual ΔfG° do calomelano, Hg₂Cl₂(s)?",
+    "opcoes": [
+     "−314,16 kJ/mol, com o sinal de ΔrG° trocado",
+     "−184,58 kJ/mol",
+     "−210,72 kJ/mol",
+     "−236,58 kJ/mol"
+    ],
+    "certa": 2,
+    "explica": "A reação H₂ + Hg₂Cl₂ → 2 Hg + 2 H⁺ + 2 Cl⁻ tem z = 2 e ΔrG° = −2FE° = −51,72 kJ/mol = 2ΔfG°(Cl⁻) − ΔfG°(Hg₂Cl₂); logo ΔfG°(Hg₂Cl₂) = −262,44 + 51,72 = −210,72 kJ/mol.",
+    "fonte": "devoe",
+    "origem": "cap. 14, problema 14.7 (b)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A pilha de mercúrio é Zn(s) | ZnO(s) | NaOH(aq) | HgO(s) | Hg(l), com reação Zn + HgO → ZnO + Hg (z = 2). Com ΔfG°(ZnO) = −320,48 e ΔfG°(HgO, vermelho) = −58,54 kJ/mol, qual o potencial padrão da pilha a 298,15 K?",
+    "opcoes": [
+     "2,71 V, com z = 1",
+     "1,35 V",
+     "0,68 V",
+     "1,36 V"
+    ],
+    "certa": 3,
+    "explica": "ΔrG° = −320,48 − (−58,54) = −261,94 kJ/mol, e E° = −ΔrG°/(zF) = 261 940/(2 × 96 485) = 1,36 V.",
+    "fonte": "devoe",
+    "origem": "cap. 14, problema 14.9 (c)"
+   }
+  ]
+ }
+}

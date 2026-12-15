@@ -38,7 +38,8 @@
     ],
     "certa": 3,
     "explica": "Com custo médio e marginal constantes iguais a 4, a oferta de longo prazo é horizontal em p = 4: abaixo ninguém produz, acima a entrada é ilimitada. Na demanda, Q = 10 − 4 = 6. A entrada livre zera o lucro, não o preço; p = 7 é o preço de monopólio.",
-    "origem": "LQ2.3"
+    "origem": "LQ2.3",
+    "passo": "soc-economia-3"
    },
    {
     "q": "Agora o governo permite que só uma firma venda as bicicletas (sem discriminação de preço), com o mesmo custo 4q e a demanda Q = 10 − p. Que quantidade e que preço ela escolhe?",
@@ -50,7 +51,8 @@
     ],
     "certa": 3,
     "explica": "O lucro é (10 − Q)Q − 4Q. A condição de primeira ordem é receita marginal = custo marginal: 10 − 2Q = 4, logo Q = 3, e o preço sai da demanda: p = 10 − 3 = 7. Receita marginal zero maximiza a receita, não o lucro; e o monopolista cobra o que a demanda aceita, não o custo marginal.",
-    "origem": "LQ2.4(a)"
+    "origem": "LQ2.4(a)",
+    "passo": "soc-economia-3"
    },
    {
     "q": "O governo cobra T pela licença de monopólio e avalia a política com UG = −2,5 · PPM + R, em que PPM é a perda de peso morto e R a receita (sob concorrência, UG = 0). Com a demanda Q = 10 − p, custo 4q e o monopólio do item anterior, o que acontece?",
@@ -62,7 +64,8 @@
     ],
     "certa": 1,
     "explica": "O lucro do monopolista é (7 − 4) · 3 = 9, o máximo que ele aceita pagar. A perda de peso morto é o triângulo entre Q = 3 e Q = 6, com altura 7 − 4: (3 · 3)/2 = 4,5. Então UG = −2,5 · 4,5 + 9 = −2,25 < 0, e a concorrência é melhor. A receita total não é o que a firma pode pagar, e esquecer a divisão por 2 dá PPM = 9.",
-    "origem": "LQ2.4(b,c)"
+    "origem": "LQ2.4(b,c)",
+    "passo": "soc-economia-3"
    },
    {
     "q": "Em vez disso, o governo vende duas licenças a t cada, e as duas firmas competem à Cournot (cada uma escolhe sua quantidade), com custo 4q e demanda p = 10 − Q. Com a mesma UG = −2,5 · PPM + R, qual é o resultado?",
@@ -74,7 +77,8 @@
     ],
     "certa": 2,
     "explica": "Cada firma maximiza (10 − qi − qj − 4)qi: 6 − 2qi − qj = 0. Na simetria, q = 2, Q = 4 e p = 6. Cada uma lucra (6 − 4) · 2 = 4, então t = 4 e R = 8. A perda é (6 − 4)(6 − 4)/2 = 2, e UG = −5 + 8 = 3 > 0. Preço igual ao custo marginal com duas firmas seria o modelo de Bertrand, não o de Cournot.",
-    "origem": "LQ2.5"
+    "origem": "LQ2.5",
+    "passo": "soc-economia-3"
    },
    {
     "q": "Lia vive dois períodos, ganha renda só no primeiro (y₂ = 0) e pode poupar à taxa r. O governo passa a tributar os juros. O que acontece com a poupança dela no primeiro período?",
@@ -122,7 +126,8 @@
     ],
     "certa": 3,
     "explica": "Em concorrência perfeita a firma é tomadora de preço: não escolhe quanto cobrar. No curto prazo o custo fixo já foi incorrido e não entra no custo marginal, então também não muda a quantidade ótima nem a decisão de continuar produzindo, que compara preço e custo variável médio.",
-    "origem": "V/F 1"
+    "origem": "V/F 1",
+    "passo": "soc-economia-3"
    }
   ]
  },
@@ -153,7 +158,8 @@
     ],
     "certa": 3,
     "explica": "Com variância desconhecida usa-se a t de Student: X̄ ± t · s/√n = 4 ± 2,064 · 3/5 = 4 ± 1,238, ou (2,76; 5,24). O desvio padrão é √9 = 3. Usar z = 1,96 dá (2,82; 5,18) e ignora a incerteza sobre a variância; tomar 9 como desvio dá (0,28; 7,72); omitir √n dá (−2,19; 10,19), confundindo o desvio de um aluno com o erro padrão da média.",
-    "origem": "3(i)"
+    "origem": "3(i)",
+    "passo": "soc-quanti-7"
    },
    {
     "q": "Teste a alegação da ONG com H₀: μ ≤ 10 contra H₁: μ > 10, rejeitando quando X̄ > k, com k escolhido para que a probabilidade de erro tipo I seja 5% se μ = 9,7. Dado: t₂₄ com 5% na cauda = 1,711. Qual é a regra e a conclusão (X̄ = 4, s = 3, n = 25)?",
@@ -165,7 +171,8 @@
     ],
     "certa": 0,
     "explica": "k = 9,7 + 1,711 · 3/5 = 9,7 + 1,027 ≈ 10,73. A média observada, 4, está bem abaixo de k, então não se rejeita H₀: os dados não apoiam um ganho maior que 10. Estar longe do limite do lado errado não é motivo para rejeitar. O limite 14,83 usa o desvio de um aluno (3) em vez do erro padrão (0,6), e 8,67 olha a cauda de baixo num teste unilateral à direita.",
-    "origem": "3(ii)"
+    "origem": "3(ii)",
+    "passo": "soc-quanti-7"
    },
    {
     "q": "O tamanho de um teste é a maior probabilidade de erro tipo I sob H₀ (aqui, para qualquer μ ≤ 10). Para a regra 'rejeitar se X̄ > 10,73', com erro padrão 0,6, o tamanho é: (dado: t₂₄ com 10% na cauda = 1,318)",
@@ -177,7 +184,8 @@
     ],
     "certa": 0,
     "explica": "O erro tipo I cresce com μ dentro de H₀, então o máximo ocorre em μ = 10: P(X̄ > 10,73 | μ = 10) = P(t₂₄ > 0,73/0,6) = P(t₂₄ > 1,21). Como 1,21 < 1,318, essa probabilidade passa de 10%. Os 5% valiam só para μ = 9,7.",
-    "origem": "3(iii)"
+    "origem": "3(iii)",
+    "passo": "soc-quanti-7"
    },
    {
     "q": "Agora teste se o programa tem algum efeito: H₀: μ = 0 contra H₁: μ ≠ 0, com tamanho 1%. Dado: t₂₄ com 0,5% na cauda = 2,797. Com X̄ = 4, s = 3 e n = 25, qual é a conclusão?",
@@ -189,7 +197,8 @@
     ],
     "certa": 0,
     "explica": "A região de não rejeição é 0 ± 2,797 · 3/5 = ±1,678. Como 4 está fora, rejeita-se H₀ a 1%; se rejeita a 1%, o valor p é menor que 1% (a estatística t é 4/0,6 ≈ 6,7). Esquecer o √n infla o limite para ±8,39, e a t de Student existe justamente para variância desconhecida.",
-    "origem": "3(iv)"
+    "origem": "3(iv)",
+    "passo": "soc-quanti-7"
    },
    {
     "q": "Outra ONG aplica um programa concorrente a 50 alunos e obtém ganho médio de 5 pontos. Suponha populações normais, amostras independentes e variância populacional conhecida, igual a 9, nos dois casos. Teste H₀: μ₁ = μ₂ contra H₁: μ₁ ≠ μ₂ a 5% (z crítico = 1,96). Qual é a estatística e a conclusão?",
@@ -201,7 +210,8 @@
     ],
     "certa": 0,
     "explica": "A variância da diferença de médias é 9/25 + 9/50 = 0,36 + 0,18 = 0,54, e o erro padrão é √0,54 ≈ 0,735. Então z = (5 − 4)/0,735 ≈ 1,36 < 1,96, e não se rejeita a igualdade. O valor 2,36 usa só o erro padrão da segunda amostra (3/√50); 1,85 divide por 0,54 sem tirar a raiz; 0,98 soma os erros padrão (0,6 + 0,42), quando o certo é somar as variâncias.",
-    "origem": "3(v)"
+    "origem": "3(v)",
+    "passo": "soc-quanti-7"
    },
    {
     "q": "No item anterior, quanto maior deveria ter sido o ganho médio da segunda ONG (hoje 5 pontos) para rejeitar a igualdade a 5%?",
@@ -213,7 +223,8 @@
     ],
     "certa": 2,
     "explica": "Rejeita-se quando |X̄₂ − X̄₁| > 1,96 · 0,735 ≈ 1,44. Com X̄₁ = 4, a segunda média teria de passar de 5,44, ou seja, cerca de 0,44 ponto acima dos 5 observados. A diferença mínima entre médias é 1,44, não o acréscimo sobre 5; 0,18 usa só o erro padrão da primeira amostra (1,96 · 0,6 = 1,18) e 0,96 toma 1 como erro padrão.",
-    "origem": "3(vi)"
+    "origem": "3(vi)",
+    "passo": "soc-quanti-7"
    },
    {
     "q": "Verdadeiro ou falso: um intervalo de confiança de 95% dá a probabilidade de o parâmetro estar dentro daquela faixa.",
@@ -225,7 +236,8 @@
     ],
     "certa": 2,
     "explica": "Na estatística clássica o parâmetro é fixo e o intervalo é que varia de amostra para amostra. O nível de 95% descreve o procedimento: em repetidas amostras, 95% dos intervalos construídos assim cobrem μ. Um intervalo já calculado contém ou não contém μ. A normalidade não muda essa interpretação.",
-    "origem": "1(v)"
+    "origem": "1(v)",
+    "passo": "soc-quanti-7"
    },
    {
     "q": "Verdadeiro ou falso: 'variância amostral' é outro nome para a variância da média amostral.",

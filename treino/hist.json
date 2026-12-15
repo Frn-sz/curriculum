@@ -1,0 +1,961 @@
+{
+ "fontes": {
+  "ush": {
+   "t": "U.S. History",
+   "url": "https://openstax.org/details/books/us-history",
+   "licenca": "CC BY-NC-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "credito": "Adaptado e traduzido de P. Scott Corbett, Volker Janssen, John M. Lund, Todd Pfannestiel, Paul Vickery e Sylvie Waskiewicz, U.S. History, OpenStax"
+  },
+  "amgov": {
+   "t": "American Government 3e",
+   "url": "https://openstax.org/details/books/american-government-3e",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credito": "Adaptado e traduzido de Glen Krutz e Sylvie Waskiewicz, American Government 3e, OpenStax"
+  },
+  "micro": {
+   "t": "Microbiology",
+   "url": "https://openstax.org/details/books/microbiology",
+   "licenca": "CC BY-NC-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "credito": "Adaptado e traduzido de Nina Parker, Mark Schneegurt, Anh-Hue Thi Tu, Philip Lister e Brian M. Forster, Microbiology, OpenStax"
+  }
+ },
+ "passos": {
+  "hist-americacol-9": [
+   {
+    "tipo": "multipla",
+    "q": "Qual era o produto mais lucrativo das colônias inglesas da baía de Chesapeake (Virgínia e Maryland)?",
+    "opcoes": [
+     "milho",
+     "tabaco",
+     "ouro e prata",
+     "pessoas escravizadas"
+    ],
+    "certa": 1,
+    "explica": "A Virgínia e Maryland enriqueceram com o tabaco, plantado para exportação à Inglaterra; foi a demanda de braços para essa lavoura que moldou o sistema de trabalho da região.",
+    "fonte": "ush",
+    "origem": "cap. 3, Review Questions, questão 7 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Como os colonos de Chesapeake resolveram a falta de mão de obra?",
+    "roteiro": [
+     "O sistema de headrights: cinquenta acres de terra para cada pessoa cuja passagem para a Virgínia fosse paga.",
+     "A servidão por contrato (indenture): quem não podia pagar a viagem trabalhava um número fixo de anos e depois podia obter terra.",
+     "Em geral, quem vinha como servo contratado eram homens.",
+     "A passagem crescente para africanos escravizados como mão de obra barata."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 3, Review Questions, questão 11 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Que sistemas de trabalho foram usados nas colônias da Restauração, como as Carolinas e a Pensilvânia?",
+    "roteiro": [
+     "Nas Carolinas, os proprietários ficavam ausentes, e fazendeiros ingleses vindos de Barbados ocuparam o poder político.",
+     "Esses fazendeiros fizeram do trabalho escravo a forma predominante de trabalho nas Carolinas.",
+     "Na Pensilvânia, os futuros servos recebiam a promessa de cinquenta acres de terra por emigrar e cumprir o contrato.",
+     "Por isso a servidão por contrato foi abundante na Pensilvânia, em contraste com as Carolinas."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 4, Review Questions, questão 3 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O Negro Act de 1740, na Carolina do Sul, foi uma reação a quê?",
+    "opcoes": [
+     "ao medo de uma conspiração de escravizados nos treze incêndios de Nova York",
+     "à Rebelião de Stono, levante de escravizados em 1739",
+     "ao monopólio do tráfico detido pela Royal African Company",
+     "ao poder crescente das comunidades de fugitivos (maroons)"
+    ],
+    "certa": 1,
+    "explica": "Depois da Rebelião de Stono, de 1739, a assembleia da Carolina do Sul aprovou o Negro Act, que restringiu a reunião, o deslocamento e a instrução dos escravizados.",
+    "fonte": "ush",
+    "origem": "cap. 4, Review Questions, questão 7 (resposta no Answer Key do livro)"
+   }
+  ],
+  "hist-seculo20-7": [
+   {
+    "tipo": "multipla",
+    "q": "Com que programa o governo Truman tentou ajudar a Europa a se recuperar da devastação da Segunda Guerra?",
+    "opcoes": [
+     "o Banco de Desenvolvimento Econômico",
+     "a Zona de Livre Comércio do Atlântico",
+     "o Orçamento Byrnes",
+     "o Plano Marshall"
+    ],
+    "certa": 3,
+    "explica": "O Plano Marshall, de 1948, levou bilhões de dólares à reconstrução da Europa ocidental, também para afastar esses países da influência soviética.",
+    "fonte": "ush",
+    "origem": "cap. 28, Review Questions, questão 5 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual era o nome do primeiro satélite artificial, lançado pela União Soviética em 1957?",
+    "opcoes": [
+     "Tritão",
+     "Cosmolskaya",
+     "Pravda",
+     "Sputnik"
+    ],
+    "certa": 3,
+    "explica": "O Sputnik, lançado em 1957, assustou os Estados Unidos e abriu a corrida espacial entre os dois blocos.",
+    "fonte": "ush",
+    "origem": "cap. 28, Review Questions, questão 7 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que termo Kennedy escolheu para o cerco naval a Cuba, em 1962, que impedia a chegada de armas e suprimentos soviéticos?",
+    "opcoes": [
+     "interdição",
+     "quarentena",
+     "isolamento",
+     "bloqueio"
+    ],
+    "certa": 1,
+    "explica": "Kennedy falou em quarentena porque um bloqueio, em direito internacional, é ato de guerra.",
+    "fonte": "ush",
+    "origem": "cap. 29, Review Questions, questão 1 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Que medidas o presidente Kennedy tomou para combater o comunismo?",
+    "roteiro": [
+     "Programas de desenvolvimento econômico, apoiados pelo Peace Corps, para reduzir a pobreza em países em desenvolvimento e tornar o comunismo menos atraente.",
+     "A invasão fracassada da baía dos Porcos, que tentou derrubar o governo de Fidel Castro.",
+     "A exigência de que a União Soviética retirasse de Cuba os mísseis de alcance intermediário.",
+     "Mais apoio ao governo anticomunista do Vietnã do Sul, com assessores e tropas para treinar seu exército."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 29, Review Questions, questão 3 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Depois de que acontecimento muitos americanos passaram a duvidar de que a guerra do Vietnã pudesse ser vencida?",
+    "opcoes": [
+     "a batalha de Khe Sanh",
+     "a batalha de Dien Bien Phu",
+     "o incidente do golfo de Tonkin",
+     "a Ofensiva do Tet"
+    ],
+    "certa": 3,
+    "explica": "A Ofensiva do Tet, em 1968, mostrou que o inimigo podia atacar o Vietnã do Sul inteiro, contra o que o governo americano vinha dizendo, e a opinião pública virou.",
+    "fonte": "ush",
+    "origem": "cap. 29, Review Questions, questão 5 (resposta no Answer Key do livro)"
+   }
+  ],
+  "hist-ciencia-7": [
+   {
+    "tipo": "multipla",
+    "q": "Quem é creditado por refutar de forma definitiva a teoria da geração espontânea, usando caldo nutritivo em frascos de pescoço de cisne?",
+    "opcoes": [
+     "Aristóteles",
+     "Jan Baptista van Helmont",
+     "John Needham",
+     "Louis Pasteur"
+    ],
+    "certa": 3,
+    "explica": "Pasteur mostrou que o caldo fervido continuava estéril enquanto o pescoço curvo retinha a poeira do ar e só se contaminava quando o frasco era inclinado ou quebrado.",
+    "fonte": "micro",
+    "origem": "cap. 3, Multiple Choice, questão 2 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quem formulou um conjunto de postulados para decidir se uma doença é causada por um patógeno específico?",
+    "opcoes": [
+     "John Snow",
+     "Robert Koch",
+     "Joseph Lister",
+     "Louis Pasteur"
+    ],
+    "certa": 1,
+    "explica": "Os postulados de Koch exigem achar o micróbio em todos os doentes, isolá-lo em cultura pura, reproduzir a doença num hospedeiro sadio e reisolar o mesmo micróbio.",
+    "fonte": "micro",
+    "origem": "cap. 3, Multiple Choice, questão 6 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "John Snow, que estudou os surtos de cólera de Londres na década de 1850, é conhecido como o pai de qual campo?",
+    "opcoes": [
+     "da bacteriologia",
+     "da epidemiologia",
+     "da microbiologia",
+     "da imunologia"
+    ],
+    "certa": 1,
+    "explica": "Snow mapeou os casos de cólera e os ligou a uma bomba de água contaminada, fundando o estudo da distribuição e das causas das doenças nas populações.",
+    "fonte": "micro",
+    "origem": "cap. 3, Fill in the Blank, questão 22 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual teoria afirma que a doença pode vir da proximidade com matéria em decomposição, e não do contato entre pessoas?",
+    "opcoes": [
+     "a teoria dos germes",
+     "a teoria da geração espontânea",
+     "a teoria miasmática",
+     "a teoria do contágio"
+    ],
+    "certa": 2,
+    "explica": "A teoria dos miasmas atribuía a doença ao ar envenenado por matéria podre, e não à passagem de algo de pessoa a pessoa.",
+    "fonte": "micro",
+    "origem": "cap. 3, Fill in the Blank, questão 23 (resposta no Answer Key do livro)"
+   }
+  ],
+  "hist-eua-2": [
+   {
+    "tipo": "multipla",
+    "q": "Qual destes fatores causou a dívida nacional britânica em 1763?",
+    "opcoes": [
+     "uma seca na Grã-Bretanha",
+     "a Guerra Franco-Indígena",
+     "a presença militar britânica contínua nas colônias",
+     "tanto a Guerra Franco-Indígena quanto a presença militar contínua nas colônias"
+    ],
+    "certa": 3,
+    "explica": "A guerra de 1754 a 1763 deixou uma dívida enorme, e manter soldados na América depois dela aumentou os gastos; daí a decisão de cobrar impostos dos colonos.",
+    "fonte": "ush",
+    "origem": "cap. 5, Review Questions, questão 1 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "O que os colonos britânicos acharam tão pesado nas leis aprovadas pelo primeiro-ministro Grenville?",
+    "roteiro": [
+     "A Currency Act obrigava a pagar os comerciantes britânicos em ouro e prata, e não em papel-moeda colonial.",
+     "Como ouro e prata eram escassos, isso apertou as finanças dos colonos.",
+     "A Sugar Act reprimiu o contrabando, irritou os comerciantes e trouxe fiscalização mais rígida.",
+     "Muitos temeram perder a liberdade com os julgamentos sem júri previstos na Sugar Act."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 5, Review Questions, questão 3 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por qual destas ações os Filhos da Liberdade foram responsáveis?",
+    "opcoes": [
+     "a convocação do Congresso da Lei do Selo",
+     "o enforcamento e a decapitação de um coletor do selo em efígie",
+     "o massacre dos Conestoga na Pensilvânia",
+     "a apresentação das resoluções da Virgínia contra a Lei do Selo"
+    ],
+    "certa": 1,
+    "explica": "Os Filhos da Liberdade organizavam protestos de rua contra a Lei do Selo, como queimar e decapitar bonecos dos coletores e forçá-los a renunciar.",
+    "fonte": "ush",
+    "origem": "cap. 5, Review Questions, questão 5 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O que é verdade sobre o caso do Gaspée, em 1772?",
+    "opcoes": [
+     "Os colonos viram a resposta britânica como abuso de poder.",
+     "Foi a primeira vez que colonos atacaram um navio da alfândega.",
+     "Foi a primeira morte oficial da guerra de independência.",
+     "O dono do navio era John Hancock, comerciante respeitado de Boston."
+    ],
+    "certa": 0,
+    "explica": "Depois que colonos queimaram a escuna alfandegária, Londres quis mandar os suspeitos para julgamento na Inglaterra, o que os colonos trataram como abuso de poder.",
+    "fonte": "ush",
+    "origem": "cap. 5, Review Questions, questão 9 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Qual foi a importância dos Comitês de Correspondência?",
+    "roteiro": [
+     "Foram um meio decisivo de comunicação entre as colônias.",
+     "Lançaram as bases de um governo colonial ao romper com as estruturas do governo real.",
+     "Promoveram um sentimento de unidade entre as colônias."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 5, Review Questions, questão 11 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Como o general britânico Thomas Gage tentou conter o levante de Massachusetts em 1774?",
+    "opcoes": [
+     "Ofereceu aos rebeldes terras na fronteira do Maine em troca de lealdade.",
+     "Permitiu as assembleias municipais para acalmar os rebeldes.",
+     "Tentou apreender as armas e as munições dos insurgentes.",
+     "Mandou as tropas incendiarem Boston para mostrar a firmeza britânica."
+    ],
+    "certa": 2,
+    "explica": "Gage tentou desarmar os colonos; a marcha para tomar o depósito de Concord levou aos combates de Lexington e Concord em 1775.",
+    "fonte": "ush",
+    "origem": "cap. 6, Review Questions, questão 1 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Descreva a estratégia britânica no Sul e seus resultados.",
+    "roteiro": [
+     "Levar a guerra para as colônias do Sul, onde havia mais colonos lealistas.",
+     "Contar com escravizados e indígenas como aliados para engrossar as tropas.",
+     "O plano deu certo no começo e permitiu tomar Charleston.",
+     "A situação virou quando Nathanael Greene assumiu o exército continental do Sul e venceu em Cowpens e Guilford.",
+     "Isso abriu caminho para a vitória americana em Yorktown, e a estratégia fracassou."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 6, Review Questions, questão 11 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destas tarefas as mulheres não desempenharam durante a Revolução?",
+    "opcoes": [
+     "ocupar cargos no governo",
+     "cuidar das propriedades da família",
+     "alimentar, alojar e tratar soldados",
+     "arrecadar fundos para o esforço de guerra"
+    ],
+    "certa": 0,
+    "explica": "As mulheres sustentaram a guerra em casa e nos acampamentos, mas continuaram excluídas dos cargos públicos.",
+    "fonte": "ush",
+    "origem": "cap. 6, Review Questions, questão 13 (resposta no Answer Key do livro)"
+   }
+  ],
+  "hist-eua-3": [
+   {
+    "tipo": "multipla",
+    "q": "Que poder importante faltava ao governo nacional sob os Artigos da Confederação?",
+    "opcoes": [
+     "Não podia cunhar moeda.",
+     "Não podia declarar guerra.",
+     "Não podia cobrar impostos.",
+     "Não podia conduzir a política externa."
+    ],
+    "certa": 2,
+    "explica": "Sem poder de tributar, o Congresso da Confederação dependia de contribuições dos estados, que muitas vezes não vinham; esse foi um dos motivos para a nova Constituição.",
+    "fonte": "amgov",
+    "origem": "cap. 2, Review Questions, questão 5 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Pelo Grande Compromisso, como seria dividida a representação no Congresso?",
+    "opcoes": [
+     "Cada estado teria representação igual na Câmara e no Senado.",
+     "O Congresso teria uma só casa, com representação igual para cada estado.",
+     "A Câmara seria proporcional à população de cada estado, e cada estado teria dois senadores.",
+     "A Câmara e o Senado seriam proporcionais à população de cada estado."
+    ],
+    "certa": 2,
+    "explica": "O compromisso juntou o plano da Virgínia, proporcional à população, na Câmara, com o de Nova Jersey, de igualdade entre estados, no Senado.",
+    "fonte": "amgov",
+    "origem": "cap. 2, Review Questions, questão 7 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que argumento Alexander Hamilton usou para convencer de que não era perigoso pôr o poder executivo nas mãos de um só homem?",
+    "opcoes": [
+     "Esse homem passaria por um teste religioso antes de ser presidente, o que garantiria seu bom caráter.",
+     "Um só homem responderia a crises mais depressa do que um grupo como o Congresso.",
+     "Seria mais fácil controlar os atos de um só homem do que os de um grupo.",
+     "Os dois argumentos: um só homem responde mais depressa a crises e é mais fácil de controlar."
+    ],
+    "certa": 3,
+    "explica": "Nos ensaios federalistas, Hamilton defendeu o executivo único pela rapidez de decisão e porque a responsabilidade de uma só pessoa é mais fácil de fiscalizar.",
+    "fonte": "amgov",
+    "origem": "cap. 2, Review Questions, questão 11 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Quais foram as principais causas da Rebelião de Shays, em 1786?",
+    "roteiro": [
+     "Agricultores do oeste de Massachusetts, entre eles Daniel Shays, viam o governo estadual como surdo às suas necessidades.",
+     "Muitos eram veteranos da guerra de independência, com dívidas enormes e impostos altos.",
+     "Não conseguiam pagar com o papel-moeda, que não valia nada.",
+     "Sentiam-se sem voz num governo que atendia aos comerciantes ricos de Boston.",
+     "Queriam o perdão das dívidas e uma nova constituição estadual; como não foram atendidos, rebelaram-se."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 7, Review Questions, questão 9 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Como a Constituição dos Estados Unidos foi ratificada?",
+    "opcoes": [
+     "por cada estado, em convenções especiais de ratificação",
+     "pela própria Convenção Constitucional de 1787",
+     "por uma convenção da Confederação",
+     "por referendo popular em cada estado"
+    ],
+    "certa": 0,
+    "explica": "A Constituição previa que entraria em vigor quando nove estados a aprovassem em convenções eleitas para isso.",
+    "fonte": "ush",
+    "origem": "cap. 7, Review Questions, questão 11 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destes direitos a Carta de Direitos (Bill of Rights) não garante?",
+    "opcoes": [
+     "o direito à liberdade de expressão",
+     "o direito à educação",
+     "o direito de portar armas",
+     "o direito a julgamento por júri"
+    ],
+    "certa": 1,
+    "explica": "As dez primeiras emendas protegem expressão, religião, armas, júri e outras garantias processuais; a educação não aparece nelas.",
+    "fonte": "ush",
+    "origem": "cap. 8, Review Questions, questão 1 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Quais eram as diferenças fundamentais entre os projetos dos federalistas e dos democrata-republicanos?",
+    "roteiro": [
+     "Os federalistas queriam um governo federal republicano forte, dirigido por homens instruídos, proprietários e dedicados ao bem público.",
+     "Para eles, democracia demais ameaçaria a república.",
+     "Os democrata-republicanos temiam o excesso de poder federal.",
+     "Davam atenção às áreas rurais, que julgavam sub-representadas e mal atendidas.",
+     "Achavam que o verdadeiro republicanismo, a vida virtuosa voltada ao bem comum, dependia dos agricultores."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 8, Review Questions, questão 3 (resposta no Answer Key do livro)"
+   }
+  ],
+  "hist-eua-4": [
+   {
+    "tipo": "multipla",
+    "q": "Como se entende melhor a Lei de Remoção Indígena de 1830?",
+    "opcoes": [
+     "como um caso em que o presidente Jackson forçou o Congresso a adotar uma política impopular",
+     "como sinal do ódio generalizado aos indígenas na era de Jackson",
+     "como parte de leis feitas para integrar os indígenas à vida americana",
+     "como esforço para tirar dos Cherokee as pessoas que eles escravizavam"
+    ],
+    "certa": 1,
+    "explica": "O livro trata a lei como expressão da hostilidade generalizada aos indígenas na era de Jackson; ela tirou os povos do Sudeste de terras cobiçadas para o algodão.",
+    "fonte": "ush",
+    "origem": "cap. 10, Review Questions, questão 15 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A Trilha das Lágrimas é o nome dado à remoção forçada de qual povo, da Geórgia para o atual Oklahoma?",
+    "opcoes": [
+     "Lakota",
+     "Paiute",
+     "Navajo",
+     "Cherokee"
+    ],
+    "certa": 3,
+    "explica": "Em 1838 e 1839 o Exército levou à força os Cherokee para o oeste do Mississippi, e milhares morreram no caminho.",
+    "fonte": "amgov",
+    "origem": "cap. 5, Review Questions, questão 11 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Por que e como o governo americano incentivou a migração para o oeste em plena Guerra Civil?",
+    "roteiro": [
+     "Nos primeiros anos da guerra, quando a Confederação parecia forte, Lincoln temia que uma derrota levasse a escravidão para o oeste.",
+     "Queria povoar o oeste com colonos brancos defensores do solo livre, contrários à escravidão.",
+     "Para isso o Congresso aprovou em 1862 a Homestead Act e a Pacific Railway Act.",
+     "O governo também construiu e manteve fortes que apoiaram a expansão."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 17, Review Questions, questão 3 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Compare o tratamento dado aos imigrantes chineses e aos cidadãos hispânicos com o dado aos indígenas durante a ocupação do oeste.",
+    "roteiro": [
+     "Nos três casos os colonos brancos se julgavam superiores e moralmente autorizados a explorar a terra e o trabalho desses grupos.",
+     "Exemplos: minerar ouro em terras sagradas da reserva sioux e cobrar dos chineses uma taxa especial para minerar.",
+     "O Destino Manifesto servia como justificativa para fazer o que quisessem.",
+     "Os hispânicos, ao contrário de chineses e indígenas, tinham cidadania, mas leis racistas e juízes corruptos limitavam muito esses direitos.",
+     "Os chineses acabaram impedidos de entrar no país pela Lei de Exclusão dos Chineses."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 17, Review Questions, questão 13 (resposta no Answer Key do livro)"
+   }
+  ],
+  "hist-eua-5": [
+   {
+    "tipo": "multipla",
+    "q": "Qual destes não foi efeito do boom do algodão?",
+    "opcoes": [
+     "O comércio dos Estados Unidos com a França e a Espanha aumentou.",
+     "A indústria do Norte cresceu.",
+     "A demanda por trabalho escravo aumentou.",
+     "Cidades portuárias como Nova Orleans cresceram."
+    ],
+    "certa": 0,
+    "explica": "O algodão alimentou as fábricas do Norte e da Grã-Bretanha, a demanda por escravizados e portos como Nova Orleans; o aumento do comércio com França e Espanha não está entre os efeitos.",
+    "fonte": "ush",
+    "origem": "cap. 12, Review Questions, questão 1 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Por que alguns sulistas achavam que sua região estava imune aos efeitos da revolução do mercado? Por que estavam enganados?",
+    "roteiro": [
+     "Achavam que o monopólio do algodão, do qual dependiam os mercados americano e atlântico, garantia a independência do Sul.",
+     "Também contavam com a força de trabalho escravizada.",
+     "Mas o próprio algodão aumentava a dependência do Sul em relação aos mercados nacional e mundial.",
+     "Esses mercados forneciam a comida e a roupa dos escravizados, os móveis e manufaturas do conforto sulista e os bancos onde os sulistas tomavam empréstimos."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 12, Review Questions, questão 3 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Como senhores e escravizados usaram a ideia de paternalismo em proveito próprio?",
+    "roteiro": [
+     "Os senhores brancos usavam o paternalismo para justificar a escravidão.",
+     "Diziam que os escravizados, como crianças, precisavam do cuidado, do sustento, da disciplina e da educação moral e religiosa que os senhores dariam.",
+     "Os escravizados usavam essa ideia a seu favor, fingindo ignorância e confirmando a imagem que os senhores faziam deles.",
+     "Assim achavam brechas para resistir e conquistar alguma liberdade e autonomia."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 12, Review Questions, questão 5 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por que expansionistas do Sul organizavam expedições de flibusteiros na América Central e no Caribe?",
+    "opcoes": [
+     "para ganhar vantagem política",
+     "para anexar novos estados escravistas",
+     "para provar que eram capazes de formar um exército",
+     "para mapear territórios desconhecidos"
+    ],
+    "certa": 1,
+    "explica": "Os flibusteiros, como William Walker na Nicarágua, queriam conquistar territórios que entrariam na União como estados escravistas.",
+    "fonte": "ush",
+    "origem": "cap. 12, Review Questions, questão 9 (resposta no Answer Key do livro)"
+   }
+  ],
+  "hist-eua-6": [
+   {
+    "tipo": "multipla",
+    "q": "Para equilibrar os votos no Senado, que estado foi admitido como livre ao mesmo tempo em que o Missouri entrou como escravista?",
+    "opcoes": [
+     "Flórida",
+     "Maine",
+     "Nova York",
+     "Arkansas"
+    ],
+    "certa": 1,
+    "explica": "No Compromisso do Missouri (1820), o Maine entrou como estado livre para manter o empate entre estados livres e escravistas no Senado.",
+    "fonte": "ush",
+    "origem": "cap. 11, Review Questions, questão 5 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destas medidas não fez parte do Compromisso de 1850?",
+    "opcoes": [
+     "A Califórnia foi admitida como estado livre.",
+     "A escravidão foi abolida em Washington, DC.",
+     "Foi aprovada uma lei mais dura sobre escravos fugidos.",
+     "Os moradores do Novo México e de Utah decidiriam se seus territórios seriam livres ou escravistas."
+    ],
+    "certa": 1,
+    "explica": "O compromisso proibiu o comércio de escravizados na capital, mas não a escravidão, que só acabou em Washington em 1862.",
+    "fonte": "ush",
+    "origem": "cap. 11, Review Questions, questão 15 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Por que muitos no Norte resistiram à Lei dos Escravos Fugidos de 1850?",
+    "roteiro": [
+     "A lei parecia mais uma prova de uma conspiração do Poder Escravista e da influência desproporcional dos grandes senhores sobre a política federal.",
+     "Os nortistas não aceitavam ser obrigados a agir como caçadores de escravos.",
+     "A lei punia quem ajudasse fugitivos e também quem deixasse de colaborar na captura.",
+     "Ela expunha a hipocrisia dos sulistas, que defendiam os direitos dos estados contra a interferência federal."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 14, Review Questions, questão 3 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Os border ruffians do Missouri ajudaram a quê, no Kansas?",
+    "opcoes": [
+     "a expulsar abolicionistas do Missouri",
+     "a eleger uma legislatura escravista no Kansas",
+     "a capturar escravizados fugidos",
+     "a espalhar literatura abolicionista no Kansas"
+    ],
+    "certa": 1,
+    "explica": "Milhares de homens do Missouri atravessaram a fronteira em 1855 e votaram ilegalmente, elegendo uma legislatura favorável à escravidão.",
+    "fonte": "ush",
+    "origem": "cap. 14, Review Questions, questão 5 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Quais são os pontos principais da decisão Dred Scott, de 1857?",
+    "roteiro": [
+     "A Suprema Corte decidiu que Dred Scott não ganhara a liberdade por ter vivido em território livre.",
+     "Scott e sua família continuariam escravizados.",
+     "A Corte afirmou que pessoas negras nunca poderiam ser cidadãs dos Estados Unidos.",
+     "E que o Congresso não tinha autoridade para impedir ou limitar a expansão da escravidão nos territórios."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 14, Review Questions, questão 9 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destes objetivos não era da Confederação?",
+    "opcoes": [
+     "proteger a escravidão de qualquer tentativa de aboli-la",
+     "proteger o comércio interno de escravizados",
+     "garantir que a escravidão pudesse se expandir para os territórios do oeste",
+     "garantir que o tráfico internacional de escravizados continuasse"
+    ],
+    "certa": 3,
+    "explica": "A Constituição confederada protegia a escravidão, o comércio interno de escravizados e a expansão para o oeste, mas proibia a importação de africanos escravizados.",
+    "fonte": "ush",
+    "origem": "cap. 15, Review Questions, questão 1 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Por que os estados do Extremo Sul se separaram da União antes dos estados do Alto Sul e da fronteira?",
+    "roteiro": [
+     "A escravidão estava mais enraizada no Extremo Sul do que no Alto Sul ou nos estados da fronteira.",
+     "O Extremo Sul concentrava mais senhores e mais escravizados.",
+     "No Alto Sul e na fronteira o sentimento unionista continuou forte, sobretudo onde havia menos senhores de escravos."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 15, Review Questions, questão 3 (resposta no Answer Key do livro)"
+   }
+  ],
+  "hist-eua-7": [
+   {
+    "tipo": "multipla",
+    "q": "Qual destes não foi motivo para muitos se oporem à reeleição de Lincoln em 1864?",
+    "opcoes": [
+     "Ele parecia ter ido além de sua autoridade ao suspender o habeas corpus.",
+     "Ele havia assinado a Proclamação de Emancipação.",
+     "Ele havia substituído o general George B. McClellan.",
+     "Ele era visto como um ditador sedento de poder."
+    ],
+    "certa": 2,
+    "explica": "A troca de McClellan não pesou contra Lincoln; o próprio McClellan foi o candidato democrata. A suspensão do habeas corpus e a emancipação alimentaram a oposição.",
+    "fonte": "ush",
+    "origem": "cap. 15, Review Questions, questão 9 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Qual era o objetivo da Décima Terceira Emenda? Em que ela diferia da Proclamação de Emancipação?",
+    "roteiro": [
+     "A emenda proibiu a escravidão nos Estados Unidos de forma oficial e permanente.",
+     "A Proclamação libertava apenas os escravizados nos estados rebeldes.",
+     "Deixava em cativeiro muita gente, sobretudo nos estados da fronteira.",
+     "E não alterava nem proibia a escravidão como instituição."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 16, Review Questions, questão 3 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quem foi o maior responsável pela aprovação da Décima Quarta Emenda?",
+    "opcoes": [
+     "o presidente Andrew Johnson",
+     "os eleitores do Norte",
+     "os eleitores do Sul",
+     "os republicanos radicais no Congresso"
+    ],
+    "certa": 3,
+    "explica": "Os republicanos radicais aprovaram a emenda contra a oposição de Johnson e exigiram que os estados do Sul a ratificassem para voltar à União.",
+    "fonte": "ush",
+    "origem": "cap. 16, Review Questions, questão 5 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na Reconstrução Radical, o que os antigos estados confederados não precisavam fazer para voltar à União?",
+    "opcoes": [
+     "ratificar a Décima Quarta Emenda",
+     "ratificar a Décima Quinta Emenda",
+     "reescrever a constituição estadual",
+     "dar voto a todos os libertos com mais de 21 anos"
+    ],
+    "certa": 1,
+    "explica": "As Leis de Reconstrução de 1867 exigiam nova constituição, voto dos homens negros e a Décima Quarta Emenda; a Décima Quinta só foi proposta em 1869.",
+    "fonte": "ush",
+    "origem": "cap. 16, Review Questions, questão 7 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Quais foram os ganhos e os limites da Décima Quinta Emenda?",
+    "roteiro": [
+     "Deu o voto a todos os homens negros, com mais poder político do que libertos e negros livres jamais tinham tido no país.",
+     "Nos antigos estados confederados, os negros elegeram alguns deputados federais e muitos líderes locais e estaduais.",
+     "Esses líderes lançaram projetos ambiciosos de reforma e modernização do Sul.",
+     "A emenda continuou excluindo as mulheres do voto, que seguiram lutando pelo sufrágio em associações como a NWSA e a AWSA."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 16, Review Questions, questão 9 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que nome os sulistas davam ao branco do Sul que tentava desfazer as mudanças da Reconstrução?",
+    "opcoes": [
+     "scalawag",
+     "carpetbagger",
+     "redentor (redeemer)",
+     "cavaleiro branco"
+    ],
+    "certa": 2,
+    "explica": "Os redentores eram os democratas brancos que retomaram os governos do Sul e desmontaram a Reconstrução; scalawag e carpetbagger eram os brancos que a apoiavam.",
+    "fonte": "ush",
+    "origem": "cap. 16, Review Questions, questão 11 (resposta no Answer Key do livro)"
+   }
+  ],
+  "hist-eua-8": [
+   {
+    "tipo": "multipla",
+    "q": "Qual destas não foi uma estratégia de gestão de John D. Rockefeller na construção da Standard Oil?",
+    "opcoes": [
+     "a integração horizontal",
+     "a integração vertical",
+     "o darwinismo social",
+     "o modelo da holding"
+    ],
+    "certa": 2,
+    "explica": "Rockefeller comprou concorrentes, controlou etapas da produção e usou trustes e holdings; o darwinismo social era uma ideia usada para justificar fortunas, não um método de gestão.",
+    "fonte": "ush",
+    "origem": "cap. 18, Review Questions, questão 5 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "O que distinguia um barão ladrão (robber baron) de um capitão de indústria nos Estados Unidos do fim do século XIX?",
+    "roteiro": [
+     "Os capitães de indústria, como Carnegie e Rockefeller, são lembrados por novos modelos de negócio, iniciativa empresarial e, em graus variados, filantropia.",
+     "Os barões ladrões, como Jay Gould, são lembrados pela busca egoísta de lucro à custa dos trabalhadores e do público.",
+     "A fronteira é difusa: os métodos de Rockefeller e a reação de Carnegie à organização dos trabalhadores parecem os de barões ladrões.",
+     "Ainda assim, os capitães deixaram contribuições que mudaram o país, e os barões dificilmente podem apontar algo parecido."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 18, Review Questions, questão 7 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destes não era um objetivo central dos Cavaleiros do Trabalho (Knights of Labor)?",
+    "opcoes": [
+     "o fim do trabalho de presos",
+     "um imposto de renda progressivo sobre a riqueza pessoal",
+     "salário igual para homens e mulheres",
+     "a criação de cooperativas"
+    ],
+    "certa": 1,
+    "explica": "Na plataforma de 1878, o livro lista jornada de oito horas, salário igual entre os sexos, fim do trabalho de presos e cooperativas com propriedade dos trabalhadores; o imposto de renda progressivo não aparece.",
+    "fonte": "ush",
+    "origem": "cap. 18, Review Questions, questão 9 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O que é verdade sobre os imigrantes do sul e do leste da Europa do fim do século XIX, em comparação com os do oeste e do norte da Europa que vieram antes?",
+    "opcoes": [
+     "Eram em geral mais ricos.",
+     "Eram mais qualificados e achavam empregos mais bem pagos.",
+     "Muitos compraram terras no oeste, enquanto os anteriores ficavam nas cidades.",
+     "Para a maioria deles, a ilha Ellis foi o primeiro destino."
+    ],
+    "certa": 3,
+    "explica": "A ilha Ellis abriu em 1892, quando chegava a nova imigração do sul e do leste europeus, em geral pobre e pouco qualificada, que ficava nas cidades.",
+    "fonte": "ush",
+    "origem": "cap. 19, Review Questions, questão 5 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O que trouxe a maioria dos imigrantes chineses aos Estados Unidos no século XIX?",
+    "opcoes": [
+     "o ouro",
+     "o trabalho nas ferrovias",
+     "a Homestead Act",
+     "as associações beneficentes chinesas"
+    ],
+    "certa": 0,
+    "explica": "A corrida do ouro da Califórnia, a partir de 1849, atraiu a primeira grande leva de chineses; o trabalho nas ferrovias veio depois.",
+    "fonte": "ush",
+    "origem": "cap. 17, Review Questions, questão 11 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destas frases descreve melhor a atitude diante dos imigrantes asiáticos no fim do século XIX e no começo do XX?",
+    "opcoes": [
+     "Foram bem recebidos e logo prosperaram.",
+     "Os brancos, temendo a concorrência por empregos, os hostilizavam, e várias leis do Congresso restringiram a imigração e a naturalização de asiáticos.",
+     "Os brancos os temiam porque chineses e japoneses seriam desleais ao governo americano.",
+     "Davam-se bem com os brancos, mas não com mexicanos e afro-americanos."
+    ],
+    "certa": 1,
+    "explica": "A Lei de Exclusão dos Chineses, de 1882, e leis posteriores contra japoneses e outros asiáticos nasceram do medo da concorrência no trabalho e do racismo.",
+    "fonte": "amgov",
+    "origem": "cap. 5, Review Questions, questão 15 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Qual foi o papel da Comissão Taft nas Filipinas?",
+    "roteiro": [
+     "Introduziu reformas para modernizar e melhorar a vida cotidiana nas Filipinas.",
+     "Muitas reformas eram leis que mudaram a estrutura e a composição dos governos locais.",
+     "Ofereceu cargos políticos a líderes da resistência em troca de apoio."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 22, Review Questions, questão 5 (resposta no Answer Key do livro)"
+   }
+  ],
+  "hist-eua-9": [
+   {
+    "tipo": "multipla",
+    "q": "Qual destes fatores causou a quebra da bolsa em 1929?",
+    "opcoes": [
+     "gente demais investia no mercado",
+     "investidores faziam aplicações arriscadas com dinheiro emprestado",
+     "o governo federal investiu pesado em ações de empresas",
+     "a Primeira Guerra criou as condições ideais para uma quebra futura"
+    ],
+    "certa": 1,
+    "explica": "A compra de ações na margem, com pouco dinheiro próprio e muito empréstimo, inflou os preços; quando caíram, os credores cobraram e as vendas em pânico se espalharam.",
+    "fonte": "ush",
+    "origem": "cap. 25, Review Questions, questão 1 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destas dificuldades os afro-americanos não enfrentaram de modo típico durante a Grande Depressão?",
+    "opcoes": [
+     "salários agrícolas ainda mais baixos no Sul",
+     "a ideia de que os brancos precisavam mais de emprego do que eles",
+     "brancos ocupando empregos antes vistos como de negros, como empregada e zelador",
+     "motins raciais generalizados nas grandes cidades"
+    ],
+    "certa": 3,
+    "explica": "Os afro-americanos foram os primeiros demitidos e perderam até os empregos mal pagos para brancos; grandes motins urbanos não marcaram esse período.",
+    "fonte": "ush",
+    "origem": "cap. 25, Review Questions, questão 7 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que tipo de ajuda a Civil Works Administration (CWA) oferecia?",
+    "opcoes": [
+     "auxílio direto",
+     "refinanciamento de fazendas",
+     "reforma bancária",
+     "oportunidades de emprego"
+    ],
+    "certa": 3,
+    "explica": "A CWA, de 1933 e 1934, empregou milhões de pessoas em obras públicas, em vez de dar só auxílio em dinheiro.",
+    "fonte": "ush",
+    "origem": "cap. 26, Review Questions, questão 5 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Como a National Recovery Administration (NRA) procurou proteger os trabalhadores, e que dificuldades enfrentou?",
+    "roteiro": [
+     "Estabeleceu um código de práticas justas para cada indústria.",
+     "Os empresários tinham de aceitar salário mínimo e jornada máxima.",
+     "Tinham de reconhecer o direito dos trabalhadores de se organizar e negociar coletivamente.",
+     "A NRA criou mais de quinhentos códigos, e foi difícil adaptar o plano a indústrias com características e práticas muito diferentes."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 26, Review Questions, questão 7 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O Social Security Act, de 1935, aproveitou ideias de qual destas propostas?",
+    "opcoes": [
+     "o Plano Townsend",
+     "a Divisão de Assuntos Negros",
+     "o Education Trust",
+     "a NIRA"
+    ],
+    "certa": 0,
+    "explica": "O Plano Townsend, que pedia pensão para os idosos, deu popularidade à ideia de aposentadoria pública incorporada pela Previdência Social.",
+    "fonte": "ush",
+    "origem": "cap. 26, Review Questions, questão 9 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Como a GI Bill ajudou os veteranos a voltar à vida civil? Quais foram seus limites?",
+    "roteiro": [
+     "Um ano de seguro-desemprego, para que não precisassem achar emprego de imediato.",
+     "Empréstimos a juros baixos para comprar casa ou abrir negócio.",
+     "Pagamento da faculdade ou da escola técnica.",
+     "Os veteranos negros só podiam usar o benefício em escolas que aceitavam negros, e alguns veteranos mexicano-americanos tiveram dificuldade de acesso.",
+     "Quem recebeu baixa desonrosa ficava sem direito ao benefício."
+    ],
+    "fonte": "ush",
+    "origem": "cap. 28, Review Questions, questão 3 (resposta no Answer Key do livro)"
+   }
+  ],
+  "hist-eua-10": [
+   {
+    "tipo": "multipla",
+    "q": "Qual decisão da Suprema Corte declarou constitucional a doutrina de separados mas iguais e permitiu a segregação racial?",
+    "opcoes": [
+     "Brown v. Board of Education",
+     "Plessy v. Ferguson",
+     "Loving v. Virginia",
+     "Shelley v. Kraemer"
+    ],
+    "certa": 1,
+    "explica": "Plessy v. Ferguson, de 1896, sustentou a segregação legal até ser derrubada para as escolas por Brown v. Board of Education, em 1954.",
+    "fonte": "amgov",
+    "origem": "cap. 5, Review Questions, questão 5 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quem foi o governador do Arkansas que tentou impedir a integração da escola secundária de Little Rock?",
+    "opcoes": [
+     "Charles Hamilton Houston",
+     "Kenneth Clark",
+     "Orval Faubus",
+     "Clark Clifford"
+    ],
+    "certa": 2,
+    "explica": "Em 1957 Orval Faubus usou a Guarda Nacional para barrar nove estudantes negros, e Eisenhower enviou tropas federais para garantir a matrícula.",
+    "fonte": "ush",
+    "origem": "cap. 28, Review Questions, questão 13 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que nova forma de protesto contra a segregação os estudantes de Greensboro, na Carolina do Norte, usaram em 1960?",
+    "opcoes": [
+     "o boicote",
+     "o teatro de guerrilha",
+     "o teach-in",
+     "a ocupação de balcões (sit-in)"
+    ],
+    "certa": 3,
+    "explica": "Quatro estudantes negros sentaram no balcão reservado a brancos de uma loja Woolworth e se recusaram a sair; o sit-in se espalhou pelo Sul.",
+    "fonte": "ush",
+    "origem": "cap. 29, Review Questions, questão 7 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Quais eram as disposições principais da Lei de Direitos Civis de 1964?",
+    "roteiro": [
+     "Proibiu a discriminação no emprego por raça, cor, origem nacional, religião e sexo.",
+     "Criou a Equal Employment Opportunity Commission para investigar a discriminação e aplicar a lei.",
+     "Proibiu a segregação em locais públicos.",
+     "Incentivou a integração na educação."
+    ],
+    "fonte": "amgov",
+    "origem": "cap. 5, Review Questions, questão 7 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Os trabalhadores braçais que Nixon chamou de maioria silenciosa:",
+    "opcoes": [
+     "fugiram para os subúrbios para evitar a integração",
+     "queriam trocar as instituições sociais por cooperativas",
+     "se opunham à guerra do Vietnã",
+     "achavam que suas opiniões eram ignoradas pela política"
+    ],
+    "certa": 3,
+    "explica": "Nixon falou à maioria silenciosa de americanos que se sentiam esquecidos diante dos protestos e dos movimentos dos anos 1960 e viraram base da reação conservadora.",
+    "fonte": "ush",
+    "origem": "cap. 30, Review Questions, questão 5 (resposta no Answer Key do livro)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que argumento Phyllis Schlafly e o movimento STOP ERA usaram contra a ratificação da Emenda da Igualdade de Direitos?",
+    "opcoes": [
+     "A emenda acabaria levando à legalização do aborto.",
+     "A emenda dava proteção insuficiente aos direitos civis das mulheres.",
+     "As mães não podiam ser feministas.",
+     "A emenda acabaria com privilégios que as mulheres tinham por serem mulheres."
+    ],
+    "certa": 3,
+    "explica": "Schlafly dizia que a emenda tiraria das mulheres proteções como a isenção do alistamento militar e o direito à pensão, e a emenda não foi ratificada.",
+    "fonte": "ush",
+    "origem": "cap. 31, Review Questions, questão 5 (resposta no Answer Key do livro)"
+   }
+  ]
+ }
+}

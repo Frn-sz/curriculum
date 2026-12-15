@@ -26,7 +26,8 @@
     ],
     "certa": 3,
     "explica": "Validade é sobre o que é possível, não sobre o que acontece: um argumento é válido se é impossível as premissas serem verdadeiras e a conclusão falsa. 'Paris fica na França; logo, a neve é branca' tem tudo verdadeiro e é inválido, então não é correto. A conclusão de um argumento correto é verdadeira, mas não precisa ser logicamente verdadeira.",
-    "origem": "3"
+    "origem": "3",
+    "passo": "fil-logica-1"
    },
    {
     "q": "Verdadeiro ou falso: se a conclusão de um argumento é logicamente equivalente a uma das premissas, o argumento é dedutivamente válido.",
@@ -38,7 +39,8 @@
     ],
     "certa": 2,
     "explica": "Equivalência lógica significa ter o mesmo valor de verdade em toda situação possível. Em qualquer situação em que todas as premissas são verdadeiras, a premissa equivalente é verdadeira, logo a conclusão também é. Premissas falsas não tornam um argumento inválido, e a circularidade é um defeito de persuasão, não de validade.",
-    "origem": "5"
+    "origem": "5",
+    "passo": "fil-logica-1"
    },
    {
     "q": "O argumento é válido? 'Os gatos não latem. Se os gatos latem, então assustam os pombos. Logo, os gatos não assustam os pombos.'",
@@ -50,7 +52,8 @@
     ],
     "certa": 0,
     "explica": "A forma é ¬P, P → Q, logo ¬Q: a falácia da negação do antecedente. Com P falsa e Q verdadeira, ¬P é verdadeira, P → Q é verdadeira e ¬Q é falsa. Modus tollens seria ¬Q, P → Q, logo ¬P. As premissas são consistentes: a linha P falsa, Q falsa satisfaz as duas.",
-    "origem": "6"
+    "origem": "6",
+    "passo": "fil-logica-1"
    },
    {
     "q": "O argumento é válido? 'Todo mundo admira quem admira alguém. Ana admira Bruno. Logo, todo mundo admira todo mundo.'",
@@ -62,7 +65,8 @@
     ],
     "certa": 3,
     "explica": "A primeira premissa é ∀x∀y(∃z Ayz → Axy). Como Ana admira Bruno, Ana admira alguém, logo todo x admira Ana. Então todo y admira alguém (Ana), e aplicando de novo a primeira premissa, todo x admira todo y. Parar depois de concluir que todos admiram Ana é o erro mais comum; o raciocínio vale em qualquer domínio.",
-    "origem": "8"
+    "origem": "8",
+    "passo": "fil-logica-6"
    },
    {
     "q": "O argumento é válido? '2 + 2 = 5. Logo, algumas aves voam.'",
@@ -74,7 +78,8 @@
     ],
     "certa": 0,
     "explica": "Pela definição clássica, um argumento é válido quando não há situação possível com premissas verdadeiras e conclusão falsa. Uma premissa impossível nunca é verdadeira, então o argumento é válido, ainda que inútil. A falsidade efetiva da premissa ou a verdade efetiva da conclusão não decidem nada: 'algumas aves voam' não é verdade lógica.",
-    "origem": "9"
+    "origem": "9",
+    "passo": "fil-logica-1"
    },
    {
     "q": "Com J = 'o jogo será adiado' e C = 'chove', qual fórmula simboliza 'Só se chover o jogo será adiado'?",
@@ -86,7 +91,8 @@
     ],
     "certa": 3,
     "explica": "'Só se C, J' diz que C é condição necessária de J: se o jogo for adiado, choveu. Isso é J → C. Ler 'só se' como 'se' dá C → J, o erro mais comum; o bicondicional afirma também que a chuva basta para adiar, o que a frase não diz.",
-    "origem": "10(c)"
+    "origem": "10(c)",
+    "passo": "fil-logica-3"
    },
    {
     "q": "Com Q = 'o calor vai parar a obra' e F = 'o frio vai parar a obra', qual fórmula simboliza 'Nem o calor nem o frio vão parar a obra'?",
@@ -98,7 +104,8 @@
     ],
     "certa": 0,
     "explica": "'Nem A nem B' nega os dois: ¬Q ∧ ¬F, que por De Morgan equivale a ¬(Q ∨ F). As fórmulas ¬Q ∨ ¬F e ¬(Q ∧ F), equivalentes entre si, dizem só que não vão parar os dois juntos. ¬(¬Q ∧ ¬F) equivale a Q ∨ F, o contrário do que a frase diz.",
-    "origem": "10(e)"
+    "origem": "10(e)",
+    "passo": "fil-logica-3"
    },
    {
     "q": "Em quantas das 8 linhas da tabela de verdade (A, B, C) a fórmula ¬((A → B) ∨ ¬(A ∧ ¬B)) → (C ∧ ¬C) é verdadeira?",
@@ -110,7 +117,8 @@
     ],
     "certa": 0,
     "explica": "¬(A ∧ ¬B) equivale a A → B, então a disjunção é só A → B e o antecedente é ¬(A → B), verdadeiro apenas com A verdadeira e B falsa. O consequente C ∧ ¬C é sempre falso. Uma condicional com consequente falso vale o contrário do antecedente: a fórmula é falsa nas 2 linhas com A verdadeira e B falsa e verdadeira nas outras 6.",
-    "origem": "11"
+    "origem": "11",
+    "passo": "fil-logica-4"
    },
    {
     "q": "Qual destas afirmações, quando é verdadeira, pode ser demonstrada por uma derivação no sistema de dedução natural da lógica proposicional?",
@@ -122,7 +130,8 @@
     ],
     "certa": 2,
     "explica": "Uma derivação mostra que algo se segue: inconsistência (derivando uma contradição), consequência, tautologia, equivalência e validade. Consistência, não tautologia e invalidade são afirmações de que algo não se segue, e se mostram exibindo uma linha da tabela (uma interpretação), não uma derivação.",
-    "origem": "13"
+    "origem": "13",
+    "passo": "fil-logica-5"
    },
    {
     "q": "Qual é o menor número de conectivos (não necessariamente os usuais) que forma um conjunto verofuncionalmente completo?",
@@ -134,7 +143,8 @@
     ],
     "certa": 0,
     "explica": "A barra de Sheffer (não-e) sozinha basta: ¬P é P|P e P ∧ Q é (P|Q)|(P|Q), e com ¬ e ∧ se exprime qualquer função de verdade. O mesmo vale para o não-ou. Pares como {¬, ∨} também são completos, mas não são o mínimo.",
-    "origem": "16"
+    "origem": "16",
+    "passo": "fil-logica-4"
    },
    {
     "q": "Por que ∀x Fx ⊢ ∃x Fx é derivável na lógica de primeira ordem usual?",
@@ -146,7 +156,8 @@
     ],
     "certa": 1,
     "explica": "As regras ∀E e ∃I dão a derivação em duas linhas: de ∀x Fx, Fa; de Fa, ∃x Fx. A correção dessa derivação depende de a semântica exigir domínio não vazio. A recusa de passar do universal ao existencial vale para 'Todo A é B' em leitura moderna com predicado vazio, não aqui. ∃x Fx não implica ∀x Fx.",
-    "origem": "28(a)"
+    "origem": "28(a)",
+    "passo": "fil-logica-8"
    },
    {
     "q": "Qual frase é verdadeira em alguma interpretação, mas só em interpretações com domínio infinito?",
@@ -158,7 +169,8 @@
     ],
     "certa": 2,
     "explica": "A frase com transitividade diz que R é irreflexiva, transitiva e que todo elemento tem um sucessor; num domínio finito, seguir sucessores repete algum elemento, e a transitividade daria Raa, contra a irreflexividade. Os números naturais com 'menor que' a satisfazem. A frase com ¬Rzx vale num domínio de dois elementos com Rab e Rba (nela z volta a ser x, e Rxx é falsa). ∀x∃y Rxy vale num domínio de um elemento com Raa. ∃x∀y Rxy ∧ ∀x ¬Rxx é insatisfazível, porque o x que se relaciona com todos teria Rxx.",
-    "origem": "29"
+    "origem": "29",
+    "passo": "fil-logica-7"
    }
   ]
  },

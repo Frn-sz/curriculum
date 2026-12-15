@@ -338,7 +338,8 @@
      "Outros fatores: cordões sanitários e quarentena, de eficácia limitada, e a melhora da renda e da moradia.",
      "Hierarquiza os fatores com argumento explícito."
     ],
-    "origem": "Parte II, 1"
+    "origem": "Parte II, 1",
+    "passo": "hist-ciencia-7"
    },
    {
     "q": "'Ao avaliar o impacto de uma epidemia, o fator mais importante é a mortalidade total, a contagem de corpos.' Você concorda? Discuta com quatro doenças estudadas no tópico.",
@@ -390,7 +391,8 @@
      "A eleição de 1860 e a secessão do Sul.",
      "A ambiguidade da Constituição sobre a escravidão e os limites das saídas negociadas, como a emancipação indenizada."
     ],
-    "origem": "I.A"
+    "origem": "I.A",
+    "passo": "hist-eua-6"
    },
    {
     "q": "Eric Foner chama a Reconstrução de 'segunda revolução americana'. Avalie o uso de 'revolução' como chave para interpretar o período de 1863 a 1877.",
@@ -400,7 +402,8 @@
      "Limites: nenhuma distribuição de terra, a parceria agrícola (sharecropping) e a dependência econômica.",
      "Avalia se 'revolução' descreve bem uma mudança profunda mas revertida em parte."
     ],
-    "origem": "II.A"
+    "origem": "II.A",
+    "passo": "hist-eua-7"
    },
    {
     "q": "A Reconstrução foi um fracasso? Por que fazemos essa pergunta, como deveríamos fazê-la e quais critérios usar para responder?",
@@ -410,7 +413,8 @@
      "O legado das emendas, retomadas no movimento pelos direitos civis do século XX.",
      "A historiografia: da escola de Dunning a Du Bois (Black Reconstruction, 1935) e a Foner, e como cada uma respondeu à pergunta."
     ],
-    "origem": "II.B"
+    "origem": "II.B",
+    "passo": "hist-eua-7"
    }
   ]
  },

@@ -26,7 +26,8 @@
     ],
     "certa": 2,
     "explica": "A energia do fóton é hc/λ = 1,16 × 10⁻¹⁸ J. A função trabalho é o que sobra depois da energia cinética: 1,16 × 10⁻¹⁸ − 4,01 × 10⁻¹⁹ = 7,61 × 10⁻¹⁹ J. 1,56 × 10⁻¹⁸ J soma em vez de subtrair; 1,162 × 10⁻¹⁸ J é só a energia do fóton.",
-    "origem": "1(a)"
+    "origem": "1(a)",
+    "passo": "qui-geral1-5"
    },
    {
     "q": "Se a intensidade dessa luz aumentar, com o mesmo comprimento de onda:",
@@ -38,7 +39,8 @@
     ],
     "certa": 1,
     "explica": "Mais intensidade é mais fótons por segundo, cada um com a mesma energia hν. Saem mais elétrons, cada um com a mesma energia cinética, e a função trabalho é do metal, não da luz.",
-    "origem": "1(b)"
+    "origem": "1(b)",
+    "passo": "qui-geral1-5"
    },
    {
     "q": "Qual o comprimento de onda de de Broglie de um elétron livre a 4,0 × 10⁶ m/s? (mₑ = 9,109 × 10⁻³¹ kg)",
@@ -50,7 +52,8 @@
     ],
     "certa": 2,
     "explica": "λ = h/(mv) = 6,626 × 10⁻³⁴/(9,109 × 10⁻³¹ × 4,0 × 10⁶) = 1,8 × 10⁻¹⁰ m, ou 1,8 Å. O gabarito oficial também escreve 180 nm, que é um deslize de unidade: 1,8 × 10⁻⁷ m. 9,9 × 10⁻¹⁴ m usa a massa do próton; 3,64 × 10⁻¹⁰ m põe ½mv no lugar do momento.",
-    "origem": "2(a)"
+    "origem": "2(a)",
+    "passo": "qui-geral1-5"
    },
    {
     "q": "Esse elétron livre, a 4,0 × 10⁶ m/s, é capturado e fica no orbital 1s de um íon He⁺. Qual a variação de energia do elétron? (R_H = 2,18 × 10⁻¹⁸ J)",
@@ -62,7 +65,8 @@
     ],
     "certa": 0,
     "explica": "Energia inicial: a cinética, ½mv² = +7,29 × 10⁻¹⁸ J. Energia final: −Z²R_H/n² = −4 × 2,18 × 10⁻¹⁸ = −8,72 × 10⁻¹⁸ J. ΔE = −8,72 × 10⁻¹⁸ − 7,29 × 10⁻¹⁸ = −1,60 × 10⁻¹⁷ J. −1,43 × 10⁻¹⁸ J troca o sinal da energia cinética; −8,72 × 10⁻¹⁸ J a ignora; −9,467 × 10⁻¹⁸ J usa Z = 1.",
-    "origem": "2(b)"
+    "origem": "2(b)",
+    "passo": "qui-geral1-5"
    },
    {
     "q": "No espectro de emissão de um átomo de um elétron, as linhas vêm de transições que terminam em n = 3. A linha da transição 5 → 3 tem 142 nm. Qual o comprimento de onda da transição 6 → 3?",
@@ -74,7 +78,8 @@
     ],
     "certa": 0,
     "explica": "1/λ ∝ (1/3² − 1/n²). λ(6→3) = 142 nm × (1/9 − 1/25)/(1/9 − 1/36) = 142 × 0,853 = 121 nm, menor porque o salto é maior. 166 nm inverte a razão; 98,6 nm usa só 25/36, sem o nível final.",
-    "origem": "3(b)"
+    "origem": "3(b)",
+    "passo": "qui-geral1-5"
    },
    {
     "q": "Um elétron 2s do lítio tem energia de ionização 8,64 × 10⁻¹⁹ J. Qual a carga nuclear efetiva Z_ef que ele sente, e há blindagem? (R_H = 2,18 × 10⁻¹⁸ J)",
@@ -86,7 +91,8 @@
     ],
     "certa": 0,
     "explica": "EI = Z_ef²R_H/n², então Z_ef = n√(EI/R_H) = 2√0,396 = 1,26. É bem menor que 3 porque os dois elétrons 1s blindam o núcleo. 0,63 esquece o n = 2; 1,59 esquece a raiz.",
-    "origem": "5(a)"
+    "origem": "5(a)",
+    "passo": "qui-geral1-6"
    },
    {
     "q": "Qual a configuração eletrônica do Co²⁺?",
@@ -98,7 +104,8 @@
     ],
     "certa": 1,
     "explica": "Co neutro é [Ar] 4s² 3d⁷. Nos cátions dos metais de transição os elétrons 4s saem primeiro: Co²⁺ é [Ar] 3d⁷. [Ar] 4s² 3d⁵ tira os elétrons do 3d; [Ar] 4s² 3d⁷ é o átomo neutro.",
-    "origem": "5(b)"
+    "origem": "5(b)",
+    "passo": "qui-geral1-5"
    },
    {
     "q": "Quais destes conjuntos de números quânticos (n, l, mₗ) são permitidos? (a) 3, 3, 0; (b) 2, 1, 0; (c) 4, 0, 0; (d) 3, 1, 2.",
@@ -110,7 +117,8 @@
     ],
     "certa": 1,
     "explica": "l vai de 0 a n − 1 e mₗ de −l a +l. (a) tem l = n, proibido; (d) tem |mₗ| > l, proibido. (b) é um orbital 2p (2p_z) e (c) é o 4s.",
-    "origem": "6"
+    "origem": "6",
+    "passo": "qui-geral1-5"
    },
    {
     "q": "CaC₂(s) + 2 H₂O(l) → Ca(OH)₂(aq) + C₂H₂(g). Reagem 20 g de água com 50 g de CaC₂. Qual o reagente limitante e a massa de C₂H₂ com rendimento de 100%? (CaC₂ 64,10 g/mol; H₂O 18,02 g/mol; C₂H₂ 26,04 g/mol)",
@@ -122,7 +130,8 @@
     ],
     "certa": 3,
     "explica": "50 g de CaC₂ são 0,780 mol e pedem 1,56 mol de água; só há 20/18,02 = 1,11 mol. A água limita e dá 1,11/2 = 0,555 mol de C₂H₂, ou 14 g. 29 g esquece a proporção 2:1; 20 g toma o CaC₂ como limitante comparando mols sem a estequiometria.",
-    "origem": "7"
+    "origem": "7",
+    "passo": "qui-geral1-4"
    }
   ]
  },
@@ -154,7 +163,8 @@
     ],
     "certa": 3,
     "explica": "Com o volume fixo, um gás inerte não muda as pressões parciais dos participantes. Q continua igual a K e não há deslocamento. K só muda com a temperatura.",
-    "origem": "1(b)"
+    "origem": "1(b)",
+    "passo": "qui-geral2-4"
    },
    {
     "q": "No mesmo equilíbrio, o volume aumenta a temperatura constante. O equilíbrio:",
@@ -166,7 +176,8 @@
     ],
     "certa": 3,
     "explica": "Mais volume baixa as pressões parciais, e Q = P(NO₂)²/P(N₂O₄) cai abaixo de K porque o numerador é quadrático. A reação anda para o lado de 2 mols de gás, os produtos.",
-    "origem": "1(c)"
+    "origem": "1(c)",
+    "passo": "qui-geral2-4"
    },
    {
     "q": "No mesmo equilíbrio, a temperatura diminui. O equilíbrio:",
@@ -178,7 +189,8 @@
     ],
     "certa": 0,
     "explica": "Com ΔH° > 0, baixar T diminui K, e o sistema anda no sentido exotérmico, o inverso. Se K muda, Q deixa de ser igual a K e há deslocamento; dizer que a reação libera calor erra o sinal de ΔH°.",
-    "origem": "1(d)"
+    "origem": "1(d)",
+    "passo": "qui-geral2-4"
    },
    {
     "q": "Uma reação só é espontânea em temperaturas altas. Quais os sinais de ΔH° e ΔS°?",
@@ -190,7 +202,8 @@
     ],
     "certa": 1,
     "explica": "ΔG° = ΔH° − TΔS°. Para ficar negativo só com T grande, o termo −TΔS° precisa vencer um ΔH° positivo: ΔH° > 0 e ΔS° > 0. ΔH° < 0 com ΔS° < 0 é espontânea só a baixas temperaturas; ΔH° < 0 com ΔS° > 0 é sempre espontânea.",
-    "origem": "2(b)"
+    "origem": "2(b)",
+    "passo": "qui-geral2-2"
    },
    {
     "q": "O equilíbrio de uma reação se desloca para os reagentes quando a temperatura sobe. Qual o sinal de ΔH°r?",
@@ -202,7 +215,8 @@
     ],
     "certa": 2,
     "explica": "Pela equação de van 't Hoff, ln(K₂/K₁) = −(ΔH°/R)(1/T₂ − 1/T₁), K só diminui com o aquecimento se ΔH° < 0. O aquecimento favorece o sentido endotérmico, aqui o inverso.",
-    "origem": "2(c)"
+    "origem": "2(c)",
+    "passo": "qui-geral2-4"
    },
    {
     "q": "Calcule ΔH° de CO(g) + ½ O₂(g) → CO₂(g), dados C(grafite) + ½ O₂(g) → CO(g), ΔH° = −110,54 kJ, e C(grafite) + O₂(g) → CO₂(g), ΔH° = −393,51 kJ.",
@@ -214,7 +228,8 @@
     ],
     "certa": 2,
     "explica": "Lei de Hess: inverta a primeira (+110,54 kJ) e some à segunda: −393,51 + 110,54 = −282,97 kJ. −504,05 kJ soma sem inverter; +282,97 kJ inverte a errada.",
-    "origem": "3(a)"
+    "origem": "3(a)",
+    "passo": "qui-geral2-1"
    },
    {
     "q": "Para o CO(g), ΔHf° = −110,54 kJ/mol e ΔGf° = −137,16 kJ/mol. Em condições-padrão, o CO é estável em relação à decomposição em seus elementos?",
@@ -226,7 +241,8 @@
     ],
     "certa": 2,
     "explica": "A estabilidade termodinâmica é decidida por ΔG. A decomposição é o inverso da formação e tem ΔG° = +137,16 kJ/mol, então não é espontânea. ΔHf° < 0 quer dizer que a formação libera calor, não a decomposição.",
-    "origem": "3(b)"
+    "origem": "3(b)",
+    "passo": "qui-geral2-2"
    },
    {
     "q": "50,00 mL de CH₃COOH 0,1000 mol/L (Ka = 1,8 × 10⁻⁵) são titulados com NaOH 0,1000 mol/L a 25 °C. Qual o pH depois de adicionar 20,00 mL de NaOH?",
@@ -238,7 +254,8 @@
     ],
     "certa": 0,
     "explica": "Havia 5,000 mmol de ácido; 2,000 mmol de OH⁻ deixam 3,000 mmol de HA e 2,000 mmol de A⁻. Henderson-Hasselbalch: pH = 4,74 + log(2,000/3,000) = 4,57. 4,92 inverte a razão; 4,74 é o ponto de meia equivalência; 2,87 é o pH do ácido antes da titulação.",
-    "origem": "6(a)"
+    "origem": "6(a)",
+    "passo": "qui-geral2-6"
    },
    {
     "q": "Na mesma titulação, qual o pH no ponto de meia equivalência?",
@@ -250,7 +267,8 @@
     ],
     "certa": 2,
     "explica": "Na meia equivalência [HA] = [A⁻] e pH = pKa = −log(1,8 × 10⁻⁵) = 4,74.",
-    "origem": "6(b)"
+    "origem": "6(b)",
+    "passo": "qui-geral2-6"
    },
    {
     "q": "Na mesma titulação, qual o pH no ponto de equivalência?",
@@ -262,7 +280,8 @@
     ],
     "certa": 0,
     "explica": "São 50,00 mL de NaOH; os 5,000 mmol de acetato ficam em 100,00 mL, 0,05000 mol/L. Kb = Kw/Ka = 5,6 × 10⁻¹⁰ e [OH⁻] = √(Kb × 0,05000) = 5,3 × 10⁻⁶, pOH = 5,28 e pH = 8,72. 8,87 esquece a diluição; 7,00 trata o sal como neutro; 5,28 é o pOH.",
-    "origem": "6(c),(d)"
+    "origem": "6(c),(d)",
+    "passo": "qui-geral2-6"
    }
   ]
  },
@@ -295,7 +314,8 @@
     ],
     "certa": 1,
     "explica": "Fe é [Ar] 4s² 3d⁶; Fe³⁺ perde os dois 4s e um 3d, ficando d⁵. Em campo fraco, spin alto, t₂g³e_g² com 5 desemparelhados. Em campo forte, spin baixo, t₂g⁵ com 1 desemparelhado. d⁶ é o Fe²⁺.",
-    "origem": "1(a),(c)"
+    "origem": "1(a),(c)",
+    "passo": "qui-inorganica2-2"
    },
    {
     "q": "Sem contar a energia de emparelhamento, qual a energia de estabilização do campo cristalino (EECC) do Fe³⁺ octaédrico em spin alto e em spin baixo?",
@@ -307,7 +327,8 @@
     ],
     "certa": 2,
     "explica": "Cada elétron t₂g vale −0,4Δo e cada e_g +0,6Δo. Spin alto t₂g³e_g²: 3(−0,4) + 2(0,6) = 0. Spin baixo t₂g⁵: 5(−0,4) = −2,0Δo. −2,4Δo é o d⁶ de spin baixo.",
-    "origem": "1(d),(e)"
+    "origem": "1(d),(e)",
+    "passo": "qui-inorganica2-2"
    },
    {
     "q": "Um complexo de Fe³⁺ absorve mais intensamente em 700 nm. Qual o Δo em kJ/mol? (h = 6,626 × 10⁻³⁴ J·s; c = 2,998 × 10⁸ m/s; N_A = 6,022 × 10²³ mol⁻¹)",
@@ -319,7 +340,8 @@
     ],
     "certa": 3,
     "explica": "Por íon, Δo = hc/λ = 2,84 × 10⁻¹⁹ J. Por mol: × 6,022 × 10²³ = 1,71 × 10⁵ J/mol = 171 kJ/mol. 2,84 × 10⁻²² kJ/mol esquece N_A.",
-    "origem": "1(f)"
+    "origem": "1(f)",
+    "passo": "qui-inorganica2-2"
    },
    {
     "q": "Num complexo linear, dois ligantes aniônicos ficam sobre o eixo z. Qual orbital sobe mais em energia, d_z² ou d_yz?",
@@ -331,7 +353,8 @@
     ],
     "certa": 1,
     "explica": "Os lobos do d_z² ficam sobre o eixo z, exatamente onde estão os ligantes, e sofrem a maior repulsão. Os lobos do d_yz ficam a 45° dos eixos e evitam os ligantes.",
-    "origem": "2(b)"
+    "origem": "2(b)",
+    "passo": "qui-inorganica2-2"
    },
    {
     "q": "Para O₂(g) + 2 NO(g) → 2 NO₂(g): no experimento 1, [O₂]₀ = 1,10 × 10⁻² e [NO]₀ = 1,30 × 10⁻² mol/L dão velocidade inicial 3,21 × 10⁻³ mol·L⁻¹·s⁻¹. Dobrando só [O₂], a velocidade vai a 6,40 × 10⁻³; dobrando só [NO], vai a 12,8 × 10⁻³. Qual a lei de velocidade e o valor de k?",
@@ -343,7 +366,8 @@
     ],
     "certa": 1,
     "explica": "Dobrar [O₂] dobra a velocidade: ordem 1. Dobrar [NO] a quadruplica: ordem 2. Ordem global 3, então k tem unidade L²·mol⁻²·s⁻¹. k = 3,21 × 10⁻³/(1,10 × 10⁻² × (1,30 × 10⁻²)²) ≈ 1,73 × 10³. 22,4 sai de tratar NO como ordem 1; a lei [O₂]²[NO] inverte as ordens.",
-    "origem": "3"
+    "origem": "3",
+    "passo": "qui-geral2-9"
    },
    {
     "q": "Uma fonte de estrôncio-90 tem atividade 3,0 × 10¹⁴ Bq e meia-vida de 28,1 anos. Qual a atividade depois de 75,0 anos?",
@@ -355,7 +379,8 @@
     ],
     "certa": 3,
     "explica": "A = A₀(½)^(t/t½) = 3,0 × 10¹⁴ × (½)^(75,0/28,1) = 3,0 × 10¹⁴ × 0,157 = 4,7 × 10¹³ Bq. 2,1 × 10¹³ usa e^(−t/t½), sem o ln 2; 7,5 × 10¹³ arredonda para duas meias-vidas; 1,12 × 10¹⁴ divide pelo número de meias-vidas.",
-    "origem": "4"
+    "origem": "4",
+    "passo": "qui-geral2-9"
    },
    {
     "q": "Com os potenciais-padrão de redução Au⁺/Au +1,69 V; Cl₂/Cl⁻ +1,36 V; H⁺/H₂ 0; Pb²⁺/Pb −0,13 V; Sn²⁺/Sn −0,15 V; Ni²⁺/Ni −0,26 V; Cd²⁺/Cd −0,40 V; Zn²⁺/Zn −0,76 V, quais são o oxidante mais forte e o redutor mais forte?",
@@ -367,7 +392,8 @@
     ],
     "certa": 1,
     "explica": "O oxidante mais forte é a espécie oxidada com o maior E°, Au⁺. O redutor mais forte é a espécie reduzida do par de menor E°, Zn(s). Au(s) e Zn²⁺ estão do lado errado das semirreações.",
-    "origem": "6(a),(b)"
+    "origem": "6(a),(b)",
+    "passo": "qui-geral2-8"
    },
    {
     "q": "Com a mesma tabela, entre Zn(s), Ni(s), Sn(s) e Au(s), quais reduzem Pb²⁺ mas não reduzem Cd²⁺?",
@@ -379,7 +405,8 @@
     ],
     "certa": 1,
     "explica": "Para reduzir Pb²⁺ (−0,13 V) o metal precisa de E° menor que −0,13 V; para não reduzir Cd²⁺, E° maior que −0,40 V. Sn (−0,15) e Ni (−0,26) cabem. Zn (−0,76) reduz os dois; Au não reduz nenhum.",
-    "origem": "6(c)"
+    "origem": "6(c)",
+    "passo": "qui-geral2-8"
    },
    {
     "q": "Uma pilha usa Pb²⁺ + 2e⁻ → Pb(s), E° = −0,13 V, e Cr³⁺ + e⁻ → Cr²⁺, E° = −0,42 V, a 25 °C, com [Pb²⁺] = 0,15 mol/L, [Cr²⁺] = 0,20 mol/L e [Cr³⁺] = 0,0030 mol/L. Qual a tensão inicial?",
@@ -391,7 +418,8 @@
     ],
     "certa": 0,
     "explica": "Pb²⁺ + 2 Cr²⁺ → Pb + 2 Cr³⁺, E° = −0,13 − (−0,42) = 0,29 V, n = 2. Q = [Cr³⁺]²/([Pb²⁺][Cr²⁺]²) = (0,0030)²/(0,15 × 0,20²) = 1,5 × 10⁻³. E = 0,29 − (0,0592/2) log Q = 0,37 V. 0,21 V troca o sinal do termo de Nernst; 0,457 V usa n = 1; 0,29 V é só E°.",
-    "origem": "7"
+    "origem": "7",
+    "passo": "qui-geral2-8"
    }
   ]
  },
@@ -513,7 +541,8 @@
     ],
     "certa": 3,
     "explica": "C: 0,6662 × 126,20/12,011 = 7,0; H: 0,1118 × 126,20/1,008 = 14,0; N: 0,2220 × 126,20/14,007 = 2,0. IDH = (2C + 2 + N − H)/2 = (14 + 2 + 2 − 14)/2 = 2. IDH 1 ignora o nitrogênio; IDH 3 o conta em dobro. C₆H₁₂N₃ tem a massa certa mas não fecha a análise elementar.",
-    "origem": "2(c),(d)"
+    "origem": "2(c),(d)",
+    "passo": "qui-espectroscopia-10"
    },
    {
     "q": "O mesmo composto (C₇H₁₄N₂) tem ¹³C em 140,3; 48,0 e 24,7 ppm; IV com banda forte em 2116 cm⁻¹, mais intensa que as de C–H, e nada mais entre 1500 e 4000 cm⁻¹; ¹H com um dubleto de 6H e um septeto de 1H (J = 6,9 Hz). Qual a estrutura?",
@@ -525,7 +554,8 @@
     ],
     "certa": 0,
     "explica": "Dubleto de 6H com septeto de 1H é um isopropila; as integrais pedem dois isopropilas iguais. Os três sinais de ¹³C são o C central N=C=N (140,3), o CH (48,0) e os CH₃ (24,7). A banda forte em 2116 cm⁻¹ é o estiramento do cumuleno N=C=N, e as duas ligações C=N dão o IDH 2. O n-propila daria quatro carbonos e tripletos; a combinação isobutila e etila não é simétrica; a nitrila mostraria N–H perto de 3300 cm⁻¹.",
-    "origem": "2(a),(b),(e)"
+    "origem": "2(a),(b),(e)",
+    "passo": "qui-espectroscopia-10"
    },
    {
     "q": "Um composto tem M = 107 g/mol. O ¹H mostra um singleto de 6H e, na região aromática, um dubleto de 2H e um tripleto de 1H (J = 7,9 Hz). Qual a estrutura?",
@@ -549,7 +579,8 @@
     ],
     "certa": 1,
     "explica": "IDH = (2C + 2 + N − H)/2 = (14 + 2 + 1 − 9)/2 = 4: o anel e as três ligações π da piridina.",
-    "origem": "3(b)"
+    "origem": "3(b)",
+    "passo": "qui-espectroscopia-10"
    },
    {
     "q": "Um hidrocarboneto X (M = 112) tem IV em 2145 cm⁻¹, além de C–H e da região de impressão digital; ¹³C em 77,8; 70,1 e 30,2 ppm; ¹H com um único singleto em 2,45 ppm. Com excesso de n-BuLi e depois de CH₃I, X dá Y, com M = 168 e quatro sinais de ¹³C. Qual é X?",
@@ -561,7 +592,8 @@
     ],
     "certa": 3,
     "explica": "112 com só C e H e IV de alcino aponta para C₉H₄, IDH 8: quatro triplas. Um só tipo de H e três carbonos (dois de alcino, 77,8 e 70,1, e um quaternário sp³, 30,2) pedem quatro etinilas num carbono central. Y = C(C≡C–CH₃)₄: 112 + 4 × 14 = 168, quatro tipos de C. O tetra-ino linear tem CH₂ e ≡CH, dois sinais de ¹H; o ciclo-octano não tem banda de alcino; o tetravinilmetano tem M = 120.",
-    "origem": "4"
+    "origem": "4",
+    "passo": "qui-espectroscopia-10"
    },
    {
     "q": "O cubano, C₈H₈, tem IDH 5, mas o cubo tem seis faces. Por quê?",
@@ -573,7 +605,8 @@
     ],
     "certa": 3,
     "explica": "O IDH conta quantas hidrogenações levam ao composto saturado e acíclico. No cubano, cinco aberturas de anel bastam; a sexta face não é um anel independente, é o contorno formado pelas outras cinco. Em grafos, o número de ciclos independentes é arestas − vértices + 1.",
-    "origem": "5"
+    "origem": "5",
+    "passo": "qui-espectroscopia-10"
    }
   ]
  },
@@ -604,7 +637,8 @@
     ],
     "certa": 2,
     "explica": "O potencial é simétrico, então ψ₁ é par e ψ₂ é ímpar. O estado fundamental não tem nós: ψ₁(0) ≠ 0 e, sendo par, tem derivada nula em 0. ψ₂ é ímpar, tem nó em 0 e derivada não nula ali. A barreira reduz ψ₁ no centro, mas não a zera.",
-    "origem": "I(B),(C)"
+    "origem": "I(B),(C)",
+    "passo": "qui-quantica-1"
    },
    {
     "q": "Nesse poço, E₁ fica abaixo de V₀. Qual a forma de ψ₁ dentro da barreira, |x| < a/4?",
@@ -616,7 +650,8 @@
     ],
     "certa": 0,
     "explica": "Com E < V₀ a solução na barreira é real exponencial, e^(±kx). Ser par em x exige a combinação simétrica, cosh kx; é a alternativa que o gabarito oficial marca como fora da lista dada. e^(−k|x|) tem um bico em x = 0; cos kx e e^(ikx) + e^(−ikx), que é 2 cos kx, valem para E > V₀.",
-    "origem": "I(D)"
+    "origem": "I(D)",
+    "passo": "qui-quantica-1"
    },
    {
     "q": "Comparados com os níveis sem barreira, E₁⁽⁰⁾ = h²/(8ma²) e E₂⁽⁰⁾ = 4h²/(8ma²), qual nível a barreira empurra mais para cima?",
@@ -628,7 +663,8 @@
     ],
     "certa": 2,
     "explica": "O deslocamento de primeira ordem é ⟨ψ|V|ψ⟩, maior para quem tem mais probabilidade na barreira. ψ₂ tem nó em x = 0 e sente menos a barreira. Resolvendo numericamente, E₁ ≈ 6,7 e E₂ ≈ 7,3, em unidades de h²/(8ma²): subidas de cerca de 5,7 e 3,3. A barreira nunca baixa níveis, porque V só aumenta.",
-    "origem": "I(E),(F)"
+    "origem": "I(E),(F)",
+    "passo": "qui-quantica-1"
    },
    {
     "q": "Num poço infinito de largura a, ψ = (1/3)^(1/2)ψ₁ + (2/3)^(1/2)ψ₂. Que resultados uma única medida de energia pode dar, e qual a média de muitas medidas em sistemas idênticos?",
@@ -640,7 +676,8 @@
     ],
     "certa": 3,
     "explica": "Uma medida só pode dar autovalores presentes na superposição: E₁ ou E₂. A média é (1/3)·1 + (2/3)·4 = 3, em unidades de h²/(8ma²). 2,5 é a média simples de 1 e 4, sem os pesos.",
-    "origem": "II(A),(B)"
+    "origem": "II(A),(B)",
+    "passo": "qui-quantica-2"
    },
    {
     "q": "Pela quantização semiclássica, o número de níveis abaixo de E é n = (2/h)∫p(x) dx, com p = [2m(E − V)]^(1/2). O poço V₁ tem profundidade |V₀| e largura a; o V₂ tem profundidade 2|V₀| e largura a/2. Qual a relação entre os números de níveis ligados?",
@@ -652,7 +689,8 @@
     ],
     "certa": 3,
     "explica": "Com E = 0: n(V₁) = (2/h)(2m|V₀|)^(1/2)·a e n(V₂) = (2/h)(4m|V₀|)^(1/2)·a/2 = (2/h)(m|V₀|)^(1/2)·a. A razão é √2. O número de níveis cresce linearmente com a largura e só com a raiz da profundidade, então a largura pesa mais, embora largura × profundidade seja igual.",
-    "origem": "III"
+    "origem": "III",
+    "passo": "qui-quantica-1"
    },
    {
     "q": "Para o oscilador harmônico, ∫ψᵥ* â†â†â†â† â â â ψᵥ′ dx (quatro â† e três â) só é não nulo se:",
@@ -664,7 +702,8 @@
     ],
     "certa": 0,
     "explica": "Cada â† sobe um nível e cada â desce um. O operador sobe 4 − 3 = 1 nível, então ψᵥ′ vira um múltiplo de ψᵥ′₊₁ e a integral só sobrevive com v = v′ + 1.",
-    "origem": "IV(A)"
+    "origem": "IV(A)",
+    "passo": "qui-quantica-3"
    },
    {
     "q": "Com N̂ = â†â e [â, â†] = 1, quanto vale [N̂, â]?",
@@ -676,7 +715,8 @@
     ],
     "certa": 1,
     "explica": "[N̂, â] = â†ââ − ââ†â = (â†â − ââ†)â = [â†, â]â = −â. Por isso â abaixa o autovalor de N̂ em 1.",
-    "origem": "IV(D)"
+    "origem": "IV(D)",
+    "passo": "qui-quantica-2"
    },
    {
     "q": "No estado estacionário ψᵥ do oscilador, com x̂ = (ħ/2μω)^(1/2)(â† + â), quanto vale σₓ?",
@@ -688,7 +728,8 @@
     ],
     "certa": 3,
     "explica": "x̂² = (ħ/2μω)(â†² + â² + 2N̂ + 1). Em ψᵥ, â†² e â² não contribuem, então ⟨x²⟩ = (ħ/2μω)(2v + 1), e ⟨x⟩ = 0. σₓ = (ħ/2μω)^(1/2)(2v + 1)^(1/2). (ħ/2μω)^(1/2) sozinho só vale para v = 0; ⟨x⟩ = 0 não implica σₓ = 0.",
-    "origem": "V(C)"
+    "origem": "V(C)",
+    "passo": "qui-quantica-3"
    }
   ]
  },

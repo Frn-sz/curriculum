@@ -26,7 +26,8 @@
      "67"
     ],
     "certa": 0,
-    "explica": "Por linearidade, some as esperanças. V/F: 36·½ = 18. Indução: Ana dá em média 15·3/5 = 9 e Bruno 15/2 = 7,5, logo ⅓·9 + ⅔·7,5 = 8. Questão grande: os dados são independentes, então E[R₁R₂] = E[R₁]·E[R₂] = 4·4 = 16 e a média é 49 − 16 = 33. Total 18 + 8 + 33 = 59. 67 vem de somar 4 + 4 em vez de multiplicar. 62,75 usa a média 3,5 de um dado de 6 faces. 59,25 faz a média simples dos dois corretores e ignora os pesos ⅓ e ⅔."
+    "explica": "Por linearidade, some as esperanças. V/F: 36·½ = 18. Indução: Ana dá em média 15·3/5 = 9 e Bruno 15/2 = 7,5, logo ⅓·9 + ⅔·7,5 = 8. Questão grande: os dados são independentes, então E[R₁R₂] = E[R₁]·E[R₂] = 4·4 = 16 e a média é 49 − 16 = 33. Total 18 + 8 + 33 = 59. 67 vem de somar 4 + 4 em vez de multiplicar. 62,75 usa a média 3,5 de um dado de 6 faces. 59,25 faz a média simples dos dois corretores e ignora os pesos ⅓ e ⅔.",
+    "passo": "cc-discreta-8"
    },
    {
     "origem": "1(b)",
@@ -38,7 +39,8 @@
      "9"
     ],
     "certa": 3,
-    "explica": "A nota é soma de 36 variáveis de Bernoulli(½) independentes, e variâncias de independentes se somam: 36·½·½ = 9. 18 é a média, não a variância. 3 é o desvio padrão. 324 trata a nota como 36 vezes uma única moeda, Var(36X) = 36²·¼, o que só valeria se todos os pontos fossem a mesma moeda."
+    "explica": "A nota é soma de 36 variáveis de Bernoulli(½) independentes, e variâncias de independentes se somam: 36·½·½ = 9. 18 é a média, não a variância. 3 é o desvio padrão. 324 trata a nota como 36 vezes uma única moeda, Var(36X) = 36²·¼, o que só valeria se todos os pontos fossem a mesma moeda.",
+    "passo": "cc-discreta-8"
    },
    {
     "origem": "1(e)",
@@ -50,7 +52,8 @@
      "1/36"
     ],
     "certa": 1,
-    "explica": "A média é 18 e a variância 9. Nota ≥ 24 implica |C − 18| ≥ 6, logo P ≤ Var/6² = 9/36 = 1/4. 3/4 é a cota de Markov, 18/24, mais fraca. 1/12 põe o desvio padrão 3 no lugar da variância. 1/36 esquece a variância no numerador."
+    "explica": "A média é 18 e a variância 9. Nota ≥ 24 implica |C − 18| ≥ 6, logo P ≤ Var/6² = 9/36 = 1/4. 3/4 é a cota de Markov, 18/24, mais fraca. 1/12 põe o desvio padrão 3 no lugar da variância. 1/36 esquece a variância no numerador.",
+    "passo": "cc-discreta-8"
    },
    {
     "origem": "2(a)",
@@ -62,7 +65,8 @@
      "0,25"
     ],
     "certa": 3,
-    "explica": "Pela regra de Bayes, P(gosta | bem) = P(bem | gosta)·P(gosta)/P(bem) = (½·⅓)/(⅔) = 1/4. 0,5 = 1/2 é a condicional invertida, P(bem | gosta). 0,333 = 1/3 é a probabilidade a priori de gostar. 0,111 = 1/9 multiplica 1/6 por P(bem) em vez de dividir."
+    "explica": "Pela regra de Bayes, P(gosta | bem) = P(bem | gosta)·P(gosta)/P(bem) = (½·⅓)/(⅔) = 1/4. 0,5 = 1/2 é a condicional invertida, P(bem | gosta). 0,333 = 1/3 é a probabilidade a priori de gostar. 0,111 = 1/9 multiplica 1/6 por P(bem) em vez de dividir.",
+    "passo": "cc-discreta-8"
    },
    {
     "origem": "2(b)",
@@ -74,7 +78,8 @@
      "10,25"
     ],
     "certa": 3,
-    "explica": "Pela esperança total sobre três casos (pastoreia bem; não pastoreia bem e gosta; não pastoreia bem e não gosta): 7 = E[W | bem]·⅔ + 1·P(não bem e gosta) + 0. P(não bem e gosta) = (1 − ½)·⅓ = 1/6. Então E[W | bem] = (7 − 1/6)·3/2 = 41/4. 10,5 (21/2) esquece a parcela 1/6. 6,83 (41/6) esquece de dividir por P(bem) = ⅔. 7,00 é a média de todos os cães."
+    "explica": "Pela esperança total sobre três casos (pastoreia bem; não pastoreia bem e gosta; não pastoreia bem e não gosta): 7 = E[W | bem]·⅔ + 1·P(não bem e gosta) + 0. P(não bem e gosta) = (1 − ½)·⅓ = 1/6. Então E[W | bem] = (7 − 1/6)·3/2 = 41/4. 10,5 (21/2) esquece a parcela 1/6. 6,83 (41/6) esquece de dividir por P(bem) = ⅔. 7,00 é a média de todos os cães.",
+    "passo": "cc-discreta-8"
    },
    {
     "origem": "5(a)",
@@ -86,7 +91,8 @@
      "n/(2n − 3)"
     ],
     "certa": 3,
-    "explica": "O grafo fica conexo exatamente quando os dois vértices estão em ciclos diferentes: n·n pares. Pares não adjacentes: C(2n, 2) − 2n = 2n² − 3n. Probabilidade n²/(2n² − 3n) = n/(2n − 3). n/(2n − 1) esquece de tirar os 2n pares que já são arestas. n²/(4n² − 6n) conta pares ordenados só no denominador. 1/2 supõe, sem contar, que metade dos pares cruza."
+    "explica": "O grafo fica conexo exatamente quando os dois vértices estão em ciclos diferentes: n·n pares. Pares não adjacentes: C(2n, 2) − 2n = 2n² − 3n. Probabilidade n²/(2n² − 3n) = n/(2n − 3). n/(2n − 1) esquece de tirar os 2n pares que já são arestas. n²/(4n² − 6n) conta pares ordenados só no denominador. 1/2 supõe, sem contar, que metade dos pares cruza.",
+    "passo": "cc-discreta-8"
    },
    {
     "origem": "6",
@@ -98,7 +104,8 @@
      "e^(−60)"
     ],
     "certa": 2,
-    "explica": "E[T] = 30. A cota de Chernoff do MCS diz P(T ≥ c·E[T]) ≤ e^(−β(c)·E[T]), com β(c) = c·ln c − c + 1. Com c = e, β(e) = e − e + 1 = 1, e a cota é e^(−30). 1/e é a cota de Markov, 30/(30e), fraca demais. e^(−30e) e e^(−60) erram o valor de β(c)."
+    "explica": "E[T] = 30. A cota de Chernoff do MCS diz P(T ≥ c·E[T]) ≤ e^(−β(c)·E[T]), com β(c) = c·ln c − c + 1. Com c = e, β(e) = e − e + 1 = 1, e a cota é e^(−30). 1/e é a cota de Markov, 30/(30e), fraca demais. e^(−30e) e e^(−60) erram o valor de β(c).",
+    "passo": "cc-discreta-8"
    },
    {
     "origem": "7(d)",
@@ -110,7 +117,8 @@
      "2ⁿ⁻¹"
     ],
     "certa": 2,
-    "explica": "Um B nasce de um A ou de um C, então Bₙ = Aₙ₋₁ + Cₙ₋₁ = Tₙ₋₁ − Bₙ₋₁, onde Tₙ = 2ⁿ é a população total, que dobra todo ano. Isso dá Bₙ + Bₙ₋₁ = 2ⁿ⁻¹. Solução particular 2ⁿ/3, homogênea k·(−1)ⁿ; B₀ = 0 dá k = −1/3. Confere: B₁ = 1, B₂ = 1, B₃ = 3. (2ⁿ + (−1)ⁿ)/3 erra o sinal e dá B₀ = 2/3. 2ⁿ⁻¹ dá B₂ = 2. (2ⁿ⁺¹ − 2·(−1)ⁿ)/3 vem de usar Bₙ + Bₙ₋₁ = 2ⁿ em vez de 2ⁿ⁻¹, e dá B₁ = 2."
+    "explica": "Um B nasce de um A ou de um C, então Bₙ = Aₙ₋₁ + Cₙ₋₁ = Tₙ₋₁ − Bₙ₋₁, onde Tₙ = 2ⁿ é a população total, que dobra todo ano. Isso dá Bₙ + Bₙ₋₁ = 2ⁿ⁻¹. Solução particular 2ⁿ/3, homogênea k·(−1)ⁿ; B₀ = 0 dá k = −1/3. Confere: B₁ = 1, B₂ = 1, B₃ = 3. (2ⁿ + (−1)ⁿ)/3 erra o sinal e dá B₀ = 2/3. 2ⁿ⁻¹ dá B₂ = 2. (2ⁿ⁺¹ − 2·(−1)ⁿ)/3 vem de usar Bₙ + Bₙ₋₁ = 2ⁿ em vez de 2ⁿ⁻¹, e dá B₁ = 2.",
+    "passo": "cc-discreta-4"
    },
    {
     "origem": "8",
@@ -122,7 +130,8 @@
      "f não é O(g) nem Ω(g)"
     ],
     "certa": 2,
-    "explica": "f = o(g) implica f = O(g), então a primeira é impossível. As outras existem. f(n) = n² para n par e 1 para n ímpar, com g(n) = n², é O(g) sem ser Ω(g) nem o(g). Se f vale n² nos ímpares e 1 nos pares, e g faz o contrário, f não é O(g) nem Ω(g). f = n² e g = n dá Ω, ω e não O."
+    "explica": "f = o(g) implica f = O(g), então a primeira é impossível. As outras existem. f(n) = n² para n par e 1 para n ímpar, com g(n) = n², é O(g) sem ser Ω(g) nem o(g). Se f vale n² nos ímpares e 1 nos pares, e g faz o contrário, f não é O(g) nem Ω(g). f = n² e g = n dá Ω, ω e não O.",
+    "passo": "cc-discreta-4"
    },
    {
     "origem": "10",
@@ -134,7 +143,8 @@
      "Cada giro troca 10 pares, um número par: a paridade das inversões não muda, começa ímpar e o alvo tem 0"
     ],
     "certa": 3,
-    "explica": "Deslizar o disco não muda a ordem das peças. Girar inverte 5 peças: cada um dos C(5, 2) = 10 pares entre elas troca de ordem, então se x desses pares estavam invertidos passam a ser 10 − x, com a mesma paridade de x. O número de inversões fica sempre ímpar, e o estado final tem 0. A solução oficial fala em seis pares, número da versão de 4 peças; com 5 peças são 10, e o argumento vale do mesmo jeito porque 10 também é par. Deslizar não muda as inversões, o giro pode mudar o número em mais de 1, e o disco desliza, então a peça do meio muda."
+    "explica": "Deslizar o disco não muda a ordem das peças. Girar inverte 5 peças: cada um dos C(5, 2) = 10 pares entre elas troca de ordem, então se x desses pares estavam invertidos passam a ser 10 − x, com a mesma paridade de x. O número de inversões fica sempre ímpar, e o estado final tem 0. A solução oficial fala em seis pares, número da versão de 4 peças; com 5 peças são 10, e o argumento vale do mesmo jeito porque 10 também é par. Deslizar não muda as inversões, o giro pode mudar o número em mais de 1, e o disco desliza, então a peça do meio muda.",
+    "passo": "cc-discreta-3"
    }
   ]
  },
@@ -165,7 +175,8 @@
      "Pior caso O(n + k), esperado O(n + k)"
     ],
     "certa": 0,
-    "explica": "Cada operação na tabela de dispersão custa O(1) esperado, mas O(n) no pior caso, quando todas as chaves colidem. São O(n) operações: O(n) esperado e O(n²) no pior caso. O valor de k não entra, porque nada é alocado em função dele. A solução oficial aponta como erro comum chamar isso de tempo amortizado."
+    "explica": "Cada operação na tabela de dispersão custa O(1) esperado, mas O(n) no pior caso, quando todas as chaves colidem. São O(n) operações: O(n) esperado e O(n²) no pior caso. O valor de k não entra, porque nada é alocado em função dele. A solução oficial aponta como erro comum chamar isso de tempo amortizado.",
+    "passo": "cc-algoritmos-4"
    },
    {
     "origem": "2(b)",
@@ -177,7 +188,8 @@
      "Pior caso e esperado O(n + k)"
     ],
     "certa": 3,
-    "explica": "Criar o vetor custa O(k) e a passada sobre X custa O(n), sem nada aleatório: O(n + k) no pior caso e na média. Dizer O(n) ignora a inicialização, que domina quando k é muito maior que n. Não há colisões nem laço aninhado, então O(n²) e O(n·k) não têm de onde vir."
+    "explica": "Criar o vetor custa O(k) e a passada sobre X custa O(n), sem nada aleatório: O(n + k) no pior caso e na média. Dizer O(n) ignora a inicialização, que domina quando k é muito maior que n. Não há colisões nem laço aninhado, então O(n²) e O(n·k) não têm de onde vir.",
+    "passo": "cc-algoritmos-4"
    },
    {
     "origem": "3(b)",
@@ -189,7 +201,8 @@
      "Qualquer posição de B a J"
     ],
     "certa": 1,
-    "explica": "Num heap de mínimo cada ancestral tem chave menor. O terceiro menor tem no máximo 2 itens menores, então tem no máximo 2 ancestrais e fica nos níveis 1 ou 2: índices 1 a 6, de B a G. Pode estar no nível 2 se a cadeia raiz, filho, neto for crescente. A solução oficial aponta como erro comum achar que ele tem de estar em B ou C."
+    "explica": "Num heap de mínimo cada ancestral tem chave menor. O terceiro menor tem no máximo 2 itens menores, então tem no máximo 2 ancestrais e fica nos níveis 1 ou 2: índices 1 a 6, de B a G. Pode estar no nível 2 se a cadeia raiz, filho, neto for crescente. A solução oficial aponta como erro comum achar que ele tem de estar em B ou C.",
+    "passo": "cc-algoritmos-3"
    },
    {
     "origem": "3(c)",
@@ -201,7 +214,8 @@
      "E, F, G, H, I ou J"
     ],
     "certa": 0,
-    "explica": "Um nó com filho tem chave menor que a do filho, então o máximo é uma folha. Com 10 itens, as folhas são os índices 5 a 9, de F a J. E (índice 4) tem J como filho, então não é folha. Restringir ao último nível é o erro comum citado na solução: qualquer folha serve."
+    "explica": "Um nó com filho tem chave menor que a do filho, então o máximo é uma folha. Com 10 itens, as folhas são os índices 5 a 9, de F a J. E (índice 4) tem J como filho, então não é folha. Restringir ao último nível é o erro comum citado na solução: qualquer folha serve.",
+    "passo": "cc-algoritmos-3"
    },
    {
     "origem": "4(a)",
@@ -213,7 +227,8 @@
      "[85, 63, 38, 23, 17, 11, 13, 93]"
     ],
     "certa": 1,
-    "explica": "Troca-se a raiz com a última folha (17), remove-se o 93 e desce-se o 17, sempre trocando com o maior filho: 17 troca com 85 (filhos 85 e 38), depois com 63 (filhos 23 e 63). Resultado [85, 63, 38, 23, 17, 11, 13]. Trocar com o menor filho dá [85, 23, 38, 17, 63, 11, 13], que nem é heap (23 < 63). Deslocar o vetor para a esquerda confunde a ordem do heap com a ordem do vetor. Deixar o 93 no fim do vetor, como faz o heap sort, não o remove do heap."
+    "explica": "Troca-se a raiz com a última folha (17), remove-se o 93 e desce-se o 17, sempre trocando com o maior filho: 17 troca com 85 (filhos 85 e 38), depois com 63 (filhos 23 e 63). Resultado [85, 63, 38, 23, 17, 11, 13]. Trocar com o menor filho dá [85, 23, 38, 17, 63, 11, 13], que nem é heap (23 < 63). Deslocar o vetor para a esquerda confunde a ordem do heap com a ordem do vetor. Deixar o 93 no fim do vetor, como faz o heap sort, não o remove do heap.",
+    "passo": "cc-algoritmos-3"
    },
    {
     "origem": "5(a)",
@@ -225,7 +240,8 @@
      "Ordenação por contagem (ou radix), O(n) no pior caso"
     ],
     "certa": 3,
-    "explica": "As chaves são inteiros de 0 a n − 1, então a ordenação por contagem leva O(n). Calcular as chaves já custa Ω(n), logo é ótimo. O limite Ω(n log n) vale só para ordenação por comparação."
+    "explica": "As chaves são inteiros de 0 a n − 1, então a ordenação por contagem leva O(n). Calcular as chaves já custa Ω(n), logo é ótimo. O limite Ω(n log n) vale só para ordenação por comparação.",
+    "passo": "cc-algoritmos-3"
    },
    {
     "origem": "5(b)",
@@ -237,7 +253,8 @@
      "O(n), com radix sort, comparando os pesos dígito a dígito na balança"
     ],
     "certa": 2,
-    "explica": "Cada pesagem tem 3 resultados possíveis, então é uma comparação e a árvore de decisão dá Ω(n log n). Merge sort usando a balança para comparar atinge O(n log n). Não há chaves inteiras para contagem ou radix, e não é preciso comparar todos os pares."
+    "explica": "Cada pesagem tem 3 resultados possíveis, então é uma comparação e a árvore de decisão dá Ω(n log n). Merge sort usando a balança para comparar atinge O(n log n). Não há chaves inteiras para contagem ou radix, e não é preciso comparar todos os pares.",
+    "passo": "cc-algoritmos-3"
    },
    {
     "origem": "5(c)",
@@ -249,7 +266,8 @@
      "O(n), com ordenação por contagem da coragem"
     ],
     "certa": 1,
-    "explica": "Cada consulta escolhe o máximo de um conjunto inteiro em O(1), então n consultas ordenam em O(n). O limite Ω(n log n) vale para comparações de pares com número constante de resultados; esta consulta tem até n resultados. A solução oficial cita o argumento do limite inferior como erro comum. Não há valor numérico para contar."
+    "explica": "Cada consulta escolhe o máximo de um conjunto inteiro em O(1), então n consultas ordenam em O(n). O limite Ω(n log n) vale para comparações de pares com número constante de resultados; esta consulta tem até n resultados. A solução oficial cita o argumento do limite inferior como erro comum. Não há valor numérico para contar.",
+    "passo": "cc-algoritmos-3"
    },
    {
     "origem": "5(d)",
@@ -261,7 +279,8 @@
      "Radix sort em O(n): o número é inteiro e O(n³)"
     ],
     "certa": 3,
-    "explica": "Na geração i há até 2ⁱ ancestrais, e a soma até 3⌈log n⌉ + 4 fica abaixo de 2^(3⌈log n⌉+5) ≤ 2^(3 log n + 8) = 256·n³. Chaves inteiras até O(n³) se ordenam com radix sort em base n, em 3 dígitos, O(n). As duas opções de contagem são os erros comuns listados na solução: contar gerações em vez de ancestrais, e achar que 2^(3⌈log n⌉+4) é O(n)."
+    "explica": "Na geração i há até 2ⁱ ancestrais, e a soma até 3⌈log n⌉ + 4 fica abaixo de 2^(3⌈log n⌉+5) ≤ 2^(3 log n + 8) = 256·n³. Chaves inteiras até O(n³) se ordenam com radix sort em base n, em 3 dígitos, O(n). As duas opções de contagem são os erros comuns listados na solução: contar gerações em vez de ancestrais, e achar que 2^(3⌈log n⌉+4) é O(n).",
+    "passo": "cc-algoritmos-3"
    },
    {
     "origem": "6",
@@ -273,7 +292,8 @@
      "Ordenar as n² somas com radix sort e buscar −c: O(n²) no pior caso"
     ],
     "certa": 0,
-    "explica": "São n² inserções e n buscas na tabela, O(n²) esperado. Radix sort não serve porque os inteiros não têm limite, e a solução oficial cita isso como erro comum. Testar todos os trios custa Θ(n³). A busca binária para cada par custa O(n² log n). A solução também dá uma versão O(n²) no pior caso: ordenar A e B e, para cada c, varrer os dois com dois ponteiros."
+    "explica": "São n² inserções e n buscas na tabela, O(n²) esperado. Radix sort não serve porque os inteiros não têm limite, e a solução oficial cita isso como erro comum. Testar todos os trios custa Θ(n³). A busca binária para cada par custa O(n² log n). A solução também dá uma versão O(n²) no pior caso: ordenar A e B e, para cada c, varrer os dois com dois ponteiros.",
+    "passo": "cc-algoritmos-4"
    },
    {
     "origem": "7",
@@ -285,7 +305,8 @@
      "Subir de v até a raiz, somando o tamanho da subárvore esquerda de cada um dos ancestrais"
     ],
     "certa": 2,
-    "explica": "Os nós antes de v são os da sua subárvore esquerda e, para cada ancestral do qual v está à direita, esse ancestral e a subárvore esquerda dele. Subir custa a altura, O(log n). Percorrer em ordem custa O(n). Uma árvore de sequência é ordenada por posição, não por chave. Somar a subárvore esquerda de todo ancestral conta também nós que vêm depois de v."
+    "explica": "Os nós antes de v são os da sua subárvore esquerda e, para cada ancestral do qual v está à direita, esse ancestral e a subárvore esquerda dele. Subir custa a altura, O(log n). Percorrer em ordem custa O(n). Uma árvore de sequência é ordenada por posição, não por chave. Somar a subárvore esquerda de todo ancestral conta também nós que vêm depois de v.",
+    "passo": "cc-algoritmos-4"
    }
   ]
  },
@@ -316,7 +337,8 @@
      "P1 (dado em 1028)"
     ],
     "certa": 0,
-    "explica": "Na cache direta a linha é o endereço da palavra módulo 8. 1024 é a palavra 256, linha 0, que só conflita com a instrução de inicialização (palavra 0), executada uma vez; o laço (palavras 1 a 3) e o dado acertam quase sempre. Em P1, 1028 é a palavra 257, linha 1, a mesma da instrução de carga: as duas se expulsam a cada iteração. P3 e P4 têm mais conflitos desse tipo."
+    "explica": "Na cache direta a linha é o endereço da palavra módulo 8. 1024 é a palavra 256, linha 0, que só conflita com a instrução de inicialização (palavra 0), executada uma vez; o laço (palavras 1 a 3) e o dado acertam quase sempre. Em P1, 1028 é a palavra 257, linha 1, a mesma da instrução de carga: as duas se expulsam a cada iteração. P3 e P4 têm mais conflitos desse tipo.",
+    "passo": "cc-memoria-2"
    },
    {
     "origem": "2(B)",
@@ -328,7 +350,8 @@
      "75%"
     ],
     "certa": 0,
-    "explica": "Por iteração há 4 acessos: buscar a instrução de carga (palavra 1), ler o dado 1028 (palavra 257), buscar o decremento e buscar o desvio. As palavras 1 e 257 caem na linha 1 e se expulsam, então as duas erram; o decremento e o desvio acertam. 2 acertos em 4, 50%."
+    "explica": "Por iteração há 4 acessos: buscar a instrução de carga (palavra 1), ler o dado 1028 (palavra 257), buscar o decremento e buscar o desvio. As palavras 1 e 257 caem na linha 1 e se expulsam, então as duas erram; o decremento e o desvio acertam. 2 acertos em 4, 50%.",
+    "passo": "cc-memoria-2"
    },
    {
     "origem": "2(C)",
@@ -340,7 +363,8 @@
      "As três empatam"
     ],
     "certa": 0,
-    "explica": "O laço toca 8 palavras distintas (5 instruções e 3 dados), que cabem exatamente nas 8 linhas da totalmente associativa: depois da primeira volta, tudo acerta. Em C1 as palavras 257, 258 e 259 disputam as linhas 1, 2 e 3 com as instruções. Em C2 o conjunto 1 recebe as palavras 1, 5 e 257, três palavras para duas vias, e com LRU elas se expulsam em ciclo."
+    "explica": "O laço toca 8 palavras distintas (5 instruções e 3 dados), que cabem exatamente nas 8 linhas da totalmente associativa: depois da primeira volta, tudo acerta. Em C1 as palavras 257, 258 e 259 disputam as linhas 1, 2 e 3 com as instruções. Em C2 o conjunto 1 recebe as palavras 1, 5 e 257, três palavras para duas vias, e com LRU elas se expulsam em ciclo.",
+    "passo": "cc-memoria-2"
    },
    {
     "origem": "2(D)",
@@ -352,7 +376,8 @@
      "C2"
     ],
     "certa": 0,
-    "explica": "O laço toca 10 palavras distintas em ciclo. Numa cache LRU totalmente associativa de 8 linhas, cada palavra é expulsa exatamente antes de ser usada de novo, então nada acerta. Na direta, algumas palavras (como a 6, na linha 6) não têm conflito e acertam. Esse é o caso clássico em que LRU totalmente associativa perde para a cache direta."
+    "explica": "O laço toca 10 palavras distintas em ciclo. Numa cache LRU totalmente associativa de 8 linhas, cada palavra é expulsa exatamente antes de ser usada de novo, então nada acerta. Na direta, algumas palavras (como a 6, na linha 6) não têm conflito e acertam. Esse é o caso clássico em que LRU totalmente associativa perde para a cache direta.",
+    "passo": "cc-memoria-2"
    },
    {
     "origem": "3(A)",
@@ -364,7 +389,8 @@
      "2¹⁶ entradas × 18 bits"
     ],
     "certa": 0,
-    "explica": "Há uma entrada por página virtual: 2³⁰/2¹⁴ = 2¹⁶. O número da página física tem 28 − 14 = 14 bits, mais os 2 bits de controle, 16 bits por entrada: 2²⁰ bits. 14 bits esquece residente e sujo. 2¹⁴ entradas conta páginas físicas em vez de virtuais. 18 bits usa o número da página virtual (16 bits), que é o índice e não precisa ser guardado."
+    "explica": "Há uma entrada por página virtual: 2³⁰/2¹⁴ = 2¹⁶. O número da página física tem 28 − 14 = 14 bits, mais os 2 bits de controle, 16 bits por entrada: 2²⁰ bits. 14 bits esquece residente e sujo. 2¹⁴ entradas conta páginas físicas em vez de virtuais. 18 bits usa o número da página virtual (16 bits), que é o índice e não precisa ser guardado.",
+    "passo": "cc-memoria-9"
    },
    {
     "origem": "3(B) e 3(C)",
@@ -376,7 +402,8 @@
      "5 ns, 45 ns e 9 ns"
     ],
     "certa": 1,
-    "explica": "Em série: acerto = tradução + cache = 10 ns; falta = tradução + cache + RAM = 50 ns. Média 0,9·10 + 0,1·50 = 14 ns. 5/45/9 são os números do projeto em que a MMU e a cache trabalham em paralelo. As outras esquecem de somar a MMU ou a consulta à cache na falta."
+    "explica": "Em série: acerto = tradução + cache = 10 ns; falta = tradução + cache + RAM = 50 ns. Média 0,9·10 + 0,1·50 = 14 ns. 5/45/9 são os números do projeto em que a MMU e a cache trabalham em paralelo. As outras esquecem de somar a MMU ou a consulta à cache na falta.",
+    "passo": "cc-memoria-9"
    },
    {
     "origem": "3(E)",
@@ -388,7 +415,8 @@
      "K = 16; 9 ns"
     ],
     "certa": 0,
-    "explica": "O deslocamento tem 14 bits; 2 deles escolhem o byte na palavra, sobram 12 para o índice, ou seja, no máximo 2¹² conjuntos. 2¹⁴ palavras em 2¹² conjuntos exige K = 4. Com tradução e cache em paralelo, acerto = 5 ns e falta = 5 + 40 = 45 ns; média 0,9·5 + 0,1·45 = 9 ns. K = 2 ainda precisa de 13 bits de índice. 14 ns é o tempo do projeto em série. K = 16 funciona, mas não é o mínimo."
+    "explica": "O deslocamento tem 14 bits; 2 deles escolhem o byte na palavra, sobram 12 para o índice, ou seja, no máximo 2¹² conjuntos. 2¹⁴ palavras em 2¹² conjuntos exige K = 4. Com tradução e cache em paralelo, acerto = 5 ns e falta = 5 + 40 = 45 ns; média 0,9·5 + 0,1·45 = 9 ns. K = 2 ainda precisa de 13 bits de índice. 14 ns é o tempo do projeto em série. K = 16 funciona, mas não é o mínimo.",
+    "passo": "cc-memoria-9"
    },
    {
     "origem": "3(D)",
@@ -400,7 +428,8 @@
      "Invalidar a cache, carregar o mapa e ler as páginas do disco"
     ],
     "certa": 2,
-    "explica": "A cache guarda endereços físicos, que continuam válidos para qualquer processo, então não precisa ser invalidada. O mapa de páginas define o espaço virtual e precisa ser trocado. As páginas do novo processo são trazidas sob demanda pelas faltas de página, não na troca de contexto."
+    "explica": "A cache guarda endereços físicos, que continuam válidos para qualquer processo, então não precisa ser invalidada. O mapa de páginas define o espaço virtual e precisa ser trocado. As páginas do novo processo são trazidas sob demanda pelas faltas de página, não na troca de contexto.",
+    "passo": "cc-memoria-9"
    },
    {
     "origem": "1(D)",
@@ -412,7 +441,8 @@
      "Reduz a taxa de acerto da cache de dados"
     ],
     "certa": 0,
-    "explica": "A TLB guarda traduções recentes de página virtual para física e evita consultar o mapa de páginas na maioria dos acessos. Ela não mexe na cache de dados nem nas interrupções, e o mapa completo continua na memória para as faltas da TLB."
+    "explica": "A TLB guarda traduções recentes de página virtual para física e evita consultar o mapa de páginas na maioria dos acessos. Ela não mexe na cache de dados nem nas interrupções, e o mapa completo continua na memória para as faltas da TLB.",
+    "passo": "cc-memoria-9"
    }
   ]
  },
@@ -444,7 +474,8 @@
      "Não: o pai sempre chega ao wait antes de o escalonador dar a vez ao filho"
     ],
     "certa": 0,
-    "explica": "Depois do fork pai e filho são processos prontos, e o escalonador escolhe qualquer um. Basta o filho rodar primeiro, mesmo com um único processador, para ele terminar antes do wait. fork não espera o filho."
+    "explica": "Depois do fork pai e filho são processos prontos, e o escalonador escolhe qualquer um. Basta o filho rodar primeiro, mesmo com um único processador, para ele terminar antes do wait. fork não espera o filho.",
+    "passo": "cc-so-1"
    },
    {
     "origem": "2",
@@ -456,7 +487,8 @@
      "Não garante: o pai fica bloqueado para sempre nesse caso"
     ],
     "certa": 2,
-    "explica": "Ao chamar exit, o processo vira zumbi: libera quase tudo, mas a entrada na tabela de processos fica até o pai chamar wait, que encontra o zumbi, recolhe o estado de saída e libera a entrada."
+    "explica": "Ao chamar exit, o processo vira zumbi: libera quase tudo, mas a entrada na tabela de processos fica até o pai chamar wait, que encontra o zumbi, recolhe o estado de saída e libera a entrada.",
+    "passo": "cc-so-1"
    },
    {
     "origem": "3",
@@ -468,7 +500,8 @@
      "Só em volta da alocação do nó, que não é segura entre threads"
     ],
     "certa": 0,
-    "explica": "O percurso decide p e n, e a inserção usa essa decisão; tudo isso tem de ser atômico. Com o lock só na atribuição, duas threads podem escolher o mesmo p e uma sobrescreve a inserção da outra. A escrita de um ponteiro é atômica, mas a sequência ler-decidir-escrever não é."
+    "explica": "O percurso decide p e n, e a inserção usa essa decisão; tudo isso tem de ser atômico. Com o lock só na atribuição, duas threads podem escolher o mesmo p e uma sobrescreve a inserção da outra. A escrita de um ponteiro é atômica, mas a sequência ler-decidir-escrever não é.",
+    "passo": "cc-so-6"
    },
    {
     "origem": "4",
@@ -480,7 +513,8 @@
      "e->prox = n; CAS(p, e, n); se falhar, refazer o percurso do início do balde"
     ],
     "certa": 2,
-    "explica": "O CAS só liga o nó se *p ainda aponta para n, isto é, se ninguém mexeu naquele ponto desde o percurso. Se falhar, outra thread inseriu ali e a posição certa pode ter mudado, então é preciso percorrer de novo. Gravar *p antes do CAS publica o nó sem proteção. CAS(p, e, n) tem os argumentos trocados. Repetir o mesmo CAS sem reler nunca terá sucesso se *p mudou."
+    "explica": "O CAS só liga o nó se *p ainda aponta para n, isto é, se ninguém mexeu naquele ponto desde o percurso. Se falhar, outra thread inseriu ali e a posição certa pode ter mudado, então é preciso percorrer de novo. Gravar *p antes do CAS publica o nó sem proteção. CAS(p, e, n) tem os argumentos trocados. Repetir o mesmo CAS sem reler nunca terá sucesso se *p mudou.",
+    "passo": "cc-so-6"
    },
    {
     "origem": "5",
@@ -492,7 +526,8 @@
      "puts com chaves crescentes que caem todas no mesmo balde"
     ],
     "certa": 1,
-    "explica": "Em baldes diferentes os CAS tocam ponteiros diferentes e não competem, então os núcleos trabalham em paralelo; com o lock global eles se serializam. No mesmo balde os CAS competem e falham, e é preciso repetir."
+    "explica": "Em baldes diferentes os CAS tocam ponteiros diferentes e não competem, então os núcleos trabalham em paralelo; com o lock global eles se serializam. No mesmo balde os CAS competem e falham, e é preciso repetir.",
+    "passo": "cc-so-6"
    },
    {
     "origem": "6 e 7",
@@ -504,7 +539,8 @@
      "Os dois, porque o log é gravado antes das modificações"
     ],
     "certa": 0,
-    "explica": "Zerar uma entrada de diretório dá o mesmo resultado se feito uma ou duas vezes, desde que a entrada não cruze setores, como no xv6. Refazer uma criação não é idempotente: se a queda ocorrer no meio da recuperação, a próxima rodada aloca outro i-node e o primeiro fica alocado sem uso para sempre."
+    "explica": "Zerar uma entrada de diretório dá o mesmo resultado se feito uma ou duas vezes, desde que a entrada não cruze setores, como no xv6. Refazer uma criação não é idempotente: se a queda ocorrer no meio da recuperação, a próxima rodada aloca outro i-node e o primeiro fica alocado sem uso para sempre.",
+    "passo": "cc-so-8"
    },
    {
     "origem": "8",
@@ -516,7 +552,8 @@
      "0x00000555, 0x00400555, 0x00401555, 0x00800555 e 0x00801555"
     ],
     "certa": 0,
-    "explica": "O destino é a página física 0x5 com deslocamento 0x555. Pelo PDE 0, a PTE 0 da tabela 0x2 dá 0x00000555. Pelo PDE 1 (base 0x400000), as PTEs 0 e 1 da tabela 0x3 dão 0x00400555 e 0x00401555. Pelo PDE 2 (base 0x800000), a mesma tabela 0x2 dá 0x00800555. 0x00801555 cai na PTE 1 da tabela 0x2, que aponta para a página 0x6. As outras opções esquecem a PTE 1 da tabela 0x3 ou tratam o endereço físico como virtual."
+    "explica": "O destino é a página física 0x5 com deslocamento 0x555. Pelo PDE 0, a PTE 0 da tabela 0x2 dá 0x00000555. Pelo PDE 1 (base 0x400000), as PTEs 0 e 1 da tabela 0x3 dão 0x00400555 e 0x00401555. Pelo PDE 2 (base 0x800000), a mesma tabela 0x2 dá 0x00800555. 0x00801555 cai na PTE 1 da tabela 0x2, que aponta para a página 0x6. As outras opções esquecem a PTE 1 da tabela 0x3 ou tratam o endereço físico como virtual.",
+    "passo": "cc-so-3"
    },
    {
     "origem": "9",
@@ -528,7 +565,8 @@
      "No próprio 0x00402000, já que o núcleo escreve em qualquer endereço"
     ],
     "certa": 1,
-    "explica": "O mapeamento de 0x402000 está na PTE 2 da tabela física 0x3000, no endereço físico 0x3008. Mas carga e escrita usam endereços virtuais, e nenhum endereço virtual mapeia as páginas físicas que guardam o diretório e as tabelas. 0x3008 é um endereço físico, e 0x402000 nem está mapeado (a PTE 2 é zero)."
+    "explica": "O mapeamento de 0x402000 está na PTE 2 da tabela física 0x3000, no endereço físico 0x3008. Mas carga e escrita usam endereços virtuais, e nenhum endereço virtual mapeia as páginas físicas que guardam o diretório e as tabelas. 0x3008 é um endereço físico, e 0x402000 nem está mapeado (a PTE 2 é zero).",
+    "passo": "cc-so-3"
    },
    {
     "origem": "11",
@@ -540,7 +578,8 @@
      "A leitura da tabela de páginas ficou desatualizada entre as duas chamadas; a correção é relê-la antes de cada uma"
     ],
     "certa": 1,
-    "explica": "Marcar a própria pilha como COW e logo depois empilhar argumentos dispara o tratador de COW, que copia a página e a deixa gravável no pai. O passo 2 então instala no filho a página física antiga, que não está COW no pai, e o filho vê as escritas do pai. Mapeando primeiro no filho, a página compartilhada já está protegida quando o pai a remarca."
+    "explica": "Marcar a própria pilha como COW e logo depois empilhar argumentos dispara o tratador de COW, que copia a página e a deixa gravável no pai. O passo 2 então instala no filho a página física antiga, que não está COW no pai, e o filho vê as escritas do pai. Mapeando primeiro no filho, a página compartilhada já está protegida quando o pai a remarca.",
+    "passo": "cc-so-4"
    }
   ]
  },
@@ -571,7 +610,8 @@
      "P ⊆ TIME(n⁵)"
     ],
     "certa": 1,
-    "explica": "Pelo teorema de Savitch, NSPACE(n⁵) ⊆ SPACE(n¹⁰) ⊆ PSPACE. P ⊆ TIME(n⁵) é falsa pelo teorema da hierarquia de tempo (há linguagens em TIME(n⁶) fora de TIME(n⁵)). NP ⊆ BPP é questão em aberto. TQBF é PSPACE-completo; se fosse EXPSPACE-completo teríamos PSPACE = EXPSPACE, o que a hierarquia de espaço proíbe."
+    "explica": "Pelo teorema de Savitch, NSPACE(n⁵) ⊆ SPACE(n¹⁰) ⊆ PSPACE. P ⊆ TIME(n⁵) é falsa pelo teorema da hierarquia de tempo (há linguagens em TIME(n⁶) fora de TIME(n⁵)). NP ⊆ BPP é questão em aberto. TQBF é PSPACE-completo; se fosse EXPSPACE-completo teríamos PSPACE = EXPSPACE, o que a hierarquia de espaço proíbe.",
+    "passo": "cc-teoria-8"
    },
    {
     "origem": "1(c), 1(g), 1(m) e 1(p)",
@@ -583,7 +623,8 @@
      "coNP ⊆ PSPACE"
     ],
     "certa": 0,
-    "explica": "CLIQUE é NP-completo, e ser coNP-difícil equivale a NP = coNP, problema aberto. coNP ⊆ PSPACE é verdade, pois PSPACE é fechado por complemento e contém NP. PATH ≤L complemento de PATH é verdade porque NL = coNL (Immerman–Szelepcsényi). TQBF ≤L PATH é falsa: daria PSPACE = NL, contra a hierarquia de espaço."
+    "explica": "CLIQUE é NP-completo, e ser coNP-difícil equivale a NP = coNP, problema aberto. coNP ⊆ PSPACE é verdade, pois PSPACE é fechado por complemento e contém NP. PATH ≤L complemento de PATH é verdade porque NL = coNL (Immerman–Szelepcsényi). TQBF ≤L PATH é falsa: daria PSPACE = NL, contra a hierarquia de espaço.",
+    "passo": "cc-teoria-8"
    },
    {
     "origem": "1(l)",
@@ -595,7 +636,8 @@
      "Falsa, porque SAT não é decidível"
     ],
     "certa": 1,
-    "explica": "A redução por mapeamento só exige uma função computável. Como SAT é decidível, f(φ) decide φ e devolve uma fórmula fixa insatisfazível se φ é satisfazível e uma satisfazível caso contrário. A versão em tempo polinomial, SAT ≤P complemento de SAT, é que equivale a NP = coNP e está em aberto."
+    "explica": "A redução por mapeamento só exige uma função computável. Como SAT é decidível, f(φ) decide φ e devolve uma fórmula fixa insatisfazível se φ é satisfazível e uma satisfazível caso contrário. A versão em tempo polinomial, SAT ≤P complemento de SAT, é que equivale a NP = coNP e está em aberto.",
+    "passo": "cc-teoria-5"
    },
    {
     "origem": "2",
@@ -607,7 +649,8 @@
      "C é indecidível, porque M pode não parar"
     ],
     "certa": 1,
-    "explica": "O laço roda j passos de M, cada um em O(j) passos, O(j²) no total; com j em binário, j² ≈ 2^(2|j|), exponencial em n. M pode não parar, mas só se simulam j passos, então C é decidível. A solução também mostra que C é EXPTIME-difícil, reduzindo qualquer A ∈ EXPTIME com j = 2^(n^k) e a = q_aceita."
+    "explica": "O laço roda j passos de M, cada um em O(j) passos, O(j²) no total; com j em binário, j² ≈ 2^(2|j|), exponencial em n. M pode não parar, mas só se simulam j passos, então C é decidível. A solução também mostra que C é EXPTIME-difícil, reduzindo qualquer A ∈ EXPTIME com j = 2^(n^k) e a = q_aceita.",
+    "passo": "cc-teoria-6"
    },
    {
     "origem": "3",
@@ -619,7 +662,8 @@
      "Reduzir SOLITAIRE a 3SAT: cada coluna vira uma variável e cada linha uma cláusula"
     ],
     "certa": 1,
-    "explica": "Na construção certa, a escolha de cor em cada coluna é a atribuição da variável, e uma linha fica com pedra exatamente quando a cláusula tem um literal verdadeiro. Cláusulas com xᵢ e ¬xᵢ ao mesmo tempo são descartadas antes, pois são sempre verdadeiras. Trocar linhas e colunas faz cada cláusula escolher uma cor, o que não corresponde a uma atribuição. Reduzir SOLITAIRE a 3SAT vai no sentido errado: mostra só que SOLITAIRE ∈ NP."
+    "explica": "Na construção certa, a escolha de cor em cada coluna é a atribuição da variável, e uma linha fica com pedra exatamente quando a cláusula tem um literal verdadeiro. Cláusulas com xᵢ e ¬xᵢ ao mesmo tempo são descartadas antes, pois são sempre verdadeiras. Trocar linhas e colunas faz cada cláusula escolher uma cor, o que não corresponde a uma atribuição. Reduzir SOLITAIRE a 3SAT vai no sentido errado: mostra só que SOLITAIRE ∈ NP.",
+    "passo": "cc-teoria-7"
    },
    {
     "origem": "4",
@@ -631,7 +675,8 @@
      "EQ_REX↑ se M aceita w; Σ* se não aceita"
     ],
     "certa": 0,
-    "explica": "Se M aceita w, todo x é aceito: L(M₁) = Σ* ∈ P. Se não, só os x de EQ_REX↑ são aceitos, e EQ_REX↑ não está em P por ser EXPSPACE-completo e P ≠ EXPSPACE. Logo ⟨M₁⟩ ∈ INP se e só se M aceita w, e um decisor de INP decidiria A_TM."
+    "explica": "Se M aceita w, todo x é aceito: L(M₁) = Σ* ∈ P. Se não, só os x de EQ_REX↑ são aceitos, e EQ_REX↑ não está em P por ser EXPSPACE-completo e P ≠ EXPSPACE. Logo ⟨M₁⟩ ∈ INP se e só se M aceita w, e um decisor de INP decidiria A_TM.",
+    "passo": "cc-teoria-5"
    },
    {
     "origem": "5(b)",
@@ -643,7 +688,8 @@
      "PSPACE = NL"
     ],
     "certa": 2,
-    "explica": "PATH é NL-completo por reduções em espaço log, e ODD-PARITY se decide em espaço log com um contador de paridade. PATH ≤L ODD-PARITY poria PATH em L, e com ele todo o NL: NL = L, um problema em aberto. As outras opções não têm relação com essa redução."
+    "explica": "PATH é NL-completo por reduções em espaço log, e ODD-PARITY se decide em espaço log com um contador de paridade. PATH ≤L ODD-PARITY poria PATH em L, e com ele todo o NL: NL = L, um problema em aberto. As outras opções não têm relação com essa redução.",
+    "passo": "cc-teoria-8"
    },
    {
     "origem": "6",
@@ -655,7 +701,8 @@
      "Amplificar o erro rodando M n vezes com moedas novas e aceitar pela maioria das respostas"
     ],
     "certa": 2,
-    "explica": "A enumeração é determinística e cada simulação usa espaço polinomial, reaproveitado entre as execuções; o contador tem n^r bits. Pela definição de BPP, se w ∈ L mais de 2/3 dos ramos aceitam, e se não, no máximo 1/3. Rodar uma vez ou amplificar continua sendo aleatório. Guardar todos os resultados gasta espaço exponencial."
+    "explica": "A enumeração é determinística e cada simulação usa espaço polinomial, reaproveitado entre as execuções; o contador tem n^r bits. Pela definição de BPP, se w ∈ L mais de 2/3 dos ramos aceitam, e se não, no máximo 1/3. Rodar uma vez ou amplificar continua sendo aleatório. Guardar todos os resultados gasta espaço exponencial.",
+    "passo": "cc-teoria-8"
    },
    {
     "origem": "7(b)",
@@ -698,7 +745,8 @@
      "2¹⁶ + 1: malloc falha e devolve NULL, e o código escreve a partir de NULL"
     ],
     "certa": 3,
-    "explica": "O código não instrumentado nem olha a tabela de limites, então a inicialização errada não importa aqui. Mas ele não testa o retorno de malloc: com N = 2¹⁶ + 1 o pedido falha, malloc devolve NULL e a primeira escrita derruba o processo. 2¹⁶ ainda é atendido."
+    "explica": "O código não instrumentado nem olha a tabela de limites, então a inicialização errada não importa aqui. Mas ele não testa o retorno de malloc: com N = 2¹⁶ + 1 o pedido falha, malloc devolve NULL e a primeira escrita derruba o processo. 2¹⁶ ainda é atendido.",
+    "passo": "cc-seguranca-2"
    },
    {
     "origem": "3",
@@ -710,7 +758,8 @@
      "O canário muda a cada instrução executada"
     ],
     "certa": 1,
-    "explica": "O estouro clássico dá ao atacante uma escrita, não uma leitura: ele manda bytes, e o programa os copia sem checar o tamanho. Sem um vazamento de memória separado, ele não sabe o valor. O canário é gravado no início da função e fica numa memória comum. A solução oficial também aceita, em parte, que o canário contenha bytes como '\\0' que fazem gets() parar."
+    "explica": "O estouro clássico dá ao atacante uma escrita, não uma leitura: ele manda bytes, e o programa os copia sem checar o tamanho. Sem um vazamento de memória separado, ele não sabe o valor. O canário é gravado no início da função e fica numa memória comum. A solução oficial também aceita, em parte, que o canário contenha bytes como '\\0' que fazem gets() parar.",
+    "passo": "cc-seguranca-2"
    },
    {
     "origem": "4",
@@ -722,7 +771,8 @@
      "probe, trap, stop, trap"
     ],
     "certa": 2,
-    "explica": "O endereço de retorno recebe o candidato (probe). Um gadget que desempilha duas palavras consome os dois trap e retorna para stop: o processo trava sem cair, e o atacante percebe. Se desempilhar menos, retorna para um trap e cai; se desempilhar mais, consome o stop e retorna para um trap. Pôr o stop logo depois do probe detecta gadgets sem pop, depois de um trap detecta os de um pop, e depois de três traps detecta os de três."
+    "explica": "O endereço de retorno recebe o candidato (probe). Um gadget que desempilha duas palavras consome os dois trap e retorna para stop: o processo trava sem cair, e o atacante percebe. Se desempilhar menos, retorna para um trap e cai; se desempilhar mais, consome o stop e retorna para um trap. Pôr o stop logo depois do probe detecta gadgets sem pop, depois de um trap detecta os de um pop, e depois de três traps detecta os de três.",
+    "passo": "cc-seguranca-2"
    },
    {
     "origem": "5",
@@ -734,7 +784,8 @@
      "Os serviços não receberiam a conexão TCP do navegador do cliente"
     ],
     "certa": 3,
-    "explica": "No OKWS, o okd aceita a conexão do cliente e a repassa ao serviço certo passando o descritor. Sem isso, o serviço não recebe a conexão. Os canais para o oklogd e para o proxy do banco podem ser herdados na criação dos processos ou abertos pelo próprio serviço, e o okd não depende disso para largar privilégios."
+    "explica": "No OKWS, o okd aceita a conexão do cliente e a repassa ao serviço certo passando o descritor. Sem isso, o serviço não recebe a conexão. Os canais para o oklogd e para o proxy do banco podem ser herdados na criação dos processos ou abertos pelo próprio serviço, e o okd não depende disso para largar privilégios.",
+    "passo": "cc-seguranca-3"
    },
    {
     "origem": "6",
@@ -746,7 +797,8 @@
      "Criar de início um link simbólico /tmp/x → /etc, para o os.walk listar /etc/passwd"
     ],
     "certa": 0,
-    "explica": "É uma condição de corrida entre a checagem e o uso (TOCTOU). O caminho /tmp/x/passwd é checado e guardado na lista; quando o unlink roda, /tmp/x já é um link para /etc, e o núcleo resolve o caminho até /etc/passwd. os.walk não segue links, então o link criado de início não funciona (a solução deu crédito parcial a isso). Nomes de arquivo não podem conter '/'. Apagar um link simbólico remove só o link."
+    "explica": "É uma condição de corrida entre a checagem e o uso (TOCTOU). O caminho /tmp/x/passwd é checado e guardado na lista; quando o unlink roda, /tmp/x já é um link para /etc, e o núcleo resolve o caminho até /etc/passwd. os.walk não segue links, então o link criado de início não funciona (a solução deu crédito parcial a isso). Nomes de arquivo não podem conter '/'. Apagar um link simbólico remove só o link.",
+    "passo": "cc-seguranca-3"
    },
    {
     "origem": "7",
@@ -758,7 +810,8 @@
      "O Native Client exige instruções extras antes de todo acesso à memória"
     ],
     "certa": 1,
-    "explica": "O validador desmonta o código e exige blocos de 32 bytes alinhados sem instrução atravessando a fronteira, para que todo alvo de salto indireto seja início de instrução. O compilador não é confiável; é por isso que existe o validador. Saltos diretos são checados estaticamente, sem instrução extra. Os acessos à memória são confinados pelos segmentos do x86-32, também sem instrução extra; só os saltos indiretos precisam de máscara."
+    "explica": "O validador desmonta o código e exige blocos de 32 bytes alinhados sem instrução atravessando a fronteira, para que todo alvo de salto indireto seja início de instrução. O compilador não é confiável; é por isso que existe o validador. Saltos diretos são checados estaticamente, sem instrução extra. Os acessos à memória são confinados pelos segmentos do x86-32, também sem instrução extra; só os saltos indiretos precisam de máscara.",
+    "passo": "cc-seguranca-3"
    },
    {
     "origem": "8",
@@ -770,7 +823,8 @@
      "mov 0x64(%esi),%esp em 0x10016: é proibido escrever em %esp"
     ],
     "certa": 0,
-    "explica": "Um salto indireto só é aceito como a pseudo-instrução 'and $0xffffffe0, reg; jmp *reg' dentro de um mesmo bloco de 32 bytes. Aqui o and ocupa 0x1001d a 0x1001f e o jmp começa em 0x10020, início de um bloco novo e, portanto, alvo válido de salto: pulando para lá, %eax não seria mascarado. A solução oficial cita o erro 'Bad indirect control transfer'. O salto direto vai para o início de uma instrução, e os acessos à memória ficam presos pelos segmentos."
+    "explica": "Um salto indireto só é aceito como a pseudo-instrução 'and $0xffffffe0, reg; jmp *reg' dentro de um mesmo bloco de 32 bytes. Aqui o and ocupa 0x1001d a 0x1001f e o jmp começa em 0x10020, início de um bloco novo e, portanto, alvo válido de salto: pulando para lá, %eax não seria mascarado. A solução oficial cita o erro 'Bad indirect control transfer'. O salto direto vai para o início de uma instrução, e os acessos à memória ficam presos pelos segmentos.",
+    "passo": "cc-seguranca-3"
    },
    {
     "origem": "9",
@@ -794,7 +848,8 @@
      "Fazer requisições ao banco com os cookies do usuário e ler as respostas"
     ],
     "certa": 0,
-    "explica": "A política de mesma origem impede a página pai de ler o DOM, os cookies ou as respostas de outra origem. Mas ela controla o desenho da própria página e pode sobrepor um quadro transparente (clickjacking), recebendo as teclas digitadas. A solução também cita postMessage mal validado e o compartilhamento de tela."
+    "explica": "A política de mesma origem impede a página pai de ler o DOM, os cookies ou as respostas de outra origem. Mas ela controla o desenho da própria página e pode sobrepor um quadro transparente (clickjacking), recebendo as teclas digitadas. A solução também cita postMessage mal validado e o compartilhamento de tela.",
+    "passo": "cc-seguranca-4"
    },
    {
     "origem": "13",
@@ -806,7 +861,8 @@
      "Testar todos os 2³² números de sequência possíveis até um ser aceito"
     ],
     "certa": 0,
-    "explica": "O XOR com valores públicos é reversível: do ISN da própria conexão sai ISN_base. Mandando os dois SYN em seguida, o ISN_base da conexão forjada é o seguinte, +64, e o atacante calcula o ISN dela sem ver o SYN-ACK. A força bruta não é necessária."
+    "explica": "O XOR com valores públicos é reversível: do ISN da própria conexão sai ISN_base. Mandando os dois SYN em seguida, o ISN_base da conexão forjada é o seguinte, +64, e o atacante calcula o ISN dela sem ver o SYN-ACK. A força bruta não é necessária.",
+    "passo": "cc-seguranca-7"
    },
    {
     "origem": "11",
@@ -818,7 +874,8 @@
      "Y transforma a imagem de X em código que roda com a autoridade de X"
     ],
     "certa": 3,
-    "explica": "Incluir uma imagem de outra origem deveria ser seguro. Se Y decide o tipo, ele transforma uma imagem em script ou estilo executado no contexto de X, com acesso ao que X acessa. As outras opções não são problemas de segurança."
+    "explica": "Incluir uma imagem de outra origem deveria ser seguro. Se Y decide o tipo, ele transforma uma imagem em script ou estilo executado no contexto de X, com acesso ao que X acessa. As outras opções não são problemas de segurança.",
+    "passo": "cc-seguranca-4"
    }
   ]
  },
@@ -849,7 +906,8 @@
      "Sim, com o mesmo resultado e menos memória"
     ],
     "certa": 1,
-    "explica": "O valor de um nó só existe depois que as subárvores dele, até a profundidade escolhida, foram avaliadas, e o alfa-beta corta ramos com base em valores já fechados à esquerda. Uma varredura por níveis não tem esses valores quando precisa deles. O minimax não precisa ir até o fim do jogo: usa um avaliador estático na profundidade limite."
+    "explica": "O valor de um nó só existe depois que as subárvores dele, até a profundidade escolhida, foram avaliadas, e o alfa-beta corta ramos com base em valores já fechados à esquerda. Uma varredura por níveis não tem esses valores quando precisa deles. O minimax não precisa ir até o fim do jogo: usa um avaliador estático na profundidade limite.",
+    "passo": "cc-ia-2"
    },
    {
     "origem": "1.1(2)",
@@ -861,7 +919,8 @@
      "Funciona, e sob limite de tempo sempre há uma jogada pronta"
     ],
     "certa": 3,
-    "explica": "Cada iteração é uma busca em profundidade com limite, exatamente o que o alfa-beta já faz. Os níveis rasos repetidos custam pouco perto do último nível quando a ramificação é alta. A vantagem é ter sempre a melhor jogada da última iteração completa quando o tempo acaba."
+    "explica": "Cada iteração é uma busca em profundidade com limite, exatamente o que o alfa-beta já faz. Os níveis rasos repetidos custam pouco perto do último nível quando a ramificação é alta. A vantagem é ter sempre a melhor jogada da última iteração completa quando o tempo acaba.",
+    "passo": "cc-ia-2"
    },
    {
     "origem": "1.2(1)",
@@ -873,7 +932,8 @@
      "Busca em profundidade simples"
     ],
     "certa": 1,
-    "explica": "Com custos iguais, largura e aprofundamento iterativo acham o caminho mais curto; com ramificação enorme a memória da largura explode, e o aprofundamento iterativo usa memória linear. Uma lista de visitados gastaria a mesma memória da largura, e aí não compensaria repetir trabalho. A busca em profundidade simples não garante o ótimo."
+    "explica": "Com custos iguais, largura e aprofundamento iterativo acham o caminho mais curto; com ramificação enorme a memória da largura explode, e o aprofundamento iterativo usa memória linear. Uma lista de visitados gastaria a mesma memória da largura, e aí não compensaria repetir trabalho. A busca em profundidade simples não garante o ótimo.",
+    "passo": "cc-ia-1"
    },
    {
     "origem": "1.2(2)",
@@ -885,7 +945,8 @@
      "Busca em largura"
     ],
     "certa": 1,
-    "explica": "Com custos variados, só ordenar pelo custo acumulado garante o ótimo, e é o que a busca de custo uniforme faz. Largura e aprofundamento iterativo minimizam o número de passos, não o custo. A gulosa precisa de heurística e não garante o ótimo."
+    "explica": "Com custos variados, só ordenar pelo custo acumulado garante o ótimo, e é o que a busca de custo uniforme faz. Largura e aprofundamento iterativo minimizam o número de passos, não o custo. A gulosa precisa de heurística e não garante o ótimo.",
+    "passo": "cc-ia-1"
    },
    {
     "origem": "2(2)",
@@ -897,7 +958,8 @@
      "1 = {B}, 2 = {R}, 3 = {B}, 4 = {R}, 5 = {B}"
     ],
     "certa": 3,
-    "explica": "5 = B tira B de 2 e de 4, que ficam {R}. Então 1, vizinha de 2 e 4, fica {B}, e 3, vizinha de 2, fica {B}. A propagação continua até nada mudar. Parar nos vizinhos de 5 é verificação adiante, não propagação completa."
+    "explica": "5 = B tira B de 2 e de 4, que ficam {R}. Então 1, vizinha de 2 e 4, fica {B}, e 3, vizinha de 2, fica {B}. A propagação continua até nada mudar. Parar nos vizinhos de 5 é verificação adiante, não propagação completa.",
+    "passo": "cc-ia-2"
    },
    {
     "origem": "2(3)",
@@ -909,7 +971,8 @@
      "Só 2 = {B}; as demais casas continuam {R, B}"
     ],
     "certa": 1,
-    "explica": "A verificação adiante só olha os vizinhos ainda não atribuídos da variável recém-atribuída: 2 e 4 perdem R. Não propaga mais longe, então 3 e 5 ficam intactos. A segunda opção é o resultado da propagação completa."
+    "explica": "A verificação adiante só olha os vizinhos ainda não atribuídos da variável recém-atribuída: 2 e 4 perdem R. Não propaga mais longe, então 3 e 5 ficam intactos. A segunda opção é o resultado da propagação completa.",
+    "passo": "cc-ia-2"
    },
    {
     "origem": "2(6)",
@@ -921,7 +984,8 @@
      "5 = B, 4 = R, 2 = R, 1 = B, 3 = B"
     ],
     "certa": 0,
-    "explica": "5 tem domínio de tamanho 1 e vai primeiro; a verificação adiante deixa 2 e 4 com {R}, e o empate vai para 2. Depois de 2 = R, as casas 1 e 3 ficam {B} e 4 já era {R}: três domínios de tamanho 1, e o empate vai para 1. Seguem 3 = B e 4 = R, sem retrocesso. A segunda opção é a ordem numérica fixa, que erra em 1 = R e volta."
+    "explica": "5 tem domínio de tamanho 1 e vai primeiro; a verificação adiante deixa 2 e 4 com {R}, e o empate vai para 2. Depois de 2 = R, as casas 1 e 3 ficam {B} e 4 já era {R}: três domínios de tamanho 1, e o empate vai para 1. Seguem 3 = B e 4 = R, sem retrocesso. A segunda opção é a ordem numérica fixa, que erra em 1 = R e volta.",
+    "passo": "cc-ia-2"
    },
    {
     "origem": "3 (formulação B)",
@@ -933,7 +997,8 @@
      "Pares de pedidos dele, C(n, 2) valores; C1 fica garantida"
     ],
     "certa": 3,
-    "explica": "Escolher um valor para o pesquisador é escolher quais duas observações dele serão feitas, o que já cumpre C1. C2 e C3 viram restrições binárias entre pares de pesquisadores. {Concedido, Negado} é o domínio quando as variáveis são os pedidos, e aí C1 deixa de ser binária."
+    "explica": "Escolher um valor para o pesquisador é escolher quais duas observações dele serão feitas, o que já cumpre C1. C2 e C3 viram restrições binárias entre pares de pesquisadores. {Concedido, Negado} é o domínio quando as variáveis são os pedidos, e aí C1 deixa de ser binária.",
+    "passo": "cc-ia-2"
    },
    {
     "origem": "4(5)",
@@ -945,7 +1010,8 @@
      "O número de tipos que faltam vezes a maior distância do mapa"
     ],
     "certa": 2,
-    "explica": "O robô tem de voltar ao módulo, então a distância até ele nunca superestima o custo restante; é admissível, mas fraca. A soma das distâncias conta trechos que, numa rota, seriam percorridos uma vez só. O circuito pelos locais mais próximos pode ser mais longo que um circuito por outros locais com os mesmos tipos, e é caro de calcular. A última opção superestima de propósito."
+    "explica": "O robô tem de voltar ao módulo, então a distância até ele nunca superestima o custo restante; é admissível, mas fraca. A soma das distâncias conta trechos que, numa rota, seriam percorridos uma vez só. O circuito pelos locais mais próximos pode ser mais longo que um circuito por outros locais com os mesmos tipos, e é caro de calcular. A última opção superestima de propósito.",
+    "passo": "cc-ia-1"
    }
   ]
  },
@@ -976,7 +1042,8 @@
      "N(w·x, σ²)"
     ],
     "certa": 1,
-    "explica": "Dividir uma normal por uma constante x divide a média por x e a variância por x²: média w·x/x = w, variância σ²·x²/x² = σ². As outras opções esquecem de dividir a variância por x², ou a média por x."
+    "explica": "Dividir uma normal por uma constante x divide a média por x e a variância por x²: média w·x/x = w, variância σ²·x²/x² = σ². As outras opções esquecem de dividir a variância por x², ou a média por x.",
+    "passo": "cc-ml-1"
    },
    {
     "origem": "2.2(a)",
@@ -988,7 +1055,8 @@
      "ŵ = (1/n)·Σ yᵢ/xᵢ"
     ],
     "certa": 3,
-    "explica": "Cada yᵢ/xᵢ é uma observação independente de N(w, σ²), e a máxima verossimilhança da média de normais com a mesma variância é a média amostral. Σ xᵢyᵢ / Σ xᵢ² é o mínimo quadrado comum, que só é máxima verossimilhança com variância constante; aqui ela cresce com x. Σ yᵢ / Σ xᵢ é outro estimador, não o de máxima verossimilhança. A última nem tem a unidade certa."
+    "explica": "Cada yᵢ/xᵢ é uma observação independente de N(w, σ²), e a máxima verossimilhança da média de normais com a mesma variância é a média amostral. Σ xᵢyᵢ / Σ xᵢ² é o mínimo quadrado comum, que só é máxima verossimilhança com variância constante; aqui ela cresce com x. Σ yᵢ / Σ xᵢ é outro estimador, não o de máxima verossimilhança. A última nem tem a unidade certa.",
+    "passo": "cc-ml-1"
    },
    {
     "origem": "2.2(b) e 2.3(a)",
@@ -1000,7 +1068,8 @@
      "Var(ŵ) = σ² e Var(ŵ·x) = x²·σ²"
     ],
     "certa": 2,
-    "explica": "ŵ é a média de n variáveis independentes de variância σ², então Var(ŵ) = σ²/n. Multiplicar por x multiplica a variância por x²: x²·σ²/n. Esquecer o fator x², esquecer o 1/n, ou dividir por n² em vez de n são os erros das outras opções."
+    "explica": "ŵ é a média de n variáveis independentes de variância σ², então Var(ŵ) = σ²/n. Multiplicar por x multiplica a variância por x²: x²·σ²/n. Esquecer o fator x², esquecer o 1/n, ou dividir por n² em vez de n são os erros das outras opções.",
+    "passo": "cc-ml-1"
    },
    {
     "origem": "2.3(b) e 2.3(c)",
@@ -1012,7 +1081,8 @@
      "Deve-se escolher x = 4; ao acaso reduziria menos"
     ],
     "certa": 0,
-    "explica": "x²·σ²/n é máxima em x = 4 e vale 16σ²/n. Como Var(ŵ) = σ²/n não depende de quais x foram escolhidos, só de quantos, qualquer novo ponto reduz o máximo do mesmo jeito. A solução oficial marca 'verdadeiro' para a escolha ao acaso."
+    "explica": "x²·σ²/n é máxima em x = 4 e vale 16σ²/n. Como Var(ŵ) = σ²/n não depende de quais x foram escolhidos, só de quantos, qualquer novo ponto reduz o máximo do mesmo jeito. A solução oficial marca 'verdadeiro' para a escolha ao acaso.",
+    "passo": "cc-ml-1"
    },
    {
     "origem": "3.3",
@@ -1024,7 +1094,8 @@
      "Aumenta sempre o erro de teste, porque o modelo fica enviesado"
     ],
     "certa": 0,
-    "explica": "Com poucos dados domina a variância do estimador; a penalidade restringe w e a reduz, ao custo de algum viés. O erro estrutural é o do melhor modelo da classe e não muda com regularização. Com muitos dados a penalidade pesa pouco. Atenção ao vocabulário: o 'approximation error' de Jaakkola é o erro por ter poucos dados, que outros livros chamam de erro de estimação."
+    "explica": "Com poucos dados domina a variância do estimador; a penalidade restringe w e a reduz, ao custo de algum viés. O erro estrutural é o do melhor modelo da classe e não muda com regularização. Com muitos dados a penalidade pesa pouco. Atenção ao vocabulário: o 'approximation error' de Jaakkola é o erro por ter poucos dados, que outros livros chamam de erro de estimação.",
+    "passo": "cc-ml-2"
    },
    {
     "origem": "4.1 e 4.2",
@@ -1036,7 +1107,8 @@
      "Adiciona x₁ primeiro, e com as duas juntas o erro de treino chega a 0"
     ],
     "certa": 1,
-    "explica": "Para x₁ = 1 há tantos y = 1 quanto y = 0, e o mesmo para x₁ = 0; sozinha, x₁ não muda nenhuma probabilidade, e x₂ também não. Com as duas, a fronteira é uma reta, e nenhuma reta separa esse padrão de ou-exclusivo; o melhor é errar 1 dos 4 grupos, 25%."
+    "explica": "Para x₁ = 1 há tantos y = 1 quanto y = 0, e o mesmo para x₁ = 0; sozinha, x₁ não muda nenhuma probabilidade, e x₂ também não. Com as duas, a fronteira é uma reta, e nenhuma reta separa esse padrão de ou-exclusivo; o melhor é errar 1 dos 4 grupos, 25%.",
+    "passo": "cc-ml-2"
    },
    {
     "origem": "4.3",
@@ -1048,7 +1120,8 @@
      "x₂²"
     ],
     "certa": 1,
-    "explica": "x₁ − x₂ é combinação linear das variáveis que já existem, e x₂² = x₂ para valores 0 e 1, então nenhuma das duas muda o modelo. x₁·x₂ só é 1 em (1, 1): escolha w₁ e w₂ que errem só esse ponto e ajuste w₃ para acertá-lo, sem mexer nos outros três."
+    "explica": "x₁ − x₂ é combinação linear das variáveis que já existem, e x₂² = x₂ para valores 0 e 1, então nenhuma das duas muda o modelo. x₁·x₂ só é 1 em (1, 1): escolha w₁ e w₂ que errem só esse ponto e ajuste w₃ para acertá-lo, sem mexer nos outros três.",
+    "passo": "cc-ml-4"
    },
    {
     "origem": "5.1",
@@ -1060,7 +1133,8 @@
      "h < 1"
     ],
     "certa": 3,
-    "explica": "Os positivos estão na reta y = x. O negativo (h, 1) fica acima dela enquanto h < 1, e uma reta paralela a y = x um pouco acima separa as classes. Em h = 1 o ponto (1, 1) cai sobre o segmento entre os dois positivos, e daí em diante nenhuma reta separa. A solução oficial escreve h ≤ 1; no limite h = 1 a margem já é zero e os pontos não são separáveis de fato."
+    "explica": "Os positivos estão na reta y = x. O negativo (h, 1) fica acima dela enquanto h < 1, e uma reta paralela a y = x um pouco acima separa as classes. Em h = 1 o ponto (1, 1) cai sobre o segmento entre os dois positivos, e daí em diante nenhuma reta separa. A solução oficial escreve h ≤ 1; no limite h = 1 a margem já é zero e os pontos não são separáveis de fato.",
+    "passo": "cc-ml-5"
    },
    {
     "origem": "5.3",
@@ -1072,7 +1146,8 @@
      "√2·(1 − h)"
     ],
     "certa": 2,
-    "explica": "A fronteira ótima fica paralela a y = x, e o ponto mais perto do outro lado é (h, 1), a distância |1 − h|/√2 da reta y = x. A solução oficial chama esse valor de margem; se margem for a distância da fronteira ao ponto mais próximo, ela é a metade, (1 − h)/(2√2). (1 − h)/(2√2) é essa meia largura, não a faixa inteira. 1 − h é a distância vertical, não a perpendicular."
+    "explica": "A fronteira ótima fica paralela a y = x, e o ponto mais perto do outro lado é (h, 1), a distância |1 − h|/√2 da reta y = x. A solução oficial chama esse valor de margem; se margem for a distância da fronteira ao ponto mais próximo, ela é a metade, (1 − h)/(2√2). (1 − h)/(2√2) é essa meia largura, não a faixa inteira. 1 − h é a distância vertical, não a perpendicular.",
+    "passo": "cc-ml-5"
    },
    {
     "origem": "5.4",
@@ -1084,7 +1159,8 @@
      "3"
     ],
     "certa": 3,
-    "explica": "O classificador é o sinal de um polinômio de grau p em x. Os rótulos ao longo da reta são +, −, +, −: três trocas de sinal, que exigem pelo menos três raízes reais, logo grau 3. Grau 4 também serve, mas não é o menor. Grau 2 só troca de sinal duas vezes."
+    "explica": "O classificador é o sinal de um polinômio de grau p em x. Os rótulos ao longo da reta são +, −, +, −: três trocas de sinal, que exigem pelo menos três raízes reais, logo grau 3. Grau 4 também serve, mas não é o menor. Grau 2 só troca de sinal duas vezes.",
+    "passo": "cc-ml-4"
    }
   ]
  },

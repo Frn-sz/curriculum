@@ -1,0 +1,823 @@
+{
+ "fontes": {
+  "fx": {
+   "t": "forall x: Calgary (com o livreto Solutions to Selected Exercises)",
+   "url": "https://forallx.openlogicproject.org/",
+   "licenca": "CC BY 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credito": "Adaptado e traduzido de P. D. Magnus, Tim Button, Robert Trueman, Aaron Thomas-Bolduc e Richard Zach, forall x: Calgary, e do seu livreto de soluções"
+  },
+  "os": {
+   "t": "Introduction to Philosophy (OpenStax)",
+   "url": "https://openstax.org/details/books/introduction-philosophy",
+   "licenca": "CC BY-NC-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "credito": "Adaptado e traduzido de Nathan Smith et al., Introduction to Philosophy, OpenStax"
+  }
+ },
+ "passos": {
+  "fil-logica-1": [
+   {
+    "tipo": "multipla",
+    "q": "O argumento é válido? (1) Se o mundo acabar hoje, então eu não vou precisar acordar cedo amanhã. (2) Eu vou precisar acordar cedo amanhã. Logo, o mundo não vai acabar hoje.",
+    "opcoes": [
+     "Inválido: o mundo pode acabar hoje mesmo que eu precise acordar cedo amanhã.",
+     "Válido: não há caso com as duas premissas verdadeiras e a conclusão falsa.",
+     "Inválido: as premissas falam de amanhã e a conclusão fala de hoje, então não se ligam.",
+     "Válido, mas só se as premissas forem verdadeiras, o que não dá para saber de antemão."
+    ],
+    "certa": 1,
+    "explica": "O livreto de soluções marca o argumento como válido. É um modus tollens: se o mundo acabasse hoje, eu não precisaria acordar; como preciso, ele não acaba. A validade não depende de as premissas serem de fato verdadeiras.",
+    "fonte": "fx",
+    "origem": "cap. 2 (The scope of logic), exercício A.5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Pode existir um argumento válido que se torne inválido quando se acrescenta uma nova premissa?",
+    "opcoes": [
+     "Sim: basta que a nova premissa contradiga as outras premissas, o que quebra a validade.",
+     "Sim, quando a nova premissa é falsa, porque argumento válido não tem premissa falsa.",
+     "Não, mas só porque a conclusão de um argumento válido é sempre uma verdade necessária.",
+     "Não: acrescentar premissas só torna mais difícil que todas sejam verdadeiras juntas."
+    ],
+    "certa": 3,
+    "explica": "Válido quer dizer que é impossível todas as premissas serem verdadeiras e a conclusão falsa. Uma premissa a mais só restringe os casos em que todas são verdadeiras, então nenhum contraexemplo novo aparece. Premissas contraditórias, aliás, tornam qualquer argumento válido.",
+    "fonte": "fx",
+    "origem": "cap. 2 (The scope of logic), exercício B.5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destas frases é uma verdade necessária?",
+    "opcoes": [
+     "César atravessou o Rubicão.",
+     "Se alguém já atravessou o Rubicão, então quem o atravessou foi César.",
+     "Se César atravessou o Rubicão, então alguém já o atravessou.",
+     "Alguém já atravessou o Rubicão."
+    ],
+    "certa": 2,
+    "explica": "Pelo livreto, só a condicional 'se César atravessou, alguém atravessou' é necessariamente verdadeira: não há como César atravessar sem que alguém atravesse. As outras três são contingentes, pois a história poderia ter sido outra.",
+    "fonte": "fx",
+    "origem": "cap. 3 (Other logical notions), exercício A"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Considere: G1 'Há pelo menos quatro girafas no parque'; G2 'Há exatamente sete gorilas no parque'; G3 'Não há mais de dois marcianos no parque'; G4 'Toda girafa do parque é marciana'. Qual conjunto é conjuntamente impossível?",
+    "opcoes": [
+     "G2, G3 e G4",
+     "G1, G2 e G3",
+     "G1, G2 e G4",
+     "G1, G3 e G4"
+    ],
+    "certa": 3,
+    "explica": "Se há ao menos quatro girafas e todas são marcianas, há ao menos quatro marcianos, o que contradiz 'não mais de dois'. Os outros conjuntos podem ser verdadeiros juntos, como indica o livreto de soluções.",
+    "fonte": "fx",
+    "origem": "cap. 3 (Other logical notions), exercício E"
+   }
+  ],
+  "fil-logica-3": [
+   {
+    "tipo": "multipla",
+    "q": "Chave: M = aquelas criaturas são homens fantasiados; C = são chimpanzés; G = são gorilas. Simbolize: 'A menos que aquelas criaturas sejam homens fantasiados, elas são chimpanzés ou gorilas.'",
+    "opcoes": [
+     "M → (C ∨ G)",
+     "M ∨ (C ∨ G)",
+     "(C ∨ G) → ¬M",
+     "M ∧ (C ∨ G)"
+    ],
+    "certa": 1,
+    "explica": "O livro simboliza 'a menos que' como disjunção: M ∨ (C ∨ G), que equivale a ¬M → (C ∨ G). Ler 'a menos que' como 'se' inverte a condição, e a conjunção afirmaria as duas partes.",
+    "fonte": "fx",
+    "origem": "cap. 5 (Connectives), exercício A.6"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Chave: C = o cozinheiro foi o culpado; B = o mordomo foi o culpado. Simbolize: 'Como foi o cozinheiro, o mordomo não foi.'",
+    "opcoes": [
+     "C ∧ ¬B",
+     "C → ¬B",
+     "¬B → C",
+     "¬C ∨ ¬B"
+    ],
+    "certa": 0,
+    "explica": "'Como' afirma as duas coisas: que o cozinheiro foi e que o mordomo não foi. A solução é C ∧ ¬B. A ideia de que uma coisa explica a outra não é verofuncional e fica de fora da simbolização.",
+    "fonte": "fx",
+    "origem": "cap. 5 (Connectives), exercício B.11"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Chave: J₁ = Coltrane tocava sax tenor; J₂ = Coltrane tocava sax soprano. Simbolize: 'Coltrane não tocava sax tenor, a menos que também tocasse sax soprano.'",
+    "opcoes": [
+     "J₂ → J₁",
+     "¬J₁ ∧ J₂",
+     "¬(J₁ ∨ J₂)",
+     "¬J₁ ∨ J₂"
+    ],
+    "certa": 3,
+    "explica": "Com 'a menos que' lido como disjunção, a solução é ¬J₁ ∨ J₂, equivalente a J₁ → J₂: se tocava tenor, tocava soprano. J₂ → J₁ inverte a direção; as outras duas afirmam mais do que a frase.",
+    "fonte": "fx",
+    "origem": "cap. 5 (Connectives), exercício D.4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Chave: A = Alice é espiã; B = Bob é espião. Simbolize: 'Alice ou Bob é espião, mas não os dois.'",
+    "opcoes": [
+     "(A ∨ B) → ¬(A ∧ B)",
+     "¬(A ∧ B)",
+     "(A ∨ B) ∧ ¬(A ∧ B)",
+     "(A ∨ B) ∨ (¬A ∧ ¬B)"
+    ],
+    "certa": 2,
+    "explica": "É o 'ou' exclusivo: pelo menos um (A ∨ B) e não ambos ¬(A ∧ B), unidos por conjunção. A condicional seria verdadeira mesmo se nenhum dos dois fosse espião, e ¬(A ∧ B) sozinha também; a última opção é verdadeira justamente quando os dois são espiões.",
+    "fonte": "fx",
+    "origem": "cap. 5 (Connectives), exercício E.6"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual é o conectivo principal da frase [(H → I) ∨ (I → H)] ∧ (J ∨ K), e qual é o seu escopo?",
+    "opcoes": [
+     "A primeira disjunção, cujo escopo é [(H → I) ∨ (I → H)].",
+     "A conjunção, cujo escopo é a frase inteira.",
+     "A primeira condicional, cujo escopo é só (H → I).",
+     "A segunda disjunção, cujo escopo é só (J ∨ K)."
+    ],
+    "certa": 1,
+    "explica": "Os colchetes e parênteses mostram que a frase é uma conjunção de [(H → I) ∨ (I → H)] com (J ∨ K). O escopo da conjunção é a frase inteira, e por isso ela é o conectivo principal.",
+    "fonte": "fx",
+    "origem": "cap. 6 (Sentences of TFL), exercício C"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Chave: R = a flor é vermelha; F = a flor é perfumada. A frase 'A flor não é vermelha ou perfumada' é ambígua. Quais são as suas duas leituras?",
+    "opcoes": [
+     "¬R ∨ ¬F e ¬(R ∨ F)",
+     "¬(R ∧ F) e ¬R ∧ ¬F",
+     "¬R ∧ F e ¬(R ∧ F)",
+     "¬(R ∨ F) e ¬R ∨ F"
+    ],
+    "certa": 3,
+    "explica": "A dúvida é o escopo do 'não'. Se nega a disjunção toda, a flor não é nenhuma das duas: ¬(R ∨ F). Se nega só 'vermelha', a frase diz que ela não é vermelha ou é perfumada: ¬R ∨ F.",
+    "fonte": "fx",
+    "origem": "cap. 7 (Ambiguity), exercício A.3"
+   }
+  ],
+  "fil-logica-4": [
+   {
+    "tipo": "multipla",
+    "q": "Use uma tabela de verdade: o argumento A ∨ B, B ∨ C, ¬A ∴ B ∧ C é válido?",
+    "opcoes": [
+     "Válido: em toda linha em que as três premissas são verdadeiras, a letra B também é verdadeira.",
+     "Inválido: com A falsa, B verdadeira e C falsa, as premissas valem e a conclusão não.",
+     "Inválido: com A falsa, B falsa e C verdadeira, as três premissas valem e a conclusão não.",
+     "Válido, porque ¬A com A ∨ B dá B, e B ∨ C dá então C."
+    ],
+    "certa": 1,
+    "explica": "Na linha A falsa, B verdadeira, C falsa, as três premissas são verdadeiras e B ∧ C é falsa, então o argumento é inválido. Com B falsa, A ∨ B já seria falsa. De B ∨ C e B não se tira C.",
+    "fonte": "fx",
+    "origem": "cap. 12 (Semantic concepts), exercício C.4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A frase A ↔ [A → (B ∧ ¬B)] é uma tautologia, uma contradição ou contingente?",
+    "opcoes": [
+     "Contingente: é verdadeira só nas linhas em que A é falsa.",
+     "Tautologia: B ∧ ¬B é falsa, então a condicional é sempre verdadeira.",
+     "Contradição: é falsa em todas as linhas da tabela.",
+     "Contingente: é verdadeira só nas linhas em que A é verdadeira."
+    ],
+    "certa": 2,
+    "explica": "B ∧ ¬B é sempre falsa, então A → (B ∧ ¬B) tem o valor de ¬A. O bicondicional compara A com ¬A, que nunca coincidem: a frase é falsa em todas as linhas, uma contradição, como diz o livreto.",
+    "fonte": "fx",
+    "origem": "cap. 12 (Semantic concepts), exercício D.5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "As frases (A → B) → C e A → (B → C) são logicamente equivalentes?",
+    "opcoes": [
+     "Não: com A falsa e C falsa, a primeira é falsa e a segunda é verdadeira.",
+     "Sim: a condicional é associativa, como a conjunção e a disjunção.",
+     "Não: com A, B e C todas verdadeiras, a primeira é falsa e a segunda é verdadeira.",
+     "Sim: as duas só são falsas quando A e B são verdadeiras e C é falsa, e verdadeiras no resto."
+    ],
+    "certa": 0,
+    "explica": "O livreto marca 'não equivalentes'. Com A falsa, A → B é verdadeira; se C é falsa, a primeira frase é falsa, mas a segunda é verdadeira por ter antecedente falso. A condicional não é associativa.",
+    "fonte": "fx",
+    "origem": "cap. 12 (Semantic concepts), exercício F.4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Suponha que a frase X é uma contradição. O que se pode dizer de X, Y ⊨ Z, para quaisquer frases Y e Z?",
+    "opcoes": [
+     "Vale só se Z também for uma contradição, para que a conclusão combine com a premissa X.",
+     "Nada se pode dizer sem conhecer as tabelas de verdade de Y e de Z.",
+     "Não vale: de uma premissa sempre falsa não se segue conclusão nenhuma.",
+     "Vale: não há linha em que X e Y sejam verdadeiras e Z falsa, porque X é sempre falsa."
+    ],
+    "certa": 3,
+    "explica": "Como X é falsa em toda linha, nenhuma linha torna todas as premissas verdadeiras e a conclusão falsa. Logo a consequência vale, seja Z o que for.",
+    "fonte": "fx",
+    "origem": "cap. 12 (Semantic concepts), exercício K.4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Use uma tabela de verdade completa ou parcial: a frase [(A → B) → A] → A é uma tautologia, uma contradição ou contingente?",
+    "opcoes": [
+     "Contingente: é falsa quando A é falsa e B é verdadeira.",
+     "Tautologia: não há linha em que ela seja falsa.",
+     "Contradição: o antecedente e o consequente nunca têm o mesmo valor.",
+     "Contingente: é falsa quando A e B são ambas falsas."
+    ],
+    "certa": 1,
+    "explica": "Tabela parcial: para a frase ser falsa, A tem de ser falsa e (A → B) → A verdadeira. Mas com A falsa, A → B é verdadeira, e então (A → B) → A é falsa. Não há linha que a torne falsa: é tautologia.",
+    "fonte": "fx",
+    "origem": "cap. 15 (Partial truth tables), exercício E.3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O argumento A ↔ ¬(B ↔ A) ∴ A é válido?",
+    "opcoes": [
+     "Válido: a premissa só é verdadeira quando A é verdadeira.",
+     "Inválido: com A verdadeira e B falsa, a premissa é verdadeira e a conclusão é falsa.",
+     "Inválido: com A e B ambas falsas, a premissa é verdadeira e a conclusão é falsa.",
+     "Válido: a premissa é uma contradição, então qualquer conclusão se segue."
+    ],
+    "certa": 2,
+    "explica": "Com A e B falsas, B ↔ A é verdadeira, ¬(B ↔ A) é falsa, e A ↔ falsa é verdadeira, pois A também é falsa. A premissa vale e a conclusão A é falsa: inválido, como no livreto.",
+    "fonte": "fx",
+    "origem": "cap. 15 (Partial truth tables), exercício C.2"
+   }
+  ],
+  "fil-logica-5": [
+   {
+    "tipo": "multipla",
+    "q": "Esta 'prova' está errada. 1: (¬L ∧ A) ∨ L (premissa). 2: ¬L ∧ A (hipótese). 3: ¬L (∧E 2). 4: A (∧E 1). Fecha-se a subprova. 5: L (hipótese). 6: ⊥ (¬E 3, 5). 7: A (X 6). Fecha-se a subprova. 8: A (∨E 1, 2–4, 5–7). Quais são os erros?",
+    "opcoes": [
+     "A linha 4 deveria citar ∨E, e a linha 7 não pode tirar A de ⊥ pela regra X.",
+     "A linha 4 aplica ∧E a uma disjunção, e a linha 6 usa a linha 3, de uma subprova já fechada.",
+     "A linha 8 cita as subprovas na ordem errada, e a linha 3 não pode tirar ¬L de ¬L ∧ A por ∧E.",
+     "A linha 6 deveria usar ∧I em vez de ¬E, e a linha 5 não pode supor L."
+    ],
+    "certa": 1,
+    "explica": "A linha 1 é uma disjunção, então ∧E não se aplica a ela; A sairia por ∧E da linha 2. E a linha 6 usa a linha 3, que está dentro de uma subprova já fechada, o que as regras proíbem.",
+    "fonte": "fx",
+    "origem": "cap. 17 (Basic rules for TFL), exercício A, primeira prova"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Esta 'prova' está errada. 1: A ∧ (B ∧ C) (premissa). 2: (B ∨ C) → D (premissa). 3: B (∧E 1). 4: B ∨ C (∨I 3). 5: D (→E 4, 2). Como corrigi-la?",
+    "opcoes": [
+     "A linha 4 deveria usar ∧I em vez de ∨I, e a linha 5 deveria citar ∨E 2, 4 em vez de →E.",
+     "A linha 3 é correta, e só a linha 5 deveria usar ∨E em vez de →E.",
+     "∧E na linha 1 dá B ∧ C, de onde sai B por um novo ∧E, e a linha 5 deveria citar →E 2, 4.",
+     "A prova é correta, porque ∧E pode tirar qualquer letra de uma conjunção."
+    ],
+    "certa": 2,
+    "explica": "∧E só separa os dois conjuntos imediatos: da linha 1 sai B ∧ C, e dela B. E a citação de →E vem na ordem condicional e depois antecedente: →E 2, 4.",
+    "fonte": "fx",
+    "origem": "cap. 17 (Basic rules for TFL), exercício A, segunda prova"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Prova sem justificativas. 1: ¬L → (J ∨ L). 2: ¬L. 3: J ∨ L. Subprova 4–6: J (hipótese), J ∧ J, J. Subprova 7–9: L (hipótese), ⊥, J. 10: J. Qual é a justificativa da linha 10?",
+    "opcoes": [
+     "→E 1, 2",
+     "∨E 3, 4–6, 7–9",
+     "X 8",
+     "∨E 1, 2, 4–6, 7–9"
+    ],
+    "certa": 1,
+    "explica": "A linha 10 tira J da disjunção J ∨ L mostrando que J sai de cada disjunto, nas subprovas 4–6 e 7–9: é ∨E 3, 4–6, 7–9. →E 1, 2 justifica a linha 3, e X 8 a linha 9; a linha 2 não entra na citação de ∨E.",
+    "fonte": "fx",
+    "origem": "cap. 17 (Basic rules for TFL), exercício B, terceira prova"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Prova: 1: P ∧ S. 2: S → R. 3: P (∧E 1). 4: S (∧E 1). 5: R (→E 2, 4). 6: R ∨ E (∨I 5). Que argumento esta prova demonstra?",
+    "opcoes": [
+     "P ∧ S, S → R ∴ R ∧ (R ∨ E)",
+     "P ∧ S ∴ R ∨ E",
+     "P ∧ S, S → R, R ∴ R ∨ E",
+     "P ∧ S, S → R ∴ R ∨ E"
+    ],
+    "certa": 3,
+    "explica": "As premissas da prova são as linhas sem regra, 1 e 2, e a conclusão é a última linha, 6. O argumento é P ∧ S, S → R ∴ R ∨ E.",
+    "fonte": "fx",
+    "origem": "cap. 17 (Basic rules for TFL), exercício B, primeira prova"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Sabendo que X ⊢ Y, o que se pode dizer de (X ∧ Z) ⊢ Y e de (X ∨ Z) ⊢ Y?",
+    "opcoes": [
+     "Só (X ∧ Z) ⊢ Y está garantida: ∧E dá X, e daí vem a prova de Y.",
+     "As duas valem, porque acrescentar Z a uma premissa nunca impede a derivação.",
+     "(X ∨ Z) ⊢ Y vale por ∨I; (X ∧ Z) ⊢ Y não, porque Z pode atrapalhar a prova.",
+     "Nenhuma está garantida, porque X ⊢ Y só fala de X sozinha."
+    ],
+    "certa": 0,
+    "explica": "De X ∧ Z tira-se X por ∧E e repete-se a prova de Y. De X ∨ Z não se pode fazer isso: pode ser impossível provar Y a partir de Z.",
+    "fonte": "fx",
+    "origem": "cap. 20 (Proof-theoretic concepts), exercício D"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por que mostrar que duas frases X e Y não são interderiváveis é tão difícil quanto mostrar que uma frase não é teorema?",
+    "opcoes": [
+     "Porque X e Y são interderiváveis exatamente quando X ∧ Y é uma contradição.",
+     "Porque toda frase que não é teorema é interderivável com a sua negação.",
+     "Porque X e Y são interderiváveis exatamente quando X ↔ Y é teorema.",
+     "Porque nos dois casos basta uma tabela de verdade, e não uma derivação."
+    ],
+    "certa": 2,
+    "explica": "Se X ↔ Y é teorema, supondo X e aplicando ↔E obtém-se Y, e vice-versa. Se X e Y são interderiváveis, as duas derivações juntas dão X ↔ Y por ↔I. Os dois problemas são o mesmo.",
+    "fonte": "fx",
+    "origem": "cap. 20 (Proof-theoretic concepts), exercício E"
+   }
+  ],
+  "fil-logica-6": [
+   {
+    "tipo": "multipla",
+    "q": "Simbolize o silogismo Ferio: 'Nenhum G é F. Algum H é G. Logo, algum H não é F.'",
+    "opcoes": [
+     "¬∀x(Gx → Fx), ∃x(Hx ∧ Gx) ∴ ∃x(Hx ∧ ¬Fx)",
+     "∀x(Gx → ¬Fx), ∃x(Hx ∧ Gx) ∴ ¬∀x(Hx → ¬Fx)",
+     "∀x(Gx → ¬Fx), ∃x(Hx ∧ Gx) ∴ ∃x(Hx ∧ ¬Fx)",
+     "∀x(Gx → ¬Fx), ∃x(Hx ∧ Gx) ∴ ¬∃x(Hx ∧ Fx)"
+    ],
+    "certa": 2,
+    "explica": "'Nenhum G é F' é ∀x(Gx → ¬Fx); 'algum H é G' leva conjunção, ∃x(Hx ∧ Gx); e 'algum H não é F' é ∃x(Hx ∧ ¬Fx). ¬∀x(Gx → Fx) diz só que nem todo G é F, e ¬∀x(Hx → ¬Fx) diria que algum H é F.",
+    "fonte": "fx",
+    "origem": "cap. 24 (Sentences with one quantifier), exercício A.3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Domínio: pessoas; Kx = x sabe a combinação do cofre; i = Ingmar. Simbolize: 'Ninguém sabe a combinação do cofre, a menos que Ingmar saiba.'",
+    "opcoes": [
+     "Ki → ∀x ¬Kx",
+     "∀x ¬Kx ∨ Ki",
+     "∀x(Kx → ¬Ki)",
+     "¬Ki → ∃x Kx"
+    ],
+    "certa": 1,
+    "explica": "Com 'a menos que' como disjunção, a solução é ∀x ¬Kx ∨ Ki: ou ninguém sabe, ou Ingmar sabe. Equivale a 'se alguém sabe, Ingmar sabe'. As outras opções invertem a condição ou afirmam demais.",
+    "fonte": "fx",
+    "origem": "cap. 24 (Sentences with one quantifier), exercício B.3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Domínio: animais; Rx = x é réptil; a = Amos. Simbolize: 'Se algum animal é réptil, então Amos é.'",
+    "opcoes": [
+     "∃x(Rx → Ra)",
+     "∀x Rx → Ra",
+     "∃x(Rx ∧ Ra)",
+     "∃x Rx → Ra"
+    ],
+    "certa": 3,
+    "explica": "A solução é ∃x Rx → Ra: o quantificador fica no antecedente. ∃x(Rx → Ra) é verdadeira sempre que há algum não réptil, e ∀x Rx → Ra exige que todos sejam répteis no antecedente.",
+    "fonte": "fx",
+    "origem": "cap. 24 (Sentences with one quantifier), exercício C.7"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Domínio: animais; Dx = x é um cão; Sx = x gosta de filmes de samurai. Simbolize: 'Só cães gostam de filmes de samurai.'",
+    "opcoes": [
+     "∀x(Sx → Dx)",
+     "∀x(Dx → Sx)",
+     "∃x(Dx ∧ Sx)",
+     "∀x(Dx → Sx) ∧ ∃x Dx"
+    ],
+    "certa": 0,
+    "explica": "'Só cães' diz que quem gosta é cão: ∀x(Sx → Dx). ∀x(Dx → Sx) diria que todos os cães gostam, e ∃x(Dx ∧ Sx) só que algum cão gosta. O livreto nota que a fórmula não exige que algum cão goste.",
+    "fonte": "fx",
+    "origem": "cap. 25 (Multiple generality), exercício B.5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Domínio: animais; Dx = x é um cão; Lxy = x é maior que y. Simbolize: 'Todo cão é maior que algum cão.'",
+    "opcoes": [
+     "∃y(Dy ∧ ∀x(Dx → Lxy))",
+     "∀x∀y((Dx ∧ Dy) → Lxy)",
+     "∀x(Dx → ∃y(Dy ∧ Lxy))",
+     "∀x(Dx → ∃y(Dy → Lxy))"
+    ],
+    "certa": 2,
+    "explica": "Para todo x que é cão, existe um y que é cão e é menor que ele: ∀x(Dx → ∃y(Dy ∧ Lxy)). Pôr ∃y na frente diria que um mesmo cão é menor que todos. ∀x∀y((Dx ∧ Dy) → Lxy) faria cada cão maior que todos, inclusive que si mesmo.",
+    "fonte": "fx",
+    "origem": "cap. 25 (Multiple generality), exercício B.14"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Domínio: cartas de um baralho; Cx = x é de paus. Simbolize: 'Há pelo menos duas cartas de paus.'",
+    "opcoes": [
+     "∃x∃y(Cx ∧ Cy)",
+     "∃x∃y(¬x = y ∧ Cx ∧ Cy)",
+     "∃x(Cx ∧ ∃y(Cy ∧ x = y))",
+     "∀x∀y((Cx ∧ Cy) → ¬x = y)"
+    ],
+    "certa": 1,
+    "explica": "Sem a cláusula ¬x = y, x e y podem ser a mesma carta, e ∃x∃y(Cx ∧ Cy) valeria com uma só; a versão com x = y diz o mesmo que ∃x Cx. A solução exige duas coisas distintas de paus.",
+    "fonte": "fx",
+    "origem": "cap. 28 (Definite descriptions), exercício B.3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Domínio: pessoas; Kx = x sabe a combinação do cofre; Vx = x é vegetariano. Simbolize: 'A pessoa que sabe a combinação do cofre é vegetariana.'",
+    "opcoes": [
+     "∃x(Kx ∧ Vx)",
+     "∀x(Kx → Vx)",
+     "∀x[(Kx ∧ ∀y(Ky → x = y)) → Vx]",
+     "∃x[Kx ∧ ∀y(Ky → x = y) ∧ Vx]"
+    ],
+    "certa": 3,
+    "explica": "Na análise de Russell, 'o K é V' diz que existe um K, que só ele é K e que ele é V: ∃x[Kx ∧ ∀y(Ky → x = y) ∧ Vx]. As versões com ∀ não afirmam que alguém sabe, e ∃x(Kx ∧ Vx) não exige unicidade.",
+    "fonte": "fx",
+    "origem": "cap. 28 (Definite descriptions), exercício A.6"
+   }
+  ],
+  "fil-logica-7": [
+   {
+    "tipo": "multipla",
+    "q": "Interpretação: domínio = {Corwin, Benedict}; Ax vale para os dois; Bx só para Benedict; Nx para ninguém; c = Corwin. Qual destas frases é falsa nela?",
+    "opcoes": [
+     "∀x(Nx ∨ ¬Nx)",
+     "∃x(Ax → Nx)",
+     "∃x Bx → ∀x Ax",
+     "Nc → (Ac ∨ Bc)"
+    ],
+    "certa": 1,
+    "explica": "Para ∃x(Ax → Nx) ser verdadeira, algum objeto teria de não ser A ou ser N; mas os dois são A e nenhum é N. As outras são verdadeiras: a primeira é uma verdade lógica, a terceira tem consequente verdadeiro e a quarta antecedente falso.",
+    "fonte": "fx",
+    "origem": "cap. 31 (Truth in FOL), exercício A.7"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Interpretação: domínio = {Lemmy, Courtney, Eddy}; Gx vale para os três; Hx só para Courtney; Mx só para Lemmy e Eddy; c = Courtney; e = Eddy. Qual destas frases é falsa nela?",
+    "opcoes": [
+     "∀x(Hx ↔ ¬Mx)",
+     "∀x(Hx ∨ Mx) ∧ ∃x Hx",
+     "∃x Gx ∧ ∃x ¬Gx",
+     "∀x∃y(Gx ∧ Hy)"
+    ],
+    "certa": 2,
+    "explica": "Todos são G, então ∃x ¬Gx é falsa e a conjunção também. Cada um é H ou M e nunca os dois, Courtney é H, e todos são G: as outras três são verdadeiras.",
+    "fonte": "fx",
+    "origem": "cap. 31 (Truth in FOL), exercício B.14"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Interpretação: domínio = {1, 2, 3, 4, 5}; Rxy vale exatamente de 1 para 1, 2, 3, 4 e 5, de 2 para 5, de 5 para 5 e de 4 para 1. Qual destas frases é verdadeira nela?",
+    "opcoes": [
+     "∀x∀y(Rxy → Ryx)",
+     "∃x∀y Ryx",
+     "∀x∀y∀z((Rxy ∧ Ryz) → Rxz)",
+     "∃x∀y Rxy"
+    ],
+    "certa": 3,
+    "explica": "O objeto 1 se relaciona com todos, inclusive consigo: ∃x∀y Rxy vale. R não é simétrica (R1,2 sem R2,1), nenhum objeto recebe flecha de todos, e R4,1 com R1,2 sem R4,2 quebra a transitividade.",
+    "fonte": "fx",
+    "origem": "cap. 31 (Truth in FOL), exercício C.3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual interpretação mostra que ∃x Px → Qc e ∃x(Px → Qc) não são logicamente equivalentes?",
+    "opcoes": [
+     "Domínio {0}; P vale de 0; Q vale de 0; c nomeia 0.",
+     "Domínio {0, 1}; P vale só de 0; Q não vale de nada; c nomeia 0.",
+     "Domínio {0}; P não vale de nada; Q não vale de nada; c nomeia 0.",
+     "Domínio {0, 1}; P vale de 0 e de 1; Q não vale de nada; c nomeia 0."
+    ],
+    "certa": 1,
+    "explica": "Na solução, ∃x Px é verdadeira e Qc falsa, então a primeira frase é falsa; mas P1 → Qc é verdadeira porque 1 não é P, então a segunda é verdadeira. Nas outras interpretações as duas frases têm o mesmo valor.",
+    "fonte": "fx",
+    "origem": "cap. 33 (Using interpretations), exercício B.4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na interpretação com domínio {0, 1} em que Rxy vale só de ⟨0, 1⟩ e de ⟨1, 0⟩, quais são os valores de ∀x∃y Rxy e de ∃x∀y Rxy?",
+    "opcoes": [
+     "A primeira é verdadeira e a segunda é falsa.",
+     "A primeira é falsa, e a segunda é verdadeira.",
+     "As duas são verdadeiras nessa interpretação.",
+     "As duas são falsas."
+    ],
+    "certa": 0,
+    "explica": "Cada objeto se relaciona com o outro, então todo x tem algum y: a primeira vale. Nenhum objeto se relaciona com todos, pois nenhum se relaciona consigo: a segunda é falsa. É a interpretação do livreto para mostrar que as frases não são equivalentes.",
+    "fonte": "fx",
+    "origem": "cap. 33 (Using interpretations), exercício B.8"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destas relações é simétrica mas não transitiva?",
+    "opcoes": [
+     "x é mais velho que y",
+     "x é ancestral direto ou indireto de y",
+     "x é idêntico a y",
+     "x está a menos de 1 km de y"
+    ],
+    "certa": 3,
+    "explica": "Se x está a menos de 1 km de y, y está a menos de 1 km de x; mas x pode estar a 0,8 km de y e y a 0,8 km de z com x a 1,6 km de z. 'Mais velho' e 'ancestral' não são simétricas, e a identidade é transitiva.",
+    "fonte": "fx",
+    "origem": "cap. 35 (Properties of relations), exercício A.2"
+   }
+  ],
+  "fil-logica-8": [
+   {
+    "tipo": "multipla",
+    "q": "Esta 'prova' está errada. 1: ∀x Rxx (premissa). 2: Raa (∀E 1). 3: ∀y Ray (∀I 2). 4: ∀x∀y Rxy (∀I 3). Onde está o erro?",
+    "opcoes": [
+     "Na linha 2: ∀E não pode trocar as duas ocorrências de x pela mesma constante.",
+     "Na linha 4: não se pode aplicar ∀I duas vezes seguidas na mesma prova sem nova premissa.",
+     "Na linha 3: ∀I exige trocar todas as ocorrências de a, e só uma foi trocada.",
+     "Em lugar nenhum: a prova é correta e o argumento é válido."
+    ],
+    "certa": 2,
+    "explica": "Ao generalizar com ∀I, todas as ocorrências do nome têm de ser substituídas. O argumento é inválido: no domínio {1, 2} em que cada objeto só se relaciona consigo, ∀x Rxx vale e ∀x∀y Rxy não.",
+    "fonte": "fx",
+    "origem": "cap. 36 (Basic rules for FOL), exercício A, primeira prova"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Esta 'prova' está errada. 1: ∀x∃y Rxy (premissa). 2: ∃y Ray (∀E 1). 3: Raa (hipótese). 4: ∃x Rxx (∃I 3). Fecha-se a subprova. 5: ∃x Rxx (∃E 2, 3–4). Onde está o erro?",
+    "opcoes": [
+     "Na linha 5: a constante a da hipótese já aparece na linha 2, à qual se aplica ∃E.",
+     "Na linha 2: ∀E não pode instanciar x numa fórmula que ainda tem ∃y.",
+     "Na linha 4: ∃I só pode trocar uma ocorrência de a, e não as duas.",
+     "Na linha 3: a hipótese de uma subprova de ∃E deve usar uma variável livre, e não uma constante."
+    ],
+    "certa": 0,
+    "explica": "Para usar ∃E, a constante da hipótese tem de ser nova; aqui a já está na linha 2. O argumento é inválido: no domínio {1, 2} com R só entre 1 e 2, nos dois sentidos, todo x se relaciona com algum y, mas ninguém consigo.",
+    "fonte": "fx",
+    "origem": "cap. 36 (Basic rules for FOL), exercício A, segunda prova"
+   },
+   {
+    "tipo": "multipla",
+    "q": "As frases ∀x Px → Qc e ∀x(Px → Qc) são interderiváveis?",
+    "opcoes": [
+     "Sim: como Qc não contém x, o quantificador pode entrar ou sair do antecedente sem mudar nada.",
+     "Não: com domínio {1}, c nomeando 1 e P e Q valendo de 1, a primeira é falsa e a segunda verdadeira.",
+     "Sim: as duas se derivam uma da outra por ∀E seguido de →I e de ∀I.",
+     "Não: com domínio {1, 2}, c = 1, P só de 1 e Q só de 2, a primeira é verdadeira e a segunda falsa."
+    ],
+    "certa": 3,
+    "explica": "Nessa interpretação, ∀x Px é falsa, então a primeira frase é verdadeira; mas P1 → Qc tem antecedente verdadeiro e consequente falso, então a segunda é falsa. Não são equivalentes, logo não são interderiváveis.",
+    "fonte": "fx",
+    "origem": "cap. 36 (Basic rules for FOL), exercício H.1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destes argumentos é válido na lógica de primeira ordem?",
+    "opcoes": [
+     "∀x∃y Rxy ∴ ∃y∀x Rxy",
+     "∃y∀x Rxy ∴ ∀x∃y Rxy",
+     "∃x(Px ∧ ¬Qx) ∴ ∀x(Px → ¬Qx)",
+     "∃x∃y(Rxy ∨ Ryx) ∴ Rjj"
+    ],
+    "certa": 1,
+    "explica": "Se um mesmo a é tal que tudo se relaciona com ele, então cada x se relaciona com algo, a: o livreto dá a prova por ∃E, ∀E, ∃I e ∀I. A inversa falha no domínio {1, 2} com R1,2 e R2,1; as outras duas também têm contrainterpretações.",
+    "fonte": "fx",
+    "origem": "cap. 36 (Basic rules for FOL), exercício I.1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O argumento ∀x Px → ∀x Qx, ∃x ¬Px ∴ ∃x ¬Qx é válido?",
+    "opcoes": [
+     "Válido: é um modus tollens com quantificadores.",
+     "Inválido: no domínio {1}, com P vazio e Q de tudo, as premissas valem e a conclusão não.",
+     "Válido: ∃x ¬Px nega o antecedente da condicional, e então o consequente ∀x Qx também cai.",
+     "Inválido: no domínio {1}, com P e Q valendo de tudo, as premissas valem e a conclusão não."
+    ],
+    "certa": 1,
+    "explica": "É uma negação do antecedente: ∃x ¬Px diz que ∀x Px é falsa, o que nada diz de ∀x Qx. Na interpretação do livreto, a condicional vale por antecedente falso, ∃x ¬Px vale, e ∃x ¬Qx é falsa.",
+    "fonte": "fx",
+    "origem": "cap. 36 (Basic rules for FOL), exercício I.9"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O argumento ∃x Mx → ∃x Nx, ¬∃x Nx ∴ ∀x ¬Mx é válido?",
+    "opcoes": [
+     "Inválido: no domínio {1}, com M valendo de 1 e N vazio, as premissas valem e a conclusão não.",
+     "Inválido: da negação do consequente não se conclui nada sobre o antecedente.",
+     "Válido: das premissas sai ¬∃x Mx por modus tollens, que equivale a ∀x ¬Mx.",
+     "Válido, mas só em domínios com mais de um objeto."
+    ],
+    "certa": 2,
+    "explica": "De ∃x Mx → ∃x Nx e ¬∃x Nx segue ¬∃x Mx, e pela conversão de quantificadores isso equivale a ∀x ¬Mx. Na interpretação da primeira opção, a primeira premissa é falsa.",
+    "fonte": "fx",
+    "origem": "cap. 36 (Basic rules for FOL), exercício I.10"
+   }
+  ],
+  "fil-intro-5": [
+   {
+    "tipo": "dissertativa",
+    "q": "O que é o determinismo, e que argumentos costumam sustentá-lo?",
+    "roteiro": [
+     "Define: os agentes humanos não estão livres de forças externas, e suas ações não poderiam ter sido outras (a ação X no tempo T tem de ocorrer).",
+     "Expõe o argumento do fechamento causal: como as outras coisas naturais, estamos sujeitos às leis da natureza (d'Holbach, Sistema da natureza).",
+     "Expõe o argumento do peso do passado: experiências anteriores e a condição social moldam e limitam as escolhas presentes.",
+     "Contrapõe ao libertarismo metafísico, a visão oposta."
+    ],
+    "fonte": "os",
+    "origem": "seção 6.4 (Free Will), questão de revisão 1"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Qual é a diferença entre determinismo duro e determinismo brando?",
+    "roteiro": [
+     "Determinismo duro (d'Holbach): todas as nossas ações estão fora do nosso controle, presas a relações de causa e efeito.",
+     "Liga o duro ao incompatibilismo: liberdade e determinismo não convivem, e então não poderíamos ser culpados pelas ações.",
+     "Determinismo brando: aceita o determinismo, mas sustenta que o livre-arbítrio é compatível com ele (compatibilismo).",
+     "Mostra como o brando salva a responsabilidade: redefine liberdade, por exemplo como fazer o que se quer (Frankfurt), e não como poder agir de outro modo."
+    ],
+    "fonte": "os",
+    "origem": "seção 6.4 (Free Will), questão de revisão 2"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "O que é o libertarismo no debate sobre o livre-arbítrio?",
+    "roteiro": [
+     "Esclarece que o sentido é metafísico, não político: as ações são livres, isto é, não causadas por forças externas.",
+     "Liga a posição ao princípio das possibilidades alternativas: somos livres se e somente se poderíamos ter agido de outro modo naquele momento.",
+     "Menciona os existencialistas, para quem a nossa essência é produto das nossas escolhas, e Sartre, para quem estamos 'condenados a ser livres' e respondemos por todas as ações.",
+     "Apresenta uma objeção: os experimentos de Libet sugerem que ações percebidas como livres são causadas e determinadas pelo cérebro."
+    ],
+    "fonte": "os",
+    "origem": "seção 6.4 (Free Will), questão de revisão 3"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "O determinismo é compatível com a culpa moral? Por quê?",
+    "roteiro": [
+     "Parte do princípio das possibilidades alternativas: alguém age livremente se poderia ter feito outra coisa, e muitos sistemas jurídicos não culpam quem foi forçado.",
+     "Mostra o problema: se as leis da natureza (ou o condicionamento social) fixam o que fazemos, a liberdade, condição da responsabilidade, parece ausente.",
+     "Expõe a resposta incompatibilista: sem controle sobre as ações, não podemos ser culpados por elas.",
+     "Expõe a resposta compatibilista com Frankfurt: liberdade como agir segundo as próprias volições de primeira e de segunda ordem (o caso do alienígena que obriga a comer a pizza que você queria).",
+     "Toma posição e a justifica, respondendo à objeção mais forte contra ela."
+    ],
+    "fonte": "os",
+    "origem": "seção 6.4 (Free Will), questão de revisão 4"
+   }
+  ],
+  "fil-epistemologia-3": [
+   {
+    "tipo": "dissertativa",
+    "q": "Por que a análise conceitual é importante na epistemologia?",
+    "roteiro": [
+     "Define análise conceitual: responder a 'o que é conhecimento?' a partir do nosso domínio do conceito.",
+     "Distingue condições necessárias (o que todos os casos de conhecimento têm) de suficientes (o conjunto que sempre resulta em conhecimento).",
+     "Explica o método do contraexemplo: um caso que mostra que uma definição proposta falha.",
+     "Dá um exemplo: os casos de Gettier como contraexemplos à definição de conhecimento como crença verdadeira justificada."
+    ],
+    "fonte": "os",
+    "origem": "seção 7.1 (What Epistemology Studies), questão de resposta curta 2"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Qual é a explicação de conhecimento atribuída a Platão?",
+    "roteiro": [
+     "Enuncia as três condições: S sabe que P se e somente se P é verdadeira, S crê em P e S está justificado em crer em P (crença verdadeira justificada).",
+     "Justifica a crença: soa errado dizer que alguém sabe P mas não crê em P.",
+     "Justifica a verdade: não se pode saber algo falso.",
+     "Justifica a justificação: não se deve alegar saber sem ter razão para crer.",
+     "Observa que a análise foi aceita de modo geral até o século XX."
+    ],
+    "fonte": "os",
+    "origem": "seção 7.2 (Knowledge), questão de resposta curta 1"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "O que é um caso de Gettier?",
+    "roteiro": [
+     "Define: um caso, em geral hipotético, que serve de contraexemplo à análise tradicional do conhecimento.",
+     "Explica a estrutura: a pessoa tem uma crença verdadeira e justificada, mas não parece ter conhecimento.",
+     "Situa historicamente: o artigo de Gettier de 1963, com dois contraexemplos; casos parecidos já existiam antes (Dharmakīrti, século VIII).",
+     "Tira a lição: crença verdadeira justificada não é suficiente para conhecimento, embora crença e verdade continuem necessárias."
+    ],
+    "fonte": "os",
+    "origem": "seção 7.2 (Knowledge), questão de resposta curta 2"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Apresente um caso de Gettier e explique como ele funciona.",
+    "roteiro": [
+     "Descreve um caso com clareza: a miragem de Dharmakīrti, o relógio parado de Russell ou os celeiros falsos de Ginet.",
+     "Mostra que as três condições se cumprem no caso (por exemplo, o relógio costuma ser confiável, a hora lida está certa e a pessoa crê nela).",
+     "Aponta o que falha: a crença é verdadeira por sorte, ou a razão de crer não está ligada ao que a torna verdadeira.",
+     "Conclui que não há conhecimento e que a análise tradicional não basta.",
+     "Pode discutir um reparo: a cláusula 'sem falsos lemas' de Harman, que falha nos celeiros, ou a cláusula 'sem derrotadores' de Lehrer e Paxson."
+    ],
+    "fonte": "os",
+    "origem": "seção 7.2 (Knowledge), questão de resposta curta 3"
+   }
+  ],
+  "fil-etica-1": [
+   {
+    "tipo": "dissertativa",
+    "q": "Bentham achava que os prazeres só diferem em quantidade; Mill, que diferem também em qualidade. Que qualidades de prazer Mill distingue?",
+    "roteiro": [
+     "Prazeres superiores: ligados ao exercício das faculdades superiores (razão, imaginação, senso moral) e à vida social e cultural.",
+     "Prazeres inferiores: ligados às faculdades inferiores, como saciar a fome ou descansar depois de esforço físico.",
+     "Mill dá mais peso aos prazeres superiores no cálculo da utilidade.",
+     "Explica a frase de Mill de que é melhor ser Sócrates insatisfeito que um tolo satisfeito: quem conhece os dois tipos de prazer prefere o superior."
+    ],
+    "fonte": "os",
+    "origem": "seção 9.2 (Consequentialism), questão de revisão 3"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Para os utilitaristas, que consequências devem ser consideradas ao julgar se uma ação é correta?",
+    "roteiro": [
+     "Enuncia o princípio da maior felicidade: é correta a ação que produz a maior felicidade para o maior número.",
+     "Conta a felicidade de todos os envolvidos ou afetados, e não só a do agente.",
+     "Exige imparcialidade: o agente deve julgar como um espectador desinteressado e benevolente, sem favorecer a si, aos amigos ou à família.",
+     "Só as consequências contam: intenção e caráter não são moralmente relevantes, e consequências não previstas também pesam."
+    ],
+    "fonte": "os",
+    "origem": "seção 9.2 (Consequentialism), questão de revisão 4"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Como os utilitaristas determinam o que tem valor?",
+    "roteiro": [
+     "O valor repousa em prazer e dor, estados psicológicos: o prazer é intrinsecamente bom e a dor, intrinsecamente má.",
+     "O valor de uma ação depende do estado psicológico que ela causa.",
+     "Avaliam a intensidade, a duração, a certeza e a extensão do prazer ou da dor e o número de pessoas afetadas.",
+     "Concluem que o utilitarismo é uma forma de hedonismo e um método para maximizar o bem-estar."
+    ],
+    "fonte": "os",
+    "origem": "seção 8.4 (Well-Being), questão de revisão 3"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "O que é a máquina de experiências de Nozick, e como ela ajuda a pensar os limites do hedonismo?",
+    "roteiro": [
+     "Descreve o experimento (1974): ligar-se a uma máquina que dá todas as experiências que se valoriza, sem saber que tudo é ilusão.",
+     "Formula a pergunta: o bem-estar é só um estado mental que uma máquina poderia reproduzir?",
+     "Expõe a resposta de Nozick: essa não seria uma vida boa, porque não é real; queremos fazer coisas de fato.",
+     "Tira a consequência contra o hedonismo: o prazer sozinho não esgota o bem-estar, o que abre espaço para teorias do desejo ou de bens objetivos."
+    ],
+    "fonte": "os",
+    "origem": "seção 8.4 (Well-Being), questão de revisão 4"
+   }
+  ],
+  "fil-etica-9": [
+   {
+    "tipo": "dissertativa",
+    "q": "Quais são as três principais abordagens da ética normativa, e em que diferem?",
+    "roteiro": [
+     "Consequencialismo: o resultado decide; é certa a ação que produz o maior bem.",
+     "Deontologia: deveres ou regras decidem; é certa a ação conforme à regra correta (por exemplo, nunca mentir).",
+     "Ética das virtudes: o caráter e os hábitos decidem; a ação correta decorre do bom caráter.",
+     "Identifica o critério que as separa: consequências, dever ou caráter."
+    ],
+    "fonte": "os",
+    "origem": "seção 9.1 (Requirements of a Normative Moral Theory), questão de revisão 3"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Por que a pessoa exemplar é importante na ética das virtudes?",
+    "roteiro": [
+     "Situa a ética das virtudes: tornamo-nos bons cultivando o caráter, pela reflexão e pelo autoaperfeiçoamento, e não seguindo regras ou calculando consequências.",
+     "Apresenta o junzi de Confúcio: figura exemplar que vive segundo o dao, sabe o que é certo e o escolhe considerando papéis e normas sociais.",
+     "Explica a função do exemplo: mostra que a autoperfeição é alcançável pela prática e dá aos outros um modelo a imitar; por isso importa que os governantes o sejam.",
+     "Relaciona com Aristóteles: a pessoa virtuosa escolhe o certo depois de deliberar com sabedoria prática, a partir de um caráter firme."
+    ],
+    "fonte": "os",
+    "origem": "seção 9.4 (Virtue Ethics), questão de revisão 1"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "Por que os realistas morais rejeitam a distinção entre fato e valor?",
+    "roteiro": [
+     "Explica a distinção: afirmações descritivas (fatos) separadas de avaliativas (valores), usada pelos céticos contra uma moral objetiva.",
+     "Expõe a tese realista: há fatos morais objetivamente verdadeiros, como 'o assassinato é imoral'.",
+     "Apresenta a objeção de Putnam: a ciência usa valores, como simplicidade e coerência, para estabelecer fatos.",
+     "Apresenta a objeção da linguagem comum: descrições ligadas a uma função já implicam avaliação ('esta faca está cega demais' implica 'é uma faca ruim')."
+    ],
+    "fonte": "os",
+    "origem": "seção 8.1 (The Fact-Value Distinction), questão de revisão 5"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "O que defende o realismo moral?",
+    "roteiro": [
+     "Os valores éticos têm base na realidade, e raciocinar sobre ética exige um fundamento objetivo para descobrir o que é de fato bom.",
+     "Valores não são meras opiniões subjetivas: é possível fazer afirmações morais verdadeiras.",
+     "O desacordo moral não prova subjetividade: as ciências também têm debates, como o do geocentrismo.",
+     "O realista busca justificações objetivas para a moral, como Deus ou a natureza."
+    ],
+    "fonte": "os",
+    "origem": "seção 8.3 (Metaethics), questão de revisão 2"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "O que defende o antirrealismo moral?",
+    "roteiro": [
+     "Os valores éticos não se baseiam em fatos objetivos, mas em fundamentos subjetivos, como desejos e crenças.",
+     "É uma forma de ceticismo moral, e o relativismo é uma versão dele: a moral é relativa a indivíduos ou comunidades.",
+     "Expõe a crítica realista: se a moral é subjetiva, os valores ficam arbitrários e os desacordos parecem insolúveis.",
+     "Menciona a resposta de Moody-Adams: desacordos são parte inevitável da experiência moral e não obrigam ao antirrealismo."
+    ],
+    "fonte": "os",
+    "origem": "seção 8.3 (Metaethics), questão de revisão 3"
+   }
+  ]
+ }
+}

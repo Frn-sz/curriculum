@@ -1,0 +1,2319 @@
+{
+ "fontes": {
+  "eol": {
+   "t": "Essentials of Linguistics, 2nd edition",
+   "url": "https://socialsci.libretexts.org/Bookshelves/Linguistics/Essentials_of_Linguistics_2e_(Anderson_et_al.)",
+   "licenca": "CC BY-NC-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "credito": "Adaptado e traduzido de Catherine Anderson, Bronwyn Bjorkman, Derek Denis, Julianne Doner, Margaret Grant, Nathan Sanders e Ai Taniguchi, Essentials of Linguistics, 2ª ed. (eCampusOntario), na versão LibreTexts. As respostas vêm dos exercícios 'Check your understanding' do próprio livro."
+  },
+  "wfs": {
+   "t": "Writing for Success, 1st Canadian H5P Edition",
+   "url": "https://opentextbc.ca/writingforsuccessh5p/",
+   "licenca": "CC BY-NC-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "credito": "Adaptado e traduzido de Tara Horkoff, Writing for Success, 1st Canadian H5P Edition (BCcampus), a partir da adaptação canadense do livro de Saylor Academy. As respostas vêm dos exercícios H5P do próprio livro."
+  },
+  "wbl": {
+   "t": "Latin (Wikibooks)",
+   "url": "https://en.wikibooks.org/wiki/Latin",
+   "licenca": "CC BY-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "credito": "Adaptado e traduzido do livro colaborativo Latin, dos autores do Wikibooks. As respostas vêm das páginas de respostas e dos exercícios com gabarito do próprio livro."
+  }
+ },
+ "passos": {
+  "let-linguistica-1": [
+   {
+    "tipo": "multipla",
+    "q": "Qual destas afirmações sobre línguas é descritiva, e não prescritiva?",
+    "opcoes": [
+     "Uma frase como 'você não vai a lugar nenhum' tem sentido positivo, porque duas negações se anulam.",
+     "Além do singular e do plural, algumas línguas, como o inuktitut e o árabe, têm um dual para exatamente dois.",
+     "Palavras que o inglês tomou do latim deveriam manter o plural latino.",
+     "Passar tempo demais trocando mensagens no celular destrói a capacidade de escrever bem."
+    ],
+    "certa": 1,
+    "explica": "A afirmação sobre o dual relata um fato observável das línguas. As outras dizem como a língua deveria ser usada ou fazem juízos de valor, o que é prescrição.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 1.3, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Pelo que o livro diz nos primeiros capítulos, qual destes assuntos se espera estudar num curso de linguística?",
+    "opcoes": [
+     "Por que todo estudante deveria aprender latim antes de outras línguas.",
+     "Qual é o sentido verdadeiro de uma palavra, como 'literally' em inglês.",
+     "Por que o verbo vem no fim da frase em japonês e no começo em galês.",
+     "Como usar corretamente o pronome 'whom', que quase não se ouve mais."
+    ],
+    "certa": 2,
+    "explica": "A linguística pergunta como as línguas funcionam e por que variam. Não decide o que se 'deveria' estudar, qual é o sentido 'verdadeiro' de uma palavra nem como usar 'corretamente' uma forma.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 1.2, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma palavra é usada por toda uma comunidade de falantes, mas não aparece no dicionário Oxford. Do ponto de vista da linguística, o que se conclui?",
+    "opcoes": [
+     "Ela não é uma palavra de verdade enquanto o dicionário não a registrar.",
+     "É palavra da língua, porque a comunidade a usa e se entende com ela.",
+     "Só vira palavra quando uma gramática normativa aprovar o seu uso.",
+     "É gíria passageira, e por isso fica fora do estudo da língua."
+    ],
+    "certa": 1,
+    "explica": "O dicionário não decide o que é palavra real: se as pessoas a usam, ela é uma palavra da língua.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 7.10, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Verdadeiro ou falso, segundo o capítulo 1: 'Estudar linguística vai deixar a sua gramática melhor'. Qual resposta está de acordo com o livro?",
+    "opcoes": [
+     "Verdadeiro: a linguística ensina as regras corretas que a escola às vezes esquece.",
+     "Verdadeiro: quem conhece fonética e sintaxe passa a falar sem desvios da norma.",
+     "Falso: a linguística descreve a gramática que o falante já tem, sem corrigir o uso dele.",
+     "Falso: a linguística só estuda línguas mortas e não trata da língua do dia a dia."
+    ],
+    "certa": 2,
+    "explica": "O gabarito é 'falso'. O capítulo trata a gramática como o conhecimento que todo falante já tem, e a linguística como a descrição desse conhecimento, não como um curso de correção.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 1.4, Check your understanding, questão 3"
+   }
+  ],
+  "let-linguistica-5": [
+   {
+    "tipo": "multipla",
+    "q": "Em linguística, o que significa dizer que uma frase é gramatical?",
+    "opcoes": [
+     "Que ela segue as regras da gramática correta, como as dos manuais de estilo.",
+     "Que ela transmite a mensagem pretendida, mesmo que tenha outra forma.",
+     "Que ela aparece em textos de bons escritores e em gramáticas de prestígio.",
+     "Que ela é gerada pela gramática mental de alguém que sabe a língua."
+    ],
+    "certa": 3,
+    "explica": "Gramaticalidade, em linguística, depende só de a frase ser gerada pela gramática mental de quem usa a língua, e não de regras de como a língua 'deveria' ser.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 6.1, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por que importa, para uma teoria da sintaxe, que as gramáticas das línguas possam gerar um número potencialmente infinito de frases novas?",
+    "opcoes": [
+     "Porque as crianças ouvem infinitas frases e assim têm evidência de sobra para montar a gramática.",
+     "Porque a gramática mental não pode ser uma lista de frases: tem de combinar peças de modos novos.",
+     "Porque mostra que o uso da língua é criativo e que as regras não podem ser muito rígidas.",
+     "Porque prova que não existe diferença entre frases gramaticais e agramaticais."
+    ],
+    "certa": 1,
+    "explica": "Ninguém ouve infinitas frases. A gerabilidade mostra que tipo de gramática mental os humanos constroem: um sistema que combina peças, não uma lista de frases aceitáveis.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 6.1, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Para a maioria dos falantes de inglês, como se classifica a frase 'The students asks after class questions many'?",
+    "opcoes": [
+     "Gramatical e de sentido comum.",
+     "Gramatical, mas semanticamente estranha (#).",
+     "Agramatical (*), embora o sentido que transmite seja comum.",
+     "Gramatical num registro informal, mas não na escrita."
+    ],
+    "certa": 2,
+    "explica": "Para a maioria dos falantes de inglês, a frase não é gerada pela gramática (concordância e ordem erradas), embora a ideia transmitida seja corriqueira.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 6.1, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destes é um exemplo de conhecimento implícito, que usamos sem conseguir explicar?",
+    "opcoes": [
+     "Como fazer a receita de bolo da sua avó, que você saberia ensinar passo a passo.",
+     "Como calcular a área de um círculo, fórmula aprendida e decorada na escola.",
+     "Reconhecer a voz da sua irmã ao telefone, sem saber dizer o que a distingue.",
+     "Saber de cor as capitais dos estados, que você poderia recitar numa prova."
+    ],
+    "certa": 2,
+    "explica": "Reconhecemos a voz de alguém sem conseguir descrever o que a distingue: é conhecimento implícito, como o conhecimento da gramática. A receita e a fórmula são conhecimentos conscientes.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 1.1, Check your understanding, questão 3"
+   }
+  ],
+  "let-linguistica-6": [
+   {
+    "tipo": "multipla",
+    "q": "Em Newfoundland, no Canadá, são gramaticais em inglês frases como 'I eats toast for breakfast every day' e 'You knows the answer'. Em que parte da gramática essa variedade difere do inglês padronizado do Canadá?",
+    "opcoes": [
+     "Fonética",
+     "Fonologia",
+     "Morfologia",
+     "Sintaxe"
+    ],
+    "certa": 2,
+    "explica": "A diferença está na forma do verbo: no padrão seriam 'I eat' e 'you know'. É uma diferença morfológica.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 1.1, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destas perguntas pertence ao estudo da fonologia, e não ao da fonética?",
+    "opcoes": [
+     "Como o corpo articula o sinal linguístico com a língua, os lábios e a laringe.",
+     "Como o corpo percebe o sinal linguístico que chega ao ouvido ou aos olhos.",
+     "Que combinações das unidades físicas de uma língua são válidas ou inválidas.",
+     "Como as ondas sonoras da fala se propagam no ar até o ouvinte."
+    ],
+    "certa": 2,
+    "explica": "A fonologia estuda quais combinações de unidades são válidas e como elas se alteram ao se combinar. Articulação, percepção e acústica pertencem à fonética.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 4.1, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destes termos se define como a menor unidade separável da língua?",
+    "opcoes": [
+     "morfema",
+     "palavra",
+     "fonema",
+     "enunciado"
+    ],
+    "certa": 1,
+    "explica": "A palavra é a menor unidade que pode ficar sozinha. O morfema e o fonema são menores, mas não são separáveis; o enunciado é separável, mas não é o menor.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.1, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Como se classifica a frase inglesa 'Ideas uncover dolphins' ('Ideias descobrem golfinhos')?",
+    "opcoes": [
+     "Agramatical (*): as palavras não se encaixam na forma de uma frase.",
+     "Gramatical e sem nada de estranho, em qualquer contexto.",
+     "Agramatical (*), porque o sujeito não pode ser um substantivo abstrato.",
+     "Gramatical, mas semanticamente estranha (#)."
+    ],
+    "certa": 3,
+    "explica": "As palavras se combinam na forma certa para o inglês, então a frase é gramatical. O problema está no sentido, não na sintaxe.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 6.1, Check your understanding, questão 4"
+   }
+  ],
+  "let-linguistica-8": [
+   {
+    "tipo": "multipla",
+    "q": "Como as pessoas podem impedir que a língua se deteriore?",
+    "opcoes": [
+     "Ensinando a gramática correta nas escolas desde cedo.",
+     "Publicando dicionários completos e de fácil acesso.",
+     "Corrigindo os outros toda vez que cometem um erro.",
+     "Ninguém consegue impedir a língua de mudar."
+    ],
+    "certa": 3,
+    "explica": "O livro trata a mudança como parte normal da vida de qualquer língua usada: não há como detê-la, e mudar não é deteriorar.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 2.5, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por que 'thou' e 'thee', pronomes de segunda pessoa do singular, desapareceram do inglês?",
+    "opcoes": [
+     "Porque as escolas do século XVI deixaram de ensinar a gramática adequada.",
+     "Porque a sociedade ficou menos individualista e dispensou os pronomes singulares.",
+     "Porque o governo da época reprimiu a liberdade de expressão.",
+     "Porque a língua continua mudando enquanto as pessoas a usam."
+    ],
+    "certa": 3,
+    "explica": "A resposta do gabarito é a mais simples: a língua muda enquanto é usada. As outras atribuem a mudança a decadência escolar, política ou moral.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 2.5, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "No inglês, 'the house is building' ('a casa está construindo') deu lugar a 'the house is being built' ('a casa está sendo construída'). Como se descreve essa mudança?",
+    "opcoes": [
+     "Mudança externa, porque as pessoas deixaram de ver os prédios como seres animados.",
+     "Mudança interna que passou por um período de variação.",
+     "Mudança interna que aconteceu de uma vez, sem período de variação.",
+     "Mudança externa, causada pela busca de uma articulação mais fácil."
+    ],
+    "certa": 1,
+    "explica": "Comentaristas registraram a forma nova enquanto ela se espalhava, com uns usando e outros condenando: houve variação. E nada de fora da língua a provocou.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 14.1, Check your understanding, questão 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O que acontece, em geral, com a complexidade de uma língua depois de uma mudança?",
+    "opcoes": [
+     "Fica maior, e por isso as línguas modernas são mais complexas que as antigas.",
+     "Fica menor, e por isso a fala dos adolescentes de hoje parece mais preguiçosa.",
+     "Não há padrão: uma mudança pode tornar um aspecto mais complexo, mais simples ou nenhum dos dois.",
+     "Fica igual em tudo, porque cada mudança é compensada por outra no mesmo ponto."
+    ],
+    "certa": 2,
+    "explica": "Qualquer mudança pode complicar, simplificar ou não alterar um aspecto da língua, e a direção pode se inverter depois. Línguas antigas não eram mais simples nem mais complexas.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 14.1, Check your understanding, questão 5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O que resume melhor a ideia de difusão lexical?",
+    "opcoes": [
+     "Uma mudança sonora começa regular e depois fica esporádica.",
+     "Uma mudança sonora começa esporádica, em poucas palavras, e depois fica regular.",
+     "Uma mudança sonora começa condicionada e depois perde o ambiente.",
+     "Uma mudança sonora começa sem condição e depois ganha um ambiente."
+    ],
+    "certa": 1,
+    "explica": "Na difusão lexical a mudança atinge primeiro algumas palavras e se espalha pelo léxico até ficar regular. A presença ou não de ambiente condicionador não entra na definição.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 14.3, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O francês 'boutique' vem do latim 'apothēca' ('depósito'). Com o artigo, a forma seria algo como 'l'abotica', que passou a ser entendida como 'la botica', e a vogal inicial foi para o artigo. Que tipo de mudança é essa?",
+    "opcoes": [
+     "Nivelamento analógico",
+     "Extensão analógica",
+     "Reanálise",
+     "Etimologia popular"
+    ],
+    "certa": 2,
+    "explica": "A fronteira entre morfemas existentes mudou de lugar: a vogal passou do nome para o artigo. Não se criou morfema novo nem se alterou o número de alomorfes de um paradigma.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 14.4, Check your understanding, questão 4"
+   }
+  ],
+  "let-linguistica-9": [
+   {
+    "tipo": "multipla",
+    "q": "Segundo o princípio de cooperação, o que se espera que um adulto faça quando o interlocutor parece violar uma máxima?",
+    "opcoes": [
+     "Ficar confuso e abandonar a conversa, que deixou de fazer sentido.",
+     "Acusar o outro de não cooperar e cobrar uma resposta direta.",
+     "Ignorar o que foi dito e mudar de assunto sem comentar.",
+     "Tentar entender o que foi dito como algo que respeita as máximas."
+    ],
+    "certa": 3,
+    "explica": "O ouvinte supõe que o outro coopera e procura uma leitura em que a fala faça sentido. É desse esforço que nascem as inferências.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.6, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na descrição formal do contexto de uma conversa, o que é o terreno comum (Common Ground)?",
+    "opcoes": [
+     "O conjunto de proposições que todos os participantes concordam ser verdadeiras.",
+     "A pilha de perguntas ou temas em discussão naquele momento.",
+     "O conjunto de proposições que um participante declara publicamente acreditar.",
+     "O conjunto de tudo o que é verdade no mundo em que a conversa acontece."
+    ],
+    "certa": 0,
+    "explica": "O terreno comum reúne o que todos aceitaram como verdadeiro. A pilha de perguntas é a QUD, e o que cada um declara acreditar é o seu conjunto de compromissos.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.11, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "E o que é a QUD (Question Under Discussion, a pergunta em discussão)?",
+    "opcoes": [
+     "O conjunto de proposições que todos aceitam como verdadeiras.",
+     "O conjunto de proposições com que um participante se comprometeu publicamente.",
+     "A pilha de perguntas, ou temas, que a conversa está tratando.",
+     "A lista de perguntas que o ouvinte ainda não teve coragem de fazer."
+    ],
+    "certa": 2,
+    "explica": "A QUD guarda as perguntas ou temas abertos na conversa; o terreno comum e os compromissos individuais são outros componentes do contexto.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.11, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Verdadeiro ou falso: 'Perguntar se p (INTERR p) propõe pôr p ou não-p no terreno comum.' Qual resposta segue o livro?",
+    "opcoes": [
+     "Falso: perguntar não muda nada no contexto da conversa; só a asserção muda.",
+     "Verdadeiro: a pergunta põe 'p ou não-p?' na QUD, e a alternativa aceita entra no terreno comum.",
+     "Falso: perguntar põe p diretamente no terreno comum, do mesmo jeito que uma asserção.",
+     "Verdadeiro: a pergunta põe p e não-p ao mesmo tempo no terreno comum da conversa."
+    ],
+    "certa": 1,
+    "explica": "INTERR p põe a pergunta no topo da QUD; quando os participantes concordam numa das alternativas, ela entra no terreno comum.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.13, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Sejam p, q e r três proposições sobre datas de nascimento, DC_{A} e DC_{B} os compromissos de Aya e de Bo, e CG o terreno comum, com a QUD vazia. Qual destes estados de uma conversa é impossível?",
+    "opcoes": [
+     "DC_{A} = {p}, DC_{B} = {q}, CG = { }",
+     "DC_{A} = {p, q, r}, DC_{B} = {p, q, r}, CG = {p, q, r}",
+     "DC_{A} = {p, ¬q, r}, DC_{B} = {p, q, r}, CG = {p, r}",
+     "DC_{A} = { }, DC_{B} = { }, CG = {p, ¬p}"
+    ],
+    "certa": 3,
+    "explica": "O terreno comum é a interseção dos compromissos e não pode conter contradições. Os outros três estados são possíveis, inclusive o de quem não concordou em nada.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.14, Check your understanding, questão 1"
+   }
+  ],
+  "let-linguistica-10": [
+   {
+    "tipo": "multipla",
+    "q": "Qual destes fatos é boa evidência da importância do ambiente linguístico na aquisição?",
+    "opcoes": [
+     "Uma criança adotada ao nascer adquire a língua dos pais adotivos.",
+     "Um recém-nascido distingue a voz de uma criança da voz de um adulto.",
+     "Crianças que passam muito tempo diante de telas falam mais tarde.",
+     "Crianças surdas aprendem a sinalizar porque não ouvem a língua falada."
+    ],
+    "certa": 0,
+    "explica": "A criança adquire a língua que a cerca, e não a dos pais biológicos: é o ambiente que decide qual língua se aprende.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 11.1, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "No paradigma da sucção de alta amplitude, que observação os pesquisadores tomam como sinal de que o bebê notou a diferença entre dois estímulos?",
+    "opcoes": [
+     "O bebê suga num ritmo alto desde o início.",
+     "O ritmo de sucção cai depois de ter sido alto.",
+     "O ritmo de sucção volta a subir depois de ter caído.",
+     "O bebê para de sugar assim que o estímulo começa."
+    ],
+    "certa": 2,
+    "explica": "O ritmo cai quando o bebê se acostuma ao estímulo; se volta a subir quando o estímulo muda, ele percebeu a diferença.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 11.2, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O tailandês opõe /p/ a /pʰ/ (aspirado). Um bebê de seis meses criado num lar de língua inglesa, onde essa oposição não distingue palavras, provavelmente consegue ouvir a diferença?",
+    "opcoes": [
+     "Muito provavelmente sim, porque nessa idade ainda distingue contrastes de outras línguas.",
+     "Muito provavelmente não, porque o inglês não usa esse contraste para distinguir palavras.",
+     "Só se os pais também falarem tailandês em casa.",
+     "Só depois dos dois anos, quando aprende as primeiras palavras."
+    ],
+    "certa": 0,
+    "explica": "Bebês pequenos percebem contrastes de qualquer língua. A sensibilidade aos contrastes que a língua ao redor não usa diminui por volta do fim do primeiro ano.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 11.3, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por volta de 0;6, bebês surdos e ouvintes balbuciam com a voz. Aos 0;10, os ouvintes continuam, e o balbucio vocal dos surdos fica mais raro. Qual a explicação mais provável?",
+    "opcoes": [
+     "Os bebês surdos controlam menos os articuladores da fala.",
+     "Os bebês surdos não têm acesso à língua falada para moldar o balbucio.",
+     "Os bebês surdos têm língua de sinais no ambiente e deixam a voz de lado.",
+     "Os bebês surdos começam a falar palavras mais cedo e param de balbuciar."
+    ],
+    "certa": 1,
+    "explica": "O balbucio se molda pela língua que a criança percebe. Sem acesso à fala, o balbucio vocal do bebê surdo perde força.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 11.4, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma criança cujo pai tem barba chama de 'papai' qualquer pessoa barbuda. Como está o sentido dessa palavra para ela?",
+    "opcoes": [
+     "Subextendido, porque ela aplica a palavra a menos coisas que o adulto.",
+     "Superextendido, porque ela aplica a palavra a mais coisas que o adulto.",
+     "Idêntico ao do adulto, porque a barba é traço de quem é pai.",
+     "Sem relação com o sentido adulto, porque foi inventado pela criança."
+    ],
+    "certa": 1,
+    "explica": "A criança estende a palavra além do uso adulto, a todos os barbudos: é superextensão.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 11.4, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Pais de crianças surdas que pensam num implante coclear às vezes evitam a língua de sinais, com medo de que ela atrase a fala. Segundo o capítulo, o medo se justifica?",
+    "opcoes": [
+     "Sim, porque crianças bilíngues costumam atrasar em relação às monolíngues.",
+     "Sim, porque a modalidade sinalizada interfere na modalidade falada.",
+     "Não, porque o implante dá uma entrada tão boa que a fala virá fácil de qualquer jeito.",
+     "Não, porque adquirir a gramática de uma língua de sinais facilita a aquisição da fala depois do implante."
+    ],
+    "certa": 3,
+    "explica": "Ter uma língua plena desde cedo, ainda que sinalizada, ajuda a aquisição da língua falada após o implante. O gabarito rejeita a ideia de que o bilinguismo atrasa ou de que uma modalidade atrapalha a outra.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 11.9, Check your understanding, questão 2"
+   }
+  ],
+  "let-fonologia-1": [
+   {
+    "tipo": "multipla",
+    "q": "Qual destas partes do corpo não se considera parte do trato vocal, porque normalmente não serve para produzir sons nas línguas faladas?",
+    "opcoes": [
+     "a cavidade nasal",
+     "a faringe",
+     "o esôfago",
+     "a cavidade oral"
+    ],
+    "certa": 2,
+    "explica": "O esôfago liga o trato vocal ao estômago, e as línguas faladas não usam ar que entra ou sai do estômago. Cavidade nasal, cavidade oral e faringe são as três regiões do trato vocal.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.2, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destes modos de produzir som com o corpo é usado como fone em algumas línguas faladas?",
+    "opcoes": [
+     "o arroto, com ar vindo do estômago",
+     "o estalo de língua (clique)",
+     "a batida de palmas",
+     "o estalar dos dedos"
+    ],
+    "certa": 1,
+    "explica": "Cliques são fones de línguas como o hadza e o isiZulu. Arroto vem do estômago, e palmas e estalos de dedos usam as mãos, que não produzem fones de línguas faladas.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.2, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que partes da língua formam a sua parte da frente, usada como articulador ativo?",
+    "opcoes": [
+     "a ponta e a lâmina",
+     "o dorso e a raiz",
+     "a lâmina e o véu palatino",
+     "a ponta e o palato duro"
+    ],
+    "certa": 0,
+    "explica": "A frente da língua reúne ponta e lâmina. Dorso e raiz ficam atrás; véu e palato duro são partes do céu da boca, não da língua.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.3, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destes é um articulador passivo do trato vocal?",
+    "opcoes": [
+     "a faringe",
+     "o palato duro",
+     "o lábio inferior",
+     "a glote"
+    ],
+    "certa": 1,
+    "explica": "Palato duro, crista alveolar e úvula são articuladores passivos. A faringe é uma região aberta, o lábio inferior é ativo (ou inferior), e a glote é a abertura entre as pregas vocais.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.3, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que lugar de articulação, um tanto estranho, usa os mesmos articuladores da fonação?",
+    "opcoes": [
+     "faríngeo",
+     "palatal",
+     "glotal",
+     "bilabial"
+    ],
+    "certa": 2,
+    "explica": "A fonação acontece na laringe, entre as pregas vocais, que são também os articuladores das consoantes glotais.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.3, Check your understanding, questão 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Os articuladores passivos normalmente não se movem, mas o lábio superior é exceção. Que outro articulador passivo também se move, e decide com a sua posição se uma oclusiva é oral ou nasal?",
+    "opcoes": [
+     "o palato duro",
+     "os dentes superiores",
+     "a crista alveolar",
+     "o véu palatino"
+    ],
+    "certa": 3,
+    "explica": "O véu palatino sobe e fecha a passagem para o nariz (oclusiva oral) ou desce e a abre (oclusiva nasal). Palato duro, dentes e alvéolos não se movem.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.4, Check your understanding, questão 4"
+   }
+  ],
+  "let-fonologia-2": [
+   {
+    "tipo": "multipla",
+    "q": "Como se define normalmente o lugar de articulação de uma consoante?",
+    "opcoes": [
+     "Pela combinação de um articulador ativo com um passivo.",
+     "Pela combinação de quaisquer dois articuladores.",
+     "Por uma parte da língua junto com uma parte do céu da boca.",
+     "Pelo ponto da cavidade oral em que o ar é estreitado."
+    ],
+    "certa": 0,
+    "explica": "O lugar combina um articulador que se move com outro, ativo ou passivo. Nem todo lugar usa a língua ou o céu da boca, e há constrições fora da boca, na faringe e na laringe.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.3, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que outro nome tem a vibração das pregas vocais?",
+    "opcoes": [
+     "fonação",
+     "vozeamento",
+     "glote",
+     "articulação"
+    ],
+    "certa": 1,
+    "explica": "Vozeamento é a vibração das pregas vocais. Fonação é mais geral, porque inclui também a ausência de vibração; glote é a abertura entre as pregas.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.3, Check your understanding, questão 5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destes modos de articulação deixa a abertura mais larga na cavidade oral?",
+    "opcoes": [
+     "oclusiva oral",
+     "fricativa",
+     "oclusiva nasal",
+     "aproximante"
+    ],
+    "certa": 3,
+    "explica": "A aproximante deixa passagem larga. A oclusiva oral fecha tudo, a fricativa deixa uma fresta estreita, e a nasal fecha a boca e solta o ar pelo nariz.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.4, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Contínuas são as consoantes em que o ar passa sem parar pela cavidade oral. Qual destes modos pertence à classe das contínuas?",
+    "opcoes": [
+     "oclusiva oral",
+     "africada",
+     "fricativa",
+     "oclusiva nasal"
+    ],
+    "certa": 2,
+    "explica": "Fricativas e aproximantes são contínuas. A africada começa com fechamento total, e a nasal fecha a boca, mesmo deixando o ar sair pelo nariz.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.4, Check your understanding, questão 3"
+   }
+  ],
+  "let-fonologia-3": [
+   {
+    "tipo": "multipla",
+    "q": "Que aspecto da qualidade da vogal depende da posição vertical da língua na boca?",
+    "opcoes": [
+     "a altura",
+     "a anterioridade",
+     "o arredondamento",
+     "a nasalidade"
+    ],
+    "certa": 0,
+    "explica": "Altura é a posição vertical da língua; anterioridade é a horizontal; arredondamento depende dos lábios; nasalidade depende do véu palatino.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.5, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por causa do movimento da mandíbula, há uma relação entre altura e anterioridade das vogais. Qual frase a expressa melhor?",
+    "opcoes": [
+     "Vogais posteriores baixas tendem a ser mais anteriores que as posteriores altas.",
+     "Vogais anteriores altas tendem a ser mais recuadas que as anteriores baixas.",
+     "Vogais anteriores baixas tendem a ser mais recuadas que as anteriores altas.",
+     "Vogais posteriores altas tendem a ser mais anteriores que as posteriores baixas."
+    ],
+    "certa": 2,
+    "explica": "As vogais altas têm mais distância entre frente e trás do que as baixas, então a anterior baixa fica mais recuada. As posteriores têm anterioridade parecida em qualquer altura.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.5, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que diferença de articulação separa uma vogal oral de uma vogal nasal?",
+    "opcoes": [
+     "Na oral o véu palatino está levantado; na nasal, abaixado.",
+     "Na oral o véu palatino está abaixado; na nasal, levantado.",
+     "Na oral a cavidade nasal está levantada; na nasal, abaixada.",
+     "Na oral a língua fica mais alta; na nasal, mais baixa."
+    ],
+    "certa": 0,
+    "explica": "Com o véu abaixado, o ar passa também pelo nariz e a vogal fica nasal. A cavidade nasal é um espaço, não um articulador que se mova.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.5, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Considerando só três alturas (alta, média e baixa), qual destes símbolos do AFI representa uma vogal da mesma altura que [u]?",
+    "opcoes": [
+     "[ɔ]",
+     "[ɑ]",
+     "[o]",
+     "[i]"
+    ],
+    "certa": 3,
+    "explica": "[i] e [u] são altas (o gabarito aceita também [ʊ]). [ɔ] e [o] são médias e [ɑ] é baixa, embora [ɔ], [o] e [ɑ] sejam posteriores como [u].",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.6, Check your understanding, questão 5"
+   }
+  ],
+  "let-fonologia-4": [
+   {
+    "tipo": "multipla",
+    "q": "Qual é o símbolo do AFI para uma oclusiva velar surda?",
+    "opcoes": [
+     "[ɡ]",
+     "[k]",
+     "[t]",
+     "[x]"
+    ],
+    "certa": 1,
+    "explica": "[k] é a oclusiva velar surda. [ɡ] é sonora, [t] é alveolar e [x] é fricativa.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.6, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destes símbolos representa uma consoante com o mesmo lugar de articulação de [n]?",
+    "opcoes": [
+     "[m]",
+     "[ʒ]",
+     "[s]",
+     "[ŋ]"
+    ],
+    "certa": 2,
+    "explica": "[n] é alveolar, como [s] (e [d]). [m] tem o mesmo modo, mas é bilabial; [ʒ] é pós-alveolar; [ŋ] é velar.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.6, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que propriedades articulatórias [θ] e [ʃ] têm em comum?",
+    "opcoes": [
+     "o lugar e o modo (ambas pós-alveolares e fricativas)",
+     "a fonação (surdas) e o modo (fricativas)",
+     "o lugar de articulação e a fonação (ambas surdas)",
+     "só o lugar, porque as duas usam a lâmina da língua"
+    ],
+    "certa": 1,
+    "explica": "As duas são fricativas surdas. O lugar difere: [θ] é interdental e [ʃ] é pós-alveolar, embora ambas usem a lâmina da língua.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.6, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual é o símbolo do AFI para a vogal média anterior não arredondada frouxa (lax), como o 'é' de 'pé'?",
+    "opcoes": [
+     "[e]",
+     "[ɔ]",
+     "[ɪ]",
+     "[ɛ]"
+    ],
+    "certa": 3,
+    "explica": "[ɛ] é a média anterior frouxa. [e] é tensa, [ɔ] é posterior arredondada e [ɪ] é alta.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.6, Check your understanding, questão 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na notação fonológica, como se escrevem os alofones e os fonemas?",
+    "opcoes": [
+     "Alofones entre barras /…/, fonemas entre colchetes […].",
+     "Alofones entre colchetes […], fonemas entre barras /…/.",
+     "Os dois entre colchetes, com o fonema em itálico.",
+     "Os dois entre barras, com o alofone sublinhado."
+    ],
+    "certa": 1,
+    "explica": "Alofones são fones e se escrevem como fones, entre colchetes. Fonemas são mais abstratos e ficam entre barras.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 4.1, Check your understanding, questão 3"
+   }
+  ],
+  "let-fonologia-5": [
+   {
+    "tipo": "multipla",
+    "q": "Qual frase resume melhor a relação entre fonema e alofone?",
+    "opcoes": [
+     "Um fonema é um tipo de alofone.",
+     "Um alofone é um conjunto de fonemas.",
+     "Um alofone é um tipo de fonema.",
+     "Um fonema é um conjunto de alofones."
+    ],
+    "certa": 3,
+    "explica": "O fonema reúne os fones que contam como o mesmo som; cada alofone é um fone só.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 4.1, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "No mocho', língua maia do sul do México, qual destes pares NÃO é um par mínimo? ([x] é fricativa velar surda; [ː] alonga a vogal.)",
+    "opcoes": [
+     "[jaʔ] 'água' e [naʔ] 'irmã mais velha, tia'",
+     "[mis] 'gato' e [piʃ] 'tomate'",
+     "[bix] 'nome' e [bit] 'estar doente'",
+     "[ʔoŋ] 'ir' e [ʔoːŋ] 'abacate'"
+    ],
+    "certa": 1,
+    "explica": "Um par mínimo difere numa só posição. [mis] e [piʃ] diferem na primeira e na última consoante; nos outros pares só um fone muda, até mesmo a vogal longa, que conta como um fone.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 4.3, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Em kanien'kéha (mohawk), [k] só aparece no fim da palavra ou antes de consoante surda, e [ɡ] só antes de sons sonoros. Qual a melhor análise de [k] e [ɡ]?",
+    "opcoes": [
+     "Estão em distribuição contrastiva e são alofones de fonemas diferentes.",
+     "Estão em distribuição complementar, mas são fonemas diferentes, porque diferem no vozeamento.",
+     "Estão em distribuição complementar, são parecidos foneticamente e provavelmente são alofones do mesmo fonema.",
+     "Estão em distribuição contrastiva, mas são alofones do mesmo fonema, porque são parecidos."
+    ],
+    "certa": 2,
+    "explica": "Os dois nunca aparecem no mesmo ambiente e só diferem no vozeamento: distribuição complementar mais semelhança fonética indicam alofones de um fonema.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 4.4, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O que descreve melhor o procedimento geral da análise fonêmica?",
+    "opcoes": [
+     "Organizar fones em fonemas com base na distribuição dos fones.",
+     "Organizar fonemas em fones com base na distribuição dos fonemas.",
+     "Organizar fones em fonemas com base nos alofones de cada fone.",
+     "Organizar fonemas em fones com base no significado das palavras."
+    ],
+    "certa": 0,
+    "explica": "Os fonemas são grupos de fones, e o critério de agrupamento é a distribuição. Fones não têm alofones; fonemas é que têm.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 4.5, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Em malaio de Johore: [mãkan] 'comer', [tijap] 'cada', [waŋĩ] 'perfumado', [asli] 'original', [itu] 'aquilo', [rɛnĩʔ] 'torto', [taŋãh] 'meio', [kisa] 'girar', [nãkal] 'travesso', [mĩleʔ] 'possuir'. Qual a fonemização mais razoável de [a], [ã], [i] e [ĩ]?",
+    "opcoes": [
+     "/ã/ tem os alofones [a], depois de consoante oral, e [ã] nos outros casos; o mesmo com /ĩ/.",
+     "/a/ tem os alofones [ã], depois de oclusiva nasal, e [a] nos outros casos; o mesmo com /i/.",
+     "/a/ tem os alofones [i], antes de consoante surda, e [a] nos outros casos; /ã/ tem [ĩ] e [ã].",
+     "[a], [ã], [i] e [ĩ] são quatro fonemas distintos, porque há pares mínimos entre eles."
+    ],
+    "certa": 1,
+    "explica": "As vogais nasais só aparecem logo depois de [m], [n] ou [ŋ], e as orais nos demais ambientes. Contra a primeira opção há [asli], com [a] no início da palavra, e não depois de consoante oral.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 4.6, Check your understanding, questão 4"
+   }
+  ],
+  "let-fonologia-6": [
+   {
+    "tipo": "multipla",
+    "q": "Como se chama um conjunto exaustivo de fones com propriedades fonéticas comuns, como lugar e modo, e comportamento fonológico comum?",
+    "opcoes": [
+     "distribuição",
+     "classe natural",
+     "fonema",
+     "sílaba"
+    ],
+    "certa": 1,
+    "explica": "É a classe natural. Distribuição é um padrão de ambientes, e o fonema reúne fones que costumam ter propriedades e comportamentos diferentes.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 4.2, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destes conjuntos forma a classe das obstruintes?",
+    "opcoes": [
+     "oclusivas nasais, aproximantes e vogais",
+     "oclusivas orais, oclusivas nasais e fricativas",
+     "oclusivas orais, fricativas e africadas",
+     "fricativas, africadas e aproximantes"
+    ],
+    "certa": 2,
+    "explica": "Obstruintes são oclusivas orais, fricativas e africadas. Nasais e aproximantes são soantes.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.4, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Você vai analisar [m], [n], [ŋ], [b], [d] e [ɡ] numa língua da qual não sabe nada, e há dados demais para olhar os seis de uma vez. Qual destes agrupamentos é um bom ponto de partida?",
+    "opcoes": [
+     "Grupo 1: [m], [n]; grupo 2: [b], [d]; grupo 3: [ŋ], [ɡ].",
+     "Grupo 1: [m], [d], [ŋ]; grupo 2: [b], [n], [ɡ].",
+     "Grupo 1: [m], [n], [ŋ]; grupo 2: [b], [d], [ɡ].",
+     "Grupo 1: [m], [b], [n]; grupo 2: [d], [ŋ], [ɡ]."
+    ],
+    "certa": 2,
+    "explica": "Cada grupo deve ser uma classe natural: nasais de um lado, oclusivas sonoras de outro (o gabarito aceita também separar por lugar). Os outros agrupamentos misturam classes.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 4.6, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Em malaio de Johore, [ĩ] e [ã] aparecem depois de oclusivas nasais, e [i] e [a] nos outros ambientes. Pelo princípio da simplicidade, que regra explica os dados?",
+    "opcoes": [
+     "vogais altas → nasalizadas / oclusiva nasal ▁",
+     "vogais → nasalizadas / ▁ oclusiva nasal",
+     "vogais altas → nasalizadas / ▁ oclusiva nasal",
+     "vogais → nasalizadas / oclusiva nasal ▁"
+    ],
+    "certa": 3,
+    "explica": "A regra mais simples atinge a classe inteira das vogais, e não só as altas, e o ambiente é depois da nasal. Ela prevê que /e/ e /o/ também se nasalizem ali.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 4.7, Check your understanding, questão 2"
+   }
+  ],
+  "let-fonologia-7": [
+   {
+    "tipo": "multipla",
+    "q": "Como se chama a posição mais proeminente da sílaba, que normalmente contém a vogal ou, às vezes, uma consoante silábica?",
+    "opcoes": [
+     "ataque",
+     "coda",
+     "núcleo",
+     "rima"
+    ],
+    "certa": 2,
+    "explica": "O núcleo é a posição mais proeminente. O ataque reúne as consoantes do início, e a coda as do fim.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.10, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que tipos de sílaba as línguas faladas tendem a preferir?",
+    "opcoes": [
+     "Sílabas fechadas e sem ataque, como VC.",
+     "Sílabas fechadas e com ataque, como CVC.",
+     "Sílabas abertas e sem ataque, como V.",
+     "Sílabas abertas e com ataque, como CV."
+    ],
+    "certa": 3,
+    "explica": "As línguas tendem a evitar codas e a querer ataques. Por isso CV é a sílaba preferida.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.10, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destas afirmações sobre a hierarquia de sonoridade está correta?",
+    "opcoes": [
+     "As obstruintes são mais sonoras que as oclusivas nasais.",
+     "As oclusivas nasais são mais sonoras que as obstruintes.",
+     "As consoantes são mais sonoras que as vogais.",
+     "Todas as consoantes têm a mesma sonoridade."
+    ],
+    "certa": 1,
+    "explica": "Nasais são mais sonoras que obstruintes, e vogais mais sonoras que consoantes.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 3.10, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O hebraico tem palavras como [dli] 'balde', e o inglês não pode ter palavras assim, embora tenha os fones [d], [l] e [i]. Isso é um exemplo de quê?",
+    "opcoes": [
+     "de restrições fonotáticas, que dizem quais combinações são possíveis",
+     "de classes naturais diferentes nas duas línguas",
+     "de alofonia, porque [d] e [l] são o mesmo fonema",
+     "de uma diferença no inventário de fones das duas línguas"
+    ],
+    "certa": 0,
+    "explica": "Os fones existem nas duas línguas; o que muda é a combinação permitida no início da sílaba, que é assunto da fonotática.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 4.2, Check your understanding, questão 1"
+   }
+  ],
+  "let-fonologia-9": [
+   {
+    "tipo": "multipla",
+    "q": "Qual é a melhor formulação do princípio de fidelidade?",
+    "opcoes": [
+     "Todo fone [X] é o alofone padrão de algum fonema /X/, com o mesmo símbolo.",
+     "Todo fonema /X/ tem um alofone padrão [Y], com outro símbolo e outro valor.",
+     "Todo fonema /X/ tem um alofone padrão [X], com o mesmo símbolo e o mesmo valor.",
+     "Todo fone [X] é o alofone padrão de algum fonema /Y/, com outro símbolo."
+    ],
+    "certa": 2,
+    "explica": "Fidelidade: o fonema se pronuncia, por padrão, como ele mesmo. Se todo fone fosse padrão de um fonema próprio, não haveria agrupamento.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 4.7, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Pela regra do malaio de Johore, vogais → nasalizadas / oclusiva nasal ▁, qual é a representação subjacente esperada de [mãkan] 'comer'?",
+    "opcoes": [
+     "/mãkan/",
+     "/makan/",
+     "/makãn/",
+     "/mãkãn/"
+    ],
+    "certa": 1,
+    "explica": "[ã] é alofone de /a/, então nenhuma forma subjacente tem /ã/. A regra nasaliza o primeiro /a/, que vem depois de [m], e deixa o segundo, que vem depois de [k].",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 4.7, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Pela mesma regra, qual é a representação de superfície esperada para /waŋi/ 'perfumado'?",
+    "opcoes": [
+     "[waŋi]",
+     "[wãŋi]",
+     "[wãŋĩ]",
+     "[waŋĩ]"
+    ],
+    "certa": 3,
+    "explica": "O /a/ vem depois de [w], que não é nasal, e fica oral; o /i/ vem depois de [ŋ] e se nasaliza.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 4.7, Check your understanding, questão 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Para demonstrar uma análise com uma regra, que palavras de exemplo convém escolher, além das que têm o alvo no ambiente certo e mudado pela regra?",
+    "opcoes": [
+     "Palavras com o alvo no ambiente errado, mudado pela regra.",
+     "Palavras com o alvo no ambiente certo, sem mudança.",
+     "Palavras com o alvo no ambiente errado, sem mudança.",
+     "Palavras que não têm o alvo da regra em posição alguma."
+    ],
+    "certa": 2,
+    "explica": "Mostrar o alvo intacto fora do ambiente prova que o ambiente é decisivo. Alvo mudado fora do ambiente, ou intacto dentro dele, seria contraexemplo à regra.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 4.8, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Do persa médio ao persa moderno: suxr > surx 'vermelho', vazr > varz 'maça', taxl > talx 'amargo'. Que tipo de mudança sonora houve?",
+    "opcoes": [
+     "mudança em cadeia",
+     "metátese",
+     "hiperestrangeirismo",
+     "pronúncia pela grafia"
+    ],
+    "certa": 1,
+    "explica": "As duas consoantes finais trocaram de lugar sem mudar a pronúncia de cada uma: é metátese.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 14.3, Check your understanding, questão 3"
+   }
+  ],
+  "let-gramatica-2": [
+   {
+    "tipo": "multipla",
+    "q": "Um morfema é o pareamento sistemático de quais duas coisas?",
+    "opcoes": [
+     "de uma forma com um significado ou função gramatical",
+     "de uma sequência de sons com uma sequência de letras",
+     "de uma unidade independente com uma ordem de elementos",
+     "de um significado com uma posição fixa na frase"
+    ],
+    "certa": 0,
+    "explica": "O morfema junta uma forma a um significado ou a uma função gramatical. Ele não precisa ser independente nem ter posição fixa.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.1, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quando uma palavra é morfologicamente complexa?",
+    "opcoes": [
+     "Quando foi formada, na história da língua, por mais de um morfema.",
+     "Quando tem uma sequência de sons que também aparece em outras palavras.",
+     "Quando o seu sentido é difícil de definir com um só conceito.",
+     "Quando quem sabe a língua a trata como formada por mais de um morfema."
+    ],
+    "certa": 3,
+    "explica": "Conta o conhecimento e o comportamento dos falantes de hoje. A história da palavra, sons repetidos por acaso ou um sentido difícil não a tornam complexa.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.1, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na palavra inglesa 'playfulness' ('brincalhonice', de 'play' + '-ful' + '-ness'), que tipo de afixo é '-ful'?",
+    "opcoes": [
+     "prefixo",
+     "infixo",
+     "circunfixo",
+     "sufixo"
+    ],
+    "certa": 3,
+    "explica": "Embora fique no meio da palavra, '-ful' se liga depois da sua base, a raiz 'play'. Infixo seria o que entra dentro de outro morfema.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.2, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O que significa dizer que a maioria das raízes do inglês são morfemas livres?",
+    "opcoes": [
+     "Que elas têm sentidos flexíveis e servem a mais de uma classe de palavras.",
+     "Que elas podem aparecer sozinhas como palavras, sem afixo algum.",
+     "Que elas aceitam uma grande variedade de afixos.",
+     "Que elas podem ocupar várias posições na frase."
+    ],
+    "certa": 1,
+    "explica": "Morfema livre é o que pode ocorrer sozinho como palavra.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.2, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destas palavras inglesas é, provavelmente, morfologicamente simples para a maioria dos falantes de hoje?",
+    "opcoes": [
+     "statement ('declaração')",
+     "impossible ('impossível')",
+     "maintain ('manter')",
+     "unhappy ('infeliz')"
+    ],
+    "certa": 2,
+    "explica": "'Maintain' veio do latim por 'mão' + 'segurar', mas os falantes não a tratam como complexa. 'Statement' tem 'state' + '-ment', e 'impossible' tem 'im-' + 'possible'.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.2, Check your understanding, questão 3"
+   }
+  ],
+  "let-gramatica-3": [
+   {
+    "tipo": "multipla",
+    "q": "Verdadeiro ou falso: 'Todas as línguas expressam as mesmas informações na sua morfologia flexional.' Qual resposta está certa?",
+    "opcoes": [
+     "Verdadeiro: toda língua flexiona os nomes em número e gênero.",
+     "Verdadeiro: toda língua marca tempo, pessoa e número no verbo.",
+     "Falso: as línguas diferem muito nas informações que a flexão marca.",
+     "Falso: só as línguas indo-europeias têm morfologia flexional."
+    ],
+    "certa": 2,
+    "explica": "As línguas variam bastante no que a flexão expressa: o japonês, por exemplo, não marca número com flexão.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.7, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que informação flexional o sufixo de 'speeches' ('discursos') expressa em inglês?",
+    "opcoes": [
+     "número",
+     "caso",
+     "concordância",
+     "tempo"
+    ],
+    "certa": 0,
+    "explica": "'Speeches' é o plural de 'speech'. Os substantivos comuns do inglês não marcam caso, e tempo e concordância ficam no verbo.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.7, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Em japonês, 'gato' aparece como 'neko-ga' quando é sujeito e como 'neko-o' quando é objeto. Que informação flexional os sufixos '-ga' e '-o' expressam?",
+    "opcoes": [
+     "número",
+     "caso",
+     "tempo",
+     "gênero"
+    ],
+    "certa": 1,
+    "explica": "Caso indica a relação do nome com a frase em que aparece, como sujeito ou objeto. O japonês nem tem flexão de número.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.7, Check your understanding, questão 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O plural regular do inglês tem três alomorfes: [-s], [-z] e [-ɪz]. Em que contexto aparece cada um?",
+    "opcoes": [
+     "[-s] depois de vogais e ditongos; [-z] depois de qualquer consoante; [-ɪz] em palavras de origem latina ou grega.",
+     "[-s] depois de segmentos surdos não sibilantes; [-z] depois de sonoros não sibilantes; [-ɪz] depois de sibilantes.",
+     "[-s] depois de sibilantes; [-z] depois de segmentos surdos; [-ɪz] depois de segmentos sonoros.",
+     "A escolha é decorada palavra por palavra, sem relação com os sons que vêm antes do sufixo."
+    ],
+    "certa": 1,
+    "explica": "A escolha depende do som final da base: é alomorfia condicionada fonologicamente. As sibilantes pedem [-ɪz], e as outras bases ficam com [-s] ou [-z] conforme o vozeamento.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.4, Check your understanding, questão 1"
+   }
+  ],
+  "let-gramatica-4": [
+   {
+    "tipo": "multipla",
+    "q": "Que informação flexional o sufixo de 'contributed' ('contribuiu') expressa em inglês?",
+    "opcoes": [
+     "número",
+     "concordância",
+     "caso",
+     "tempo"
+    ],
+    "certa": 3,
+    "explica": "Em inglês, '-ed' marca passado nos verbos; não marca número, caso nem concordância.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.7, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Em albanês, o verbo 'ser' tem a forma 'jam' na primeira pessoa do singular do presente ('sou') e 'qeshë' no passado ('fui'). Isso é um exemplo de quê?",
+    "opcoes": [
+     "mudança interna",
+     "reduplicação",
+     "supleção",
+     "afixação"
+    ],
+    "certa": 2,
+    "explica": "A forma inteira é trocada por outra, de um modo que nenhuma mudança fonológica explica: é supleção.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.3, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Os verbos do espanhol pertencem a uma de três conjugações, com as vogais temáticas -a, -e ou -i. A conjugação de cada verbo não é previsível e tem de ser decorada. Que tipo de alomorfia é essa?",
+    "opcoes": [
+     "condicionada lexicalmente",
+     "condicionada fonologicamente",
+     "alomorfia da raiz",
+     "supleção"
+    ],
+    "certa": 0,
+    "explica": "A escolha da vogal temática depende de cada verbo, isto é, do item lexical, e não dos sons em volta.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.4, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Veja os pares do inglês, com a 3ª pessoa do singular do presente e o particípio passado: write ~ written, sees ~ seen, likes ~ liked. Para que morfemas esses pares mostram alomorfia?",
+    "opcoes": [
+     "para a raiz SEE e para a 3ª pessoa do singular",
+     "para a raiz LIKE e para o particípio passado",
+     "só para a 3ª pessoa do singular do presente",
+     "para a raiz WRITE e para o particípio passado"
+    ],
+    "certa": 3,
+    "explica": "'Write' muda de vogal em 'written', e o particípio aparece como '-en', '-n' ou '-ed' conforme o verbo. 'See' e 'like' mantêm a raiz, e a 3ª pessoa é sempre '-s'.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.4, Check your understanding, questão 2"
+   }
+  ],
+  "let-gramatica-5": [
+   {
+    "tipo": "multipla",
+    "q": "Qual é a melhor definição de morfologia derivacional?",
+    "opcoes": [
+     "Prefixos e sufixos que se ligam numa ordem fixa.",
+     "Morfologia que muda a classe ou o sentido da sua base.",
+     "Morfologia que forma palavras novas escolhendo uma base qualquer.",
+     "Afixos de origem latina e francesa tomados pelo inglês."
+    ],
+    "certa": 1,
+    "explica": "A derivação altera a classe ou o sentido da base, criando outra palavra.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.6, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Verdadeiro ou falso: 'Os afixos derivacionais só podem se ligar numa única ordem para formar uma palavra.'",
+    "opcoes": [
+     "Verdadeiro: cada palavra derivada tem uma só estrutura possível.",
+     "Falso: muitas vezes há mais de uma ordem possível, e é preciso analisar qual combina com o sentido.",
+     "Verdadeiro: os prefixos entram sempre antes dos sufixos.",
+     "Falso: os afixos derivacionais não têm ordem nenhuma e podem vir em qualquer posição."
+    ],
+    "certa": 1,
+    "explica": "Quando há mais de uma ordem possível, a análise decide qual corresponde ao sentido ou ao contexto de uso.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.6, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Se um afixo derivacional seleciona substantivos, qual destas afirmações é verdadeira?",
+    "opcoes": [
+     "Toda palavra que contém o afixo será um substantivo.",
+     "O resultado de pôr o afixo numa base será um substantivo.",
+     "O afixo só se liga a bases que são substantivos.",
+     "O afixo só se liga a um subconjunto das raízes nominais."
+    ],
+    "certa": 2,
+    "explica": "Seleção diz respeito à base a que o afixo se liga, e não à palavra que resulta.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.6, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Em 'Atravessei há pouco a fronteira Canada-US', que tipo de composto é 'Canada-US'?",
+    "opcoes": [
+     "endocêntrico",
+     "exocêntrico",
+     "dvandva",
+     "derivado"
+    ],
+    "certa": 2,
+    "explica": "Os dois membros são co-núcleos: é um dvandva. Ele está dentro do composto maior 'Canada-US border', que é endocêntrico, com núcleo em 'border'.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.8, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O japonês 'karaoke' junta 'kara' ('vazio') e 'oke', encurtamento de 'ōkesutora' ('orquestra'). Como se classifica a palavra?",
+    "opcoes": [
+     "composto",
+     "truncamento",
+     "criação de raiz imitativa",
+     "cruzamento (blend)"
+    ],
+    "certa": 3,
+    "explica": "Uma parte é palavra inteira e a outra é pedaço de palavra: é um cruzamento. Num composto, as duas partes seriam palavras inteiras.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 14.2, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Em japonês, 'otsu' é uma forma curta de 'otsukare' ('bom trabalho'). Como se classifica 'otsu'?",
+    "opcoes": [
+     "truncamento (clipping)",
+     "cruzamento",
+     "composto",
+     "criação de raiz ex nihilo"
+    ],
+    "certa": 0,
+    "explica": "'Otsu' são as duas primeiras sílabas de uma só palavra: é truncamento. Cruzamento e composto precisam de duas palavras.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 14.2, Check your understanding, questão 3"
+   }
+  ],
+  "let-gramatica-6": [
+   {
+    "tipo": "multipla",
+    "q": "Em linguística, o que determina melhor a classe de uma palavra?",
+    "opcoes": [
+     "o seu significado",
+     "a sua distribuição",
+     "a sua forma fonológica",
+     "o que diz o dicionário"
+    ],
+    "certa": 1,
+    "explica": "A classe se descobre pelos contextos em que a palavra aparece e pelas palavras com que ela se comporta igual. O sentido não é guia confiável.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.5, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Verdadeiro ou falso: 'Identificar os morfemas de uma palavra pode ajudar a identificar a sua classe.'",
+    "opcoes": [
+     "Verdadeiro: a morfologia da palavra é uma das pistas da sua classe.",
+     "Falso: a classe depende só do sentido da palavra.",
+     "Falso: os morfemas não têm relação com a classe da palavra.",
+     "Verdadeiro, mas só para as palavras que vêm do latim."
+    ],
+    "certa": 0,
+    "explica": "O gabarito é 'verdadeiro': ao lado dos testes sintáticos, o livro usa testes morfológicos para identificar a classe.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.5, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A que classe pertence a palavra inglesa 'remember' ('lembrar')?",
+    "opcoes": [
+     "substantivo",
+     "verbo",
+     "adjetivo",
+     "advérbio"
+    ],
+    "certa": 1,
+    "explica": "'Remember' passa nos testes sintáticos e morfológicos de verbo, como aceitar '-ed' e vir depois de 'will'.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.5, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A que classe pertence a palavra inglesa 'risky' ('arriscado')?",
+    "opcoes": [
+     "substantivo",
+     "verbo",
+     "advérbio",
+     "adjetivo"
+    ],
+    "certa": 3,
+    "explica": "'Risky' passa nos testes de adjetivo: aceita grau ('riskier') e modifica nomes.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.5, Check your understanding, questão 5"
+   }
+  ],
+  "let-gramatica-7": [
+   {
+    "tipo": "multipla",
+    "q": "Qual é o núcleo do sintagma nominal [um livro chato sobre sapos]?",
+    "opcoes": [
+     "livro",
+     "sapos",
+     "um",
+     "chato"
+    ],
+    "certa": 0,
+    "explica": "O núcleo é o substantivo 'livro'. 'Sapos' é substantivo, mas encabeça outro sintagma; o sintagma todo é singular.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 6.3, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual é o núcleo do sintagma verbal [esgueirar-se depressa pelos gatos adormecidos]?",
+    "opcoes": [
+     "depressa",
+     "adormecidos",
+     "esgueirar-se",
+     "gatos"
+    ],
+    "certa": 2,
+    "explica": "O sintagma é encabeçado pelo verbo. O advérbio modifica, 'gatos' encabeça o sintagma nominal, e 'adormecidos' modifica 'gatos'.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 6.3, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual é o núcleo do sintagma adjetival [muito orgulhoso das suas conquistas impressionantes]?",
+    "opcoes": [
+     "muito",
+     "impressionantes",
+     "conquistas",
+     "orgulhoso"
+    ],
+    "certa": 3,
+    "explica": "'Orgulhoso' é o adjetivo que encabeça o sintagma inteiro. 'Impressionantes' é adjetivo, mas de dentro do sintagma nominal, e 'muito' modifica o núcleo.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 6.3, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O que significa identificar uma parte da frase como um constituinte?",
+    "opcoes": [
+     "Que ela depende de outra palavra ou expressão da frase.",
+     "Que ela pode receber o rótulo de uma classe de palavras.",
+     "Que ela se comporta como uma unidade na estrutura da frase.",
+     "Que as pessoas a entendem como tendo um sentido unitário."
+    ],
+    "certa": 2,
+    "explica": "Constituinte é o que se comporta como bloco na estrutura: move-se, é substituído ou é focalizado de uma vez.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 6.4, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Aplique o teste de substituição a 'o gato preto' em 'O gato preto estava deitado num raio de sol quando eu o vi mais cedo'. Qual é o resultado?",
+    "opcoes": [
+     "Ele estava deitado num raio de sol quando eu o vi mais cedo.",
+     "Foi o gato preto que estava deitado num raio de sol quando eu o vi mais cedo.",
+     "'O que estava deitado num raio de sol?' 'O gato preto.'",
+     "O gato preto também, quando eu o vi mais cedo."
+    ],
+    "certa": 0,
+    "explica": "Sendo sintagma nominal, 'o gato preto' é substituído por um pronome. As outras opções aplicam outros testes: clivagem, resposta a pergunta e substituição do sintagma verbal.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 6.4, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Aplique a clivagem ('foi … que') a 'vários romances longos' em 'Numa aula de literatura no semestre passado, lemos vários romances longos'. Qual é o resultado?",
+    "opcoes": [
+     "Numa aula de literatura no semestre passado, nós os lemos.",
+     "Vários romances longos, nós lemos numa aula de literatura no semestre passado.",
+     "Numa aula de história, nós também fizemos isso.",
+     "Foram vários romances longos que lemos numa aula de literatura no semestre passado."
+    ],
+    "certa": 3,
+    "explica": "A clivagem põe o constituinte entre 'foi/foram' e 'que'. As outras opções são substituição por pronome, topicalização (teste de movimento) e substituição do sintagma verbal.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 6.4, Check your understanding, questão 3"
+   }
+  ],
+  "let-gramatica-8": [
+   {
+    "tipo": "multipla",
+    "q": "O prefixo 'di-' de 'ditransitivo' quer dizer 'dois'. Um predicado ditransitivo tem dois de quê?",
+    "opcoes": [
+     "argumentos",
+     "objetos",
+     "sujeitos",
+     "sílabas"
+    ],
+    "certa": 1,
+    "explica": "O ditransitivo tem dois objetos. Dois argumentos (sujeito e objeto) caracterizam o transitivo, e nenhum predicado tem dois sujeitos.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 6.2, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Em 'Meu melhor amigo escreveu uma carta furiosa ao jornal local', que tipo de argumento é 'uma carta furiosa'?",
+    "opcoes": [
+     "sujeito",
+     "objeto indireto",
+     "objeto direto",
+     "predicado"
+    ],
+    "certa": 2,
+    "explica": "É o objeto direto. O sujeito é 'meu melhor amigo', o objeto indireto vem com a preposição ('ao jornal local'), e o predicado é o verbo 'escreveu'.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 6.2, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O prefixo 'in-' de 'intransitivo' quer dizer 'não'. O que falta a um predicado intransitivo?",
+    "opcoes": [
+     "objetos",
+     "argumentos",
+     "sujeito",
+     "sinônimos"
+    ],
+    "certa": 0,
+    "explica": "O intransitivo tem sujeito e nenhum objeto. Todo predicado do inglês pede pelo menos um argumento sintático.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 6.2, Check your understanding, questão 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Em 'Meu melhor amigo conta histórias muito boas', que tipo de argumento é 'meu melhor amigo'?",
+    "opcoes": [
+     "objeto direto",
+     "objeto indireto",
+     "predicado",
+     "sujeito"
+    ],
+    "certa": 3,
+    "explica": "É o sujeito: vem antes do verbo e, trocado por pronome, fica no caso nominativo ('ele'). O objeto é 'histórias muito boas'.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 6.2, Check your understanding, questão 5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na semântica de eventos usada no livro, que papel temático tem 'a criança' em 'O barulho vai assustar a criança'?",
+    "opcoes": [
+     "agente do evento de assustar",
+     "causador do evento de assustar",
+     "experienciador do evento de assustar",
+     "tema deslocado pelo evento"
+    ],
+    "certa": 2,
+    "explica": "A resposta do livro: há um evento e, e é um evento de ASSUSTAR, x é o EXPERIENCIADOR de e, e y é o CAUSADOR de e. A criança sente o susto; o barulho o causa.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 7.6, Check your understanding, questão 1"
+   }
+  ],
+  "let-semantica-1": [
+   {
+    "tipo": "multipla",
+    "q": "Qual destas frases fala de significado linguístico?",
+    "opcoes": [
+     "Vi um arco-íris duplo; o que será que isso significa?",
+     "Quando meu filho pequeno fica quieto assim, geralmente significa encrenca.",
+     "Dar este presente a você significa que estou arrependido.",
+     "O que quer dizer 'swill', afinal?"
+    ],
+    "certa": 3,
+    "explica": "A pergunta sobre 'swill' pede o sentido de uma palavra. As outras falam de sinais do mundo ou de gestos, não do sentido de expressões da língua.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 7.1, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na frase 'A caneca do Josh é roxa', qual é a denotação da palavra 'roxa'?",
+    "opcoes": [
+     "o conjunto de todas as coisas roxas no mundo real",
+     "o indivíduo Josh no mundo real",
+     "V, se a caneca do Josh for roxa no mundo real; F, se não for",
+     "a cor roxa como conceito na mente do falante"
+    ],
+    "certa": 0,
+    "explica": "Predicados como 'roxo' denotam conjuntos: o das coisas roxas. V ou F é a denotação de uma frase, e Josh é a denotação de um nome.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 7.11, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual é a denotação da frase 'A CN Tower fica em Toronto'?",
+    "opcoes": [
+     "a CN Tower no mundo real",
+     "o conjunto das coisas que ficam em Toronto",
+     "a cidade de Toronto",
+     "V (verdadeiro)"
+    ],
+    "certa": 3,
+    "explica": "A denotação de uma frase é um valor de verdade; como a torre fica em Toronto, a frase denota V.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 7.11, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual é a denotação do nome 'Sandra Oh' em 'Sandra Oh é atriz'?",
+    "opcoes": [
+     "o conjunto de todas as atrizes do mundo real",
+     "V (verdadeiro)",
+     "a pessoa Sandra Oh no mundo real",
+     "F (falso)"
+    ],
+    "certa": 2,
+    "explica": "Um nome próprio denota o indivíduo que nomeia.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 7.11, Check your understanding, questão 3"
+   }
+  ],
+  "let-semantica-3": [
+   {
+    "tipo": "multipla",
+    "q": "(1) A professora fez carinho num gato. (2) A professora gosta de gatos. Que relação (2) tem com (1)?",
+    "opcoes": [
+     "acarretamento comum",
+     "pressuposição",
+     "implicatura",
+     "nenhuma: (2) contradiz (1)"
+    ],
+    "certa": 2,
+    "explica": "(2) é uma inferência provável, mas pode ser cancelada: a professora pode fazer carinho num gato sem gostar de gatos. Isso é implicatura.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 7.3, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "(1) A professora fez carinho num gato de novo. (2) A professora já tinha feito carinho num gato antes. Que relação (2) tem com (1)?",
+    "opcoes": [
+     "acarretamento comum",
+     "pressuposição",
+     "implicatura",
+     "nenhuma: (2) não se segue de (1)"
+    ],
+    "certa": 1,
+    "explica": "'De novo' pressupõe que o fato já aconteceu antes, e essa informação sobrevive à negação: 'não fez carinho de novo' ainda supõe a primeira vez.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 7.3, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "(1) A professora adotou um gato marrom. (2) A professora adotou um gato. Que relação (2) tem com (1)?",
+    "opcoes": [
+     "implicatura",
+     "pressuposição",
+     "nenhuma: (2) não se segue de (1)",
+     "acarretamento comum"
+    ],
+    "certa": 3,
+    "explica": "Se (1) é verdade, (2) não pode ser falsa: é acarretamento. E ele não sobrevive à negação, como a pressuposição sobreviveria.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 7.3, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Contexto: Leela costuma mexer no cabelo quando está estressada. Alguém diz: 'Leela está mexendo no cabelo de novo.' Qual destes sentidos é uma pressuposição da frase?",
+    "opcoes": [
+     "Há um evento em que Leela mexe no cabelo.",
+     "Leela já mexeu no cabelo antes.",
+     "Leela está estressada.",
+     "Leela vai parar de mexer no cabelo logo."
+    ],
+    "certa": 1,
+    "explica": "'De novo' pressupõe que já houve vez anterior. 'Leela está estressada' também não é afirmado, mas é implicatura; o evento de mexer no cabelo é o que a frase afirma.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.1, Check your understanding, questão 1"
+   }
+  ],
+  "let-semantica-5": [
+   {
+    "tipo": "multipla",
+    "q": "O que o princípio da composicionalidade prevê?",
+    "opcoes": [
+     "Que os falantes decoram o sentido da maioria das frases e o guardam inteiro.",
+     "Que a frase 'O guaxinim pensou na comida daquela lixeira', com duas estruturas possíveis, tem dois sentidos possíveis.",
+     "Que o sentido de uma frase depende só das palavras que ela contém, e não da ordem em que se combinam.",
+     "Que as expressões idiomáticas se interpretam somando o sentido de cada palavra."
+    ],
+    "certa": 1,
+    "explica": "O sentido do todo vem das partes e do modo como se combinam; por isso duas estruturas dão dois sentidos. Expressões idiomáticas são justamente as exceções, guardadas inteiras.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 7.2, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O trecho entre colchetes tem sentido composicional ou não composicional? 'Quando falava dos planos para o ano novo, Chenchen [let the cat out of the bag] (literalmente 'deixou o gato sair do saco'): deixou escapar que ia sair do emprego.'",
+    "opcoes": [
+     "Composicional, porque o sentido sai da soma de 'deixar', 'gato' e 'saco'.",
+     "Não composicional: é uma expressão idiomática que quer dizer 'revelar um segredo'.",
+     "Composicional, porque toda frase gramatical do inglês é composicional.",
+     "Não composicional, porque a frase tem uma palavra estrangeira."
+    ],
+    "certa": 1,
+    "explica": "Pelo contexto, é o uso idiomático: ninguém soltou um gato. O sentido 'revelar um segredo' não sai das partes e fica guardado inteiro no léxico.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 7.4, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O trecho entre colchetes tem sentido composicional ou não composicional? 'Você precisa [prebake] a massa da torta' ('pré-assar').",
+    "opcoes": [
+     "Não composicional: o sentido tem de ser decorado.",
+     "Não composicional, porque 'pre-' não tem sentido próprio.",
+     "Composicional: o sentido sai de 'pre-' ('antes') e 'bake' ('assar').",
+     "Composicional só para quem já cozinhou."
+    ],
+    "certa": 2,
+    "explica": "O sentido de 'prebake' é a soma regular das partes: assar antes.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 7.4, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na notação de conjuntos, sendo C o conjunto de todos os gatos e G o conjunto de todas as coisas cinzentas, como se escreve 'Todo gato é cinzento'?",
+    "opcoes": [
+     "G ⊆ C",
+     "C ∩ G = ∅",
+     "C ⊆ G",
+     "C ∈ G"
+    ],
+    "certa": 2,
+    "explica": "'Todo gato é cinzento' diz que o conjunto dos gatos está contido no das coisas cinzentas.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 7.12, Check your understanding, questão 2 (exercício avançado)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Considere o ambiente 'Ninguém ___', como em 'Ninguém se fantasiou de dinossauro'. Comparando com 'Ninguém se fantasiou de tiranossauro', o ambiente acarreta para baixo ou para cima?",
+    "opcoes": [
+     "Para cima: a frase com o subconjunto (tiranossauro) acarreta a frase com o superconjunto.",
+     "Para baixo: a frase com o superconjunto (dinossauro) acarreta a do subconjunto.",
+     "Nos dois sentidos: cada uma das duas frases acarreta a outra, e elas são equivalentes.",
+     "Em nenhum: as duas frases são independentes e nenhuma acarreta a outra."
+    ],
+    "certa": 1,
+    "explica": "Se ninguém se fantasiou de dinossauro, ninguém se fantasiou de tiranossauro; o contrário não vale, porque alguém pode ter ido de pterodáctilo. É ambiente que acarreta para baixo.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 7.13, Check your understanding, questão 1"
+   }
+  ],
+  "let-semantica-6": [
+   {
+    "tipo": "multipla",
+    "q": "A frase inglesa 'Sam bumped the passenger with the rolling suitcase' pode querer dizer que Sam, com a mala de rodinhas, esbarrou no passageiro, ou que Sam esbarrou no passageiro que levava a mala. Que parte da gramática cria essa ambiguidade?",
+    "opcoes": [
+     "fonética",
+     "fonologia",
+     "morfologia",
+     "sintaxe"
+    ],
+    "certa": 3,
+    "explica": "A sintaxe pode juntar 'with the rolling suitcase' ao passageiro ou ao verbo; a semântica dá um sentido a cada estrutura. É ambiguidade estrutural.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 1.1, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O composto inglês 'candy apple' pode ser um doce em forma de maçã ou uma maçã coberta de calda de açúcar. É caso de ambiguidade estrutural?",
+    "opcoes": [
+     "Sim: cada sentido vem de um agrupamento diferente das raízes.",
+     "Não: é ambiguidade lexical, porque 'apple' tem dois sentidos diferentes no dicionário.",
+     "Sim: 'candy' funciona como substantivo num sentido e como verbo no outro sentido.",
+     "Não: duas peças só se combinam de um jeito; o composto admite várias relações entre elas."
+    ],
+    "certa": 3,
+    "explica": "Com duas peças só há um modo de combinar. Nem é claramente ambiguidade lexical, porque os morfemas têm o mesmo sentido nos dois casos.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.9, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O composto inglês 'toy car shop' pode ser uma loja que só vende carrinhos de brinquedo ou uma loja de carros de brinquedo. É caso de ambiguidade estrutural?",
+    "opcoes": [
+     "Sim: [toy car] shop e toy [car shop] agrupam as raízes de modos diferentes.",
+     "Não: é ambiguidade lexical, porque 'toy' tem dois sentidos.",
+     "Não: compostos não têm estrutura interna, só uma lista de raízes.",
+     "Sim, mas só na escrita, porque a fala desfaz a ambiguidade pelo acento."
+    ],
+    "certa": 0,
+    "explica": "A diferença de sentido corresponde a uma diferença na relação entre as raízes: brinquedo-carro + loja, ou brinquedo + loja-de-carro.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.9, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A palavra inglesa 'biweekly' pode querer dizer 'duas vezes por semana' ou 'a cada duas semanas'. É caso de ambiguidade estrutural?",
+    "opcoes": [
+     "Sim: bi-[week-ly] dá um sentido e [bi-week]-ly dá o outro.",
+     "Sim: o prefixo 'bi-' muda de lugar conforme o sentido.",
+     "Não: a diferença de sentido não corresponde a uma diferença de estrutura.",
+     "Não: 'biweekly' é palavra simples, sem morfemas separáveis."
+    ],
+    "certa": 2,
+    "explica": "Embora a palavra tenha prefixo e sufixo, os dois agrupamentos possíveis não explicam os dois sentidos.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 5.9, Check your understanding, questão 3"
+   }
+  ],
+  "let-semantica-8": [
+   {
+    "tipo": "multipla",
+    "q": "O que é o sentido ilocucionário de uma frase?",
+    "opcoes": [
+     "o sentido literal da frase",
+     "o que se faz ou se quer dizer ao proferir a frase",
+     "o efeito que o proferimento de fato provoca no ouvinte",
+     "o conjunto de proposições que a frase acarreta"
+    ],
+    "certa": 1,
+    "explica": "Locucionário é o sentido literal; ilocucionário é o ato que se faz ao dizer; perlocucionário é o efeito sobre o ouvinte.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.9, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "E o sentido perlocucionário?",
+    "opcoes": [
+     "o sentido literal da frase",
+     "o que se faz ou se quer dizer ao proferir a frase",
+     "a força de pergunta, ordem ou asserção marcada na gramática",
+     "o efeito que o proferimento de fato provoca no ouvinte"
+    ],
+    "certa": 3,
+    "explica": "O perlocucionário é o efeito real sobre quem ouve, como convencer ou assustar.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.9, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destas afirmações sobre a força ilocucionária é verdadeira, segundo o livro?",
+    "opcoes": [
+     "Uma proposição tem, sozinha, um valor de verdade.",
+     "A pergunta 'Jacarés nadam?' e a asserção 'Jacarés nadam' usam a mesma proposição.",
+     "Nenhuma língua tem morfemas de força ilocucionária sem realização sonora.",
+     "Perguntas e asserções não podem partilhar o mesmo conteúdo proposicional."
+    ],
+    "certa": 1,
+    "explica": "A mesma proposição entra na pergunta e na asserção; muda a força. O gabarito também afirma que algumas línguas têm morfemas de força silenciosos, e nega que a proposição sozinha tenha valor de verdade.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.10, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Verdadeiro ou falso: 'Asseverar p põe p no terreno comum da conversa.' Qual resposta segue o livro?",
+    "opcoes": [
+     "Verdadeiro: tudo o que se afirma passa a ser aceito por todos.",
+     "Verdadeiro, desde que quem fala esteja dizendo a verdade.",
+     "Falso: asseverar p só propõe pôr p no terreno comum; o ouvinte precisa aceitar.",
+     "Falso: asseverar p põe p na pilha de perguntas em discussão."
+    ],
+    "certa": 2,
+    "explica": "A asserção é uma proposta; p só entra no terreno comum com a concordância do interlocutor.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.12, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Tim, presidente de um clube, diz a Pat, a secretária: 'Pat, você quer mandar um e-mail ao professor Liu sobre o evento?' Pat responde 'Não', e Tim se irrita. O que Tim provavelmente quis dizer, e como Pat entendeu?",
+    "opcoes": [
+     "Tim fez uma pergunta sincera sobre a vontade de Pat, e Pat entendeu um pedido.",
+     "Tim quis dizer 'Por favor, mande o e-mail', e Pat tomou a pergunta ao pé da letra, como escolha.",
+     "Tim quis saber se Pat conhecia o professor, e Pat entendeu que ele pedia o endereço.",
+     "Tim fez uma ameaça velada, e Pat entendeu um elogio ao seu trabalho."
+    ],
+    "certa": 1,
+    "explica": "A resposta-modelo do livro: Pat tomou o sentido literal (uma escolha), mas Tim queria implicar um pedido, com base no que ele sabe das tarefas de um secretário.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.6, Check your understanding, questão 2"
+   }
+  ],
+  "let-semantica-9": [
+   {
+    "tipo": "multipla",
+    "q": "Quando você supõe que o seu interlocutor não está mentindo, que máxima supõe que ele segue?",
+    "opcoes": [
+     "máxima da qualidade",
+     "máxima da quantidade",
+     "máxima da relação",
+     "máxima do modo"
+    ],
+    "certa": 0,
+    "explica": "A máxima da qualidade pede que se diga só o que se crê verdadeiro e se tem razão para crer.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.5, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Havia cinco biscoitos no pote. Você pergunta ao colega de quarto se ele comeu algum, e ele diz: 'Comi alguns.' Depois você descobre que ele comeu todos. Que máxima foi violada?",
+    "opcoes": [
+     "qualidade",
+     "relação",
+     "modo",
+     "quantidade"
+    ],
+    "certa": 3,
+    "explica": "Ele deu menos informação do que tinha: 'alguns' implica 'não todos'. É violação da quantidade.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.5, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Numa entrevista de emprego perguntam 'Where do you get your news from?' ('De onde você tira suas notícias?'), você entende 'muse' ('musa') no lugar de 'news' e fala da artista que o inspira. Que máxima o entrevistador pode achar que você violou?",
+    "opcoes": [
+     "qualidade",
+     "quantidade",
+     "relação",
+     "modo"
+    ],
+    "certa": 2,
+    "explica": "A resposta parece não ter nada a ver com a pergunta: do ponto de vista do entrevistador, é a máxima da relação.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.5, Check your understanding, questão 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Ada pergunta o que houve com o carro. Bo, penteando a filha de 4 anos, responde: 'Some A-S-S rear-ended me in the parking lot' (soletrando 'ass', palavrão em inglês: 'um idiota bateu na minha traseira no estacionamento'). Soletrar a palavra cria a implicatura 'há alguém aqui que não deve ouvir isto'. Que máxima foi desrespeitada de propósito?",
+    "opcoes": [
+     "quantidade",
+     "modo",
+     "relação",
+     "qualidade"
+    ],
+    "certa": 1,
+    "explica": "Soletrar é um jeito obscuro e prolixo de dizer a palavra: Bo desrespeita de propósito a máxima do modo.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.7, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Ada telefona: 'O que você está fazendo agora?' Bo: 'Falando com você.' A resposta cria a implicatura 'não quero contar o que estou fazendo'. Que máxima Bo desrespeitou de propósito?",
+    "opcoes": [
+     "qualidade",
+     "relação",
+     "quantidade",
+     "modo"
+    ],
+    "certa": 2,
+    "explica": "A resposta é verdadeira, mas informa menos do que a pergunta pedia: é a máxima da quantidade.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.7, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Ada: 'Como você foi na prova?' Bo: 'Estou com fome. Quer ir comer alguma coisa?' A resposta cria a implicatura 'não fui bem'. Que máxima está sendo desrespeitada?",
+    "opcoes": [
+     "relação",
+     "qualidade",
+     "quantidade",
+     "modo"
+    ],
+    "certa": 0,
+    "explica": "Bo muda de assunto de propósito; ao buscar a relevância, Ada infere que a prova foi mal.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.7, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Danny sabe que Josh adora história. Josh: 'Você acha que vou gostar deste livro?' Danny: 'É um livro sobre a história da China.' A implicatura é 'acho que você vai gostar'. Qual continuação de Danny cancela essa implicatura?",
+    "opcoes": [
+     "'É um livro sobre a história da China. E você sempre gostou muito de história antiga.'",
+     "'É um livro sobre a história da China. Mas não é verdade que isto seja um livro.'",
+     "'É um livro sobre a história da China. Mas acho que você não vai gostar: é só especulação, sem fatos.'",
+     "'É um livro sobre a história da China, escrito por um historiador muito respeitado.'"
+    ],
+    "certa": 2,
+    "explica": "Implicaturas se cancelam sem contradição, como na resposta do livro. Negar que seja um livro choca com um acarretamento, e as outras continuações reforçam a implicatura.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 8.4, Check your understanding, questão 1"
+   }
+  ],
+  "let-sociolinguistica-9": [
+   {
+    "tipo": "multipla",
+    "q": "Num estudo, americanos ouviam um roteiro fixo de vendas, lido em inglês por um vendedor com sotaque americano padronizado ou com sotaque grego. Nesse desenho experimental, o que é o estímulo e o que é a máscara (guise)?",
+    "opcoes": [
+     "O produto é o estímulo, e o roteiro é a máscara.",
+     "O sotaque é o estímulo, e o produto é a máscara.",
+     "O roteiro é o estímulo, e o sotaque é a máscara.",
+     "O produto é o estímulo, e o sotaque é a máscara."
+    ],
+    "certa": 2,
+    "explica": "O texto fica constante (estímulo) e só muda o sotaque (máscara). Assim, qualquer diferença no julgamento dos ouvintes vem do sotaque, isto é, de quem parece estar falando.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 2.6, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por que tanta gente reclama da voz crepitante (vocal fry) nas mulheres?",
+    "opcoes": [
+     "Porque é sintoma de um distúrbio da fala, que deveria ser tratado.",
+     "Porque as mulheres a usam com muito mais frequência que os homens.",
+     "Porque indica que a pessoa tem preguiça de articular direito.",
+     "Por preconceito de gênero: o mesmo traço é julgado com mais rigor nas mulheres."
+    ],
+    "certa": 3,
+    "explica": "A pesquisa citada não acha diferença de uso entre mulheres e homens, mas mostra que os ouvintes julgam as falantes com mais dureza quando há fry. O livro resume a causa como patriarcado.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 2.6, Check your understanding, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Sua vizinha chegou ao Canadá há um ano e está aprendendo inglês. Que atitude um linguista recomendaria para você entendê-la melhor?",
+    "opcoes": [
+     "Pedir que ela fale mais devagar.",
+     "Corrigi-la sempre que errar.",
+     "Conversar bastante com ela, para ter muita oportunidade de ouvi-la.",
+     "Esperar o inglês dela melhorar antes de puxar conversa."
+    ],
+    "certa": 2,
+    "explica": "Entender um sotaque é habilidade de quem ouve e melhora com exposição. O gabarito também aceita ouvir outros falantes de inglês como segunda língua.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 2.6, Check your understanding, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Verdadeiro ou falso: 'No Reino Unido se fala um inglês melhor que no Canadá, porque o sistema de ensino britânico é melhor.' Qual resposta segue o livro?",
+    "opcoes": [
+     "Verdadeiro: a escola é que define a qualidade da língua de um país.",
+     "Verdadeiro: o inglês britânico é o original e o canadense é derivado.",
+     "Falso: o inglês canadense é melhor, porque é mais regular.",
+     "Falso: nenhuma variedade é linguisticamente melhor que outra."
+    ],
+    "certa": 3,
+    "explica": "O gabarito é 'falso'. Não há critério linguístico para 'melhor': o prestígio do inglês britânico na América do Norte é um viés, e o capítulo nota que a fala de quem chega não muda, só a atitude dos ouvintes.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 1.4, Check your understanding, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Verdadeiro ou falso: 'Se todos falassem o inglês padronizado, acabaríamos com todos os preconceitos linguísticos.' Qual resposta segue o livro?",
+    "opcoes": [
+     "Falso: os juízos sobre a fala são, no fundo, juízos sociais sobre quem fala.",
+     "Verdadeiro: sem variação não haveria o que discriminar.",
+     "Verdadeiro: o preconceito existe só porque há quem fale fora do padrão.",
+     "Falso: o padrão é que é discriminado, e não as outras variedades."
+    ],
+    "certa": 0,
+    "explica": "O gabarito é 'falso'. O padrão é só a variedade associada ao poder, e o capítulo mostra que os juízos sobre a fala têm mais a ver com o status de quem fala do que com gramática.",
+    "fonte": "eol",
+    "origem": "Essentials of Linguistics 2e, seção 1.4, Check your understanding, questão 2"
+   }
+  ],
+  "let-latim-2": [
+   {
+    "tipo": "multipla",
+    "q": "Traduza: 'Poeta puellas amat.' ('poeta, -ae', m., 'poeta'; 'puella, -ae', f., 'moça'; 'amat', 'ama')",
+    "opcoes": [
+     "As moças amam o poeta.",
+     "O poeta ama as moças.",
+     "O poeta ama a moça.",
+     "As moças amam os poetas."
+    ],
+    "certa": 1,
+    "explica": "'Poeta' está no nominativo singular (sujeito, embora masculino em -a) e 'puellas' no acusativo plural (objeto). O gabarito: 'The poet loves the girls'.",
+    "fonte": "wbl",
+    "origem": "Wikibooks, Latin, lição 'First Declension (L2)', exercício 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Traduza: 'Puella Juliam amat.'",
+    "opcoes": [
+     "Júlia ama a moça.",
+     "As moças amam Júlia.",
+     "A moça ama Júlia.",
+     "A moça e Júlia se amam."
+    ],
+    "certa": 2,
+    "explica": "'Puella' é nominativo (sujeito) e 'Juliam', com '-am', é acusativo (objeto). O gabarito: 'The girl loves Julia'.",
+    "fonte": "wbl",
+    "origem": "Wikibooks, Latin, lição 'First Declension (L2)', exercício 5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Traduza: 'Julia poetas amat.'",
+    "opcoes": [
+     "Os poetas amam Júlia.",
+     "Júlia ama o poeta.",
+     "Júlia ama os poetas.",
+     "Os poetas de Júlia amam."
+    ],
+    "certa": 2,
+    "explica": "'Julia' é nominativo, e 'poetas', com '-as', é acusativo plural. Quem ama é Júlia, qualquer que seja a ordem das palavras. O gabarito: 'Julia loves poets'.",
+    "fonte": "wbl",
+    "origem": "Wikibooks, Latin, lição 'First Declension (L2)', exercício 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual é o acusativo singular de 'puella'?",
+    "opcoes": [
+     "puellae",
+     "puellas",
+     "puella",
+     "puellam"
+    ],
+    "certa": 3,
+    "explica": "Na primeira declinação o acusativo singular termina em '-am'. '-ae' é genitivo ou dativo singular, ou nominativo plural; '-as' é acusativo plural.",
+    "fonte": "wbl",
+    "origem": "Wikibooks, Latin, 'Lesson 5-Accusative', exercício 'Give the accusative singular', item 5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual é o acusativo singular de 'ager' ('campo', segunda declinação)?",
+    "opcoes": [
+     "agerum",
+     "agrum",
+     "agros",
+     "agri"
+    ],
+    "certa": 1,
+    "explica": "O tema de 'ager' é 'agr-', e o acusativo singular é 'agrum'. 'Agros' é acusativo plural.",
+    "fonte": "wbl",
+    "origem": "Wikibooks, Latin, 'Lesson 5-Accusative', exercício 'Give the accusative singular', item 7"
+   }
+  ],
+  "let-latim-3": [
+   {
+    "tipo": "multipla",
+    "q": "Traduza: 'Romam amo.'",
+    "opcoes": [
+     "Roma ama.",
+     "Amo Roma.",
+     "Roma me ama.",
+     "Amamos Roma."
+    ],
+    "certa": 1,
+    "explica": "A desinência '-o' marca a primeira pessoa do singular, e 'Romam' é acusativo: o sujeito é 'eu', mesmo sem pronome. O gabarito: 'I love Rome'.",
+    "fonte": "wbl",
+    "origem": "Wikibooks, Latin, lição 'Introduction to Verbs (L3)', exercício 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Traduza: 'Puellae poetas culpant.' ('culpo, -are', 'culpar')",
+    "opcoes": [
+     "A moça culpa os poetas.",
+     "Os poetas culpam as moças.",
+     "As moças culpam os poetas.",
+     "As moças culpam o poeta."
+    ],
+    "certa": 2,
+    "explica": "'-nt' marca a terceira pessoa do plural, que concorda com 'puellae', nominativo plural. 'Poetas' é acusativo plural. O gabarito: 'The girls are blaming the poets'.",
+    "fonte": "wbl",
+    "origem": "Wikibooks, Latin, lição 'Introduction to Verbs (L3)', exercício 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Traduza: 'Poetam amatis.'",
+    "opcoes": [
+     "Vós amais o poeta.",
+     "O poeta vos ama.",
+     "Amamos o poeta.",
+     "Eles amam o poeta."
+    ],
+    "certa": 0,
+    "explica": "'-tis' é a desinência da segunda pessoa do plural (vós, ou vocês no Brasil). O gabarito: 'Y'all love the poet'.",
+    "fonte": "wbl",
+    "origem": "Wikibooks, Latin, lição 'Introduction to Verbs (L3)', exercício 5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Traduza: 'Juliam laudamus.' ('laudo, -are', 'louvar')",
+    "opcoes": [
+     "Júlia nos louva.",
+     "Louvais Júlia.",
+     "Júlia louva.",
+     "Louvamos Júlia."
+    ],
+    "certa": 3,
+    "explica": "'-mus' marca a primeira pessoa do plural, e 'Juliam' é acusativo. O gabarito: 'We are praising Julia'.",
+    "fonte": "wbl",
+    "origem": "Wikibooks, Latin, lição 'Introduction to Verbs (L3)', exercício 6"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Traduza: 'Estis boni.'",
+    "opcoes": [
+     "Ele é bom.",
+     "Vós sois bons.",
+     "Eles são bons.",
+     "Somos bons."
+    ],
+    "certa": 1,
+    "explica": "'Estis' é a segunda pessoa do plural de 'esse', e o adjetivo 'boni' concorda no plural masculino. O gabarito: 'You (pl.) are good'.",
+    "fonte": "wbl",
+    "origem": "Wikibooks, Latin, 'Lesson 2-Adjectives', exercício 'Translate', item 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Traduza: 'Sunt bonae.'",
+    "opcoes": [
+     "Elas são boas.",
+     "Ela é boa.",
+     "Somos boas.",
+     "Eles são bons."
+    ],
+    "certa": 0,
+    "explica": "'Sunt' é a terceira pessoa do plural, e 'bonae' é feminino plural: são elas. O gabarito traz 'They are good'.",
+    "fonte": "wbl",
+    "origem": "Wikibooks, Latin, 'Lesson 2-Adjectives', exercício 'Translate', item 4"
+   }
+  ],
+  "let-texto-7": [
+   {
+    "tipo": "multipla",
+    "q": "Um ponto de apoio de um argumento diz: 'A província mais populosa do Canadá é Ontário.' Que tipo de apoio é esse?",
+    "opcoes": [
+     "Fato",
+     "Juízo",
+     "Testemunho",
+     "Observação pessoal"
+    ],
+    "certa": 0,
+    "explica": "É um dado que se pode verificar, e não uma conclusão tirada de dados nem um relato de alguém.",
+    "fonte": "wfs",
+    "origem": "Writing for Success, 1st Canadian Edition (H5P), seção 6.1 'Writing Body Paragraphs', Pre-Chapter Review, item 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um ponto de apoio diz: 'Não acho que o senhor John vá conseguir completar a maratona.' Que tipo de apoio é esse?",
+    "opcoes": [
+     "Fato",
+     "Juízo",
+     "Testemunho",
+     "Observação pessoal"
+    ],
+    "certa": 1,
+    "explica": "É uma conclusão tirada de fatos, ou seja, um juízo. O livro nota que juízos bem fundamentados valem mais que simples opiniões.",
+    "fonte": "wfs",
+    "origem": "Writing for Success, 1st Canadian Edition (H5P), seção 6.1 'Writing Body Paragraphs', Pre-Chapter Review, item 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um ponto de apoio diz: 'A senhora Marshall viu Mike comendo o último pedaço do bolo.' Que tipo de apoio é esse?",
+    "opcoes": [
+     "Fato",
+     "Juízo",
+     "Testemunho",
+     "Observação pessoal"
+    ],
+    "certa": 2,
+    "explica": "É o relato de uma testemunha que viu o fato: testemunho.",
+    "fonte": "wfs",
+    "origem": "Writing for Success, 1st Canadian Edition (H5P), seção 6.1 'Writing Body Paragraphs', Pre-Chapter Review, item 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um ponto de apoio diz: 'Meu pai adora comer o bife bem passado.' Que tipo de apoio é esse?",
+    "opcoes": [
+     "Fato",
+     "Juízo",
+     "Testemunho",
+     "Observação pessoal"
+    ],
+    "certa": 3,
+    "explica": "É o testemunho do próprio autor sobre o que ele viu: observação pessoal.",
+    "fonte": "wfs",
+    "origem": "Writing for Success, 1st Canadian Edition (H5P), seção 6.1 'Writing Body Paragraphs', Pre-Chapter Review, item 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destas é uma tese forte, no sentido do livro (específica, precisa, discutível e afirmativa)?",
+    "opcoes": [
+     "'O assunto deste trabalho é a minha experiência com furões como bichos de estimação.'",
+     "'Edgar Allan Poe foi um poeta que viveu em Baltimore no século XIX.'",
+     "'O governo precisa ampliar o financiamento à pesquisa em energia renovável para se preparar para o fim do petróleo.'",
+     "'Neste ensaio vou dar muitas razões para a maconha não ser legalizada na Colúmbia Britânica.'"
+    ],
+    "certa": 2,
+    "explica": "A tese sobre energia renovável toma posição sobre um ponto específico e pode ser demonstrada. As outras anunciam o assunto, enunciam um fato indiscutível ou prometem razões sem assumir a tese com firmeza.",
+    "fonte": "wfs",
+    "origem": "Writing for Success, 1st Canadian Edition (H5P), seção 5.2 'Developing a Strong, Clear Thesis Statement', Self-Practice 5.5, itens 1 a 4"
+   }
+  ],
+  "let-texto-8": [
+   {
+    "tipo": "multipla",
+    "q": "Qual destas é a frase-tópico mais eficaz para um parágrafo?",
+    "opcoes": [
+     "Este trabalho vai discutir a probabilidade de os liberais vencerem a próxima eleição.",
+     "Para aumentar as chances de vencer a próxima eleição, os liberais precisam ouvir a opinião pública.",
+     "Os liberais são um dos partidos que disputam as eleições no Canadá.",
+     "Neste parágrafo falo de eleições, de partidos e de opinião pública."
+    ],
+    "certa": 1,
+    "explica": "Uma boa frase-tópico tem o tema e uma ideia controladora, a posição de quem escreve. 'Este trabalho vai discutir' anuncia o tema sem tomar posição.",
+    "fonte": "wfs",
+    "origem": "Writing for Success, 1st Canadian Edition (H5P), seção 3.4, Self-Practice 3.10, item 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na frase-tópico 'Ter um negócio próprio é o único caminho para o sucesso financeiro', qual é a ideia controladora?",
+    "opcoes": [
+     "ter um negócio próprio",
+     "é o único caminho para o sucesso financeiro",
+     "negócio próprio e sucesso",
+     "a frase inteira, porque não há tema separado"
+    ],
+    "certa": 1,
+    "explica": "A ideia principal é o tema, ter um negócio próprio; a ideia controladora é a posição sobre ele: o único caminho para o sucesso financeiro.",
+    "fonte": "wfs",
+    "origem": "Writing for Success, 1st Canadian Edition (H5P), seção 3.4, Self Practice 3.9, item 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Leia o parágrafo: \"O deserto é um ambiente hostil, ao qual poucos mamíferos conseguem se adaptar. Dessas criaturas resistentes, o rato-canguru é talvez a mais fascinante. Capaz de viver em algumas das partes mais áridas do sudoeste, o rato-canguru não sua nem ofega para se refrescar. Seus rins especializados permitem que sobreviva com uma quantidade mínima de água. Ao contrário de outros animais do deserto, ele não armazena água no corpo, mas converte em umidade as sementes secas que come. Essa capacidade de se adaptar a um ambiente tão hostil faz do rato-canguru uma criatura realmente impressionante.\" Qual é a frase-tópico?",
+    "opcoes": [
+     "O deserto é um ambiente hostil, ao qual poucos mamíferos conseguem se adaptar.",
+     "Dessas criaturas resistentes, o rato-canguru é talvez a mais fascinante.",
+     "Seus rins especializados permitem que sobreviva com uma quantidade mínima de água.",
+     "Essa capacidade de se adaptar a um ambiente tão hostil faz do rato-canguru uma criatura realmente impressionante."
+    ],
+    "certa": 1,
+    "explica": "É a frase que anuncia o tema (o rato-canguru) e a ideia controladora (é fascinante); a primeira frase só prepara o terreno, e as seguintes a sustentam.",
+    "fonte": "wfs",
+    "origem": "Writing for Success, 1st Canadian Edition (H5P), seção 3.4 'Effective Means for Writing a Paragraph', Exercise 3.12, item 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "No mesmo parágrafo do rato-canguru: \"O deserto é um ambiente hostil, ao qual poucos mamíferos conseguem se adaptar. Dessas criaturas resistentes, o rato-canguru é talvez a mais fascinante. Capaz de viver em algumas das partes mais áridas do sudoeste, o rato-canguru não sua nem ofega para se refrescar. Seus rins especializados permitem que sobreviva com uma quantidade mínima de água. Ao contrário de outros animais do deserto, ele não armazena água no corpo, mas converte em umidade as sementes secas que come. Essa capacidade de se adaptar a um ambiente tão hostil faz do rato-canguru uma criatura realmente impressionante.\" Qual é a frase de conclusão?",
+    "opcoes": [
+     "Dessas criaturas resistentes, o rato-canguru é talvez a mais fascinante.",
+     "Seus rins especializados permitem que sobreviva com uma quantidade mínima de água.",
+     "Essa capacidade de se adaptar a um ambiente tão hostil faz do rato-canguru uma criatura realmente impressionante.",
+     "O deserto é um ambiente hostil, ao qual poucos mamíferos conseguem se adaptar."
+    ],
+    "certa": 2,
+    "explica": "A última frase retoma a ideia principal com outras palavras e fecha o parágrafo.",
+    "fonte": "wfs",
+    "origem": "Writing for Success, 1st Canadian Edition (H5P), seção 3.4 'Effective Means for Writing a Paragraph', Exercise 3.12, item 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Verdadeiro ou falso: 'A frase de conclusão é um bom lugar para apresentar uma ideia nova, porque o leitor acha isso envolvente.'",
+    "opcoes": [
+     "Verdadeiro: a conclusão deve abrir um assunto novo para o parágrafo seguinte.",
+     "Verdadeiro: ideias novas no fim prendem a atenção do leitor.",
+     "Falso: a conclusão retoma ou resume o que o parágrafo desenvolveu, sem trazer ideia nova.",
+     "Falso: o parágrafo não deve ter frase de conclusão."
+    ],
+    "certa": 2,
+    "explica": "O gabarito é 'falso'. A frase de conclusão tira uma conclusão, retoma a ideia principal ou resume os pontos, e não introduz assunto novo.",
+    "fonte": "wfs",
+    "origem": "Writing for Success, 1st Canadian Edition (H5P), seção 3.4, Self-Practice 3.13, item 1"
+   }
+  ],
+  "let-texto-9": [
+   {
+    "tipo": "multipla",
+    "q": "Leia o texto: \"A maioria das pessoas toma suco de laranja e come laranjas porque dizem que são ricos em vitamina C. Também há outros alimentos ricos em vitamina C. Ela é encontrada em frutas cítricas e em verduras como brócolis, espinafre, repolho, couve-flor e cenoura. A vitamina C é importante para a nossa saúde. Você sabe mesmo como esse nutriente é essencial para a nossa saúde e o nosso bem-estar? O nosso corpo precisa se curar. A vitamina C pode reparar e prevenir danos às células do corpo e cicatrizar feridas. Ela também mantém dentes e gengivas saudáveis. E não é só isso. Ela protege o corpo de infecções como resfriados e gripe, e ajuda a sarar mais depressa quando as pegamos. Por isso, muita gente toma suco de laranja e comprimidos de vitamina C todo dia. Essa vitamina maravilhosa também faz bem ao coração. Ela protege o revestimento das artérias, os vasos que levam o sangue oxigenado. Em outras palavras, protege contra doenças cardíacas. Se não temos vitamina C suficiente, isto é, se não comemos alimentos que a contenham, podemos ter doenças sérias. A falta de vitamina C pode causar escorbuto, que incha gengivas, bochechas, dedos, mãos e pés. Nos casos graves, pode levar a sangramento de feridas, perda de dentes e reabertura de feridas. Portanto, garanta que haja vitamina C suficiente na sua dieta.\" Qual destas frases é um dos pontos principais que um resumo deve manter?",
+    "opcoes": [
+     "Também há outros alimentos ricos em vitamina C.",
+     "A vitamina C pode reparar e prevenir danos às células do corpo e cicatrizar feridas.",
+     "Por isso, muita gente toma suco de laranja e comprimidos de vitamina C todo dia.",
+     "Você sabe mesmo como esse nutriente é essencial para a nossa saúde?"
+    ],
+    "certa": 1,
+    "explica": "O resumo guarda as informações centrais do texto. Pergunta retórica, comentário sobre hábitos e detalhes acessórios ficam de fora.",
+    "fonte": "wfs",
+    "origem": "Writing for Success, 1st Canadian Edition (H5P), seção 3.2 'Summarizing', Self-Practice 3.6, item 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "No mesmo texto sobre a vitamina C: \"A maioria das pessoas toma suco de laranja e come laranjas porque dizem que são ricos em vitamina C. Também há outros alimentos ricos em vitamina C. Ela é encontrada em frutas cítricas e em verduras como brócolis, espinafre, repolho, couve-flor e cenoura. A vitamina C é importante para a nossa saúde. Você sabe mesmo como esse nutriente é essencial para a nossa saúde e o nosso bem-estar? O nosso corpo precisa se curar. A vitamina C pode reparar e prevenir danos às células do corpo e cicatrizar feridas. Ela também mantém dentes e gengivas saudáveis. E não é só isso. Ela protege o corpo de infecções como resfriados e gripe, e ajuda a sarar mais depressa quando as pegamos. Por isso, muita gente toma suco de laranja e comprimidos de vitamina C todo dia. Essa vitamina maravilhosa também faz bem ao coração. Ela protege o revestimento das artérias, os vasos que levam o sangue oxigenado. Em outras palavras, protege contra doenças cardíacas. Se não temos vitamina C suficiente, isto é, se não comemos alimentos que a contenham, podemos ter doenças sérias. A falta de vitamina C pode causar escorbuto, que incha gengivas, bochechas, dedos, mãos e pés. Nos casos graves, pode levar a sangramento de feridas, perda de dentes e reabertura de feridas. Portanto, garanta que haja vitamina C suficiente na sua dieta.\" Qual destas frases é um dos pontos principais que o resumo deve manter?",
+    "opcoes": [
+     "Ela é encontrada em frutas cítricas e em verduras como brócolis, espinafre, repolho, couve-flor e cenoura.",
+     "Portanto, garanta que haja vitamina C suficiente na sua dieta.",
+     "Você sabe mesmo como esse nutriente é essencial para a nossa saúde?",
+     "A falta de vitamina C pode causar escorbuto, que incha gengivas, bochechas, dedos, mãos e pés."
+    ],
+    "certa": 3,
+    "explica": "O efeito da carência, o escorbuto, é um dos cinco pontos principais. A lista de alimentos, o conselho final e a pergunta retórica não são.",
+    "fonte": "wfs",
+    "origem": "Writing for Success, 1st Canadian Edition (H5P), seção 3.2 'Summarizing', Self-Practice 3.6, item 5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que propósito cumpre este parágrafo? 'Na cena de abertura, ficamos sabendo que Laura é adotada e passou os últimos três anos tentando achar os pais biológicos. Esgotados os caminhos de sempre, ela está quase desistindo quando conhece um estranho num ônibus. O encontro desencadeia uma série de acontecimentos que acabam realizando o desejo de Laura. Mas será que é isso mesmo que ela quer? No resto do filme, Laura descobre que às vezes é melhor deixar o passado onde está.'",
+    "opcoes": [
+     "Resumir",
+     "Analisar",
+     "Sintetizar",
+     "Avaliar"
+    ],
+    "certa": 0,
+    "explica": "O parágrafo reconta o enredo em poucas linhas, sem julgar o filme nem examinar as suas partes: é um resumo.",
+    "fonte": "wfs",
+    "origem": "Writing for Success, 1st Canadian Edition (H5P), seção 4.10 'Purpose, Audience, Tone, and Content', Self-Practice 4.9, parágrafo 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que propósito cumpre este parágrafo? 'O filme poderia ter menos de duas horas. Na cena final, a maioria dos espectadores ao meu lado cochilava. Embora o diretor siga fielmente o livro, tenta enfiar ação demais, o que é ambicioso demais para uma história tão cheia de detalhes. Se quer um conselho, leia o livro e deixe o filme para lá.'",
+    "opcoes": [
+     "Resumir",
+     "Analisar",
+     "Sintetizar",
+     "Avaliar"
+    ],
+    "certa": 3,
+    "explica": "O parágrafo julga a qualidade do filme e recomenda o leitor: é avaliação, o movimento que distingue a resenha do resumo.",
+    "fonte": "wfs",
+    "origem": "Writing for Success, 1st Canadian Edition (H5P), seção 4.10 'Purpose, Audience, Tone, and Content', Self-Practice 4.9, parágrafo 4"
+   }
+  ]
+ }
+}

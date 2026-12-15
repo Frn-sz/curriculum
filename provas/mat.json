@@ -26,7 +26,8 @@
     ],
     "certa": 2,
     "explica": "Cada derivada multiplica por 2 e gira o ciclo sen → cos → −sen → −cos. Após 7 derivadas o fator é 2⁷ = 128 e a fase é a da 3ª derivada (7 = 4 + 3), que é −cos. Então f⁽⁷⁾ = −128·cos(2x). 128·cos(2x) erra o sinal do ciclo; −64·cos(2x) usa 2⁶; −128·sen(2x) erra a posição no ciclo.",
-    "origem": "1(b)"
+    "origem": "1(b)",
+    "passo": "mat-calc1-3"
    },
    {
     "q": "Quanto vale lim_{x→√3} (arctg(x) − π/3)/(x − √3)?",
@@ -38,7 +39,8 @@
     ],
     "certa": 0,
     "explica": "O limite é a derivada de arctg em √3, pois arctg(√3) = π/3. Pela regra de L'Hôpital, vale 1/(1 + x²) em x = √3, ou seja 1/(1 + 3) = 1/4. 4 é a derivada da tangente em π/3 (o inverso); 1/(1 + √3) esquece de elevar ao quadrado; 0 confunde o numerador nulo com o limite.",
-    "origem": "3(b)"
+    "origem": "3(b)",
+    "passo": "mat-calc1-3"
    },
    {
     "q": "Um cartaz deve ter 50 cm² de área impressa, com margens de 4 cm em cima e embaixo e de 2 cm de cada lado. Quais dimensões do cartaz gastam menos papel?",
@@ -50,7 +52,8 @@
     ],
     "certa": 2,
     "explica": "Com a área impressa x por y e xy = 50, o papel é (x + 4)(y + 8) = 82 + 8x + 200/x. A derivada 8 − 200/x² zera em x = 5, e a segunda derivada 400/x³ > 0 confirma o mínimo. Então y = 10 e o cartaz tem 9 por 18. 18 por 9 troca as margens; 7 por 14 conta só uma margem de cada lado; 5 por 10 é só a área impressa.",
-    "origem": "5"
+    "origem": "5",
+    "passo": "mat-calc1-4"
    },
    {
     "q": "Um avião voa a 1 km de altura sobre uma estrada reta, a 120 km/h em relação ao solo. O radar mostra um carro a 1,5 km do avião, com essa distância diminuindo a 136 km/h. O carro vem em sentido oposto, ao encontro do avião. A que velocidade anda o carro na estrada?",
@@ -62,7 +65,8 @@
     ],
     "certa": 1,
     "explica": "Com x a distância horizontal e y a distância ao carro, y² = x² + 1. Quando y = 1,5, x = √5/2, e y·y' = x·x' dá x' = (1,5/(√5/2))·(−136) = −408/√5 ≈ −182 km/h. Essa aproximação horizontal soma os 120 km/h do avião e a velocidade do carro, então o carro anda a 408/√5 − 120 ≈ 62 km/h. A solução oficial usa √5 ≈ 2,2 e chega a ≈ 65,5. 182 esquece a velocidade do avião; 302 supõe o carro no mesmo sentido, alcançando o avião por trás; 16 trata a taxa da distância em linha reta como horizontal.",
-    "origem": "6"
+    "origem": "6",
+    "passo": "mat-calc1-4"
    },
    {
     "q": "Quanto vale lim_{n→∞} Σ_{i=1}^{n} √(1 + 2i/n)·(2/n)?",
@@ -74,7 +78,8 @@
     ],
     "certa": 3,
     "explica": "É a soma de Riemann de ∫₀² √(1 + x) dx, com largura 2/n. A primitiva é (2/3)(1 + x)^(3/2), que vai de 2/3 a (2/3)·3√3 = 2√3, logo o valor é 2√3 − 2/3. 2√3 esquece o limite inferior; √3 − 1/3 usa largura 1/n e perde o fator 2; 3√3 − 1 esquece o coeficiente 2/3 da primitiva.",
-    "origem": "7(a)"
+    "origem": "7(a)",
+    "passo": "mat-calc1-6"
    },
    {
     "q": "Quanto vale lim_{h→0} (1/h)·∫₂^{2+h} sen(x²) dx?",
@@ -86,7 +91,8 @@
     ],
     "certa": 0,
     "explica": "Pelo teorema fundamental, o limite é a derivada de ∫₂^t sen(x²) dx em t = 2, isto é, o próprio integrando em 2: sen(2²) = sen 4. 4·cos 4 deriva o integrando em vez de avaliá-lo; 0 confunde integral nula com limite nulo; sen 2 esquece o quadrado.",
-    "origem": "7(b)"
+    "origem": "7(b)",
+    "passo": "mat-calc1-6"
    },
    {
     "q": "Quanto vale ∫₁² x·ln(x) dx?",
@@ -98,7 +104,8 @@
     ],
     "certa": 1,
     "explica": "Por partes, com u = ln x e dv = x dx: [x²·ln(x)/2]₁² − ∫₁² x/2 dx = 2·ln 2 − [x²/4]₁² = 2·ln 2 − 3/4. 2·ln 2 esquece a segunda parcela; 2·ln 2 − 3/2 esquece o fator 1/2 em ∫ x/2 dx; 2·ln 2 + 3/4 troca o sinal.",
-    "origem": "8(b)"
+    "origem": "8(b)",
+    "passo": "mat-calc1-8"
    },
    {
     "q": "Uma esfera de raio a é furada ao longo de um diâmetro por uma broca de diâmetro a, como uma maçã sem miolo. Qual é o volume que sobra?",
@@ -110,7 +117,8 @@
     ],
     "certa": 2,
     "explica": "Por cascas cilíndricas, V = 2π∫_{a/2}^{a} x·2√(a² − x²) dx = (4π/3)(a² − a²/4)^(3/2) = (4π/3)(3√3/8)a³ = (√3/2)πa³. (√3/4)πa³ usa só a metade de cima; (5/6)πa³ subtrai um cilindro de altura 2a, que sai do volume da esfera; (4/3 − √3/2)πa³ é o volume retirado pelas cascas de 0 a a/2.",
-    "origem": "10"
+    "origem": "10",
+    "passo": "mat-calc1-7"
    },
    {
     "q": "Um isótopo tem meia-vida de 1600 anos e começa com 200 mg. Use 2^(−10/16) ≈ 0,65. Quanto resta depois de 1000 anos?",
@@ -134,7 +142,8 @@
     ],
     "certa": 2,
     "explica": "Pelo teorema fundamental, x'(t) = cos(πt²/2) e y'(t) = sen(πt²/2), então √(x'² + y'²) = 1 e o comprimento é ∫₀^{t₀} 1 dt = t₀. t₀²/2 integra t em vez de 1; π·t₀²/2 integra o argumento do cosseno; √2·t₀ soma os módulos de x' e y' como se ambos fossem 1.",
-    "origem": "13"
+    "origem": "13",
+    "passo": "mat-calc1-7"
    },
    {
     "q": "Usando os dois primeiros termos não nulos da série de Taylor de ln(1 + x) em torno de 0, qual é a aproximação de ln(3/2)?",
@@ -146,7 +155,8 @@
     ],
     "certa": 3,
     "explica": "ln(1 + x) = x − x²/2 + x³/3 − …, com raio de convergência 1. Com x = 1/2, os dois primeiros termos dão 1/2 − 1/8 = 3/8. 1/2 usa só um termo; 5/8 erra o sinal do segundo termo; 11/24 já soma o terceiro termo.",
-    "origem": "14(c)"
+    "origem": "14(c)",
+    "passo": "mat-calc1-9"
    }
   ]
  },
@@ -177,7 +187,8 @@
     ],
     "certa": 0,
     "explica": "∇f = (2xy² − 1, 2x²y). Em (2, 1): (4 − 1, 8) = (3, 8). (4, 8) esquece a derivada de −x; (3, 4) esquece o fator 2 em 2x²y; (8, 3) troca as componentes.",
-    "origem": "1(a)"
+    "origem": "1(a)",
+    "passo": "mat-calc2-4"
    },
    {
     "q": "Com a mesma f(x, y) = x²y² − x, que vale 2 em (2, 1), qual valor a aproximação linear dá para f(1,9; 1,1)?",
@@ -189,7 +200,8 @@
     ],
     "certa": 3,
     "explica": "Δx = −0,1 e Δy = 0,1, então f ≈ 2 + 3·(−0,1) + 8·(0,1) = 2,5. 1,5 troca os sinais dos acréscimos; 3,1 soma os acréscimos em módulo; 16,5 põe as coordenadas do ponto no lugar dos acréscimos.",
-    "origem": "1(c)"
+    "origem": "1(c)",
+    "passo": "mat-calc2-3"
    },
    {
     "q": "Qual é a derivada direcional da mesma f em (2, 1) na direção do vetor −i + j?",
@@ -201,7 +213,8 @@
     ],
     "certa": 1,
     "explica": "O versor é (−1, 1)/√2, e ∇f·u = (3, 8)·(−1, 1)/√2 = 5/√2. 5 não normaliza o vetor; 11/√2 esquece o sinal de −i; −5/√2 usa a direção i − j.",
-    "origem": "1(d)"
+    "origem": "1(d)",
+    "passo": "mat-calc2-4"
    },
    {
     "q": "Quais são os pontos críticos de w = −3x² − 4xy − y² − 12y + 16x, e de que tipo?",
@@ -213,7 +226,8 @@
     ],
     "certa": 2,
     "explica": "w_x = −6x − 4y + 16 = 0 e w_y = −4x − 2y − 12 = 0 dão x = −20, y = 34. Como w_xx·w_yy − w_xy² = 12 − 16 = −4 < 0, é sela. Máximo local olha só o sinal de w_xx < 0 sem o discriminante; mínimo local erra os dois sinais; (8/3, 0) é o máximo na borda do primeiro quadrante, não um ponto crítico.",
-    "origem": "3(a)"
+    "origem": "3(a)",
+    "passo": "mat-calc2-5"
    },
    {
     "q": "Em que ponto do primeiro quadrante x ≥ 0, y ≥ 0 a mesma w é máxima?",
@@ -225,7 +239,8 @@
     ],
     "certa": 0,
     "explica": "Não há ponto crítico no quadrante, então o máximo está na borda ou no infinito. Em x = 0, w = −y² − 12y tem máximo 0; em y = 0, w = −3x² + 16x tem máximo em x = 8/3, com w = 64/3 > 0. No infinito w → −∞. (0, 0) só olha a borda x = 0; (−20, 34) está fora do quadrante e é sela; w não cresce sem limite, pois os termos quadráticos dominam.",
-    "origem": "3(b)"
+    "origem": "3(b)",
+    "passo": "mat-calc2-5"
    },
    {
     "q": "Seja w = w(u, v) com u = y/x e v = x² + y². Como fica x·w_x + y·w_y em termos de w_u e w_v?",
@@ -237,7 +252,8 @@
     ],
     "certa": 1,
     "explica": "Pela regra da cadeia, w_x = −(y/x²)w_u + 2x·w_v e w_y = (1/x)w_u + 2y·w_v. Então x·w_x + y·w_y = (−y/x + y/x)w_u + 2(x² + y²)w_v = 2v·w_v. 2u·w_u + 2v·w_v erra o sinal de ∂u/∂x e os termos em w_u não se cancelam; u·w_u + v·w_v supõe que x∂/∂x + y∂/∂y multiplica cada variável por 1; 2(x + y)·w_v esquece de multiplicar por x e y.",
-    "origem": "4(b)"
+    "origem": "4(b)",
+    "passo": "mat-calc2-4"
    },
    {
     "q": "Considere a superfície x⁴ + y⁴ + z⁴ + xy + yz + zx = 6 e o ponto (x₀, y₀, z₀) dela em que x é o maior possível. Qual é o plano tangente à superfície nesse ponto?",
@@ -249,7 +265,8 @@
     ],
     "certa": 1,
     "explica": "Pelos multiplicadores de Lagrange, ∇x = (1, 0, 0) é paralelo ao gradiente do vínculo nesse ponto, então o plano tangente é o plano de nível de x: x = x₀. y = y₀ escolhe a coordenada errada; x₀x + y₀y + z₀z = 6 copia a fórmula do plano tangente de uma esfera; x + y + z = x₀ + y₀ + z₀ supõe a normal (1, 1, 1).",
-    "origem": "5(b)"
+    "origem": "5(b)",
+    "passo": "mat-calc2-4"
    },
    {
     "q": "As superfícies x² + y³ − z⁴ = 1 e z³ + zx + xy = 3 se cortam numa curva em que y é função de x. Quanto vale dy/dx em (1, 1, 1)?",
@@ -261,7 +278,8 @@
     ],
     "certa": 0,
     "explica": "As diferenciais em (1, 1, 1) são 2dx + 3dy − 4dz = 0 e 2dx + dy + 4dz = 0. Somando, 4dx + 4dy = 0 e dy/dx = −1. −2/3 trata z como constante na primeira equação; −2 faz o mesmo na segunda; 1 erra o sinal ao eliminar dz.",
-    "origem": "6(b)"
+    "origem": "6(b)",
+    "passo": "mat-calc2-4"
    }
   ]
  },
@@ -292,7 +310,8 @@
     ],
     "certa": 3,
     "explica": "x(t) = x(0)e^(kt), e x(1) = e·x(0) exige e^k = e, logo k = 1. k = e confunde o fator anual com a taxa; k = e − 1 é a taxa de crescimento discreta; k = 1/e inverte o fator.",
-    "origem": "1(a)"
+    "origem": "1(a)",
+    "passo": "mat-edo-1"
    },
    {
     "q": "A ilha sustenta no máximo R = 1000 coelhos, no modelo logístico x' = (1 − x/R)x, com k = 1. Caçadores retiram coelhos a uma taxa constante de a por ano. Para que o equilíbrio fique em 75% de R, quanto deve valer a?",
@@ -304,7 +323,8 @@
     ],
     "certa": 3,
     "explica": "Com caça, x' = (1 − x/R)x − a. No equilíbrio x = 0,75R, a = (1 − 0,75)·0,75·1000 = 187,5. 250 é (1 − 0,75)R e esquece o fator x; 750 é a própria população de equilíbrio; 562,5 usa 0,75 nos dois fatores.",
-    "origem": "1(c)"
+    "origem": "1(c)",
+    "passo": "mat-edo-4"
    },
    {
     "q": "Para a equação autônoma x' = x(x − 1)(x + 2), quais são os pontos críticos e sua estabilidade?",
@@ -316,7 +336,8 @@
     ],
     "certa": 0,
     "explica": "O lado direito é positivo acima de 1, negativo entre 0 e 1, positivo entre −2 e 0 e negativo abaixo de −2. As setas se afastam de −2 e de 1 e convergem para 0. A segunda opção inverte todos os sinais; a terceira lê errado o sinal abaixo de −2; a quarta troca os sinais das raízes de (x − 1)(x + 2).",
-    "origem": "2(a)"
+    "origem": "2(a)",
+    "passo": "mat-edo-4"
    },
    {
     "q": "Use o método de Euler com passo h = 1/2 para estimar em x = 3/2 a solução de y' = x + y com y(0) = 1.",
@@ -328,7 +349,8 @@
     ],
     "certa": 3,
     "explica": "Passos: (0, 1), inclinação 1 → y = 3/2; (1/2, 3/2), inclinação 2 → y = 5/2; (1, 5/2), inclinação 7/2 → y = 17/4. 5/2 para em x = 1; 87/16 usa a inclinação no fim de cada passo; 6,46 é a solução exata, não a estimativa de Euler.",
-    "origem": "3(a)"
+    "origem": "3(a)",
+    "passo": "mat-edo-1"
    },
    {
     "q": "Qual é a solução de t·x' + x = cos t com x(π) = 1?",
@@ -340,7 +362,8 @@
     ],
     "certa": 2,
     "explica": "O lado esquerdo é (t·x)', então t·x = sen t + c e x = (sen t + c)/t. Em t = π, 1 = c/π e c = π. (1 + sen t)/t põe c = 1 sem dividir por π; sen(t)/t + 1 soma a constante depois de dividir por t; (π − sen t)/t erra a primitiva do cosseno.",
-    "origem": "3(b)"
+    "origem": "3(b)",
+    "passo": "mat-edo-2"
    },
    {
     "q": "Escreva 1/(3 + 2i) na forma a + bi.",
@@ -352,7 +375,8 @@
     ],
     "certa": 2,
     "explica": "Multiplicando pelo conjugado, (3 − 2i)/(3² + 2²) = 3/13 − (2/13)i. 1/3 − (1/2)i inverte parte por parte; 3/5 − (2/5)i usa 3² − 2²; 3/13 + (2/13)i esquece o sinal do conjugado.",
-    "origem": "4(a)"
+    "origem": "4(a)",
+    "passo": "mat-elementar-8"
    },
    {
     "q": "Quanto vale (1 − i)⁸?",
@@ -364,7 +388,8 @@
     ],
     "certa": 3,
     "explica": "1 − i = √2·e^(−iπ/4), então (1 − i)⁸ = (√2)⁸·e^(−2πi) = 16. −16 usa ângulo de π em vez de 2π; 16i erra o ângulo por π/2; 256 toma |1 − i| = 2.",
-    "origem": "4(c)"
+    "origem": "4(c)",
+    "passo": "mat-elementar-8"
    },
    {
     "q": "Qual raiz cúbica de −1 tem parte imaginária positiva?",
@@ -376,7 +401,8 @@
     ],
     "certa": 1,
     "explica": "|z| = 1 e 3·arg z = π, 3π ou 5π, então arg z = π/3, π ou 5π/3. Só π/3 tem seno positivo: 1/2 + (√3/2)i. −1/2 + (√3/2)i é raiz cúbica de 1; √3/2 + (1/2)i usa ângulo π/6; −1 é raiz, mas sua parte imaginária é zero.",
-    "origem": "4(d)"
+    "origem": "4(d)",
+    "passo": "mat-elementar-8"
    },
    {
     "q": "Escreva f(t) = 2cos(4t) − 2sen(4t) na forma A·cos(ωt − φ).",
@@ -388,7 +414,8 @@
     ],
     "certa": 0,
     "explica": "A e φ são as coordenadas polares de (2, −2): A = 2√2 e φ = −π/4, logo 2√2·cos(4t + π/4). 2√2·cos(4t − π/4) erra o sinal de φ; 4 soma os coeficientes; 2 esquece o fator √2.",
-    "origem": "4(f)"
+    "origem": "4(f)",
+    "passo": "mat-edo-3"
    },
    {
     "q": "Qual é a solução de x' + 3x = e^(2t) com x(0) = 1?",
@@ -400,7 +427,8 @@
     ],
     "certa": 2,
     "explica": "Tentando x = Ae^(2t), 2A + 3A = 1 e A = 1/5. A solução geral é e^(2t)/5 + c·e^(−3t), e x(0) = 1 dá c = 4/5. A segunda opção não ajusta c; a terceira esquece o termo 3x ao achar A; a quarta erra o sinal da solução homogênea.",
-    "origem": "5(b)"
+    "origem": "5(b)",
+    "passo": "mat-edo-3"
    },
    {
     "q": "Qual é uma solução particular de x' + 3x = cos(2t)?",
@@ -412,7 +440,8 @@
     ],
     "certa": 0,
     "explica": "Complexificando, z' + 3z = e^(2it) tem z = e^(2it)/(3 + 2i) = (3 − 2i)(cos 2t + i·sen 2t)/13, cuja parte real é (3/13)cos 2t + (2/13)sen 2t. (1/3)cos(2t) ignora a derivada; o sinal trocado esquece o produto i·(−2i); 1/5 soma 3 + 2 em vez de dividir por 3 + 2i.",
-    "origem": "5(d)"
+    "origem": "5(d)",
+    "passo": "mat-edo-3"
    }
   ]
  },
@@ -443,7 +472,8 @@
     ],
     "certa": 3,
     "explica": "O determinante é linear em cada coluna: expandindo, sobram det[q₁ q₂ q₃] + det[q₂ q₃ q₁] = 2·det[q₁ q₂ q₃], e det de matriz ortogonal é ±1. ±1 esquece que a soma dobra o valor; 0 valeria para q₁ − q₂, q₂ − q₃, q₃ − q₁, cuja soma é zero; +2 apenas esquece que a base pode ter orientação negativa.",
-    "origem": "1(b)"
+    "origem": "1(b)",
+    "passo": "mat-alglin1-6"
    },
    {
     "q": "Com os mesmos q₁, q₂, q₃ ortonormais, quanto vale det[q₁ q₂ q₃]·det[q₂ q₃ q₁]?",
@@ -455,7 +485,8 @@
     ],
     "certa": 2,
     "explica": "[q₂ q₃ q₁] é uma permutação cíclica, que é par (duas trocas), então os dois determinantes são iguais, ambos 1 ou ambos −1, e o produto é 1. −1 trata a permutação como ímpar; ±1 não compara os dois fatores; 0 confunde ortogonalidade com singularidade.",
-    "origem": "1(c)"
+    "origem": "1(c)",
+    "passo": "mat-alglin1-6"
    },
    {
     "q": "Medições nos 21 instantes t = −10, −9, …, 10 dão bᵢ = 0, exceto b = 1 em t = 0. Qual reta C + Dt é a de mínimos quadrados?",
@@ -467,7 +498,8 @@
     ],
     "certa": 0,
     "explica": "AᵀA = [[21, 0], [0, 770]], pois Σt = 0 e Σt² = 770, e Aᵀb = (1, 0), pois o único b não nulo está em t = 0. Logo C = 1/21 e D = 0. C = 0 ignora a medição não nula; C = 1 interpola o ponto de t = 0; D = 1/770 erra a segunda componente de Aᵀb, que é Σtᵢbᵢ = 0.",
-    "origem": "2(a)"
+    "origem": "2(a)",
+    "passo": "mat-alglin1-5"
    },
    {
     "q": "O método de Gram-Schmidt leva a₁, a₂, a₃ independentes em R⁵ aos ortonormais q₁, q₂, q₃, colunas das matrizes A e Q (5 por 3). Sejam P_A = A(AᵀA)⁻¹Aᵀ e P_Q = QQᵀ. O que vale?",
@@ -479,7 +511,8 @@
     ],
     "certa": 3,
     "explica": "As duas projetam sobre o mesmo espaço coluna, logo são iguais. Como projetam R⁵ num subespaço de dimensão 3, anulam os vetores ortogonais a ele e são singulares: det = 0. det = 1 confunde projeção com matriz ortogonal; Q ≠ A não impede que os espaços coluna coincidam; QᵀQ = I (3 por 3) não implica QQᵀ = I (5 por 5).",
-    "origem": "3(b)"
+    "origem": "3(b)",
+    "passo": "mat-alglin1-5"
    },
    {
     "q": "Acrescente a₄, de modo que a₁, …, a₄ continuem independentes. Qual expressão dá o novo vetor q₄ de Gram-Schmidt?",
@@ -491,7 +524,8 @@
     ],
     "certa": 3,
     "explica": "q₄ é a parte de a₄ ortogonal ao espaço de a₁, a₂, a₃, normalizada: a₄ − P_A a₄ dividido pela sua norma. P_Q a₄ é a parte dentro do espaço, não a ortogonal; subtrair projeções sobre cada aᵢ só funciona se os aᵢ forem ortogonais, o que não se supõe; dividir por ‖a₄‖ não dá vetor unitário.",
-    "origem": "3(c)"
+    "origem": "3(c)",
+    "passo": "mat-alglin1-5"
    },
    {
     "q": "Uma matriz 4 por 4 tem o mesmo número c em toda a primeira linha e toda a primeira coluna, e números quaisquer nas outras 9 posições. Como polinômio em c, qual é o maior grau possível de det A?",
@@ -503,7 +537,8 @@
     ],
     "certa": 3,
     "explica": "Cada termo da fórmula do determinante usa uma entrada de cada linha e de cada coluna, então pega no máximo uma entrada da primeira linha e uma da primeira coluna: no máximo dois fatores c. 4 supõe um c por linha; 7 conta as posições com c; 1 esquece que um termo pode usar c da linha e c da coluna ao mesmo tempo.",
-    "origem": "4(a)"
+    "origem": "4(a)",
+    "passo": "mat-alglin1-6"
    },
    {
     "q": "Na mesma matriz, se as outras 9 posições formam a identidade 3 por 3, para quais valores de c o determinante é zero?",
@@ -515,7 +550,8 @@
     ],
     "certa": 3,
     "explica": "Subtraindo c vezes as linhas 2, 3 e 4 da linha 1, a entrada (1,1) vira c − 3c², e det A = c(1 − 3c), que zera em c = 0 e c = 1/3. 1/3 apenas perde c = 0 ao dividir por c; ±1/√3 resolve 1 − 3c² = 0; c = 3 inverte a raiz.",
-    "origem": "4(b)"
+    "origem": "4(b)",
+    "passo": "mat-alglin1-6"
    }
   ]
  },
@@ -546,7 +582,8 @@
     ],
     "certa": 2,
     "explica": "X é binomial com n = 2000 e p = 1/1000: E[X] = 2 e Var(X) = np(1 − p) = 1,998. Então E[X²] = Var(X) + E[X]² = 5,998. 4 é E[X]²; 1,998 é a variância; 6 usa a aproximação de Poisson, Var = λ, quando se pediu o valor exato.",
-    "origem": "1(c)"
+    "origem": "1(c)",
+    "passo": "mat-prob-5"
    },
    {
     "q": "No mesmo cenário, qual aproximação de Poisson se usa para P(X = 4)?",
@@ -558,7 +595,8 @@
     ],
     "certa": 3,
     "explica": "X é aproximadamente Poisson com λ = E[X] = 2, e P(X = k) ≈ e^(−λ)·λᵏ/k! = e⁻²·2⁴/4!. A primeira opção troca λ e k; a segunda esquece o k!; a terceira esquece o fator e^(−λ).",
-    "origem": "1(d)"
+    "origem": "1(d)",
+    "passo": "mat-prob-5"
    },
    {
     "q": "X é Poisson de parâmetro 2. Quanto vale Var(5X + 7)?",
@@ -570,7 +608,8 @@
     ],
     "certa": 2,
     "explica": "Var(aX + b) = a²·Var(X), e Var(X) = λ = 2, então 25·2 = 50. 57 soma a constante, que não muda a variância; 10 usa a em vez de a²; 17 faz as duas coisas.",
-    "origem": "2(b)"
+    "origem": "2(b)",
+    "passo": "mat-prob-4"
    },
    {
     "q": "Seis amigos dividem 24 fatias iguais de pizza, e cada um come pelo menos uma. De quantas maneiras se divide, isto é, quantas sequências a₁, …, a₆ de inteiros positivos somam 24?",
@@ -582,7 +621,8 @@
     ],
     "certa": 2,
     "explica": "Dá-se uma fatia a cada um e restam 18 para dividir livremente entre 6: estrelas e barras com C(18 + 5, 5) = C(23, 5). C(29, 5) permite que alguém fique sem fatia; C(24, 6) escolhe 6 fatias, que não é o que se conta; C(18, 5) esquece as estrelas na contagem de posições.",
-    "origem": "3(b)"
+    "origem": "3(b)",
+    "passo": "mat-prob-1"
    },
    {
     "q": "Cada um dos seis amigos rola um dado honesto de 20 faces, de forma independente. Qual é a probabilidade de a soma ser exatamente 24?",
@@ -594,7 +634,8 @@
     ],
     "certa": 3,
     "explica": "Os resultados com soma 24 são as sequências de inteiros entre 1 e 20 com soma 24; como nenhum passa de 19, são as C(23, 5) do item anterior, entre 20⁶ resultados igualmente prováveis. C(29, 5) inclui zeros, que o dado não tem; 6²⁰ troca base e expoente; 6! conta de novo as ordens, que as sequências já distinguem.",
-    "origem": "3(c)"
+    "origem": "3(c)",
+    "passo": "mat-prob-2"
    },
    {
     "q": "Num amigo secreto com 15 pessoas, 8 mulheres e 7 homens, os papéis são sorteados com todas as 15! permutações igualmente prováveis. Qual é o número esperado de homens que tiram uma mulher?",
@@ -606,7 +647,8 @@
     ],
     "certa": 1,
     "explica": "Cada homem tira uma mulher com probabilidade 8/15; pela linearidade da esperança, o total esperado é 7·8/15 = 56/15. 4 = 7·8/14 exclui o próprio nome, mas o sorteio permite tirar a si mesmo; 7/2 supõe chance 1/2; 8/15 é a chance de um homem só.",
-    "origem": "4(b)"
+    "origem": "4(b)",
+    "passo": "mat-prob-4"
    },
    {
     "q": "No mesmo sorteio, qual é a probabilidade de todos os 7 homens tirarem mulheres?",
@@ -618,7 +660,8 @@
     ],
     "certa": 3,
     "explica": "Os homens tiram em sequência: (8/15)(7/14)(6/13)(5/12)(4/11)(3/10)(2/9) = (8!/1!)/(15!/8!) = 8!·8!/15!. (8/15)⁷ supõe tiragens independentes; 1/C(15, 7) é a chance de os homens tirarem um conjunto específico de 7 nomes; 8!/15! esquece as 8! maneiras de distribuir os papéis restantes entre as mulheres.",
-    "origem": "4(c)"
+    "origem": "4(c)",
+    "passo": "mat-prob-2"
    },
    {
     "q": "Um baralho de 52 cartas, 13 de cada naipe, é dividido ao acaso em 4 mãos de 13 cartas. Qual é a probabilidade de cada mão ter um só naipe?",
@@ -630,7 +673,8 @@
     ],
     "certa": 1,
     "explica": "Há 52!/(13!)⁴ divisões igualmente prováveis em 4 mãos nomeadas, e 4! delas dão um naipe a cada mão. A razão é 4!·(13!)⁴/52!. Sem o 4! fixa qual naipe vai para qual mão; 4·13!·39!/52! = 4/C(52, 13) olha só uma mão; 4!/52! trata as cartas de cada mão como ordenadas.",
-    "origem": "5"
+    "origem": "5",
+    "passo": "mat-prob-2"
    },
    {
     "q": "Uma estufa produz mudas boas com probabilidade 0,7. Um inspetor aprova uma muda boa com probabilidade 0,9 e uma ruim com probabilidade 0,3. Dado que uma muda foi aprovada, qual é a probabilidade de ela ser boa?",
@@ -642,7 +686,8 @@
     ],
     "certa": 2,
     "explica": "P(aprovada) = 0,7·0,9 + 0,3·0,3 = 0,72, e P(boa | aprovada) = 0,63/0,72 = 7/8. 0,63 é a probabilidade conjunta; 0,9 é P(aprovada | boa), a condicional invertida; 0,72 é a probabilidade total de aprovação.",
-    "origem": "6(b)"
+    "origem": "6(b)",
+    "passo": "mat-prob-3"
    },
    {
     "q": "Na mesma estufa, dado que uma muda foi reprovada, qual é a probabilidade de ela ser boa?",
@@ -654,7 +699,8 @@
     ],
     "certa": 2,
     "explica": "P(reprovada) = 1 − 0,72 = 0,28, e P(boa e reprovada) = 0,7·0,1 = 0,07. Então 0,07/0,28 = 1/4. 0,07 esquece de dividir; 0,1 é P(reprovada | boa); 0,7 ignora a informação da inspeção.",
-    "origem": "6(c)"
+    "origem": "6(c)",
+    "passo": "mat-prob-3"
    }
   ]
  },
@@ -685,7 +731,8 @@
     ],
     "certa": 2,
     "explica": "Por definição, P(erro I) = P(rejeitar | H₀) = nível = 0,025, e P(erro II) = P(não rejeitar | H_A) = 1 − poder = 0,05. 0,95 é o próprio poder; 0,975 é a chance de não rejeitar sob H₀; a última troca os dois.",
-    "origem": "I.2"
+    "origem": "I.2",
+    "passo": "mat-estat-4"
    },
    {
     "q": "Você acha uma moeda na rua, com probabilidade desconhecida θ de dar cara. Qual destas é uma priori razoável para θ?",
@@ -697,7 +744,8 @@
     ],
     "certa": 1,
     "explica": "Beta(2, 2) vive em [0, 1] e é simétrica em torno de 1/2. A uniforme em [0; 0,5] proíbe θ > 0,5; a normal dá probabilidade apreciável a θ < 0 e θ > 1; a exponencial vive em (0, ∞) e favorece θ pequeno.",
-    "origem": "I.4"
+    "origem": "I.4",
+    "passo": "mat-estat-7"
    },
    {
     "q": "Os dados 1, 1, 2, 3, 5 vêm, independentes, de uma gama de forma 3 e taxa β desconhecida, com densidade f(x) = (β³x²/2)e^(−βx). Qual é a estimativa de máxima verossimilhança de β?",
@@ -709,7 +757,8 @@
     ],
     "certa": 0,
     "explica": "A log-verossimilhança é 15·ln β − β·Σx + constante, com Σx = 12. A derivada 15/β − 12 zera em β = 15/12 = 5/4. 5/12 = n/Σx esquece a forma 3; 1/4 = 3/12 esquece o número de dados; 4/5 inverte a razão.",
-    "origem": "II.1"
+    "origem": "II.1",
+    "passo": "mat-estat-2"
    },
    {
     "q": "Um processo dá os resultados A, B e C com probabilidades θ/2, θ/2 e 1 − θ. A priori de θ é f(θ) = 3θ² em [0, 1]. Em cinco rodadas saem A, B, C, A, B. Qual é a densidade a posteriori de θ?",
@@ -721,7 +770,8 @@
     ],
     "certa": 3,
     "explica": "A verossimilhança é (θ/2)⁴(1 − θ). Vezes a priori, dá (3/16)θ⁶(1 − θ), que normalizada é a Beta(7, 2): 56·θ⁶(1 − θ), pois 8!/(6!·1!) = 56. (3/16)θ⁶(1 − θ) é o numerador sem normalizar; 30·θ⁴(1 − θ) esquece a priori; 7·θ⁶ esquece o fator do resultado C.",
-    "origem": "II.2"
+    "origem": "II.2",
+    "passo": "mat-estat-7"
    },
    {
     "q": "Um exame de triagem detecta um talento raro. As chances a priori de uma criança ter o talento são de 1 para 100, isto é, uma com talento para cada 100 sem. O exame acusa 100% das que têm o talento e 10% das que não têm. Se uma criança é acusada, quais são as chances a posteriori de ela ter o talento?",
@@ -733,7 +783,8 @@
     ],
     "certa": 3,
     "explica": "Chances a posteriori = chances a priori × razão de verossimilhança = (1/100)·(1/0,1) = 1/10, ou 1 para 10. 1 para 11 lê a probabilidade 1/11 como chance; 1 para 1000 multiplica pela taxa de falsos positivos em vez de dividir; 1 para 100 não atualiza.",
-    "origem": "II.3"
+    "origem": "II.3",
+    "passo": "mat-estat-7"
    },
    {
     "q": "Num teste Z unilateral, com região de rejeição na cauda direita e nível 0,1, o valor observado é z = 2. Qual é o resultado?",
@@ -745,7 +796,8 @@
     ],
     "certa": 3,
     "explica": "O valor crítico deixa 0,1 à direita: qnorm(0,9) ≈ 1,28. O valor p é P(Z > 2) = 1 − 0,9772 ≈ 0,02 < 0,1, então rejeita. 1,64 é o valor crítico para nível 0,05; 0,977 é a cauda esquerda; 0,046 é o valor p bilateral.",
-    "origem": "II.4"
+    "origem": "II.4",
+    "passo": "mat-estat-4"
    },
    {
     "q": "Compara-se um alelo em 50 diabéticos e 50 não diabéticos: Bb ou bb em 15 e 5, BB em 35 e 45. Qual é o teste qui-quadrado de homogeneidade a 5%?",
@@ -757,7 +809,8 @@
     ],
     "certa": 0,
     "explica": "Sob H₀, θ̂ = 20/100 = 0,2 e os esperados são 10, 40, 10, 40. X² = 25/10 + 25/40 + 25/10 + 25/40 = 6,25, com (2 − 1)(2 − 1) = 1 grau de liberdade. Como 6,25 > 3,84, rejeita H₀. 3 graus de liberdade usam células − 1, com valor crítico 7,81; 3,125 usa só a coluna dos diabéticos; 7,94 divide pelos observados.",
-    "origem": "II.5"
+    "origem": "II.5",
+    "passo": "mat-estat-5"
    }
   ]
  },
@@ -789,7 +842,8 @@
     ],
     "certa": 0,
     "explica": "Se E e R \\ E fossem enumeráveis, R = E ∪ (R \\ E) seria enumerável, o que é falso. R \\ Q são os irracionais, que não são enumeráveis; ser limitado não interfere; e o complementar de um enumerável nem sempre é aberto (os irracionais não são).",
-    "origem": "1(b)"
+    "origem": "1(b)",
+    "passo": "mat-analise-1"
    },
    {
     "q": "Se E ⊂ R não é enumerável, o complementar R \\ E é sempre enumerável?",
@@ -801,7 +855,8 @@
     ],
     "certa": 2,
     "explica": "E = (0, ∞) não é enumerável, e R \\ E = (−∞, 0] também não. Aplicar o item anterior a R \\ E é a recíproca, que não vale; um conjunto incontável não precisa ocupar quase todo R; Q é enumerável, então não serve de contraexemplo.",
-    "origem": "1(c)"
+    "origem": "1(c)",
+    "passo": "mat-analise-1"
    },
    {
     "q": "Um conjunto U ⊂ R é aberto se para todo x ∈ U existe ε > 0 com (x − ε, x + ε) ⊂ U. O que significa U não ser aberto?",
@@ -813,7 +868,8 @@
     ],
     "certa": 3,
     "explica": "A negação troca 'para todo x' por 'existe x', 'existe ε' por 'para todo ε' e ⊂ por ⊄. A segunda opção não troca os quantificadores; a terceira tira x de U; a quarta confunde não aberto com fechado, mas há conjuntos nem abertos nem fechados, como [0, 1).",
-    "origem": "2(a)"
+    "origem": "2(a)",
+    "passo": "mat-analise-5"
    },
    {
     "q": "Para provar por definição que 10n²/(n² + 16n + 1) → 10, dado ε > 0, qual escolha de N garante |aₙ − 10| < ε para todo n ≥ N?",
@@ -825,7 +881,8 @@
     ],
     "certa": 1,
     "explica": "|aₙ − 10| = (160n + 10)/(n² + 16n + 1) ≤ 170n/n² = 170/n, que fica < ε quando n > 170/ε. Com 10/ε ou 1/ε, o erro (160n + 10)/(n² + 16n + 1) ≈ 160/n passa de ε para n perto de N; N fixo não depende de ε e falha para ε pequeno.",
-    "origem": "3(a)"
+    "origem": "3(a)",
+    "passo": "mat-analise-3"
    },
    {
     "q": "Qual sequência é ilimitada e tem uma subsequência convergente?",
@@ -837,7 +894,8 @@
     ],
     "certa": 2,
     "explica": "Os termos pares crescem sem limite e os ímpares formam a subsequência constante 0, que converge. xₙ = n é ilimitada mas nenhuma subsequência converge; (−1)ⁿ é limitada; (−1)ⁿ·n tem subsequências que vão a +∞ e −∞.",
-    "origem": "3(b)(ii)"
+    "origem": "3(b)(ii)",
+    "passo": "mat-analise-3"
    },
    {
     "q": "Para quais x a série Σ_{n≥0} (−1)ⁿ(x − 10)ⁿ/2020ⁿ converge?",
@@ -849,7 +907,8 @@
     ],
     "certa": 3,
     "explica": "É uma série geométrica de razão −(x − 10)/2020, que converge, e absolutamente, se e só se |x − 10| < 2020. Nos extremos o termo geral tem módulo 1 e não tende a zero. A primeira opção inclui os extremos; a segunda esquece o centro 10; a quarta aplica o critério de Leibniz em x = 2030, onde os termos são (−1)ⁿ e não tendem a zero.",
-    "origem": "5(b)(i)"
+    "origem": "5(b)(i)",
+    "passo": "mat-analise-4"
    },
    {
     "q": "Para quais x a série Σ_{n≥0} n!·x^(n!) converge?",
@@ -861,7 +920,8 @@
     ],
     "certa": 3,
     "explica": "Como série de potências, os coeficientes não nulos são n! no expoente k = n!, e (n!)^(1/n!) → 1, então o raio é 1: converge absolutamente para |x| < 1. Em x = ±1 os termos têm módulo n! e não tendem a zero. Só x = 0 confunde com Σ n!·xⁿ, de raio 0; todo x real esquece que n! cresce; |x| ≤ 1 inclui os extremos.",
-    "origem": "5(b)(ii)"
+    "origem": "5(b)(ii)",
+    "passo": "mat-analise-4"
    }
   ]
  },

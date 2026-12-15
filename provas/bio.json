@@ -51,7 +51,8 @@
     ],
     "certa": 2,
     "explica": "A polimerase só alonga a hidroxila 3′ livre, então a fita cresce de 5′ para 3′. No RNA, o carbono 2′ da ribose tem uma hidroxila; no DNA, só um hidrogênio. Essa hidroxila torna o RNA mais fácil de hidrolisar, e o DNA, que guarda a informação permanente, fica mais estável.",
-    "origem": "3(c) e 3(f)"
+    "origem": "3(c) e 3(f)",
+    "passo": "bio-molecular-3"
    },
    {
     "q": "Uma célula mutante comete mais erros ao replicar o DNA. Que enzima, e com que atividade, remove o nucleotídeo errado durante a replicação?",
@@ -63,7 +64,8 @@
     ],
     "certa": 3,
     "explica": "A revisão de leitura é feita pela própria DNA polimerase: a atividade exonuclease 3′→5′ retira o nucleotídeo mal pareado na ponta da fita, e a atividade 5′→3′ acrescenta o correto. A ligase só une fragmentos; a primase só faz primers.",
-    "origem": "4(e) i"
+    "origem": "4(e) i",
+    "passo": "bio-molecular-3"
    },
    {
     "q": "A DNA ligase é necessária em todos os processos abaixo, exceto em um. Qual?",
@@ -75,7 +77,8 @@
     ],
     "certa": 3,
     "explica": "Na replicação, a ligase une os fragmentos de Okazaki. Nos dois reparos por excisão, a polimerase preenche a lacuna e sobra uma quebra na fita, que a ligase sela. Na revisão de leitura, a polimerase retira o nucleotídeo errado e continua a mesma fita, sem quebra para selar.",
-    "origem": "4(e) iii"
+    "origem": "4(e) iii",
+    "passo": "bio-molecular-3"
    },
    {
     "q": "Trecho do início de um gene (fita de cima, 5′→3′; a de baixo é a complementar): 5′-TGGACTGCTATAAAAGCAGTAC|TGCAGAGATGAGGAAAATACGGCCATGG-3′. O promotor fica à esquerda, e a transcrição começa no T logo após a barra e avança para a direita. Qual fita é o molde?",
@@ -87,7 +90,8 @@
     ],
     "certa": 1,
     "explica": "A RNA polimerase sintetiza o RNA de 5′ para 3′ lendo o molde de 3′ para 5′. Para a transcrição andar para a direita, o molde é a fita de baixo, e o mRNA tem a mesma sequência da fita de cima (5′-UGCAGAGAUG…). A polimerase não lê o molde 5′→3′.",
-    "origem": "5(a)"
+    "origem": "5(a)",
+    "passo": "bio-molecular-5"
    },
    {
     "q": "No mesmo trecho, o mRNA começa 5′-UGCAGAGAUGAGGAAAAUACGG… e a tradução começa no primeiro AUG. Qual é o segundo códon traduzido, o anticódon do tRNA que o lê e o aminoácido?",
@@ -99,7 +103,8 @@
     ],
     "certa": 3,
     "explica": "O AUG está nas posições 8 a 10 do mRNA; o códon seguinte é AGG, arginina. O anticódon é antiparalelo: pareia 3′-UCC-5′ com 5′-AGG-3′, e escrito de 5′ para 3′ fica CCU, como no gabarito. Escrever UCC é esquecer de inverter; AGA vem de contar códons desde o início do mRNA em vez do AUG; UCC como códon é copiar a fita molde.",
-    "origem": "5(b) e 5(c)"
+    "origem": "5(b) e 5(c)",
+    "passo": "bio-molecular-6"
    },
    {
     "q": "Uma substituição de base cai no trecho transcrito entre o início da transcrição e o códon AUG. O que ela altera?",
@@ -111,7 +116,8 @@
     ],
     "certa": 0,
     "explica": "O trecho entre o início da transcrição e o AUG é a região 5′ não traduzida: faz parte do mRNA, mas não codifica aminoácidos. A troca muda o gene e o mRNA, e a proteína sai igual. O gabarito classifica assim a mutação 3 da questão original.",
-    "origem": "5(e) ii"
+    "origem": "5(e) ii",
+    "passo": "bio-molecular-4"
    },
    {
     "q": "Uma protease hidrolisa todas as ligações peptídicas de uma proteína purificada, com ΔG = −5 kcal/mol por ligação. Essa hidrólise é uma reação:",
@@ -156,7 +162,8 @@
     ],
     "certa": 2,
     "explica": "Fora do núcleo, a célula humana só tem DNA na mitocôndria. O genoma mitocondrial é circular, como o das bactérias, o que apoia a teoria da endossimbiose. Ribossomos têm RNA, não DNA.",
-    "origem": "1"
+    "origem": "1",
+    "passo": "bio-celular-3"
    },
    {
     "q": "Num besouro, o gene A (antena longa, dominante, sobre antena curta) e o gene B (corpo segmentado, dominante, sobre não segmentado) estão no mesmo autossomo. Uma linhagem pura de antena longa e corpo não segmentado é cruzada com uma linhagem pura de antena curta e corpo segmentado. Quais os genótipos dos pais?",
@@ -168,7 +175,8 @@
     ],
     "certa": 0,
     "explica": "Linhagem pura é homozigota. Antena longa com corpo não segmentado só pode ser AAbb; antena curta com corpo segmentado, aaBB. O F1 é AaBb, com A e b num cromossomo e a e B no outro.",
-    "origem": "2(a)"
+    "origem": "2(a)",
+    "passo": "bio-genetica-6"
    },
    {
     "q": "Suponha que os genes A e B do besouro estejam a 6 cM. Uma fêmea do F1 (que recebeu A b de um pai e a B do outro) é cruzada com um macho aabb. Entre 100 filhotes, quantos se espera de antena longa e corpo segmentado?",
@@ -180,7 +188,8 @@
     ],
     "certa": 0,
     "explica": "As classes parentais são Ab/ab e aB/ab, 47 de cada. Os 6% de recombinantes se dividem em duas classes, AB/ab e ab/ab, 3 de cada. Antena longa e corpo segmentado é AB/ab, recombinante: 3. Dizer 6 é esquecer de dividir os recombinantes; 47 é tratar o F1 como se tivesse A e B no mesmo cromossomo; 25 é supor segregação independente.",
-    "origem": "2(b)"
+    "origem": "2(b)",
+    "passo": "bio-genetica-6"
    },
    {
     "q": "Agora suponha que A e B estejam completamente ligados. Cruzando dois F1 entre si (cada um com A b num cromossomo e a B no outro), qual a proporção de fenótipos esperada?",
@@ -192,7 +201,8 @@
     ],
     "certa": 2,
     "explica": "Sem recombinação, cada F1 só produz gametas Ab e aB. Os filhotes são 1 AAbb : 2 AaBb : 1 aaBB, ou 1 longa-não segmentado : 2 longa-segmentado : 1 curta-segmentado. O 9:3:3:1 é para genes independentes; o 3:1 seria se A e B estivessem juntos no mesmo cromossomo.",
-    "origem": "2(c)"
+    "origem": "2(c)",
+    "passo": "bio-genetica-6"
    },
    {
     "q": "Num cruzamento-teste de um F1 heterozigoto para três genes do mesmo autossomo, os 1000 filhotes foram (genótipo do gameta do F1): bDA 390, Bda 410, bdA 75, BDa 65, BdA 30, bDa 20, BDA 6, bda 4. Qual a distância entre A e D, contando todos os eventos de recombinação?",
@@ -204,7 +214,8 @@
     ],
     "certa": 2,
     "explica": "Recombinantes entre A e D: bdA 75, BDa 65, BdA 30 e bDa 20, mais os duplos BDA 6 e bda 4 contados duas vezes, porque cada um tem duas trocas: (75+65+30+20+2×10)/1000 = 21%, ou 21 cM. Esquecer os duplos dá 19 cM. 15 cM é a distância B–D e 6 cM é B–A; 15 + 6 = 21 confere.",
-    "origem": "3(c)"
+    "origem": "3(c)",
+    "passo": "bio-genetica-6"
    },
    {
     "q": "Com os mesmos dados (parentais bDA e Bda; classes mais raras BDA e bda), qual é a ordem dos três genes?",
@@ -216,7 +227,8 @@
     ],
     "certa": 2,
     "explica": "As classes mais raras são as de duplo crossing-over. Comparando o parental bDA com o duplo BDA, só B mudou, então B está no meio. As distâncias confirmam: B–D 15 cM, B–A 6 cM e D–A 21 cM.",
-    "origem": "3(a) a 3(c)"
+    "origem": "3(a) a 3(c)",
+    "passo": "bio-genetica-6"
    },
    {
     "q": "Você suspeita que o enhancer de um gene esteja mutado em pacientes e quer achar um clone bacteriano que o contenha. Que biblioteca usar?",
@@ -228,7 +240,8 @@
     ],
     "certa": 3,
     "explica": "O cDNA é feito por transcrição reversa do mRNA maduro, que só tem a sequência transcrita e processada. Enhancers e promotores ficam fora dele; só a biblioteca genômica tem o DNA inteiro, incluindo as regiões reguladoras.",
-    "origem": "4(d)"
+    "origem": "4(d)",
+    "passo": "bio-molecular-9"
    },
    {
     "q": "O enhancer está clonado entre as sequências 5′-GCTAGG……CGTCAA-3′ (fita de cima) e 3′-CGATCC……GCAGTT-5′ (fita de baixo). Quais os dois primers de 6 bases para amplificá-lo por PCR?",
@@ -240,7 +253,8 @@
     ],
     "certa": 3,
     "explica": "Um primer é igual ao começo da fita de cima, 5′-GCTAGG-3′, e pareia com a de baixo. O outro é igual ao começo da fita de baixo lida de 5′ para 3′: a ponta direita da fita de baixo, 3′-GCAGTT-5′, escrita 5′→3′, é TTGACG. CGTCAA tem a mesma sequência da fita de cima e não pareia com ela; as outras opções erram a orientação.",
-    "origem": "4(e)"
+    "origem": "4(e)",
+    "passo": "bio-molecular-9"
    },
    {
     "q": "Que nucleotídeo se usa no sequenciamento de Sanger, mas não na PCR?",
@@ -252,7 +266,8 @@
     ],
     "certa": 3,
     "explica": "Sem a hidroxila 3′, o didesoxinucleotídeo não aceita o próximo nucleotídeo, e a cadeia para; isso gera os fragmentos que o Sanger lê. O desoxinucleotídeo comum serve às duas técnicas, e o ribonucleotídeo não entra em nenhuma delas.",
-    "origem": "4(f)"
+    "origem": "4(f)",
+    "passo": "bio-molecular-10"
    }
   ]
  },
@@ -284,7 +299,8 @@
     ],
     "certa": 2,
     "explica": "Parácrina é a sinalização para células próximas por uma molécula secretada. Na autócrina a célula responde ao próprio sinal; na justácrina o sinal fica preso à membrana e exige contato; na endócrina o sinal viaja pelo sangue até alvos distantes.",
-    "origem": "1(a)"
+    "origem": "1(a)",
+    "passo": "bio-celular-8"
    },
    {
     "q": "Via de sinalização: o fator FGF liga-se ao receptor FGFR, que dimeriza e ativa duas vias. Na primeira, a Ras (presa à membrana) passa à forma Ras-GTP e ativa a MAPK, que ativa o fator de transcrição ETS, que liga o gene da ciclina de G1: proliferação. Na segunda, o FGFR ativa a PI3K (presa à membrana), que ativa a AKT, que ativa o fator de transcrição NFκB: sobrevivência. Quais proteínas dessa via são traduzidas em ribossomos presos ao retículo endoplasmático?",
@@ -296,7 +312,8 @@
     ],
     "certa": 3,
     "explica": "Proteínas secretadas (FGF) e proteínas transmembrana (FGFR) são traduzidas no retículo, para onde a sequência-sinal N-terminal as dirige. Ras e PI3K ficam presas à membrana por um lipídio ligado depois da tradução, mas são traduzidas no citosol; ETS e NFκB vão para o núcleo.",
-    "origem": "1(b) iii"
+    "origem": "1(b) iii",
+    "passo": "bio-celular-5"
    },
    {
     "q": "Na mesma via, uma célula superexpressa uma proteína que acelera a hidrólise do GTP ligado à Ras (Ras-GTP → Ras-GDP). Com FGF presente, o que acontece?",
@@ -308,7 +325,8 @@
     ],
     "certa": 0,
     "explica": "A Ras volta logo à forma inativa, então o ramo Ras → MAPK → ETS → proliferação se desliga. O ramo FGFR → PI3K → AKT → NFκB não passa pela Ras e continua ativo: a célula sobrevive, mas não prolifera.",
-    "origem": "1(c), mutante 2"
+    "origem": "1(c), mutante 2",
+    "passo": "bio-celular-8"
    },
    {
     "q": "Ainda na mesma via, um mutante de ETS perdeu o domínio que liga a MAPK. Com FGF presente, o que acontece?",
@@ -320,7 +338,8 @@
     ],
     "certa": 1,
     "explica": "A MAPK é ativada normalmente, porque está acima da ETS na via, mas não consegue ativar a ETS mutante; o gene da ciclina de G1 não é ligado e a célula não prolifera. O ramo da AKT não depende da ETS, e a sobrevivência continua.",
-    "origem": "1(c), mutante 3"
+    "origem": "1(c), mutante 3",
+    "passo": "bio-celular-8"
    },
    {
     "q": "A proteína NF1 promove a hidrólise do GTP da Ras. Como se classifica o gene NF1 quando mutações nele aparecem em cânceres?",
@@ -332,7 +351,8 @@
     ],
     "certa": 1,
     "explica": "A NF1 desliga a Ras e freia a proliferação. Perder a função dela solta o freio, o que define um supressor de tumor. Proto-oncogenes, como ETS e AKT, promovem proliferação ou sobrevivência quando ativos.",
-    "origem": "1(e) i"
+    "origem": "1(e) i",
+    "passo": "bio-celular-9"
    },
    {
     "q": "Num mutante, o receptor FGFR fica no citosol, enovela-se mal e é degradado pelo proteassomo. Que modificação pós-traducional o marca para o proteassomo?",
@@ -344,7 +364,8 @@
     ],
     "certa": 2,
     "explica": "Uma cadeia de ubiquitinas ligada à proteína é o sinal reconhecido pelo proteassomo. Fosforilação regula atividade; glicosilação ocorre no retículo e no Golgi; acetilação de histonas regula a cromatina.",
-    "origem": "1(g) i"
+    "origem": "1(g) i",
+    "passo": "bio-celular-5"
    },
    {
     "q": "O fator de transcrição E2F promove a passagem de G1 para S. Uma versão mutante troca uma lisina (positiva) por glutamato (negativo) no domínio de ligação ao DNA. Qual o efeito mais provável?",
@@ -356,7 +377,8 @@
     ],
     "certa": 0,
     "explica": "O DNA é negativo por causa dos fosfatos. Trocar uma carga positiva por uma negativa no domínio de ligação gera repulsão, o E2F se solta do DNA e não liga os genes da fase S: a célula fica parada em G1.",
-    "origem": "2(a)"
+    "origem": "2(a)",
+    "passo": "bio-celular-9"
    },
    {
     "q": "A proteína E7 do HPV liga-se à proteína RB da célula infectada e a inibe. A RB, quando ativa, segura o E2F e impede a entrada em S. Como se classifica o gene da E7?",
@@ -368,7 +390,8 @@
     ],
     "certa": 3,
     "explica": "A E7 inibe um supressor de tumor, a RB, e com isso promove a proliferação. Um gene cujo produto promove proliferação de forma descontrolada é um oncogene.",
-    "origem": "2(b)"
+    "origem": "2(b)",
+    "passo": "bio-celular-9"
    },
    {
     "q": "O neurônio 1 libera serotonina, excitatória, sobre o neurônio 2, que tem receptores de serotonina e libera GABA. Você estimula o neurônio 1 sob três tratamentos: (I) inibidor da recaptação de serotonina; (II) toxina que impede a abertura dos canais de Na⁺ dependentes de voltagem; (III) bloqueador do receptor de GABA. Em qual tratamento o neurônio 2 libera a mesma quantidade de GABA que no controle?",
@@ -380,7 +403,8 @@
     ],
     "certa": 1,
     "explica": "Com (I), a serotonina fica mais tempo na fenda e o neurônio 2 libera mais GABA. Com (II), não há potencial de ação e a liberação cai. Com (III), o bloqueio age depois da liberação, nos alvos do GABA; o neurônio 2 libera o mesmo tanto.",
-    "origem": "4"
+    "origem": "4",
+    "passo": "bio-fisanimal-3"
    }
   ]
  },
@@ -410,7 +434,8 @@
     ],
     "certa": 0,
     "explica": "As classes parentais são as mais numerosas: corcunda-bolhas-longa (455), hb⁻ bl⁻ st⁺, e reta-lisa-curta (442), hb⁺ bl⁺ st⁻. Como o macho do cruzamento-teste só passa alelos recessivos, o fenótipo de cada filhote mostra o cromossomo que veio do F1, e esses cromossomos vieram das linhagens P.",
-    "origem": "1(a)"
+    "origem": "1(a)",
+    "passo": "bio-genetica-6"
    },
    {
     "q": "Com os mesmos dados, quantos filhotes há na classe recíproca da classe corcunda-bolhas-curta?",
@@ -422,7 +447,8 @@
     ],
     "certa": 2,
     "explica": "A recíproca de hb⁻ bl⁻ st⁻ é hb⁺ bl⁺ st⁺, o fenótipo reta-lisa-longa: 22 filhotes. A classe que não aparece (0) é corcunda-lisa-curta, recíproca da reta-bolhas-longa (4).",
-    "origem": "1(b)"
+    "origem": "1(b)",
+    "passo": "bio-genetica-6"
    },
    {
     "q": "Com os mesmos dados, qual a distância entre os locos hb e bl?",
@@ -434,7 +460,8 @@
     ],
     "certa": 1,
     "explica": "Nos parentais, hb⁻ vem com bl⁻ e hb⁺ com bl⁺. Recombinantes entre hb e bl: corcunda-lisa-longa 24, reta-bolhas-curta 27 e reta-bolhas-longa 4 (corcunda-lisa-curta é 0): 55/1000 = 5,5 cM. Esquecer a classe de 4 dá 5,1; 9,9 é a distância bl–st medida direto; 5,2 é hb–st.",
-    "origem": "1(c)"
+    "origem": "1(c)",
+    "passo": "bio-genetica-6"
    },
    {
     "q": "Com os mesmos dados, qual é a ordem dos locos?",
@@ -446,7 +473,8 @@
     ],
     "certa": 2,
     "explica": "As classes de duplo crossing-over são as mais raras: reta-bolhas-longa (4) e corcunda-lisa-curta (0). Comparando o parental hb⁻ bl⁻ st⁺ com o duplo hb⁺ bl⁻ st⁺, só hb mudou, então hb está no meio. As distâncias confirmam: hb–bl 5,5 cM, hb–st 5,2 cM, e bl–st medido direto (9,9 cM) é a maior.",
-    "origem": "1(e)"
+    "origem": "1(e)",
+    "passo": "bio-genetica-6"
    },
    {
     "q": "Com os mesmos dados, qual a distância entre bl e st corrigida pelos duplos recombinantes, isto é, somando os dois intervalos?",
@@ -458,7 +486,8 @@
     ],
     "certa": 0,
     "explica": "Contando direto, os recombinantes bl–st são 26 + 27 + 24 + 22 = 99, ou 9,9 cM, mas os duplos (4) não aparecem como recombinantes entre os locos das pontas. Somando cada duplo duas vezes: (99 + 2×4)/1000 = 10,7 cM, que é 5,5 + 5,2. Contar os duplos quatro vezes dá 11,5.",
-    "origem": "1(d)"
+    "origem": "1(d)",
+    "passo": "bio-genetica-6"
    },
    {
     "q": "Uma levedura haploide é castanho-escura por ter duas mutações, drk1⁻ e drk2⁻; cada mutação sozinha dá castanho-claro, e o selvagem é branco. O duplo mutante cruzado com o selvagem dá diploides brancos, cuja esporulação rende 50 tétrades: 4 com quatro esporos castanho-claros, 37 com dois castanho-escuros e dois brancos, e 9 com um castanho-escuro, dois castanho-claros e um branco. Como se classifica a tétrade de quatro esporos castanho-claros?",
@@ -470,7 +499,8 @@
     ],
     "certa": 3,
     "explica": "Cada loco segrega 2:2. Se os quatro esporos são castanho-claros, cada um tem exatamente uma mutação: dois drk1⁻ drk2⁺ e dois drk1⁺ drk2⁻, combinações que nenhum dos pais tinha. Isso é ditipo não parental.",
-    "origem": "3(a)"
+    "origem": "3(a)",
+    "passo": "bio-genetica-6"
    },
    {
     "q": "Com as 50 tétrades da questão anterior (4 NPD, 37 PD, 9 TT), drk1 e drk2 estão ligados? A que distância?",
@@ -482,7 +512,8 @@
     ],
     "certa": 0,
     "explica": "PD (37) muito acima de NPD (4) indica ligação. Distância = 100 × (TT/2 + 3·NPD)/total = 100 × (4,5 + 12)/50 = 33 cM; 74 cM confunde a fração de PD com recombinação. A fórmula sem corrigir as permutas duplas daria 17 cM e subestima a distância.",
-    "origem": "3(a) e 3(b)"
+    "origem": "3(a) e 3(b)",
+    "passo": "bio-genetica-6"
    }
   ]
  },
@@ -515,7 +546,8 @@
     ],
     "certa": 1,
     "explica": "Bactérias nitrificantes oxidam a amônia: ela doa os elétrons e a energia vem dessa oxidação. O carbono vem do CO₂, como em todo quimioautotrófico. H₂O e luz são da fotossíntese oxigênica; açúcar nas três colunas é a respiração.",
-    "origem": "1(a)"
+    "origem": "1(a)",
+    "passo": "bio-microbiologia-3"
    },
    {
     "q": "Na fotossíntese anoxigênica, quais são a fonte de elétrons, a fonte de carbono e a fonte de energia?",
@@ -527,7 +559,8 @@
     ],
     "certa": 2,
     "explica": "Anoxigênica quer dizer que não libera O₂, porque o doador de elétrons não é a água; nas bactérias do gabarito é o H₂S. O carbono vem do CO₂ e a energia, da luz. H₂O como doador é a fotossíntese oxigênica; H₂S como fonte de energia é a oxidação quimiossintética do enxofre.",
-    "origem": "1(a)"
+    "origem": "1(a)",
+    "passo": "bio-microbiologia-3"
    },
    {
     "q": "Em vários metabolismos, a mesma substância é fonte de elétrons e de energia. Por que na fotossíntese elas são diferentes?",
@@ -539,7 +572,8 @@
     ],
     "certa": 1,
     "explica": "Açúcar, H₂S ou NH₃ fornecem energia ao ceder elétrons. A luz fornece energia, mas não tem elétrons para ceder; por isso o fotossintetizante precisa de um doador à parte, como H₂O ou H₂S. O CO₂ é aceptor de elétrons, não doador, e a fotossíntese usa cadeia transportadora.",
-    "origem": "1(b)"
+    "origem": "1(b)",
+    "passo": "bio-microbiologia-3"
    },
    {
     "q": "Por que a respiração aeróbica gera mais ATP por glicose do que a anaeróbica?",
@@ -551,7 +585,8 @@
     ],
     "certa": 3,
     "explica": "A respiração anaeróbica também tem cadeia transportadora, mas com aceptores finais menos eletronegativos que o O₂. Com o O₂ no fim, os elétrons percorrem uma cadeia mais longa, com mais bombas de prótons, e o gradiente maior rende mais ATP por NADH. O O₂ não participa da glicólise.",
-    "origem": "1(d)"
+    "origem": "1(d)",
+    "passo": "bio-microbiologia-3"
    },
    {
     "q": "Numa ilha, ratos-do-mato comem plantas e são comidos por gatos-do-mato. Os ratos ingerem 20 kg/dia de carbono, com eficiência de assimilação (AE) de 20% e eficiência de produção (PE) de 10%. Os gatos têm eficiência de exploração (EE) de 50%, AE de 80% e PE de 10%. Quantos gramas de carbono por dia viram biomassa de gato?",
@@ -563,7 +598,8 @@
     ],
     "certa": 3,
     "explica": "Produção dos gatos = ingestão dos ratos × AE ratos × PE ratos × EE gatos × AE gatos × PE gatos = 20.000 × 0,2 × 0,1 × 0,5 × 0,8 × 0,1 = 16 g/dia. Cada distrator esquece um fator: sem a AE dos gatos dá 20, sem a EE dá 32, sem a PE dos gatos dá 160.",
-    "origem": "2(b)"
+    "origem": "2(b)",
+    "passo": "bio-comunidades-5"
    },
    {
     "q": "Com só esses dados, dá para calcular o tempo médio de residência do carbono no nível trófico dos gatos?",
@@ -575,7 +611,8 @@
     ],
     "certa": 1,
     "explica": "Tempo médio de residência = tamanho do estoque ÷ fluxo. O fluxo se calcula (16 g/dia), mas o tamanho do estoque de gatos não foi dado.",
-    "origem": "2(c)"
+    "origem": "2(c)",
+    "passo": "bio-comunidades-5"
    },
    {
     "q": "Uma droga faz os gatos ganharem biomassa mais depressa comendo a mesma quantidade de ratos. Que parâmetros podem ter mudado?",
@@ -587,7 +624,8 @@
     ],
     "certa": 0,
     "explica": "Os gatos comem o mesmo tanto, então a EE e tudo o que vem antes na teia não mudam. Ganhar mais biomassa com a mesma comida significa assimilar mais do que comem (AE) ou converter mais do assimilado em biomassa (PE).",
-    "origem": "2(d)"
+    "origem": "2(d)",
+    "passo": "bio-comunidades-5"
    },
    {
     "q": "Numa criação de chinchilas, o pelo veludo vem de um gene autossômico. Cruzando veludo × veludo várias vezes, a prole sai na proporção 1 padrão : 2 veludo. Qual a explicação?",
@@ -599,7 +637,8 @@
     ],
     "certa": 3,
     "explica": "Aa × Aa daria 1 AA : 2 Aa : 1 aa. Se aa morre no embrião, sobram 1 AA (padrão) : 2 Aa (veludo). Se o veludo fosse aa recessivo, veludo × veludo daria só veludo.",
-    "origem": "3(f)"
+    "origem": "3(f)",
+    "passo": "bio-genetica-4"
    },
    {
     "q": "Ainda nas chinchilas: veludo é Aa, padrão é AA e aa é letal. Na cor, marrom (B) domina sobre cinza (b), em gene não ligado. Fêmeas marrom-veludo × machos cinza-veludo dão 10 padrão-cinza, 28 cinza-veludo, 13 padrão-marrom e 24 marrom-veludo. Quais os genótipos dos pais?",
@@ -611,7 +650,8 @@
     ],
     "certa": 0,
     "explica": "Metade da prole é cinza (bb), então a fêmea marrom é Bb; o macho cinza é bb. Na pelagem, 1 padrão : 2 veludo sai de Aa × Aa com aa letal; os dois pais veludo são Aa. Fêmea BB daria só marrom; AA não é veludo; e aa não nasce.",
-    "origem": "3(g)"
+    "origem": "3(g)",
+    "passo": "bio-genetica-4"
    }
   ]
  },
@@ -643,7 +683,8 @@
     ],
     "certa": 2,
     "explica": "O crescimento depende do elemento em menor oferta relativa à necessidade. Isso simplifica sistemas complexos: muitas vezes basta acompanhar o ciclo do nutriente limitante, como o ferro em águas oceânicas com muito nutriente e pouca clorofila.",
-    "origem": "1(a)"
+    "origem": "1(a)",
+    "passo": "bio-ecologia-3"
    },
    {
     "q": "Metade da água de um lago vem de um riacho e metade de uma estação de tratamento de esgoto. O lago é limitado por fósforo; o esgoto traz muito mais fosfato que o riacho, e o riacho traz mais nitrato. Que fonte responde pela eutrofização?",
@@ -655,7 +696,8 @@
     ],
     "certa": 3,
     "explica": "Num lago limitado por fósforo, o que dispara o crescimento das algas é o fósforo que entra. Nitrato a mais não muda nada enquanto falta fósforo; o volume de água de cada fonte não é o que importa.",
-    "origem": "1(c) e 1(d)"
+    "origem": "1(c) e 1(d)",
+    "passo": "bio-comunidades-6"
    },
    {
     "q": "Como variam com a profundidade, no oceano aberto, a concentração de nutrientes (fosfato, nitrato) e a de oxigênio?",
@@ -667,7 +709,8 @@
     ],
     "certa": 2,
     "explica": "O fitoplâncton consome os nutrientes na superfície, e a bomba biológica os leva para baixo, onde a decomposição os regenera. O O₂ é reposto pela atmosfera na camada de mistura e consumido em profundidade pela respiração e decomposição.",
-    "origem": "1(e)"
+    "origem": "1(e)",
+    "passo": "bio-comunidades-6"
    },
    {
     "q": "Um guaxinim ingere I = 35 kcal/ano, egere F = 15 kcal/ano, respira R = 19,5 kcal/ano e produz P = 0,5 kcal/ano de biomassa. Qual a eficiência de assimilação?",
@@ -679,7 +722,8 @@
     ],
     "certa": 3,
     "explica": "Assimilado A = P + R = 20 kcal/ano; AE = A/I = 20/35 = 57,1%. 1,4% é P/I; 42,9% é F/I, a fração egerida; 2,5% é P/A, a eficiência de produção.",
-    "origem": "3(c)"
+    "origem": "3(c)",
+    "passo": "bio-comunidades-5"
    },
    {
     "q": "Se o mesmo guaxinim virar vegetariano, o que acontece com F, a energia perdida nas fezes?",
@@ -691,7 +735,8 @@
     ],
     "certa": 2,
     "explica": "Quanto mais próxima a composição do alimento à do consumidor, maior a assimilação. Carne é assimilada melhor que plantas, ricas em celulose; com a dieta vegetal, mais energia sai nas fezes.",
-    "origem": "3(d)"
+    "origem": "3(d)",
+    "passo": "bio-comunidades-5"
    },
    {
     "q": "Numa marcação e recaptura, você marca e solta 100 animais. Semanas depois, captura 100, dos quais 10 estão marcados. Qual a estimativa do tamanho da população?",
@@ -715,7 +760,8 @@
     ],
     "certa": 1,
     "explica": "L0 = 300, L1 = 52,5, L2 = 2,5; T0 = 355; e0 = T0/n0 = 355/500 = 0,71 ano. 3 anos é a idade máxima, não a média; 0,2 é a sobrevivência até 1 ano (l1).",
-    "origem": "4(c) e 4(d)"
+    "origem": "4(c) e 4(d)",
+    "passo": "bio-ecologia-6"
    },
    {
     "q": "Na mesma coorte, lx = 1; 0,2; 0,01 e a fecundidade bx = 0; 2,5; 3 (idades 0, 1 e 2). Qual a taxa líquida de reprodução R0, e o que ela diz?",
@@ -727,7 +773,8 @@
     ],
     "certa": 3,
     "explica": "R0 = Σ lx·bx = 0 + 0,5 + 0,03 = 0,53. Menor que 1: cada fêmea deixa menos de uma fêmea, e a população encolhe. 5,5 soma só as fecundidades; 1,06 é o tempo de geração, Σ x·lx·bx / R0.",
-    "origem": "4(g)"
+    "origem": "4(g)",
+    "passo": "bio-ecologia-6"
    }
   ]
  },
@@ -771,7 +818,8 @@
     ],
     "certa": 2,
     "explica": "Homologia é semelhança por descendência comum; homoplasia é semelhança por outras razões, como convergência ou reversão. Caráter derivado compartilhado é sinapomorfia; caráter ancestral compartilhado é simplesiomorfia, e os dois são homologias.",
-    "origem": "3(a) e 3(b)"
+    "origem": "3(a) e 3(b)",
+    "passo": "bio-sistematica-2"
    },
    {
     "q": "Duas populações de gambá-de-orelha-preta estão separadas há milênios: uma no continente, com muita mortalidade por predadores, e outra numa ilha sem predadores de mamíferos. Pela teoria evolutiva da senescência, qual deve ter evoluído vida mais longa?",
@@ -783,7 +831,8 @@
     ],
     "certa": 1,
     "explica": "Com mortalidade extrínseca baixa, mais indivíduos chegam velhos, e a seleção contra efeitos deletérios tardios fica mais forte; vale investir em manutenção. Onde predadores matam cedo, a seleção favorece reproduzir cedo, e a senescência avança.",
-    "origem": "4(a)"
+    "origem": "4(a)",
+    "passo": "bio-evolucao-6"
    },
    {
     "q": "Que característica se espera dos genes por trás do compromisso entre reprodução e manutenção do corpo?",
@@ -795,7 +844,8 @@
     ],
     "certa": 2,
     "explica": "Os compromissos de história de vida costumam vir de genes com pleiotropia antagônica: um alelo que aumenta a reprodução cedo pode reduzir a sobrevivência tarde, e a seleção o favorece porque o benefício chega antes.",
-    "origem": "4(b) e 4(c)"
+    "origem": "4(b) e 4(c)",
+    "passo": "bio-evolucao-6"
    },
    {
     "q": "A fibrose cística é recessiva, e o alelo tem frequência q = 0,02 em populações de origem europeia. No equilíbrio mutação-seleção com homozigoto de aptidão zero, µ = q². Que taxa de mutação manteria essa frequência, e o equilíbrio explica o dado, sabendo que a taxa medida é 6,7 × 10⁻⁷?",
@@ -807,7 +857,8 @@
     ],
     "certa": 2,
     "explica": "µ = q² = 0,02² = 4 × 10⁻⁴. A taxa medida, 6,7 × 10⁻⁷, é umas 600 vezes menor, então mutação e seleção não bastam para explicar o alelo tão frequente. 2 × 10⁻² é o próprio q; 1,4 × 10⁻¹ é √q.",
-    "origem": "5(a) e 5(b)"
+    "origem": "5(a) e 5(b)",
+    "passo": "bio-evolucao-3"
    },
    {
     "q": "Em camundongos, a bactéria da febre tifoide invade 569.000 células por grama no selvagem, 77.500 no heterozigoto para a mutação da fibrose cística e 1,3 no homozigoto. Que hipótese os dados sugerem para a frequência alta do alelo?",
@@ -819,7 +870,8 @@
     ],
     "certa": 2,
     "explica": "O heterozigoto é muito menos invadido que o selvagem e não tem a doença, que mata o homozigoto. Essa vantagem do heterozigoto pode manter o alelo em frequência alta onde a febre tifoide foi comum. Os dados não falam de deriva nem de mutação.",
-    "origem": "5(c)"
+    "origem": "5(c)",
+    "passo": "bio-evolucao-3"
    },
    {
     "q": "Você quer testar se a área das almofadas dos dedos e a massa corporal evoluem juntas em várias espécies de rãs. Que método usar?",
@@ -831,7 +883,8 @@
     ],
     "certa": 3,
     "explica": "Espécies aparentadas se parecem por herança, então não são amostras independentes. Os contrastes independentes comparam pares ao longo dos ramos da árvore e removem essa dependência. Uma regressão que trata cada espécie como independente infla a evidência.",
-    "origem": "6(c)"
+    "origem": "6(c)",
+    "passo": "bio-evolucao-6"
    },
    {
     "q": "No experimento de Bateman com moscas-das-frutas, a aptidão dos machos cresce com o número de parceiras, e a das fêmeas para de crescer depois de uma ou duas cópulas. Numa população de adultos já acasalados, como fica a razão sexual operacional?",
@@ -843,7 +896,8 @@
     ],
     "certa": 2,
     "explica": "A razão sexual operacional conta só quem está disponível para acasalar naquele momento. Fêmeas já acasaladas saem do grupo, os machos continuam buscando parceiras, e a razão fica desviada para machos, mesmo com razão adulta perto de 1:1.",
-    "origem": "8(a) e 8(b)"
+    "origem": "8(a) e 8(b)",
+    "passo": "bio-evolucao-9"
    },
    {
     "q": "Em moscas-escorpião, o macho oferece um presente nupcial; a fêmea copula por mais tempo quando o presente é maior, e o macho transfere mais esperma em cópulas longas. Que hipótese de seleção sexual combina com isso?",
@@ -855,7 +909,8 @@
     ],
     "certa": 0,
     "explica": "A fêmea ganha um recurso imediato, a comida, no próprio acasalamento: isso é benefício direto. Bons genes e filhos sexy são benefícios indiretos, que passam aos filhotes; combate entre machos não envolve escolha da fêmea.",
-    "origem": "8(c)"
+    "origem": "8(c)",
+    "passo": "bio-evolucao-9"
    }
   ]
  },
@@ -887,7 +942,8 @@
     ],
     "certa": 3,
     "explica": "No modelo de MacArthur e Wilson, a área controla a extinção e a distância controla a imigração. X tem as duas desvantagens, e o equilíbrio cai num número menor de espécies. A última opção troca os efeitos de área e distância.",
-    "origem": "1(b)"
+    "origem": "1(b)",
+    "passo": "bio-comunidades-7"
    },
    {
     "q": "Numa ilha isolada vivem só um arbusto, um coelho, um cervo e uma raposa que come coelhos. Coelho e cervo comem o mesmo arbusto e coexistem há séculos. Se a predação não explica isso, o que explica?",
@@ -899,7 +955,8 @@
     ],
     "certa": 2,
     "explica": "Duas espécies coexistem de forma estável quando cada uma limita mais a si mesma do que à outra: competição intraespecífica maior que a interespecífica. Se a interespecífica fosse maior, uma excluiria a outra.",
-    "origem": "2(c)"
+    "origem": "2(c)",
+    "passo": "bio-ecologia-9"
    },
    {
     "q": "Na mesma ilha, a raposa é extinta por um evento climático. O que se espera para o arbusto?",
@@ -911,7 +968,8 @@
     ],
     "certa": 3,
     "explica": "É uma cascata trófica: sem a raposa, os coelhos crescem e o consumo do arbusto aumenta. Dizer que não muda ignora o efeito indireto pela teia.",
-    "origem": "2(e)"
+    "origem": "2(e)",
+    "passo": "bio-comunidades-4"
    },
    {
     "q": "Num ano normal, a costa do Peru, perto do equador, tem água fria e pesca riquíssima. Por quê?",
@@ -923,7 +981,8 @@
     ],
     "certa": 2,
     "explica": "O gabarito pede os dois elementos: ventos e Coriolis afastam a água superficial da costa, e a ressurgência traz água profunda fria com nutrientes, que sustenta o fitoplâncton e a pesca. No El Niño os ventos enfraquecem, a água quente volta e cobre a ressurgência.",
-    "origem": "4(c)"
+    "origem": "4(c)",
+    "passo": "bio-ecologia-2"
    },
    {
     "q": "Machos de um peixe ou defendem ninhos (N) ou se infiltram para copular escondidos (S). Ganhos em aptidão do estrategista focal: N contra N = −30; N contra S = +50; S contra N = −15; S contra S = +20. Seja n a fração de N. No equilíbrio, os ganhos médios de N e S se igualam. Quanto vale n?",
@@ -935,7 +994,8 @@
     ],
     "certa": 2,
     "explica": "E(N) = −30n + 50(1−n) = 50 − 80n; E(S) = −15n + 20(1−n) = 20 − 35n. Igualando, 30 = 45n e n = 2/3 (infiltrados: 1/3). 5/8 vem de zerar só E(N), e 4/7 de zerar só E(S).",
-    "origem": "5(a)"
+    "origem": "5(a)",
+    "passo": "bio-ecologia-8"
    },
    {
     "q": "Pelo teorema do valor marginal, uma andorinha que gasta menos tempo voando até a mancha de alimento deve ficar na mancha:",
@@ -947,7 +1007,8 @@
     ],
     "certa": 0,
     "explica": "A taxa de ganho é o ganho dividido por viagem mais forrageio; o ótimo é o ponto em que a reta que sai do tempo de viagem tangencia a curva de ganho. Com viagem mais curta, a tangente toca antes: fica menos na mancha. Quem viaja mais compensa ficando mais.",
-    "origem": "6(b) e 6(c)"
+    "origem": "6(b) e 6(c)",
+    "passo": "bio-ecologia-8"
    },
    {
     "q": "No modelo de Lotka-Volterra para duas espécies de zooplâncton, K_A = 200, K_B = 150, α_AB = 0,8 e α_BA = 1,5. Se B cresce sozinha, em que densidade positiva a taxa de crescimento dela zera?",
@@ -959,7 +1020,8 @@
     ],
     "certa": 0,
     "explica": "Sozinha (N_A = 0), dN_B/dt = r_B·N_B·(K_B − N_B)/K_B, que zera em N_B = K_B = 150. 100 é K_B/α_BA, a densidade de A que sozinha zera o crescimento de B; 200 é K_A.",
-    "origem": "7(c)"
+    "origem": "7(c)",
+    "passo": "bio-ecologia-9"
    },
    {
     "q": "Um peixe ameaçado tem sobrevivência de 0,1 da idade 0 para 1 e de 0,2 da idade 1 para 2, e só se reproduz aos 2 anos, com 50 filhotes por indivíduo. Qual a taxa líquida de reprodução R0?",
@@ -971,7 +1033,8 @@
     ],
     "certa": 0,
     "explica": "A probabilidade de chegar aos 2 anos é l2 = 0,1 × 0,2 = 0,02; R0 = l2 × b2 = 0,02 × 50 = 1. A população se repõe exatamente. 10 esquece a primeira sobrevivência (0,2 × 50); 0,02 é só l2.",
-    "origem": "3(b)"
+    "origem": "3(b)",
+    "passo": "bio-ecologia-6"
    }
   ]
  },

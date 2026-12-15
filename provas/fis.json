@@ -26,7 +26,8 @@
     ],
     "certa": 1,
     "explica": "Nos 2 s iniciais ela percorre ½·A·2² = 2A e chega à velocidade 2A. Nos 8 s restantes percorre 8·2A = 16A. Então 2A + 16A = 100 m e A = 100/18 = 50/9 m/s². 5 m/s² supõe a velocidade 2A durante os 10 s; 25/4 m/s² esquece os 2A metros da arrancada; 2 m/s² trata a prova inteira como aceleração constante.",
-    "origem": "1(b)"
+    "origem": "1(b)",
+    "passo": "fis-mecanica-1"
    },
    {
     "q": "Uma pedra é lançada para cima de um viaduto, 8 m acima de um rio, com velocidade v₀ a 36,9° da vertical (sen 36,9° = 0,6; cos 36,9° = 0,8). Ela atinge o ponto mais alto 2 s depois. Com g = 10 m/s², a que altura do rio está a pedra nesse instante?",
@@ -38,7 +39,8 @@
     ],
     "certa": 0,
     "explica": "No ponto mais alto vy = 0: 0,8·v₀ = 10·2, logo v₀ = 25 m/s e a componente vertical inicial é 20 m/s. y = 8 + 20·2 − ½·10·2² = 28 m. 20 m esquece os 8 m do viaduto; 48 m esquece o termo −½gt²; 68 m soma esse termo com o sinal trocado.",
-    "origem": "2(b)"
+    "origem": "2(b)",
+    "passo": "fis-mecanica-2"
    },
    {
     "q": "A posição de uma partícula é x = A + Bt − Ct², y = D + Et − F cos(Gt), z = H + F sen(Gt), com A, B, C, D, E, F, G e H constantes. O que se pode dizer da aceleração?",
@@ -50,7 +52,8 @@
     ],
     "certa": 2,
     "explica": "aₓ = −2C, a_y = FG² cos(Gt), a_z = −FG² sen(Gt). O módulo √(4C² + F²G⁴) é constante, mas as componentes y e z giram com Gt, então a direção muda. Os termos Bt e Et só afetam a velocidade.",
-    "origem": "4"
+    "origem": "4",
+    "passo": "fis-mecanica-2"
    },
    {
     "q": "Três forças de mesmo módulo F agem sobre um corpo. Duas delas são perpendiculares entre si e a terceira tem uma direção qualquer. Nenhuma outra força age. O corpo pode ficar em repouso?",
@@ -62,7 +65,8 @@
     ],
     "certa": 1,
     "explica": "A resultante das duas forças perpendiculares tem módulo √(F² + F²) = F√2. Uma força de módulo F não anula um vetor de módulo F√2, qualquer que seja o ângulo. A solução oficial mostra o mesmo por componentes: F cos θ − F e F sen θ − F não se anulam juntas.",
-    "origem": "5"
+    "origem": "5",
+    "passo": "fis-mecanica-3"
    },
    {
     "q": "Você dirige a 40 m/s e vê uma viatura 50 m à frente, a 30 m/s constantes. Você freia com desaceleração de 1,0 m/s². A multa só vem se você ultrapassar a viatura. Você é multado?",
@@ -74,7 +78,8 @@
     ],
     "certa": 0,
     "explica": "x₁ = 40t − ½t² e x₂ = 50 + 30t. Igualando: ½t² − 10t + 50 = 0, com discriminante 100 − 100 = 0, raiz única t = 10 s. Nesse instante v₁ = 40 − 10 = 30 m/s = v₂ e os dois estão em 350 m: você encosta e depois fica para trás. Os 400 m ignoram a frenagem; as duas raízes erram o discriminante; a distância mínima de 50 m ignora que a distância diminui enquanto você é mais rápido.",
-    "origem": "8"
+    "origem": "8",
+    "passo": "fis-mecanica-1"
    },
    {
     "q": "Um foguete parte do repouso e sobe com aceleração líquida constante B até t = T₁, quando o combustível acaba. Depois disso só atua a gravidade g. Qual a altura máxima H?",
@@ -86,7 +91,8 @@
     ],
     "certa": 2,
     "explica": "Ao fim da queima o foguete está a ½BT₁² e sobe a BT₁. Em voo livre ainda sobe (BT₁)²/(2g), de v² = 2gΔy. Somando: H = (BT₁)²/(2g) + ½BT₁². ½BT₁² fica só com a queima; somar g na fase da queima confunde a aceleração líquida B com a do motor; (BT₁)²/g esquece o fator 2 de v² = 2gΔy.",
-    "origem": "9(a)"
+    "origem": "9(a)",
+    "passo": "fis-mecanica-1"
    },
    {
     "q": "No mesmo foguete, suponha B = g. Quanto tempo ele passa no ar, da decolagem até tocar o chão?",
@@ -98,7 +104,8 @@
     ],
     "certa": 2,
     "explica": "Depois da queima, y = ½gT₁² + gT₁t − ½gt². y = 0 dá t² − 2T₁t − T₁² = 0, ou t = (1 + √2)T₁. Somando os T₁ da queima, Tmax = (2 + √2)T₁. (1 + √2)T₁ esquece a fase com motor; 2T₁ é o instante do ponto mais alto; 3T₁ supõe que a descida dura o mesmo que a subida livre.",
-    "origem": "9(b)"
+    "origem": "9(b)",
+    "passo": "fis-mecanica-1"
    },
    {
     "q": "De uma ponte você vê um barco passar logo abaixo, a 6 m/s, perpendicular à ponte. Alguém no barco lança uma bola com velocidade v₀ a 36,9° da vertical (v₀ e o ângulo medidos em relação ao barco; sen 36,9° = 0,6). Que v₀ faz a bola subir na vertical, rumo a você?",
@@ -110,7 +117,8 @@
     ],
     "certa": 3,
     "explica": "Vista da ponte, a bola sobe na vertical se a componente horizontal do lançamento cancela a do barco: v₀ sen 36,9° = 6 m/s, lançando para trás. v₀ = 6/0,6 = 10 m/s. 7,5 m/s usa o cosseno; 3,6 m/s multiplica em vez de dividir; 6 m/s ignora o ângulo.",
-    "origem": "10"
+    "origem": "10",
+    "passo": "fis-mecanica-2"
    },
    {
     "q": "Uma acrobata é lançada por uma catapulta a 15 m/s, 40° acima da horizontal. A 20 m dela, um colega numa plataforma de altura h joga uma bola horizontalmente na direção dela, a 5 m/s, no mesmo instante. Ignore o ar e use g = 9,8 m/s². Para que h ela pega a bola, com as duas à mesma altura?",
@@ -122,7 +130,8 @@
     ],
     "certa": 1,
     "explica": "Encontro na horizontal: 15 cos 40°·t = 20 − 5t, t = 20/(11,49 + 5) ≈ 1,21 s. Na vertical as duas caem ½gt²: 15 sen 40°·t − ½gt² = h − ½gt², então h = 9,64 × 1,21 ≈ 11,7 m (a solução oficial dá 11,6 m por arredondar no meio da conta). 4,5 m é a altura da acrobata no encontro; 7,2 m é só a queda da bola; 16,8 m ignora que a bola também anda na horizontal.",
-    "origem": "11(b),(c)"
+    "origem": "11(b),(c)",
+    "passo": "fis-mecanica-2"
    },
    {
     "q": "Na mesma situação, quando ela pega a bola, qual o módulo da velocidade da bola em relação à acrobata?",
@@ -134,7 +143,8 @@
     ],
     "certa": 1,
     "explica": "A gravidade acelera as duas igualmente, então a velocidade relativa não muda com o tempo: Δvₓ = −5 − 11,49 ≈ −16,5 m/s e Δv_y = 0 − 9,64 m/s. |Δv| = √(16,5² + 9,64²) ≈ 19,1 m/s. 20 m/s soma os módulos; 10 m/s os subtrai; 16,5 m/s fica só com a componente horizontal.",
-    "origem": "11(d)"
+    "origem": "11(d)",
+    "passo": "fis-mecanica-2"
    }
   ]
  },
@@ -165,7 +175,8 @@
     ],
     "certa": 0,
     "explica": "A corrente no circuito RC é máxima em t = 0 e cai à medida que o capacitor se carrega e se opõe à bateria. No RL, o indutor se opõe à variação de corrente (lei de Lenz), que começa nula e cresce até V/R.",
-    "origem": "1(a)"
+    "origem": "1(a)",
+    "passo": "fis-eletromag-9"
    },
    {
     "q": "O campo B = B₀ z ẑ pode ser um campo magnético?",
@@ -177,7 +188,8 @@
     ],
     "certa": 0,
     "explica": "Todo campo magnético tem divergência nula. Aqui ∂B_z/∂z = B₀ ≠ 0. O rotacional desse campo é zero, então o argumento do rotacional é falso. Somar −B₀x x̂ zera a divergência.",
-    "origem": "1(c)"
+    "origem": "1(c)",
+    "passo": "fis-eletromag-10"
    },
    {
     "q": "Uma fonte de corrente constante I₀ (ela entrega I₀ qualquer que seja a fem necessária) alimenta dois resistores R₁ e R₂ em paralelo. Qual a corrente em R₁?",
@@ -189,7 +201,8 @@
     ],
     "certa": 2,
     "explica": "A fem é E = I₀R₁R₂/(R₁ + R₂), e I₁ = E/R₁ = I₀R₂/(R₁ + R₂): passa mais corrente pelo resistor menor. I₀R₁R₂/(R₁ + R₂) é a fem, não uma corrente.",
-    "origem": "2(a)"
+    "origem": "2(a)",
+    "passo": "fis-eletromag-5"
    },
    {
     "q": "No mesmo circuito, um capacitor C descarregado é posto em série com R₂, e o ramo R₂–C fica em paralelo com R₁. A chave fecha em t = 0. Depois de muito tempo, qual a carga no capacitor?",
@@ -201,7 +214,8 @@
     ],
     "certa": 3,
     "explica": "No regime final não passa corrente pelo capacitor: I₂ = 0 e toda a I₀ vai por R₁. A tensão no ramo R₂–C é a de R₁, I₀R₁, e cai inteira no capacitor: Q = CI₀R₁.",
-    "origem": "2(b),(d)"
+    "origem": "2(b),(d)",
+    "passo": "fis-eletromag-9"
    },
    {
     "q": "Com que constante de tempo as correntes e a carga desse circuito se aproximam do regime final?",
@@ -213,7 +227,8 @@
     ],
     "certa": 0,
     "explica": "Kirchhoff: I₀ = I₁ + I₂ e I₁R₁ = I₂R₂ + Q/C, com I₂ = dQ/dt. Eliminando I₁: (R₁ + R₂) dQ/dt = I₀R₁ − Q/C, de constante de tempo C(R₁ + R₂). A fonte de corrente não fixa a tensão, então o capacitor enxerga R₁ e R₂ em série. R₂C seria a resposta com uma fonte de tensão ideal sobre o ramo.",
-    "origem": "2(f)"
+    "origem": "2(f)",
+    "passo": "fis-eletromag-9"
    },
    {
     "q": "Um fio de comprimento L e seção A tem condutividade σ(x) = σ₀L/x, com x indo de 0 a L. Qual a resistência do fio?",
@@ -225,7 +240,8 @@
     ],
     "certa": 2,
     "explica": "Fatias em série: dR = dx/(σ(x)A) = x dx/(σ₀LA). Integrando de 0 a L: R = L²/(2σ₀LA) = L/(2σ₀A). L/(σ₀A) supõe condutividade constante σ₀; 2L/(σ₀A) inverte o fator da integral; o logaritmo aparece ao integrar 1/x em vez de x.",
-    "origem": "3(a)"
+    "origem": "3(a)",
+    "passo": "fis-eletromag-5"
    },
    {
     "q": "Esse fio é ligado a uma bateria de fem V, em regime estacionário. Qual o campo elétrico dentro dele?",
@@ -237,7 +253,8 @@
     ],
     "certa": 2,
     "explica": "A corrente é a mesma em toda seção: J = V/(RA) = 2σ₀V/L. Então E = J/σ(x) = (2σ₀V/L)·x/(σ₀L) = 2Vx/L². Conferindo: ∫₀ᴸ 2Vx/L² dx = V. O campo é maior onde a condutividade é menor.",
-    "origem": "3(b),(c)"
+    "origem": "3(b),(c)",
+    "passo": "fis-eletromag-5"
    }
   ]
  },
@@ -268,7 +285,8 @@
     ],
     "certa": 3,
     "explica": "Antes a mola estava esticada Mg/k; para sustentar αM basta esticar αMg/k. O equilíbrio sobe Mg/k − αMg/k = (1 − α)Mg/k.",
-    "origem": "1(a)"
+    "origem": "1(a)",
+    "passo": "fis-ondas-3"
    },
    {
     "q": "Qual o período das oscilações que se seguem?",
@@ -280,7 +298,8 @@
     ],
     "certa": 2,
     "explica": "Quem oscila é a massa que ficou, αM, na mesma mola: ω = √(k/(αM)) e T = 2π√(αM/k). O peso só desloca o equilíbrio, não muda o período.",
-    "origem": "1(b)"
+    "origem": "1(b)",
+    "passo": "fis-ondas-3"
    },
    {
     "q": "Qual é y(t), com ω = √(k/(αM))?",
@@ -292,7 +311,8 @@
     ],
     "certa": 2,
     "explica": "Em t = 0 o corpo está em y = 0 e parado: é o ponto mais baixo de uma oscilação em torno de y_eq = (1 − α)Mg/k. A amplitude é (1 − α)Mg/k, e y(0) = 0 com y'(0) = 0. A versão com sinal negativo oscila abaixo de y = 0, mas o novo equilíbrio fica acima; a com sen ωt tem velocidade inicial não nula; (Mg/k)(1 − cos ωt) usa a amplitude de quem perdeu a massa toda.",
-    "origem": "1(c),(d)"
+    "origem": "1(c),(d)",
+    "passo": "fis-ondas-3"
    },
    {
     "q": "Uma massa m está presa a uma mola k de um lado e a um amortecedor (força −bv) do outro. Move-se a ponta livre da mola com s(t) = s₀ cos ωt, com o amortecedor preso à parede. Sendo ω₀² = k/m e Γ = b/m, em que frequência a amplitude estacionária é máxima?",
@@ -304,7 +324,8 @@
     ],
     "certa": 0,
     "explica": "A equação é m x'' + b x' + k x = k s₀ cos ωt, uma força de amplitude fixa ks₀. A amplitude é ω₀²s₀/√((ω₀² − ω²)² + Γ²ω²); minimizar o denominador em ω² dá ω² = ω₀² − Γ²/2. √(ω₀² − Γ²/4) é a frequência das oscilações livres amortecidas, não o pico de amplitude.",
-    "origem": "2(a)–(c), caso B"
+    "origem": "2(a)–(c), caso B",
+    "passo": "fis-ondas-4"
    },
    {
     "q": "Agora a ponta da mola fica presa à parede e quem se move é a ponta do amortecedor, com s(t) = s₀ cos ωt. Em que frequência a amplitude estacionária é máxima?",
@@ -316,7 +337,8 @@
     ],
     "certa": 1,
     "explica": "A força agora é b·s'(t) = −bs₀ω sen ωt, cuja amplitude cresce com ω. A amplitude da massa é Γωs₀/√((ω₀² − ω²)² + Γ²ω²) = s₀/√(1 + ((ω₀² − ω²)/(Γω))²), que é máxima, igual a s₀, exatamente em ω = ω₀. Nos dois extremos ela vai a zero.",
-    "origem": "2(a)–(c), caso A"
+    "origem": "2(a)–(c), caso A",
+    "passo": "fis-ondas-4"
    },
    {
     "q": "No caso em que se move a ponta da mola, como fica a amplitude para ω ≪ ω₀?",
@@ -328,7 +350,8 @@
     ],
     "certa": 0,
     "explica": "Com ω → 0 a amplitude ω₀²s₀/√((ω₀² − ω²)² + Γ²ω²) tende a ω₀²s₀/ω₀² = s₀: o movimento é tão lento que a mola nem se deforma além do equilíbrio. s₀ω₀/Γ é o valor na ressonância quando o amortecimento é fraco.",
-    "origem": "2(d), caso B"
+    "origem": "2(d), caso B",
+    "passo": "fis-ondas-4"
    }
   ]
  },
@@ -360,7 +383,8 @@
     ],
     "certa": 2,
     "explica": "Substituindo: −ω²ρ = −c²k²ρ − ωp²ρ, logo ω² = c²k² + ωp². Não há onda propagante com ω < ωp.",
-    "origem": "1(a)"
+    "origem": "1(a)",
+    "passo": "fis-optica-2"
    },
    {
     "q": "Nesse meio, o que vale para a velocidade de fase v_f = ω/k e a de grupo v_g = dω/dk?",
@@ -372,7 +396,8 @@
     ],
     "certa": 1,
     "explica": "De ω² = c²k² + ωp², 2ω dω = 2c²k dk, então v_g = c²k/ω e v_f·v_g = (ω/k)(c²k/ω) = c². Como ω > ck, v_f > c e v_g < c: a energia não viaja mais rápido que a luz.",
-    "origem": "1(b)"
+    "origem": "1(b)",
+    "passo": "fis-optica-2"
    },
    {
     "q": "Para ω < ωp, ρ = a cos(ωt) e^(−κx) satisfaz a mesma equação com que κ?",
@@ -384,7 +409,8 @@
     ],
     "certa": 3,
     "explica": "∂²ρ/∂t² = −ω²ρ e ∂²ρ/∂x² = κ²ρ. Então −ω² = c²κ² − ωp² e κ = √(ωp² − ω²)/c, real só para ω < ωp: abaixo da frequência de plasma a onda decai em vez de se propagar.",
-    "origem": "1(c)"
+    "origem": "1(c)",
+    "passo": "fis-optica-2"
    },
    {
     "q": "Uma corda de comprimento L, massa M e tração T está presa nas duas pontas. Qual a frequência angular ω₁ do modo mais baixo?",
@@ -396,7 +422,8 @@
     ],
     "certa": 1,
     "explica": "λ₁ = 2L, então k₁ = π/L. A velocidade é v = √(T/μ) com μ = M/L, ou v = √(TL/M). ω₁ = k₁v. (π/L)√(T/M) usa M no lugar de μ; π/(2L) é o caso de uma ponta livre.",
-    "origem": "5(a)"
+    "origem": "5(a)",
+    "passo": "fis-ondas-7"
    },
    {
     "q": "A corda é puxada no meio, formando um triângulo simétrico em torno de x = L/2, e solta do repouso. Na série y(x) = Σ Bₙ sen(nπx/L), quais coeficientes são nulos?",
@@ -408,7 +435,8 @@
     ],
     "certa": 2,
     "explica": "Os modos de n par são antissimétricos em torno de x = L/2, e a forma inicial é simétrica: a integral de Bₙ se anula para n par. Os de n ímpar são simétricos e sobram.",
-    "origem": "5(c)"
+    "origem": "5(c)",
+    "passo": "fis-ondas-7"
    },
    {
     "q": "Depois de solta, quanto tempo a corda leva para ficar reta pela primeira vez? (τ₁ é o período do modo fundamental.)",
@@ -420,7 +448,8 @@
     ],
     "certa": 0,
     "explica": "y(x, t) = Σ Bₙ sen(nπx/L) cos(nω₁t) só com n ímpar. Em t = τ₁/4, nω₁t = nπ/2 e cos(nπ/2) = 0 para todo n ímpar: a corda fica reta. Em τ₁/2 ela está invertida e só em τ₁ = 2L/v = 2√(ML/T) volta à forma inicial.",
-    "origem": "5(d)"
+    "origem": "5(d)",
+    "passo": "fis-ondas-7"
    },
    {
     "q": "Agora a ponta x = L desliza sem atrito numa barra vertical (ponta livre) e x = 0 continua presa. Qual o comprimento de onda do modo mais baixo?",
@@ -432,7 +461,8 @@
     ],
     "certa": 3,
     "explica": "Com nó em x = 0 e ventre em x = L, cabe um quarto de comprimento de onda na corda: λ₁ = 4L. 4L/3 é o segundo modo.",
-    "origem": "5(h)"
+    "origem": "5(h)",
+    "passo": "fis-ondas-7"
    },
    {
     "q": "Entre dois planos condutores perfeitos em z = 0 e z = L há uma onda eletromagnética estacionária com o campo elétrico ao longo de y. Qual a forma de E_y no modo n?",
@@ -444,7 +474,8 @@
     ],
     "certa": 3,
     "explica": "A componente tangencial de E se anula na superfície de um condutor perfeito, então E_y = 0 em z = 0 e z = L: sen(nπz/L). Com ω = ck, ωₙ = nπc/L. O cosseno não zera nas placas; nπ/(Lc) tem as dimensões erradas.",
-    "origem": "6(a)"
+    "origem": "6(a)",
+    "passo": "fis-ondas-7"
    }
   ]
  },
@@ -476,7 +507,8 @@
     ],
     "certa": 0,
     "explica": "p(y) = ∫₀ᴸ (x + y)/L³ dx = (L²/2 + yL)/L³ = (1/L)(1/2 + y/L). Uma marginal não pode depender de x; (1/L)(1 + y/L) não integra 1 em [0, L].",
-    "origem": "1(a)"
+    "origem": "1(a)",
+    "passo": "fis-estatistica-1"
    },
    {
     "q": "Nesse chip, x e y são variáveis independentes?",
@@ -488,7 +520,8 @@
     ],
     "certa": 2,
     "explica": "Independência exige p(x, y) = p(x)p(y), um produto, não uma soma. A condicional p(x|y) = p(x, y)/p(y) muda com y, então não são independentes. Marginais iguais não dizem nada sobre independência.",
-    "origem": "1(a)"
+    "origem": "1(a)",
+    "passo": "fis-estatistica-1"
    },
    {
     "q": "Seja M = máx(x, y). Qual a densidade p_M(η) para 0 ≤ η ≤ L?",
@@ -500,7 +533,8 @@
     ],
     "certa": 3,
     "explica": "M ≤ η quando x ≤ η e y ≤ η: P(M ≤ η) = ∫₀^η∫₀^η (x + y)/L³ dy dx = η³/L³. Derivando, p_M = 3η²/L³. 2η/L² seria o caso de x e y uniformes e independentes; η³/L³ é a cumulativa, não a densidade; 3η²/(2L³) conta só o caso em que x é o maior e esquece o simétrico.",
-    "origem": "1(b)"
+    "origem": "1(b)",
+    "passo": "fis-estatistica-1"
    },
    {
     "q": "Um modelo de gás real dá U(T, V) = aV^(−2/3) + bV^(2/3)T² e P(T, V) = (2/3)aV^(−5/3) + (2/3)bV^(−1/3)T². Qual a adiabática que passa por (T₀, V₀)?",
@@ -512,7 +546,8 @@
     ],
     "certa": 0,
     "explica": "đQ = dU + P dV = (∂U/∂T)_V dT + [(∂U/∂V)_T + P] dV. Os termos em a se cancelam: đQ = 2bV^(2/3)T dT + (4/3)bV^(−1/3)T² dV. Com đQ = 0: dV/V = −(3/2) dT/T, ou V/V₀ = (T/T₀)^(−3/2). O expoente +3/2 troca o sinal; −2/3 inverte o expoente.",
-    "origem": "2"
+    "origem": "2",
+    "passo": "fis-termo-2"
    },
    {
     "q": "Um gás clássico unidimensional e ultrarrelativístico de N átomos (energia de cada átomo ε = c|p|) num segmento de comprimento L tem, no ensemble microcanônico, Ω ∝ (1/N!)²(2LE/ħc)^N. Qual a relação entre E e T?",
@@ -524,7 +559,8 @@
     ],
     "certa": 2,
     "explica": "S = k ln Ω ≈ Nk[ln(2LE/(ħcN²)) + 2], e 1/T = (∂S/∂E)_L = Nk/E, logo E = NkT. O ½kT por grau de liberdade vale para energias quadráticas no momento, não para ε = c|p|.",
-    "origem": "3(a),(b)"
+    "origem": "3(a),(b)",
+    "passo": "fis-estatistica-2"
    },
    {
     "q": "Para esse gás, com dE = T dS + 𝓕 dL, qual a tensão 𝓕?",
@@ -536,7 +572,8 @@
     ],
     "certa": 0,
     "explica": "dS = dE/T − (𝓕/T) dL, então −𝓕/T = (∂S/∂L)_E = Nk/L e 𝓕 = −NkT/L. O sinal negativo diz que o gás empurra as paredes para fora; −𝓕 faz o papel da pressão.",
-    "origem": "3(c)"
+    "origem": "3(c)",
+    "passo": "fis-estatistica-2"
    },
    {
     "q": "Ao longo de uma adiabática desse gás, que passa por (T₀, L₀), como L depende de T?",
@@ -548,7 +585,8 @@
     ],
     "certa": 0,
     "explica": "A entropia depende de L e E só pelo produto LE. S constante exige LE constante, e com E = NkT, LT constante: L/L₀ = T₀/T. O expoente −3/2 é o do gás ideal monoatômico em três dimensões.",
-    "origem": "3(d)"
+    "origem": "3(d)",
+    "passo": "fis-estatistica-2"
    }
   ]
  },
@@ -579,7 +617,8 @@
     ],
     "certa": 1,
     "explica": "Com Δx = 0 e Δt > 0, o intervalo é do tipo tempo. Pela transformação de Lorentz, Δt′ = γΔt > 0 para toda velocidade abaixo de c. Só eventos com separação do tipo espaço podem ter a ordem invertida.",
-    "origem": "1(d)"
+    "origem": "1(d)",
+    "passo": "fis-relatividade-2"
    },
    {
     "q": "Avalie a frase: a velocidade da luz do meu laser é a mesma em todos os referenciais, e a frequência também.",
@@ -591,7 +630,8 @@
     ],
     "certa": 3,
     "explica": "c é a mesma em todo referencial inercial, mas a frequência e o comprimento de onda sofrem efeito Doppler relativístico; só o produto λf = c fica fixo.",
-    "origem": "1(e)"
+    "origem": "1(e)",
+    "passo": "fis-relatividade-5"
    },
    {
     "q": "Uma nave passa por x = 0 em t = 0 com velocidade v ao longo de x, medida no referencial S. Em t = T um sinal de luz parte de x = 0 atrás dela. Em que instante t, em S, o sinal alcança a nave?",
@@ -603,7 +643,8 @@
     ],
     "certa": 1,
     "explica": "A nave está em x = vt e a luz em x = c(t − T). Igualando: t = cT/(c − v), em x = cvT/(c − v). vT/(c − v) é só o tempo que a luz leva, t − T.",
-    "origem": "3(a)"
+    "origem": "3(a)",
+    "passo": "fis-relatividade-3"
    },
    {
     "q": "Quanto tempo T′ marca o relógio da nave entre cruzar a origem e receber o sinal? (β = v/c)",
@@ -615,7 +656,8 @@
     ],
     "certa": 0,
     "explica": "O relógio da nave mede o tempo próprio t/γ = cT/((c − v)γ) = T√(1 − β²)/(1 − β) = T√((1 + β)/(1 − β)), o fator Doppler de afastamento. T/(1 − β) é o tempo em S, sem a dilatação; T√((1 − β)/(1 + β)) é o fator de aproximação.",
-    "origem": "3(b)"
+    "origem": "3(b)",
+    "passo": "fis-relatividade-3"
    },
    {
     "q": "Uma sonda viaja até uma estrela a 16 anos-luz da Terra com v = 4c/5 (γ = 5/3). Quanto dura a viagem para os tripulantes?",
@@ -627,7 +669,8 @@
     ],
     "certa": 0,
     "explica": "Na Terra a viagem dura 16/(4/5) = 20 anos. O relógio da sonda marca 20/γ = 20 × 3/5 = 12 anos. 33,3 anos multiplica por γ em vez de dividir.",
-    "origem": "4(a)"
+    "origem": "4(a)",
+    "passo": "fis-relatividade-3"
    },
    {
     "q": "Que distância os tripulantes medem entre a Terra e a estrela?",
@@ -639,7 +682,8 @@
     ],
     "certa": 2,
     "explica": "Contração do comprimento: 16/γ = 16 × 3/5 = 9,6 anos-luz. Confere com v·t = (4/5)·12 = 9,6. 12 anos-luz confunde a distância com o tempo de bordo.",
-    "origem": "4(b)"
+    "origem": "4(b)",
+    "passo": "fis-relatividade-3"
    },
    {
     "q": "Ao chegar, a sonda manda um sinal de luz para a Terra. Para quem ficou na Terra, quanto tempo passa entre a partida e a chegada do sinal?",
@@ -651,7 +695,8 @@
     ],
     "certa": 3,
     "explica": "No referencial da Terra: 20 anos de viagem mais 16 anos da luz voltando, 36 anos. 28 anos mistura o tempo de bordo (12) com o da luz; 32 anos soma os dois tempos de viagem.",
-    "origem": "4(c)"
+    "origem": "4(c)",
+    "passo": "fis-relatividade-3"
    },
    {
     "q": "Num foguete, uma bala vai para a direita com velocidade u′ e outra sobe, na direção y, com velocidade u″. Na Terra, o foguete se move para a esquerda com velocidade v. Quais são, na Terra, a velocidade horizontal da primeira bala e a componente vertical da segunda? (γ = 1/√(1 − v²/c²))",
@@ -663,7 +708,8 @@
     ],
     "certa": 0,
     "explica": "Pela transformação de Lorentz com o foguete a −v: uₓ = (u′ − v)/(1 − u′v/c²). Para a segunda bala, dy não muda mas dt sim, e u_y = u″/γ. Deixar u″ sem o γ esquece a dilatação do tempo; u′ − v é a soma galileana; (u′ + v)/(1 + u′v/c²) erra o sentido do foguete.",
-    "origem": "5"
+    "origem": "5",
+    "passo": "fis-relatividade-5"
    },
    {
     "q": "Num referencial inercial, A está em (x = 0, t = 0), B em (x = L, t = 2L/c) e C em (x = L, t = −L/(2c)). Quais pares podem ter relação de causa e efeito?",
@@ -675,7 +721,8 @@
     ],
     "certa": 1,
     "explica": "A e B: Δx = L, cΔt = 2L, tipo tempo com B depois. A e C: Δx = L, c|Δt| = L/2, tipo espaço, sem relação causal em nenhum sentido. C e B: Δx = 0, Δt = 5L/(2c), tipo tempo com B depois.",
-    "origem": "6(b)–(e)"
+    "origem": "6(b)–(e)",
+    "passo": "fis-relatividade-4"
    }
   ]
  },
@@ -707,7 +754,8 @@
     ],
     "certa": 0,
     "explica": "p̂ψ = p₁ψ₁ + p₂ψ₂, que só é múltiplo de ψ₁ + ψ₂ se p₁ = p₂. Com p₁ = −p₂ a soma é autofunção de p̂², não de p̂.",
-    "origem": "1(a)"
+    "origem": "1(a)",
+    "passo": "fis-quantica1-2"
    },
    {
     "q": "Uma partícula de massa m e carga q, partindo do repouso, é acelerada por uma diferença de potencial V até uma velocidade não relativística. Qual o seu comprimento de onda de de Broglie?",
@@ -719,7 +767,8 @@
     ],
     "certa": 0,
     "explica": "A energia cinética é qV = p²/(2m), então p = √(2mqV) e λ = h/p. ħ/√(2mqV) usa ħ e dá λ/2π; h/(2mqV) esquece a raiz.",
-    "origem": "1(b)"
+    "origem": "1(b)",
+    "passo": "fis-moderna-3"
    },
    {
     "q": "Existe estado de uma partícula em que a posição x e o momento pₓ possam ser ambos previstos com 100% de certeza?",
@@ -731,7 +780,8 @@
     ],
     "certa": 3,
     "explica": "[x̂, p̂] = iħ implica ΔxΔp ≥ ħ/2 em qualquer estado e qualquer potencial. Nenhum estado tem Δx = Δp = 0.",
-    "origem": "1(d)"
+    "origem": "1(d)",
+    "passo": "fis-quantica1-2"
    },
    {
     "q": "Num poço infinito de largura L, as autofunções normalizadas são φₙ, com n = 0, 1, 2, …, kₙ = (n + 1)π/L, e φ₀ é o estado fundamental. Em t = 0 o estado é ψ = A(3φ₁ − 2iφ₅). Que módulo de A normaliza ψ?",
@@ -743,7 +793,8 @@
     ],
     "certa": 2,
     "explica": "|A|²(|3|² + |−2i|²) = 13|A|² = 1, então |A| = 1/√13; qualquer fase global serve. 1/√5 e 1/5 somam as amplitudes 3 e 2 em vez dos quadrados dos módulos.",
-    "origem": "1(f)"
+    "origem": "1(f)",
+    "passo": "fis-quantica1-3"
    },
    {
     "q": "Nesse estado, qual a probabilidade de medir em t = 0 a energia E₆, a de φ₆?",
@@ -755,7 +806,8 @@
     ],
     "certa": 0,
     "explica": "ψ só tem componentes em φ₁ e φ₅. A probabilidade de E₆ é |⟨φ₆|ψ⟩|² = 0. 9/13 e 4/13 são as probabilidades de E₁ e E₅.",
-    "origem": "1(g)"
+    "origem": "1(g)",
+    "passo": "fis-quantica1-3"
    },
    {
     "q": "Nesse estado, qual a densidade de probabilidade de achar a partícula no meio do poço, x = L/2, em t = 0?",
@@ -767,7 +819,8 @@
     ],
     "certa": 0,
     "explica": "φ₁(L/2) ∝ sen(2π/2) = sen π = 0 e φ₅(L/2) ∝ sen(6π/2) = sen 3π = 0. As duas componentes têm nó no centro, então ψ(L/2) = 0. 18/(13L) seria o termo de φ₁ se ele não tivesse nó ali.",
-    "origem": "1(h)"
+    "origem": "1(h)",
+    "passo": "fis-quantica1-3"
    },
    {
     "q": "Com a evolução temporal correta, como o valor esperado da energia ⟨Ê⟩ no instante t se relaciona com o valor ⟨Ê⟩₀ em t = 0?",
@@ -779,7 +832,8 @@
     ],
     "certa": 1,
     "explica": "Cada componente ganha só uma fase, φₙe^(−iEₙt/ħ), e as probabilidades |cₙ|² não mudam. ⟨Ê⟩ = Σ|cₙ|²Eₙ é constante. A oscilação em ω₅ − ω₁ aparece em ⟨x⟩, não na energia.",
-    "origem": "1(l)"
+    "origem": "1(l)",
+    "passo": "fis-quantica1-3"
    },
    {
     "q": "Para o oscilador harmônico, com φₙ normalizada, a que é igual â â† φₙ?",
@@ -791,7 +845,8 @@
     ],
     "certa": 0,
     "explica": "â†φₙ = √(n + 1) φₙ₊₁ e âφₙ₊₁ = √(n + 1) φₙ, então â â†φₙ = (n + 1)φₙ. n φₙ é o resultado de â†â; √(n + 1) φₙ₊₁ é só â†φₙ.",
-    "origem": "1(m)"
+    "origem": "1(m)",
+    "passo": "fis-quantica1-4"
    },
    {
     "q": "Com â† = (1/√2)(x̂/β − iβp̂/ħ), p̂ = −iħ d/dx e φ₀ ∝ e^(−x²/2β²), quanto vale φ₁ = â†φ₀?",
@@ -803,7 +858,8 @@
     ],
     "certa": 0,
     "explica": "−iβp̂/ħ = −β d/dx, e −β dφ₀/dx = (x/β)φ₀. Então â†φ₀ = (1/√2)(x/β + x/β)φ₀ = √2 (x/β)φ₀, já normalizada. Zero sai de um erro de sinal que cancela os dois termos; (1/√2)(x/β)φ₀ esquece um deles.",
-    "origem": "1(q)"
+    "origem": "1(q)",
+    "passo": "fis-quantica1-4"
    },
    {
     "q": "Uma partícula tem ψ(x, t) = x e^(−Bx) e^(−iCt/ħ) para x > 0 e ψ = 0 para x < 0, com B e C reais e ψ normalizada. O que se pode afirmar?",
@@ -815,7 +871,8 @@
     ],
     "certa": 1,
     "explica": "A dependência temporal é uma só fase e^(−iEt/ħ) com E = C, então é um estado estacionário de energia C. Em uma dimensão o estado fundamental não tem nós, e ψ não tem nós na região permitida, logo não há estado ligado de energia menor.",
-    "origem": "2(c),(d)"
+    "origem": "2(c),(d)",
+    "passo": "fis-quantica1-3"
    }
   ]
  },
@@ -846,7 +903,8 @@
     ],
     "certa": 2,
     "explica": "Um campo eletrostático tem rotacional nulo. (∇×E)_z = ∂E_y/∂x − ∂Eₓ/∂y vale 0 em (i), 1 − 1 = 0 em (ii) e −1 − 1 = −2 em (iii).",
-    "origem": "1(b)"
+    "origem": "1(b)",
+    "passo": "fis-eletrodinamica-2"
    },
    {
     "q": "Os planos xz e yz inteiros são condutores aterrados e uma carga q está em (x₀, y₀, 0), com x₀, y₀ > 0. Que cargas-imagem resolvem o problema?",
@@ -858,7 +916,8 @@
     ],
     "certa": 2,
     "explica": "Cada plano precisa de potencial nulo. A carga e a imagem em (−x₀, y₀) anulam o plano x = 0, mas estragam y = 0; a terceira imagem, +q em (−x₀, −y₀), faz par com cada uma das outras e zera os dois planos. Só duas imagens deixam os planos com potencial variável.",
-    "origem": "1(c)"
+    "origem": "1(c)",
+    "passo": "fis-eletrodinamica-3"
    },
    {
     "q": "Um cilindro longo de raio a tem densidade de carga uniforme ρ, e uma casca cilíndrica fina e coaxial de raio b tem carga total igual e oposta. Qual o campo elétrico para a < s < b?",
@@ -870,7 +929,8 @@
     ],
     "certa": 1,
     "explica": "Lei de Gauss num cilindro de raio s e comprimento ℓ: 2πsℓE = πa²ℓρ/ε₀, logo E = ρa²/(2ε₀s). ρs/(2ε₀) vale só dentro do cilindro; o campo é zero fora da casca.",
-    "origem": "2(a)"
+    "origem": "2(a)",
+    "passo": "fis-eletrodinamica-2"
    },
    {
     "q": "Qual a energia eletrostática por unidade de comprimento desse sistema?",
@@ -882,7 +942,8 @@
     ],
     "certa": 1,
     "explica": "W/ℓ = (ε₀/2)∫E² 2πs ds. Dentro: (ε₀/2)(ρ/2ε₀)²2π∫₀ᵃs³ ds = πρ²a⁴/(16ε₀). Entre a e b: (ε₀/2)(ρa²/2ε₀)²2π∫ds/s = (πρ²a⁴/(4ε₀)) ln(b/a). A soma é (πρ²a⁴/(16ε₀))(1 + 4 ln(b/a)). πρ²a⁴/(16ε₀) e (πρ²a⁴/(4ε₀)) ln(b/a) ficam com só uma das regiões.",
-    "origem": "2(c)"
+    "origem": "2(c)",
+    "passo": "fis-eletrodinamica-2"
    },
    {
     "q": "Um fio curto ao longo de z, centrado na origem, tem carga total Q e densidade linear par, λ(z) = λ(−z), com comprimento rms l₀ (l₀² = (1/Q)∫z²λ dz). Com Q_ij = ∫ρ(3xᵢxⱼ − δᵢⱼr²) d³x, quanto valem o dipolo p e Q_zz?",
@@ -894,7 +955,8 @@
     ],
     "certa": 0,
     "explica": "p_z = ∫zλ dz = 0 porque zλ é ímpar. No fio r² = z², então Q_zz = ∫λ(3z² − z²) dz = 2Ql₀², e Qₓₓ = Q_yy = −Ql₀². 3Ql₀² esquece o termo −δᵢⱼr²; −Ql₀² é Qₓₓ.",
-    "origem": "3(a)"
+    "origem": "3(a)",
+    "passo": "fis-eletrodinamica-4"
    },
    {
     "q": "Numa casca esférica de raio R o potencial é V₀ sen θ cos φ, e V → 0 no infinito. Qual o potencial fora da casca, r > R?",
@@ -906,7 +968,8 @@
     ],
     "certa": 3,
     "explica": "sen θ cos φ = x/r é um termo de l = 1, cujas soluções radiais são r e 1/r². Fora, só 1/r² se anula no infinito; ajustando em r = R, V = V₀(R/r)² sen θ cos φ. Dentro vale V₀(r/R) sen θ cos φ.",
-    "origem": "4(a)"
+    "origem": "4(a)",
+    "passo": "fis-eletrodinamica-3"
    }
   ]
  },

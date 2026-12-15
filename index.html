@@ -164,7 +164,6 @@ a.chip:hover{text-decoration:underline;text-decoration-color:rgb(42 35 18 / .5)}
 .extra{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .extra a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:10px;font-weight:500;text-decoration:none}
 .extra a:hover{border-color:var(--line-strong)}
-.rev h3{margin:28px 0 0;font-size:17px}
 .cartas,.qs{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
 .carta,.q{padding:14px 18px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
 .carta summary{min-height:24px;padding-block:10px;margin-block:-10px;font-weight:600;line-height:1.4;cursor:pointer;text-wrap:pretty}
@@ -192,6 +191,13 @@ a.chip:hover{text-decoration:underline;text-decoration-color:rgb(42 35 18 / .5)}
 .qtxt{margin:0;line-height:1.5;max-width:70ch;text-wrap:pretty}
 .qtxt b{font-weight:600}
 .rot summary{display:flex;align-items:center;min-height:44px;width:fit-content;font-weight:600;cursor:pointer}
+.rot summary::before{content:"";flex:none;width:7px;height:7px;margin-inline:2px 12px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(-45deg)}
+.rot[open]>summary::before{transform:rotate(45deg)}
+.treino{margin-top:6px}
+.treino summary{color:var(--ink);font-weight:500}
+.treino .qs{gap:0}
+.treino .q{padding:16px 0 0;background:none;border:0;border-radius:0}
+.treino .from{margin-top:16px;font-size:13px}
 .atalhos{display:flex;flex-wrap:wrap;gap:0 20px;margin:4px 0 0;padding:0;list-style:none;font-size:14px;color:var(--muted)}
 .atalhos .ir{min-height:44px}
 .filtros{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:16px}
@@ -368,7 +374,6 @@ footer p{margin:0;max-width:62ch}
       <div class="mini">
         <div class="track" aria-hidden="true"><div class="fill" style="width:${pct(d, n)}%"></div></div>
         <span class="count">${isDone(x) ? "Concluído" : `${d} de ${n} ${plural(n, "passo", "passos")}`}</span>
-        ${saved["q:" + x.id] ? `<span class="count" data-quiz="${x.id}"></span>` : ""}
       </div>
     </li>`;
   }
@@ -392,10 +397,6 @@ footer p{margin:0;max-width:62ch}
       ${o.length ? `<div class="sub"><h2>Optativos</h2><span class="count">${o.filter(isDone).length} de ${o.length} concluídos</span></div>
       <ol class="list list-opt">${o.map((x, i) => trow(x, c.length + i, nid, fid)).join("")}</ol>` : ""}
       ${noSave()}`;
-    if (view.querySelector("[data-quiz]")) ler("revisao", t.id).then(d => view.querySelectorAll("[data-quiz]").forEach(el => {
-      const r = d?.[el.dataset.quiz];
-      if (r) el.textContent = `Quiz: ${ultimo("q:" + el.dataset.quiz, r.perguntas.length)}`;
-    }), () => {});
   }
 
   function stepHtml(s, i, nextId) {
@@ -407,6 +408,7 @@ footer p{margin:0;max-width:62ch}
         ${s.onde ? `<p><span class="lbl">Onde:</span> ${esc(s.onde)}</p>` : ""}
         ${s.fazer ? `<p><span class="lbl">Pratique:</span> ${esc(s.fazer)}</p>` : ""}
         ${(s.comp || []).map(c => `<p class="cp"><span class="clbl">${esc(c.tipo === "prática" ? "Pratique também" : (TIPO[c.tipo] || "Complemento"))}:</span> <a href="${esc(c.url)}" rel="noopener">${esc(c.t)}</a>${c.a ? `, ${esc(c.a)}` : ""}${c.ano ? ` (${esc(c.ano)})` : ""}.${c.nota ? ` ${esc(c.nota)}` : ""}</p>`).join("")}
+        <div id="tr-${s.id}"></div>
       </div>
     </li>`;
   }
@@ -440,8 +442,8 @@ footer p{margin:0;max-width:62ch}
     });
   }
 
-  // Quiz de múltipla escolha. Guarda quais perguntas acertou na última tentativa: chave:i, e a chave sozinha diz que já fez.
-  const erradas = (chave, n) => [...Array(n).keys()].filter(i => !saved[`${chave}:${i}`]);
+  // Quiz de múltipla escolha. A chave sozinha diz que já fez; chave:x<i> guarda cada erro da última tentativa (só os erros, para caber no limite do Firestore).
+  const erradas = (chave, n) => [...Array(n).keys()].filter(i => saved[`${chave}:x${i}`]);
   const ultimo = (chave, n) => saved[chave] ? `${n - erradas(chave, n).length} de ${n}` : "";
   const resumo = (chave, n) => {
     const e = erradas(chave, n).map(i => String(i + 1));
@@ -452,7 +454,7 @@ footer p{margin:0;max-width:62ch}
     return `<form class="quiz" data-chave="${c}">
       <p class="hint" data-ultimo>${saved[chave] ? `Último resultado: ${resumo(chave, perguntas.length)}` : "Escolha uma resposta em cada pergunta e corrija no fim."}</p>
       <ol class="qs">${perguntas.map((p, i) => `<li class="q" id="${c}-${i}"><fieldset aria-describedby="${c}-${i}-fb">
-        <legend>${i + 1}. ${fmt(p.q)}${p.origem ? `<span class="on">Questão ${esc(p.origem)} da prova original</span>` : ""}</legend>
+        <legend>${i + 1}. ${fmt(p.q)}${p.de || p.origem ? `<span class="on">${esc(p.de || `Questão ${p.origem} da prova original`)}</span>` : ""}</legend>
         ${p.opcoes.map((o, k) => `<label class="op"><input type="radio" name="${c}-${i}" value="${k}"><span>${fmt(o)}</span></label>`).join("")}
       </fieldset><div class="fb" id="${c}-${i}-fb" hidden></div></li>`).join("")}</ol>
       <div class="fim"><button class="btn" type="submit">Corrigir</button><p data-fim></p></div>
@@ -476,12 +478,12 @@ footer p{margin:0;max-width:62ch}
       }
       qs.forEach((li, i) => {
         const p = perguntas[i], marcada = li.querySelector("input:checked"), ok = !!marcada && +marcada.value === p.certa;
-        if (ok) saved[`${chave}:${i}`] = true; else delete saved[`${chave}:${i}`];
+        if (ok) delete saved[`${chave}:x${i}`]; else saved[`${chave}:x${i}`] = true;
         li.classList.add(ok ? "is-certa" : "is-errada");
         li.querySelectorAll(".op")[p.certa].insertAdjacentHTML("beforeend", '<span class="tag">Resposta certa</span>');
         if (marcada && !ok) marcada.closest(".op").insertAdjacentHTML("beforeend", '<span class="tag sua">Sua resposta</span>');
         const fb = li.querySelector(".fb");
-        fb.innerHTML = `<p><span class="res">${ok ? "Certa." : `${marcada ? "Errada" : "Sem resposta"}. A certa é: ${fmt(p.opcoes[p.certa])}.`}</span> ${fmt(p.explica || "")}${p.ref ? ` <button type="button" class="ir" data-ir="${esc(p.ref.id)}">${esc(p.ref.rotulo)}</button>` : ""}</p>`;
+        fb.innerHTML = `<p><span class="res">${ok ? "Certa." : `${marcada ? "Errada" : "Sem resposta"}. A certa é: ${fmt(p.opcoes[p.certa])}.`}</span> ${fmt(p.explica || "")}</p>`;
         fb.hidden = false;
         li.querySelector("fieldset").disabled = true;
       });
@@ -493,28 +495,39 @@ footer p{margin:0;max-width:62ch}
       form.querySelector("[data-ultimo]").textContent = "Último resultado: " + r;
       fim.innerHTML = `${n - errs.length} de ${n} certas.${errs.length ? ` Rever: ${errs.map(i => `<button type="button" class="ir" data-ir="${esc(chave)}-${i}" aria-label="Ir para a questão ${i + 1}">${i + 1}</button>`).join(" ")}` : ""}`;
       status.textContent = r;
-      quizNoTopo(chave, n);
+      const u = form.closest(".treino")?.querySelector("[data-u]");
+      if (u) u.textContent = `, última vez ${ultimo(chave, n)} certas`;
     });
   }
-  // Linha no topo do tópico com o último resultado da revisão.
-  function quizNoTopo(chave, n) {
-    const el = document.getElementById("quiz-topo");
-    if (!el || !saved[chave] || chave !== "q:" + el.dataset.topico) return;
-    el.innerHTML = `Quiz da revisão: ${ultimo(chave, n)} certas na última vez. <button type="button" class="ir" data-ir="revisao">Ir para a revisão</button>`;
-    el.hidden = false;
+  // Questão dissertativa: roteiro para comparar e uma marca de respondida, guardada em chave.
+  const dissHtml = (q, i, chave) => `<li class="q"><p class="qtxt"><b>${i + 1}.</b> ${fmt(q.q)}</p>${q.de || q.origem ? `<p class="hint">${esc(q.de || `Questão ${q.origem} da prova original`)}</p>` : ""}
+    <details class="rot"><summary>Ver o roteiro</summary><ul class="roteiro">${q.roteiro.map(r => `<li>${fmt(r)}</li>`).join("")}</ul></details>
+    <label class="faz"><input type="checkbox" data-feita="${esc(chave)}"${saved[chave] ? " checked" : ""}>Respondi e comparei com o roteiro</label></li>`;
+
+  // Treino de um passo: questões de livros e cursos com licença aberta (treino/<trilha>.json) e as questões das provas da trilha ligadas ao passo.
+  function treinoDe(tr, pr, sid) {
+    const novas = (tr?.passos?.[sid] || []).map(q => ({ ...q, f: tr.fontes[q.fonte], de: `${tr.fontes[q.fonte].t}, ${q.origem}` }));
+    const dasProvas = (pr || []).filter(p => p.tipo !== "link").flatMap(p => p.questoes.filter(q => q.passo === sid).map(q => ({
+      ...q, tipo: p.tipo, de: `${p.univ} ${p.codigo}, ${p.titulo}, questão ${q.origem}`,
+      f: { t: `${p.univ} ${p.codigo}`, url: p.curso || p.original, licenca: p.licenca, licenca_url: p.licenca_url } })));
+    return [...novas, ...dasProvas];
+  }
+  function treinoHtml(sid, qs) {
+    const chave = "t:" + sid, m = qs.filter(q => q.tipo === "multipla"), d = qs.filter(q => q.tipo === "dissertativa");
+    quizes[chave] = m;
+    const fontes = [...new Map(qs.map(q => [q.f.t, q.f])).values()];
+    return `<details class="rot treino"><summary><span>Treinar este passo: ${qs.length} ${plural(qs.length, "questão", "questões")}<span data-u>${m.length && saved[chave] ? `, última vez ${ultimo(chave, m.length)} certas` : ""}</span></span></summary>
+      ${m.length ? quizHtml(chave, m) : ""}
+      ${d.length ? `<p class="hint">Responda por escrito, compare com o roteiro e marque a questão.</p>
+      <ol class="qs">${d.map((q, i) => dissHtml(q, m.length + i, `${chave}:d${i}`)).join("")}</ol>` : ""}
+      <p class="from">Adaptadas e traduzidas de ${lista(fontes.map(f => `<a href="${esc(f.url)}" rel="noopener">${esc(f.t)}</a> (licença <a href="${esc(f.licenca_url)}" rel="noopener">${esc(f.licenca)}</a>)`))}.</p>
+    </details>`;
   }
 
   function revisaoHtml(x, r) {
-    const ref = id => { const k = steps(x).findIndex(s => s.id === id); return k < 0 ? null : { id, rotulo: `Passo ${k + 1}: ${steps(x)[k].t}.` }; };
-    const perguntas = r.perguntas.map(p => ({ ...p, ref: ref(p.passo) }));
-    quizes["q:" + x.id] = perguntas;
-    quizNoTopo("q:" + x.id, perguntas.length);
-    return `<div class="sec"><h2>Revisar</h2><span class="count">${r.cartas.length} cartas e ${r.perguntas.length} perguntas</span></div>
-      <h3>Cartas</h3>
+    return `<div class="sec"><h2>Revisar</h2><span class="count">${r.cartas.length} cartas</span></div>
       <p class="hint">Responda ou explique cada carta de cabeça antes de abrir.</p>
-      <ol class="cartas">${r.cartas.map(c => `<li><details class="carta"><summary>${fmt(c.f)}</summary><p>${fmt(c.v)}</p></details></li>`).join("")}</ol>
-      <h3>Quiz</h3>
-      ${quizHtml("q:" + x.id, perguntas)}`;
+      <ol class="cartas">${r.cartas.map(c => `<li><details class="carta"><summary>${fmt(c.f)}</summary><p>${fmt(c.v)}</p></details></li>`).join("")}</ol>`;
   }
   const quizes = {};
 
@@ -537,9 +550,7 @@ footer p{margin:0;max-width:62ch}
         </div>
         ${p.tipo === "multipla" ? `<div class="sec"><h2>Perguntas</h2></div>${quizHtml("p:" + p.id, p.questoes)}`
           : `<div class="sec"><h2>Questões</h2></div><p class="hint">Responda por escrito, compare com o roteiro e marque a questão.</p>
-          <ol class="qs">${p.questoes.map((q, i) => `<li class="q"><p class="qtxt"><b>${i + 1}.</b> ${fmt(q.q)}</p>${q.origem ? `<p class="hint">Questão ${esc(q.origem)} da prova original</p>` : ""}
-            <details class="rot"><summary>Ver o roteiro</summary><ul class="roteiro">${q.roteiro.map(r => `<li>${fmt(r)}</li>`).join("")}</ul></details>
-            <label class="faz"><input type="checkbox" data-feita="p:${esc(p.id)}:${i}"${saved[`p:${p.id}:${i}`] ? " checked" : ""}>Respondi e comparei com o roteiro</label></li>`).join("")}</ol>`}`;
+          <ol class="qs">${p.questoes.map((q, i) => dissHtml(q, i, `p:${p.id}:${i}`)).join("")}</ol>`}`;
       });
       return;
     }
@@ -630,7 +641,6 @@ footer p{margin:0;max-width:62ch}
         <p class="ctx">${esc(where)}</p>
         ${ligaHtml(t, x)}
         <p class="ctx" id="provas-topico" data-topico="${x.id}" hidden></p>
-        <p class="ctx" id="quiz-topo" data-topico="${x.id}" hidden></p>
         ${meter("m-" + x.id, stepsDone(x), n, "Progresso em " + x.titulo, plural(n, "passo", "passos"))}
         <div class="fazw"${isDone(x) ? " hidden" : ""}><label class="faz"><input type="checkbox" id="faz" aria-describedby="faz-dica"${fazendo(x) ? " checked" : ""}>Em progresso</label>
         <p class="hint" id="faz-dica">Fica no lugar do próximo tópico na página inicial e no planejamento. Marcar um passo já põe o tópico em progresso.</p></div>
@@ -647,6 +657,12 @@ footer p{margin:0;max-width:62ch}
       ${noSave()}`;
     wireCovers();
     preencher("revisao", "revisao", t.id, d => d?.[x.id] ? revisaoHtml(x, d[x.id]) : "");
+    Promise.all([ler("treino", t.id), ler("provas", t.id)]).then(([tr, pr]) => steps(x).forEach(s => {
+      const el = document.getElementById("tr-" + s.id), qs = treinoDe(tr, pr, s.id);
+      if (!el || !qs.length) return;
+      el.innerHTML = treinoHtml(s.id, qs);
+      el.querySelectorAll("form.quiz").forEach(ligarQuiz);
+    }), () => {});
     ler("provas", t.id).then(d => {
       const ps = (d || []).filter(p => p.tipo !== "link" && p.topicos?.includes(x.id)), el = document.getElementById("provas-topico");
       if (!ps.length || el?.dataset.topico !== x.id) return;
@@ -956,7 +972,7 @@ footer p{margin:0;max-width:62ch}
 
   // Redesenha sem tirar o leitor do lugar, quando chegam marcações de outro aparelho ou o dia vira.
   function redesenhar() {
-    if (location.hash === "#conta" || view.querySelector("form.quiz.feito, form.quiz:not(.feito) input:checked")) return;
+    if (location.hash === "#conta" || view.querySelector("form.quiz.feito, form.quiz:not(.feito) input:checked, details.treino[open]")) return;
     const { id, dataset } = document.activeElement, passo = dataset.step, aberto = document.getElementById("editar")?.open;
     pagina();
     if (aberto) document.getElementById("editar").open = true;

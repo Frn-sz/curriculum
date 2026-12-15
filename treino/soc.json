@@ -1,0 +1,1350 @@
+{
+ "fontes": {
+  "soc3e": {
+   "t": "Introduction to Sociology 3e",
+   "url": "https://openstax.org/books/introduction-sociology-3e/pages/1-introduction",
+   "licenca": "CC BY-NC-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "credito": "Adaptado e traduzido de Tonja R. Conerly, Kathleen Holmes e Asha Lal Tamang, Introduction to Sociology 3e, OpenStax"
+  },
+  "econ3e": {
+   "t": "Principles of Economics 3e",
+   "url": "https://openstax.org/books/principles-economics-3e/pages/1-introduction",
+   "licenca": "CC BY-NC-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "credito": "Adaptado e traduzido de Steven A. Greenlaw, David Shapiro e Daniel MacDonald, Principles of Economics 3e, OpenStax"
+  },
+  "stat2e": {
+   "t": "Introductory Statistics 2e",
+   "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+   "licenca": "CC BY-NC-SA 4.0",
+   "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "credito": "Adaptado e traduzido de Barbara Illowsky e Susan Dean, Introductory Statistics 2e, OpenStax"
+  }
+ },
+ "passos": {
+  "soc-intro-1": [
+   {
+    "tipo": "multipla",
+    "q": "Qual destas opções descreve melhor a sociologia como disciplina?",
+    "opcoes": [
+     "O estudo do comportamento de cada indivíduo",
+     "O estudo das culturas humanas, uma a uma",
+     "O estudo da sociedade e da interação social",
+     "O estudo da produção e da troca de bens"
+    ],
+    "certa": 2,
+    "explica": "O livro define a sociologia como o estudo da sociedade e da interação social. Cultura e economia são partes do que ela estuda, e o indivíduo isolado não é o seu objeto.",
+    "fonte": "soc3e",
+    "origem": "cap. 1, Section Quiz, questão 1 (seção 1.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um sociólogo define sociedade como um grupo de pessoas que vive num território definido, compartilha uma cultura e que:",
+    "opcoes": [
+     "pratica uma religião reconhecida",
+     "trabalha no mesmo ramo de atividade",
+     "interage entre si",
+     "fala várias línguas diferentes"
+    ],
+    "certa": 2,
+    "explica": "A interação é o terceiro elemento da definição: sem ela há só um agregado de pessoas. Religião, ofício e língua comuns podem existir, mas não definem uma sociedade.",
+    "fonte": "soc3e",
+    "origem": "cap. 1, Section Quiz, questão 3 (seção 1.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Peter Berger escreve que a sociologia:",
+    "opcoes": [
+     "não é uma disciplina acadêmica",
+     "torna estranho o que é familiar",
+     "torna familiar o que é estranho",
+     "não pode ser considerada uma ciência"
+    ],
+    "certa": 1,
+    "explica": "Para Berger, a sociologia olha para o que parece óbvio no cotidiano e mostra que ele tem causas sociais. É a inversão da fórmula que o leitor desatento espera.",
+    "fonte": "soc3e",
+    "origem": "cap. 1, Section Quiz, questão 17 (seção 1.4)"
+   },
+   {
+    "tipo": "dissertativa",
+    "q": "O que C. Wright Mills quis dizer ao afirmar que, para ser sociólogo, é preciso desenvolver a imaginação sociológica?",
+    "roteiro": [
+     "Define imaginação sociológica como a consciência da relação entre o comportamento e a experiência de uma pessoa e a cultura mais ampla que moldou suas escolhas e percepções.",
+     "Diz que se trata de ver o próprio comportamento e o dos outros em relação à história e à estrutura social, como em Mills (1959).",
+     "Dá um exemplo como a decisão de casar: parece só sentimento, mas depende também do que é socialmente aceitável na situação da pessoa.",
+     "Mostra que o sociólogo procura padrões: pressões sociais que levam muita gente na mesma situação a fazer escolhas parecidas.",
+     "Evita a reificação: a cultura é produto das pessoas, e não uma coisa com vida própria."
+    ],
+    "fonte": "soc3e",
+    "origem": "cap. 1, Short Answer, questão 1 (seção 1.1)"
+   }
+  ],
+  "soc-intro-3": [
+   {
+    "tipo": "multipla",
+    "q": "Quem afirmou que a história da sociedade é uma história de luta de classes?",
+    "opcoes": [
+     "Émile Durkheim",
+     "George Herbert Mead",
+     "Erving Goffman",
+     "Karl Marx"
+    ],
+    "certa": 3,
+    "explica": "A tese da luta de classes como motor da história é de Marx, base da teoria do conflito. Durkheim é ligado ao funcionalismo, e Mead e Goffman, ao interacionismo.",
+    "fonte": "soc3e",
+    "origem": "cap. 1, Section Quiz, questão 9 (seção 1.3)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um interacionista simbólico pode comparar as interações sociais a:",
+    "opcoes": [
+     "papéis representados numa peça",
+     "conflitos entre classes rivais",
+     "órgãos de um corpo humano",
+     "comportamentos instintivos"
+    ],
+    "certa": 0,
+    "explica": "O interacionismo trata a interação como encenação de papéis, imagem que Goffman desenvolveu na dramaturgia. A comparação com órgãos é funcionalista, e a de conflitos, da teoria do conflito.",
+    "fonte": "soc3e",
+    "origem": "cap. 1, Section Quiz, questão 11 (seção 1.3)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma socióloga pesquisa como estudantes hispano-americanos foram historicamente desfavorecidos no sistema educacional dos Estados Unidos. Que abordagem teórica ela está usando?",
+    "opcoes": [
+     "Interacionismo simbólico",
+     "Funcionalismo",
+     "Teoria do conflito",
+     "Etnocentrismo"
+    ],
+    "certa": 2,
+    "explica": "Perguntar quem leva vantagem e quem fica em desvantagem numa instituição é o olhar da teoria do conflito. Etnocentrismo nem é uma abordagem teórica.",
+    "fonte": "soc3e",
+    "origem": "cap. 3, Section Quiz, questão 19 (seção 3.4)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que perspectiva teórica vê a sociedade como um sistema de partes interdependentes, ligadas entre si?",
+    "opcoes": [
+     "Sociobiologia",
+     "Teoria do conflito",
+     "Etnocentrismo",
+     "Funcionalismo"
+    ],
+    "certa": 3,
+    "explica": "O funcionalismo descreve a sociedade como um sistema cujas partes dependem umas das outras e contribuem para a estabilidade do todo.",
+    "fonte": "soc3e",
+    "origem": "cap. 3, Section Quiz, questão 21 (seção 3.4)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que perspectiva estudaria a religião no nível micro, observando como ela afeta o sentimento de apoio e o bem-estar de cada pessoa?",
+    "opcoes": [
+     "Funcionalismo",
+     "Interacionismo simbólico",
+     "Teoria do conflito",
+     "Feminismo"
+    ],
+    "certa": 1,
+    "explica": "O interacionismo simbólico trabalha no nível micro, com o sentido que as pessoas dão à experiência. Funcionalismo e conflito olham a religião como instituição, no nível macro.",
+    "fonte": "soc3e",
+    "origem": "cap. 15, Section Quiz, questão 3 (seção 15.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que perspectiva sociológica mais enfatiza como a religião ajuda a manter as desigualdades de uma sociedade?",
+    "opcoes": [
+     "A funcionalista",
+     "A do interacionismo simbólico",
+     "A da teoria do conflito",
+     "A da teoria feminista"
+    ],
+    "certa": 2,
+    "explica": "A teoria do conflito vê a religião como instrumento que legitima e reproduz desigualdades, na linha de Marx. O funcionalismo destaca o que ela faz pela coesão social.",
+    "fonte": "soc3e",
+    "origem": "cap. 15, Section Quiz, questão 5 (seção 15.1)"
+   }
+  ],
+  "soc-intro-4": [
+   {
+    "tipo": "multipla",
+    "q": "Qual é o primeiro passo do método científico?",
+    "opcoes": [
+     "Coletar e analisar os dados",
+     "Resumir os artigos já escritos sobre ele",
+     "Formular uma hipótese",
+     "Fazer uma pergunta sobre um tema"
+    ],
+    "certa": 3,
+    "explica": "O método começa por uma pergunta sobre um tema. Revisar a literatura, formular a hipótese e coletar dados vêm depois, nessa ordem.",
+    "fonte": "soc3e",
+    "origem": "cap. 2, Section Quiz, questão 1 (seção 2.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Estudos sociológicos testam relações em que a mudança em uma ______ causa mudança em outra.",
+    "opcoes": [
+     "pessoa pesquisada",
+     "variável",
+     "conduta individual",
+     "definição operacional"
+    ],
+    "certa": 1,
+    "explica": "A hipótese liga variáveis: a mudança na variável independente causaria mudança na dependente. A definição operacional é o modo de medir cada uma delas.",
+    "fonte": "soc3e",
+    "origem": "cap. 2, Section Quiz, questão 3 (seção 2.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual frase dá a melhor definição operacional de obesidade infantil?",
+    "opcoes": [
+     "Crianças que comem mal e passam tempo demais diante da TV e do videogame",
+     "Uma tendência preocupante, que pode levar a diabetes tipo 2 e a doenças do coração na vida adulta",
+     "Peso corporal pelo menos 20% acima do peso saudável para uma criança daquela altura",
+     "A tendência das crianças de hoje a pesar mais que as de gerações anteriores"
+    ],
+    "certa": 2,
+    "explica": "Uma definição operacional diz como medir o conceito, com um critério que outro pesquisador possa aplicar. As outras opções descrevem causas, consequências ou tendências.",
+    "fonte": "soc3e",
+    "origem": "cap. 2, Section Quiz, questão 5 (seção 2.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por que escolher uma amostra aleatória é um bom jeito de selecionar participantes?",
+    "opcoes": [
+     "Todos têm a mesma chance de fazer parte do estudo",
+     "Os participantes não sabem que estão participando de um estudo",
+     "O pesquisador não controla quem entra no estudo nem quem sai",
+     "Ela é maior do que uma amostra comum"
+    ],
+    "certa": 0,
+    "explica": "Na amostra aleatória cada membro da população tem a mesma chance de ser escolhido, o que permite generalizar. Ela não precisa ser grande nem esconder o estudo dos participantes.",
+    "fonte": "soc3e",
+    "origem": "cap. 2, Section Quiz, questão 7 (seção 2.2)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O que melhor descreve os resultados de um estudo de caso?",
+    "opcoes": [
+     "São mais confiáveis que os de outros métodos, pela profundidade",
+     "Dependem só da análise de dados secundários",
+     "Em geral não podem ser generalizados",
+     "Valem para a população de onde o caso saiu"
+    ],
+    "certa": 2,
+    "explica": "O estudo de caso olha um caso a fundo, e por isso seus resultados em geral não se aplicam a outros casos. A profundidade não o torna mais confiável para generalizar.",
+    "fonte": "soc3e",
+    "origem": "cap. 2, Section Quiz, questão 11 (seção 2.2)"
+   }
+  ],
+  "soc-intro-5": [
+   {
+    "tipo": "multipla",
+    "q": "A crença de que a própria cultura é inferior a outra chama-se:",
+    "opcoes": [
+     "etnocentrismo",
+     "nacionalismo cultural",
+     "imperialismo",
+     "xenocentrismo"
+    ],
+    "certa": 3,
+    "explica": "Xenocentrismo é julgar a própria cultura inferior. O etnocentrismo é o contrário: julgar as outras pelos padrões da sua, tida como superior.",
+    "fonte": "soc3e",
+    "origem": "cap. 3, Section Quiz, questão 3 (seção 3.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Rodney e Elise, estudantes dos Estados Unidos, fazem intercâmbio na Itália. As famílias anfitriãs os cumprimentam com um beijo em cada face. Quando o irmão anfitrião beija Rodney, ele recua, surpreso: onde ele vive, homens não se beijam a menos que tenham uma relação amorosa. Isso é um exemplo de:",
+    "opcoes": [
+     "imperialismo cultural",
+     "xenocentrismo",
+     "choque cultural",
+     "etnocentrismo"
+    ],
+    "certa": 2,
+    "explica": "A surpresa e o desconforto diante de um costume desconhecido são o choque cultural. Rodney não julgou o costume inferior, o que seria etnocentrismo.",
+    "fonte": "soc3e",
+    "origem": "cap. 3, Section Quiz, questão 5 (seção 3.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A bandeira de um país é:",
+    "opcoes": [
+     "um valor",
+     "uma cultura",
+     "um costume cotidiano",
+     "um símbolo"
+    ],
+    "certa": 3,
+    "explica": "A bandeira é um objeto que representa algo além de si, a nação: é um símbolo. Valores e costumes são outros elementos da cultura.",
+    "fonte": "soc3e",
+    "origem": "cap. 3, Section Quiz, questão 7 (seção 3.2)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual é a maior diferença entre mores (normas morais) e folkways (costumes do dia a dia)?",
+    "opcoes": [
+     "Os mores são absolutos, e os folkways são temporários",
+     "Os mores ligam-se à moral, e os folkways, a hábitos comuns",
+     "Os mores são da cultura material, e os folkways, da imaterial",
+     "Os mores são cultura imaterial, e os folkways, material"
+    ],
+    "certa": 1,
+    "explica": "Mores são normas com peso moral, cuja violação é severamente punida; folkways regulam comportamentos corriqueiros. Os dois são cultura imaterial.",
+    "fonte": "soc3e",
+    "origem": "cap. 3, Section Quiz, questão 9 (seção 3.2)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "As sanções culturais também podem ser vistas como formas pelas quais a sociedade:",
+    "opcoes": [
+     "regula o comportamento",
+     "escolhe os seus líderes",
+     "determina a língua falada",
+     "determina as suas leis"
+    ],
+    "certa": 0,
+    "explica": "Sanções, positivas ou negativas, premiam quem segue as normas e punem quem as rompe. São um mecanismo de controle social do comportamento.",
+    "fonte": "soc3e",
+    "origem": "cap. 3, Section Quiz, questão 11 (seção 3.2)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A Ku Klux Klan é exemplo de que parte da cultura?",
+    "opcoes": [
+     "Subcultura",
+     "Cultura pop",
+     "Contracultura",
+     "Multiculturalismo"
+    ],
+    "certa": 2,
+    "explica": "Uma contracultura rejeita valores centrais da cultura dominante e se opõe a eles. Uma subcultura apenas se distingue dela, sem confrontá-la.",
+    "fonte": "soc3e",
+    "origem": "cap. 3, Section Quiz, questão 13 (seção 3.3)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Sua avó de 83 anos usa computador há algum tempo. Você manda a ela e-mails de poucas linhas contando seu dia. Ela telefona depois de cada e-mail e responde ponto por ponto, mas nunca respondeu por e-mail. Isso é um exemplo de:",
+    "opcoes": [
+     "hipótese de Sapir-Whorf",
+     "atraso cultural",
+     "bilinguismo",
+     "imaginário etnográfico"
+    ],
+    "certa": 1,
+    "explica": "No atraso cultural, os hábitos e normas demoram a acompanhar uma mudança material. A tecnologia está disponível, mas a prática de comunicação continua a antiga.",
+    "fonte": "soc3e",
+    "origem": "cap. 3, Section Quiz, questão 15 (seção 3.3)"
+   }
+  ],
+  "soc-intro-6": [
+   {
+    "tipo": "multipla",
+    "q": "Segundo Peter Berger e Thomas Luckmann, a sociedade se baseia em:",
+    "opcoes": [
+     "status",
+     "institucionalização",
+     "ações habituais",
+     "desempenho de papéis"
+    ],
+    "certa": 2,
+    "explica": "Para Berger e Luckmann, ações repetidas viram hábitos, e os hábitos se tornam instituições que parecem dadas. A institucionalização é consequência dessa base, não a base.",
+    "fonte": "soc3e",
+    "origem": "cap. 4, Section Quiz, questão 11 (seção 4.3)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Como termo sociológico, socialização descreve:",
+    "opcoes": [
+     "como as pessoas interagem umas com as outras em situações sociais",
+     "como as pessoas aprendem normas, crenças e valores da sociedade",
+     "o estado mental de alguém quando está em grupo",
+     "a diferença de personalidade entre pessoas introvertidas e extrovertidas"
+    ],
+    "certa": 1,
+    "explica": "Socialização é o processo pelo qual as pessoas aprendem as normas, as crenças e os valores do seu grupo. Interação e estados mentais são outros temas.",
+    "fonte": "soc3e",
+    "origem": "cap. 5, Section Quiz, questão 1 (seção 5.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por que pais ricos tendem mais que pais pobres a socializar os filhos para a criatividade e a resolução de problemas?",
+    "opcoes": [
+     "Porque não se preocupam com a rebeldia dos filhos contra as regras",
+     "Porque preparam os filhos para as habilidades de empregos de escritório",
+     "Porque nunca fazem tarefas repetitivas no próprio trabalho",
+     "Porque se importam mais com dinheiro do que com boa educação"
+    ],
+    "certa": 1,
+    "explica": "Os pais socializam os filhos para o tipo de trabalho que conhecem e esperam para eles. Em empregos de classe média e alta, criatividade e resolução de problemas são cobradas.",
+    "fonte": "soc3e",
+    "origem": "cap. 5, Section Quiz, questão 9 (seção 5.3)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destas NÃO é uma forma pela qual a religião socializa as pessoas?",
+    "opcoes": [
+     "As pessoas aprendem a cultura material da sua religião",
+     "Etapas e papéis da vida se ligam a celebrações religiosas",
+     "Os templos dão espaço a experiências partilhadas pelo grupo",
+     "A experiência interior de um ser divino leva cada um à fé"
+    ],
+    "certa": 3,
+    "explica": "Socializar é aprender com os outros. Uma experiência interior e individual do divino não é um mecanismo social, ao contrário de objetos, ritos e encontros partilhados.",
+    "fonte": "soc3e",
+    "origem": "cap. 5, Section Quiz, questão 11 (seção 5.3)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destes costuma ser o primeiro agente de socialização?",
+    "opcoes": [
+     "A escola",
+     "O local de trabalho",
+     "Os meios de comunicação",
+     "A família"
+    ],
+    "certa": 3,
+    "explica": "A família é o primeiro grupo em que a criança aprende normas e papéis. Escola, mídia e trabalho entram depois.",
+    "fonte": "soc3e",
+    "origem": "cap. 5, Section Quiz, questão 13 (seção 5.3)"
+   }
+  ],
+  "soc-intro-7": [
+   {
+    "tipo": "multipla",
+    "q": "Que papel os grupos secundários cumprem na sociedade?",
+    "opcoes": [
+     "Oferecem uma rede de referência em que as pessoas se comparam com as outras",
+     "São transacionais, voltados a tarefas, de curta duração e práticos",
+     "Seus membros dão e recebem apoio emocional",
+     "Permitem que as pessoas ponham à prova suas crenças e seus preconceitos sobre os outros"
+    ],
+    "certa": 1,
+    "explica": "Grupos secundários são impessoais e orientados a metas, como uma turma de trabalho. Apoio emocional é a marca dos grupos primários, e a comparação, dos grupos de referência.",
+    "fonte": "soc3e",
+    "origem": "cap. 6, Section Quiz, questão 3 (seção 6.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destes NÃO é exemplo de organização normativa (aquela em que se entra por adesão a uma causa ou interesse)?",
+    "opcoes": [
+     "Um clube do livro",
+     "Um período de estudo obrigatório na escola",
+     "Um grupo de jovens que se reúne numa igreja do bairro",
+     "Um protesto de defesa dos animais"
+    ],
+    "certa": 1,
+    "explica": "Nas organizações normativas a participação é voluntária e movida por valores. O período de estudo obrigatório é imposto ao aluno, o que o aproxima de uma organização coercitiva.",
+    "fonte": "soc3e",
+    "origem": "cap. 6, Section Quiz, questão 13 (seção 6.3)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por que as pessoas entram em organizações utilitárias?",
+    "opcoes": [
+     "Porque sentem afinidade com quem está lá",
+     "Porque não têm outra escolha",
+     "Porque se sentem pressionadas pelos outros",
+     "Porque recebem um benefício concreto"
+    ],
+    "certa": 3,
+    "explica": "Organizações utilitárias, como empresas e escolas pagas, atraem pela recompensa material. Afinidade define as normativas, e falta de escolha, as coercitivas.",
+    "fonte": "soc3e",
+    "origem": "cap. 6, Section Quiz, questão 15 (seção 6.3)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quais são os efeitos positivos que se esperam das burocracias?",
+    "opcoes": [
+     "Mais produtividade, mais eficiência e tratamento igual para todos",
+     "Só mais produtividade, à custa do tratamento igual",
+     "Só tratamento igual, à custa da eficiência",
+     "Só mais eficiência, à custa da produtividade"
+    ],
+    "certa": 0,
+    "explica": "Regras escritas, divisão de tarefas e impessoalidade foram pensadas para aumentar a produtividade e a eficiência e tratar todos pelas mesmas regras. Os três efeitos são pretendidos juntos.",
+    "fonte": "soc3e",
+    "origem": "cap. 6, Section Quiz, questão 17 (seção 6.3)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual é uma desvantagem da McDonaldização da sociedade?",
+    "opcoes": [
+     "Cresce a procura por empregados com pós-graduação",
+     "Há menos concorrência, e por isso os preços sobem",
+     "Há menos variedade de produtos",
+     "Há menos empregos, e o desemprego aumenta"
+    ],
+    "certa": 2,
+    "explica": "A padronização que dá eficiência e previsibilidade às cadeias também homogeneíza o que se oferece. A perda de variedade é o custo apontado no livro.",
+    "fonte": "soc3e",
+    "origem": "cap. 6, Section Quiz, questão 19 (seção 6.3)"
+   }
+  ],
+  "soc-intro-8": [
+   {
+    "tipo": "multipla",
+    "q": "Dois cenários: (a) a renda sobe para os trabalhadores de renda baixa e de renda alta, mas sobe mais para os de renda alta; (b) a renda cai para os dois grupos, mas cai mais para os de renda alta. O que tende a acontecer com a pobreza e a desigualdade em cada um?",
+    "opcoes": [
+     "(a) pobreza cai e desigualdade sobe; (b) pobreza sobe e desigualdade cai",
+     "(a) pobreza e desigualdade caem; (b) pobreza e desigualdade sobem",
+     "(a) pobreza sobe e desigualdade cai; (b) pobreza cai e desigualdade sobe",
+     "(a) só a desigualdade sobe; (b) só a desigualdade cai, sem efeito na pobreza"
+    ],
+    "certa": 0,
+    "explica": "Pobreza depende do nível de renda dos mais pobres, e desigualdade, da distância entre grupos. Em (a) os pobres ganham, mas a distância cresce; em (b) eles perdem, mas a distância diminui.",
+    "fonte": "econ3e",
+    "origem": "cap. 15, Self-Check Questions, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Dez pessoas têm estas rendas anuais, em dólares: 24.000, 18.000, 50.000, 100.000, 12.000, 36.000, 80.000, 10.000, 24.000 e 16.000. Que parcela da renda total fica com o quinto mais rico e com o quinto mais pobre?",
+    "opcoes": [
+     "27,0% e 2,7%",
+     "48,6% e 9,2%",
+     "48,6% e 6,0%",
+     "23,2% e 6,0%"
+    ],
+    "certa": 2,
+    "explica": "Ordenadas, as rendas somam 370.000; cada quinto tem duas pessoas. O topo fica com 80.000 + 100.000 = 180.000 (48,6%) e a base com 10.000 + 12.000 = 22.000 (6,0%). Tomar uma pessoa só por quinto dá 27,0% e 2,7%.",
+    "fonte": "econ3e",
+    "origem": "cap. 15, Self-Check Questions, questão 6"
+   },
+   {
+    "tipo": "multipla",
+    "q": "No Reino Unido, em 1979, os quintos da distribuição de renda, do mais pobre ao mais rico, recebiam 7,0%, 11,5%, 17,0%, 24,8% e 39,7%. Para desenhar a curva de Lorenz, qual é o ponto correspondente aos 60% mais pobres?",
+    "opcoes": [
+     "17,0%",
+     "35,5%",
+     "60,0%",
+     "81,5%"
+    ],
+    "certa": 1,
+    "explica": "A curva de Lorenz usa a distribuição acumulada: 7,0 + 11,5 + 17,0 = 35,5%. 17,0% é só o quinto do meio, 60% seria a linha de igualdade e 81,5% soma os três quintos mais ricos.",
+    "fonte": "econ3e",
+    "origem": "cap. 15, Self-Check Questions, questão 7"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Em 1991, os quintos da renda no Reino Unido recebiam 6,6%, 11,5%, 16,3%, 22,7% e 42,9%, contra 7,0%, 11,5%, 17,0%, 24,8% e 39,7% em 1979. Comparando as curvas de Lorenz dos dois anos, o que se conclui?",
+    "opcoes": [
+     "A curva de 1991 ficou mais perto da linha de igualdade, e a desigualdade caiu",
+     "As curvas coincidem, porque o segundo quinto ficou com os mesmos 11,5%",
+     "A curva de 1991 ficou mais longe da linha de igualdade, e a desigualdade subiu",
+     "Não dá para comparar, porque a curva de Lorenz só usa o quinto mais rico"
+    ],
+    "certa": 2,
+    "explica": "Os acumulados de 1991 (6,6; 18,1; 34,4; 57,1) ficam abaixo dos de 1979 (7,0; 18,5; 35,5; 60,3), então a curva se afasta da diagonal: o topo ganhou e a base perdeu.",
+    "fonte": "econ3e",
+    "origem": "cap. 15, Self-Check Questions, questão 7"
+   }
+  ],
+  "soc-quanti-3": [
+   {
+    "tipo": "multipla",
+    "q": "Um pesquisador quer estudar pacientes de um tratamento e escolhe 40 pacientes que ele conhece. Que método de amostragem ele usou?",
+    "opcoes": [
+     "Amostragem por conveniência, que não é aleatória",
+     "Amostragem aleatória simples, com escolha individual",
+     "Amostragem estratificada, por grupos de pacientes",
+     "Amostragem por conglomerados, num grupo só"
+    ],
+    "certa": 0,
+    "explica": "Escolher quem está à mão, como conhecidos, é amostragem por conveniência. Ela não é aleatória e pode não representar os pacientes em geral.",
+    "fonte": "stat2e",
+    "origem": "cap. 1, Practice, exercício 23 (seção 1.2)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma amostra de 500 voluntários é uma medida confiável para uma população de 2.500 pessoas?",
+    "opcoes": [
+     "Sim: 500 é 20% da população, proporção suficiente",
+     "Sim, desde que se calcule a margem de erro",
+     "Não: mesmo grande, ela é autosselecionada",
+     "Não: só serviria uma amostra de mais da metade"
+    ],
+    "certa": 2,
+    "explica": "O tamanho basta, mas voluntários escolhem participar e formam uma amostra autosselecionada, que não é confiável.",
+    "fonte": "stat2e",
+    "origem": "cap. 1, Practice, exercício 35 (seção 1.2)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um professor coleta dados de cinco alunos sorteados em cada turma de matemática de uma faculdade. Que tipo de amostragem é esse?",
+    "opcoes": [
+     "Amostragem por conglomerados",
+     "Amostragem aleatória simples",
+     "Amostragem por conveniência",
+     "Amostragem estratificada"
+    ],
+    "certa": 3,
+    "explica": "Cada turma funciona como um estrato, e sorteia-se uma amostra dentro de todas elas. Nos conglomerados, ao contrário, sorteiam-se grupos inteiros.",
+    "fonte": "stat2e",
+    "origem": "cap. 1, Homework, exercício 71 (seção 1.2)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma professora quer saber se os alunos fazem a lição de casa. Ela sorteia as fileiras 2 e 5 e chama todos os alunos dessas duas fileiras para apresentar as soluções. Que método de amostragem é esse?",
+    "opcoes": [
+     "Amostragem sistemática",
+     "Amostragem por conglomerados",
+     "Amostragem estratificada por fileira",
+     "Amostragem por conveniência"
+    ],
+    "certa": 1,
+    "explica": "Sortear grupos inteiros, as fileiras, e incluir todos os seus membros é amostragem por conglomerados. Na estratificada, sortear-se-iam alunos dentro de cada fileira.",
+    "fonte": "stat2e",
+    "origem": "cap. 1, Homework, exercício 73 (seção 1.2)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Institutos de pesquisa por telefone relatam que a parcela de pessoas que aceitam responder vem caindo. Por que isso ameaça a validade das estimativas?",
+    "opcoes": [
+     "Porque a amostra fica menor, e o tamanho é o que determina a precisão",
+     "Porque a recusa é aleatória e só aumenta a margem de erro",
+     "Porque quem aceita responder pode não se parecer com a população",
+     "Porque os entrevistadores passam a escolher quem entrevistar"
+    ],
+    "certa": 2,
+    "explica": "Quando muitos recusam, a amostra pode deixar de ter as características da população: talvez respondam sobretudo os que se importam muito com o tema. O problema é viés, não só tamanho.",
+    "fonte": "stat2e",
+    "origem": "cap. 1, Homework, exercício 79 (seção 1.2)"
+   }
+  ],
+  "soc-quanti-5": [
+   {
+    "tipo": "multipla",
+    "q": "No conjunto 11, 11, 12, 12, 12, 12, 13, 15, 17, 22, 22, 22, qual é a maior medida: a média, a moda ou a mediana?",
+    "opcoes": [
+     "A mediana, que vale 12,5",
+     "A moda, que vale 22",
+     "A média, que vale 15,1",
+     "A moda, que vale 12"
+    ],
+    "certa": 2,
+    "explica": "A moda é 12 (aparece quatro vezes), a mediana é 12,5 (média do 6º e do 7º valores) e a média é 181/12 ≈ 15,1. Os três valores 22 puxam a média para cima.",
+    "fonte": "stat2e",
+    "origem": "cap. 2, Practice, exercício 65 (seção 2.6)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Das três medidas de centro, qual reflete mais a assimetria de uma distribuição, e por quê?",
+    "opcoes": [
+     "A mediana, porque divide o conjunto de dados exatamente ao meio",
+     "A média, porque é a mais afetada por valores extremos",
+     "A moda, porque mostra o valor mais frequente",
+     "As três por igual, já que todas são calculadas com os mesmos dados"
+    ],
+    "certa": 1,
+    "explica": "A média usa o valor de cada observação, então poucos valores extremos a deslocam. É por isso que, em renda, a média fica acima da mediana.",
+    "fonte": "stat2e",
+    "origem": "cap. 2, Practice, exercício 67 (seção 2.6)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quando os dados são simétricos, qual é a relação típica entre a média e a mediana?",
+    "opcoes": [
+     "São próximas ou iguais",
+     "A média é bem maior que a mediana",
+     "A mediana é bem maior que a média",
+     "Não há relação típica entre as duas"
+    ],
+    "certa": 0,
+    "explica": "Sem cauda mais longa de um lado, nada puxa a média para longe do centro, e ela fica perto da mediana ou igual a ela.",
+    "fonte": "stat2e",
+    "origem": "cap. 2, Practice, exercício 53 (seção 2.6)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Numa corrida, maior velocidade é melhor. O percentil 40 das velocidades foi 7,5 milhas por hora. O que isso significa?",
+    "opcoes": [
+     "40% dos corredores correram exatamente a 7,5 milhas por hora",
+     "Quem correu a 7,5 milhas por hora foi 40% mais rápido que a média",
+     "60% dos corredores correram a 7,5 milhas por hora ou menos",
+     "40% correram a 7,5 milhas por hora ou menos, e 60% a 7,5 ou mais"
+    ],
+    "certa": 3,
+    "explica": "O percentil 40 é o valor que deixa 40% das observações abaixo ou nele. Como velocidade alta é melhor, estar num percentil alto é desejável.",
+    "fonte": "stat2e",
+    "origem": "cap. 2, Practice, exercício 27 (seção 2.3)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma escola de música vai comprar um piano de 3.000 dólares, uma guitarra de 550 dólares e uma bateria de 600 dólares. Os preços médios são 4.000 dólares (desvio padrão 2.500 dólares) para pianos, 500 dólares (200 dólares) para guitarras e 700 dólares (100 dólares) para baterias. Comparando cada um com os do seu tipo, qual compra é a mais barata e qual a mais cara?",
+    "opcoes": [
+     "Mais barato o piano, 1.000 dólares abaixo da média; mais cara a guitarra",
+     "Mais barata a bateria, 1 desvio abaixo; mais cara a guitarra, 0,25 acima",
+     "Mais barata a guitarra, pelo menor preço; mais caro o piano, pelo maior",
+     "Mais barata a bateria, 1 desvio abaixo; mais caro o piano, pelo maior preço"
+    ],
+    "certa": 1,
+    "explica": "Em desvios padrão: piano (3.000 − 4.000)/2.500 = −0,4; guitarra (550 − 500)/200 = +0,25; bateria (600 − 700)/100 = −1,0. Comparar diferenças em dólares ignora que cada tipo tem dispersão diferente.",
+    "fonte": "stat2e",
+    "origem": "cap. 2, Homework, exercício 104 (seção 2.7)"
+   }
+  ],
+  "soc-quanti-8": [
+   {
+    "tipo": "multipla",
+    "q": "O preço de uma ação ao longo de um pregão de oito horas segue y = 15 − 1,5x, em que x é o número de horas passadas. O que significam a inclinação e o intercepto?",
+    "opcoes": [
+     "A ação perde 15 dólares por hora e abriu o dia a 1,50 dólar, só isso",
+     "A ação perde 1,50 dólar por hora e valia 15 dólares antes do pregão",
+     "A ação ganha 1,50 dólar por hora e fecha o dia valendo 15 dólares",
+     "A ação perde 1,5% do valor por hora e valia 15 dólares antes do pregão"
+    ],
+    "certa": 1,
+    "explica": "A inclinação, b = −1,5, é a mudança de y por unidade de x: menos 1,50 dólar por hora. O intercepto, a = 15, é o valor de y quando x = 0, o preço antes do pregão.",
+    "fonte": "stat2e",
+    "origem": "cap. 12, Practice, exercício 15 (seção 12.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Numa amostra de dez atletas profissionais, a reta de mínimos quadrados entre o número de patrocínios (x) e o ganho anual em milhões de dólares (y) é ŷ = 2,23 + 1,99x. O que representa a inclinação?",
+    "opcoes": [
+     "Cada atleta ganha 1,99 milhão de dólares por ano, com ou sem patrocínio",
+     "Sem nenhum patrocínio, o atleta ganha em média 1,99 milhão de dólares por ano",
+     "Cada patrocínio a mais soma, em média, 1,99 milhão de dólares por ano",
+     "Cada patrocínio a mais faz o ganho subir 1,99%"
+    ],
+    "certa": 2,
+    "explica": "A inclinação é a variação média de y por unidade de x: cada patrocínio está associado a cerca de 1,99 milhão de dólares a mais por ano. Sem patrocínio, a reta prevê o intercepto, 2,23 milhões de dólares.",
+    "fonte": "stat2e",
+    "origem": "cap. 12, Practice, exercício 23 (seção 12.3)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O que significa uma relação com r² = 0,72?",
+    "opcoes": [
+     "72% da variação de y é explicada pela variação de x",
+     "A correlação entre x e y é de 0,72",
+     "A reta acerta exatamente o valor de y em 72% dos casos observados",
+     "x causa 72% de cada valor de y"
+    ],
+    "certa": 0,
+    "explica": "O coeficiente de determinação r² é a fração da variação da variável dependente explicada pela regressão em x. A correlação seria √0,72 ≈ 0,85 em valor absoluto, e r² não fala de causa.",
+    "fonte": "stat2e",
+    "origem": "cap. 12, Homework, exercício 65 (seção 12.3)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Com dados de 1981 a 2002, a reta ŷ = −3.448.225 + 1.750x prevê o número de casos diagnosticados de uma doença pelo ano x. Ela dá 34.275 para 1990. Quanto dá para 1970, e por que esse número não faz sentido?",
+    "opcoes": [
+     "Dá −725: 1970 fica fora do intervalo dos dados, e prever ali é extrapolar",
+     "Dá −725: em 1970 a doença ainda não existia, e a reta registra isso",
+     "Dá 725: o sinal negativo vem de erro de arredondamento",
+     "Dá 34.275: a reta prevê o mesmo valor para todos os anos"
+    ],
+    "certa": 0,
+    "explica": "1.750 × 1970 = 3.447.500, e 3.447.500 − 3.448.225 = −725. Contagem negativa é impossível: 1970 fica fora do intervalo de 1981 a 2002, e a reta não vale fora dele.",
+    "fonte": "stat2e",
+    "origem": "cap. 12, Practice, exercício 39 (seção 12.5)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Em colônias de gaviões, a regressão da porcentagem de aves novas sobre a porcentagem de aves que voltaram da migração prevê cerca de 12% de novas numa colônia com 66% de retorno. Nela, o observado foi 6%, o maior resíduo dos dados. Qual é o resíduo e o que ele indica?",
+    "opcoes": [
+     "Cerca de +6 pontos: há mais aves novas que o previsto",
+     "Cerca de 60 pontos, a diferença entre 66% e 6%",
+     "Cerca de −6 pontos, o que prova que o ponto é um outlier e deve sair",
+     "Cerca de −6 pontos: há bem menos aves novas do que a reta prevê"
+    ],
+    "certa": 3,
+    "explica": "Resíduo = observado − previsto ≈ 6 − 12 = −6. É o caso que a reta explica pior, mas a solução mostra que retirá-lo quase não muda a reta: não é outlier nem ponto influente.",
+    "fonte": "stat2e",
+    "origem": "cap. 12, Homework, exercício 73 (seção 12.6)"
+   }
+  ],
+  "soc-economia-1": [
+   {
+    "tipo": "multipla",
+    "q": "Alfonso tem 10 dólares por semana para gastar em passagens de ônibus e hambúrgueres. O hambúrguer custa 2 dólares, e a passagem sobe de 0,50 dólar para 1 dólar. O que acontece com o custo de oportunidade de uma passagem?",
+    "opcoes": [
+     "Cai de 4 para 2 hambúrgueres por passagem comprada",
+     "Sobe de 0,25 para 0,5 hambúrguer por passagem",
+     "Não muda, pois o hambúrguer e a renda continuam iguais",
+     "Sobe de 0,5 para 1 hambúrguer por passagem"
+    ],
+    "certa": 1,
+    "explica": "O custo de oportunidade de uma passagem é quanto hambúrguer se deixa de comprar: 0,50/2 = 0,25 antes e 1/2 = 0,5 depois. A restrição orçamentária fica mais inclinada.",
+    "fonte": "econ3e",
+    "origem": "cap. 2, Self-Check Questions, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na fronteira de possibilidades de produção entre saúde (eixo vertical) e educação, uma nova tecnologia médica permite produzir mais saúde com os mesmos recursos. O que acontece com o custo de oportunidade da educação?",
+    "opcoes": [
+     "Cai: a economia fica mais rica e tudo sai mais barato",
+     "Não muda: a tecnologia afetou só a produção de saúde",
+     "Sobe: cada unidade de educação passa a custar mais saúde",
+     "Cai: a fronteira fica mais plana e a educação, mais barata"
+    ],
+    "certa": 2,
+    "explica": "A fronteira gira para cima em torno do intercepto horizontal e fica mais inclinada. Recursos postos em educação agora significam abrir mão de mais saúde.",
+    "fonte": "econ3e",
+    "origem": "cap. 2, Self-Check Questions, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um país pode produzir de modo alocativamente eficiente e, ao mesmo tempo, produtivamente ineficiente?",
+    "opcoes": [
+     "Sim: basta escolher a combinação que a sociedade prefere, mesmo dentro da fronteira",
+     "Não: a eficiência alocativa pressupõe a produtiva, pois se dá sobre a fronteira",
+     "Sim: as duas eficiências são independentes uma da outra e podem se separar",
+     "Não: nenhum país chega a produzir sobre a fronteira"
+    ],
+    "certa": 1,
+    "explica": "Eficiência alocativa é escolher, entre os pontos da fronteira, o que a sociedade mais deseja. Um ponto dentro da fronteira já desperdiça recursos, então não pode ser alocativamente eficiente.",
+    "fonte": "econ3e",
+    "origem": "cap. 2, Self-Check Questions, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Que semelhança analítica há entre a restrição orçamentária de um consumidor e a fronteira de possibilidades de produção de uma sociedade?",
+    "opcoes": [
+     "Ambas mostram as preferências de quem escolhe, com o ponto ótimo bem no meio",
+     "Ambas são retas, pois preços e tecnologia não mudam ao longo de nenhuma delas",
+     "Ambas mostram quanto a renda cresce quando os preços sobem",
+     "Ambas mostram um limite e uma troca, com o custo de oportunidade na inclinação"
+    ],
+    "certa": 3,
+    "explica": "As duas representam a restrição sob a qual se escolhe: ter mais de um bem exige ter menos do outro, e a inclinação mede esse custo de oportunidade.",
+    "fonte": "econ3e",
+    "origem": "cap. 2, Self-Check Questions, questão 4"
+   }
+  ],
+  "soc-economia-2": [
+   {
+    "tipo": "multipla",
+    "q": "No mercado de gasolina do exemplo, o preço de equilíbrio é 1,40 dólar por galão. A 1,60 dólar, a quantidade demandada é 550 e a ofertada é 640 (milhões de galões). O que acontece a esse preço?",
+    "opcoes": [
+     "Há escassez de 90, porque o preço alto faz faltar gasolina",
+     "Há excedente de 90: demanda menor e oferta maior que no equilíbrio",
+     "Há excedente de 90, porque a demanda cresce quando o preço sobe",
+     "O mercado continua em equilíbrio, porque as duas quantidades são positivas"
+    ],
+    "certa": 1,
+    "explica": "Acima do equilíbrio, pela lei da demanda compra-se menos, e pela lei da oferta oferece-se mais. A sobra é 640 − 550 = 90.",
+    "fonte": "econ3e",
+    "origem": "cap. 3, Self-Check Questions, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma grande descoberta de petróleo é feita na costa da Noruega. O que acontece no mercado de petróleo?",
+    "opcoes": [
+     "A oferta se desloca para a direita: o preço cai e a quantidade sobe",
+     "A demanda se desloca para a direita: o preço e a quantidade sobem",
+     "A oferta recua para a esquerda: o preço sobe e a quantidade cai",
+     "A oferta se desloca para a direita: o preço e a quantidade caem"
+    ],
+    "certa": 0,
+    "explica": "Mais petróleo disponível desloca a oferta para a direita. O equilíbrio desce ao longo da demanda: preço menor, quantidade maior.",
+    "fonte": "econ3e",
+    "origem": "cap. 3, Self-Check Questions, questão 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O preço da energia solar cai muito. O que acontece no mercado de petróleo?",
+    "opcoes": [
+     "A oferta de petróleo cai: preço sobe e quantidade cai",
+     "Nada muda, pois energia solar é outro mercado",
+     "A demanda de petróleo cai: preço e quantidade caem",
+     "A demanda de petróleo sobe: preço e quantidade sobem"
+    ],
+    "certa": 2,
+    "explica": "Energia solar substitui energia de petróleo. Se ela fica mais barata, consumidores trocam de fonte, a demanda de petróleo se desloca para a esquerda e preço e quantidade caem.",
+    "fonte": "econ3e",
+    "origem": "cap. 3, Self-Check Questions, questão 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Um preço máximo fixado abaixo do equilíbrio causa escassez. Por quê?",
+    "opcoes": [
+     "Porque muda o preço de equilíbrio do mercado",
+     "Porque a quantidade demandada sobe e a ofertada cai",
+     "Porque a quantidade demandada e a ofertada caem juntas",
+     "Porque os produtores passam a ofertar mais barato ao público"
+    ],
+    "certa": 1,
+    "explica": "Com o preço abaixo do equilíbrio, compradores querem mais e vendedores oferecem menos, e a diferença é a escassez. O teto é uma regra legal e não muda o equilíbrio em si.",
+    "fonte": "econ3e",
+    "origem": "cap. 3, Self-Check Questions, questão 7"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quando o preço de um celular sobe de 70 dólares para 80 dólares, a quantidade demandada cai de 2.800 para 2.600. Pelo método do ponto médio, qual é a elasticidade-preço da demanda (em valor absoluto)?",
+    "opcoes": [
+     "0,50: demanda inelástica",
+     "1,80: demanda bem elástica",
+     "0,56: demanda inelástica",
+     "0,56: demanda elástica"
+    ],
+    "certa": 2,
+    "explica": "Variação da quantidade: −200/2.700 = −7,41%; do preço: 10/75 = 13,33%. A razão é 0,56, menor que 1, então a demanda é inelástica nesse trecho. Usar os valores iniciais dá 0,50.",
+    "fonte": "econ3e",
+    "origem": "cap. 5, Self-Check Questions, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O governo exige que as montadoras instalem um equipamento antipoluição que custa 2.000 dólares por carro. Quando elas conseguem repassar quase todo esse custo aos compradores?",
+    "opcoes": [
+     "Quando a demanda por carros é bem elástica",
+     "Quando a demanda por carros é inelástica",
+     "Quando a oferta de carros é inelástica",
+     "Sempre, pois a exigência vale para todas as montadoras"
+    ],
+    "certa": 1,
+    "explica": "Se a demanda é inelástica, os compradores continuam comprando com o preço maior, e o custo passa para eles. Se é elástica, a montadora tem de absorver o custo.",
+    "fonte": "econ3e",
+    "origem": "cap. 5, Self-Check Questions, questão 5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma farmacêutica quer a maior receita possível com um remédio novo. O que recomendar se a elasticidade-preço da demanda, no preço atual, for 1,4? E se for 0,6? E se for 1?",
+    "opcoes": [
+     "1,4: subir o preço; 0,6: baixar; 1: manter",
+     "1,4: baixar o preço; 0,6: subir; 1: manter",
+     "1,4: manter o preço; 0,6: subir; 1: baixar",
+     "Subir o preço nos três casos, pois o remédio é novo"
+    ],
+    "certa": 1,
+    "explica": "Com demanda elástica, baixar o preço aumenta tanto a quantidade que a receita sobe; com inelástica, subir o preço eleva a receita. Com elasticidade 1, a receita já está no máximo.",
+    "fonte": "econ3e",
+    "origem": "cap. 5, Self-Check Questions, questão 6"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A renda média anual sobe de 25.000 dólares para 38.000 dólares, e o consumo de pão por pessoa cai de 30 para 22 pães por ano. Pelo método do ponto médio, qual é a elasticidade-renda do pão, e que tipo de bem ele é?",
+    "opcoes": [
+     "Cerca de −0,75: o pão é um bem inferior",
+     "Cerca de −1,34: o pão é um bem inferior",
+     "Cerca de 0,75: o pão é um bem normal",
+     "Cerca de −0,51: o pão é um bem normal"
+    ],
+    "certa": 0,
+    "explica": "Quantidade: −8/26 = −30,77%; renda: 13/31,5 = 41,27%. A razão é ≈ −0,75, e o sinal negativo indica bem inferior: o consumo cai quando a renda sobe.",
+    "fonte": "econ3e",
+    "origem": "cap. 5, Self-Check Questions, questão 8"
+   }
+  ],
+  "soc-economia-5": [
+   {
+    "tipo": "multipla",
+    "q": "O país A tem, em bilhões de dólares: consumo de 2.000, investimento das empresas de 50, compras do governo de 1.000, exportações de 20 e importações de 40. Qual é o PIB, em bilhões de dólares?",
+    "opcoes": [
+     "3.110",
+     "3.070",
+     "3.050",
+     "3.030"
+    ],
+    "certa": 3,
+    "explica": "Pela ótica da despesa, PIB = C + I + G + (X − M) = 2.000 + 50 + 1.000 + (20 − 40) = 3.030. Somar as importações em vez de subtraí-las dá 3.110.",
+    "fonte": "econ3e",
+    "origem": "cap. 19, Self-Check Questions, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual destes itens entra no PIB?",
+    "opcoes": [
+     "O cuidado das crianças feito pela avó, sem pagamento",
+     "A venda de um carro usado entre duas pessoas",
+     "O ferro do aço de uma geladeira vendida ao consumidor",
+     "A mensalidade de uma creche licenciada"
+    ],
+    "certa": 3,
+    "explica": "O PIB conta bens e serviços finais vendidos no mercado e produzidos no período. O cuidado não pago fica de fora, o carro usado não foi produzido no ano e o ferro é bem intermediário, já contado na geladeira.",
+    "fonte": "econ3e",
+    "origem": "cap. 19, Self-Check Questions, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Entre 1980 e 1990, o PIB real dos Estados Unidos cresceu 39% e os preços subiram 51%. Pela conta do livro, que parte do crescimento do PIB nominal foi inflação?",
+    "opcoes": [
+     "Cerca de 51%; todo o resto foi crescimento real",
+     "Cerca de 57%; o resto, 43%, foi crescimento real",
+     "Cerca de 43%; o resto foi crescimento real",
+     "Cerca de 12%, que é a diferença simples entre 51% e 39%"
+    ],
+    "certa": 1,
+    "explica": "O livro divide o crescimento nominal entre as duas partes: 51/(51 + 39) ≈ 57% foi inflação e 39/(51 + 39) ≈ 43% foi aumento real da produção.",
+    "fonte": "econ3e",
+    "origem": "cap. 19, Self-Check Questions, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "É possível o PIB subir enquanto o PIB per capita cai?",
+    "opcoes": [
+     "Não: se o PIB sobe, cada pessoa recebe mais",
+     "Sim, se a população crescer mais que o PIB (e o inverso também vale)",
+     "Sim, mas só quando há inflação no período e o PIB é nominal",
+     "Não: os dois são a mesma medida, só que expressa em escalas diferentes"
+    ],
+    "certa": 1,
+    "explica": "PIB per capita é o PIB dividido pela população. Se a população cresce mais depressa que o PIB, o per capita cai; se o PIB cai e a população cai mais, o per capita sobe.",
+    "fonte": "econ3e",
+    "origem": "cap. 19, Self-Check Questions, questão 8"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O PIB cresce enquanto o ambiente fica mais sujo. Como medida do padrão de vida, o crescimento do PIB:",
+    "opcoes": [
+     "superestima a melhora, pois o dano ambiental não é descontado",
+     "subestima a melhora, pois a poluição reduz a produção",
+     "mede bem a melhora, pois a poluição já reduz o PIB por si",
+     "superestima a melhora, pois a despoluição é contada em dobro"
+    ],
+    "certa": 0,
+    "explica": "Um ambiente mais sujo piora o padrão de vida, mas não entra no PIB como perda. Por isso o crescimento do PIB exagera a melhora do bem-estar.",
+    "fonte": "econ3e",
+    "origem": "cap. 19, Self-Check Questions, questão 10"
+   }
+  ],
+  "soc-economia-6": [
+   {
+    "tipo": "multipla",
+    "q": "No quadro keynesiano, uma alta da taxa de juros tende a:",
+    "opcoes": [
+     "aumentar a poupança e o investimento, deslocando a demanda agregada para a direita",
+     "deslocar a oferta agregada para a esquerda e provocar inflação",
+     "reduzir o investimento e a demanda agregada, podendo causar recessão",
+     "não afetar a demanda agregada, pois os juros só mudam preços relativos"
+    ],
+    "certa": 2,
+    "explica": "Juros maiores encarecem o investimento, que cai. A demanda agregada se desloca para a esquerda e, se ficar abaixo do PIB potencial, há recessão.",
+    "fonte": "econ3e",
+    "origem": "cap. 25, Self-Check Questions, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "No modelo keynesiano, um aumento do imposto sobre a renda dos consumidores é remédio possível para:",
+    "opcoes": [
+     "a recessão, porque o governo arrecada e gasta mais",
+     "a inflação, porque o consumo cai e a demanda agregada recua",
+     "a recessão, porque a oferta agregada se desloca para a direita",
+     "nenhum dos dois, porque impostos só mudam a distribuição"
+    ],
+    "certa": 1,
+    "explica": "Mais imposto sobre a renda reduz o consumo e desloca a demanda agregada para a esquerda. Isso combate a inflação; numa recessão, pioraria a situação.",
+    "fonte": "econ3e",
+    "origem": "cap. 25, Self-Check Questions, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O Congresso corta o gasto federal para equilibrar o orçamento. Pelo modelo de oferta e demanda agregadas, qual o efeito provável sobre produção e emprego?",
+    "opcoes": [
+     "A demanda agregada recua, e produção e emprego tendem a cair",
+     "A oferta agregada avança, e produção e emprego tendem a subir",
+     "Nada muda, pois o corte de gasto é compensado pelo setor privado",
+     "A demanda agregada avança, pois o governo passa a inspirar confiança"
+    ],
+    "certa": 0,
+    "explica": "O gasto do governo é parte da demanda agregada. Cortá-lo desloca a curva para a esquerda, com menos produção e menos emprego.",
+    "fonte": "econ3e",
+    "origem": "cap. 25, Self-Check Questions, questão 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "A economia keynesiana exige que o governo controle preços, salários ou juros?",
+    "opcoes": [
+     "Sim: sem controle de preços o gasto público só gera inflação",
+     "Sim, mas só controle dos salários, para conter o custo do trabalho",
+     "Não: ela age sobre a demanda total, em geral por gasto e impostos",
+     "Não: ela recomenda deixar a demanda agregada a cargo do mercado"
+    ],
+    "certa": 2,
+    "explica": "A receita keynesiana é influir na demanda agregada, sobretudo com gasto público e impostos. Ela não pede controles microeconômicos de preços.",
+    "fonte": "econ3e",
+    "origem": "cap. 25, Self-Check Questions, questão 6"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Segundo o livro, quais são três problemas práticos da política keynesiana?",
+    "opcoes": [
+     "Multiplicador negativo, inflação sempre crescente e proibição legal do déficit",
+     "Estimar o PIB potencial, escolher entre impostos e gastos, e a demora para aprovar leis",
+     "Falta de dados sobre o consumo, juros fixados por lei e câmbio mantido sempre fixo",
+     "Desemprego voluntário, poupança excessiva e excesso de concorrência"
+    ],
+    "certa": 1,
+    "explica": "O governo precisa saber onde está o PIB potencial, decidir o instrumento e ainda esperar Congresso e presidente aprovarem a medida, o que pode tardar demais.",
+    "fonte": "econ3e",
+    "origem": "cap. 25, Self-Check Questions, questão 7"
+   }
+  ],
+  "soc-economia-7": [
+   {
+    "tipo": "multipla",
+    "q": "Por que o dinheiro listado no ativo do balanço de um banco pode não estar no próprio banco?",
+    "opcoes": [
+     "Porque o ativo inclui reservas no banco central, empréstimos e títulos",
+     "Porque o banco guarda todo o dinheiro dos depositantes no cofre",
+     "Porque os depósitos dos clientes ficam do lado do ativo",
+     "Porque o banco central guarda os empréstimos que o banco faz"
+    ],
+    "certa": 0,
+    "explica": "Além do caixa no cofre, o ativo tem reservas depositadas no banco central, empréstimos e títulos. Os depósitos dos clientes são passivo do banco.",
+    "fonte": "econ3e",
+    "origem": "cap. 27, Self-Check Questions, questão 5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O banco central vende 500 dólares em títulos a um banco que emprestou 10.000 dólares e cumpre exatamente um compulsório de 10%. O que esse banco precisa fazer?",
+    "opcoes": [
+     "Aumentar os empréstimos em 500 dólares, porque recebeu títulos que rendem juros",
+     "Cortar os empréstimos em 5.000 dólares, isto é, 500 dividido por 10%",
+     "Cortar os empréstimos em 500 dólares, o valor que saiu das suas reservas",
+     "Nada, porque as reservas de 1.000 dólares continuam exatamente iguais"
+    ],
+    "certa": 2,
+    "explica": "O banco precisa manter 1.000 dólares em reservas; ao pagar 500 dólares pelos títulos, as reservas ficariam abaixo disso, e ele tem de cortar os empréstimos em 500 dólares.",
+    "fonte": "econ3e",
+    "origem": "cap. 28, Self-Check Questions, questão 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual seria o efeito de aumentar o compulsório dos bancos sobre a oferta de moeda?",
+    "opcoes": [
+     "A oferta de moeda aumenta, pois os bancos ficam mais seguros e emprestam mais",
+     "A oferta de moeda cai, pois mais dinheiro fica retido nos bancos",
+     "Nenhum, porque o compulsório só afeta o lucro dos próprios bancos",
+     "A oferta de moeda aumenta, pois os juros caem"
+    ],
+    "certa": 1,
+    "explica": "Com compulsório maior, os bancos guardam mais reservas e emprestam menos. Menos dinheiro circula, e a oferta de moeda cai.",
+    "fonte": "econ3e",
+    "origem": "cap. 28, Self-Check Questions, questão 5"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por que uma política monetária contracionista faz os juros subirem?",
+    "opcoes": [
+     "Porque o banco central fixa por lei os juros cobrados pelos bancos",
+     "Porque a inflação sobe e os bancos cobram mais para compensar",
+     "Porque o governo passa a tomar mais empréstimos no mercado",
+     "Porque há menos fundos para emprestar, e o preço do crédito sobe"
+    ],
+    "certa": 3,
+    "explica": "A política contracionista reduz os fundos disponíveis para empréstimo. Como em qualquer mercado, mais escassez eleva o preço, e o preço de tomar dinheiro emprestado é o juro.",
+    "fonte": "econ3e",
+    "origem": "cap. 28, Self-Check Questions, questão 6"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Por que é importante que os dirigentes do banco central tenham mandatos mais longos que os de governantes eleitos, como o presidente?",
+    "opcoes": [
+     "Para que o banco central possa financiar o governo sem limites nem prazos",
+     "Para que a política monetária mude a cada nova eleição",
+     "Para proteger a política monetária de pressões políticas a cada governo",
+     "Para que o banco central possa fixar os preços dos bens"
+    ],
+    "certa": 2,
+    "explica": "Mandatos longos isolam a diretoria de pressões políticas, evitam mudanças bruscas a cada governo e permitem decisões por critérios econômicos.",
+    "fonte": "econ3e",
+    "origem": "cap. 28, Self-Check Questions, questão 1"
+   }
+  ],
+  "soc-economia-8": [
+   {
+    "tipo": "multipla",
+    "q": "Verdadeiro ou falso: a fonte da vantagem comparativa tem de ser algo natural, como clima ou jazidas minerais.",
+    "opcoes": [
+     "Verdadeiro: só a natureza cria diferenças de custo que duram entre países",
+     "Falso: só a tecnologia importada cria vantagem comparativa",
+     "Falso: educação, conhecimento e economias de escala também contam",
+     "Verdadeiro: países sem recursos naturais não têm vantagem"
+    ],
+    "certa": 2,
+    "explica": "Qualquer coisa que gere diferenças de produtividade entre economias pode criar vantagem comparativa: educação dos trabalhadores, base de engenheiros, especialização numa etapa da cadeia, escala.",
+    "fonte": "econ3e",
+    "origem": "cap. 33, Self-Check Questions, questão 1"
+   },
+   {
+    "tipo": "multipla",
+    "q": "O Brasil pode produzir 100 libras de carne ou 10 carros; os Estados Unidos, 40 libras de carne ou 30 carros. Qual é o custo de oportunidade de uma libra de carne em cada país?",
+    "opcoes": [
+     "Brasil, 1/10 de carro; Estados Unidos, 3/4 de carro",
+     "Brasil, 10 carros; Estados Unidos, 4/3 de carro",
+     "Brasil, 1/10 de carro; Estados Unidos, 4/3 de carro",
+     "Brasil, 3/4 de carro; Estados Unidos, 1/10 de carro"
+    ],
+    "certa": 0,
+    "explica": "No Brasil, 100 libras de carne custam 10 carros: 1/10 por libra. Nos Estados Unidos, 40 libras custam 30 carros: 3/4 por libra. O Brasil tem a vantagem na carne.",
+    "fonte": "econ3e",
+    "origem": "cap. 33, Self-Check Questions, questão 2"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na França, um trabalhador produz um suéter e um trabalhador produz uma garrafa de vinho. Na Tunísia, são precisos dois trabalhadores por suéter e três por garrafa. Quem tem vantagem absoluta?",
+    "opcoes": [
+     "A Tunísia no suéter, e a França no vinho",
+     "A França nos dois bens, porque gasta menos trabalho por unidade",
+     "A Tunísia nos dois bens, porque tem mais trabalhadores disponíveis",
+     "Nenhum dos dois, porque os preços dos bens não foram informados"
+    ],
+    "certa": 1,
+    "explica": "Vantagem absoluta é produzir com menos insumo por unidade. A França usa menos trabalhadores nos dois bens, então tem vantagem absoluta em ambos.",
+    "fonte": "econ3e",
+    "origem": "cap. 33, Self-Check Questions, questão 3"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Na Alemanha, são precisos 3 trabalhadores por televisor e 4 por câmera; na Polônia, 6 por televisor e 12 por câmera. Quem tem vantagem comparativa em televisores?",
+    "opcoes": [
+     "A Alemanha, porque precisa de menos trabalhadores por televisor",
+     "Nenhuma, porque a Alemanha tem vantagem absoluta nos dois bens",
+     "A Alemanha, porque um televisor lhe custa 3/4 de câmera, contra 2 na Polônia",
+     "A Polônia, porque um televisor lhe custa 1/2 câmera, contra 3/4 na Alemanha"
+    ],
+    "certa": 3,
+    "explica": "Na Alemanha, um televisor tira 3 trabalhadores das câmeras: 3/4 de câmera. Na Polônia, tira 6 de 12: 1/2 câmera. O custo de oportunidade menor dá à Polônia a vantagem comparativa, embora a Alemanha tenha a absoluta.",
+    "fonte": "econ3e",
+    "origem": "cap. 33, Self-Check Questions, questão 4"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Se reduzir barreiras ao comércio traz tantos ganhos, por que um país manteria restrições à importação de alguns produtos?",
+    "opcoes": [
+     "Porque importar sempre reduz o PIB do país importador",
+     "Por segurança nacional ou pelo peso do produto na identidade do país",
+     "Porque a vantagem comparativa só vale entre países vizinhos",
+     "Porque tarifas aumentam o consumo das famílias"
+    ],
+    "certa": 1,
+    "explica": "O livro cita a segurança nacional, como sistemas de defesa, e bens centrais para a identidade nacional, como o arroz no Japão, mesmo quando outro país tem vantagem comparativa.",
+    "fonte": "econ3e",
+    "origem": "cap. 33, Self-Check Questions, questão 7"
+   }
+  ],
+  "soc-classes-1": [
+   {
+    "tipo": "multipla",
+    "q": "O que torna fechados os sistemas de castas?",
+    "opcoes": [
+     "São dirigidos por governos secretos e fechados",
+     "Só existem em áreas rurais",
+     "A maioria deles foi proibida por lei",
+     "As pessoas não podem mudar de posição social"
+    ],
+    "certa": 3,
+    "explica": "Num sistema de castas a posição vem do nascimento e não muda ao longo da vida. Num sistema de classes, aberto, a mobilidade é possível.",
+    "fonte": "soc3e",
+    "origem": "cap. 9, Section Quiz, questão 1 (seção 9.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Quem melhor ilustra as oportunidades de mobilidade social ascendente nos Estados Unidos?",
+    "opcoes": [
+     "Um operário do primeiro turno de uma fábrica",
+     "Alguém contratado logo na primeira entrevista de emprego",
+     "Uma estudante que é a primeira da família na faculdade",
+     "Um primogênito que herda o negócio da família e o mantém"
+    ],
+    "certa": 2,
+    "explica": "Ser a primeira geração no ensino superior abre acesso a ocupações acima das dos pais. Herdar o negócio mantém a posição da família, sem mobilidade.",
+    "fonte": "soc3e",
+    "origem": "cap. 9, Section Quiz, questão 3 (seção 9.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Numa meritocracia, uma assistente médica:",
+    "opcoes": [
+     "receberia o mesmo salário que todas as outras",
+     "ganharia um aumento por fazer um trabalho excelente",
+     "seria considerada parte da classe alta",
+     "provavelmente se casaria com alguém do mesmo nível"
+    ],
+    "certa": 1,
+    "explica": "Meritocracia é a recompensa pelo desempenho. Salário igual para todos e casamento no mesmo nível descrevem outros princípios de distribuição.",
+    "fonte": "soc3e",
+    "origem": "cap. 9, Section Quiz, questão 5 (seção 9.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Os comportamentos, costumes e normas associados a uma classe são chamados de:",
+    "opcoes": [
+     "poder",
+     "prestígio",
+     "traços de classe",
+     "subclasse"
+    ],
+    "certa": 2,
+    "explica": "Traços de classe são as práticas e gostos típicos de uma classe. Poder e prestígio são dimensões da posição social, e não o estilo de vida.",
+    "fonte": "soc3e",
+    "origem": "cap. 9, Section Quiz, questão 7 (seção 9.2)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Prestígio ocupacional significa que as ocupações:",
+    "opcoes": [
+     "têm todas o mesmo status",
+     "são atribuídas a alguém pela vida inteira",
+     "não são igualmente valorizadas",
+     "não fazem parte da identidade de cada um"
+    ],
+    "certa": 2,
+    "explica": "O prestígio mostra que a sociedade valoriza ocupações de modo desigual, uma dimensão da desigualdade que não coincide com a renda.",
+    "fonte": "soc3e",
+    "origem": "cap. 9, Section Quiz, questão 9 (seção 9.2)"
+   }
+  ],
+  "soc-genero-4": [
+   {
+    "tipo": "multipla",
+    "q": "Os sociólogos costumam definir família em termos de:",
+    "opcoes": [
+     "ligação entre linhagens de sangue",
+     "como a sociedade sanciona laços de sangue, casamento ou adoção",
+     "os papéis de status que existem dentro da estrutura de cada família",
+     "quanto os membros da família seguem de fato as normas da sociedade"
+    ],
+    "certa": 1,
+    "explica": "A definição sociológica parte do reconhecimento social: o que cada sociedade aceita como vínculo familiar, seja por sangue, casamento ou adoção.",
+    "fonte": "soc3e",
+    "origem": "cap. 14, Section Quiz, questão 1 (seção 14.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Uma mulher casada com dois homens é exemplo de:",
+    "opcoes": [
+     "poliginia",
+     "poliandria",
+     "monogamia",
+     "coabitação"
+    ],
+    "certa": 1,
+    "explica": "Poliandria é uma mulher com mais de um marido; poliginia, um homem com mais de uma esposa. Ambas são formas de poligamia.",
+    "fonte": "soc3e",
+    "origem": "cap. 14, Section Quiz, questão 3 (seção 14.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Qual é uma crítica ao modelo do ciclo de vida familiar?",
+    "opcoes": [
+     "É amplo demais e abarca aspectos demais da família",
+     "Não tem utilidade prática para estudar o comportamento familiar",
+     "Prende-se demais a uma sequência fixa de etapas",
+     "Não se baseia em pesquisa abrangente"
+    ],
+    "certa": 2,
+    "explica": "O modelo supõe etapas em ordem fixa, e muitas famílias não seguem essa sequência. A crítica é ao foco estreito, não à falta de pesquisa.",
+    "fonte": "soc3e",
+    "origem": "cap. 14, Section Quiz, questão 5 (seção 14.1)"
+   },
+   {
+    "tipo": "multipla",
+    "q": "Nos Estados Unidos, segundo o capítulo, as taxas de divórcio atuais estão:",
+    "opcoes": [
+     "no nível mais alto da história",
+     "no nível mais baixo já registrado",
+     "subindo de forma constante",
+     "caindo de forma constante"
+    ],
+    "certa": 3,
+    "explica": "Depois do pico de 1980, as taxas de divórcio caíram de forma constante por um quarto de século e hoje se parecem com as de 1970.",
+    "fonte": "soc3e",
+    "origem": "cap. 14, Section Quiz, questão 11 (seção 14.3)"
+   }
+  ]
+ }
+}
